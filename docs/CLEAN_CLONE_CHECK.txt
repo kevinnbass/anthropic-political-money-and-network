@@ -1,4 +1,4 @@
-Clean-clone check of commit 286d3b8 (v10), run 2026-12-01T07:48:39Z
+Clean-clone check of commit 20800a3 (v10), run 2026-12-01T07:48:39Z
 Machine: Ubuntu 26.04.1 LTS, Python 3.14.4, Playwright 1.62.0, Chromium headless shell 151.0.7922.34 (build 1234)
 
 The repository was cloned into a fresh scratch folder and checked inside agent-sandbox: only the clone writable, the project
