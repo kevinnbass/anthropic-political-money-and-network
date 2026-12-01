@@ -4,7 +4,7 @@
     docs/DATA.md              every table and input, with its columns
     docs/CHECKS.md            every check, what it proves, its control, its last result
     docs/METHOD.md, AGENTS.md from docs/templates/ (numbers filled in from the tables, never typed)
-    CHANGES.md                v1 to v5, from docs/ROUNDS.md
+    CHANGES.md                v1 to v6, from docs/ROUNDS.md
 
 python3 scripts/build_docs.py          write them
 python3 scripts/build_docs.py --check  exit 1 if any written file would change (stale)"""
@@ -133,16 +133,37 @@ def states_note():
     R, best, rows = _states()
     full = sorted(s for s, c in best.items() if c == 'full')
     dup = sorted({r['state'] for r in R if cls_full(r) and sum(1 for x in R if x['state'] == r['state'] and cls_full(x)) > 1})
-    return (f'The cards print "{rows["full"]} states searchable in full": that is a count of rows of `donor_state_coverage.tsv`, and '
-            f'{", ".join(dup) or "no state"} has two rows (two searches). The distinct states searched in full are {len(full)}. '
-            'Found while building this repository; the cards are unchanged here (they reproduce v5), and the fix is for the next version.')
+    return (f'v5 printed "10 states searchable in full": a count of rows of `donor_state_coverage.tsv`, where {", ".join(dup) or "no state"} has two rows '
+            f'(two searches). v6 counts distinct states: {len(full)} ({", ".join(full)}). Found while building the repository from v5.')
+
+
+def xcheck():
+    X = rd(T / 'people_527_crosscheck.tsv'); A = [r for r in X if r['employer_names_anthropic'] == 'yes']
+    F = {r['key']: r['value'] for r in rd(T / 'crosscheck_facts.tsv')}
+    cnt = [r for r in A if r['matches'] == '1']; nf = [r for r in A if r['matches'] == '0']
+    cond = [r for r in nf if r['kind'].startswith('conduit')]; gift = [r for r in nf if not r['kind'].startswith('conduit')]
+    usd = lambda R: f"${sum(float(r['usd']) for r in R):,.0f}"
+    by = {}
+    for r in cnt: by[r['status'].replace('counted: ', '')] = by.get(r['status'].replace('counted: ', ''), 0) + 1
+    out = [f'IRS Form 8872 cross-check (v6; `tables/people_527_crosscheck.tsv`, rule in `tools/crosscheck_527.py`; nothing from it is added to any total). '
+           f'Of {len(A)} Form 8872 lines whose employer box names Anthropic, {len(cnt)} ({usd(cnt)}) are already counted, each exactly once: '
+           + '; '.join(f'{v} through {k}' for k, v in sorted(by.items())) + '. '
+           f'{len(nf)} ({usd(nf)}) have no counted line: {len(cond)} ActBlue Non-Federal conduit copies ({usd(cond)}), for which no summed state line was found '
+           '(ActBlue Non-Federal passes gifts on to state and local recipients; the gift passed on may be to a recipient in a state not searched), and these gifts to the filing group: '
+           + '; '.join(f"{r['giver_as_filed']} to {re.sub(r' [(]EIN.*', '', r['recipient'])}, {r['date']}, ${float(r['usd']):,.0f}" for r in gift) + '. '
+           'They are listed, not added. Nicholas Joseph\u2019s $100,000 is also on Minnesota\u2019s register (DGA Victory Fund, Sept. 8, 2026, "Joseph, Nicolas", employer Anthropic) '
+           'but not in `donor_state.tsv`; it is left for the project\u2019s ruling. Checks X5 (no Form 8872 line summed on top of its register line), X7 (no gift summed once per register: '
+           'multi-state committees such as the DGA Victory Fund, filed in several states, are one line) and X8 (the company’s own Form 8872 gifts summed once; '
+           'the DGA’s $750,000 once) pass, each with a planted fault that fails. '
+           f'IRS Form 8872 has been read for people only in reports posted after March 2026 (and the few earlier lines above); earlier reports are not read.']
+    return ' '.join(out)
 
 
 def cls_full(r): return r['searched'].startswith(('yes', 'searched'))
 
 
 BLOCKS = {'STATES_FULL': lambda: states_list('full'), 'STATES_PART': lambda: states_list('part'), 'STATES_BLOCKED': lambda: states_list('blocked'),
-          'STATES_NOTE': states_note, 'PARTS_TABLE': parts_table, 'HEADLINE_1': lambda: headline(1), 'HEADLINE_2': lambda: headline(2), 'CHECKS_LINE': checks_line,
+          'STATES_NOTE': states_note, 'XCHECK': xcheck, 'PARTS_TABLE': parts_table, 'HEADLINE_1': lambda: headline(1), 'HEADLINE_2': lambda: headline(2), 'CHECKS_LINE': checks_line,
           'AUDIT_TABLE': audit_table, 'NOT_APPLIED': not_applied, 'CLEAN_TIME': clean_time, 'INPUTS_TABLE': inputs_list, 'PFA_FILES': pfa_files,
           'N_INPUTS': lambda: str(len(MAN)), 'N_CHECKS': lambda: str(len([l for l in (B / 'checks.txt').read_text().splitlines() if l.startswith(('PASS', 'FAIL'))]))}
 
@@ -267,6 +288,11 @@ TABLE_DESC = {
  'facts.tsv': 'Every money-card number with its source table and how it is computed (key, value, source, how).',
  'c2_facts.tsv': 'Every network-card number with its source and how it is computed.',
  'grand_total_parts.tsv': 'The seven parts of the grand total: dollars, dollars in the past year, first and last dated dollar.',
+ 'people_lines_summed.tsv': 'v6: every line the people part sums, one row each (route, person, date, dollars, recipient, state, filing pointer); its sum equals the people part (check X5).',
+ 'people_527_crosscheck.tsv': 'v6: each IRS Form 8872 line (gifts to section 527 groups) whose employer box names Anthropic, with the summed line it matches or "no counted line found". Rule in tools/crosscheck_527.py; nothing here is summed.',
+ 'multi_register_pairs.tsv': 'v6: pairs of summed people lines that look like one gift in two registers (two routes, or two states); must be empty (check X7).',
+ 'company_527_crosscheck.tsv': "v6: the company's own Form 8872 gifts against company_read.tsv: each summed once, or held there as qualified (check X8).",
+ 'crosscheck_facts.tsv': 'v6: counts from the Form 8872 cross-check.',
  'monthly_parts.tsv': 'Dollars by part and month (lobbying spread evenly over the days of its quarter; the $40 million on its two announcement dates).',
  'monthly.tsv': "The people's counted gifts to members and candidates by month.", 'monthly_all.tsv': 'All gift parts by month.',
  'flow.tsv': 'One row per ribbon of the flow figure: source, target, dollars, the facts it sums.', 'nodes.tsv': 'Flow figure nodes: dollars, party split, members reached.',
@@ -356,11 +382,12 @@ def checks_md():
 # ---------------------------------------------------------------- CHANGES.md
 def changes_md():
     t = (ROOT / 'docs' / 'ROUNDS.md').read_text(encoding='utf-8')
-    out = ['# Changes, v1 to v5', '', 'Generated by `scripts/build_docs.py` from `docs/ROUNDS.md` (one entry per build round). The audit reports behind v3 to v5 are in `audit/`.', '']
+    out = ['# Changes, v1 to v6', '', 'Generated by `scripts/build_docs.py` from `docs/ROUNDS.md` (one entry per build round). The audit reports behind v3 to v5 are in `audit/`.', '']
     for sec in re.split(r'\n(?=## Round )', t):
         m = re.match(r'## Round (\d+)(.*)', sec)
         if not m or 'repository' in m.group(2): continue
-        out += [f'## v{m.group(1)}' + re.sub(r'^ \(v\d+\)', '', m.group(2)), '']
+        v = re.match(r' \(v(\d+)\)', m.group(2))
+        out += [f'## v{v.group(1) if v else m.group(1)}' + re.sub(r'^ \(v\d+\)', '', m.group(2)), '']
         for l in sec.splitlines()[1:]:
             if re.match(r'- (Set out|Changed|Moved|Result|Grand total|Failed|Tried and dropped|Inputs)', l):
                 out.append(l)

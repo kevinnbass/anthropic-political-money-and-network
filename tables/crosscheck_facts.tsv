@@ -1,0 +1,9 @@
+key	value	how
+xc_lines	39	Form 8872 lines whose employer box names Anthropic
+xc_counted	7	of them, matched to exactly one summed line
+xc_multi	0	matched to more than one summed line (must be 0)
+xc_not_found	32	no counted line found
+xc_not_found_usd	167216.0	their dollars
+xc_pairs	0	pairs of summed people lines from two registers (two routes, or two states) with the same name key, amount, date within 10 days and recipient (must be 0)
+xc_company_lines	16	the company's own 8872 gifts
+xc_company_once	13	of them summed exactly once in company_read.tsv

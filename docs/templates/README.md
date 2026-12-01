@@ -2,6 +2,8 @@
 
 Two figures, built from public records, and everything needed to build them again: the data, the code, the checks and the audit record.
 
+This is v6. It replaces v5, whose two tall figures are kept in `figures/v5/`; `CHANGES.md` says what changed.
+
 ## The money card
 
 ![The money card](figures/anthropic-political-money-tall.png)
@@ -59,7 +61,8 @@ Read `AGENTS.md`. It gives the layout, the one command, how to trace any number 
 
 - FEC reports still to come: post-general reports due Dec. 3, 2026 and year-end reports due Jan. 31, 2027 (FEC page in `sources/pages/`). Lobbying reports after Sept. 30, 2026 and lobbyists' gifts after June 30, 2026 are not yet filed. The figures count what was on file Nov. 26 to 30, 2026.
 - The inputs are a frozen snapshot. The project's tables have changed since; `data/inputs/MANIFEST.tsv` says which inputs changed after these figures were built, and which one was reconstructed.
-- One error found while building this repository, not fixed here: {{BLOCK:STATES_NOTE}}
+- {{BLOCK:XCHECK}}
+- On the network card, open in the project's tables and not yet applied (the tables have not changed; the card will be rebuilt when they do): one grant of $750,000 (GR2172, Future of Life Institute to the Federation of American Scientists) that a review found to be a payment of an award already counted (GR251); three more, $11,790,000 (GR2129, GR2130, GR2150, Good Ventures to Redwood Research), proposed as such and not yet reviewed. Either would lower the printed network grants figure, $931M (headline, mechanism panel, footer), by up to $12.54M. And Reed Hastings's $200,000 gift to the Democratic Governors Association (Sept. 21, 2026, IRS Form 8872) is not yet in the tables: if counted it would move his printed $1.0M.
 - Audit record: two independent reads of each card and one confirm-only pass, each finding with one written disposition:
 
 {{BLOCK:AUDIT_TABLE}}
@@ -77,5 +80,6 @@ Open an issue on this repository. Name the card, the number or sentence as print
 - `figures/`: the two figures; `figures/variants/`: the same cards cut short and square (same build, same checks).
 - `data/inputs/`: the frozen inputs, with `MANIFEST.tsv`. `sources/`: saved pages and filings, with `SOURCES.tsv`.
 - `tables/`, `build/`: what the build writes. `tools/`: the build. `scripts/`: the documents and the snapshot.
-- `docs/`: `METHOD.md` (the counting rules), `NUMBER_SOURCES.tsv`, `DATA.md`, `CHECKS.md`, `ROUNDS.md`, `CLEAN_CLONE_CHECK.txt`. `audit/`: the audit record. `CHANGES.md`: v1 to v5.
+- `figures/v5/`: the v5 tall figures, replaced by v6.
+- `docs/`: `METHOD.md` (the counting rules), `NUMBER_SOURCES.tsv`, `DATA.md`, `CHECKS.md`, `ROUNDS.md`, `CLEAN_CLONE_CHECK.txt`. `audit/`: the audit record. `CHANGES.md`: v1 to v6.
 - Licence: see `NOTICE`.

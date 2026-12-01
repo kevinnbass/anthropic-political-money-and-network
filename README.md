@@ -2,6 +2,8 @@
 
 Two figures, built from public records, and everything needed to build them again: the data, the code, the checks and the audit record.
 
+This is v6. It replaces v5, whose two tall figures are kept in `figures/v5/`; `CHANGES.md` says what changed.
+
 ## The money card
 
 ![The money card](figures/anthropic-political-money-tall.png)
@@ -68,7 +70,8 @@ Read `AGENTS.md`. It gives the layout, the one command, how to trace any number 
 
 - FEC reports still to come: post-general reports due Dec. 3, 2026 and year-end reports due Jan. 31, 2027 (FEC page in `sources/pages/`). Lobbying reports after Sept. 30, 2026 and lobbyists' gifts after June 30, 2026 are not yet filed. The figures count what was on file Nov. 26 to 30, 2026.
 - The inputs are a frozen snapshot. The project's tables have changed since; `data/inputs/MANIFEST.tsv` says which inputs changed after these figures were built, and which one was reconstructed.
-- One error found while building this repository, not fixed here: The cards print "10 states searchable in full": that is a count of rows of `donor_state_coverage.tsv`, and AR has two rows (two searches). The distinct states searched in full are 9. Found while building this repository; the cards are unchanged here (they reproduce v5), and the fix is for the next version.
+- IRS Form 8872 cross-check (v6; `tables/people_527_crosscheck.tsv`, rule in `tools/crosscheck_527.py`; nothing from it is added to any total). Of 39 Form 8872 lines whose employer box names Anthropic, 7 ($859,000) are already counted, each exactly once: 1 through members (donor_gifts.tsv); 6 through state (donor_state.tsv). 32 ($167,216) have no counted line: 27 ActBlue Non-Federal conduit copies ($65,466), for which no summed state line was found (ActBlue Non-Federal passes gifts on to state and local recipients; the gift passed on may be to a recipient in a state not searched), and these gifts to the filing group: Nicholas Joseph to Democratic Governors Association, 2026-09-08, $100,000; Douglas Wilson to Run for Something PAC, 2023-12-31, $1,000; Samuel Bowman to Swing Left Non-Federal, 2024-02-06, $300; Peter Gebauer to The Arena 527, 2024-03-05, $300; Peter Gebauer to The Arena 527, 2024-06-25, $150. They are listed, not added. Nicholas Joseph’s $100,000 is also on Minnesota’s register (DGA Victory Fund, Sept. 8, 2026, "Joseph, Nicolas", employer Anthropic) but not in `donor_state.tsv`; it is left for the project’s ruling. Checks X5 (no Form 8872 line summed on top of its register line), X7 (no gift summed once per register: multi-state committees such as the DGA Victory Fund, filed in several states, are one line) and X8 (the company’s own Form 8872 gifts summed once; the DGA’s $750,000 once) pass, each with a planted fault that fails. IRS Form 8872 has been read for people only in reports posted after March 2026 (and the few earlier lines above); earlier reports are not read.
+- On the network card, open in the project's tables and not yet applied (the tables have not changed; the card will be rebuilt when they do): one grant of $750,000 (GR2172, Future of Life Institute to the Federation of American Scientists) that a review found to be a payment of an award already counted (GR251); three more, $11,790,000 (GR2129, GR2130, GR2150, Good Ventures to Redwood Research), proposed as such and not yet reviewed. Either would lower the printed network grants figure, $931M (headline, mechanism panel, footer), by up to $12.54M. And Reed Hastings's $200,000 gift to the Democratic Governors Association (Sept. 21, 2026, IRS Form 8872) is not yet in the tables: if counted it would move his printed $1.0M.
 - Audit record: two independent reads of each card and one confirm-only pass, each finding with one written disposition:
 
 | Folder | What | Read | Findings with one disposition each |
@@ -93,5 +96,6 @@ Open an issue on this repository. Name the card, the number or sentence as print
 - `figures/`: the two figures; `figures/variants/`: the same cards cut short and square (same build, same checks).
 - `data/inputs/`: the frozen inputs, with `MANIFEST.tsv`. `sources/`: saved pages and filings, with `SOURCES.tsv`.
 - `tables/`, `build/`: what the build writes. `tools/`: the build. `scripts/`: the documents and the snapshot.
-- `docs/`: `METHOD.md` (the counting rules), `NUMBER_SOURCES.tsv`, `DATA.md`, `CHECKS.md`, `ROUNDS.md`, `CLEAN_CLONE_CHECK.txt`. `audit/`: the audit record. `CHANGES.md`: v1 to v5.
+- `figures/v5/`: the v5 tall figures, replaced by v6.
+- `docs/`: `METHOD.md` (the counting rules), `NUMBER_SOURCES.tsv`, `DATA.md`, `CHECKS.md`, `ROUNDS.md`, `CLEAN_CLONE_CHECK.txt`. `audit/`: the audit record. `CHANGES.md`: v1 to v6.
 - Licence: see `NOTICE`.

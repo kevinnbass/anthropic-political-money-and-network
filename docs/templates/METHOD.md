@@ -44,6 +44,7 @@ A lobbyist counts only for a gift made in a quarter for which a filing names tha
 
 - The year runs {{f1:win_year_start:dlong}} to {{f1:end_date:dlong}} (the last dated dollar); {{f1:gt_year_share:pct0}} of the total is dated in it, {{f1:gt_year_nopfa_share:pct0}} without the {{f1:pfa_announced:mil0}}.
 - States are a floor ("at least"): state registers searched in full: {{BLOCK:STATES_FULL}}; in part: {{BLOCK:STATES_PART}}; not searchable: {{BLOCK:STATES_BLOCKED}} (`donor_state_coverage.tsv`). {{BLOCK:STATES_NOTE}}
+- Gifts to section 527 groups filed with the IRS (Form 8872; v6): people's gifts are counted from the registers in the giver tables (FEC, state). Form 8872 lines whose employer box names Anthropic are cross-checked against the summed lines, never added (`tools/crosscheck_527.py`): a line matches a summed line with the same name key (surname, first given name), amount within $1, date within 10 days (the registers date a gift differently: Sept. 17 on the IRS report, Sept. 21 on the state registers for one DGA gift), and the same recipient (a shared significant word or the initials: Democratic Governors Association = DGA Victory Fund); an ActBlue Non-Federal conduit copy matches a summed state line of any recipient. Checks X5, X7 and X8 hold the rule with planted faults. A gift to a committee filed in several states (the DGA Victory Fund in Michigan, Minnesota and Pennsylvania) is one line in `donor_state.tsv`, its states joined (MI;MN;PA), and is summed once.
 
 ### Not counted, or not seen
 

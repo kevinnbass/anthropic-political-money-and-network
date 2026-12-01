@@ -1,0 +1,17 @@
+id	date	usd	recipient	company_read_lines	status
+IRS8872-A-163311074	2026-03-30	250000.00	Democratic Governors Association (EIN 521304889)	1	summed once
+IRS8872-A-164840493	2026-06-29	100000.00	GOPAC, Inc. (EIN 521237780)	0	not in company_read.tsv
+IRS8872-A-164840494	2026-06-29	15000.00	GOPAC, Inc. (EIN 521237780)	0	not in company_read.tsv
+IRS8872-A-165381829	2026-05-06	250000.00	Republican Attorneys General Association (EIN 464501717)	1	summed once
+IRS8872-A-167277082	2026-08-19	500000.00	Republican Governors Association (EIN 113655877)	1	summed once
+IRS8872-A-167277083	2026-09-23	250000.00	Republican Governors Association (EIN 113655877)	1	summed once
+IRS8872-A-167291851	2026-07-24	250000.00	Democratic Legislative Campaign Committee (EIN 521870839)	1	summed once
+IRS8872-A-167304489	2026-07-10	500000.00	GOPAC, Inc. (EIN 521237780)	0	not in company_read.tsv
+IRS8872-A-167304861	2026-07-08	50000.00	Republican Attorneys General Association (EIN 464501717)	1	summed once
+IRS8872-A-167306758	2026-07-24	250000.00	Democratic Attorneys General Association, Inc. (EIN 134220019)	1	summed once
+IRS8872-A-167820590	2026-08-06	7500.00	Republican State Leadership Committee - RSLC (EIN 050532524)	1	summed once
+IRS8872-A-167820591	2026-08-06	10000.00	Republican State Leadership Committee - RSLC (EIN 050532524)	1	summed once
+IRS8872-A-167820592	2026-08-06	82500.00	Republican State Leadership Committee - RSLC (EIN 050532524)	1	summed once
+IRS8872-A-167820593	2026-08-06	100000.00	Republican State Leadership Committee - RSLC (EIN 050532524)	1	summed once
+IRS8872-A-167837618	2026-09-10	100000.00	Democratic Governors Association (EIN 521304889)	1	summed once
+IRS8872-A-167837619	2026-09-30	400000.00	Democratic Governors Association (EIN 521304889)	1	summed once

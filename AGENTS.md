@@ -18,7 +18,7 @@ This repository rebuilds two figures (`figures/anthropic-political-money-tall.pn
 python build.py --check
 ```
 
-It rebuilds everything into a scratch folder and fails unless the tables and pages are byte-identical to the committed ones, the PNGs pixel-identical, the 65 checks pass with every control caught, and the generated documents are current. `python build.py` rebuilds in place. The steps: `tools/build_tables.py` (money card tables), `tools/build_tables2.py` and `tools/build_tables2_v3.py` (network card tables), `tools/build_cards.py` (pages), `tools/render.py` (PNGs), `tools/number_sources.py`, `tools/checks.py`.
+It rebuilds everything into a scratch folder and fails unless the tables and pages are byte-identical to the committed ones, the PNGs pixel-identical, the 69 checks pass with every control caught, and the generated documents are current. `python build.py` rebuilds in place. The steps: `tools/build_tables.py` (money card tables), `tools/build_tables2.py` and `tools/build_tables2_v3.py` (network card tables), `tools/build_cards.py` (pages), `tools/render.py` (PNGs), `tools/number_sources.py`, `tools/checks.py`.
 
 ## Verify one number end to end: the $75.6 million
 

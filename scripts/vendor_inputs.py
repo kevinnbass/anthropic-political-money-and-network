@@ -217,6 +217,33 @@ lake('lda_anthropic_2024_2025.tsv', "select filing_year||' '||upper(left(filing_
      "and (registrant::json->>'name') ilike 'anthropic%' and expenses is not null and filing_year in ('2024','2025') order by dt_posted",
      "Anthropic's own LDA reports 2024-2025 (a check compares them with lobbying_spend.tsv)")
 
+# ---- v6: IRS Form 8872 lines (the cross-check of people's gifts to section 527 groups; nothing from them is summed)
+OUTR = MT / 'outside/outside_rows.tsv'
+KINDS = ('8872 A filed employer/occupation receipt', '8872 A conduit filed employer/occupation receipt', '8872 A company receipt')
+_cols = ['id', 'kind', 'date', 'amount_usd', 'giver', 'giver_tie_to_anthropic', 'recipient', 'register', 'address_of_the_very_page', 'saved_as', 'already_held', 'confidence', 'check_result']
+_rows = [r for r in csv.DictReader(open(OUTR, encoding='utf-8'), delimiter='\t') if r['kind'] in KINDS]
+_dest = INP / 'congress/research/money-trace-20261126/outside/outside_rows_8872.tsv'
+with open(_dest, 'w', newline='', encoding='utf-8') as fh:
+    _w = csv.DictWriter(fh, _cols, delimiter='\t', lineterminator='\n', extrasaction='ignore'); _w.writeheader(); _w.writerows(_rows)
+manifest(_dest, OUTR, 'IRS Form 8872 Schedule A lines whose employer box names Anthropic (individuals and the ActBlue Non-Federal conduit) and the company\u2019s own 8872 gifts',
+         'congress project, lane hide-irs-527 (outside/outside_rows.tsv)', 'extract; ' + time_status(OUTR),
+         f'{len(_rows)} rows of the kinds {", ".join(KINDS)}; the column exact_quotation (it carries contributors\u2019 street addresses) is left out; outside_rows.tsv is 100 MB')
+PG57 = CONG / 'research/gap-sweep-20261127/promotion/PG57-20261201'
+_c = [r for r in csv.DictReader(open(PG57 / 'candidates.csv', encoding='utf-8')) if r['payer_type'] == 'individual']
+for r in _c:
+    first = r['quote_300'].split('\n')[0].split(' / ')[0]
+    parts = re.split(r'\s{2,}', first.strip())
+    r['employer_as_filed'] = parts[1] if len(parts) > 1 else ''
+    sp = CONG / r['saved_path']; r['saved_sha256'] = sha(sp.read_bytes())
+_dest = INP / 'congress/research/gap-sweep-20261127/promotion/PG57-20261201/candidates_people.csv'; _dest.parent.mkdir(parents=True, exist_ok=True)
+with open(_dest, 'w', newline='', encoding='utf-8') as fh:
+    _w = csv.DictWriter(fh, ['payer', 'employer_as_filed', 'payee', 'payee_id', 'date', 'amount_usd', 'filing_type', 'period', 'url', 'saved_path', 'saved_sha256', 'offset', 'role'],
+                        lineterminator='\n', extrasaction='ignore'); _w.writeheader(); _w.writerows(_c)
+manifest(_dest, PG57 / 'candidates.csv', 'IRS Form 8872 lines of individuals found by the PG57 review (giver, employer as filed, payee, date, amount, report)', 'congress pack, review PG57',
+         'extract; ' + time_status(PG57 / 'candidates.csv'), f'{len(_c)} individual lines; employer read from the report line; quote_300 and note (they carry street addresses) left out')
+_d = INP / 'congress/research/gap-sweep-20261127/promotion/PG57-20261201/reports.csv'; shutil.copyfile(PG57 / 'reports.csv', _d)
+manifest(_d, PG57 / 'reports.csv', 'the 76 IRS Form 8872 reports PG57 read', 'congress pack, review PG57', time_status(PG57 / 'reports.csv'))
+
 with open(INP / 'MANIFEST.tsv', 'w', newline='', encoding='utf-8') as fh:
     cols = ['path', 'original_path', 'sha256', 'bytes', 'what', 'producer', 'original_file_time_utc', 'v5_file_time_utc', 'status', 'note']
     w = csv.DictWriter(fh, cols, delimiter='\t', lineterminator='\n'); w.writeheader(); w.writerows(sorted(MAN, key=lambda r: r['path']))

@@ -100,6 +100,18 @@ Anthropic PBC's gifts to section 527 groups by recipient.
 
 columns: recipient, usd
 
+### tables/company_527_crosscheck.tsv
+
+v6: the company's own Form 8872 gifts against company_read.tsv: each summed once, or held there as qualified (check X8).
+
+columns: id, date, usd, recipient, company_read_lines, status
+
+### tables/crosscheck_facts.tsv
+
+v6: counts from the Form 8872 cross-check.
+
+columns: key, value, how
+
 ### tables/facts.tsv
 
 Every money-card number with its source table and how it is computed (key, value, source, how).
@@ -166,11 +178,29 @@ Dollars by part and month (lobbying spread evenly over the days of its quarter; 
 
 columns: month, people, company, pfa, lobbying, anthropac, txpac, lobbyists
 
+### tables/multi_register_pairs.tsv
+
+v6: pairs of summed people lines that look like one gift in two registers (two routes, or two states); must be empty (check X7).
+
+columns: person_key, usd, date_a, route_a, recipient_a, state_a, date_b, route_b, recipient_b, state_b
+
 ### tables/nodes.tsv
 
 Flow figure nodes: dollars, party split, members reached.
 
 columns: node, usd, D, R, I, reach
+
+### tables/people_527_crosscheck.tsv
+
+v6: each IRS Form 8872 line (gifts to section 527 groups) whose employer box names Anthropic, with the summed line it matches or "no counted line found". Rule in tools/crosscheck_527.py; nothing here is summed.
+
+columns: id, source, giver_as_filed, person_key, employer_as_filed, employer_names_anthropic, kind, recipient, date, usd, status, matches, matched_date, matched_recipient, matched_state, donor_state_any_row, report, already_held_as_noted
+
+### tables/people_lines_summed.tsv
+
+v6: every line the people part sums, one row each (route, person, date, dollars, recipient, state, filing pointer); its sum equals the people part (check X5).
+
+columns: route, person_key, name_as_filed, date, usd, recipient, recipient_id, state, pointer
 
 ### tables/pfa_gave.tsv
 
@@ -280,6 +310,18 @@ grants for AI and related work with and without SFF recommendations that have no
 
 JSON object; top-level keys: before, after, basis, by_figure, story, scenarios, member_join_control
 
+### data/inputs/congress/research/gap-sweep-20261127/promotion/PG57-20261201/candidates_people.csv
+
+IRS Form 8872 lines of individuals found by the PG57 review (giver, employer as filed, payee, date, amount, report). From `congress/research/gap-sweep-20261127/promotion/PG57-20261201/candidates.csv` (congress pack, review PG57); extract; not hashed by v5; file time after v5 (2026-12-01T02:59:46Z): changed after v5, v5 bytes not kept; gives the same tables (build --check). 15 individual lines; employer read from the report line; quote_300 and note (they carry street addresses) left out
+
+columns: payer, employer_as_filed, payee, payee_id, date, amount_usd, filing_type, period, url, saved_path, saved_sha256, offset, role
+
+### data/inputs/congress/research/gap-sweep-20261127/promotion/PG57-20261201/reports.csv
+
+the 76 IRS Form 8872 reports PG57 read. From `congress/research/gap-sweep-20261127/promotion/PG57-20261201/reports.csv` (congress pack, review PG57); not hashed by v5; file time after v5 (2026-12-01T02:59:46Z): changed after v5, v5 bytes not kept; gives the same tables (build --check).
+
+columns: report, organisation, ein, form_id, period, posted, saved_path, pages, schedule_a_lines, network_lines, outcome, why
+
 ### data/inputs/congress/research/grant_causes.csv
 
 one cause class per grant row. From `congress/research/grant_causes.csv` (congress pack, lane C158); not hashed by v5; file time before v5 (2026-10-11T04:02:13Z): the bytes v5 read.
@@ -324,7 +366,7 @@ columns: key, bioguide, name, chamber, pack_total, card_total, basis, people, ha
 
 ### data/inputs/congress/research/money-trace-20261126/db_csv/identity_same_name_test.csv
 
-same-name pairs of people tested for identity: verdict proven one, or not established (kept apart). From `congress/research/money-trace-20261126/db_csv/identity_same_name_test.csv` (congress project, money trace (GAPS G318)); not hashed by v5; file time after v5 (2026-12-01T00:12:01Z): changed after v5, v5 bytes not kept; gives the same tables (build --check).
+same-name pairs of people tested for identity: verdict proven one, or not established (kept apart). From `congress/research/money-trace-20261126/db_csv/identity_same_name_test.csv` (congress project, money trace (GAPS G318)); not hashed by v5; file time after v5 (2026-12-01T04:19:50Z): changed after v5, v5 bytes not kept; gives the same tables (build --check).
 
 columns: pair, kind, project_decision, lines_a, lines_b, a_over_limit, d_one_total, d_one_total_validated, d_two_totals, b_family, b_one_filing, c_same_day, b2_one_gift_two_addresses, verdict, why, sets_counting_both
 
@@ -342,7 +384,7 @@ columns: period, person_key, name, name_as_filed, date, gross_usd, other_usd, re
 
 ### data/inputs/congress/research/money-trace-20261126/donor_other_federal_duplicates.tsv
 
-pairs the duplicate rules R1, R1-amend, R2 found and kept as suspected (a check allows exactly these). From `congress/research/money-trace-20261126/donor_other_federal_duplicates.tsv` (congress project, scripts/donor_full.py); extract; not hashed by v5; file time after v5 (2026-12-01T00:01:49Z): changed after v5, v5 bytes not kept; gives the same tables (build --check). 22 rows whose status starts "kept" (the only rows the check reads); columns period, status, rule, committee_id, date, kept_tran_id, other_tran_id, kept_amount, other_amount
+pairs the duplicate rules R1, R1-amend, R2 found and kept as suspected (a check allows exactly these). From `congress/research/money-trace-20261126/donor_other_federal_duplicates.tsv` (congress project, scripts/donor_full.py); extract; not hashed by v5; file time after v5 (2026-12-01T03:55:57Z): changed after v5, v5 bytes not kept; gives the same tables (build --check). 22 rows whose status starts "kept" (the only rows the check reads); columns period, status, rule, committee_id, date, kept_tran_id, other_tran_id, kept_amount, other_amount
 
 columns: period, status, rule, committee_id, date, kept_tran_id, other_tran_id, kept_amount, other_amount
 
@@ -405,6 +447,12 @@ columns: line, giver_group, giver_as_filed, date, amount_usd, recipient, channel
 their totals by channel. From `congress/research/money-trace-20261126/outside/company_read_totals.tsv` (congress project, money trace (research/money-trace-20261126)); same bytes as v5 read.
 
 columns: standing, channel, lines, usd, usd_second_computation
+
+### data/inputs/congress/research/money-trace-20261126/outside/outside_rows_8872.tsv
+
+IRS Form 8872 Schedule A lines whose employer box names Anthropic (individuals and the ActBlue Non-Federal conduit) and the company’s own 8872 gifts. From `congress/research/money-trace-20261126/outside/outside_rows.tsv` (congress project, lane hide-irs-527 (outside/outside_rows.tsv)); extract; not hashed by v5; file time before v5 (2026-11-27T20:59:02Z): the bytes v5 read. 51 rows of the kinds 8872 A filed employer/occupation receipt, 8872 A conduit filed employer/occupation receipt, 8872 A company receipt; the column exact_quotation (it carries contributors’ street addresses) is left out; outside_rows.tsv is 100 MB
+
+columns: id, kind, date, amount_usd, giver, giver_tie_to_anthropic, recipient, register, address_of_the_very_page, saved_as, already_held, confidence, check_result
 
 ### data/inputs/congress/research/money-trace-20261126/rankings.tsv
 

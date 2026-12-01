@@ -48,7 +48,7 @@ card	part	printed	kind	ref	fmt	variant
 1	flow	$1.3M	cell	nodes.tsv :: node=ballot :: usd	mk	full
 1	flow	$40.0M	cell	grand_total_parts.tsv :: part=pfa :: usd	mk	full
 1	flow	$9.7M	cell	grand_total_parts.tsv :: part=lobbying :: usd	mk	full
-1	flow	10	fact	state_full	int	full
+1	flow	9	fact	state_full	int	full
 1	pair	310	fact	reach_any3	int	full
 1	pair	78	fact	reach_any3_S	int	full
 1	pair	232	fact	reach_any3_H	int	full
@@ -249,7 +249,7 @@ card	part	printed	kind	ref	fmt	variant
 1	flow	$1.3M	cell	nodes.tsv :: node=ballot :: usd	mk	-short
 1	flow	$40.0M	cell	grand_total_parts.tsv :: part=pfa :: usd	mk	-short
 1	flow	$9.7M	cell	grand_total_parts.tsv :: part=lobbying :: usd	mk	-short
-1	flow	10	fact	state_full	int	-short
+1	flow	9	fact	state_full	int	-short
 1	pair	310	fact	reach_any3	int	-short
 1	pair	78	fact	reach_any3_S	int	-short
 1	pair	232	fact	reach_any3_H	int	-short
@@ -449,7 +449,7 @@ card	part	printed	kind	ref	fmt	variant
 1	flow	$1.3M	cell	nodes.tsv :: node=ballot :: usd	mk	-square
 1	flow	$40.0M	cell	grand_total_parts.tsv :: part=pfa :: usd	mk	-square
 1	flow	$9.7M	cell	grand_total_parts.tsv :: part=lobbying :: usd	mk	-square
-1	flow	10	fact	state_full	int	-square
+1	flow	9	fact	state_full	int	-square
 1	pair	310	fact	reach_any3	int	-square
 1	pair	78	fact	reach_any3_S	int	-square
 1	pair	232	fact	reach_any3_H	int	-square

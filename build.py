@@ -13,9 +13,9 @@ import os, shutil, subprocess, sys, tempfile, time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-STEPS = ['build_tables.py', 'build_tables2.py', 'build_tables2_v3.py', 'build_cards.py', 'RENDER', 'number_sources.py', 'checks.py']
+STEPS = ['build_tables.py', 'crosscheck_527.py', 'build_tables2.py', 'build_tables2_v3.py', 'build_cards.py', 'RENDER', 'number_sources.py', 'checks.py']
 COMPARED = ['tables', 'build']
-EXPECT_CHECKS = 65
+EXPECT_CHECKS = 69
 
 
 def run(out, log):
@@ -80,7 +80,7 @@ def main(argv):
                     bad.append(f'{d}/{p}: bytes differ')
                 else:
                     n_same += 1
-        a = sorted(p.relative_to(ROOT) for p in (ROOT / 'figures').rglob('*.png'))
+        a = sorted(p.relative_to(ROOT) for p in (ROOT / 'figures').rglob('*.png') if 'v5' not in p.relative_to(ROOT / 'figures').parts)   # figures/v5: kept, not built
         b = sorted(p.relative_to(out) for p in (out / 'figures').rglob('*.png'))
         for p in sorted(set(a) ^ set(b)):
             bad.append(f'{p}: only in {"the repository" if p in a else "the rebuild"}')

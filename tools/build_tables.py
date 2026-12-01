@@ -227,9 +227,15 @@ fact('state_n', len(sts), 'donor_state.tsv', 'states with a kept gift')
 fact('state_gov_usd', sum(f(r['usd']) for r in STk if r['governor'] == 'yes'), 'donor_state.tsv', 'governor = yes')
 fact('state_first', min(r['date'] for r in STk), 'donor_state.tsv', 'min date'); fact('state_last', max(r['date'] for r in STk), 'donor_state.tsv', 'max date')
 cov = rd('donor_state_coverage'); two = [r for r in cov if re.fullmatch(r'[A-Z]{2}', r['state'])]
-fact('state_full', sum(1 for r in two if r['searched'].startswith(('yes', 'searched'))), 'donor_state_coverage.tsv', 'two-letter states searched in full')
-fact('state_part', sum(1 for r in two if r['searched'].startswith('partly')), 'donor_state_coverage.tsv', 'searched in part')
-fact('state_blocked', sum(1 for r in two if r['searched'].startswith('blocked')), 'donor_state_coverage.tsv', 'not searchable')
+# v6: distinct states, not rows (a state searched twice has two rows: Arkansas); a state counts once, in its best class: full, then part, then blocked
+_order = ['full', 'part', 'blocked', 'other']
+def _cl(v): return 'full' if v.startswith(('yes', 'searched')) else 'part' if v.startswith('partly') else 'blocked' if v.startswith('blocked') else 'other'
+_best = {}
+for r in two: _best[r['state']] = min(_best.get(r['state'], 'other'), _cl(r['searched']), key=_order.index)
+fact('state_full', sum(1 for v in _best.values() if v == 'full'), 'donor_state_coverage.tsv', 'distinct two-letter states searched in full (v6: was a count of rows)')
+fact('state_part', sum(1 for v in _best.values() if v == 'part'), 'donor_state_coverage.tsv', 'distinct states searched in part and not in full')
+fact('state_blocked', sum(1 for v in _best.values() if v == 'blocked'), 'donor_state_coverage.tsv', 'distinct states not searchable and not searched otherwise')
+fact('state_full_rows', sum(1 for r in two if _cl(r['searched']) == 'full'), 'donor_state_coverage.tsv', 'rows searched in full (v5 printed this)')
 
 # ------------------------------------------------------------ 6. AnthroPAC (its own reports; dated by its sending date, ruling R199; voids netted)
 A = rd('anthropac_gifts')
@@ -465,6 +471,16 @@ QS = {'Q1': ('01-01', '03-31'), 'Q2': ('04-01', '06-30'), 'Q3': ('07-01', '09-30
       'first_quarter': ('01-01', '03-31'), 'second_quarter': ('04-01', '06-30'), 'third_quarter': ('07-01', '09-30'), 'fourth_quarter': ('10-01', '12-31')}
 # dated pieces of every part: (part, start, end, usd); a point-dated dollar has start == end; a quarter's lobbying is spread evenly over its days
 PIECES = []
+# v6: every summed line of the people part, one row each (tables/people_lines_summed.tsv); the cross-check of IRS Form 8872 lines and the
+# multi-register checks read it; its sum must equal the people part (check X5)
+PEOPLE_LINES = ([{'route': 'members (donor_gifts.tsv)', 'person_key': r['person_key'], 'name_as_filed': r['name_as_filed'], 'date': r['date'], 'usd': r['usd'],
+                  'recipient': r['committee'], 'recipient_id': r['committee_id'], 'state': '', 'pointer': f"file {r['filing_file']} tran {r['filing_tran']}"} for r in G]
+                + [{'route': 'other federal (donor_other_federal.tsv)', 'person_key': r['person_key'], 'name_as_filed': r['name_as_filed'], 'date': r['date'], 'usd': r['other_usd'],
+                    'recipient': r['recipient_name'], 'recipient_id': r['recipient_id'], 'state': '', 'pointer': f"file {r['file_num']} tran {r['tran_id']}"}
+                   for r in OK if cls(r) in ('party', 'jfc_other', 'superpac', 'pac', 'noncand', 'other')]
+                + [{'route': 'state (donor_state.tsv)', 'person_key': r['person_key'], 'name_as_filed': r['name_as_filed'], 'date': r['date'], 'usd': r['usd'],
+                    'recipient': r['recipient'], 'recipient_id': '', 'state': r['state'], 'pointer': r['source'][:160]} for r in STk])
+wtsv('people_lines_summed.tsv', ['route', 'person_key', 'name_as_filed', 'date', 'usd', 'recipient', 'recipient_id', 'state', 'pointer'], PEOPLE_LINES)
 for d, v in [(r['date'], f(r['usd'])) for r in G] + [(r['date'], f(r['other_usd'])) for r in OK if cls(r) in ('party', 'jfc_other', 'superpac', 'pac', 'noncand', 'other')] + [(r['date'], f(r['usd'])) for r in STk]:
     PIECES.append(('people', D_(d), D_(d), v))
 for r in CR:

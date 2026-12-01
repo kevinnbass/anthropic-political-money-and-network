@@ -126,9 +126,10 @@ state_n	11	donor_state.tsv	states with a kept gift
 state_gov_usd	1517700.0	donor_state.tsv	governor = yes
 state_first	2023-10-05	donor_state.tsv	min date
 state_last	2026-10-27	donor_state.tsv	max date
-state_full	10	donor_state_coverage.tsv	two-letter states searched in full
-state_part	19	donor_state_coverage.tsv	searched in part
-state_blocked	17	donor_state_coverage.tsv	not searchable
+state_full	9	donor_state_coverage.tsv	distinct two-letter states searched in full (v6: was a count of rows)
+state_part	19	donor_state_coverage.tsv	distinct states searched in part and not in full
+state_blocked	7	donor_state_coverage.tsv	distinct states not searchable and not searched otherwise
+state_full_rows	10	donor_state_coverage.tsv	rows searched in full (v5 printed this)
 pac_total	315750.0	network/anthropac_gifts.tsv	contributions + voids (AnthroPAC's own reports) less refunds reported by recipients
 pac_members	220750.0	network/anthropac_gifts.tsv	class members
 pac_party	60000.0	network/anthropac_gifts.tsv	class party

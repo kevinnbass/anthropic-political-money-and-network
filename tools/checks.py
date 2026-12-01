@@ -542,6 +542,57 @@ def x4(plant):
     return ok, f'{len(set(ds))} distinct wording(s): {ds[0]!r}'
 check('X4 one definition of the network, the same words on all three (PLAN 1.1a tiers)', x4, plant=True)
 
+# ---- v6: Form 8872 cross-check and distinct state count (X5-X8)
+import crosscheck_527 as XC  # noqa: E402
+def x5(plant):
+    S = XC.load_summed(); L = XC.lines_8872()
+    if plant:   # a planted copy of one Form 8872 line summed in addition to its state-register line
+        b = next(l for l in L if l['giver_as_filed'] == 'Steven Bills' and l['usd'].startswith('200000'))
+        S = S + [dict(route='state (planted copy of a Form 8872 line)', person_key=b['person_key'], _k=b['person_key'], name_as_filed=b['giver_as_filed'],
+                      date=b['date'], usd=b['usd'], recipient=b['recipient'], recipient_id='', state='IRS', pointer=b['id'])]
+    tot = sum(f(x['usd']) for x in S)
+    multi = [l['id'] for l in L if re.search(r'\b(ANTHROP|ANTRHOP|ANTROP)', l['employer_as_filed'].upper()) and len(XC.summed_matches(l, S)) > 1]
+    ids = {l['id'] for l in L}; inside = [x for x in S if x['pointer'] in ids]
+    ok = abs(tot - F1['gt_people']) < 0.01 and not multi and not inside
+    return ok, f'summed people lines {len(S)} = {tot:,.2f} (people part {F1["gt_people"]:,.2f}); Form 8872 lines matched to more than one summed line: {multi or "none"}; 8872 lines among the summed: {len(inside)}'
+check('X5 no Form 8872 line is summed in addition to its register line; the people part is exactly its summed lines', x5, plant=True)
+def x6(plant):
+    cov = [r for r in rd(M / 'donor_state_coverage.tsv') if re.fullmatch(r'[A-Z]{2}', r['state'])]
+    full = {r['state'] for r in cov if r['searched'].startswith(('yes', 'searched'))}
+    n = F1['state_full'] if not plant else len([r for r in cov if r['searched'].startswith(('yes', 'searched'))])
+    printed = [v for v in ('', '-short', '-square') if f'({n} states searchable in full)' in card_text(HTML[('1', v)])]
+    ok = n == len(full) and len(printed) == 3
+    return ok, f'distinct states searched in full {len(full)} ({", ".join(sorted(full))}); fact {F1["state_full"]}; printed on {len(printed)} of 3 files'
+check('X6 the states searched in full are counted as distinct states, not rows, on every variant', x6, plant=True)
+def x7(plant):
+    S = XC.load_summed()
+    if plant:   # the merged three-state DGA Victory Fund gift split back into one line per state register
+        b = next(x for x in S if x['state'] == 'MI;MN;PA')
+        S = [x for x in S if x is not b] + [dict(b, state='MI'), dict(b, state='MN')]
+    pairs = []
+    for i, a in enumerate(S):
+        for c in S[i + 1:]:
+            if (a['_k'] == c['_k'] and abs(f(a['usd']) - f(c['usd'])) <= 1 and abs((XC.d(a['date']) - XC.d(c['date'])).days) <= XC.DAYS
+                    and ((a['recipient_id'] == c['recipient_id']) if a['recipient_id'] and c['recipient_id'] else XC.same_recipient(a['recipient'], c['recipient']))
+                    and (a['route'] != c['route'] or (a['route'].startswith('state') and a['state'] != c['state']))):
+                pairs.append((a['person_key'], a['usd'], a['state'], c['state']))
+    return not pairs, f'gifts summed once per register they appear in (two routes, or two states): {pairs[:3] or "none"}'
+check('X7 no gift reported in several registers (multi-state committees, IRS and state) is summed more than once', x7, plant=True)
+def x8(plant):
+    CR = [r for r in rd(M / 'outside/company_read.tsv') if r['giver_group'] == 'Anthropic PBC']
+    if plant: CR = CR + [next(r for r in CR if r['amount_usd'] == '400000.00' and 'Governors' in r['recipient'])]
+    bad = []; dga = 0; dga8872 = 0
+    for r in rd(M / 'outside/outside_rows_8872.tsv'):
+        if r['kind'] != '8872 A company receipt': continue
+        ein = (re.search(r'EIN (\d+)', r['recipient']) or [None, ''])[1]
+        m = [c for c in CR if abs(f(c['amount_usd']) - f(r['amount_usd'])) <= 1 and abs((XC.d(c['date']) - XC.d(r['date'])).days) <= XC.DAYS and ein in re.sub(r'\D', '', c['recipient'])]
+        summed = [c for c in m if c['verdict'] in ('confirmed', 'corrected')]; held = [c for c in m if c['verdict'] == 'qualified']
+        if not (len(summed) == 1 or (not summed and len(held) == 1)): bad.append((r['id'], len(summed), len(held)))
+        if ein == '521304889': dga += sum(f(c['amount_usd']) for c in summed); dga8872 += f(r['amount_usd'])
+    ok = not bad and abs(dga - dga8872) < 0.01
+    return ok, f"the company's Form 8872 gifts each summed once in company_read.tsv (or held there as qualified: GOPAC); DGA summed {dga:,.0f} = its Form 8872 lines {dga8872:,.0f}; {bad[:3] or 'no exception'}"
+check('X8 the company\u2019s own Form 8872 gifts are summed once (DGA $750,000 once)', x8, plant=True)
+
 n_ok = sum(1 for r in RESULTS if r[1]); n_bad = len(RESULTS) - n_ok; ctl = [r[3] for r in RESULTS if r[3] is not None]
 line = f'checks: PASS {n_ok} FAIL {n_bad} (controls caught {sum(ctl)} of {len(ctl)})'
 print(line)
