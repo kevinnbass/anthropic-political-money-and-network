@@ -1,0 +1,5 @@
+row	finding	disposition	printed in v5	check
+1	PFA line names the wrong reporter	fixed, all three	Six political committees reported $30.3M from Public First Action (their FEC reports, Dec. 24, 2025–Sept. 16, 2026); no filing shows whose money paid for what.	V3/X1 (control: wording swapped)
+2	AnthroPAC summed gross of $5,000 refunds	fixed: refunds netted in tables/build_tables.py; tall note dropped	AnthroPAC $315,750 (tall), $316K node; PACs in its name $781K; House AnthroPAC $128,250; grand total $75,643,990.99 ($75.6M); Congress group $6.3M (was $6.4M)	X2 (control: gross sum)
+3	record counts out of date	fixed: rebuilt from story/data.json 2026-11-30T23:26:15Z; time printed	(41,381 rows; 87,444 held and not counted; pack tables of Nov. 30, 23:26 UTC)	X3 (control: old count)
+4	two definitions of the network	fixed: one wording on all three, PLAN 1.1a T1-T4	Anthropic, its leaders and PACs; people who led or joined a big Anthropic funding round and the main AI-safety funders, or their foundations (not firms like Amazon or Google); the grantmakers they fund; and groups those fund that work on Congress.	X4 (control: tall reworded)

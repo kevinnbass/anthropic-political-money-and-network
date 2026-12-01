@@ -1,0 +1,6 @@
+# Python 3.14 (the figures were built with CPython 3.14.4). The table and page builders use the standard library only.
+playwright==1.62.0        # renders the pages; then: python -m playwright install chromium  (Chromium headless shell 151.0.7922.34, build 1234)
+pillow==12.3.0            # build.py --check compares PNGs pixel for pixel
+greenlet==3.5.5           # playwright dependency
+pyee==13.0.1              # playwright dependency
+typing_extensions==4.16.0 # pyee dependency

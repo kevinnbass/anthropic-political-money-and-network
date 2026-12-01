@@ -1,0 +1,281 @@
+key	value	source	how
+emp_total	7512226.98	donor_gifts.tsv	sum usd, all 1,424 counted lines (535 sets)
+emp_lines	1424	donor_gifts.tsv	rows
+emp_people	124	donor_gifts.tsv	distinct person_key
+emp_first	2022-10-30	donor_gifts.tsv	min date
+emp_last	2026-10-29	donor_gifts.tsv	max date
+emp_pre2025	25835.0	donor_gifts.tsv	sum usd date < 2025-01-01
+emp_pre2025_lines	24	donor_gifts.tsv	rows date < 2025-01-01
+emp_2026	6891945.86	donor_gifts.tsv	sum usd date >= 2026-01-01
+emp_members	7147847.98	donor_gifts.tsv	sum usd, is_candidate blank (serving members)
+emp_cands	364379.0	donor_gifts.tsv	sum usd, is_candidate yes (Wiener, El-Sayed)
+emp_S_D	1460259.0	donor_gifts.tsv	sum usd chamber S party D, serving
+emp_S_R	2015523.0	donor_gifts.tsv	sum usd chamber S party R, serving
+emp_S_I	5010.0	donor_gifts.tsv	sum usd chamber S party I, serving
+emp_S	3480792.0	donor_gifts.tsv	sum usd chamber S, serving
+emp_H_D	2128837.01	donor_gifts.tsv	sum usd chamber H party D, serving
+emp_H_R	1538218.97	donor_gifts.tsv	sum usd chamber H party R, serving
+emp_H_I	0	donor_gifts.tsv	sum usd chamber H party I, serving
+emp_H	3667055.98	donor_gifts.tsv	sum usd chamber H, serving
+emp_direct	3499683.19	donor_gifts.tsv	basis_direct_joint = direct
+emp_joint	4012543.79	donor_gifts.tsv	basis_direct_joint = joint
+emp_own	5679063.77	donor_gifts.tsv	sum own_reported_usd (ended up with the member or candidate own committees)
+emp_partyother	641685.22	donor_gifts.tsv	sum attributed_party_other_usd (a joint committee passed it to a party or other committee)
+emp_noreport	1191477.99	donor_gifts.tsv	sum in_no_report_usd (in no recipient report yet)
+set_own	5753063.77	rankings.tsv	sum own_doc, 535 sets (ended up with the member own committees, by the recipients reports)
+set_party	677685.22	rankings.tsv	sum party_doc (a joint committee passed it to a party committee)
+set_other	74000.0	rankings.tsv	sum other_doc (passed to another committee)
+set_noreport	1007477.99	rankings.tsv	sum in_no_report (no recipient report shows it yet)
+set_counted	7512226.98	rankings.tsv	sum counted
+set_own_S	2331570.0	rankings.tsv	own_doc, chamber S, serving
+set_own_S_D	1186960.0	rankings.tsv + roster_serving.csv	own_doc chamber S party D
+set_own_S_R	1139600.0	rankings.tsv + roster_serving.csv	own_doc chamber S party R
+set_own_S_I	5010.0	rankings.tsv + roster_serving.csv	own_doc chamber S party I
+set_own_H	3153414.77	rankings.tsv	own_doc, chamber H, serving
+set_own_H_D	2017527.01	rankings.tsv + roster_serving.csv	own_doc chamber H party D
+set_own_H_R	1135887.76	rankings.tsv + roster_serving.csv	own_doc chamber H party R
+set_own_H_I	0.0	rankings.tsv + roster_serving.csv	own_doc chamber H party I
+set_own_C	268079.0	rankings.tsv	own_doc, the two candidates
+set_party_D	219499.0	rankings.tsv + roster	party_doc + other_doc, recipient party D
+set_noreport_D	261410.0	rankings.tsv + roster	in_no_report, recipient party D
+set_party_R	532186.22	rankings.tsv + roster	party_doc + other_doc, recipient party R
+set_noreport_R	746067.99	rankings.tsv + roster	in_no_report, recipient party R
+set_party_I	0.0	rankings.tsv + roster	party_doc + other_doc, recipient party I
+set_noreport_I	0.0	rankings.tsv + roster	in_no_report, recipient party I
+line_vs_set_moved	74000.0	rankings.tsv vs donor_gifts.tsv	dollars placed differently by set reading vs line reading (own)
+line_vs_set_sets	10	rankings.tsv vs donor_gifts.tsv	sets placed differently
+emp_own_S	2313070.0	donor_gifts.tsv	own_reported_usd, serving senators
+emp_own_H	3097914.77	donor_gifts.tsv	own_reported_usd, serving House
+emp_own_C	268079.0	donor_gifts.tsv	own_reported_usd, two candidates
+emp_own_S_D	1168460.0	donor_gifts.tsv	own_reported_usd chamber S party D
+emp_own_H_D	1997027.01	donor_gifts.tsv	own_reported_usd chamber H party D
+emp_partyother_D	209499.0	donor_gifts.tsv	attributed_party_other_usd, recipient party D
+emp_noreport_D	310410.0	donor_gifts.tsv	in_no_report_usd, recipient party D
+emp_own_S_R	1139600.0	donor_gifts.tsv	own_reported_usd chamber S party R
+emp_own_H_R	1100887.76	donor_gifts.tsv	own_reported_usd chamber H party R
+emp_partyother_R	432186.22	donor_gifts.tsv	attributed_party_other_usd, recipient party R
+emp_noreport_R	881067.99	donor_gifts.tsv	in_no_report_usd, recipient party R
+emp_own_S_I	5010.0	donor_gifts.tsv	own_reported_usd chamber S party I
+emp_own_H_I	0	donor_gifts.tsv	own_reported_usd chamber H party I
+emp_partyother_I	0.0	donor_gifts.tsv	attributed_party_other_usd, recipient party I
+emp_noreport_I	0.0	donor_gifts.tsv	in_no_report_usd, recipient party I
+emp_own_C_D	268079.0	donor_gifts.tsv	own_reported_usd, candidates, D
+emp_in_monthly_window	7486391.98	monthly.tsv	sum of months Jan 2025 - Nov 2026
+busy_top3_usd	4279127.93	monthly.tsv	three largest months
+busy3_share	0.569622	monthly.tsv / emp_total	three largest months over all counted dollars
+busy1_month	2026-09	monthly.tsv	rank 1 month
+busy1_usd	2382803.99	monthly.tsv	rank 1 month dollars
+busy2_month	2026-07	monthly.tsv	rank 2 month
+busy2_usd	1046750.0	monthly.tsv	rank 2 month dollars
+busy3_month	2026-06	monthly.tsv	rank 3 month
+busy3_usd	849573.94	monthly.tsv	rank 3 month dollars
+peak_month	2026-09	monthly.tsv	largest month
+peak_usd	2382803.99	monthly.tsv	largest month dollars
+jul_sep26_usd	3983730.49	monthly.tsv	July + Aug + Sept 2026
+jul_sep26_share	0.5303	monthly.tsv	July-Sept 2026 share of all
+apr_oct26_usd	6472353.08	monthly.tsv	Apr-Oct 2026
+apr_oct26_share	0.861576	monthly.tsv	Apr-Oct 2026 share
+reach_S	62	card_totals.tsv	chamber S, card_total > 0
+reach_H	150	card_totals.tsv	chamber H, card_total > 0
+reach_all	212	card_totals.tsv	card_total > 0
+reach_none	321	card_totals.tsv	card_total = 0
+ct_members_sum	7147847.98	card_totals.tsv	sum card_total, 533
+top10_members_usd	1475652.22	card_totals.tsv	ten largest
+top10_members_share	0.206447	card_totals.tsv	ten largest over 533 total
+over100k	14	card_totals.tsv	card_total > 100,000
+members_to_half	38	card_totals.tsv	fewest members holding half the 533 total
+cand_wiener	221079.0	rankings.tsv	counted, wiener
+cand_elsayed	143300.0	rankings.tsv	counted, elsayed
+givers	124	donors.tsv	rows
+donors_sum	7512226.98	donors.tsv	sum dollars
+top1_givers_usd	720623.0	donors.tsv	top 1 by dollars
+top1_givers_share	0.095927	donors.tsv	top 1 share
+top5_givers_usd	2746234.57	donors.tsv	top 5 by dollars
+top5_givers_share	0.365569	donors.tsv	top 5 share
+top10_givers_usd	4031621.91	donors.tsv	top 10 by dollars
+top10_givers_share	0.536675	donors.tsv	top 10 share
+top25_givers_usd	6116920.91	donors.tsv	top 25 by dollars
+top25_givers_share	0.814262	donors.tsv	top 25 share
+givers_over100k	22	donors.tsv	dollars >= 100,000
+givers_under10k	70	donors.tsv	dollars < 10,000
+givers_both_parties	26	donors.tsv	rep_usd > 0 and dem_usd > 0
+givers_only_D	79	donors.tsv	dem only
+givers_only_R	18	donors.tsv	rep only
+fed_dupes_removed_n	0	tables/fed_dupes_removed.tsv	duplicate pairs found on proven identity among kept lines (none dropped here; must be 0)
+fed_dupes_removed_usd	0	tables/fed_dupes_removed.tsv	their dollars
+of_left_usd	734907.0	donor_other_federal.tsv	lines not kept: lead only, counted by identity, or another employer as filed
+of_anthropac	197727.0	donor_other_federal.tsv	2025-26, firm, employer Anthropic as filed (refunds netted), class anthropac
+of_party	872406.0	donor_other_federal.tsv	2025-26, firm, employer Anthropic as filed (refunds netted), class party
+of_jfc_other	412289.0	donor_other_federal.tsv	2025-26, firm, employer Anthropic as filed (refunds netted), class jfc_other
+of_superpac	3965400.0	donor_other_federal.tsv	2025-26, firm, employer Anthropic as filed (refunds netted), class superpac
+of_pac	357241.68	donor_other_federal.tsv	2025-26, firm, employer Anthropic as filed (refunds netted), class pac
+of_noncand	1239846.66	donor_other_federal.tsv	2025-26, firm, employer Anthropic as filed (refunds netted), class noncand
+of_member_uncounted	17643.0	donor_other_federal.tsv	2025-26, firm, employer Anthropic as filed (refunds netted), class member_uncounted
+of_other	-512.0	donor_other_federal.tsv	2025-26, firm, employer Anthropic as filed (refunds netted), class other
+of_party_D	645206.0	donor_other_federal.tsv	party committees by name, D
+of_party_R	227200.0	donor_other_federal.tsv	party committees by name, R
+of_party_?	0	donor_other_federal.tsv	party committees by name, ?
+of_party_nat	669500.0	donor_other_federal.tsv	national party committees (DSCC DCCC NRSC NRCC DNC)
+of_superpac_people	18	donor_other_federal.tsv	distinct givers to super/hybrid PACs
+of_superpac_top_name	PUBLIC FIRST	superpacs.tsv	largest
+of_superpac_top_usd	1654900.0	superpacs.tsv	largest usd
+superpac_second_way	3965400.0	donor_superpac.tsv	same filter, 2025-26
+state_usd	3282949.65	donor_state.tsv	firm, employer Anthropic as filed
+state_lines	242	donor_state.tsv	rows
+state_n	11	donor_state.tsv	states with a kept gift
+state_gov_usd	1517700.0	donor_state.tsv	governor = yes
+state_first	2023-10-05	donor_state.tsv	min date
+state_last	2026-10-27	donor_state.tsv	max date
+state_full	10	donor_state_coverage.tsv	two-letter states searched in full
+state_part	19	donor_state_coverage.tsv	searched in part
+state_blocked	17	donor_state_coverage.tsv	not searchable
+pac_total	315750.0	network/anthropac_gifts.tsv	contributions + voids (AnthroPAC's own reports) less refunds reported by recipients
+pac_members	220750.0	network/anthropac_gifts.tsv	class members
+pac_party	60000.0	network/anthropac_gifts.tsv	class party
+pac_other	35000.0	network/anthropac_gifts.tsv	class other
+pac_members_n	89	network/anthropac_gifts.tsv	distinct member_key with net > 0
+pac_members_S_usd	92500.0	network/anthropac_gifts.tsv	net to senators
+pac_members_H_usd	128250.0	network/anthropac_gifts.tsv	net to House members
+pac_members_x_usd	0	network/anthropac_gifts.tsv	net to member keys not on the roster
+pac_members_D	101250.0	network/anthropac_gifts.tsv + donor_gifts party	net to members of party D
+pac_members_R	119500.0	network/anthropac_gifts.tsv + donor_gifts party	net to members of party R
+pac_members_I	0	network/anthropac_gifts.tsv	independents
+pac_first	2026-06-29	network/anthropac_gifts.tsv	first contribution date (sending date)
+pac_last	2026-09-30	network/anthropac_gifts.tsv	last contribution date
+pac_party_each	15000.0	network/anthropac_gifts.tsv	each of the four national party committees (checked in checks.py)
+of_anthropac_people	54	donor_other_federal.tsv	of the 124, how many gave to AnthroPAC
+lob_total	640993.02	lobbyists/lob_named.tsv	sum amount_usd
+lob_lines	498	lobbyists/lob_named.tsv	rows
+lob_people	30	lobbyists/lob_named.tsv	distinct lobbyist_id
+lob_members	213	lobbyists/lob_named.tsv	distinct member_key
+lob_first	2023-01-23	lobbyists/lob_named.tsv	min
+lob_last	2026-06-30	lobbyists/lob_named.tsv	max
+lob_S	213602.0	lobbyists/lob_named.tsv	chamber S
+lob_H	427391.02	lobbyists/lob_named.tsv	chamber H
+lob_x	0	lobbyists/lob_named.tsv	not a serving member key
+lob_firms	10	lobbyists/lob_named.tsv	distinct registrant
+reach_any3	310	card_totals + anthropac_gifts + lob_named	members with money from any of the three
+reach_any3_none	223	derived	533 - reach_any3
+reach_any3_S	78	derived	chamber S
+reach_any3_H	232	derived	chamber H
+lob_spend_2025_26	8770000.0	lobbying_spend.tsv	Anthropic own reports, 2025 Q1 - 2026 Q3
+lob_spend_2024	720000.0	lobbying_spend.tsv	2024
+lob_spend_last_q	2026 Q3	lobbying_spend.tsv	latest quarter with a report
+lob_spend_last_usd	2110000.0	lobbying_spend.tsv	latest quarter
+lob_spend_2026	5640000.0	lobbying_spend.tsv	2026 Q1-Q3
+pfa_announced	40000000.0	pfa_funding.tsv AK-FU-01 + AK-FU-02	two announcements
+pfa_each	20000000.0	pfa_funding.tsv AK-FU-01	first
+pfa_onward	30334052.67	network/receipts.tsv	counted lines from Public First Action (C30003586)
+pfa_onward_n	6	network/receipts.tsv	distinct recipients
+pfa_ads_members	8	network/members_summary.tsv	members a committee Public First Action funded directly ran ads for or against
+pfa_ads_usd	7266729.09	network/members_summary.tsv	those ads, dollars
+pfa_documented	0.0	network/members_summary.tsv	documented column: a filed line tying Anthropic's money to an ad (0 expected)
+co_parties	1987300.0	outside/company_read.tsv	Anthropic PBC, state and local parties and caucuses
+co_527	2500000.0	outside/company_read.tsv	Anthropic PBC, national 527 groups (governors, attorneys general, legislative)
+co_ballot	1250000.0	outside/company_read.tsv	Anthropic PBC, ballot measures
+co_cands	541100.0	outside/company_read.tsv	Anthropic PBC, state or local candidates and other committees
+co_ownpacs	612000.0	outside/company_read.tsv	Anthropic PBC into its own state PACs (Georgia, Tennessee)
+co_tn_paidout	530000.0	outside/company_read.tsv	its Tennessee PAC paid out (not added: the same money)
+co_tx_pac	465000.0	outside/company_read.tsv	its Texas state PAC paid out (who funded it: not in the lines held)
+co_total	6890400.0	outside/company_read.tsv	every confirmed/corrected Anthropic PBC line
+co_lines	124	outside/company_read.tsv	lines
+co_first	2026-03-23	outside/company_read.tsv	first
+co_last	2026-11-02	outside/company_read.tsv	last
+co_qualified_527	615000.0	outside/company_read.tsv	qualified lines, not counted
+co_second_way	6890400.0	outside/company_read_totals.tsv	counted channels, Anthropic PBC (not the PACs paying out)
+co_largest_name	California Democratic Party	outside/company_read.tsv	largest single recipient (checked)
+co_largest_usd	1475000.0	outside/company_read.tsv	to California Democratic Party
+lob_spend_2023	200000.0	tables/lake_lda_2023.tsv (lake.lda_filings)	2023: the prime firm's income from Anthropic (Aquia); Tower 19 files Aquia as its client, inside it
+lob_sub_2023	80000.0	tables/lake_lda_2023.tsv	"2023 subcontractor income reported for ""Aquia Group on behalf of Anthropic"" (not added)"
+lob_spend_2024y	720000.0	lobbying_spend.tsv	2024, Anthropic own reports
+lob_spend_2025y	3130000.0	lobbying_spend.tsv	2025, Anthropic own reports
+lob_spend_2026y	5640000.0	lobbying_spend.tsv	2026, Anthropic own reports
+lob_spend_all	9690000.0	derived	2023 prime firm + 2024-2026 Q3 own
+lob_firms_2024y	320000.0	lobbying_spend.tsv	2024: firms income reported (inside Anthropic own figure)
+lob_firms_2025y	680000.0	lobbying_spend.tsv	2025: firms income reported (inside Anthropic own figure)
+lob_firms_2026y	2470000.0	lobbying_spend.tsv	2026: firms income reported (inside Anthropic own figure)
+reconcile_spread	0.0	reconcile.tsv	max - min of the four ways
+ended_sum	7512226.98	donor_gifts.tsv	own + party/other + in no report
+pac_S_D	49500.0	network/anthropac_gifts.tsv + roster	AnthroPAC net, chamber S, party D
+lob_S_D	66550.0	lobbyists/lob_named.tsv + roster	lobbyists, chamber S, party D
+pac_S_R	43000.0	network/anthropac_gifts.tsv + roster	AnthroPAC net, chamber S, party R
+lob_S_R	145552.0	lobbyists/lob_named.tsv + roster	lobbyists, chamber S, party R
+pac_S_I	0	network/anthropac_gifts.tsv + roster	AnthroPAC net, chamber S, party I
+lob_S_I	1500.0	lobbyists/lob_named.tsv + roster	lobbyists, chamber S, party I
+pac_H_D	51750.0	network/anthropac_gifts.tsv + roster	AnthroPAC net, chamber H, party D
+lob_H_D	126250.0	lobbyists/lob_named.tsv + roster	lobbyists, chamber H, party D
+pac_H_R	76500.0	network/anthropac_gifts.tsv + roster	AnthroPAC net, chamber H, party R
+lob_H_R	301141.02	lobbyists/lob_named.tsv + roster	lobbyists, chamber H, party R
+pac_H_I	0	network/anthropac_gifts.tsv + roster	AnthroPAC net, chamber H, party I
+lob_H_I	0	lobbyists/lob_named.tsv + roster	lobbyists, chamber H, party I
+people_all	17641847.97	flow.tsv	sum of the people ribbons
+people_federal	14358898.32	flow.tsv	people ribbons, federal
+people_fed_other	6847183.34	donor_other_federal.tsv	the 124 people, federal, outside the member count (AnthroPAC apart)
+to_party_all	1684091.22	flow.tsv	people and AnthroPAC to party committees (direct, and passed on by members joint committees)
+superpac_share_people_fed	0.276163	flow.tsv	super PACs over the people federal total
+givers_to_members	98	donor_gifts.tsv	distinct person_key with a counted line to one of the 533 serving members
+givers_to_cands_only	26	donor_gifts.tsv	givers whose counted lines are only to the two candidate sets
+people_all_n	124	donor_gifts + donor_other_federal + donor_state	distinct people across every people route drawn (identity: the member line, or class firm with employer Anthropic as filed)
+people_outside_members_n	0	derived	people on other routes who are not among the member givers (expected 0: the other tables cover the same donors)
+people_other_routes_n	72	donor_other_federal + donor_state	people with a kept line on any non-member route
+mem_own	5484984.77	rankings.tsv	serving members: on their own committees reports
+mem_party	751685.22	rankings.tsv	serving members: passed on to party and other committees
+mem_noreport	911177.99	rankings.tsv	serving members: in no report yet
+gifts_all	25953990.99	flow.tsv sources (people, PACs, lobbyists, company)	every gift drawn, all givers
+gifts_all_2026	24682613.49	same rows	dated 2026
+gifts_all_2026_share	0.951014	derived	share dated 2026
+emp_2026_share	0.91743	donor_gifts.tsv	member gifts dated 2026, share
+gifts_all_flow_check	25953990.99	flow.tsv	sum of ribbons (must equal gifts_all)
+aug_usd	554176.5	monthly.tsv	Aug. 2026 (for the time-strip title check)
+grp_congress	6346727.79	flow.tsv	group congress: senate+house
+grp_parties	3103858.21	flow.tsv	group parties: party+noreport+jfc
+grp_outside	4357129.68	flow.tsv	group outside: superpac+pacs
+grp_states	10638349.65	flow.tsv	group states: state+g527+ballot
+all_in_window	25815964.97	monthly_all.tsv	Jan 2025 - Nov 2026
+all_before_2025	138026.02	same rows	dated before 2025 (not drawn)
+all_top_month	2026-09	monthly_all.tsv	largest month
+all_top_usd	7266373.21	monthly_all.tsv	largest month dollars
+all_2nd_month	2026-06	monthly_all.tsv	second
+all_2nd_usd	3575725.94	monthly_all.tsv	second dollars
+all_top2_share	0.417743	monthly_all.tsv	two largest months share of all
+end_date	2026-11-02	every dated dollar (gifts, PAC lines, announcements)	latest date on file
+win_year_start	2025-11-03	derived	12 months ending on end_date
+win_3m_start	2026-08-03	derived	three months (92 days) ending on end_date
+gt_people	17641847.97	grand_total_parts.tsv	People who list Anthropic as their employer (their own money)
+gt_company	6890400.0	grand_total_parts.tsv	Anthropic PBC: gifts in state politics
+gt_pfa	40000000.0	grand_total_parts.tsv	Anthropic PBC: announced for Public First Action
+gt_lobbying	9690000.0	grand_total_parts.tsv	Anthropic PBC: lobbying (its and its firms’ reports)
+gt_anthropac	315750.0	grand_total_parts.tsv	AnthroPAC, its federal PAC
+gt_txpac	465000.0	grand_total_parts.tsv	Texas PAC in its name
+gt_lobbyists	640993.02	grand_total_parts.tsv	Lobbyists it hired (their own money)
+grand_total	75643990.99	grand_total_parts.tsv	sum of the seven parts (unlike kinds; parts printed beside it)
+gt_year	71186412.28	grand_total_parts.tsv	dated in the 12 months to end_date (lobbying quarters spread by day)
+gt_3m	14623991.31	grand_total_parts.tsv	dated in the three months to end_date
+gt_year_share	0.941072	derived	past-year share
+gt_3m_share	0.193327	derived	past-three-months share
+gt_gifts	25953990.99	derived	the gift parts only (must equal gifts_all)
+mk_window_sum	74585964.96	monthly_parts.tsv	Jan 2025 - Nov 2026, all parts
+gt_before_2025	1058026.03	derived	dated before 2025 (not drawn)
+gt_top_month_nopfa	2026-09	monthly_parts.tsv	largest month without the announcements
+gt_top_usd_nopfa	7954416.69	monthly_parts.tsv	its dollars
+np_members	98	donor_gifts.tsv	people with a counted line, route members
+np_cands	60	donor_gifts.tsv	people with a counted line, route cands
+np_party	20	donor_other_federal.tsv	people, route party
+np_jfc_other	21	donor_other_federal.tsv	people, route jfc_other
+np_superpac	18	donor_other_federal.tsv	people, route superpac
+np_pac	26	donor_other_federal.tsv	people, route pac
+np_noncand	55	donor_other_federal.tsv	people, route noncand
+np_other	0	donor_other_federal.tsv	people, route other
+np_state	41	donor_state.tsv	people, state route
+pfa_gave_usd	30334052.67	network/receipts.tsv (donor C30003586, counted)	Public First Action to political committees, by their FEC reports
+pfa_gave_lines	24	network/receipts.tsv	counted lines
+pfa_gave_n	6	network/receipts.tsv	committees
+pfa_gave_first	2025-12-24	network/receipts.tsv	first
+pfa_gave_last	2026-09-16	network/receipts.tsv	last
+gt_nopfa	35643990.99	derived	grand total without the $40M announcements
+gt_year_nopfa_share	0.874942	derived	past-year share without Public First Action
+gt_3m_nopfa_share	0.410279	derived	past-three-month share without Public First Action
+pac_refunds	5000.0	network/anthropac_gifts.tsv	refunds reported by recipients (netted in pac_total and the card total since v5)
+pac_party_names	DCCC, DSCC, NRCC, NRSC	network/anthropac_gifts.tsv	the four party committees as filed
+emp_lines_blank_usd	94000.0	donor_gifts.tsv	member gifts counted on lines that do not file Anthropic (the person files it on other lines)
+people_names_pairs	3	db_csv/identity_same_name_test.csv (GAPS G318)	name pairs whose identity is not established, kept apart (counted from the file; v5 typed the same 3)

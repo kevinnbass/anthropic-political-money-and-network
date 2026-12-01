@@ -1,0 +1,81 @@
+# Anthropic's political money and its network in Congress
+
+Two figures, built from public records, and everything needed to build them again: the data, the code, the checks and the audit record.
+
+## The money card
+
+![The money card](figures/anthropic-political-money-tall.png)
+
+**{{BLOCK:HEADLINE_1}}**
+
+- It adds up seven parts, kept apart on the card: people who list Anthropic as their employer, Anthropic PBC's own gifts, the {{f1:pfa_announced:mil0}} Anthropic announced for Public First Action, Anthropic's federal lobbying, AnthroPAC, a Texas PAC in Anthropic's name, and the gifts of lobbyists Anthropic hired.
+- A flow figure shows where each part went: members of Congress, parties and joint committees, candidates, super PACs and other PACs, states, the nonprofit, lobbying.
+- A timeline shows every part by the date of each dollar, from 2025 to the election.
+
+## The network card
+
+![The network card](figures/anthropic-network-and-congress-tall.png)
+
+**{{BLOCK:HEADLINE_2}}**
+
+- The network is Anthropic and its leaders and PACs, the people who led or joined a large Anthropic funding round, the main AI-safety funders, the grantmakers they fund, and the groups those fund that work on Congress (the congress pack's plan, sections 1.1 and 1.1a; see docs/METHOD.md).
+- It shows the funders' grants to scale, what network groups and people do on the Hill, the money other payers in the network gave members, and the {{f2:mx_direct:int}} of 533 members with a direct tie.
+- One dot per member: a direct tie, only an indirect tie (a third party's own act), or none.
+
+## What these figures say and do not say
+
+- A gift is the person's own money. The people counted are people who list Anthropic as their employer on the filings.
+- A record shows dates and amounts, not a motive.
+- Lawful as filed unless a record shows otherwise. Nothing shows the company directed any gift.
+- The {{f1:pfa_announced:mil0}} for Public First Action is announced, not shown paid: Anthropic announced {{f1:pfa_each:mil0}} on Feb. 12 and {{f1:pfa_each:mil0}} on July 21, 2026, and said the money "cannot be used to influence the election of any candidate for federal, state, or local office". No filing shows whose money paid for any ad the group funded.
+- The network's share of super PAC spending that names members is not stated, and outside-spending dollars are not printed: they are under correction.
+- The {{f2:ai_usd:mil0}} in grants includes {{f2:ai_rec_usd:mk}} that the Survival and Flourishing Fund recommended with no payment record on file; without it, {{f2:ai_norec_usd:mk}}. A grant to a group is not money to a member.
+- A lobbying report names a bill, not a position.
+
+## The parts of the {{f1:grand_total:mil1}}
+
+{{BLOCK:PARTS_TABLE}}
+
+The year runs from {{f1:win_year_start:dlong}} to {{f1:end_date:dlong}}, the last dated dollar. Lobbying is spread evenly over the days of the quarter its report covers. This table is written by `scripts/build_readme.py` from `tables/grand_total_parts.tsv`.
+
+## Reproduce it
+
+```
+python3 -m venv .venv && . .venv/bin/activate
+pip install -r requirements.txt
+python -m playwright install chromium
+python build.py --check
+```
+
+`build.py --check` rebuilds every table, both card pages and all six PNGs into a scratch folder from the inputs in `data/inputs/`, and fails unless each rebuilt table and page equals the committed one byte for byte, each PNG equals the committed one pixel for pixel (tolerance 0), and all checks pass with their controls. It reads nothing outside the repository and uses no network. It takes {{BLOCK:CLEAN_TIME}}. The last line reads `CHECK PASSED`. `python build.py` rebuilds in place.
+
+What is needed: Python 3.14, the packages in `requirements.txt` (Playwright, Pillow), and Chromium headless shell 151.0.7922.34 (Playwright 1.62.0's build 1234). The fonts are in `fonts/` (Inter and Noto Serif, SIL Open Font License 1.1). The PNGs were made on Linux; another system or Chromium build may render text a pixel differently, and then the PNG comparison fails while the tables and pages still match. See docs/REPRODUCIBILITY.md.
+
+## For AI agents
+
+Read `AGENTS.md`. It gives the layout, the one command, how to trace any number to its filing, and what must never be done.
+
+## What is known to be open
+
+- FEC reports still to come: post-general reports due Dec. 3, 2026 and year-end reports due Jan. 31, 2027 (FEC page in `sources/pages/`). Lobbying reports after Sept. 30, 2026 and lobbyists' gifts after June 30, 2026 are not yet filed. The figures count what was on file Nov. 26 to 30, 2026.
+- The inputs are a frozen snapshot. The project's tables have changed since; `data/inputs/MANIFEST.tsv` says which inputs changed after these figures were built, and which one was reconstructed.
+- One error found while building this repository, not fixed here: {{BLOCK:STATES_NOTE}}
+- Audit record: two independent reads of each card and one confirm-only pass, each finding with one written disposition:
+
+{{BLOCK:AUDIT_TABLE}}
+
+Findings not applied, with the reason:
+
+{{BLOCK:NOT_APPLIED}}
+
+## Report an error
+
+Open an issue on this repository. Name the card, the number or sentence as printed, and the filing or page that shows it differently. `docs/NUMBER_SOURCES.tsv` gives the source of every number.
+
+## Contents
+
+- `figures/`: the two figures; `figures/variants/`: the same cards cut short and square (same build, same checks).
+- `data/inputs/`: the frozen inputs, with `MANIFEST.tsv`. `sources/`: saved pages and filings, with `SOURCES.tsv`.
+- `tables/`, `build/`: what the build writes. `tools/`: the build. `scripts/`: the documents and the snapshot.
+- `docs/`: `METHOD.md` (the counting rules), `NUMBER_SOURCES.tsv`, `DATA.md`, `CHECKS.md`, `ROUNDS.md`, `CLEAN_CLONE_CHECK.txt`. `audit/`: the audit record. `CHANGES.md`: v1 to v5.
+- Licence: see `NOTICE`.

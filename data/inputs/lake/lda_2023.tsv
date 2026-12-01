@@ -1,0 +1,9 @@
+# select filing_period, filing_type, income, registrant::json->>'name', client::json->>'name' from lake.lda_filings where ((client::json->>'name') ilike 'anthropic%' or (client::json->>'name') ilike '%on behalf of anthropic%') and filing_year='2023' and income is not null order by 1, 4
+first_quarter	Q1	50000.00	AQUIA GROUP, LLC	ANTHROPIC, PBC
+first_quarter	Q1	20000.00	TOWER 19	AQUIA GROUP ON BEHALF OF ANTHROPIC, PBC
+fourth_quarter	Q4	50000.00	AQUIA GROUP, LLC	ANTHROPIC, PBC
+fourth_quarter	Q4	20000.00	TOWER 19	AQUIA GROUP ON BEHALF OF ANTHROPIC, PBC
+second_quarter	Q2	50000.00	AQUIA GROUP, LLC	ANTHROPIC, PBC
+second_quarter	Q2	20000.00	TOWER 19	AQUIA GROUP ON BEHALF OF ANTHROPIC, PBC
+third_quarter	Q3	50000.00	AQUIA GROUP, LLC	ANTHROPIC, PBC
+third_quarter	Q3	20000.00	TOWER 19	AQUIA GROUP ON BEHALF OF ANTHROPIC, PBC

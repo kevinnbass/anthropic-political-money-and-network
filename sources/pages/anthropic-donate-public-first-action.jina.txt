@@ -1,0 +1,6 @@
+EXCERPT, not the whole page.
+source: https://www.anthropic.com/news/donate-public-first-action
+saved copy: congress/research/money-trace-20261126/special/one-card-congress/pages/anthropic-donate-public-first-action.jina.txt sha256 78906e76bf6589329c9a38764774846d8db7ebaafa95678fc3e7429a2c63a457 bytes 5815 (file time 2026-11-30T21:14:03Z)
+passages: each passage a card quotes or the build or a check reads, with context; passages are separated by a line […]
+====
+ut of the hands of America’s adversaries, maintaining meaningful safeguards, promoting job growth, protecting children, and demanding real transparency from the companies building the most powerful AI models. We don’t want to sit on the sidelines while these policies are developed. For that reason, Anthropic is contributing $20 million to [Public First Action](https://publicfirstaction.us/), a new bipartisan 501(c)(4) that will support public education about AI, promote safeguards, and ensure America leads the AI race. Recent polling finds that [69% of Americans](https://poll.qu.edu/poll-release?releaseid=3923) think the government 

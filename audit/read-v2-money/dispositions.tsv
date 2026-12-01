@@ -1,0 +1,21 @@
+finding	severity	confirmed_on_rows	disposition	check
+1 duplicate federal lines	blocking	yes: the shared table held transactions twice; fixed upstream (scripts/donor_full.py R1/R1-amend/R2; 64 lines, $202,896.85 removed; One Team copies repeating member shares not counted)	applied by rebuilding from the fixed table; no dedup of the card's own (detector finds 0). Corrected: people $18,042,259.97, gifts $26,359,402.99, other joint committees $412,289.00, total $76,049,402.99. One Team: the net copy (bulk line whose note says member shares are counted) is the one kept, per the record	M1, C3, C4
+2 lobbying 2023	blocking	"yes: Tower 19 files its client as ""Aquia Group on behalf of Anthropic""; Anthropic had no LD-2 of its own in 2023"	"applied: 2023 = Aquia $200,000; Tower 19 $80,000 inside it, said on the card; lobbying $9.69M; ""federal lobbying""; method stated in the tile"	M2, C5, C12
+"3 AnthroPAC ""each national party committee"""	blocking	yes: DCCC, DSCC, NRCC, NRSC, $15,000 each; nothing to DNC or RNC	"applied: ""the four party committees for Senate and House races (DCCC, DSCC, NRCC, NRSC)"""	M3
+"4 kicker ""All of its political money"""	blocking	yes	"applied: masthead ""Anthropic and politics / The money on the record""; headline names four kinds of giver"	M4
+"5 ""not gifts"" over the $40M; shares lean on it"	blocking	yes: Anthropic calls them donations	"applied: ""the company's other money, a nonprofit and lobbying""; tile says announced, quotes Anthropic's limit, ""no filing shows it paid""; share without it (87%%) in the sub-line; three-month share dropped by the owner"	M5
+"6 ""Party committees"" includes $74K to leadership PACs"	blocking	yes	"applied: relabelled ""Party and other committees"""	M6
+P 124 people	polish	yes: three name pairs not established (G318)	"applied: ""124 names as filed (3 pairs may each be one person, kept apart)"""	M7
+P employer as filed, $94K	polish	yes: $94,000 of member gifts on lines without Anthropic	applied (full)	M8
+P lobbyists rule	polish	yes	"applied: named on Anthropic's reports for the quarter of the gift; gifts to members only. ""Most have other clients"" not printed: not computed"	M8
+P shares are floors	polish	yes	applied: lobbying after Sept. 30 and lobbyists' gifts after June 30 not yet filed	M8
+P Sankey sizing	polish	yes	"applied: the $40M drawn longer than the $9.7M; the company bar and the $40M both marked with a break; ""Width = dollars, except bars with a break"""	M9
+P two $6.9M	polish	yes	"applied: state node ""State, local candidates, parties"""	M9
+P governors/AGs groups	polish	yes: two legislative groups	"applied: ""Gov., AG, legislative groups"""	M9
+P rounding	polish	yes	applied: half-up rounding everywhere ($1.3M ballot)	M10, C11
+P company $612K into its own state PACs	polish	yes	applied (full notes): Georgia and Tennessee PACs; the Texas PAC line is separate	M8
+P AnthroPAC refunds $5K	polish	yes	"applied: ""before $5,000 refunded by recipients"" (not netted)"	M8
+P sources Nov. 26-30	polish	yes	applied	M11
+P short variant limits	polish	yes	applied: short and square footers carry who funded the Texas PAC is not in the records held, and who is counted. Treasurer not printed	M11
+P July 21 date	polish	yes: anthropic.com page metadata datePublished 2026-07-21 (saved pages/anthropic-donation-public-first-action.html, sha256 in SOURCES.tsv)	"applied: ""Feb. 12, July 21, 2026"""	M12
+P state duplicates SG200/SG385, SG064/SG361	polish	not read this round (pack gap G52)	no printed figure changes (at most $40,200); left open	-

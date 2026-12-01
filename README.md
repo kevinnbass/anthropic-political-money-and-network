@@ -1,0 +1,97 @@
+# Anthropic's political money and its network in Congress
+
+Two figures, built from public records, and everything needed to build them again: the data, the code, the checks and the audit record.
+
+## The money card
+
+![The money card](figures/anthropic-political-money-tall.png)
+
+**$75.6 million in political money from four kinds of giver (Anthropic, PACs in its name, its lobbyists, people who list it as employer): 94% dated in the year to Nov. 2, 2026**
+
+- It adds up seven parts, kept apart on the card: people who list Anthropic as their employer, Anthropic PBC's own gifts, the $40 million Anthropic announced for Public First Action, Anthropic's federal lobbying, AnthroPAC, a Texas PAC in Anthropic's name, and the gifts of lobbyists Anthropic hired.
+- A flow figure shows where each part went: members of Congress, parties and joint committees, candidates, super PACs and other PACs, states, the nonprofit, lobbying.
+- A timeline shows every part by the date of each dollar, from 2025 to the election.
+
+## The network card
+
+![The network card](figures/anthropic-network-and-congress-tall.png)
+
+**Anthropic’s network: $931 million in grants for AI, biosecurity and related work; 26 fellows placed on the Hill by a fellowship it helps fund; 73 appearances before Congress by 40 witnesses from network groups**
+
+- The network is Anthropic and its leaders and PACs, the people who led or joined a large Anthropic funding round, the main AI-safety funders, the grantmakers they fund, and the groups those fund that work on Congress (the congress pack's plan, sections 1.1 and 1.1a; see docs/METHOD.md).
+- It shows the funders' grants to scale, what network groups and people do on the Hill, the money other payers in the network gave members, and the 341 of 533 members with a direct tie.
+- One dot per member: a direct tie, only an indirect tie (a third party's own act), or none.
+
+## What these figures say and do not say
+
+- A gift is the person's own money. The people counted are people who list Anthropic as their employer on the filings.
+- A record shows dates and amounts, not a motive.
+- Lawful as filed unless a record shows otherwise. Nothing shows the company directed any gift.
+- The $40 million for Public First Action is announced, not shown paid: Anthropic announced $20 million on Feb. 12 and $20 million on July 21, 2026, and said the money "cannot be used to influence the election of any candidate for federal, state, or local office". No filing shows whose money paid for any ad the group funded.
+- The network's share of super PAC spending that names members is not stated, and outside-spending dollars are not printed: they are under correction.
+- The $931 million in grants includes $63.7M that the Survival and Flourishing Fund recommended with no payment record on file; without it, $867.3M. A grant to a group is not money to a member.
+- A lobbying report names a bill, not a position.
+
+## The parts of the $75.6 million
+
+| Part | Dollars | In the year Nov. 3, 2025 to Nov. 2, 2026 | First dated | Last dated |
+|---|---|---|---|---|
+| People who list Anthropic as their employer (their own money) | $17,641,848 | $16,877,315 | 2022-10-30 | 2026-10-29 |
+| Anthropic PBC: gifts in state politics | $6,890,400 | $6,890,400 | 2026-03-23 | 2026-11-02 |
+| Anthropic PBC: announced for Public First Action | $40,000,000 | $40,000,000 | 2026-02-12 | 2026-07-21 |
+| Anthropic PBC: lobbying (its and its firms’ reports) | $9,690,000 | $6,178,696 | 2023-01-01 | 2026-09-30 |
+| AnthroPAC, its federal PAC | $315,750 | $315,750 | 2026-06-29 | 2026-09-30 |
+| Texas PAC in its name | $465,000 | $465,000 | 2026-09-30 | 2026-10-12 |
+| Lobbyists it hired (their own money) | $640,993 | $459,252 | 2023-01-23 | 2026-06-30 |
+| **All seven** | **$75,643,991** | **$71,186,412** |  |  |
+
+The year runs from Nov. 3, 2025 to Nov. 2, 2026, the last dated dollar. Lobbying is spread evenly over the days of the quarter its report covers. This table is written by `scripts/build_readme.py` from `tables/grand_total_parts.tsv`.
+
+## Reproduce it
+
+```
+python3 -m venv .venv && . .venv/bin/activate
+pip install -r requirements.txt
+python -m playwright install chromium
+python build.py --check
+```
+
+`build.py --check` rebuilds every table, both card pages and all six PNGs into a scratch folder from the inputs in `data/inputs/`, and fails unless each rebuilt table and page equals the committed one byte for byte, each PNG equals the committed one pixel for pixel (tolerance 0), and all checks pass with their controls. It reads nothing outside the repository and uses no network. It takes about ten seconds. The last line reads `CHECK PASSED`. `python build.py` rebuilds in place.
+
+What is needed: Python 3.14, the packages in `requirements.txt` (Playwright, Pillow), and Chromium headless shell 151.0.7922.34 (Playwright 1.62.0's build 1234). The fonts are in `fonts/` (Inter and Noto Serif, SIL Open Font License 1.1). The PNGs were made on Linux; another system or Chromium build may render text a pixel differently, and then the PNG comparison fails while the tables and pages still match. See docs/REPRODUCIBILITY.md.
+
+## For AI agents
+
+Read `AGENTS.md`. It gives the layout, the one command, how to trace any number to its filing, and what must never be done.
+
+## What is known to be open
+
+- FEC reports still to come: post-general reports due Dec. 3, 2026 and year-end reports due Jan. 31, 2027 (FEC page in `sources/pages/`). Lobbying reports after Sept. 30, 2026 and lobbyists' gifts after June 30, 2026 are not yet filed. The figures count what was on file Nov. 26 to 30, 2026.
+- The inputs are a frozen snapshot. The project's tables have changed since; `data/inputs/MANIFEST.tsv` says which inputs changed after these figures were built, and which one was reconstructed.
+- One error found while building this repository, not fixed here: The cards print "10 states searchable in full": that is a count of rows of `donor_state_coverage.tsv`, and AR has two rows (two searches). The distinct states searched in full are 9. Found while building this repository; the cards are unchanged here (they reproduce v5), and the fix is for the next version.
+- Audit record: two independent reads of each card and one confirm-only pass, each finding with one written disposition:
+
+| Folder | What | Read | Findings with one disposition each |
+|---|---|---|---|
+| `audit/read-v2-money/` | independent read of v2, money card | 42 elements read | 20 findings (6 blocking, 14 polish) |
+| `audit/read-v2-network/` | independent read of v2, network card | 37 elements read | 19 findings (10 blocking, 9 polish) |
+| `audit/read-v3-money/` | independent read of v3, money card | 58 elements read | 13 findings (3 blocking, 1 optional, 9 polish) |
+| `audit/read-v3-network/` | independent read of v3, network card | 39 elements read | 12 findings (2 blocking, 10 polish) |
+| `audit/confirm-v4/` | confirm-only pass on v4, both cards | 80 claims checked, 76 confirmed, 4 not | 4 (all fixed in v5) |
+
+Findings not applied, with the reason:
+
+- `audit/read-v3-money`: P1 "four kinds of source" -> not applied: "giver" kept, the tiles separate the kinds
+- `audit/read-v3-network`: P square fine print -> not changed beyond the fixes: the square's footnote still needs a tap at phone width
+
+## Report an error
+
+Open an issue on this repository. Name the card, the number or sentence as printed, and the filing or page that shows it differently. `docs/NUMBER_SOURCES.tsv` gives the source of every number.
+
+## Contents
+
+- `figures/`: the two figures; `figures/variants/`: the same cards cut short and square (same build, same checks).
+- `data/inputs/`: the frozen inputs, with `MANIFEST.tsv`. `sources/`: saved pages and filings, with `SOURCES.tsv`.
+- `tables/`, `build/`: what the build writes. `tools/`: the build. `scripts/`: the documents and the snapshot.
+- `docs/`: `METHOD.md` (the counting rules), `NUMBER_SOURCES.tsv`, `DATA.md`, `CHECKS.md`, `ROUNDS.md`, `CLEAN_CLONE_CHECK.txt`. `audit/`: the audit record. `CHANGES.md`: v1 to v5.
+- Licence: see `NOTICE`.

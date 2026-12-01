@@ -1,0 +1,7 @@
+round	card	status	headline	why
+v3	1	chosen	$75.6 million in political money from four kinds of giver (Anthropic, PACs in its name, its lobbyists, people who list it as employer): 94% dated in the year to Nov. 2, 2026	owner 2026-11-30: grand total and past-year share only (no three-month share); four kinds of giver named (reader M4); share without the $40M in the sub-line (reader M5)
+v3	1	rejected	the v2 headline with the three-month share	"owner 2026-11-30: ""don't need to do mention past 3 months"""
+v3	1	rejected	a headline naming Anthropic first as the giver of the whole sum	reader M4: reads as the company's money; the people's and lobbyists' money is their own
+v3	2	chosen	Anthropic’s network: $931 million in grants for AI, biosecurity and related work; 26 fellows placed on the Hill by a fellowship it helps fund; 73 appearances before Congress by 40 witnesses from network groups	reader N1-N3: appearances by distinct witnesses; fellows placed by a network-funded fellowship; AI, biosecurity and related work
+v3	2	rejected	Anthropic's network: $931 million ...; 26 people sent to work on the Hill, 73 witnesses before Congress	"reader N1-N3: 73 is appearances (40 people); ""sent"" not supported; the class is wider than AI"
+v3	2	rejected	457 of 533 members have at least one tie to Anthropic's network	kept as the Congress panel numeral; needs the definitions before it

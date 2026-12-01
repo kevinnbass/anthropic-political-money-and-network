@@ -1,0 +1,13 @@
+finding	severity	confirmed_on_rows	disposition	check
+N1 largest member-facing grant	blocking	yes: 8 rows, $6,034,000, all Jaan Tallinn, 2023-2025	applied (tall): "Largest member-facing grantee: CAIS Action Fund, $6.0M in 8 grants from Jaan Tallinn, 2023–2025."	W1
+N2 "40 of its witnesses"	blocking	yes: 73 appearances: 63 for groups the network funds, 5 for Anthropic, 5 for Schmidt organisations (SCSP 4, Schmidt Futures 1)	applied: headline "73 appearances before Congress by 40 witnesses from network groups" (the suggested "from groups it funds (5 by Anthropic's own)" would misplace the 5 Schmidt appearances); the 73 block gives the split	W2
+P "a fellowship it funds"	polish	yes: Horizon has other funders; its two grants are GENERAL SUPPORT and PROJECT SUPPORT	applied: "it helps fund"; Horizon block "general and project support; it runs the fellowships, has other funders"	W3
+P amber shared	polish	yes: Horizon is not among the 17 member-facing groups	applied: swatch outlined in paper, "(any cause; not Horizon)"	W4
+P grantee counts	polish	yes: 268 grantees in 2015-2026 (figure 21 rules), 250 others, $202,458,302	applied: 268, "250 others $202.5M", region filled dimly	W5
+P 20 member-facing groups	polish	yes: 20 names, 17 organisations once the filings' own parenthetical abbreviation (FAS) and dba line (Lincoln Network dba The Foundation for American Innovation) are folded	applied: 17	W6
+P Hastings before his seat	polish	yes: appointment post dated 2025-05-28 (saved newsroom listing); $373,500 of his $1,020,500 dated before	applied on all three: "an Anthropic director since May 2025 ($374K of it given before)"; he is the only person named	W7
+P definition of indirect	polish	yes	applied: "a tie through a third party's own act: a lobbyist's own gift, or spending by a super PAC that took network money"	W8
+P short/square limits	polish	yes	applied: "network share not stated"; "members serving Nov. 26, 2026"	W9
+P asterisk	polish	yes	applied: * marks the funders footnote only; † marks indirect	W10
+P masthead	polish	yes	applied: one item at 430 css width; two on the square	W11
+P square fine print	polish	yes	not changed beyond the fixes: the square's footnote still needs a tap at phone width	-

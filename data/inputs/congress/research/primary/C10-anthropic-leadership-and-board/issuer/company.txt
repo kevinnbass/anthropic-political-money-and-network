@@ -1,0 +1,6 @@
+EXCERPT, not the whole page.
+source: congress pack research/primary/C10-anthropic-leadership-and-board/issuer/company.txt
+saved copy: congress/research/primary/C10-anthropic-leadership-and-board/issuer/company.txt sha256 781c196dfa0a86345e7e21b700582dc8fc47030d03bbea312187eff1914ba0c0 bytes 7609 (file time 2026-09-16T07:02:35Z)
+passages: each passage a card quotes or the build or a check reads, with context; passages are separated by a line […]
+====
+r the long-term benefit of humanity. Our Board of Directors is elected by stockholders and our Long-Term Benefit Trust, as explained here . Current members of the Board and the Long-Term Benefit Trust (LTBT) are listed below. Anthropic Board of Directors Dario Amodei, Daniela Amodei, Yasmin Razavi, Reed Hastings, Chris Liddell, and Vas Narasimhan. LTBT Trustees Neil Buddy Shah, Richard Fontaine, and Dr. Ben Bernanke. Want to help us build the future of safe AI? Join us Products Claude Claude Code Claude Code Enterprise Claude Cowork @Claude Claude Design Claude Science Claude Security Claude in Chrome Clau

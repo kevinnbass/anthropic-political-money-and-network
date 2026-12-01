@@ -1,0 +1,12 @@
+quarter	usd	src	locator
+2024 Q1	100000.00	raw/lda/anthropic-2024.json	filing_uuid 79e6b861-17cd-48ab-9df8-f7bc4d45589f
+2024 Q2	150000.00	raw/lda/anthropic-2024.json	filing_uuid 7f6e8694-cfc1-4ea2-b798-e54b7575afdb
+2024 Q3	220000.00	raw/lda/anthropic-2024.json	filing_uuid 7faf57ef-0e44-46c9-811e-072803e04924
+2024 Q4	250000.00	raw/lda/anthropic-2024.json	filing_uuid 1c17fdd1-10f1-465f-8368-06fa84557e1d
+2025 Q1	360000.00	raw/lda/anthropic-2025.json	filing_uuid 1fc93141-c0f8-4174-98dd-850afbed1b12
+2025 Q2	920000.00	raw/lda/anthropic-2025.json	filing_uuid df03939f-9d1d-4d6f-8798-54d9204993d7
+2025 Q3	1010000.00	raw/lda/anthropic-2025.json	filing_uuid ba2fc44f-6b7a-42c0-abc8-a833ef824d69
+2025 Q4	840000.00	raw/lda/anthropic-2025.json	filing_uuid f1f12efe-e53f-4396-886b-2fb674e4e22e
+2026 Q1	1560000.00	raw/lda/anthropic-2026.json	filing_uuid 90cc74f3-1bd5-40c1-bba0-8d6e00fbb200
+2026 Q2	1970000.00	raw/lda/anthropic-2026.json	filing_uuid 812e5787-90df-48ef-a801-500468d63047
+2026 Q3	2110000.00	raw/lda/anthropic-2026-p2.json	filing_uuid d0b9f104-2212-4fcc-8304-5c978c366768

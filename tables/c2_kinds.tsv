@@ -1,0 +1,12 @@
+t	key	label	indirect	n	n_join	D	R	I	usd
+4b	lobbyists	Lobbyists’ own gifts	yes	356	356	162	193	1	1817598.2
+1	direct	Gifts from network people		241	241	150	90	1	9254704.03
+2	pac	Gifts from network PACs		193	193	89	104	0	600750.0
+3b	superpac	Outside spending	yes	184	184	114	70	0	476373830.75
+11	words	Public statements		86	86	59	25	2	0.0
+9	travel	Travel and events		42	42	21	21	0	0.0
+4a	bills	Lobbying on the member’s bill		38	38	13	25	0	0.0
+5	people	Staff and fellows		37	37	19	18	0	0.0
+10	vendors	Campaigns buying from Anthropic		23	23	18	5	0	20227.22
+12	state	State-level money		10	10	7	2	1	158150.0
+8	holdings	Holdings and household income		2	2	2	0	0	0.0

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "card-1.png",
+  "html": "build/card-1.html",
+  "png": "figures/anthropic-political-money-tall.png",
+  "width": 430,
+  "height": null,
+  "scale": 3
+ },
+ {
+  "id": "card-2.png",
+  "html": "build/card-2.html",
+  "png": "figures/anthropic-network-and-congress-tall.png",
+  "width": 430,
+  "height": null,
+  "scale": 3
+ },
+ {
+  "id": "card-1-short.png",
+  "html": "build/card-1-short.html",
+  "png": "figures/variants/anthropic-political-money-tall-short.png",
+  "width": 430,
+  "height": null,
+  "scale": 3
+ },
+ {
+  "id": "card-2-short.png",
+  "html": "build/card-2-short.html",
+  "png": "figures/variants/anthropic-network-and-congress-tall-short.png",
+  "width": 430,
+  "height": null,
+  "scale": 3
+ },
+ {
+  "id": "card-1-square.png",
+  "html": "build/card-1-square.html",
+  "png": "figures/variants/anthropic-political-money-square.png",
+  "width": 720,
+  "height": 720,
+  "scale": 3
+ },
+ {
+  "id": "card-2-square.png",
+  "html": "build/card-2-square.html",
+  "png": "figures/variants/anthropic-network-and-congress-square.png",
+  "width": 720,
+  "height": 720,
+  "scale": 3
+ }
+]

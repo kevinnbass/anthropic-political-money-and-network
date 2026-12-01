@@ -1,0 +1,139 @@
+key	value	source	how
+built_utc	2026-11-30T23:26:15Z	story/data.json	when the pack computed these objects
+as_of	2026-11-26	story/data.json	roster date
+members	533	story/data.json	serving members
+any	457	story/data.json	members with a counted row of any of the eleven kinds
+none	76	story/data.json	members with none
+only_indirect	116	story/data.json	members whose only kinds are indirect (lobbyists own gifts, outside spending)
+direct_any	341	derived	any - only_indirect: members with at least one direct kind
+any_D	259	story/data.json	members with any, party D
+any_R	271	story/data.json	members with any, party R
+any_I	3	story/data.json	members with any, party I
+any_second_way	457	research/members_network.csv	sitting members with t<k>_n > 0 for any of the eleven kinds
+any_connection_col	460	research/members_network.csv	the join's own any_connection column (wider: also bills sponsored, fellows' offices, policy-shop citations)
+dist_3plus	224	story/data.json dist	members with three or more kinds
+direct_usd	9254704.03	story/data.json direct	gifts from network people, all cycles in the pack
+direct_members	241	story/data.json	members
+direct_gifts	1712	story/data.json	gifts
+direct_anth_usd	6029681.61	story/data.json direct.groups	the pack's count of Anthropic employees' gifts (its gated rows)
+direct_nonanth_usd	3225022.42	derived	network people other than Anthropic employees
+direct_nonanth_share	0.348474	derived	share
+g_anthropic_employees	6029681.61	story/data.json direct.groups	Anthropic employees
+g_eric_schmidt	1159107.33	story/data.json direct.groups	Eric Schmidt
+g_reed_hastings	1020500.0	story/data.json direct.groups	Reed Hastings
+g_wendy_schmidt	401416.67	story/data.json direct.groups	Wendy Schmidt
+g_other_network_people	237441.02	story/data.json direct.groups	other network people
+g_james_mcclave	196383.7	story/data.json direct.groups	James McClave
+g_schmidt_organisations_hillspire_staff	100843.33	story/data.json direct.groups	Schmidt organisations / Hillspire staff
+g_coefficient_giving_open_philanthropy_staff	74030.37	story/data.json direct.groups	Coefficient Giving / Open Philanthropy staff
+g_emily_berger	35300.0	story/data.json direct.groups	Emily Berger
+pac_usd	600750.0	story/data.json pac	network PACs to members
+pac_members	193	story/data.json pac	members
+pac_ari_pac_usd	349000.0	story/data.json pac.by	ARI PAC
+pac_ari_pac_members	134	story/data.json pac.by	ARI PAC members
+pac_ari_pac_first	2025-03-27	story/data.json pac.by	first
+pac_ari_pac_last	2026-09-30	story/data.json pac.by	last
+pac_anthropac_usd	225750.0	story/data.json pac.by	ANTHROPAC
+pac_anthropac_members	90	story/data.json pac.by	ANTHROPAC members
+pac_anthropac_first	2026-06-29	story/data.json pac.by	first
+pac_anthropac_last	2026-09-30	story/data.json pac.by	last
+pac_arnold_porter_partners_pac_usd	26000.0	story/data.json pac.by	Arnold & Porter partners' PAC
+pac_arnold_porter_partners_pac_members	16	story/data.json pac.by	Arnold & Porter partners' PAC members
+pac_arnold_porter_partners_pac_first	2021-05-14	story/data.json pac.by	first
+pac_arnold_porter_partners_pac_last	2021-07-28	story/data.json pac.by	last
+lob_usd	1817598.2	story/data.json lob	lobbyists' own gifts, firm window (measure A)
+lob_members	356	story/data.json lob	members
+lob_strict_txt	$1.3M	story/data.json lob	measure B, as figure 10 prints it
+lob_strict_members	304	story/data.json lob	measure B members
+lob_firms_txt	14 of 23 firms	story/data.json lob	firms
+sup_members	184	story/data.json superpac	members named in outside spending by committees that took network money
+grants_txt	$931M	story/data.json scale (README figure 21 sentence)	network funders grants for AI, technology, biosecurity, catastrophic risk, 2015-2026
+grants_sum_years	930156000.0	c2_grants.tsv	sum of the twelve years as printed (rounded per year)
+grants_2025_txt	$265M	c2_grants.tsv	2025
+moskovitz_txt	$130M	story/data.json scale (figure 12)	Dustin Moskovitz into outside-spending groups and political nonprofits, 2016-2026
+ai25_network_txt	$5.6M	story/data.json lobbying.ai_2025 (figure 29)	network_txt
+ai25_labs_txt	$74.5M	story/data.json lobbying.ai_2025 (figure 29)	labs_txt
+ai25_share_txt	0.46%	story/data.json lobbying.ai_2025 (figure 29)	share_txt
+ai25_all_txt	$1,211M	story/data.json lobbying.ai_2025 (figure 29)	all_txt
+ai25_labs_x	13.3	derived	labs over network, 2025
+people_members	37	story/data.json people	members
+people_to_hill	26	story/data.json people	to_hill
+people_to_network	64	story/data.json people	to_network
+people_fellows	25	story/data.json people	fellows
+people_placements	29	story/data.json people	placements
+people_horizon	26	story/data.json people	horizon
+words_members	86	story/data.json words	members
+words_statements	189	story/data.json words	statements
+words_testimony	73	story/data.json words	testimony
+bills_members	38	story/data.json bills	members whose own bill a network lobbying report names
+travel_members	42	story/data.json kinds	travel and events
+record_confirmed	41381	story/data.json record (figure 23)	confirmed
+record_held	87444	story/data.json record (figure 23)	held
+record_none_found	5351	story/data.json record (figure 23)	none_found
+record_rows	134641	story/data.json record (figure 23)	rows
+readme_457	yes	README.md	the README states the headline 457 of 533
+grantees_n	269	figure 21 page	grantees for AI and related work (all funders)
+mf_pairs_n	24	figure 21 page	grantee-funder pairs for member-facing work
+no_grant_to_office	yes	figure 21 page	the pack states no grant reaches a member office directly
+horizon_grants_txt	$11.9M	figure 21 page	Horizon Institute grants for AI and related work
+funders_n	7	"figure 21 page title ""the seven largest network funders"""	literal from the page
+direct_nonanth_q_sum	3225022.42	story/data.json direct.by_quarter	others, all quarters (must equal direct_nonanth_usd)
+direct_first_year	2012	story/data.json direct.by_quarter	first year with a counted gift
+direct_nonanth_first_year	2012	story/data.json direct.by_quarter	first year, other network people
+direct_nonanth_2426	1873464.35	story/data.json direct.groups_2426	other network people, 2024-26 cycles
+nonanth_givers	66	story/data.json direct.groups	givers other than Anthropic employees
+words_testimony_check	73	figure 26 page title	testimony (second read)
+to_hill_check	26	figure 05 page	network to Hill (second read)
+horizon_fellows_fig24	25	figure 24 page	Horizon fellows placed in offices
+horizon_offices_note	yes	figure 24 page	the page says Horizon has funders outside the network
+wit_appearances	73	travel.csv + testimony_from_statements.csv	appearances (alt_testimony.py rule)
+wit_people	40	travel.csv + testimony_from_statements.csv	distinct witnesses by surname
+wit_first_year	2018	same	first appearance year
+wit_last_year	2026	same	last appearance year
+wit_anthropic	5	same	appearances in Anthropic capacity
+hill_rows	39	revolving_door.csv	network->hill evidence rows
+hill_all_horizon	yes	revolving_door.csv	every prior_org is Horizon
+hill_host_office	15	revolving_door.csv org_now	people placed at a office (name-folded)
+hill_host_committee	13	revolving_door.csv org_now	people placed at a committee (name-folded)
+hill_host_commission	2	revolving_door.csv org_now	people placed at a commission (name-folded)
+hill_host_gao	1	revolving_door.csv org_now	people placed at a gao (name-folded)
+horizon_choose	yes	README.md figure 24 row	the pack says fellow and office choose each other
+ai_usd	930987108	PG16 effect.json story.after	AI, biosecurity and related grants, 2015-2026
+ai_norec_usd	867252108	PG16 effect.json story.Q1b	without SFF recommendations lacking a payment record
+ai_rec_usd	63735000	derived	recommendations with no payment record
+ai_rec_rows	173	derived	their rows
+mcCaleb_in_roster	no	research/entities.csv	Jed McCaleb has a roster row
+mf_rows	70	grants.csv	member-facing grant rows, every cause, all years
+mf_usd	21133888.0	grants.csv	their dollars
+mf_grantees	20	grants.csv	distinct grantees
+mf_cais_usd	6034000.0	grants.csv	CAIS Action Fund member-facing grants
+mf_cais_payers	Jaan Tallinn	grants.csv	their payer as filed
+hastings_usd	1020500.0	story/data.json direct.groups	Reed Hastings (Anthropic director)
+direct_nonanth_pre2021	552389.37	story/data.json direct.by_quarter	others, dated before 2021 (Anthropic founded 2021)
+hastings_board_quote	yes	saved Anthropic company page	Hastings named on the board
+rule_people_vehicles	yes	PLAN.md 1.1a	investors in the network are people and their vehicles
+travel_filing	37	members_network.csv t9_ids -> travel.csv source_type	members whose tie is on a travel filing
+travel_page	5	same	members whose tie is an event page or cite
+sup_committees_n	26	members_network.csv t3b_ids -> super_pac_c4.csv	committees naming members
+mx_direct	341	members_network.csv sitting, eleven kinds	members direct
+mx_indirect	116	members_network.csv sitting, eleven kinds	members indirect
+mx_none	76	members_network.csv sitting, eleven kinds	members none
+hastings_rows_sum	1020500.0	members_network.csv t1_ids -> hard_money.csv	Hastings counted lines (must equal hastings_usd)
+hastings_board_date	2025-05-28	"research/primary/C70c-standing-watch-2026-09-20/issuer-anthropic-news.html (post ""Reed Hastings appointed to Anthropic’s board of directors"", publishedOn)"	checked in checks.py N19
+hastings_pre_board	373500.0	hard_money.csv	Hastings counted dollars dated before 2025-05-28
+ai_usd_rows	930987108.0	grants.csv, figure 21 rules, 2015-2026	must equal ai_usd
+grantees_1526	268	grants.csv, figure 21 rules, 2015-2026	grantees in the card period
+others_1526_n	250	derived	grantees beyond the 18 drawn
+others_1526_usd	202458302.0	derived	their dollars
+mf_names	20	grants.csv member-facing rows, figure 21 name key	distinct payee names after figure 21 folding
+mf_orgs	17	grants.csv member-facing rows	organisations: parenthetical abbreviations and dba names folded (identity stated in the filing)
+mf_has_horizon	no	grants.csv	Horizon among member-facing grantees
+mf_cais_n	8	grants.csv	CAIS Action Fund member-facing grant rows
+mf_cais_first	2023	grants.csv	first year
+mf_cais_last	2025	grants.csv	last year
+horizon_purposes	GENERAL SUPPORT | PROJECT SUPPORT	grants.csv	purpose as filed of the Horizon grants
+horizon_rows_usd	11937990.0	grants.csv	Horizon AI-class grant dollars
+witk_anthropic	5	c2_v3_witnesses.tsv	appearances, anthropic capacity
+witk_schmidt	5	c2_v3_witnesses.tsv	appearances, schmidt capacity
+witk_funded	63	c2_v3_witnesses.tsv	appearances, funded capacity
+join_mtime_utc	23:05 UTC	research/members_network.csv	file time of the member table v5 read (data/inputs/MANIFEST.tsv v5_file_time_utc)

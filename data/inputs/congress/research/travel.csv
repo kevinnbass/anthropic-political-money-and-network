@@ -1,0 +1,258 @@
+row_id,event,entity_id,traveler,date,source_type
+TV001,AI & Global Risk Capitol Hill Forum,EN524,Elissa Slotkin,2026-05-20,issuer
+TV002,AI & Global Risk Capitol Hill Forum,EN524,Don Bacon,2026-05-20,issuer
+TV003,AI & Global Risk Capitol Hill Forum,EN524,Bill Foster,2026-05-20,issuer
+TV004,AI & Global Risk Capitol Hill Forum,EN524,Richard McCormick,2026-05-20,issuer
+TV005,Bipartisan roundtable on artificial intelligence,EN225,Nancy Mace,2025-07-22,member
+TV006,"Bipartisan meeting with Hugging Face, METR, OpenAI, and Anthropic",EN225,Zoe Lofgren,2026-09-15,member
+TV062,,,Jay Obernolte,2025-05-26,cite
+TV065,,,Jay Obernolte; Heather Obernolte,2026-04-03,cite
+TV088,"itinerary speaker Jack Clark, Anthropic",,Ted Lieu,2025-05-23,house_gift_travel
+TV941,,,Bill Foster,2025-05-23,house_gift_travel_pdf
+TV944,,,Pete Sessions,2025-05-23,house_gift_travel_pdf
+TV947,,,Darin LaHood,2025-05-24,house_gift_travel_xml
+TV950,,,Ami Bera,2025-05-24,house_gift_travel_pdf
+TV953,,,Andy Harris,2025-05-25,house_gift_travel_pdf
+TV956,,,Kim Schrier,2025-05-25,house_gift_travel_pdf
+TV959,,,James Baird,2025-05-26,house_gift_travel_pdf
+TV962,,,John Joyce,2025-05-26,house_gift_travel_pdf
+TV968,,,Diana DeGette,2025-05-26,house_gift_travel_pdf
+TV971,,,Adam Smith,2025-05-26,house_gift_travel_pdf
+TV974,,,Dan Crenshaw,2025-05-26,house_gift_travel_pdf
+TV977,,,James P. McGovern,2025-05-26,house_gift_travel_pdf
+TV980,,,Pete Aguilar,2025-05-26,house_gift_travel_pdf
+TV983,,,Rick Larsen,2025-05-26,house_gift_travel_pdf
+TV986,,,Sara Jacobs,2025-05-26,house_gift_travel_pdf
+TV989,,,Neal P. Dunn,2025-05-26,house_gift_travel_pdf
+TV992,,,Darrell Issa,2025-05-27,house_gift_travel_pdf
+TV1064,,,Kathryn Cammack,2026-04-03,house_gift_travel_pdf
+TV1067,,,Dan Newhouse,2026-04-03,house_gift_travel_pdf
+TV1070,,,Andy Harris,2026-04-04,house_gift_travel_pdf
+TV1073,,,Mike Bost,2026-04-04,house_gift_travel_xml
+TV1076,,,August Pfluger,2026-04-05,house_gift_travel_pdf
+TV1079,,,Donald Norcross,2026-04-06,house_gift_travel_pdf
+TV1082,,,J. Luis Correa,2026-04-06,house_gift_travel_pdf
+TV1085,,,Ron Estes,2026-04-06,house_gift_travel_pdf
+TV1088,,,Gabe Amo,2026-04-06,house_gift_travel_pdf
+TV1208,,EN110,Dahlia Sokolov,2023-08-06,house_gift_travel_xml
+TV1211,,EN110,Colin Yokanovich,2023-08-07,house_gift_travel_pdf
+TV1217,,EN110,Jonathan Clifford,2023-08-07,house_gift_travel_pdf
+TV1226,,EN110,Kevin Griffen,2023-08-07,house_gift_travel_pdf
+TV1229,,EN110,Emily Victoria Rubin,2023-08-07,house_gift_travel_pdf
+TV1706,,,Chris Van Hollen,2025-05-23,senate_giftrule_pdf
+TV1718,,,JOHN CURTIS,2026-04-06,senate_giftrule_pdf
+TV1726,,,RICHARD DURBIN,2026-04-06,senate_giftrule_pdf
+TV1745,,,Senator Martin Heinrich,2025-05-27,senate_gift_rule_pdf
+TV1790,,,Richard J. Durbin,2025-05-26,senate_gift_rule_pdf
+TV1802,,EN516,Andrew Wood Smith,2023-08-07,senate_giftrule_pdf
+TV1808,,EN516,Calli Shapiro,2023-08-07,senate_giftrule_pdf
+TV1811,,EN516,Katie Mertens,2023-08-07,senate_giftrule_pdf
+TV1821,,,Patty Murray,2026-04-04,senate_giftrule_pdf
+TV1825,"hearing testimony: Nominations Of: David S. Cohen, Daniel L. Glaser, Timothy G. Massad, Wanda Felton, and Sean Robert Mulvaney",,David S. Cohen,2011-05-03,govinfo_chrg
+TV1826,hearing testimony: Examining the Lifetime Costs of Supporting the Newest Generation of Veterans,EN419,"Hosek, James",2011-07-27,govinfo_chrg
+TV1827,hearing testimony: Addressing Potential Threats from Iran: Administration Perspectives on Implementing New Economic Sanctions One Year Later,,David S. Cohen,2011-10-13,govinfo_chrg
+TV1828,hearing testimony: The G-20 and Global Economic and Financial Risks,EN499,Uri Dadush,2011-10-20,govinfo_chrg
+TV1829,"hearing testimony: Nominations Of: Maurice A. Jones, Carol J. Galante, and Thomas M. Hoenig",ent-ac2d4045e055de8c,Roy Blunt,2011-11-17,govinfo_chrg
+TV1830,hearing testimony: The Future of Homeland Security,EN419,Brian Michael Jenkins,2012-07-11,govinfo_chrg
+TV1831,"hearing testimony: U.S. Vulnerabilities to Money Laundering, Drugs, and Terrorist Financing: Hsbc Case History",,Hon. David S. Cohen,2012-07-17,govinfo_chrg
+TV1832,"hearing testimony: U.S. Vulnerabilities to Money Laundering, Drugs, and Terrorist Financing: Hsbc Case History",,Hon. David S. Cohen,2012-07-17,govinfo_chrg
+TV1833,hearing testimony: The Impact of Sequestration on National Security and the Economy,EN496,Honorable Robert O. Work,2013-07-23,govinfo_chrg
+TV1834,hearing testimony: Patterns of Abuse: Assessing Bank Secrecy Act Compliance and Enforcement,,David S. Cohen,2013-03-07,govinfo_chrg
+TV1835,hearing testimony: Iran Sanctions: Ensuring Robust Enforcement and Assessing Next Steps,,David S. Cohen,2013-06-04,govinfo_chrg
+TV1836,hearing testimony: Lessons Learned from the Boston Marathon Bombings: Preparing for and Responding to the Attack,EN419,Arthur L. Kellermann,2013-07-10,govinfo_chrg
+TV1837,hearing testimony: Nominations of Hon. Tony Hammond and Hon. Nanci E. Langley,,Hon. Roy Blunt,2013-10-02,govinfo_chrg
+TV1838,hearing testimony: Domestic Challenges and Global Competition in Aviation Manufacturing,EN419,Keith Crane,2014-07-31,govinfo_chrg
+TV1839,hearing testimony: Perspectives on the Strategic Necessity of Iran Sanctions,,David S. Cohen,2015-01-27,govinfo_chrg
+TV1840,hearing testimony: Visa Waiver Program: Implications for U.S. National Security,EN419,Brian Michael Jenkins,2015-03-12,govinfo_chrg
+TV1841,hearing testimony: U.S. Crude Oil Export Policy,EN496,"Rosenberg, Elizabeth",2015-03-19,govinfo_chrg
+TV1842,hearing testimony: Border Security_2015 (Volume 2 of 2),EN419,Brian Michael Jenkins,2015-04-22,govinfo_chrg
+TV1843,"hearing testimony: S. 883, the American Mineral Security Act of 2015",EN419,Silberglitt,2015-05-12,govinfo_chrg
+TV1844,hearing testimony: The Impact of Executive Order 13658 on Public Land Guides and Outfitters,,The Honorable Chris Stewart,2015-06-10,congress_gov_api
+TV1845,hearing testimony: Lifting the Crude Oil Export Ban,EN496,Michele Flournoy,2015-07-28,govinfo_chrg
+TV1846,hearing testimony: Pipeline Safety: State and Local Perspectives,,Hon. Jon Tester,2015-09-18,govinfo_chrg
+TV1847,hearing testimony: Outside Perspectives on the Department of Defense Cyber Strategy,EN419,Dr. Lara Schmidt,2015-09-29,congress_gov_api
+TV1848,hearing testimony: Future Options for the U.S. Nuclear Deterrent – Views from Project Atom,EN496,Mr. Elbridge Colby,2015-11-03,congress_gov_api
+TV1849,hearing testimony: “Iran’s Power Projection Capability”,EN419,Mr. Alireza Nader,2015-11-05,congress_gov_api
+TV1850,hearing testimony: The Impact of Isis on the Homeland and Refugee Resettlement,EN419,Brian Michael Jenkins,2015-11-19,govinfo_chrg
+TV1851,hearing testimony: Terrorism and the Global Oil Markets,EN419,Crane,2015-12-10,govinfo_chrg
+TV1852,hearing testimony: Terrorism and the Global Oil Markets,EN496,"Harrell, Peter",2015-12-10,govinfo_chrg
+TV1853,hearing testimony: Nominations of Michael J. Missal and Hon. Carolyn N. Lerner,,Hon. Jon Tester,2016-01-12,govinfo_chrg
+TV1854,"hearing testimony: Legislative hearing on H.R. 2316, H.R. 3650, H.R. 3826, H.R. 4510, and H.R. 4579",,The Honorable Chris Stewart,2016-02-25,congress_gov_api
+TV1855,hearing testimony: Terror in Europe: Safeguarding U.S. Citizens at Home and Abroad,EN496,Julianne Smith,2016-04-05,govinfo_chrg
+TV1856,hearing testimony: Understanding the Role of Sanctions Under the Iran Deal,EN496,Elizabeth Rosenberg,2016-05-24,govinfo_chrg
+TV1857,hearing testimony: Diplomacy and Security in the South China Sea: After the Tribunal,EN496,Mr. Elbridge Colby,2016-09-22,congress_gov_api
+TV1858,hearing testimony: Checking China’s Maritime Push,EN499,"Michael Swaine,",2017-02-28,congress_gov_api
+TV1859,"hearing testimony: Cyber Warfare in the 21st Century: Threats, Challenges, and Opportunities",EN419,Dr. Martin Libicki,2017-03-01,congress_gov_api
+TV1860,hearing testimony: Assessing U.S. Sanctions on Russia: Next Steps,EN496,Elizabeth Rosenberg,2017-03-15,govinfo_chrg
+TV1861,hearing testimony: The Evolution of Hybrid Warfare and Key Challenges,EN419,Dr. Christopher Chivvis,2017-03-22,congress_gov_api
+TV1862,hearing testimony: Terrorism in North Africa: An Examination of the Threat,EN499,Dr. Frederic Wehrey,2017-03-29,congress_gov_api
+TV1863,"hearing testimony: Testing the Limits: Iran’s Ballistic Missile Program, Sanctions, and the Islamic Revolutionary Guard Corps",EN496,Ms. Elizabeth Rosenberg,2017-03-29,congress_gov_api
+TV1864,hearing testimony: Disinformation: A Primer in Russian Active Measures and Influence Campaigns Panel I,EN499,"Rumer, Eugene B.",2017-03-30,govinfo_chrg
+TV1865,hearing testimony: Federal Response to the Opioid Abuse Crisis,EN419,Rosalie Liccardo Pacula,2017-04-05,congress_gov_api
+TV1866,"hearing testimony: Afghanistan's Terrorist Resurgence: Al-Qaeda, ISIS, and Beyond",EN419,"Seth Jones,",2017-04-27,congress_gov_api
+TV1867,hearing testimony: Emerging Transportation Technologies,EN419,Nidhi Kalra,2017-05-18,congress_gov_api
+TV1868,hearing testimony: Amphibious Warfare in a Contested Environment,EN419,Dr. Brad Martin,2017-05-18,congress_gov_api
+TV1869,"hearing testimony: Legislative hearing on four bills:  H.R. 1107 (Rep. Mark Amodei), “Pershing County Economic Development and Conservation Act”; H.R. 2199 (Rep. Kevin Cramer), “Federal Land Asset Inventory Reform Act of 2017”; H.R. 2423 (Rep. Chris Stewart), “Washington County, Utah, Public Lands Management Implementation Act”; and H.R. 2425 (Rep. Jared Huffman), “Public Lands Telecommunications Act.”",,The Honorable Chris Stewart,2017-05-23,congress_gov_api
+TV1870,hearing testimony: Task Force on Denying Terrorists Entry into the United States hearing entitled “The Terrorist Diaspora: After the Fall of the Caliphate.”,EN419,Dr. Colin Clarke,2017-07-13,congress_gov_api
+TV1871,hearing testimony: “The Persistent Threat: al Qaeda’s Evolution and Resilience.”,EN419,Dr. Seth Jones,2017-07-13,congress_gov_api
+TV1872,hearing testimony: “Restricting North Korea’s Access to Finance”,EN496,Ms. Elizabeth Rosenberg,2017-07-19,congress_gov_api
+TV1873,hearing testimony: Assessing the U.S.-Qatar Relationship,EN496,Mr. Ilan Goldenberg,2017-07-26,congress_gov_api
+TV1874,hearing testimony: “A Legislative Proposal to Impede North Korea’s Access to Finance”,EN496,Ms. Elizabeth Rosenberg,2017-09-13,congress_gov_api
+TV1875,hearing testimony: Putting Food on the Table – A Review of the Importance of Agriculture Research,EN419,Dr. Daniel Gerstein,2017-11-02,congress_gov_api
+TV1876,hearing testimony: Russia: Counterterrorism Partner or Fanning the Flames?,EN419,"Colin Clarke,",2017-11-07,congress_gov_api
+TV1877,hearing testimony: Examining Consequences of America’s Growing Dependence on Foreign Minerals,EN419,Dr. Richard Silberglitt,2017-12-12,congress_gov_api
+TV1878,hearing testimony: China’s Pursuit of Emerging and Exponential Technologies,EN496,Mr. Paul Scharre,2018-01-09,congress_gov_api
+TV1879,"hearing testimony: More Than a Nuclear Threat: North Korea’s Chemical, Biological, and Conventional Weapons",EN419,Mr. John Parachini,2018-01-17,congress_gov_api
+TV1880,hearing testimony: Readying the U.S. Military for Future Warfare,EN496,Paul Scharre,2018-01-30,congress_gov_api
+TV1881,"hearing testimony: ""After the Breach: the Monetization and Illicit Use of Stolen Data”",EN419,Ms. Lillian Ablon,2018-03-15,congress_gov_api
+TV1882,hearing testimony: FY19 - National Nuclear Security Administration,,Lisa Gordon-Hagerty,2018-03-20,congress_gov_api
+TV1883,hearing testimony: Fiscal Year 2019 Budget Request for Nuclear Forces and Atomic Energy Defense Activities,,The Honorable Lisa Gordon-Hagerty,2018-03-22,congress_gov_api
+TV1884,hearing testimony: Promoting DOD's Culture of Innovation,,Dr. Eric Schmidt,2018-04-17,congress_gov_api
+TV1885,"hearing testimony: “Game Changers: Artificial Intelligence Part III, Artificial Intelligence and Public Policy”",,Dr. Ben Buchanan Ben Buchanan,2018-04-18,congress_gov_api
+TV1886,"hearing testimony: “Game Changers: Artificial Intelligence Part III, Artificial Intelligence and Public Policy”",,Mr. Jack Clark,2018-04-18,congress_gov_api
+TV1887,hearing testimony: Libya Fractured: The Struggle for Unity,EN499,"Frederic Wehrey,",2018-04-18,congress_gov_api
+TV1888,hearing testimony: Afghanistan in Review: Oversight of U.S. Spending in Afghanistan,EN419,Laurel E. Miller,2018-05-09,govinfo_chrg
+TV1889,"hearing testimony: The Subcommittee on Federal Lands will hold a legislative hearing on the following bills: 
+
+•	H.R. 5597 (Rep. Chris Stewart), To provide for the expansion of the Desert Tortoise Habitat Conservation Plan, Washington County, Utah. “Desert Tortoise Habitat Conservation Plan Expansion Act, Washington County, Utah”; 
+•	H.R. 5751 (Rep. Rob Bishop), To redesignate the Golden Spike National Historic Site and to establish the Transcontinental Railroad Network. “Golden Spike 150th Anniversary Act.”; and
+•	H.R. 5875 (Rep. Madeleine Z. Bordallo), To amend the Pittman-Robertson Wildlife Restoration Act and the Dingell-Johnson Federal Aid in Sport Fish Restoration Act, to provide parity for United States territories and the District of Columbia, to make technical corrections to such Acts and related laws, and for other purposes.",,The Honorable Chris Stewart,2018-05-22,congress_gov_api
+TV1890,hearing testimony: Asia's Diplomatic and Security Structure: Planning U.S. Engagement,EN499,"Michael Swaine,",2018-05-23,congress_gov_api
+TV1891,"hearing testimony: Russian and Chinese Nuclear Arsenals: Posture, Proliferation, and the Future of Arms Control",EN419,"Austin Long,",2018-06-21,congress_gov_api
+TV1892,hearing testimony: “International and Domestic Implications of De-Risking”,EN496,The Honorable Sue Eckert,2018-06-26,congress_gov_api
+TV1893,hearing testimony: “Countering the Financial Networks of Weapons Proliferation”,EN496,Ms. Elizabeth Rosenberg,2018-07-12,congress_gov_api
+TV1894,"hearing testimony: Full Committee Hearing: 
+China’s Threat to American Government and Private Sector Research and Innovation Leadership",EN496,Ms. Elsa Kania,2018-07-19,congress_gov_api
+TV1895,"hearing testimony: Egypt: Security, Human Rights, and Reform",EN499,"Michele Dunne,",2018-07-24,congress_gov_api
+TV1896,hearing testimony: Open Hearing on Foreign Influence Operations' Use of Social Media Platforms (Third Party Expert Witnesses),EN419,Helmus,2018-08-01,govinfo_chrg
+TV1897,hearing testimony: Tackling Fentanyl: Holding China Accountable,EN419,"Bryce Pardo,",2018-09-06,congress_gov_api
+TV1898,hearing testimony: Outside Perspectives on Russia Sanctions: Current Effectiveness and Potential for Next Steps,EN496,Rachel Ziemba,2018-09-06,govinfo_chrg
+TV1899,hearing testimony: “Survey of Terrorist Groups and Their Means of Financing”,EN419,Dr. Colin Clarke,2018-09-07,congress_gov_api
+TV1900,hearing testimony: Countering Russia: Assessing New Tools,EN496,Elizabeth Rosenberg,2018-09-12,govinfo_chrg
+TV1901,hearing testimony: U.S. Policy Toward Syria (Part I),EN496,Mr. Nicholas Heras,2018-09-27,congress_gov_api
+TV1902,hearing testimony: U.S. Policy in the Arabian Peninsula,EN499,Mr. Jake Sullivan,2019-02-06,congress_gov_api
+TV1903,hearing testimony: Investing in America's Economic and National Security,EN496,Mr. Steven Kosiak,2019-02-07,congress_gov_api
+TV1904,hearing testimony: Full Committee Hearing: National Security Implications of the Rise of Authoritarianism Around the World,EN496,Dr. Andrea Kendall-Taylor,2019-02-26,congress_gov_api
+TV1905,hearing testimony: Addressing the Public Health Emergency of Gun Violence,EN419,Andrew Morral,2019-03-07,congress_gov_api
+TV1906,hearing testimony: Outside Perspectives on Military Personnel Policy,EN419,Dr. Beth Asch,2019-03-12,congress_gov_api
+TV1907,hearing testimony: The Fiscal Year 2020 National Defense Authorization Budget Request from the Department of Defense,,The Honorable Patrick Shanahan,2019-03-26,congress_gov_api
+TV1908,hearing testimony: The Historic American Alliance with Europe,EN419,The Honorable Christine Wormuth,2019-03-26,congress_gov_api
+TV1909,"hearing testimony: Budget: Department of Energy, National Nuclear Security Administration",,The Honorable Lisa Gordon-Hagerty,2019-04-02,congress_gov_api
+TV1910,hearing testimony: Assessing U.S. Policy Priorities in the Middle East,EN496,Ms. Elisa Catalano Ewers,2019-04-03,congress_gov_api
+TV1911,"hearing testimony: FY20 Priorities for Atomic Energy Defense, Nonproliferation, Safety, and Environmental Management",,The Honorable Lisa Gordon-Hagerty,2019-04-09,congress_gov_api
+TV1912,hearing testimony: Department of Defense - FY2020 Budget Hearing,,Patrick Shanahan,2019-05-01,congress_gov_api
+TV1913,hearing testimony: “The Cost of Doing Nothing: Maritime Infrastructure Vulnerabilities in an Emerging Arctic.”,EN419,Ms. Abbie Tingstad,2019-05-08,congress_gov_api
+TV1914,hearing testimony: Veteran and Active-Duty Military Suicides,EN419,Terri Tanielian,2019-05-08,congress_gov_api
+TV1915,hearing testimony: China’s Growing Influence in Asia and the United States,EN496,Dr. Daniel Kliman,2019-05-08,congress_gov_api
+TV1916,hearing testimony: China’s Expanding Influence in Europe and Eurasia,EN496,Dr. Andrea Kendall-Taylor,2019-05-09,congress_gov_api
+TV1917,hearing testimony: China’s Expanding Influence in Europe and Eurasia,EN499,Mr. Philippe Le Corre,2019-05-09,congress_gov_api
+TV1918,hearing testimony: Chinese and Russian Influence in the Middle East,EN419,The Honorable Christine Wormuth,2019-05-09,congress_gov_api
+TV1919,hearing testimony: Assessing the Use of Sanctions in Addressing National Security and Foreign Policy Challenges,EN496,Elizabeth Rosenberg,2019-05-15,congress_gov_api
+TV1920,hearing testimony: China's Belt and Road Initiative,EN496,"Kliman, Daniel",2019-06-12,govinfo_chrg
+TV1921,"hearing testimony: National Security Challenges of Artificial Intelligence, Manipulated Media, and “Deepfakes”",,Mr. Jack Clark,2019-06-13,congress_gov_api
+TV1922,hearing testimony: “Artificial Intelligence and Counterterrorism: Possibilities and Limitations”,EN478,Dr. Ben Buchanan,2019-06-25,congress_gov_api
+TV1923,hearing testimony: Artificial Intelligence: Societal and Ethical Implications,,Mr. Jack Clark,2019-06-26,congress_gov_api
+TV1924,hearing testimony: Export Control Reform Implementation: Outside Perspectives,EN478,Ben Buchanan,2019-07-18,govinfo_chrg
+TV1925,hearing testimony: “Homeland Security Implications of the Opioid Crisis”,EN419,Dr. Bryce Pardo,2019-07-25,congress_gov_api
+TV1926,"hearing testimony: ""The Northern Northern Border:  Homeland Security Priorities in the Arctic, Part I""",EN419,Ms. Abbie Tingstad,2019-09-19,congress_gov_api
+TV1927,hearing testimony: “Preparing for the Future: An Assessment of Emerging Cyber Threats”,EN478,Dr. Ben Buchanan,2019-10-22,congress_gov_api
+TV1928,hearing testimony: Losing Ground: U.S. Competitiveness in Critical Technologies,EN3357,Dr. Eric Schmidt,2020-01-29,congress_gov_api
+TV1929,hearing testimony: Examining How the Department of Veterans Affairs Supports Survivors of Military Sexual Trauma,EN496,Ms. Kayla Williams,2020-02-05,congress_gov_api
+TV1930,"hearing testimony: The Wuhan Coronavirus: Assessing the Outbreak, the Response, and Regional Implications",EN419,Dr. Jennifer Bouey,2020-02-05,congress_gov_api
+TV1931,hearing testimony: Achieving Health Equity for America's Minority Veterans,EN496,Ms. Kayla Williams,2020-02-11,congress_gov_api
+TV1932,hearing testimony: The Role of the Strategic National Stockpile in Pandemic Response,EN419,Daniel M. Gerstein,2020-06-24,govinfo_chrg
+TV1933,hearing testimony: The Role of the Strategic National Stockpile in Pandemic Response,EN419,Daniel M. Gerstein,2020-06-24,govinfo_chrg
+TV1934,hearing testimony: FY21 Budget Request for Nuclear Forces and Atomic Energy Defense Activities,,The Honorable Lisa Gordon-Hagerty,2020-03-03,congress_gov_api
+TV1935,hearing testimony: Department of Energy/National Nuclear Security Administration,,The Honorable Lisa E. Gordon-Hagerty,2020-03-04,congress_gov_api
+TV1936,hearing testimony: The Impact of Coronavirus on America’s Small Businesses,EN419,Ms. Jennifer Huang Bouey,2020-03-10,congress_gov_api
+TV1937,hearing testimony: Antagonizing the Neighborhood: Putin’s Frozen Conflicts and the Conflict in Ukraine,EN499,The Honorable Daniel Baer,2020-03-11,congress_gov_api
+TV1938,hearing testimony: Crisis in Hong Kong: A Review of U.S. Policy Tools,EN496,Peter Harrell,2020-06-04,govinfo_chrg
+TV1939,"hearing testimony: Legislative Hearing on: H.R. 244, H.R. 1267, H.R. 2611, H.R. 3682, H.R. 5040, H.R. 7045, and H.R. 7099.",,The Honorable Chris Stewart,2020-06-18,congress_gov_api
+TV1940,hearing testimony: Subcommittee on Health and the Women Veterans Task Force Hearing: Veterans’ Access to Reproductive Healthcare,EN496,Kayla Williams,2020-07-01,congress_gov_api
+TV1941,hearing testimony: Former Federal Reserve Chairs on Responding to Our Nation’s Economic Crisis,,The Honorable Ben Bernanke,2020-07-17,congress_gov_api
+TV1942,hearing testimony: U.S.-China: Winning the Economic Competition,EN496,Martijn Rasser,2020-07-22,govinfo_chrg
+TV1943,hearing testimony: Oversight of U.S. Citizenship and Immigration Services,EN524,Mr. Doug Rand,2020-07-29,congress_gov_api
+TV1944,"hearing testimony: Egypt: Trends in Politics, Economics, and Human Rights",EN499,"Dr. Michele Dunne, Ph.D.",2020-09-09,congress_gov_api
+TV1945,"hearing testimony: Machines, Artificial Intelligence, & the Workforce: 
+Recovering & Readying Our Economy for the Future",EN478,Dr. Jason Matheny,2020-09-10,congress_gov_api
+TV1946,hearing testimony: Interim Review of the National Security Commission on Artificial Intelligence Effort and Recommendations,,Dr. Eric Schmidt,2020-09-17,congress_gov_api
+TV1947,hearing testimony: The Role of Allies and Partners in U.S. Military Strategy and Operations,EN419,The Honorable Christine Wormuth,2020-09-23,congress_gov_api
+TV1948,hearing testimony: Advancing the Rights of Women and Girls in the Middle East: An Analysis of Current Trends and U.S. Policy,EN499,"Dr. Maha Yahya, Ph.D.",2020-12-02,congress_gov_api
+TV1949,hearing testimony: Nomination of Hon. Alejandro N. Mayorkas,,Hon. Jon Tester,2021-01-19,govinfo_chrg
+TV1950,hearing testimony: Examining the Domestic Terrorism Threat in the Wake of the Attack on the U.S. Capitol,EN419,Mr. Brian Jenkins,2021-02-04,congress_gov_api
+TV1951,hearing testimony: “Final Recommendations of the National Security Commission on Artificial Intelligence”,,Dr. Eric Schmidt,2021-03-12,congress_gov_api
+TV1952,"hearing testimony: Nominations of Robin Carnahan, Jen Easterly, and Chris Inglis",,Hon. Roy Blunt,2021-06-10,govinfo_chrg
+TV1953,hearing testimony: Aviation Infrastructure for the 21st Century,EN419,Dr. Benjamin Miller,2021-06-23,govinfo_chrg
+TV1954,hearing testimony: Defending and Investing in U.S. Competitiveness,EN496,"Fanusie, Yaya J.",2021-07-14,govinfo_chrg
+TV1955,hearing testimony: Securing the Homeland: Reforming DHS to Meet Today's Threats.,EN496,Ms. Carrie Cordero,2021-07-15,congress_gov_api
+TV1956,hearing testimony: Beijing's Long Arm: Threats to U.S. National Security,EN478,"Puglisi, Anna",2021-08-04,govinfo_chrg
+TV1957,hearing testimony: “FEMA: Building a Workforce Prepared and Ready to Respond.”,EN419,Ms. Carra Sims,2022-01-20,congress_gov_api
+TV1958,hearing testimony: FY23 Budget: National Nuclear Security Administration and Environmental Management,,The Honorable Jill Hruby,2022-05-11,congress_gov_api
+TV1959,hearing testimony: Countering the People's Republic of China's Economic and Technological Plan for Dominance,EN478,"Murdick, Dewey",2022-05-11,govinfo_chrg
+TV1960,"hearing testimony: Legislative Hearing on H.R. 2522, H.R. 2882, H.R. 5355, H.R. 6240 & H.R. 7509",,The Honorable Chris Stewart,2022-06-23,congress_gov_api
+TV1961,hearing testimony: Under the Radar: Alternative Payment Systems and the National Security Impacts of Their Growth,EN496,Emily Jin,2022-09-20,congress_gov_api
+TV1962,hearing testimony: Ensuring Veterans' Timely Access to Care in VA and the Community,EN419,Carrie Farmer,2022-09-21,govinfo_chrg
+TV1963,hearing testimony: Securing U.S. Leadership in Emerging Compute Technologies,EN225,Jack Clark,2022-09-29,govinfo_chrg
+TV1964,hearing testimony: Opportunities and Challenges for Trade Policy in the Digital Economy,EN496,"Feith, David",2022-11-30,govinfo_chrg
+TV1965,hearing testimony: “Advances in AI: Are We Ready For a Tech Revolution?”,EN3338,Dr. Eric Schmidt,2023-03-08,congress_gov_api
+TV1966,hearing testimony: Artificial Intelligence: Risks and Opportunities,EN419,Jason Matheny,2023-03-08,govinfo_chrg
+TV1967,hearing testimony: FY24 Request for Nuclear Forces and Atomic Energy Defense Activities,,The Honorable Jill Hruby,2023-03-28,congress_gov_api
+TV1968,hearing testimony: Surrounding the Ocean: PRC Influence in the Indian Ocean,EN499,Mrs. Darshana Baruah,2023-04-18,congress_gov_api
+TV1969,hearing testimony: Oversight Hearing on “Preserving U.S. Interests in the Indo-Pacific: Examining How U.S. Engagement Counters Chinese Influence in the Region.”,EN419,Mr. Derek Grossman,2023-05-16,congress_gov_api
+TV1970,hearing testimony: Health Care Price Transparency: A Patient's Right to Know,EN419,"Dr. Christopher Whaley, Ph.D.,",2023-05-16,congress_gov_api
+TV1971,"hearing testimony: ""Leveling the Playing Field: How to Counter the CCP's Economic Aggression""",EN3338,Dr. Eric Schmidt,2023-05-17,congress_gov_api
+TV1972,hearing testimony: Artificial Intelligence and Human Rights,EN505,"Cain, Geoffrey",2023-06-13,govinfo_chrg
+TV1973,hearing testimony: Connections to Care: Improving Substance Use Disorder Care for Veterans in Rural America and Beyond,EN419,Jonathan Cantor,2023-06-14,govinfo_chrg
+TV1974,hearing testimony: Artificial Intelligence: Advancing Innovation Towards the National Interest,EN478,Dr. Dewey Murdick,2023-06-22,congress_gov_api
+TV1975,hearing testimony: Artificial Intelligence: Advancing Innovation Towards the National Interest,EN419,Dr. Jason Matheny,2023-06-22,congress_gov_api
+TV1976,hearing testimony: “Using Cutting-Edge Technologies to Keep America Safe”,EN419,Dr. Benjamin Boudreaux,2023-06-22,congress_gov_api
+TV1977,hearing testimony: Oversight of A.I.: Principles for Regulation,EN225,"Amodei, Dario",2023-07-25,govinfo_chrg
+TV1978,hearing testimony: Illicit IT: Bankrolling Kim Jong Un,EN478,Ms. Jenny Jun,2023-07-27,congress_gov_api
+TV1979,hearing testimony: Recent Advances in Artificial Intelligence and the Department of Energy's Role in Ensuring U.S. Competitiveness and Security in Emerging Technologies,EN478,"Puglisi, Anna B.",2023-09-07,govinfo_chrg
+TV1980,hearing testimony: Advanced Technology: Examining Threats to National Security,EN478,Dewey Murdick,2023-09-19,govinfo_chrg
+TV1981,hearing testimony: Advanced Technology: Examining Threats to National Security,EN419,Jeff Alstott,2023-09-19,govinfo_chrg
+TV1982,hearing testimony: Legislative Branch Advancement: GAO Modernization,EN505,Mr. Dan Lips,2023-09-27,congress_gov_api
+TV1983,"hearing testimony: IP and Strategic Competition with China: Part III – IP Theft, Cybersecurity, and AI",EN478,Dr. William Hannas,2023-10-19,congress_gov_api
+TV1984,"hearing testimony: Guardians of the Sea: Examining Coast Guard Efforts in Drug Enforcement, Illegal Migration, and IUU Fishing",EN419,Mr. Aaron Davenport,2023-11-14,congress_gov_api
+TV1985,hearing testimony: “White House Policy on AI”,EN505,Mr. Samuel Hammond,2023-12-06,congress_gov_api
+TV1986,"hearing testimony: ""Lowering Costs and Increasing Access to Health Care with Employer-Driven Innovation""",EN419,Dr. Christopher Whaley,2024-01-11,congress_gov_api
+TV1987,hearing testimony: Examining the Flow of U.S. Money into China’s Military Might,EN419,Mr. Jason Matheny,2024-01-17,congress_gov_api
+TV1988,hearing testimony: Examining the Flow of U.S. Money into China’s Military Might,EN499,Mr. Peter Harrell,2024-01-17,congress_gov_api
+TV1989,hearing testimony: National Security Challenges: Outpacing China in Emerging Technology,EN496,Emily Kilcrease,2024-01-18,govinfo_chrg
+TV1990,hearing testimony: Better Investment Barriers: Strengthening CCP Sanctions and Exploring Alternatives to Bureaucratic Regimes,EN496,Ms. Emily Kilcrease,2024-01-30,congress_gov_api
+TV1991,hearing testimony: Federal Science Agencies and the Promise of AI in Driving Scientific Discoveries,EN225,Mr. Jack Clark,2024-02-06,congress_gov_api
+TV1992,hearing testimony: The CCP's Role in the Fentanyl Crisis,EN419,Mr. David Luckey,2024-04-16,congress_gov_api
+TV1993,hearing testimony: Fiscal Year 2025 Members’ Day Hearing and Public Witness Testimony for the Record,EN505,Mr. Dan Lips,2024-04-17,congress_gov_api
+TV1994,hearing testimony: Fiscal Year 2025 Members’ Day Hearing and Public Witness Testimony for the Record,EN505,Mr. Zachary Graves,2024-04-17,congress_gov_api
+TV1995,hearing testimony: FY25 Budget Request for Nuclear Forces and Atomic Energy Defense Activities,,The Honorable Jill Hruby,2024-04-30,congress_gov_api
+TV1996,hearing testimony: Restoring Congressional Oversight over Emergency Powers: Exploring Options to Reform the National Emergencies Act,EN505,Satya Thallam,2024-05-22,govinfo_chrg
+TV1997,"hearing testimony: ""Combatting the Grey Zone: Examining Chinese Threats to the Maritime Domain""",EN419,Captain Eric Cooper,2024-06-04,congress_gov_api
+TV1998,"hearing testimony: Committee on House Administration Full Committee Hearing, “Congress in a Post-Chevron World.”",EN565,Mr. Satya Thallam,2024-07-23,congress_gov_api
+TV1999,hearing testimony: Israel and the Middle East at a Crossroads: How Tehran’s Terror Campaign Threatens the U.S. and our Allies,EN496,Mr. Jonathan Lord,2024-09-19,congress_gov_api
+TV2000,"hearing testimony: “Defending America from the Chinese Communist Party’s Political Warfare, Part III”",EN496,Mr. Jacob Stokes,2024-09-24,congress_gov_api
+TV2001,hearing testimony: Modernizing VA: Lessons Learned in the 118th Congress,EN505,Mr. Reynold Schweickhardt,2024-12-12,congress_gov_api
+TV2002,hearing testimony: The State of U.S. Science and Technology: Ensuring U.S. Global Leadership,EN505,Mr. Samuel Hammond,2025-02-05,congress_gov_api
+TV2003,hearing testimony: Missed Milestones: Evaluating The Last Four Years in the EAP Region and Unseized Opportunities Under President Trump,EN496,Mr. Richard Fontaine,2025-02-25,congress_gov_api
+TV2004,hearing testimony: Bridging the Gap: Turkey Between East and West,EN496,The Honorable Celeste Wallander,2025-03-05,congress_gov_api
+TV2005,"hearing testimony: Nomination of Arielle Roth, Nominee to Be Assistant Secretary of Commerce for Communications and Information, National Telecommunications and Information Administration",,Hon. Roy Blunt,2025-03-27,govinfo_chrg
+TV2006,hearing testimony: DeepSeek: A Deep Dive,EN516,Mr. Tim Fist,2025-04-08,congress_gov_api
+TV2007,hearing testimony: Public Witness Day,EN505,Mr. Dan Lips,2025-04-09,congress_gov_api
+TV2008,"hearing testimony: “Converting Energy into Intelligence: the Future of AI Technology, Human Discovery, and American Global Competitiveness”",EN3338,Dr. Eric Schmidt,2025-04-09,congress_gov_api
+TV2009,hearing testimony: “Protecting Our Edge: Trade Secrets and the Global AI Arms Race”,EN478,Ms. Helen Toner,2025-05-07,congress_gov_api
+TV2010,"hearing testimony: Building Bridges, Countering Rivals: Strengthening U.S.-ASEAN Ties to Combat Chinese Influence",EN499,Mrs. Barbara Weisel,2025-06-10,congress_gov_api
+TV2011,"hearing testimony: “Locking in the DOGE Cuts: Ending Waste, Fraud, and Abuse for Good”",EN505,Mr. Dan Lips,2025-06-24,congress_gov_api
+TV2012,hearing testimony: Algorithms and Authoritarians: Why U.S. AI Must Lead,EN225,Mr. Jack Clark,2025-06-25,congress_gov_api
+TV2013,hearing testimony: Assessing the Terror Threat Landscape in South and Central Asia and Examining Opportunities for Cooperation,EN496,Lisa Curtis,2025-06-26,congress_gov_api
+TV2014,hearing testimony: Innovation in the Crosshairs: Countering China's Industrial Espionage,EN478,Dr. William Hannas,2025-07-23,govinfo_chrg
+TV2015,"hearing testimony: Legislative hearing on:
+• H.R. 573 (Rep. Yakym), “Studying NEPA’s Impact on Projects Act”
+• H.R. 4503 (Rep. Johnson), “ePermit Act”
+• H.R. 4776 (Rep. Westerman), “Standardizing Permitting and Expediting Economic Development Act” or the “SPEED Act”",EN505,Mr. Thomas Hochman,2025-09-10,congress_gov_api
+TV2016,hearing testimony: “Shaping Tomorrow: The Future of Artificial Intelligence”,EN505,Mr. Samuel Hammond,2025-09-17,congress_gov_api
+TV2017,hearing testimony: Export Control Loopholes: Chipmaking Tools and their Subcomponents,EN505,Mr. Dean Ball,2025-11-20,congress_gov_api
+TV2018,hearing testimony: Lives at Stake: Holding Tax-Exempt Organ Procurement Organizations Accountable,EN524,Ms. Jennifer Erickson,2025-12-02,congress_gov_api
+TV2019,"hearing testimony: “The Quantum, AI, and Cloud Landscape: Examining Opportunities, Vulnerabilities, and the Future of Cybersecurity”",EN225,"Mr. Logan Graham, PhD",2025-12-17,congress_gov_api
+TV2020,"hearing testimony: Reevaluating the Rating Schedule: Examining VA’s Efforts to Modernize 
+Disability Benefits",EN419,Mr. Philip Armour,2026-01-14,congress_gov_api
+TV2021,hearing testimony: Advancing Peace in DRC and Rwanda through President Trump’s Washington Accords – Part II,EN499,Christian-Géraud Neema,2026-02-10,congress_gov_api
+TV2022,hearing testimony: Member Day,EN505,Mr. Dan Lips,2026-03-17,congress_gov_api

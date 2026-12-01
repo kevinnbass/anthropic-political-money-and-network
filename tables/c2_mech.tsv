@@ -1,0 +1,9 @@
+tier	key	big	fmt	text	whose	indirect
+stream	fellows	people_to_hill	int	moved from network groups to Hill offices	Horizon fellows, by the pack’s count	
+stream	witness	words_testimony	int	witness appearances before committees since 2015	Anthropic’s own included	
+stream	bills	bills_members	int	members whose own bill a network lobbying report names	a report names a bill, not a position	
+stream	travel	travel_members	int	members with travel or events tied to the network	sponsors on members’ travel filings	
+stream	pac	pac_ari_pac_usd	mk	from Americans for Responsible Innovation’s PAC	to {pac_ari_pac_members} members; the PAC’s money	
+stream	people	direct_nonanth_usd	mk	from network people other than Anthropic’s	their own money, {direct_nonanth_first_year}–2026	
+stream	lobbyists	lob_usd	mk	lobbyists’ own gifts	to {lob_members} members; indirect	yes
+stream	outside	sup_members	int	members in outside spending by network-funded groups	indirect; dollars under correction	yes

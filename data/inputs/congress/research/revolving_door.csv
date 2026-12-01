@@ -1,0 +1,340 @@
+row_id,direction,prior_org,person,org_now
+RD327,network->hill,Georgetown University,Jason Matheny,NSCAI
+RD330,network->hill,Schmidt Futures,Eric Schmidt,NSCAI
+RD331,network->hill,Alsop Louie Partners,Gilman Louie,NSCAI
+RD334,network->hill,,Paul Christiano,NIST AISI
+RD335,network->hill,,Paul Christiano,NIST AISI
+RD357,network->hill,TechCongress,Joshua Chavez,Office of Rep. John J. McGuire III
+RD358,network->hill,TechCongress,Dhruv Kathuria,Office of Rep. Janice D. Schakowsky
+RD359,network->hill,TechCongress,Rahul J. Hebbar,House Committee on Foreign Affairs
+RD360,network->hill,Horizon Institute for Public Service,Charles M. Mlcek,Office of Rep. Robert E. Latta
+RD364,network->hill,Horizon Institute for Public Service,Julia L. Pan,"Senate Committee on Commerce, Science and Transportation"
+RD365,network->hill,Horizon Institute for Public Service,Maximilian Peter Katz,Senate Committee on Energy and Natural Resources
+RD366,network->hill,Horizon Institute for Public Service,Joel Burke,Office of Senator Mike Rounds
+RD367,network->hill,Horizon Institute for Public Service,Victoria V. Anderson,Office of Senator Tom Cotton
+RD372,network->hill,TechCongress,Alexander Koch,House Committee on Foreign Affairs Majority Staff
+RD373,network->hill,TechCongress,Hope Mango,House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party Majority Staff
+RD377,network->hill,Horizon Institute for Public Service,Julia Pan,"Senate Committee on Commerce, Science and Transportation"
+RD379,network->hill,Horizon Institute for Public Service,Michael Yang,U.S. Government Accountability Office
+RD387,network->hill,TechCongress,Dylan Irlbeck,Office of Rep. Lori Trahan
+RD388,network->hill,TechCongress,Pranay Mittal,"House Committee on Science, Space, and Technology"
+RD389,network->hill,TechCongress,Andrew C. Eich,House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party
+RD390,network->hill,TechCongress,Eric I. Lukoff,Office of Rep. Kevin Mullin
+RD391,network->hill,TechCongress,David N. Cook,Office of Rep. Darrell Issa
+RD393,network->hill,TechCongress,Christopher A. Soghoian,Office of Senator Ron Wyden
+RD394,network->hill,TechCongress,Collin D. Anderson,Office of Senator Richard Blumenthal
+RD395,network->hill,TechCongress,Ilona C. Bodnar,Senate Committee on Homeland Security and Governmental Affairs
+RD396,network->hill,TechCongress,Connor M. Sandagata,Office of Senator Cynthia Lummis
+RD619,network->hill,Office of Senator Amy Klobuchar,,
+RD624,network->hill,Horizon Institute; 1Day Sooner,Gavriel Kleinwaks,Office of Sen. John Hickenlooper (D-CO)
+RD626,network->hill,Horizon Institute; 1Day Sooner,Gavriel Kleinwaks,Office of Sen. John Hickenlooper (D-CO)
+RD642,network->hill,Horizon Institute for Public Service,Julia L. Pan,"Senate Committee on Commerce, Science, and Transportation"
+RD645,network->hill,,,
+RD649,network->hill,Horizon Institute for Public Service,Joel Burke,Office of Senator Mike Rounds
+RD650,network->hill,Horizon Institute for Public Service,Max Katz,Office of Sen. Martin Heinrich
+RD651,network->hill,Horizon Institute for Public Service,Kevin Li,Horizon Institute for Public Service
+RD652,network->hill,Horizon Institute for Public Service,Maximilian Peter Katz,Senate Committee on Energy and Natural Resources
+RD762,network->hill,TechCongress,Dev Jhaveri,Office of Rep. Lori Trahan
+RD763,network->hill,TechCongress,Anna Lenhart,Office of Rep. Lori Trahan
+RD768,network->hill,Horizon Institute for Public Service,Willy Chertman,Office of Sen. Todd Young
+RD769,network->hill,Horizon Institute for Public Service,Nicolas Oliver,Office of Sen. Todd Young
+RD835,network->hill,TechCongress,Joshua Chavez,Office of Rep. JOHN J. MCGUIRE III
+RD836,network->hill,TechCongress,Joshua Chavez,Office of Rep. JOHN J. MCGUIRE III
+RD837,network->hill,TechCongress,Joshua Chavez,Office of Rep. JOHN J. MCGUIRE III
+RD838,network->hill,TechCongress,Joshua Chavez,Office of Rep. JOHN J. MCGUIRE III
+RD839,network->hill,TechCongress,Joshua Chavez,Office of Rep. JOHN J. MCGUIRE III
+RD841,network->hill,TechCongress,Dhruv Kathuria,Office of Rep. JANICE D. SCHAKOWSKY
+RD842,network->hill,TechCongress,Dhruv Kathuria,Office of Rep. JANICE D. SCHAKOWSKY
+RD843,network->hill,TechCongress,Dhruv Kathuria,Office of Rep. JANICE D. SCHAKOWSKY
+RD845,network->hill,TechCongress,Rahul Hebbar,House Committee on Foreign Affairs
+RD846,network->hill,TechCongress,Rahul Hebbar,House Committee on Foreign Affairs
+RD847,network->hill,TechCongress,Rahul Hebbar,House Committee on Foreign Affairs
+RD848,network->hill,TechCongress,Shourya Jain,Office of Rep. KEVIN MULLIN
+RD849,network->hill,TechCongress,Shourya Jain,Office of Rep. KEVIN MULLIN
+RD850,network->hill,TechCongress,Shourya Jain,Office of Rep. KEVIN MULLIN
+RD852,network->hill,TechCongress,Pranay Mittal,House Committee on Foreign Affairs
+RD853,network->hill,TechCongress,Pranay Mittal,House Committee on Foreign Affairs
+RD854,network->hill,TechCongress,Pranay Mittal,House Committee on Foreign Affairs
+RD855,network->hill,TechCongress,Pranay Mittal,House Committee on Foreign Affairs
+RD856,network->hill,TechCongress,Pranay Mittal,"House Committee on Science, Space, and Technology"
+RD857,network->hill,TechCongress,Pranay Mittal,"House Committee on Science, Space, and Technology"
+RD858,network->hill,TechCongress,Pranay Mittal,"House Committee on Science, Space, and Technology"
+RD859,network->hill,TechCongress,Pranay Mittal,"House Committee on Science, Space, and Technology"
+RD860,network->hill,TechCongress,Pranay Mittal,"House Committee on Science, Space, and Technology"
+RD861,network->hill,TechCongress,Pranay Mittal,"House Committee on Science, Space, and Technology"
+RD862,network->hill,TechCongress,Pranay Mittal,House Committee on Foreign Affairs
+RD863,network->hill,TechCongress,Pranay Mittal,House Committee on Foreign Affairs
+RD864,network->hill,TechCongress,Pranay Mittal,House Committee on Foreign Affairs
+RD865,network->hill,TechCongress,Pranay Mittal,House Committee on Foreign Affairs
+RD866,network->hill,TechCongress,Pranay Mittal,"House Committee on Science, Space, and Technology"
+RD868,network->hill,TechCongress,Dylan Irlbeck,Office of Rep. LORI TRAHAN
+RD869,network->hill,TechCongress,Dylan Irlbeck,Office of Rep. LORI TRAHAN
+RD870,network->hill,TechCongress,Dylan Irlbeck,Office of Rep. LORI TRAHAN
+RD871,network->hill,TechCongress,Dylan Irlbeck,Office of Rep. LORI TRAHAN
+RD872,network->hill,TechCongress,Dylan Irlbeck,Office of Rep. LORI TRAHAN
+RD873,network->hill,TechCongress,Dylan Irlbeck,Office of Rep. LORI TRAHAN
+RD874,network->hill,TechCongress,Meha Ahluwalia,House Committee on the Judiciary
+RD875,network->hill,TechCongress,Ishvaraus Davis,Office of Rep. JAMAAL BOWMAN
+RD876,network->hill,TechCongress,Ishvaraus Davis,Office of Rep. JAMAAL BOWMAN
+RD877,network->hill,TechCongress,Ishvaraus Davis,Office of Rep. JAMAAL BOWMAN
+RD879,network->hill,TechCongress,Andrew Eich,House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party
+RD880,network->hill,TechCongress,Andrew Eich,House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party
+RD881,network->hill,TechCongress,Andrew Eich,House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party
+RD882,network->hill,TechCongress,Andrew Eich,House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party
+RD883,network->hill,TechCongress,Andrew Eich,House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party
+RD884,network->hill,TechCongress,Andrew Eich,House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party
+RD885,network->hill,TechCongress,Andrew Eich,House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party
+RD886,network->hill,TechCongress,Andrew Eich,House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party
+RD887,network->hill,TechCongress,Andrew Eich,House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party
+RD888,network->hill,TechCongress,Andrew Eich,House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party
+RD889,network->hill,TechCongress,Andrew Eich,House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party
+RD890,network->hill,TechCongress,Andrew Eich,House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party
+RD891,network->hill,TechCongress,Andrew Eich,House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party
+RD892,network->hill,TechCongress,Andrew Eich,House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party
+RD893,network->hill,TechCongress,Dev Jhaveri,Office of Rep. LORI TRAHAN
+RD894,network->hill,TechCongress,Dev Jhaveri,Office of Rep. LORI TRAHAN
+RD895,network->hill,TechCongress,Dev Jhaveri,Office of Rep. LORI TRAHAN
+RD896,network->hill,TechCongress,Dev Jhaveri,Office of Rep. LORI TRAHAN
+RD897,network->hill,TechCongress,Dev Jhaveri,Office of Rep. LORI TRAHAN
+RD898,network->hill,TechCongress,Dev Jhaveri,Office of Rep. LORI TRAHAN
+RD899,network->hill,TechCongress,Dev Jhaveri,Office of Rep. LORI TRAHAN
+RD900,network->hill,TechCongress,Dev Jhaveri,Office of Rep. LORI TRAHAN
+RD901,network->hill,TechCongress,Dev Jhaveri,Office of Rep. LORI TRAHAN
+RD902,network->hill,TechCongress,Dev Jhaveri,Office of Rep. LORI TRAHAN
+RD903,network->hill,TechCongress,Dev Jhaveri,Office of Rep. LORI TRAHAN
+RD904,network->hill,TechCongress,Dev Jhaveri,Office of Rep. LORI TRAHAN
+RD905,network->hill,TechCongress,Lacey Strahm,COMMITTEE ON ENERGY & COMMERCE
+RD906,network->hill,TechCongress,Lacey Strahm,COMMITTEE ON ENERGY & COMMERCE
+RD907,network->hill,TechCongress,Lauren Lombardo,House Committee on Oversight and Accountability
+RD908,network->hill,TechCongress,Lauren Lombardo,House Committee on Oversight and Accountability
+RD909,network->hill,TechCongress,Lauren Lombardo,House Committee on Oversight and Accountability
+RD910,network->hill,TechCongress,Lauren Lombardo,House Committee on Oversight and Accountability
+RD911,network->hill,TechCongress,Lauren Lombardo,House Committee on Oversight and Accountability
+RD912,network->hill,TechCongress,Lauren Lombardo,House Committee on Oversight and Accountability
+RD913,network->hill,TechCongress,Lauren Lombardo,House Committee on Oversight and Accountability
+RD914,network->hill,TechCongress,Lauren Lombardo,House Committee on Oversight and Accountability
+RD915,network->hill,TechCongress,Lauren Lombardo,House Committee on Oversight and Accountability
+RD916,network->hill,TechCongress,Lauren Lombardo,House Committee on Oversight and Accountability
+RD917,network->hill,TechCongress,Lauren Lombardo,House Committee on Oversight and Accountability
+RD918,network->hill,TechCongress,Lauren Lombardo,House Committee on Oversight and Accountability
+RD919,network->hill,TechCongress,Lauren Lombardo,House Committee on Oversight and Accountability
+RD920,network->hill,TechCongress,Lauren Lombardo,House Committee on Oversight and Accountability
+RD921,network->hill,TechCongress,Lauren Lombardo,House Committee on Oversight and Accountability
+RD922,network->hill,TechCongress,Eric Lukoff,Office of Rep. KEVIN MULLIN
+RD924,network->hill,TechCongress,Eric Lukoff,Office of Rep. KEVIN MULLIN
+RD925,network->hill,TechCongress,Eric Lukoff,Office of Rep. KEVIN MULLIN
+RD926,network->hill,TechCongress,Eric Lukoff,Office of Rep. KEVIN MULLIN
+RD927,network->hill,TechCongress,Eric Lukoff,Office of Rep. KEVIN MULLIN
+RD928,network->hill,TechCongress,Eric Lukoff,Office of Rep. KEVIN MULLIN
+RD929,network->hill,TechCongress,Eric Lukoff,Office of Rep. KEVIN MULLIN
+RD930,network->hill,TechCongress,Eric Lukoff,Office of Rep. KEVIN MULLIN
+RD931,network->hill,TechCongress,Eric Lukoff,Office of Rep. KEVIN MULLIN
+RD932,network->hill,TechCongress,Eric Lukoff,Office of Rep. KEVIN MULLIN
+RD933,network->hill,TechCongress,Eric Lukoff,Office of Rep. KEVIN MULLIN
+RD934,network->hill,TechCongress,Eric Lukoff,Office of Rep. KEVIN MULLIN
+RD935,network->hill,TechCongress,Eric Lukoff,Office of Rep. KEVIN MULLIN
+RD936,network->hill,TechCongress,Eric Lukoff,Office of Rep. KEVIN MULLIN
+RD937,network->hill,TechCongress,Eric Lukoff,Office of Rep. KEVIN MULLIN
+RD938,network->hill,TechCongress,Eric Lukoff,Office of Rep. KEVIN MULLIN
+RD939,network->hill,TechCongress,Eric Lukoff,Office of Rep. KEVIN MULLIN
+RD940,network->hill,TechCongress,Eric Lukoff,Office of Rep. KEVIN MULLIN
+RD941,network->hill,TechCongress,Eric Lukoff,Office of Rep. KEVIN MULLIN
+RD942,network->hill,TechCongress,Eric Lukoff,Office of Rep. KEVIN MULLIN
+RD943,network->hill,TechCongress,Blake Randolph,House Committee on the Judiciary
+RD944,network->hill,TechCongress,Blake Randolph,House Committee on the Judiciary
+RD945,network->hill,TechCongress,Blake Randolph,House Committee on the Judiciary
+RD946,network->hill,TechCongress,Blake Randolph,House Committee on the Judiciary
+RD947,network->hill,TechCongress,Blake Randolph,House Committee on the Judiciary
+RD948,network->hill,TechCongress,Blake Randolph,House Committee on the Judiciary
+RD949,network->hill,TechCongress,Blake Randolph,House Committee on the Judiciary
+RD950,network->hill,TechCongress,Blake Randolph,House Committee on the Judiciary
+RD952,network->hill,TechCongress,David Cook,Office of Rep. DARRELL ISSA
+RD953,network->hill,TechCongress,David Cook,Office of Rep. DARRELL ISSA
+RD954,network->hill,TechCongress,David Cook,Office of Rep. DARRELL ISSA
+RD955,network->hill,TechCongress,David Cook,Office of Rep. DARRELL ISSA
+RD956,network->hill,TechCongress,David Cook,Office of Rep. DARRELL ISSA
+RD957,network->hill,TechCongress,David Cook,Office of Rep. DARRELL ISSA
+RD958,network->hill,TechCongress,David Cook,Office of Rep. DARRELL ISSA
+RD959,network->hill,TechCongress,Anna Lenhart,Office of Rep. LORI TRAHAN
+RD960,network->hill,TechCongress,Anna Lenhart,Office of Rep. LORI TRAHAN
+RD961,network->hill,TechCongress,Anna Lenhart,Office of Rep. LORI TRAHAN
+RD962,network->hill,TechCongress,Anna Lenhart,Office of Rep. LORI TRAHAN
+RD963,network->hill,TechCongress,Anna Lenhart,Office of Rep. LORI TRAHAN
+RD964,network->hill,TechCongress,Anna Lenhart,Office of Rep. LORI TRAHAN
+RD965,network->hill,TechCongress,Anna Lenhart,Office of Rep. LORI TRAHAN
+RD966,network->hill,TechCongress,Anna Lenhart,Office of Rep. LORI TRAHAN
+RD967,network->hill,TechCongress,Anna Lenhart,Office of Rep. LORI TRAHAN
+RD968,network->hill,TechCongress,Anna Lenhart,Office of Rep. LORI TRAHAN
+RD969,network->hill,TechCongress,Anna Lenhart,Office of Rep. LORI TRAHAN
+RD970,network->hill,TechCongress,Genevieve Fried,Office of Rep. KATHY CASTOR
+RD971,network->hill,TechCongress,Genevieve Fried,Office of Rep. KATHY CASTOR
+RD972,network->hill,TechCongress,Sohum Pawar,Office of Rep. ELISSA SLOTKIN
+RD973,network->hill,TechCongress,Sohum Pawar,Office of Rep. ELISSA SLOTKIN
+RD974,network->hill,TechCongress,Sohum Pawar,Office of Rep. ELISSA SLOTKIN
+RD975,network->hill,TechCongress,Sohum Pawar,Office of Rep. ELISSA SLOTKIN
+RD976,network->hill,TechCongress,Sohum Pawar,Office of Rep. ELISSA SLOTKIN
+RD977,network->hill,TechCongress,Sohum Pawar,Office of Rep. ELISSA SLOTKIN
+RD1028,network->hill,,Mike Kuiken,U.S.-China Economic and Security Review Commission
+RD1030,network->hill,Office of the Speaker of the House,Joshua Hodges,U.S.-China Economic and Security Review Commission
+RD1061,network->hill,TechCongress,Ilona Bodnar,Senate Homeland Security and Government Affairs Committee
+RD1062,network->hill,TechCongress,Matt Burtell,Sen. Cynthia Lummis (R-WY)
+RD1063,network->hill,TechCongress,Joshua Chavez,Rep. John McGuire (R-VA-05)
+RD1064,network->hill,TechCongress,Dhruv Kathuria,Rep. Jan Schakowsky (D-IL-09)
+RD1065,network->hill,TechCongress,Connor Sandagata,Sen. Mike Rounds (R-SD)
+RD1066,network->hill,TechCongress,Sabelo Mhlambi,House Judiciary Committee
+RD1067,network->hill,TechCongress,Akash Wasil,House Select Committee on Strategic Competition between the United States and the Chinese Communist Party
+RD1068,network->hill,TechCongress,Rahul Hebbar,House Committee on Foreign Affairs
+RD1069,network->hill,TechCongress,Shourya Jain,Rep. Kevin Mullin (D-CA-15)
+RD1070,network->hill,TechCongress,Avanti Joshi,Rep. Suhas Subramanyam (D-VA-10)
+RD1071,network->hill,TechCongress,Joe Putnik,House Judiciary Committee
+RD1072,network->hill,TechCongress,Lauren Luo,Sen. Amy Klobuchar (D-MN)
+RD1073,network->hill,TechCongress,Pauls Toma,House Committee on Appropriations
+RD1074,network->hill,TechCongress,Anna Nickelson,Sen. Ben Ray Luján (D-NM)
+RD1075,network->hill,TechCongress,Tie Hardy,Rep. Summer Lee (D-PA-12)
+RD1076,network->hill,TechCongress,Adina Wollner,Sen. Jacky Rosen (D-NV)
+RD1077,network->hill,TechCongress,Jhonatan Ewunetie,"House Committee on Appropriations and Sub-Committee on Transportation, Housing, & Urban Development"
+RD1078,network->hill,TechCongress,Alex Moix,Sen. Mark Robert Warner (D-VA)
+RD1079,network->hill,TechCongress,Reggie Darby,Sen. Bill Cassidy (R-LA)
+RD1080,network->hill,TechCongress,Evan DiPetrillo,Sen. Todd Young (R-IN)
+RD1081,network->hill,TechCongress,Ethan Moscot,Rep. Andrew Garbarino (R-NY-02)
+RD1082,network->hill,TechCongress,Dean Alderucci,"House Committee on Science, Space, and Technology"
+RD1083,network->hill,TechCongress,Brandon Read,Sen. Alex Padilla (D-CA)
+RD1085,network->hill,TechCongress,Candace Moix,Sen. Peter Welch (D-VT)
+RD1086,network->hill,TechCongress,Jason Liang,Rep. Don Beyer (D-VA-08)
+RD1087,network->hill,TechCongress,Lars Schönander,Senate Committee on Small Business
+RD1088,network->hill,TechCongress,Sarah Harris,Sen. Ben Ray Luján (D-NM)
+RD1089,network->hill,TechCongress,Wes Hurd,House Science Committee Research and Technology Subcommittee
+RD1090,network->hill,TechCongress,Victoria Anderson,Senate Homeland Security and Governmental Affairs Committee (HSGAC)
+RD1091,network->hill,TechCongress,Kelsey Ritchie Freirson,Sen. John Thune (R-SD)
+RD1092,network->hill,TechCongress,Tara Burchmore,Sen. Cynthia Lummis (R-WY)
+RD1093,network->hill,TechCongress,Frances Schroeder,Sen. Jon Ossoff (D-GA)
+RD1094,network->hill,TechCongress,Pranay Mittal,House Committee on Foreign Affairs
+RD1095,network->hill,TechCongress,Anita Rao,Sen. John Hickenlooper (D-CO)
+RD1096,network->hill,TechCongress,Dylan Irlbeck,Senate Finance Committee
+RD1097,network->hill,TechCongress,Sarah Abdulkerim,Rep. Summer Lee (D-PA-12)
+RD1098,network->hill,TechCongress,Meha Ahluwalia,House Judiciary Committee
+RD1099,network->hill,TechCongress,Andre Barbe,Senate Commerce Committee
+RD1100,network->hill,TechCongress,Jasmine Suarez,Senate Committee on Homeland Security and Governmental Affairs (HSGAC)
+RD1101,network->hill,TechCongress,Matthew Spence,Sen. Bill Cassidy (R-LA)
+RD1102,network->hill,TechCongress,Raine Sagramsingh,Sen. Mark Warner (D-VA)
+RD1103,network->hill,TechCongress,Ishvaraus Davis,Rep. Jamaal Bowmn (D-NY-16)
+RD1104,network->hill,TechCongress,Sophie Song,Sen. Ron Wyden (D-OR)
+RD1105,network->hill,TechCongress,Devanshi Nishar,"Senate Banking, Housing, and Urban Affairs Committee"
+RD1106,network->hill,TechCongress,Sean Leahy,Sen. Steve Daines (R-MT)
+RD1107,network->hill,TechCongress,Ashley Nowicki,Sen. Elizabeth Warren (D-MA)
+RD1108,network->hill,TechCongress,Andrew Eich,House Select Committee on Strategic Competition between the United States and the Chinese Communist Party (Select Committee on the CCP)
+RD1109,network->hill,TechCongress,Morgan Livingston,Senate Select Committee on Intelligence
+RD1110,network->hill,TechCongress,Julie Lin,Sen. Martin Heinrich (D-NM)
+RD1111,network->hill,TechCongress,Dev Jhaveri,"Senate Commerce Committee, Consumer Protection Subcommittee"
+RD1112,network->hill,TechCongress,Colin Aamot,Rep. Darrell Issa (R-CA-50)
+RD1113,network->hill,TechCongress,Divya Goel,Senate Judiciary Antitrust Subcommittee Majority Staff
+RD1114,network->hill,TechCongress,Lacey Strahm,House Energy and Commerce Committee Minority Staff
+RD1115,network->hill,TechCongress,David Zhang,Rep. Lori Trahan (D-MA-03)
+RD1116,network->hill,TechCongress,Zeena Nisar,House Foreign Affairs Committee Minority Staff
+RD1117,network->hill,TechCongress,Victoria Adofoli,Senate Foreign Relations Committee
+RD1118,network->hill,TechCongress,Logan Warberg,Sen. Cynthia Lummis (R-WY)
+RD1119,network->hill,TechCongress,Joel Burke,Rep. August Pfluger (R-TX-11)
+RD1120,network->hill,TechCongress,Christian Perez,Sen. Bill Cassidy (R-LA)
+RD1121,network->hill,TechCongress,Ben Swartz,Sen. Alex Padilla (D-CA)
+RD1122,network->hill,TechCongress,Lauren Lombardo,Sen. Ben Sasse (R-NE)
+RD1123,network->hill,TechCongress,Jack Cable,Senate Homeland Security and Governmental Affairs Committee
+RD1124,network->hill,TechCongress,Ro Encarnacion,Rep. Yvette Clarke (D-NY-09)
+RD1125,network->hill,TechCongress,Eric Lukoff,Sen. Brian Schatz (D-HI)
+RD1126,network->hill,TechCongress,Seeyew Mo,Sen. Mark Warner (D-VA)
+RD1127,network->hill,TechCongress,Maia Hamin,Sen. Ron Wyden (D-OR)
+RD1128,network->hill,TechCongress,Jennifer Hernandez,House Digital Service
+RD1129,network->hill,TechCongress,Marissa Gerchick,Senate Judiciary Committee Antitrust Subcommittee Majority Staff
+RD1130,network->hill,TechCongress,Blake Randolph,Senator Cynthia Lummis (R-WY)
+RD1131,network->hill,TechCongress,Jake Tibbetts,Rep. Seth Moulton (D-MA)
+RD1132,network->hill,TechCongress,David Cook,Rep. Darrell Issa (R-CA)
+RD1133,network->hill,TechCongress,Jacob Parker,Sen. Bill Cassidy (R-LA)
+RD1134,network->hill,TechCongress,Marley Rafson,House Speaker Nancy Pelosi (D-CA)
+RD1135,network->hill,TechCongress,Eleanor Tursman,Rep. Lori Trahan (D-MA)
+RD1136,network->hill,TechCongress,Joshua Kravitz,House Committee on Oversight and Reform Government Operations Subcommittee
+RD1137,network->hill,TechCongress,Aaron Stout,Rep. Elissa Slotkin (D-MI)
+RD1138,network->hill,TechCongress,Alice Hau,"Senate Committee for Commerce, Science, and Transportation Minority Staff"
+RD1139,network->hill,TechCongress,B Cavello,Office of Senator Ron Wyden (D-OR)
+RD1141,network->hill,TechCongress,Hakan Seyalıoğlu,Office of Senator Ben Ray Luján (D-NM)
+RD1142,network->hill,TechCongress,Dr. Celeste Chamberlain,Senate Homeland Security Committee Democrats
+RD1143,network->hill,TechCongress,Geoffrey Cain,House Foreign Affairs Committee Republicans
+RD1144,network->hill,TechCongress,Mike Wacker,Office of Representative Gus Bilirakis (R-FL)
+RD1145,network->hill,TechCongress,Jennie Kam,Senate Banking Committee
+RD1146,network->hill,TechCongress,Walter Pope,Office of Senator Tim Scott (R-SC)
+RD1147,network->hill,TechCongress,Anna Lenhart,House Antitrust Subcommittee Democrats
+RD1148,network->hill,TechCongress,Victoria Houed,Office of House Speaker Nancy Pelosi (D-CA)
+RD1149,network->hill,TechCongress,John Yaros,Senate Homeland Security Committee Republicans
+RD1150,network->hill,TechCongress,Peter Terpeluk,Office of Senate Majority Whip John Thune (R-SD)
+RD1151,network->hill,TechCongress,Crystal Grant,Office of Senator Elizabeth Warren (D-MA)
+RD1152,network->hill,TechCongress,Noam Kantor,"Senate Committee on Commerce, Science, and Transportation Democrats"
+RD1153,network->hill,TechCongress,Genevieve Fried,Office of Senator Chris Coons (D-DE)
+RD1154,network->hill,TechCongress,Sohum Pawar,Office of Rep. Elissa Slotkin (D-MI)
+RD1155,network->hill,TechCongress,Jack Brietzke,Senate Homeland Security Committee Republicans
+RD1156,network->hill,TechCongress,Zach Barnes,House Energy and Commerce Committee Republicans
+RD1161,network->hill,TechCongress,Aaron Barruga,Office of Senator Tom Cotton (R-AR)
+RD1162,network->hill,TechCongress,Allison Hutchings,Office of Senator Brian Schatz (D-HI)
+RD1163,network->hill,TechCongress,Eric Mill,Senate Rules Committee Democrats
+RD1164,network->hill,TechCongress,Frank Reyes,House Homeland Security Committee Democrats
+RD1165,network->hill,TechCongress,Maggi Molina,Office of Senator Mike Rounds (R-SD)
+RD1166,network->hill,TechCongress,Leisel Bogan,Office of Senator Mark Warner (D-VA)
+RD1167,network->hill,TechCongress,Emily Paul,Office of Rep. Mark Takano (D-CA)
+RD1168,network->hill,TechCongress,Nate Wilkins,House Committee on Energy and Commerce Republicans
+RD1169,network->hill,TechCongress,Joshua Vasko,Office of Senator Mike Braun (R-IN)
+RD1170,network->hill,TechCongress,Katerina Sedova,Senate Homeland Security Committee Democrats
+RD1171,network->hill,TechCongress,Bukky Adebayo,Office of Sen. Tom Udall (D-NM)
+RD1172,network->hill,TechCongress,Collin Anderson,Office of Sen. Richard Blumenthal (D-CT)
+RD1173,network->hill,TechCongress,James Gimbi,Office of Sen. Rand Paul (R-KY)
+RD1174,network->hill,TechCongress,Robbie Narang,House Committee on Ways and Means Democrats
+RD1175,network->hill,TechCongress,John A. Price,Office of Sen. Cory Gardner (R-CO)
+RD1176,network->hill,TechCongress,Jamie Sternlicht,Office of Sen. Kirsten Gillibrand (D-NY)
+RD1177,network->hill,TechCongress,Katherine Pratt,Office of Rep. Suzan DelBene (D-WA)
+RD1178,network->hill,TechCongress,Sunmin Kim,Office of Sen. Brian Schatz (D-HI)
+RD1179,network->hill,TechCongress,Maurice Turner,Senate Homeland Security and Governmental Affairs Committee Republicans
+RD1180,network->hill,TechCongress,Christopher Soghoian,Office of Sen. Ron Wyden (D-OR)
+RD1181,network->hill,TechCongress,Joel Usher,House Committee on Oversight and Government Reform Democrats
+RD1182,network->hill,TechCongress,John Costello,House Committee on Oversight and Government Reform Republicans
+RD1183,network->hill,TechCongress,JC Cannon,House Committee on Ways and Means Democrats
+RD1184,network->hill,TechCongress,Alexander C. Koch,House Committee on Foreign Affairs (HFAC) Majority Staff
+RD1185,network->hill,TechCongress,Daniel Reichert,Sen. Ron Wyden (D-OR)
+RD1186,network->hill,TechCongress,Hope Mango,"House Select Committee on China, Majority Staff"
+RD1187,network->hill,TechCongress,Kent Keil,Sen. Mike Rounds (R-SD)
+RD1188,network->hill,TechCongress,La Chiara Landrum,House Appropriations Committee
+RD1189,network->hill,TechCongress,Elizabeth “Liz” Merrigan,Sen. Brian Schatz (D-HI)
+RD1190,network->hill,TechCongress,Nate Owens,Sen. Eric Schmitt (R-MO)
+RD1191,network->hill,TechCongress,Indri Adisoemarta,Rep. Doris Matsui (D-CA-07)
+RD1193,network->hill,TechCongress,Evan Straka,Sen. Mark Warner (D-VA)
+RD1194,network->hill,TechCongress,Jeremy Yu,Rep. Julie Fedorchak (R-ND-At-Large)
+RD1195,network->hill,TechCongress,Katherine Jin,Rep. Alexandria Ocasio-Cortez (D-NY-14)
+RD1196,network->hill,TechCongress,Matthew McMillan,Rep. Lori Trahan (D-MA-03)
+RD1197,network->hill,TechCongress,Rae Moar,"House Oversight and Government Reform Committee, Minority Staff"
+RD1198,network->hill,TechCongress,Stephen Duraiswamy,Rep. Matt Van Epps (R-TN-07)
+RD1199,network->hill,TechCongress,Yalini Prabhakaran,"House Judiciary Committee, Minority Staff"
+RD1200,network->hill,Horizon Institute for Public Service,Sarthak Agrawal,Sen. Blumenthal (D-CT)
+RD1201,network->hill,Horizon Institute for Public Service,Sarthak Agrawal,Rep. Himes (D-CT)
+RD1204,network->hill,Horizon Institute for Public Service,Victoria Anderson,Sen. Tom Cotton (R-AR)
+RD1205,network->hill,Horizon Institute for Public Service,Victoria Anderson,Senate Homeland Security Committee
+RD1207,network->hill,Horizon Institute for Public Service,Dev Basumallik,Nat. Sec. Commission on Emerging Biotechnology
+RD1211,network->hill,Horizon Institute for Public Service,Joel Burke,Sen. Mike Rounds (R-SD)
+RD1215,network->hill,Horizon Institute for Public Service,Willy Chertman,Sen. Todd Young (R-IN)
+RD1224,network->hill,Horizon Institute for Public Service,Harrison Durland,Sen. Jim Banks (R-IN)
+RD1229,network->hill,Horizon Institute for Public Service,Joel Gardner,House Select Committee on the CCP
+RD1230,network->hill,Horizon Institute for Public Service,Joel Gardner,Sen. Mike Rounds
+RD1233,network->hill,Horizon Institute for Public Service,Eric Gomez,House Foreign Affairs Committee
+RD1235,network->hill,Horizon Institute for Public Service,Arushi Gupta,Rep. Anna Eshoo (D-CA-16)
+RD1245,network->hill,Horizon Institute for Public Service,Nils Justen,Nat. Sec. Commission on Emerging Biotechnology
+RD1247,network->hill,Horizon Institute for Public Service,Max Katz,Sen. Martin Heinrich (D-NM)
+RD1249,network->hill,Horizon Institute for Public Service,Thomas Kelly,House Energy and Commerce Committee
+RD1251,network->hill,Horizon Institute for Public Service,Gavriel Kleinwaks,Sen. John Hickenlooper (D-CO)
+RD1256,network->hill,Horizon Institute for Public Service,Kevin Li,"House Science, Space and Technology Committee Research and Technology Subcommittee"
+RD1257,network->hill,Horizon Institute for Public Service,Kevin Li,Sen. Martin Heinrich (D-NM)
+RD1259,network->hill,Horizon Institute for Public Service,Charlie Mlcek,House Energy & Commerce Committee
+RD1261,network->hill,Horizon Institute for Public Service,Ashley Nagel,Sen. Schatz (D-HI)
+RD1263,network->hill,Horizon Institute for Public Service,Zeena Nisar,House Foreign Affairs Committee
+RD1266,network->hill,Horizon Institute for Public Service,Nicolas Oliver,Sen. Todd Young (R-IN)
+RD1267,network->hill,Horizon Institute for Public Service,James Ostrowski,Sen. Eric Schmitt (R-MO)
+RD1268,network->hill,Horizon Institute for Public Service,Julia Pan,Senate Commerce Committee
+RD1272,network->hill,Horizon Institute for Public Service,Rashida Polk,Senate Homeland Security Committee
+RD1279,network->hill,Horizon Institute for Public Service,William Sirotkin,Sen. Jim Banks (R-IN)
+RD1285,network->hill,Horizon Institute for Public Service,Katie Strickland,Senate Committee on Foreign Relations
+RD1296,network->hill,Horizon Institute for Public Service,Henry Wu,"Senate Banking, Housing, and Urban Affairs Committee"
+RD1300,network->hill,Horizon Institute for Public Service,Kelvin Yu,House Science Committee (Majority Staff)
+RD1303,network->hill,Horizon Institute for Public Service,Kelvin Yu,House Science Subcommittee on Research and Technology (majority staff)

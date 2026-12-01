@@ -1,0 +1,15 @@
+NOTICE
+
+The data in this repository are public records compiled from the sources named in data/inputs/MANIFEST.tsv and
+sources/SOURCES.tsv: Federal Election Commission filings, Senate Lobbying Disclosure Act filings, state campaign-finance
+registers, the Texas Ethics Commission, IRS Form 990 filings and funders' published grant lists, congressional records,
+and the House and Senate member lists. Public-record names, employers and amounts are given as filed.
+
+Saved news and company pages are not reproduced whole: sources/pages/ holds excerpts of the passages the figures quote or
+rest on, with each page's address and the sha256 of the copy that was read.
+
+The code and the figures are by the repository's author. Their licence is to be stated by him; until then, no licence is
+granted beyond what the law allows without one.
+
+The fonts in fonts/ are Inter (Rasmus Andersson) and Noto Serif (Google), each under the SIL Open Font License 1.1; their
+copyright and licence texts are in fonts/COPYRIGHT-Inter.txt and fonts/COPYRIGHT-Noto.txt.

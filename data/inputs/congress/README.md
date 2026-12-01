@@ -1,0 +1,8 @@
+EXCERPT, not the whole page.
+source: congress pack README.md
+saved copy: congress/README.md sha256 9cbb96e95c4e6998728f552c130f7cb709b7573a5dfde523486ab992ea8f5822 bytes 402314 (file time 2026-12-01T03:01:08Z)
+passages: each passage a card quotes or the build or a check reads, with context; passages are separated by a line […]
+====
+mbers. Tom Cotton has 12 linked reports and Brian Mast has 10. 10 serving members hosted Horizon fellows. | Report counts use verified stand-alone sponsor keys and the network-funded issue line for multi-line clients. Lobbying reports record which measures were named. The programme pays fellows and each fellow and office choose each other. | | 18 | congress-18-lobbying-bills-and-issues | The figure counts 214 unique quarterly lobbying reports with a filing UUID in the 2016–2026 window. It ranks 22 bills named in at least three reports. The top bills in the displayed client counts are S. 1260 (117th) (9), S. 1705 (119th) (9), S. 2296
+[…]
+ng from all donors, was $490M), figures 07, 08, 09, 14 and 25 (Fetterman $19.3M for, was $21.1M), figure 23 (42,852 confirmed records, was 42,971; 86,142 held, was 86,023), figure 05's cited list (335 rows); the story's `decade`, `deep2` and `questions` pages and the record counts on the main page. The headline stays 457 of 533. **Not applied, and why.** 164 rows of PG27 whose note cites a file number that is a time taken from a saved file's name (the ids are right; the notes are being formed again); SP18186 (decision K21); TL051 (the review found two cells WRONG: the article does say who made the appointment); three LD-20

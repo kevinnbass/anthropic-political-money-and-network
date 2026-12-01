@@ -1,0 +1,20 @@
+finding	severity	confirmed_on_rows	disposition	check
+1 headline "73 witnesses"	blocking	yes: 73 appearances, 40 distinct witnesses by surname, 2018-2026 (travel.csv + testimony_from_statements.csv, alt_testimony.py rule; c2_v3_witnesses.tsv)	applied: headline "73 appearances before Congress by 40 of its witnesses"; box "appearances before committees by 40 witnesses, 2018-2026"	N1
+2 "26 people sent to work on the Hill"	blocking	yes: 39 network->hill evidence rows, every prior_org Horizon; hosts include committees, a commission (2) and GAO (1); README fig 24: fellow and office choose each other	applied: "26 fellows placed on the Hill by a fellowship it funds"; box names Horizon, the hosts, and that both sides choose	N2
+3 "for AI work"	blocking	yes: the class is AI, technology, biosecurity and catastrophic risk	applied: headline "grants for AI, biosecurity and related work"	N3
+4 arrow chain implies grants pay for what reaches Congress	blocking	yes: no stream below is shown paid from the grants	applied: arrow stops at the grantees; two separate groups (on the Hill: acts; money to members: other payers, their own money); line "none is shown paid from the grants"	N4
+5 subtitle "Anthropic's own gifts not drawn"	blocking	yes: 241/193/457/341 include employees' gifts and AnthroPAC	applied: "the dollar boxes leave out ... the member counts include them"	N5
+6 "$3.2M other than Anthropic's"	blocking	yes: includes Reed Hastings $1,020,500 (Anthropic director); $552,389 predates 2021	applied: basis "other than those who list Anthropic as employer"; Hastings named; chose to count gifts before a giver's tie (pack rule: identity tiers undated) and say so with the pre-2021 amount	N6
+7 "24 grants" are pairs	blocking	yes: 70 rows, $21,133,888, 20 grantees	applied: "70 grants, $21.1M, to 20 groups; largest $6.0M, CAIS Action Fund, from Jaan Tallinn"	N7
+8 lobbyists: one measure only	blocking	yes: A $1.8M to 356; B $1.3M to 304	applied: both measures printed; "indirect" now defined as a lobbyist at a firm with a network client giving his own money	N8
+9 McCaleb without roster row	blocking	yes: no entities.csv row	applied: name dropped; "SFF round co-funders"	N9
+10 "its investors"	blocking	yes: PLAN 1.1a T1-a covers people and controlled vehicles; Amazon, Google are context	applied: definition by the roster rule in plain words, companies excluded by name	N10
+P recommendations with no payment record	polish	yes: $63,735,000 in 173 rows; without them $867,252,108 (PG16 effect.json)	applied in the footnote	N11
+P "network-funded groups" (184)	polish	yes: top by members LCV Victory Fund 97, MoveOn 94, House Majority PAC 52 (HMP folded)	applied: "super PACs that took network money", top three named, network share not stated, under correction	N12
+P short shows 8 of 11 kinds	polish	yes	applied: "the 8 largest of 11 kinds"	N13
+P type size, footnote contrast	polish	yes	applied: smallest SVG type 8.6 px, body 9.2; footnote #3A3833	N14
+P member table rebuilt 21:56Z	polish	yes: file time 21:59 UTC (story/data.json 22:01Z); tables rebuilt from current files, all counts unchanged	applied: "member table 21:59 UTC" printed	N15
+P travel basis 37/5	polish	yes: 37 on gift-travel filings, 5 on issuer, member or cite pages	applied	C1 (numbers registered)
+P Horizon funders outside the network	polish	yes (fig 24 page)	applied: "among its funders"	C1
+P employees basis across cards	polish	yes: card 2 uses the pack's gated count ($6.03M, 89)	applied: one line naming the basis	N5/C7
+P D/R splits omit independents	polish	yes	applied: "party splits leave out independents"	C1
