@@ -1,4 +1,4 @@
-Clean-clone check of commit 40eb134 (v6), run 2026-12-01T04:35:54Z
+Clean-clone check of commit 250667d (v7), run 2026-12-01T05:33:06Z
 Machine: Ubuntu 26.04.1 LTS, Python 3.14.4, Playwright 1.62.0, Chromium headless shell 151.0.7922.34 (build 1234)
 
 The repository was cloned into a fresh scratch folder and checked inside agent-sandbox: only the clone writable, the project
@@ -20,10 +20,10 @@ crosscheck_527.py      exit 0    0.1 s
 build_tables2.py       exit 0    0.0 s
 build_tables2_v3.py    exit 0    0.1 s
 build_cards.py         exit 0    0.0 s
-RENDER                 exit 0    5.1 s
+RENDER                 exit 0    5.3 s
 number_sources.py      exit 0    0.0 s
-checks.py              exit 0    0.4 s
-checks: PASS 69 FAIL 0 (controls caught 69 of 69)
+checks.py              exit 0    0.5 s
+checks: PASS 72 FAIL 0 (controls caught 72 of 72)
 figures/anthropic-network-and-congress-tall.png: identical pixels (bytes identical too)
 figures/anthropic-political-money-tall.png: identical pixels (bytes identical too)
 figures/variants/anthropic-network-and-congress-square.png: identical pixels (bytes identical too)
@@ -38,15 +38,15 @@ exit 0
 
 == 3. the same, with fontconfig shown only the repository's fonts/ folder (FONTCONFIG_FILE: one <dir>, the clone's fonts/)
 output folder: <sandbox tmp>/…
-build_tables.py        exit 0    0.2 s
+build_tables.py        exit 0    0.3 s
 crosscheck_527.py      exit 0    0.1 s
 build_tables2.py       exit 0    0.0 s
 build_tables2_v3.py    exit 0    0.1 s
 build_cards.py         exit 0    0.0 s
-RENDER                 exit 0    4.5 s
+RENDER                 exit 0    4.8 s
 number_sources.py      exit 0    0.0 s
-checks.py              exit 0    0.4 s
-checks: PASS 69 FAIL 0 (controls caught 69 of 69)
+checks.py              exit 0    0.5 s
+checks: PASS 72 FAIL 0 (controls caught 72 of 72)
 figures/anthropic-network-and-congress-tall.png: identical pixels
 figures/anthropic-political-money-tall.png: identical pixels
 figures/variants/anthropic-network-and-congress-square.png: identical pixels
@@ -56,7 +56,7 @@ figures/variants/anthropic-political-money-tall-short.png: identical pixels
 compared: 50 table and page files byte for byte, 6 PNGs pixel for pixel (tolerance 0)
 scripts/build_readme.py --check: exit 0 README current
 scripts/build_docs.py --check: exit 0 docs current (6 files)
-CHECK PASSED in 6 s
+CHECK PASSED in 7 s
 exit 0
 
 == 4. control: one byte of one input changed in the clone (network/anthropac_gifts.tsv, the first 2500.00 -> 3500.00), same command
@@ -66,10 +66,10 @@ crosscheck_527.py      exit 0    0.1 s
 build_tables2.py       exit 0    0.0 s
 build_tables2_v3.py    exit 0    0.1 s
 build_cards.py         exit 0    0.0 s
-RENDER                 exit 0    4.9 s
+RENDER                 exit 0    5.1 s
 number_sources.py      exit 0    0.0 s
-checks.py              exit 0    0.4 s
-checks: PASS 69 FAIL 0 (controls caught 69 of 69)
+checks.py              exit 0    0.5 s
+checks: PASS 72 FAIL 0 (controls caught 72 of 72)
 figures/anthropic-network-and-congress-tall.png: identical pixels (bytes identical too)
 figures/anthropic-political-money-tall.png: identical pixels
 figures/variants/anthropic-network-and-congress-square.png: identical pixels (bytes identical too)
@@ -92,10 +92,10 @@ DIFFERENCE build/card-1.html: bytes differ
 DIFFERENCE build/card_numbers.tsv: bytes differ
 DIFFERENCE build/checks.txt: bytes differ
 DIFFERENCE build/number_sources.tsv: bytes differ
-CHECK FAILED in 6 s
+CHECK FAILED in 7 s
 exit 1 (the check fails, as it must)
 
-== 5. the delivered files (sha256): figures/ against ~/Downloads/anthropic-congress-one-card-v6/
-figures/anthropic-political-money-tall.png: d3177c1402a075991e95e660482f9af1a750e616eb0dead546843d7db42be4d2 = delivered
+== 5. the delivered files (sha256): figures/ against ~/Downloads/anthropic-congress-one-card-v7/
+figures/anthropic-political-money-tall.png: daf4f0c9f157b0cd554e6f79c40846974e053d3beeaa1eca853e4987dbfb03b7 = delivered
 figures/anthropic-network-and-congress-tall.png: f0a2a4eeea0dd04803e786234fcd0883d2774afb9a8b020bcd1752ee9a21aaf7 = delivered
 figures/v5/anthropic-network-and-congress-tall.png = figures/anthropic-network-and-congress-tall.png: True
