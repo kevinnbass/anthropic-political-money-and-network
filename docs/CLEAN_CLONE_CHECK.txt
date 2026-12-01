@@ -1,4 +1,4 @@
-Clean-clone check of commit 004e3af, run 2026-12-01T03:44:43Z
+Clean-clone check of commit bbcdb5d (the same tree as 004e3af, whose message was amended before publication), run 2026-12-01T03:44:43Z
 Machine: Ubuntu 26.04.1 LTS, Python 3.14.4, Playwright 1.62.0, Chromium headless shell 151.0.7922.34 (build 1234)
 
 The repository was cloned into a fresh scratch folder and checked inside agent-sandbox: only the clone writable, the project
