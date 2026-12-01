@@ -4,6 +4,8 @@ Two figures, built from public records, and everything needed to build them agai
 
 This is v6. It replaces v5, whose two tall figures are kept in `figures/v5/`; `CHANGES.md` says what changed.
 
+> **The money card's total is known to be low (Dec. 1, 2026).** A check of the state registers, made after this version, found gifts that this version does not count: about $640,000 more from people who list Anthropic as their employer (read from the state registers line by line), and about $345,000 in Anthropic PBC's own gifts in Illinois, Arkansas and Maryland. The corrected total is about $76.6 million, not $75.6 million. The count of states searchable in full is also being re-derived. A corrected version, independently checked, will replace this one; until then read the $75.6 million as a floor. The network card is not affected.
+
 ## The money card
 
 ![The money card](figures/anthropic-political-money-tall.png)
