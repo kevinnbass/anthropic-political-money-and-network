@@ -38,3 +38,11 @@
 - Failed and why: definition first too long (short +1 line, square overflow 4 css; design), trimmed in all three alike; story/data.json rebuilt by the pack twice during the round (23:16Z, 23:26Z), C10/X3 caught it, one-pass chain scratchpad v5_chain.sh.
 - Checks PASS 65 FAIL 0, controls 65/65, three runs plus one before delivery. Delivered ~/Downloads/anthropic-congress-one-card-v5/.
 - Next round checks first: story/data.json built_utc against the printed time (the pack rebuilds it often).
+
+## Round 6 (the public repository, 2026-12-01)
+- Set out: a standalone repository for the two tall v5 figures, reproducible from vendored inputs with one command (coordinator, relaying the owner: "we need to get a standalone repo out for these two figures ... fully reproducible with data and instructions").
+- Changed: the v5 builders with paths in tools/paths.py; tools/pack.py (pack rows from extracts instead of the pack's figure script); lake queries and Senate LDA responses saved; tools/donor_full_rules.py (verbatim copy); fonts vendored (OFL); build.py (--check: byte and pixel comparison, checks, documents current); scripts/vendor_inputs.py, build_docs.py, build_readme.py.
+- Result: the six PNGs byte-identical to v5; the tables equal v5's except two "how" texts (the member-table time's source, and the name-pairs count now counted from its file); checks PASS 65 FAIL 0 with every control caught; clean clone in a sandbox (projects hidden, no network) passes; one input byte changed fails it.
+- Inputs moved after v5: story/data.json was overwritten at 03:01Z with no copy kept; the repository holds the later file with its four differing values set back to what v5 read (manifest status "reconstructed"). Four figure pages, the member join, the pack README and the gated tables also changed after v5; their later bytes give v5's tables.
+- Found, not fixed (cards must reproduce v5): "10 states searchable in full" counts rows of donor_state_coverage.tsv; Arkansas has two rows; nine distinct states. Next version: count distinct states, and look for other row-for-state counts.
+- Next round checks first: the states count; any later change to an input means a new manifest row and a full build --check.

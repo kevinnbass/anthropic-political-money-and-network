@@ -37,7 +37,7 @@ The congress project rewrites its tables often. `data/inputs/MANIFEST.tsv` gives
 
 ## Fonts
 
-`fonts/` holds the six font files the pages use: Inter 4.1 (Regular, Medium, SemiBold, Bold) and Noto Serif (Regular, Bold), both under the SIL Open Font License 1.1, which allows them to be redistributed with their licence (`fonts/COPYRIGHT-*.txt`). The pages load them by relative path. A character those fonts lack would fall back to the system's fonts; the clean-clone transcript records a run with the system's font folder hidden as well.
+`fonts/` holds the six font files the pages use: Inter 4.1 (Regular, Medium, SemiBold, Bold) and Noto Serif (Regular, Bold), both under the SIL Open Font License 1.1, which allows them to be redistributed with their licence (`fonts/COPYRIGHT-*.txt`). The pages load them by relative path. The clean-clone transcript (section 3) records a run in which fontconfig was shown only this repository's `fonts/` folder and none of the system's fonts: the PNGs were pixel-identical, so the figures need no system font. (With fontconfig shown no folder at all, Chromium drew no text: it needs a working font configuration.)
 
 ## What may differ elsewhere
 
