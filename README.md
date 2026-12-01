@@ -2,7 +2,7 @@
 
 Two figures, built from public records, and everything needed to build them again: the data, the code, the checks and the audit record.
 
-This is v9. It replaces v6 (v7 and v8 were not published), and v6's and v5's two tall figures are kept in `figures/v6/` and `figures/v5/`; `CHANGES.md` says what changed.
+This is v10. It replaces v6 (v7, v8 and v9 were not published), and v6's and v5's two tall figures are kept in `figures/v6/` and `figures/v5/`; `CHANGES.md` says what changed.
 
 ## The money card
 
@@ -81,8 +81,9 @@ Read `AGENTS.md`. It gives the layout, the one command, how to trace any number 
 | `audit/read-v3-money/` | independent read of v3, money card | 58 elements read | 13 findings (3 blocking, 1 optional, 9 polish) |
 | `audit/read-v3-network/` | independent read of v3, network card | 39 elements read | 12 findings (2 blocking, 10 polish) |
 | `audit/confirm-v4/` | confirm-only pass on v4, both cards | 80 claims checked, 76 confirmed, 4 not | 4 (all fixed in v5) |
-| `audit/confirm-v7/` | confirm-only check of v7 (not published), money card; 58 new state rows opened on the registers | 29 claims checked, 21 confirmed, 8 not | 8 (all fixed in v8, published in v9) |
-| `audit/confirm-v8/` | confirm-only check of v8 (not published), money card; 111 new company lines opened on the filings | 25 claims checked, 17 confirmed, 8 not | 6 (all fixed in v9) |
+| `audit/confirm-v7/` | confirm-only check of v7 (not published), money card; 58 new state rows opened on the registers | 29 claims checked, 21 confirmed, 8 not | 8 (all fixed in v8, published in v10) |
+| `audit/confirm-v8/` | confirm-only check of v8 (not published), money card; 111 new company lines opened on the filings | 25 claims checked, 17 confirmed, 8 not | 6 (all fixed in v9, published in v10) |
+| `audit/confirm-v9/` | confirm-only check of v9 (not published), money card; total recomputed, fill rates measured again | 9 claims checked, 8 confirmed, 1 not | 1 (all fixed in v10) |
 
 Findings not applied, with the reason:
 
@@ -98,6 +99,6 @@ Open an issue on this repository. Name the card, the number or sentence as print
 - `figures/`: the two figures; `figures/variants/`: the same cards cut short and square (same build, same checks).
 - `data/inputs/`: the frozen inputs, with `MANIFEST.tsv`. `sources/`: saved pages and filings, with `SOURCES.tsv`.
 - `tables/`, `build/`: what the build writes. `tools/`: the build. `scripts/`: the documents and the snapshot.
-- `figures/v5/`, `figures/v6/`: the v5 and v6 tall figures, replaced by v9.
-- `docs/`: `METHOD.md` (the counting rules), `NUMBER_SOURCES.tsv`, `DATA.md`, `CHECKS.md`, `ROUNDS.md`, `CLEAN_CLONE_CHECK.txt`. `audit/`: the audit record. `CHANGES.md`: v1 to v9.
+- `figures/v5/`, `figures/v6/`: the v5 and v6 tall figures, replaced by v10.
+- `docs/`: `METHOD.md` (the counting rules), `NUMBER_SOURCES.tsv`, `DATA.md`, `CHECKS.md`, `ROUNDS.md`, `CLEAN_CLONE_CHECK.txt`. `audit/`: the audit record. `CHANGES.md`: v1 to v10.
 - Licence: see `NOTICE`.

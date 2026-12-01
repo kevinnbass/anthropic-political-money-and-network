@@ -2,7 +2,7 @@
 
 Two figures, built from public records, and everything needed to build them again: the data, the code, the checks and the audit record.
 
-This is v9. It replaces v6 (v7 and v8 were not published), and v6's and v5's two tall figures are kept in `figures/v6/` and `figures/v5/`; `CHANGES.md` says what changed.
+This is v10. It replaces v6 (v7, v8 and v9 were not published), and v6's and v5's two tall figures are kept in `figures/v6/` and `figures/v5/`; `CHANGES.md` says what changed.
 
 ## The money card
 
@@ -80,6 +80,6 @@ Open an issue on this repository. Name the card, the number or sentence as print
 - `figures/`: the two figures; `figures/variants/`: the same cards cut short and square (same build, same checks).
 - `data/inputs/`: the frozen inputs, with `MANIFEST.tsv`. `sources/`: saved pages and filings, with `SOURCES.tsv`.
 - `tables/`, `build/`: what the build writes. `tools/`: the build. `scripts/`: the documents and the snapshot.
-- `figures/v5/`, `figures/v6/`: the v5 and v6 tall figures, replaced by v9.
-- `docs/`: `METHOD.md` (the counting rules), `NUMBER_SOURCES.tsv`, `DATA.md`, `CHECKS.md`, `ROUNDS.md`, `CLEAN_CLONE_CHECK.txt`. `audit/`: the audit record. `CHANGES.md`: v1 to v9.
+- `figures/v5/`, `figures/v6/`: the v5 and v6 tall figures, replaced by v10.
+- `docs/`: `METHOD.md` (the counting rules), `NUMBER_SOURCES.tsv`, `DATA.md`, `CHECKS.md`, `ROUNDS.md`, `CLEAN_CLONE_CHECK.txt`. `audit/`: the audit record. `CHANGES.md`: v1 to v10.
 - Licence: see `NOTICE`.

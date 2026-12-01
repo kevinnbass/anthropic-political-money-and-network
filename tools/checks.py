@@ -563,7 +563,7 @@ def x6(plant):
     S_ = rd(M / 'donor_state_searchable.tsv')
     full = {r['state'] for r in S_ if r['verdict'] == 'searchable in full'}
     n = F1['state_full'] if not plant else len([r for r in rd(M / 'donor_state_coverage.tsv') if re.fullmatch(r'[A-Z]{2}', r['state']) and r['searched'].startswith(('yes', 'searched'))])
-    printed = [v for v in ('', '-short', '-square') if f'({n} states searchable in full by employer)' in card_text(HTML[('1', v)])]
+    printed = [v for v in ('', '-short', '-square') if f'({n} states searchable by employer)' in card_text(HTML[('1', v)])]
     ok = n == len(full) and len(S_) == len({r['state'] for r in S_}) and len(printed) == 3
     return ok, f'states searchable in full for employer {len(full)} ({", ".join(sorted(full))}); fact {F1["state_full"]}; printed on {len(printed)} of 3 files'
 check('X6 the states searchable in full are counted from the per-state verdicts (v8), not rows or files, on every variant', x6, plant=True)

@@ -332,8 +332,8 @@ def card1():
     defs2 = (f'<svg width="0" height="0" style="position:absolute"><defs><pattern id="hR2" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="3.2" height="3.2" fill="#FFFFFF"/><rect width="1.5" height="3.2" fill="{INK}"/></pattern>'
              f'<pattern id="hI2" width="3" height="3" patternUnits="userSpaceOnUse"><rect width="3" height="3" fill="#FFFFFF"/><circle cx="1.5" cy="1.5" r="0.8" fill="{INK}"/></pattern></defs></svg>')
     svg = flow_svg()
-    bs_ = (f'<div class="bs">Width = dollars, except bars with a break (drawn shorter). Gifts placed by the receiving committees’ reports (Congress: members’ own). {sw(INK)} Dem. {sw("url(#hR2)")} Rep. {sw("url(#hI2)")} ind. States: at least ({fv("state_full", "int")} states searchable in full by employer).</div>'
-           if not SHORT else f'<div class="bs">Width = dollars, except bars with a break. Gifts placed by the receiving committees’ reports. {sw(INK)} D {sw("url(#hR2)")} R {sw("url(#hI2)")} I. States: at least ({fv("state_full", "int")} states searchable in full by employer).</div>')
+    bs_ = (f'<div class="bs">Width = dollars, except bars with a break (drawn shorter). Gifts placed by the receiving committees’ reports (Congress: members’ own). {sw(INK)} Dem. {sw("url(#hR2)")} Rep. {sw("url(#hI2)")} ind. States: at least ({fv("state_full", "int")} states searchable by employer).</div>'
+           if not SHORT else f'<div class="bs">Width = dollars, except bars with a break. Gifts placed by the receiving committees’ reports. {sw(INK)} D {sw("url(#hR2)")} R {sw("url(#hI2)")} I. States: at least ({fv("state_full", "int")} states searchable by employer).</div>')
     flow = (f'<div class="box">{defs2}<div class="bh">Who gave it, kept apart, and where it is now</div>{bs_}{svg}</div>')
     part('pair')
     left = (f'<div class="box" style="margin-top:0"><div class="bh" style="font-size:12.6px">In Congress, on two bases</div>'
