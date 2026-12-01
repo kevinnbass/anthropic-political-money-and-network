@@ -384,21 +384,27 @@ columns: period, person_key, name, name_as_filed, date, gross_usd, other_usd, re
 
 ### data/inputs/congress/research/money-trace-20261126/donor_other_federal_duplicates.tsv
 
-pairs the duplicate rules R1, R1-amend, R2 found and kept as suspected (a check allows exactly these). From `congress/research/money-trace-20261126/donor_other_federal_duplicates.tsv` (congress project, scripts/donor_full.py); extract; not hashed by v5; file time after v5 (2026-12-01T03:55:57Z): changed after v5, v5 bytes not kept; gives the same tables (build --check). 22 rows whose status starts "kept" (the only rows the check reads); columns period, status, rule, committee_id, date, kept_tran_id, other_tran_id, kept_amount, other_amount
+pairs the duplicate rules R1, R1-amend, R2 found and kept as suspected (a check allows exactly these). From `congress/research/money-trace-20261126/donor_other_federal_duplicates.tsv` (congress project, scripts/donor_full.py); extract; not hashed by v5; file time after v5 (2026-12-01T05:14:16Z): changed after v5, v5 bytes not kept; gives the same tables (build --check). 22 rows whose status starts "kept" (the only rows the check reads); columns period, status, rule, committee_id, date, kept_tran_id, other_tran_id, kept_amount, other_amount
 
 columns: period, status, rule, committee_id, date, kept_tran_id, other_tran_id, kept_amount, other_amount
 
 ### data/inputs/congress/research/money-trace-20261126/donor_state.tsv
 
-their state and local gifts (state registers). From `congress/research/money-trace-20261126/donor_state.tsv` (congress project, money trace (research/money-trace-20261126)); same bytes as v5 read.
+their state and local gifts (state registers). From `congress/research/money-trace-20261126/donor_state.tsv` (congress project, money trace (research/money-trace-20261126)); changed after v5 (v5 bytes not kept); gives the same tables (build --check).
 
 columns: state, person_key, name, name_as_filed, date, usd, recipient, office, election, governor, ballot, employer_as_filed, occupation_as_filed, city_as_filed, state_as_filed, identity_class, identity_basis, source, note
 
 ### data/inputs/congress/research/money-trace-20261126/donor_state_coverage.tsv
 
-which state registers were searched, and how far. From `congress/research/money-trace-20261126/donor_state_coverage.tsv` (congress project, money trace (research/money-trace-20261126)); same bytes as v5 read.
+which state registers were searched, and how far. From `congress/research/money-trace-20261126/donor_state_coverage.tsv` (congress project, money trace (research/money-trace-20261126)); changed after v5 (v5 bytes not kept); gives the same tables (build --check).
 
 columns: state, searched, through, source, control, control_pass
+
+### data/inputs/congress/research/money-trace-20261126/donor_state_register_lines.tsv
+
+every state-register line whose employer or occupation names Anthropic, each with one disposition (counted, duplicate, not counted: new person or company). From `congress/research/money-trace-20261126/donor_state_register_lines.tsv` (congress project, scripts/donor_full.py (state register reader)); not hashed by v5; file time after v5 (2026-12-01T05:14:21Z): changed after v5, v5 bytes not kept; gives the same tables (build --check).
+
+columns: state, register, file, line, record_id, filing_id, form, tran_id, name_as_filed, employer, occupation, date, usd, recipient, recipient_id, kind, person_key, tie, disposition, reason, row_source
 
 ### data/inputs/congress/research/money-trace-20261126/donor_superpac.tsv
 
@@ -546,6 +552,7 @@ columns: 2024 F, first_quarter, Q1, 100000.00, 2024-04-22T19:17:07-04:00
 - `sources/pages/help-candidates-and-committees_dates-and-deadlines_2026-reporting-dates_2026-quarterly-filers.html` (whole (government record); the site API key the page embeds in its script (1 place) replaced by a note): https://www.fec.gov/help-candidates-and-committees/dates-and-deadlines/2026-reporting-dates/2026-quarterly-filers/. post-general reports: period ends 11/23/2026, due 12/03/2026
 - `sources/pages/help-candidates-and-committees_dates-and-deadlines_2026-reporting-dates_2026-quarterly-filers.txt` (whole (government record)): https://www.fec.gov/help-candidates-and-committees/dates-and-deadlines/2026-reporting-dates/2026-quarterly-filers/. post-general reports: period ends 11/23/2026, due 12/03/2026
 - `sources/pages/tx-filers.csv` (whole government record with 36 columns removed (street and mailing addresses, postal codes, telephone numbers of filers, treasurers and chairs; city and state kept)): Texas Ethics Commission campaign finance export (filers). filer 00091213, type MPAC, registered name "Anthropic PBC Political Action Committee - Texas"
+- `sources/pages/tx-tec-cover-anthropic-texas-pac.csv` (extract: the 3 cover rows of filer 00091213 (Anthropic PBC Political Action Committee - Texas), 13 columns (no names, addresses or telephone numbers)): https://prd.tecprd.ethicsefile.com/public/cf/public/TEC_CF_CSV.zip. the Texas PAC's reported receipts and expenditures (total contributions, total expenditures, period), to show what it received came from people who list Anthropic
 - `sources/pages/anthropic-donation-public-first-action.jina.txt` (excerpt): https://www.anthropic.com/news/donation-public-first-action. "bringing our total support to $40 million"; "cannot be used to influence the election of any candidate for federal, state, or local office"
 - `sources/pages/anthropic-donate-public-first-action.jina.txt` (excerpt): https://www.anthropic.com/news/donate-public-first-action. "Anthropic is contributing $20 million to Public First Action"
 - `sources/pages/anthropic-donation-public-first-action.html` (excerpt): https://www.anthropic.com/news/donation-public-first-action. page metadata datePublished 2026-07-21; visible date Jul 21, 2026

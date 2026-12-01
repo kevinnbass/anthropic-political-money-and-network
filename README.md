@@ -2,7 +2,7 @@
 
 Two figures, built from public records, and everything needed to build them again: the data, the code, the checks and the audit record.
 
-This is v6. It replaces v5, whose two tall figures are kept in `figures/v5/`; `CHANGES.md` says what changed.
+This is v7. It replaces v6 and v5, whose two tall figures are kept in `figures/v6/` and `figures/v5/`; `CHANGES.md` says what changed.
 
 > **The money card's total is known to be low (Dec. 1, 2026).** A check of the state registers, made after this version, found gifts that this version does not count: about $640,000 more from people who list Anthropic as their employer (read from the state registers line by line), and about $345,000 in Anthropic PBC's own gifts in Illinois, Arkansas and Maryland. The corrected total is about $76.6 million, not $75.6 million. The count of states searchable in full is also being re-derived. A corrected version, independently checked, will replace this one; until then read the $75.6 million as a floor. The network card is not affected.
 
@@ -10,7 +10,7 @@ This is v6. It replaces v5, whose two tall figures are kept in `figures/v5/`; `C
 
 ![The money card](figures/anthropic-political-money-tall.png)
 
-**$75.6 million in political money from four kinds of giver (Anthropic, PACs in its name, its lobbyists, people who list it as employer): 94% dated in the year to Nov. 2, 2026**
+**$76.3 million in political money from four kinds of giver (Anthropic, PACs in its name, its lobbyists, people who list it as employer): 94% dated in the year to Nov. 2, 2026**
 
 - It adds up seven parts, kept apart on the card: people who list Anthropic as their employer, Anthropic PBC's own gifts, the $40 million Anthropic announced for Public First Action, Anthropic's federal lobbying, AnthroPAC, a Texas PAC in Anthropic's name, and the gifts of lobbyists Anthropic hired.
 - A flow figure shows where each part went: members of Congress, parties and joint committees, candidates, super PACs and other PACs, states, the nonprofit, lobbying.
@@ -36,18 +36,18 @@ This is v6. It replaces v5, whose two tall figures are kept in `figures/v5/`; `C
 - The $931 million in grants includes $63.7M that the Survival and Flourishing Fund recommended with no payment record on file; without it, $867.3M. A grant to a group is not money to a member.
 - A lobbying report names a bill, not a position.
 
-## The parts of the $75.6 million
+## The parts of the $76.3 million
 
 | Part | Dollars | In the year Nov. 3, 2025 to Nov. 2, 2026 | First dated | Last dated |
 |---|---|---|---|---|
-| People who list Anthropic as their employer (their own money) | $17,641,848 | $16,877,315 | 2022-10-30 | 2026-10-29 |
+| People who list Anthropic as their employer (their own money) | $18,282,043 | $17,516,510 | 2022-10-30 | 2026-10-29 |
 | Anthropic PBC: gifts in state politics | $6,890,400 | $6,890,400 | 2026-03-23 | 2026-11-02 |
 | Anthropic PBC: announced for Public First Action | $40,000,000 | $40,000,000 | 2026-02-12 | 2026-07-21 |
 | Anthropic PBC: lobbying (its and its firms’ reports) | $9,690,000 | $6,178,696 | 2023-01-01 | 2026-09-30 |
 | AnthroPAC, its federal PAC | $315,750 | $315,750 | 2026-06-29 | 2026-09-30 |
 | Texas PAC in its name | $465,000 | $465,000 | 2026-09-30 | 2026-10-12 |
 | Lobbyists it hired (their own money) | $640,993 | $459,252 | 2023-01-23 | 2026-06-30 |
-| **All seven** | **$75,643,991** | **$71,186,412** |  |  |
+| **All seven** | **$76,284,186** | **$71,825,608** |  |  |
 
 The year runs from Nov. 3, 2025 to Nov. 2, 2026, the last dated dollar. Lobbying is spread evenly over the days of the quarter its report covers. This table is written by `scripts/build_readme.py` from `tables/grand_total_parts.tsv`.
 
@@ -72,7 +72,7 @@ Read `AGENTS.md`. It gives the layout, the one command, how to trace any number 
 
 - FEC reports still to come: post-general reports due Dec. 3, 2026 and year-end reports due Jan. 31, 2027 (FEC page in `sources/pages/`). Lobbying reports after Sept. 30, 2026 and lobbyists' gifts after June 30, 2026 are not yet filed. The figures count what was on file Nov. 26 to 30, 2026.
 - The inputs are a frozen snapshot. The project's tables have changed since; `data/inputs/MANIFEST.tsv` says which inputs changed after these figures were built, and which one was reconstructed.
-- IRS Form 8872 cross-check (v6; `tables/people_527_crosscheck.tsv`, rule in `tools/crosscheck_527.py`; nothing from it is added to any total). Of 39 Form 8872 lines whose employer box names Anthropic, 7 ($859,000) are already counted, each exactly once: 1 through members (donor_gifts.tsv); 6 through state (donor_state.tsv). 32 ($167,216) have no counted line: 27 ActBlue Non-Federal conduit copies ($65,466), for which no summed state line was found (ActBlue Non-Federal passes gifts on to state and local recipients; the gift passed on may be to a recipient in a state not searched), and these gifts to the filing group: Nicholas Joseph to Democratic Governors Association, 2026-09-08, $100,000; Douglas Wilson to Run for Something PAC, 2023-12-31, $1,000; Samuel Bowman to Swing Left Non-Federal, 2024-02-06, $300; Peter Gebauer to The Arena 527, 2024-03-05, $300; Peter Gebauer to The Arena 527, 2024-06-25, $150. They are listed, not added. Nicholas Joseph’s $100,000 is also on Minnesota’s register (DGA Victory Fund, Sept. 8, 2026, "Joseph, Nicolas", employer Anthropic) but not in `donor_state.tsv`; it is left for the project’s ruling. Checks X5 (no Form 8872 line summed on top of its register line), X7 (no gift summed once per register: multi-state committees such as the DGA Victory Fund, filed in several states, are one line) and X8 (the company’s own Form 8872 gifts summed once; the DGA’s $750,000 once) pass, each with a planted fault that fails. IRS Form 8872 has been read for people only in reports posted after March 2026 (and the few earlier lines above); earlier reports are not read.
+- IRS Form 8872 cross-check (v6; `tables/people_527_crosscheck.tsv`, rule in `tools/crosscheck_527.py`; nothing from it is added to any total). Of 39 Form 8872 lines whose employer box names Anthropic, 8 ($959,000) are already counted, each exactly once: 1 through members (donor_gifts.tsv); 7 through state (donor_state.tsv). 31 ($67,216) have no counted line: 27 ActBlue Non-Federal conduit copies ($65,466), for which no summed state line was found (ActBlue Non-Federal passes gifts on to state and local recipients; the gift passed on may be to a recipient in a state not searched), and these gifts to the filing group: Douglas Wilson to Run for Something PAC, 2023-12-31, $1,000; Samuel Bowman to Swing Left Non-Federal, 2024-02-06, $300; Peter Gebauer to The Arena 527, 2024-03-05, $300; Peter Gebauer to The Arena 527, 2024-06-25, $150. They are listed, not added. Checks X5 (no Form 8872 line summed on top of its register line), X7 (no gift summed once per register: multi-state committees such as the DGA Victory Fund, filed in several states, are one line) and X8 (the company’s own Form 8872 gifts summed once; the DGA’s $750,000 once) pass, each with a planted fault that fails. IRS Form 8872 has been read for people only in reports posted after March 2026 (and the few earlier lines above); earlier reports are not read.
 - On the network card, open in the project's tables and not yet applied (the tables have not changed; the card will be rebuilt when they do): one grant of $750,000 (GR2172, Future of Life Institute to the Federation of American Scientists) that a review found to be a payment of an award already counted (GR251); three more, $11,790,000 (GR2129, GR2130, GR2150, Good Ventures to Redwood Research), proposed as such and not yet reviewed. Either would lower the printed network grants figure, $931M (headline, mechanism panel, footer), by up to $12.54M. And Reed Hastings's $200,000 gift to the Democratic Governors Association (Sept. 21, 2026, IRS Form 8872) is not yet in the tables: if counted it would move his printed $1.0M.
 - Audit record: two independent reads of each card and one confirm-only pass, each finding with one written disposition:
 
@@ -98,6 +98,6 @@ Open an issue on this repository. Name the card, the number or sentence as print
 - `figures/`: the two figures; `figures/variants/`: the same cards cut short and square (same build, same checks).
 - `data/inputs/`: the frozen inputs, with `MANIFEST.tsv`. `sources/`: saved pages and filings, with `SOURCES.tsv`.
 - `tables/`, `build/`: what the build writes. `tools/`: the build. `scripts/`: the documents and the snapshot.
-- `figures/v5/`: the v5 tall figures, replaced by v6.
-- `docs/`: `METHOD.md` (the counting rules), `NUMBER_SOURCES.tsv`, `DATA.md`, `CHECKS.md`, `ROUNDS.md`, `CLEAN_CLONE_CHECK.txt`. `audit/`: the audit record. `CHANGES.md`: v1 to v6.
+- `figures/v5/`, `figures/v6/`: the v5 and v6 tall figures, replaced by v7.
+- `docs/`: `METHOD.md` (the counting rules), `NUMBER_SOURCES.tsv`, `DATA.md`, `CHECKS.md`, `ROUNDS.md`, `CLEAN_CLONE_CHECK.txt`. `audit/`: the audit record. `CHANGES.md`: v1 to v7.
 - Licence: see `NOTICE`.

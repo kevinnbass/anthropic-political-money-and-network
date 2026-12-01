@@ -34,7 +34,7 @@ Anthropic's federal PAC: its contributions as its own FEC reports list them, net
 
 ### The Texas PAC in Anthropic's name ({{f1:gt_txpac:usd}})
 
-Registered with the Texas Ethics Commission as "Anthropic PBC Political Action Committee - Texas" (`sources/pages/tx-filers.csv`). Who funded it is not in the records held.
+Registered with the Texas Ethics Commission as "Anthropic PBC Political Action Committee - Texas" (`sources/pages/tx-filers.csv`). Who funded it: its own reports show {{f1:tx_rep_in:usd}} received through {{f1:tx_rep_through:dlong}}, all from people who list Anthropic (v7; v1 to v6 said who funded it was not in the records held).
 
 ### Lobbyists' own gifts ({{f1:gt_lobbyists:usd}})
 
@@ -45,6 +45,9 @@ A lobbyist counts only for a gift made in a quarter for which a filing names tha
 - The year runs {{f1:win_year_start:dlong}} to {{f1:end_date:dlong}} (the last dated dollar); {{f1:gt_year_share:pct0}} of the total is dated in it, {{f1:gt_year_nopfa_share:pct0}} without the {{f1:pfa_announced:mil0}}.
 - States are a floor ("at least"): state registers searched in full: {{BLOCK:STATES_FULL}}; in part: {{BLOCK:STATES_PART}}; not searchable: {{BLOCK:STATES_BLOCKED}} (`donor_state_coverage.tsv`). {{BLOCK:STATES_NOTE}}
 - Gifts to section 527 groups filed with the IRS (Form 8872; v6): people's gifts are counted from the registers in the giver tables (FEC, state). Form 8872 lines whose employer box names Anthropic are cross-checked against the summed lines, never added (`tools/crosscheck_527.py`): a line matches a summed line with the same name key (surname, first given name), amount within $1, date within 10 days (the registers date a gift differently: Sept. 17 on the IRS report, Sept. 21 on the state registers for one DGA gift), and the same recipient (a shared significant word or the initials: Democratic Governors Association = DGA Victory Fund); an ActBlue Non-Federal conduit copy matches a summed state line of any recipient. Checks X5, X7 and X8 hold the rule with planted faults. A gift to a committee filed in several states (the DGA Victory Fund in Michigan, Minnesota and Pennsylvania) is one line in `donor_state.tsv`, its states joined (MI;MN;PA), and is summed once.
+- The company's own PACs (v7): money given INTO AnthroPAC or the Texas PAC ("Anthropic PBC Political Action Committee - Texas") is not in the people part; the PACs' gifts OUT are counted, as their own parts. So a dollar is counted once, where it leaves the PAC. This is the rule the card has applied to AnthroPAC since v1 (people's gifts to it are class "anthropac", not summed: {{f1:of_anthropac:usd}}); v7 applies it to the Texas PAC ({{f1:state_into_ownpac:usd}} from counted givers, not summed). The company's own gifts into its Georgia and Tennessee PACs are counted as gifts in, and the Tennessee PAC's gifts out ({{f1:co_tn_paidout:usd}}) are not added. Check X9.
+- Who funded the Texas PAC (v7): its reports to the Texas Ethics Commission (the reports in force; the corrected November report replaces the first) show {{f1:tx_rep_in:usd}} received through {{f1:tx_rep_through:dlong}} and {{f1:tx_rep_out:usd}} spent; the state-register lines into it are {{f1:tx_in_people:usd}} from people who list Anthropic and {{f1:tx_in_company:usd}} from the company. Check X10.
+- Not counted (v7): {{f1:nc_state_usd:usd}} in {{f1:nc_state_lines:int}} state-register lines from {{f1:nc_state_n:int}} people who list Anthropic but are not in the giver table (no gift to a member or federal candidate), less their gifts into the company's own PACs (`donor_state_register_lines.tsv`, disposition "not counted: new person"). Check X11.
 
 ### Not counted, or not seen
 

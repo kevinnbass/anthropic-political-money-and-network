@@ -13,7 +13,7 @@ LDA_DIR         Senate LDA API responses for client "anthropic", fetched for thi
 
 Writes data/inputs/** with data/inputs/MANIFEST.tsv, and sources/** with sources/SOURCES.tsv. Queries the lake twice
 (lake-psql, read-only role) for the Senate LDA rows the build and the checks read."""
-import csv, datetime, hashlib, html, json, os, re, shutil, subprocess, sys
+import csv, io, datetime, hashlib, html, json, os, re, shutil, subprocess, sys
 from pathlib import Path
 
 csv.field_size_limit(10 ** 9)
@@ -89,6 +89,11 @@ with open(_dest, 'w', newline='', encoding='utf-8') as fh:
                         lineterminator='\n', extrasaction='ignore'); _w.writeheader(); _w.writerows(_d)
 manifest(_dest, DUP, 'pairs the duplicate rules R1, R1-amend, R2 found and kept as suspected (a check allows exactly these)', 'congress project, scripts/donor_full.py',
          'extract; ' + time_status(DUP), f'{len(_d)} rows whose status starts "kept" (the only rows the check reads); columns period, status, rule, committee_id, date, kept_tran_id, other_tran_id, kept_amount, other_amount')
+# v7: every state-register line whose employer or occupation names Anthropic, with its disposition (donor_full's register reader, GAPS G347).
+# The build reads it for the Texas PAC's receipts and the not-counted people; it has no address column (checked by the address scan).
+copy(MT / 'donor_state_register_lines.tsv', 'congress/research/money-trace-20261126/donor_state_register_lines.tsv',
+     'every state-register line whose employer or occupation names Anthropic, each with one disposition (counted, duplicate, not counted: new person or company)',
+     'congress project, scripts/donor_full.py (state register reader)')
 copy(MT / 'db_csv/identity_same_name_test.csv', 'congress/research/money-trace-20261126/db_csv/identity_same_name_test.csv',
      'same-name pairs of people tested for identity: verdict proven one, or not established (kept apart)', 'congress project, money trace (GAPS G318)')
 copy(CONG / 'research/roster_serving.csv', 'congress/research/roster_serving.csv', 'the 533 members serving on 2026-11-26 (House Clerk and Senate lists)', 'congress pack')
@@ -280,6 +285,20 @@ for name in ('fec-contribution-limits-2025-2026.html', 'help-candidates-and-comm
     (SRC / 'pages' / name).write_text(t2, encoding='utf-8')
     src_row('pages/' + name, r['url'], r['fetched_utc'], r['how'] + ('' if name.endswith(('.html', '.csv')) else ' (text of the page)'), r['what the card takes from it'],
             'whole (government record)' + (f'; the site API key the page embeds in its script ({nk} place) replaced by a note' if nk else ''), sha(whole), len(whole))
+# v7: the Texas PAC's own report covers (TEC bulk export, cover.csv): what it reports received and spent. Columns kept: no names, addresses or phones.
+import zipfile
+_TZ = MT / 'lanes/sweep-state-money/pages/tx-tec.zip'
+_cols = ['recordType', 'formTypeCd', 'reportInfoIdent', 'receivedDt', 'infoOnlyFlag', 'filerIdent', 'filerName', 'reportTypeCd1', 'periodStartDt', 'periodEndDt',
+         'totalContribAmount', 'totalExpendAmount', 'contribsMaintainedAmount']
+with zipfile.ZipFile(_TZ) as z, z.open('cover.csv') as fh:
+    _r = csv.DictReader(io.TextIOWrapper(fh, encoding='utf-8', errors='replace'))
+    _rows = [x for x in _r if x['filerIdent'] == '00091213']
+with open(SRC / 'pages' / 'tx-tec-cover-anthropic-texas-pac.csv', 'w', newline='', encoding='utf-8') as fh:
+    _w = csv.DictWriter(fh, _cols, lineterminator='\n', extrasaction='ignore'); _w.writeheader(); _w.writerows(_rows)
+_wb = _TZ.read_bytes()
+src_row('pages/tx-tec-cover-anthropic-texas-pac.csv', 'https://prd.tecprd.ethicsefile.com/public/cf/public/TEC_CF_CSV.zip', ftime(_TZ), 'bulk export saved by the congress project (lanes/sweep-state-money/pages/tx-tec.zip); cover.csv rows of filer 00091213',
+        "the Texas PAC's reported receipts and expenditures (total contributions, total expenditures, period), to show what it received came from people who list Anthropic",
+        f'extract: the {len(_rows)} cover rows of filer 00091213 (Anthropic PBC Political Action Committee - Texas), {len(_cols)} columns (no names, addresses or telephone numbers)', sha(_wb), len(_wb))
 HT = [h for h in sorted((V5 / 'build').glob('card-*.html'))]
 QUOTES = sorted({q for h in HT for q in re.findall(r'“([^”]*)”', collapse(html.unescape(re.sub(r'<[^>]+>', ' ', re.sub(r'<style.*?</style>', ' ', h.read_text(encoding='utf-8'), flags=re.S)))))})
 EX = [

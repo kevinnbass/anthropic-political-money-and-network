@@ -7,12 +7,13 @@ import csv, hashlib, json, re, collections
 from pathlib import Path
 from datetime import date
 import sys; sys.path.insert(0, str(Path(__file__).resolve().parent))
-from paths import ROOT, T, M, REPO, LAKE  # noqa: E402
+from paths import ROOT, T, M, REPO, LAKE, SRC  # noqa: E402
 T.mkdir(parents=True, exist_ok=True)
 IN = {
  'donor_gifts': M / 'donor_gifts.tsv', 'card_totals': M / 'card_totals.tsv', 'rankings': M / 'rankings.tsv',
  'donors': M / 'donors.tsv', 'donor_other_federal': M / 'donor_other_federal.tsv', 'donor_superpac': M / 'donor_superpac.tsv',
  'donor_state': M / 'donor_state.tsv', 'donor_state_coverage': M / 'donor_state_coverage.tsv',
+ 'donor_state_register_lines': M / 'donor_state_register_lines.tsv',
  'anthropac_gifts': M / 'network' / 'anthropac_gifts.tsv', 'lob_named': M / 'lobbyists' / 'lob_named.tsv',
  'network_receipts': M / 'network' / 'receipts.tsv', 'network_members': M / 'network' / 'members_summary.tsv',
  'lobbying_spend': REPO / 'lobbying' / 'rows' / 'lobbying_spend.tsv', 'pfa_funding': REPO / 'ads_key' / 'rows' / 'pfa_funding.tsv',
@@ -218,7 +219,14 @@ SP2 = sum(f(r['other_usd']) for r in rd('donor_superpac') if r['period'] == '202
 fact('superpac_second_way', SP2, 'donor_superpac.tsv', 'same filter, 2025-26')
 # ------------------------------------------------------------ 5. state races
 ST = rd('donor_state')
-STk = [r for r in ST if r['identity_class'] == 'firm' and anth(r['employer_as_filed'])]
+STk_all = [r for r in ST if r['identity_class'] == 'firm' and anth(r['employer_as_filed'])]
+# v7: gifts INTO the company's own PACs are not in the people part, as for AnthroPAC since v1 (class 'anthropac' is not summed): the PAC's gifts
+# out are counted (AnthroPAC; the Texas PAC), so the same money is counted once, where it leaves the PAC
+OWNPAC = re.compile(r'ANTHROPIC PBC POLITICAL ACTION', re.I)
+STk = [r for r in STk_all if not OWNPAC.search(r['recipient'])]
+ST_OWN = [r for r in STk_all if OWNPAC.search(r['recipient'])]
+fact('state_into_ownpac', sum(f(r['usd']) for r in ST_OWN), 'donor_state.tsv', "people's gifts into the company's own state PACs (the Texas PAC): not in the people part; the PAC's gifts out are counted")
+fact('state_into_ownpac_n', len(ST_OWN), 'donor_state.tsv', 'their rows')
 fact('state_usd', sum(f(r['usd']) for r in STk), 'donor_state.tsv', 'firm, employer Anthropic as filed')
 fact('state_lines', len(STk), 'donor_state.tsv', 'rows')
 sts = set()
@@ -323,7 +331,36 @@ fact('co_ballot', pbc('ballot measures'), 'outside/company_read.tsv', 'Anthropic
 fact('co_cands', pbc('state or local candidates and other committees'), 'outside/company_read.tsv', 'Anthropic PBC, state or local candidates and other committees')
 fact('co_ownpacs', pbc('into its own state PACs (Georgia)') + pbc('into its own state PACs (Tennessee)'), 'outside/company_read.tsv', 'Anthropic PBC into its own state PACs (Georgia, Tennessee)')
 fact('co_tn_paidout', CO[('Anthropic PBC Tennessee PAC (12384)', 'paid out by its state PACs (Tennessee)')], 'outside/company_read.tsv', 'its Tennessee PAC paid out (not added: the same money)')
-fact('co_tx_pac', CO[('AnthroPAC (state filings)', 'paid out by its state PACs (Texas)')], 'outside/company_read.tsv', 'its Texas state PAC paid out (who funded it: not in the lines held)')
+fact('co_tx_pac', CO[('AnthroPAC (state filings)', 'paid out by its state PACs (Texas)')], 'outside/company_read.tsv', 'its Texas state PAC paid out')
+# v7: who funded the Texas PAC, from the Texas register (donor_state_register_lines.tsv: lines naming Anthropic as employer, and lines filed by the company);
+# duplicates (a report superseded by its corrected report) left out
+RL = rd('donor_state_register_lines')
+TXIN = [r for r in RL if r['state'] == 'TX' and OWNPAC.search(r['recipient']) and not r['disposition'].startswith('duplicate')]
+_co = lambda r: r['disposition'].startswith('not counted: company')
+fact('tx_in_people', sum(f(r['usd']) for r in TXIN if not _co(r)), 'donor_state_register_lines.tsv', 'into the Texas PAC from people who list Anthropic (Texas register)')
+fact('tx_in_counted', sum(f(r['usd']) for r in TXIN if r['disposition'].startswith('counted')), 'donor_state_register_lines.tsv', 'of it, from counted givers (= state_into_ownpac)')
+fact('tx_in_new', sum(f(r['usd']) for r in TXIN if r['disposition'].startswith('not counted: new person')), 'donor_state_register_lines.tsv', 'of it, from people not in the giver table')
+fact('tx_in_company', sum(f(r['usd']) for r in TXIN if _co(r)), 'donor_state_register_lines.tsv', 'into the Texas PAC from the company (lines filed by Anthropic PBC)')
+fact('tx_in_n', len({r['name_as_filed'].upper() for r in TXIN if not _co(r)}), 'donor_state_register_lines.tsv', 'distinct names giving into the Texas PAC')
+fact('tx_in_last', max(r['date'] for r in TXIN), 'donor_state_register_lines.tsv', 'last gift into the Texas PAC on the register read')
+# its own report covers (TEC cover.csv extract): the reports in force (infoOnlyFlag N: the corrected November report replaces the first)
+TXC = [r for r in csv.DictReader(open(SRC / 'pages' / 'tx-tec-cover-anthropic-texas-pac.csv', newline='', encoding='utf-8')) if r['infoOnlyFlag'] == 'N']
+fact('tx_rep_in', sum(f(r['totalContribAmount']) for r in TXC), 'sources/pages/tx-tec-cover-anthropic-texas-pac.csv', "the Texas PAC's reported contributions received (reports in force)")
+fact('tx_rep_out', sum(f(r['totalExpendAmount']) for r in TXC), 'sources/pages/tx-tec-cover-anthropic-texas-pac.csv', 'its reported expenditures')
+_pe = max(r['periodEndDt'] for r in TXC); fact('tx_rep_through', f'{_pe[:4]}-{_pe[4:6]}-{_pe[6:]}', 'sources/pages/tx-tec-cover-anthropic-texas-pac.csv', 'end of the last period reported')
+fact('tx_all_people', int(abs(sum(f(r['totalContribAmount']) for r in TXC) - sum(f(r['usd']) for r in TXIN if not _co(r))) < 0.01), 'derived',
+     '1 when every dollar the PAC reports received is a line from a person who lists Anthropic')
+assert CO[('AnthroPAC (state filings)', 'paid out by its state PACs (Texas)')] <= sum(f(r['usd']) for r in TXIN), "the Texas PAC gave out more than came in on the register read"
+# v7: people on the state registers who list Anthropic but are not in the giver table (they gave to no member or federal candidate): not counted
+def _nk(n):
+    n = re.sub(r'[^A-Za-z, \-]', ' ', n or '').upper().strip()
+    if ',' in n: last, first = n.split(',', 1)
+    else: parts = n.split(); last, first = (parts[-1], ' '.join(parts[:-1])) if parts else ('', '')
+    return re.sub(r'\s+', ' ', last.strip()) + ',' + ((first.split() or [''])[0])
+NC = [r for r in RL if r['disposition'].startswith('not counted: new person') and not OWNPAC.search(r['recipient'])]
+fact('nc_state_usd', sum(f(r['usd']) for r in NC), 'donor_state_register_lines.tsv', 'not counted: new person, less gifts into the company\'s own PACs')
+fact('nc_state_n', len({_nk(r['name_as_filed']) for r in NC}), 'donor_state_register_lines.tsv', 'distinct people (surname, first given name)')
+fact('nc_state_lines', len(NC), 'donor_state_register_lines.tsv', 'their lines')
 fact('co_total', sum(v for (g, c), v in CO.items() if g == 'Anthropic PBC'), 'outside/company_read.tsv', 'every confirmed/corrected Anthropic PBC line')
 fact('co_lines', sum(n for (g, c), n in CON.items() if g == 'Anthropic PBC'), 'outside/company_read.tsv', 'lines')
 fact('co_first', min(r['date'] for r in CR if r['giver_group'] == 'Anthropic PBC'), 'outside/company_read.tsv', 'first'); fact('co_last', max(r['date'] for r in CR if r['giver_group'] == 'Anthropic PBC'), 'outside/company_read.tsv', 'last')

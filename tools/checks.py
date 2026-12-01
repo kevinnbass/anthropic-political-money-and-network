@@ -399,8 +399,9 @@ mk1('M9 bars drawn shorter are marked and said once; distinct state labels', ('e
     lambda t, hh, v: ('except bars with a break' not in t or 'State, local candidates, parties' not in t or 'Gov., AG, legislative groups' not in t or "Governors’, AGs’ groups" in t) and 'fault')
 mk1('M10 one rounding rule, half up', ('$1.3M Ballot', '$1.2M Ballot'),
     lambda t, hh, v: (BC.FMT['mk'](1250000) != '$1.3M' or BC.FMT['mk'](F1['co_ballot']) not in t or re.search(r'\$\d+\.\d\dM', t)) and 'fault')
-mk1('M11 sources dated Nov. 26–30; short and square carry the Texas PAC and who-is-counted limits', ('Nov. 26–30', 'Nov. 26'),
-    lambda t, hh, v: ('Nov. 26–30, 2026' not in t or 'Who funded the Texas PAC is not in the records held' not in t.replace('who funded its', 'Who funded the Texas PAC is not in the records held') and v != '' or (v != '' and 'Counted: people who gave to a member or candidate' not in t)) and 'fault')
+mk1('M11 sources dated Nov. 26–30; every variant says who funded the Texas PAC (v7: from its reports) and short and square who is counted', ('Nov. 26–30', 'Nov. 26'),
+    lambda t, hh, v: ('Nov. 26–30, 2026' not in t or (v != '' and 'Texas PAC: ' not in t) or (v == '' and 'its reports show' not in t) or 'from people who list Anthropic' not in t
+                      or 'not in the records held' in t or (v != '' and 'Counted: people who gave to a member or candidate' not in t)) and 'fault')
 def m12(plant):
     h = (HERE / 'pages/anthropic-donation-public-first-action.html').read_text(errors='ignore')
     if plant: h = h.replace('2026-07-21', '2026-07-30')
@@ -421,8 +422,8 @@ def v2(plant):
     one_each = len(dup) <= 2 and len({(r['person_key'], r['date']) for r in dup}) == len(dup)
     O = rd(M / 'donor_other_federal.tsv')
     ref = [r for r in O if r['person_key'] == 'GALLIVAN,MATT' and f(r['other_usd']) == -512.0]
-    ok = one_each and abs(sum(f(r['usd']) for r in K) - F1['state_usd']) < 0.01 and F1['of_other'] == -512.0 and len(ref) == 1
-    return ok, f'state lines {len(K)}, sum {sum(f(r["usd"]) for r in K):,.2f} = state_usd; ruled pairs listed once ({len(dup)} lines); -$512 refund netted (of_other {F1["of_other"]})'
+    ok = one_each and abs(sum(f(r['usd']) for r in K) - F1['state_usd'] - F1['state_into_ownpac']) < 0.01 and F1['of_other'] == -512.0 and len(ref) == 1
+    return ok, f'state lines {len(K)}, sum {sum(f(r["usd"]) for r in K):,.2f} = state_usd + gifts into its own PACs (v7, not summed); ruled pairs listed once ({len(dup)} lines); -$512 refund netted (of_other {F1["of_other"]})'
 check('V2 state-pair rulings applied (one line each) and the -$512 refund netted', v2, plant=True)
 PG = rd(T / 'pfa_gave.tsv')
 mk1('V3/X1 the six recipients reported Public First Action’s gifts (subject is the recipients), on every variant', ('political committees reported', 'political committees received'),
@@ -592,6 +593,48 @@ def x8(plant):
     ok = not bad and abs(dga - dga8872) < 0.01
     return ok, f"the company's Form 8872 gifts each summed once in company_read.tsv (or held there as qualified: GOPAC); DGA summed {dga:,.0f} = its Form 8872 lines {dga8872:,.0f}; {bad[:3] or 'no exception'}"
 check('X8 the company\u2019s own Form 8872 gifts are summed once (DGA $750,000 once)', x8, plant=True)
+
+# ---- v7: the company's own PACs counted once; the Texas PAC's funders; the people not counted (X9-X11)
+OWNPAC_RE = re.compile(r'ANTHROPIC PBC POLITICAL ACTION|ANTHROPAC|C00946111', re.I)
+GP = {r['part']: f(r['usd']) for r in rd(T / 'grand_total_parts.tsv')}
+def x9(plant):
+    S = XC.load_summed()
+    if plant:   # a gift into the Texas PAC put back in the people part, while the PAC's gifts out stay counted
+        r0 = next(r for r in rd(M / 'donor_state.tsv') if 'Political Action Committee - Texas' in r['recipient'])
+        S = S + [dict(route='state (donor_state.tsv)', person_key=r0['person_key'], _k=r0['person_key'], name_as_filed=r0['name_as_filed'], date=r0['date'], usd=r0['usd'],
+                      recipient=r0['recipient'], recipient_id='', state=r0['state'], pointer='planted')]
+    into = [x for x in S if OWNPAC_RE.search(x['recipient'] + ' ' + x['recipient_id'])]
+    ofed = [r for r in rd(M / 'donor_other_federal.tsv') if OWNPAC_RE.search(r['recipient_name'] + ' ' + r['recipient_id'])]
+    out_counted = GP['anthropac'] > 0 and abs(GP['txpac'] - F1['co_tx_pac']) < 0.01
+    # the company's own gifts into its Georgia and Tennessee PACs are counted as gifts in; their PACs' gifts out are not added (one or the other)
+    co_once = F1['co_tn_paidout'] > 0 and abs(GP['company'] - F1['co_total']) < 0.01
+    ok = not into and out_counted and co_once and abs(sum(f(x['usd']) for x in S) - GP['people']) < 0.01
+    return ok, (f"summed people lines into the company's own PACs: {len(into)}; people's gifts into AnthroPAC on file {len(ofed)} lines, not summed (class anthropac); "
+                f"PACs' gifts out counted: AnthroPAC {GP['anthropac']:,.0f}, Texas PAC {GP['txpac']:,.0f}; gifts into the Texas PAC not summed {F1['state_into_ownpac']:,.0f}; "
+                f"company into its Georgia and Tennessee PACs counted in, Tennessee PAC's {F1['co_tn_paidout']:,.0f} out not added")
+check('X9 no dollar is counted both as a gift into one of the company\u2019s own PACs and as that PAC\u2019s gift out', x9, plant=True)
+def x10(plant):
+    RL = rd(M / 'donor_state_register_lines.tsv')
+    tx = [r for r in RL if r['state'] == 'TX' and 'Political Action Committee - Texas' in r['recipient'] and not r['disposition'].startswith('duplicate')]
+    ppl = sum(f(r['usd']) for r in tx if not r['disposition'].startswith('not counted: company')); co = sum(f(r['usd']) for r in tx if r['disposition'].startswith('not counted: company'))
+    cov = [r for r in csv.DictReader(open(SRC / 'pages' / 'tx-tec-cover-anthropic-texas-pac.csv', newline='', encoding='utf-8')) if r['infoOnlyFlag'] == 'N']
+    rep = sum(f(r['totalContribAmount']) for r in cov) + (1000 if plant else 0); out = sum(f(r['totalExpendAmount']) for r in cov)
+    cnt = sum(f(r['usd']) for r in tx if r['disposition'].startswith('counted'))
+    printed = [v for v in ('', '-short', '-square') if 'all from people who list Anthropic' in card_text(HTML[('1', v)])]
+    ok = abs(rep - ppl - co) < 0.01 and co == 0 and abs(out - F1['co_tx_pac']) < 0.01 and abs(cnt - F1['state_into_ownpac']) < 0.01 and len(printed) == 3
+    return ok, (f"Texas PAC reports {rep:,.0f} received, {out:,.0f} spent; register lines into it: people {ppl:,.0f} (counted givers {cnt:,.0f}), company {co:,.0f}; "
+                f"'all from people who list Anthropic' printed on {len(printed)} of 3")
+check('X10 the Texas PAC\u2019s reported receipts are all lines from people who list Anthropic, as the cards say', x10, plant=True)
+def x11(plant):
+    RL = rd(M / 'donor_state_register_lines.tsv'); S = XC.load_summed()
+    nc = [r for r in RL if r['disposition'].startswith('not counted: new person') and 'Political Action Committee - Texas' not in r['recipient']]
+    keys = {XC.key(r['name_as_filed']) for r in nc}
+    if plant: S = S + [dict(S[0], _k=next(iter(keys)))]
+    summed_keys = {x['_k'] for x in S}
+    both = sorted(keys & summed_keys)
+    ok = not both and abs(sum(f(r['usd']) for r in nc) - F1['nc_state_usd']) < 0.01 and len(keys) == F1['nc_state_n']
+    return ok, f"not counted: {len(nc)} lines, {sum(f(r['usd']) for r in nc):,.2f}, {len(keys)} people; of them among the summed people: {both or 'none'}"
+check('X11 the people not counted are in no summed line, and their figure is computed from the register lines', x11, plant=True)
 
 n_ok = sum(1 for r in RESULTS if r[1]); n_bad = len(RESULTS) - n_ok; ctl = [r[3] for r in RESULTS if r[3] is not None]
 line = f'checks: PASS {n_ok} FAIL {n_bad} (controls caught {sum(ctl)} of {len(ctl)})'

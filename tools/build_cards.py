@@ -35,6 +35,7 @@ FMT = {'usd': lambda v: f'${float(v):,.0f}', 'M1': lambda v: M(v, 1), 'M2': lamb
        'mtxt': lambda v: str(v).replace('M', ' million'),
        'mon': lambda v: f'{MON[int(str(v)[5:7]) - 1].rstrip(".")}' if str(v)[5:7] != '09' else 'September',
        'dlong': lambda v: (lambda d: f'{MON[d.month - 1]} {d.day}, {d.year}')(date.fromisoformat(str(v))),
+       'dshort': lambda v: (lambda d: f'{MON[d.month - 1]} {d.day}')(date.fromisoformat(str(v))),
        'monyr': lambda v: f'{MON[int(str(v)[5:7]) - 1]} {str(v)[:4]}',
        'word_cap': lambda v: ['Zero', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten'][int(float(v))],
        'utc': lambda v: (lambda d: f'{MON[d.month - 1]} {d.day}, {str(v)[11:16]} UTC')(date.fromisoformat(str(v)[:10]))}
@@ -252,6 +253,11 @@ def stack(parts, h=13, labels=None):
 def pfa_line():
     return (f'{fv("pfa_gave_n", "word_cap")} political committees reported {fv("pfa_gave_usd", "mk")} from Public First Action (their FEC reports, {fv("pfa_gave_first", "dlong")}–{fv("pfa_gave_last", "dlong")}); '
             f'no filing shows whose money paid for what.')
+def nc_line(short=False):
+    if short: return f'Not counted: {fv("nc_state_usd", "mk")} of state gifts by {fv("nc_state_n", "int")} more people who list Anthropic.'
+    return f'Not counted: {fv("nc_state_usd", "mk")} from {fv("nc_state_n", "int")} more people who list Anthropic, no gift to a member or federal candidate.'
+def tx_line():
+    return f'Texas PAC: {fv("tx_rep_in", "mk")} in to {fv("tx_rep_through", "dshort")}, {"all" if F1["tx_all_people"] == 1 else "not all"} from people who list Anthropic; {fv("co_tx_pac", "mk")} out.'
 def parts_grid():
     def cellp(k): return cell('grand_total_parts.tsv', {'part': k}, 'usd', 'mk')
     gifts = [('people who list Anthropic as their employer' if not SHORT else 'people who list it as employer', f'{fv("people_all_n", "int")} names as filed', cellp('people'), ACC, ''),
@@ -261,10 +267,10 @@ def parts_grid():
     other = [('announced for Public First Action, a nonprofit (Feb. 12, July 21, 2026)',
               f'Anthropic: it “cannot be used to influence the election of any candidate”; no filing shows it paid', cellp('pfa'), OCHRE, 'h'),
              ('federal lobbying, 2023 to Sept. 2026', f'2023 {fv("lob_spend_2023", "mk")} (its firm) · 2024 {fv("lob_spend_2024y", "mk")} · 2025 {fv("lob_spend_2025y", "mk")} · 2026 {fv("lob_spend_2026y", "mk")} (its own reports, incl. its firms)', cellp('lobbying'), OLIVE, 'h')]
-    def tile(a, b, v, c, h_, keep_b=False):
+    def tile(a, b, v, c, h_, keep_b=False, span=False, rows=False):
         bt = f'3px solid {c}' if not h_ else f'3px dashed {c}'
         if SHORT and not keep_b: b = ''
-        return (f'<div style="border-top:{bt};padding-top:3px"><div style="font-family:\'Noto Serif\',serif;font-weight:700;font-size:15.5px;line-height:1.05">{v}</div>'
+        return (f'<div style="border-top:{bt};padding-top:3px{";grid-row:2/span 2" if span else ";grid-row:1/span 2" if rows else ""}"><div style="font-family:\'Noto Serif\',serif;font-weight:700;font-size:15.5px;line-height:1.05">{v}</div>'
                 f'<div style="font-size:8.6px;line-height:1.25;color:#4A4843;margin-top:2px">{a}' + (f'<br><span style="color:#5E5A52">{b}</span>' if b else '') + '</div></div>')
     sub_ = (f'Without the {fv("pfa_announced", "mil0")} announced for a nonprofit, {fv("gt_year_nopfa_share", "pct0")} is dated in that year. '
             'Floors: lobbying after Sept. 30, lobbyists’ gifts after June 30 not yet filed.')
@@ -273,9 +279,15 @@ def parts_grid():
         return (f'<div class="dek" style="margin-top:3px">{sub_}</div>'
                 f'<div style="display:grid;grid-template-columns:1fr 0.9fr 0.8fr 0.75fr 1.9fr 1fr;column-gap:7px;margin-top:6px">'
                 f'<div class="sh" style="grid-column:1/5;margin:0">Gifts to candidates, parties and committees: {fv("gt_gifts", "mk")}</div><div class="sh" style="grid-column:5/7;margin:0">The company’s other money: {g_}</div>'
-                + ''.join(tile(*x) for x in gifts) + tile(*other[0], keep_b=True) + tile(*other[1]) + '</div>')
+                + ''.join(tile(*x) for x in gifts) + tile(*other[0], keep_b=True, span=True) + tile(*other[1], span=True)
+                # v7: the not-counted people's line sits under the four gift tiles (moved from the foot, which had no room)
+                + f'<div style="grid-column:1/5;grid-row:3;font-size:8.6px;line-height:1.25;color:#4A4843;margin-top:3px">{nc_line()}</div></div>')
     return (f'<div class="dek" style="margin-top:4px">{sub_}</div>'
-            f'<div class="sh" style="margin-top:7px">Gifts to candidates, parties and committees: {fv("gt_gifts", "mk")}</div><div style="display:grid;grid-template-columns:1.2fr 1fr 1fr 0.95fr;gap:6px">' + ''.join(tile(*x) for x in gifts) + '</div>'
+            f'<div class="sh" style="margin-top:7px">Gifts to candidates, parties and committees: {fv("gt_gifts", "mk")}</div><div style="display:grid;grid-template-columns:1.2fr 1fr 1fr 0.95fr;gap:6px">'
+            + (''.join(tile(*x) for x in gifts) if not SHORT else
+               # v7 (tall-short): the Texas PAC's line sits under the PAC and lobbyist tiles (moved from the foot, which had no room)
+               ''.join(tile(*x, rows=True) for x in gifts[:2]) + ''.join(tile(*x) for x in gifts[2:])
+               + f'<div style="grid-column:3/5;grid-row:2;font-size:8.6px;line-height:1.25;color:#4A4843;margin-top:-4px">{tx_line()}</div>') + '</div>'
             f'<div class="sh" style="margin-top:6px">The company’s other money, a nonprofit and lobbying: {_reg(mk(F1["gt_pfa"] + F1["gt_lobbying"]), "sum", "gt_pfa+gt_lobbying", "mk")}</div>'
             f'<div style="display:grid;grid-template-columns:1fr 1fr;gap:6px">' + tile(*other[0], keep_b=True) + tile(*other[1]) + '</div>')
 def card1():
@@ -293,14 +305,16 @@ def card1():
     part('pair')
     left = (f'<div class="box" style="margin-top:0"><div class="bh" style="font-size:12.6px">In Congress, on two bases</div>'
             f'<div class="note" style="margin-top:2px"><b>All givers:</b> {fv("reach_any3", "int")} of 533 members ({fv("reach_any3_S", "int")} S, {fv("reach_any3_H", "int")} H).</div>'
-            f'<div class="note"><b>The people alone:</b> {fv("givers_to_members", "int")} gave {fv("ct_members_sum", "mk")} to {fv("reach_all", "int")} members ({fv("reach_S", "int")} S, {fv("reach_H", "int")} H); {fv("reach_none", "int")} got none. Of the {fv("ct_members_sum", "mk")} to members, {fv("mem_own", "mk")} is on members’ own reports, {fv("mem_party", "mk")} passed on to party and other committees, {fv("mem_noreport", "mk")} in no report yet.</div></div>')
+            f'<div class="note"><b>The people alone:</b> {fv("givers_to_members", "int")} gave {fv("ct_members_sum", "mk")} to {fv("reach_all", "int")} members ({fv("reach_S", "int")} S, {fv("reach_H", "int")} H); {fv("reach_none", "int")} got none. Of the {fv("ct_members_sum", "mk")} to members, {fv("mem_own", "mk")} is on members’ own reports, {fv("mem_party", "mk")} passed on to party and other committees, {fv("mem_noreport", "mk")} in no report yet.</div>'
+            # v7: the not-counted people (tall: here, where the box had room; the notes below had none)
+            + ('' if SHORT else f'<div class="note" style="margin-top:2px">{nc_line()}</div>') + '</div>')
     right = (f'<div class="box" style="margin-top:0"><div class="bh" style="font-size:12.6px">The company’s other money</div>'
              f'<div class="note" style="margin-top:2px">The group names no donor but Anthropic; no filing shows whose money paid for any ad it funded. {pfa_line()}</div>'
              f'<div class="note">In 2023 a subcontractor’s {fv("lob_sub_2023", "mk")} is inside its firm’s income, not added.</div></div>')
     pair = f'<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px">{left}{right}</div>'
     if SHORT:
         pair = (f'<div class="note" style="margin-top:6px"><b>In Congress, two bases.</b> All givers: {fv("reach_any3", "int")} of 533 members ({fv("reach_any3_S", "int")} S, {fv("reach_any3_H", "int")} H). '
-                f'The people alone: {fv("givers_to_members", "int")} gave {fv("ct_members_sum", "mk")} to {fv("reach_all", "int")} members, {fv("reach_none", "int")} got none; {fv("mem_own", "mk")} of it is on members’ own reports. {pfa_line()}</div>')
+                f'The people alone: {fv("givers_to_members", "int")} gave {fv("ct_members_sum", "mk")} to {fv("reach_all", "int")} members, {fv("reach_none", "int")} got none; {fv("mem_own", "mk")} of it is on members’ own reports. {"" if SQUARE else nc_line(True) + " "}{pfa_line()}</div>')
     part('time')
     tm = (f'<div class="box"><div class="bh">By month: the two {fv("pfa_each", "mil0")} announcements, then {fv("gt_top_month_nopfa", "monyr")}, {fv("gt_top_usd_nopfa", "mk")} of the rest</div>'
           f'<div class="bs" style="margin-bottom:2px">Every part of the {fv("grand_total", "mk")}, by the date of each dollar; lobbying spread over the days of the quarter reported. Not drawn: {fv("gt_before_2025", "mk")} before 2025. The year: {fv("win_year_start", "dlong")} to {fv("end_date", "dlong")}.</div>{time_svg()}{tkey()}</div>')
@@ -310,19 +324,24 @@ def card1():
     part('notes')
     notes = ('' if SHORT else
              f'<div class="note" style="margin-top:6px"><b>The PACs.</b> AnthroPAC, Anthropic’s federal PAC, gave {fv("pac_total", "usd")} in {fv("pac_first", "mon")}–{fv("pac_last", "mon")} {lit("2026", "year")}, including {fv("pac_party_each", "usd")} to each of the four party committees for Senate and House races ({fv("pac_party_names", "str")}). '
-             f'The Texas PAC is registered with the Texas Ethics Commission as “Anthropic PBC Political Action Committee - Texas”; who funded its {fv("co_tx_pac", "usd")} is not in the records held. Company state gifts incl. {fv("co_ownpacs", "mk")} into its own Georgia and Tennessee PACs. '
-             f'<b>The people</b> are {fv("people_all_n", "int")} names as filed who gave to a member or candidate ({fv("people_names_pairs", "int")} pairs may each be one person, kept apart). Gifts to members count where they file Anthropic on other lines ({fv("emp_lines_blank_usd", "mk")}); other gifts only on lines filing Anthropic; their {fv("of_anthropac", "usd")} into AnthroPAC is not counted twice. '
-             f'<b>Lobbyists:</b> named on Anthropic’s reports for the quarter of the gift; gifts to members only.</div>')
+             f'The Texas PAC is registered with the Texas Ethics Commission as “Anthropic PBC Political Action Committee - Texas”; its reports show {fv("tx_rep_in", "usd")} in through {fv("tx_rep_through", "dlong")}, {"all" if F1["tx_all_people"] == 1 else "not all"} from people who list Anthropic, and {fv("co_tx_pac", "usd")} out. Company state gifts incl. {fv("co_ownpacs", "mk")} into its own Georgia and Tennessee PACs. '
+             f'<b>The people</b> are {fv("people_all_n", "int")} names as filed who gave to a member or candidate ({fv("people_names_pairs", "int")} pairs may each be one person, kept apart). Gifts to members count where they file Anthropic on other lines ({fv("emp_lines_blank_usd", "mk")}); other gifts only on lines filing Anthropic; their {fv("of_anthropac", "usd")} into AnthroPAC and {fv("state_into_ownpac", "usd")} into the Texas PAC are not counted twice. '
+             f'<b>Lobbyists:</b> named on Anthropic’s reports for the quarter of the gift; gifts to members only. {{LIM}}</div>')
     part('limits')
-    lim = (f'<div class="note" style="margin-top:3px"><b>Not seen:</b> gifts of {lit("$200", "FEC itemisation threshold, saved page")} or less in an election cycle to one candidate (not itemized); post-election reports due Dec. 3, 2026; people who list Anthropic but gave to no member or candidate.</div>')
+    # v7: "Not seen" runs on in the notes paragraph (a whole block moved; its own box had no room left)
+    lim = (f'<b>Not seen:</b> gifts of {lit("$200", "FEC itemisation threshold, saved page")} or less in an election cycle to one candidate (not itemized); post-election reports due Dec. 3, 2026; people who list Anthropic but gave to no member or candidate.')
+    notes = notes.replace('{LIM}', lim); lim = ''
     part('foot')
     foot = (f'<div class="foot" style="margin-top:7px"><b>A gift is the person’s own money. A record shows dates and amounts, not a motive. Lawful as filed unless a record shows otherwise; nothing shows the company directed any gift.</b> '
             f'Sources: FEC, state and lobbying filings on file Nov. 26–30, 2026; Texas Ethics Commission; Anthropic’s announcements; FEC pages. Built {BUILT}.</div>')
     if SHORT:
         lim = ''
+        # v7: in the square this goes under the flow figure (a whole block moved: the foot had no room)
+        txnote = (tx_line() + ' ') if SQUARE else ''   # tall-short: under the PACs tile; square: here
+        PIECES1['txnote'] = txnote
         foot = (f'<div class="foot" style="margin-top:7px"><b>A gift is the person’s own money. A record shows dates and amounts, not a motive. Lawful as filed unless a record shows otherwise; nothing shows the company directed any gift.</b> '
-                f'Counted: people who gave to a member or candidate; †lobbyists named on its reports that quarter, gifts to members only. Who funded the Texas PAC is not in the records held. Not seen: gifts of {lit("$200", "FEC itemisation threshold, saved page")} or less a cycle to a candidate; reports due Dec. 3. Sources: filings on file Nov. 26–30, 2026; Anthropic. Built {BUILT}.</div>')
-    PIECES1.clear(); PIECES1.update(head=head, dek=dek, flow=flow, pair=pair, tm=tm, foot=foot, left=left, right=right)
+                f'Counted: people who gave to a member or candidate; PAC money once, as gifts out; †lobbyists named on its reports that quarter, gifts to members only. {txnote}Not seen: gifts of {lit("$200", "FEC itemisation threshold, saved page")} or less a cycle to a candidate; reports due Dec. 3. Sources: filings on file Nov. 26–30, 2026; Anthropic. Built {BUILT}.</div>')
+    _tx = PIECES1.get('txnote', ''); PIECES1.clear(); PIECES1.update(txnote=_tx, head=head, dek=dek, flow=flow, pair=pair, tm=tm, foot=foot, left=left, right=right)
     return page('Anthropic and politics', 'The money on the record', '', head, dek, flow + pair + tm + notes + lim + foot, 'Anthropic political money'), head
 
 # ------------------------------------------------------------------------------------------------ v3 card 2, redesigned (owner 2026-11-30: its own look, one composed picture)

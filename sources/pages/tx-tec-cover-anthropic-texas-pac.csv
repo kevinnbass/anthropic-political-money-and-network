@@ -1,0 +1,4 @@
+recordType,formTypeCd,reportInfoIdent,receivedDt,infoOnlyFlag,filerIdent,filerName,reportTypeCd1,periodStartDt,periodEndDt,totalContribAmount,totalExpendAmount,contribsMaintainedAmount
+CVR1,MPAC,101068949,20261002,N,00091213,Anthropic PBC Political Action Committee - Texas,CFOCT,20260826,20260925,500000.00,,500000.00
+CVR1,MPAC,101074465,20261105,Y,00091213,Anthropic PBC Political Action Committee - Texas,CFNOV,20260926,20261025,521000.00,455000.00,566000.00
+CVR1,CORPAC,101074482,20261105,N,00091213,Anthropic PBC Political Action Committee - Texas,CFNOV,20260926,20261025,521000.00,465000.00,556000.00
