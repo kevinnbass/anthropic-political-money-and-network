@@ -4,7 +4,7 @@
     docs/DATA.md              every table and input, with its columns
     docs/CHECKS.md            every check, what it proves, its control, its last result
     docs/METHOD.md, AGENTS.md from docs/templates/ (numbers filled in from the tables, never typed)
-    CHANGES.md                v1 to v7, from docs/ROUNDS.md
+    CHANGES.md                v1 to v8, from docs/ROUNDS.md
 
 python3 scripts/build_docs.py          write them
 python3 scripts/build_docs.py --check  exit 1 if any written file would change (stale)"""
@@ -72,11 +72,12 @@ def audit_table():
     rows = []
     for d, what in (('read-v2-money', 'independent read of v2, money card'), ('read-v2-network', 'independent read of v2, network card'),
                     ('read-v3-money', 'independent read of v3, money card'), ('read-v3-network', 'independent read of v3, network card'),
-                    ('confirm-v4', 'confirm-only pass on v4, both cards')):
+                    ('confirm-v4', 'confirm-only pass on v4, both cards'), ('confirm-v7', 'confirm-only check of v7 (not published), money card; 58 new state rows opened on the registers')):
         p = AUD / d
         if d.startswith('confirm'):
-            C = rd(p / 'confirm.tsv'); conf = sum(1 for r in C if r['verdict'] == 'confirmed')
-            rows.append([f'`audit/{d}/`', what, f'{len(C)} claims checked, {conf} confirmed, {len(C) - conf} not', f'{len(rd(p / "dispositions.tsv"))} (all fixed in v5)'])
+            C = rd(p / 'confirm.tsv'); conf = sum(1 for r in C if r['verdict'].startswith('confirmed'))
+            fixed_in = {'confirm-v4': 'v5', 'confirm-v7': 'v8'}[d]
+            rows.append([f'`audit/{d}/`', what, f'{len(C)} claims checked, {conf} confirmed, {len(C) - conf} not', f'{len(rd(p / "dispositions.tsv"))} (all fixed in {fixed_in})'])
         else:
             Fd = rd(p / 'findings.tsv'); Dd = rd(p / 'dispositions.tsv')
             sev = {}
@@ -125,16 +126,24 @@ def _states():
 
 
 def states_list(k):
-    R, best, rows = _states()
-    return ', '.join(sorted(s for s, c in best.items() if c == k)) + f' ({sum(1 for c in best.values() if c == k)} states)'
+    # v8: from donor_state_searchable.tsv (one row per state, its verdict and the reason)
+    S = rd(INP / 'congress/research/money-trace-20261126/donor_state_searchable.tsv')
+    want = {'full': lambda v: v == 'searchable in full', 'screen': lambda v: v.startswith('in full by an earlier'), 'part': lambda v: v == 'in part', 'blocked': lambda v: v == 'not'}[k]
+    R = [r for r in S if want(r['verdict'])]
+    if k in ('full', 'screen'):
+        return ', '.join(r['state'] for r in R) + f' ({len(R)} state{"s" if len(R) != 1 else ""}' + (f': {R[0]["reason"]}' if R and k == 'screen' else '') + ')'
+    return '; '.join(f"{r['state']} ({r['reason']})" for r in R) + f' ({len(R)} states)'
 
 
 def states_note():
-    R, best, rows = _states()
-    full = sorted(s for s, c in best.items() if c == 'full')
-    dup = sorted({r['state'] for r in R if cls_full(r) and sum(1 for x in R if x['state'] == r['state'] and cls_full(x)) > 1})
-    return (f'v5 printed "10 states searchable in full": a count of rows of `donor_state_coverage.tsv`, where {", ".join(dup) or "no state"} has two rows '
-            f'(two searches). v6 counts distinct states: {len(full)} ({", ".join(full)}). Found while building the repository from v5.')
+    S = rd(INP / 'congress/research/money-trace-20261126/donor_state_searchable.tsv')
+    n = sum(1 for r in S if r['verdict'] == 'searchable in full')
+    return ('History of this count: v5 printed 10 (rows of `donor_state_coverage.tsv`, Arkansas counted twice); v6 printed 9 (distinct states of that table); '
+            'v7, not published, would have printed 16 (states with a register file read whole); an independent check found that reading a file whole is not '
+            'searching a state in full for an employer (Wisconsin\u2019s files have no employer box; Maryland\u2019s statewide export has none; Maine\u2019s files '
+            f'begin in 2026). v8 prints {n}: the states whose registers are searchable in full for a giver\u2019s employer (`donor_state_searchable.tsv`: '
+            'the whole period from January 2025 on disk, an employer box that is filled, every file read). The count is of states searchable for PEOPLE who list '
+            'Anthropic as employer; the company\u2019s own state gifts are read from its lines wherever they were found.')
 
 
 def xcheck():
@@ -161,7 +170,7 @@ def xcheck():
 def cls_full(r): return r['searched'].startswith(('yes', 'searched'))
 
 
-BLOCKS = {'STATES_FULL': lambda: states_list('full'), 'STATES_PART': lambda: states_list('part'), 'STATES_BLOCKED': lambda: states_list('blocked'),
+BLOCKS = {'STATES_SCREEN': lambda: states_list('screen'), 'STATES_FULL': lambda: states_list('full'), 'STATES_PART': lambda: states_list('part'), 'STATES_BLOCKED': lambda: states_list('blocked'),
           'STATES_NOTE': states_note, 'XCHECK': xcheck, 'PARTS_TABLE': parts_table, 'HEADLINE_1': lambda: headline(1), 'HEADLINE_2': lambda: headline(2), 'CHECKS_LINE': checks_line,
           'AUDIT_TABLE': audit_table, 'NOT_APPLIED': not_applied, 'CLEAN_TIME': clean_time, 'INPUTS_TABLE': inputs_list, 'PFA_FILES': pfa_files,
           'N_INPUTS': lambda: str(len(MAN)), 'N_CHECKS': lambda: str(len([l for l in (B / 'checks.txt').read_text().splitlines() if l.startswith(('PASS', 'FAIL'))]))}
@@ -383,10 +392,10 @@ def checks_md():
 # ---------------------------------------------------------------- CHANGES.md
 def changes_md():
     t = (ROOT / 'docs' / 'ROUNDS.md').read_text(encoding='utf-8')
-    out = ['# Changes, v1 to v7', '', 'Generated by `scripts/build_docs.py` from `docs/ROUNDS.md` (one entry per build round). The audit reports behind v3 to v5 are in `audit/`.', '']
+    out = ['# Changes, v1 to v8', '', 'Generated by `scripts/build_docs.py` from `docs/ROUNDS.md` (one entry per build round). The audit reports behind v3 to v5 are in `audit/`.', '']
     for sec in re.split(r'\n(?=## Round )', t):
         m = re.match(r'## Round (\d+)(.*)', sec)
-        if not m or 'repository' in m.group(2): continue
+        if not m or 'repository' in m.group(2) or 'not published' in m.group(2): continue   # v7 was not published: its round is in the v8 entry
         v = re.match(r' \(v(\d+)\)', m.group(2))
         out += [f'## v{v.group(1) if v else m.group(1)}' + re.sub(r'^ \(v\d+\)', '', m.group(2)), '']
         for l in sec.splitlines()[1:]:

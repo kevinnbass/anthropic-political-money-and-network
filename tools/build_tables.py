@@ -13,7 +13,8 @@ IN = {
  'donor_gifts': M / 'donor_gifts.tsv', 'card_totals': M / 'card_totals.tsv', 'rankings': M / 'rankings.tsv',
  'donors': M / 'donors.tsv', 'donor_other_federal': M / 'donor_other_federal.tsv', 'donor_superpac': M / 'donor_superpac.tsv',
  'donor_state': M / 'donor_state.tsv', 'donor_state_coverage': M / 'donor_state_coverage.tsv',
- 'donor_state_register_lines': M / 'donor_state_register_lines.tsv',
+ 'donor_state_register_lines': M / 'donor_state_register_lines.tsv', 'donor_state_searchable': M / 'donor_state_searchable.tsv',
+ 'company_register_lines': M / 'outside' / 'company_register_lines.tsv',
  'anthropac_gifts': M / 'network' / 'anthropac_gifts.tsv', 'lob_named': M / 'lobbyists' / 'lob_named.tsv',
  'network_receipts': M / 'network' / 'receipts.tsv', 'network_members': M / 'network' / 'members_summary.tsv',
  'lobbying_spend': REPO / 'lobbying' / 'rows' / 'lobbying_spend.tsv', 'pfa_funding': REPO / 'ads_key' / 'rows' / 'pfa_funding.tsv',
@@ -235,15 +236,19 @@ fact('state_n', len(sts), 'donor_state.tsv', 'states with a kept gift')
 fact('state_gov_usd', sum(f(r['usd']) for r in STk if r['governor'] == 'yes'), 'donor_state.tsv', 'governor = yes')
 fact('state_first', min(r['date'] for r in STk), 'donor_state.tsv', 'min date'); fact('state_last', max(r['date'] for r in STk), 'donor_state.tsv', 'max date')
 cov = rd('donor_state_coverage'); two = [r for r in cov if re.fullmatch(r'[A-Z]{2}', r['state'])]
-# v6: distinct states, not rows (a state searched twice has two rows: Arkansas); a state counts once, in its best class: full, then part, then blocked
-_order = ['full', 'part', 'blocked', 'other']
 def _cl(v): return 'full' if v.startswith(('yes', 'searched')) else 'part' if v.startswith('partly') else 'blocked' if v.startswith('blocked') else 'other'
-_best = {}
-for r in two: _best[r['state']] = min(_best.get(r['state'], 'other'), _cl(r['searched']), key=_order.index)
-fact('state_full', sum(1 for v in _best.values() if v == 'full'), 'donor_state_coverage.tsv', 'distinct two-letter states searched in full (v6: was a count of rows)')
-fact('state_part', sum(1 for v in _best.values() if v == 'part'), 'donor_state_coverage.tsv', 'distinct states searched in part and not in full')
-fact('state_blocked', sum(1 for v in _best.values() if v == 'blocked'), 'donor_state_coverage.tsv', 'distinct states not searchable and not searched otherwise')
-fact('state_full_rows', sum(1 for r in two if _cl(r['searched']) == 'full'), 'donor_state_coverage.tsv', 'rows searched in full (v5 printed this)')
+# v8: whether a state is searchable in full for a PERSON'S EMPLOYER comes from donor_state_searchable.tsv (whole period on disk, employer box
+# filled, every file read); one row per state; its verdict is counted as it stands (v5 counted rows, v6 distinct states of the coverage table,
+# v7 (unpublished) distinct states with a file read whole)
+SRCH = rd('donor_state_searchable')
+assert len({r['state'] for r in SRCH}) == len(SRCH)
+_v = lambda r: r['verdict']
+fact('state_full', sum(1 for r in SRCH if _v(r) == 'searchable in full'), 'donor_state_searchable.tsv', 'states searchable in full for an employer (verdict "searchable in full")')
+fact('state_full_list', ', '.join(r['state'] for r in SRCH if _v(r) == 'searchable in full'), 'donor_state_searchable.tsv', 'those states')
+fact('state_full_screen', ', '.join(r['state'] for r in SRCH if _v(r).startswith('in full by an earlier')), 'donor_state_searchable.tsv', 'in full only by an earlier lane screen whose export is not on disk (not counted in state_full)')
+fact('state_part', sum(1 for r in SRCH if _v(r) == 'in part'), 'donor_state_searchable.tsv', 'states searchable in part')
+fact('state_blocked', sum(1 for r in SRCH if _v(r) == 'not'), 'donor_state_searchable.tsv', 'states not searchable')
+fact('state_full_rows', sum(1 for r in two if _cl(r['searched']) == 'full'), 'donor_state_coverage.tsv', 'rows of the coverage table searched in full (v5 printed a count of these rows)')
 
 # ------------------------------------------------------------ 6. AnthroPAC (its own reports; dated by its sending date, ruling R199; voids netted)
 A = rd('anthropac_gifts')
@@ -361,9 +366,20 @@ NC = [r for r in RL if r['disposition'].startswith('not counted: new person') an
 fact('nc_state_usd', sum(f(r['usd']) for r in NC), 'donor_state_register_lines.tsv', 'not counted: new person, less gifts into the company\'s own PACs')
 fact('nc_state_n', len({_nk(r['name_as_filed']) for r in NC}), 'donor_state_register_lines.tsv', 'distinct people (surname, first given name)')
 fact('nc_state_lines', len(NC), 'donor_state_register_lines.tsv', 'their lines')
-fact('co_total', sum(v for (g, c), v in CO.items() if g == 'Anthropic PBC'), 'outside/company_read.tsv', 'every confirmed/corrected Anthropic PBC line')
-fact('co_lines', sum(n for (g, c), n in CON.items() if g == 'Anthropic PBC'), 'outside/company_read.tsv', 'lines')
-fact('co_first', min(r['date'] for r in CR if r['giver_group'] == 'Anthropic PBC'), 'outside/company_read.tsv', 'first'); fact('co_last', max(r['date'] for r in CR if r['giver_group'] == 'Anthropic PBC'), 'outside/company_read.tsv', 'last')
+fact('co_read_total', sum(v for (g, c), v in CO.items() if g == 'Anthropic PBC'), 'outside/company_read.tsv', 'every confirmed/corrected Anthropic PBC line')
+# v8: the company's own lines in the state registers that company_read.tsv lacks (outside/company_register_lines.tsv, counted = "yes (new)")
+CRL = rd('company_register_lines')
+CNEW = [r for r in CRL if r['counted'].startswith('yes (new)')]
+assert all(r['giver_class'] == 'company' for r in CNEW)
+fact('co_new', sum(f(r['usd']) for r in CNEW), 'outside/company_register_lines.tsv', 'company register lines counted = yes (new)')
+fact('co_new_n', len(CNEW), 'outside/company_register_lines.tsv', 'their lines')
+for st_ in sorted({r['state'] for r in CNEW}): fact(f'co_new_{st_}', sum(f(r['usd']) for r in CNEW if r['state'] == st_), 'outside/company_register_lines.tsv', f'new company lines, {st_}')
+_ga = [r for r in CRL if r['counted'] == 'no' and r['state'] == 'GA' and 'not decidable' in r['why']]
+fact('co_ga_undecided', sum(f(r['usd']) for r in _ga), 'outside/company_register_lines.tsv', 'Georgia lines under the company name that match no payment of its Georgia PAC: not decidable, not counted')
+fact('co_ga_undecided_n', len(_ga), 'outside/company_register_lines.tsv', 'their lines')
+fact('co_total', sum(v for (g, c), v in CO.items() if g == 'Anthropic PBC') + sum(f(r['usd']) for r in CNEW), 'company_read.tsv + company_register_lines.tsv', 'the company part: confirmed/corrected lines and the new register lines')
+fact('co_lines', sum(n for (g, c), n in CON.items() if g == 'Anthropic PBC') + len(CNEW), 'company_read.tsv + company_register_lines.tsv', 'lines')
+fact('co_first', min([r['date'] for r in CR if r['giver_group'] == 'Anthropic PBC'] + [r['date'] for r in CNEW]), 'company_read.tsv + company_register_lines.tsv', 'first'); fact('co_last', max([r['date'] for r in CR if r['giver_group'] == 'Anthropic PBC'] + [r['date'] for r in CNEW]), 'outside/company_read.tsv', 'last')
 fact('co_qualified_527', sum(f(r['amount_usd']) for r in rd('company_read') if r['verdict'] == 'qualified'), 'outside/company_read.tsv', 'qualified lines, not counted')
 TOTS = {(r['standing'], r['channel']): f(r['usd']) for r in rd('company_read_totals')}
 fact('co_second_way', sum(v for (st, c), v in TOTS.items() if st == 'counted' and not c.startswith('paid out')), 'outside/company_read_totals.tsv', 'counted channels, Anthropic PBC (not the PACs paying out)')
@@ -397,6 +413,29 @@ wtsv('reconcile.tsv', ['source', 'usd'], REC)
 fact('reconcile_spread', max(x[1] for x in REC) - min(x[1] for x in REC), 'reconcile.tsv', 'max - min of the four ways')
 fact('ended_sum', round(own + po + nr, 2), 'donor_gifts.tsv', 'own + party/other + in no report')
 
+# ------------------------------------------------------------ 10b. v8: state money by recipient class, one rule for people, company and PAC money
+# g527: governors', attorneys-general and legislative campaign groups (DGA and its Victory Fund, RGA, DAGA, RAGA, RSLC, DLCC; any state account);
+# ballot: a ballot-measure committee (the source's own mark: donor_state "ballot", company_read channel "ballot measures", company register kind
+# "ballot measure"); state: every other state or local recipient (candidates, parties, PACs, including the company's own state PACs)
+G527 = re.compile(r"\bDGA\b|DEMOCRATIC GOVERNORS|REPUBLICAN GOVERNORS|\bRGA\b|ATTORNEYS GENERAL|\bDAGA\b|\bRAGA\b|STATE LEADERSHIP COMMITTEE|\bRSLC\b|"
+                  r"LEGISLATIVE CAMPAIGN COMMITTEE|\bDLCC\b", re.I)
+def rclass(recipient, ballot):
+    return 'g527' if G527.search(recipient or '') else 'ballot' if ballot else 'state'
+SL = ([{'giver': 'people', 'date': r['date'], 'usd': r['usd'], 'recipient': r['recipient'], 'class': rclass(r['recipient'], r['ballot'] == 'yes'), 'source': 'donor_state.tsv'} for r in STk]
+      + [{'giver': 'company', 'date': r['date'], 'usd': r['amount_usd'], 'recipient': r['recipient'], 'class': rclass(r['recipient'], r['channel_as_read'] == 'ballot measures'),
+          'source': f"company_read.tsv line {r['line']}"} for r in CR if r['giver_group'] == 'Anthropic PBC']
+      + [{'giver': 'company', 'date': r['date'], 'usd': r['usd'], 'recipient': r['recipient'], 'class': rclass(r['recipient'], r['kind'] == 'ballot measure'),
+          'source': f"company_register_lines.tsv {r['state']} {r['file']} line {r['line']}"} for r in CNEW]
+      + [{'giver': 'pac', 'date': r['date'], 'usd': r['amount_usd'], 'recipient': r['recipient'], 'class': rclass(r['recipient'], r['channel_as_read'] == 'ballot measures'),
+          'source': f"company_read.tsv line {r['line']}"} for r in CR if r['giver_group'].startswith('AnthroPAC')])
+wtsv('state_lines.tsv', ['giver', 'class', 'date', 'usd', 'recipient', 'source'], SL)
+SC = collections.Counter()
+for r in SL: SC[(r['giver'], r['class'])] += f(r['usd'])
+for g_ in ('people', 'company', 'pac'):
+    for c_ in ('state', 'g527', 'ballot'): fact(f'sl_{g_}_{c_}', round(SC[(g_, c_)], 2), 'tables/state_lines.tsv', f'{g_} money to recipient class {c_}')
+assert abs(sum(SC[('people', c)] for c in ('state', 'g527', 'ballot')) - sum(f(r['usd']) for r in STk)) < 0.01
+fact('state_after_eday', sum(f(r['usd']) for r in SL if r['date'] > '2026-11-03'), 'tables/state_lines.tsv', 'state money dated after election day (Nov. 3, 2026)')
+
 # ------------------------------------------------------------ 11. the flow (one row per ribbon)
 F_ = {k: v for k, v, *_ in FACTS}
 FLOW = [
@@ -409,17 +448,21 @@ FLOW = [
  ('people', 'jfc', F_['of_jfc_other'], 'of_jfc_other'),
  ('people', 'superpac', F_['of_superpac'], 'of_superpac'),
  ('people', 'pacs', F_['of_pac'] + F_['of_other'], 'of_pac+of_other'),   # v4: class other holds one netted refund (-$512, reader P9)
- ('people', 'state', F_['state_usd'], 'state_usd'),
+ ('people', 'state', F_['sl_people_state'], 'sl_people_state'),
+ ('people', 'g527', F_['sl_people_g527'], 'sl_people_g527'),
+ ('people', 'ballot', F_['sl_people_ballot'], 'sl_people_ballot'),
  ('pac', 'senate', F_['pac_members_S_usd'], 'pac_members_S_usd'),
  ('pac', 'house', F_['pac_members_H_usd'], 'pac_members_H_usd'),
  ('pac', 'party', F_['pac_party'], 'pac_party'),
  ('pac', 'pacs', F_['pac_other'] + F_['pac_members_x_usd'], 'pac_other+pac_members_x_usd'),
  ('lobby', 'senate', F_['lob_S'], 'lob_S'),
  ('lobby', 'house', F_['lob_H'], 'lob_H'),
- ('company', 'state', F_['co_parties'] + F_['co_cands'] + F_['co_ownpacs'], 'co_parties+co_cands+co_ownpacs'),
- ('company', 'g527', F_['co_527'], 'co_527'),
- ('company', 'ballot', F_['co_ballot'], 'co_ballot'),
- ('pac', 'state', F_['co_tx_pac'], 'co_tx_pac'),
+ ('company', 'state', F_['sl_company_state'], 'sl_company_state'),
+ ('company', 'g527', F_['sl_company_g527'], 'sl_company_g527'),
+ ('company', 'ballot', F_['sl_company_ballot'], 'sl_company_ballot'),
+ ('pac', 'state', F_['sl_pac_state'], 'sl_pac_state'),
+ ('pac', 'g527', F_['sl_pac_g527'], 'sl_pac_g527'),
+ ('pac', 'ballot', F_['sl_pac_ballot'], 'sl_pac_ballot'),
 ]
 wtsv('flow.tsv', ['source', 'target', 'usd', 'facts'], [(a, b, round(c, 2), d) for a, b, c, d in FLOW])
 # party inside each member destination, all three sources (roster party of the member)
@@ -464,6 +507,7 @@ F_.update({k: v for k, v, *_ in FACTS}); NEW = []
 def fact2(k, v, src, how): NEW.append(fact(k, v, src, how)); F_[k] = FACTS[-1][1]
 mem_keys = {r['key'] for r in C}
 fact2('givers_to_members', len({r['person_key'] for r in G if r['member_key'] in mem_keys}), 'donor_gifts.tsv', 'distinct person_key with a counted line to one of the 533 serving members')
+fact2('cand_surnames', ' or '.join(sorted({r['set_name'].split()[-1] for r in G if r['is_candidate'] == 'yes'}, reverse=True)), 'donor_gifts.tsv', 'the two candidates (not members) whose givers are counted: set_name of is_candidate rows')
 fact2('givers_to_cands_only', len({r['person_key'] for r in G}) - len({r['person_key'] for r in G if r['member_key'] in mem_keys}), 'donor_gifts.tsv', 'givers whose counted lines are only to the two candidate sets')
 P_ALL = {r['person_key'] for r in G} | {r['person_key'] for r in OK if cls(r) in ('party', 'jfc_other', 'superpac', 'pac', 'noncand', 'other')} | {r['person_key'] for r in STk}
 fact2('people_all_n', len(P_ALL), 'donor_gifts + donor_other_federal + donor_state', 'distinct people across every people route drawn (identity: the member line, or class firm with employer Anthropic as filed)')
@@ -478,7 +522,8 @@ fact2('mem_noreport', sum(f(r['in_no_report']) for r in RS_), 'rankings.tsv', 's
 def yr(d): return str(d)[:4]
 rows_all = ([(r['date'], f(r['usd'])) for r in G] + [(r['date'], f(r['other_usd'])) for r in OK if cls(r) in ('party', 'jfc_other', 'superpac', 'pac', 'noncand', 'other')]
             + [(r['date'], f(r['usd'])) for r in STk] + [(r['date'], f(r['amount'])) for r in Ak] + [(r['date'], f(r['amount_usd'])) for r in L]
-            + [(r['date'], f(r['amount_usd'])) for r in CR if r['giver_group'] == 'Anthropic PBC' or r['giver_group'].startswith('AnthroPAC')])
+            + [(r['date'], f(r['amount_usd'])) for r in CR if r['giver_group'] == 'Anthropic PBC' or r['giver_group'].startswith('AnthroPAC')]
+            + [(r['date'], f(r['usd'])) for r in CNEW])
 tot_all = sum(v for _, v in rows_all)
 fact2('gifts_all', tot_all, 'flow.tsv sources (people, PACs, lobbyists, company)', 'every gift drawn, all givers')
 fact2('gifts_all_2026', sum(v for d, v in rows_all if yr(d) == '2026'), 'same rows', 'dated 2026')
@@ -523,6 +568,7 @@ for d, v in [(r['date'], f(r['usd'])) for r in G] + [(r['date'], f(r['other_usd'
 for r in CR:
     if r['giver_group'] == 'Anthropic PBC': PIECES.append(('company', D_(r['date']), D_(r['date']), f(r['amount_usd'])))
     elif r['giver_group'].startswith('AnthroPAC'): PIECES.append(('txpac', D_(r['date']), D_(r['date']), f(r['amount_usd'])))
+for r in CNEW: PIECES.append(('company', D_(r['date']), D_(r['date']), f(r['usd'])))   # v8
 for r in Ak: PIECES.append(('anthropac', D_(r['date']), D_(r['date']), f(r['amount'])))
 for r in L: PIECES.append(('lobbyists', D_(r['date']), D_(r['date']), f(r['amount_usd'])))
 for rid in ('AK-FU-01', 'AK-FU-02'): PIECES.append(('pfa', D_(PF[rid]['date']), D_(PF[rid]['date']), f(PF[rid]['usd'])))
@@ -537,6 +583,9 @@ def in_window(p, lo, hi):
     return v * max(0, ov) / days
 END = max(p[2] for p in PIECES if p[0] not in ('lobbying',))
 fact2('end_date', END.isoformat(), 'every dated dollar (gifts, PAC lines, announcements)', 'latest date on file')
+EDAY = _d(2026, 11, 3)
+fact2('after_eday_usd', sum(p[3] for p in PIECES if p[0] != 'lobbying' and p[1] > EDAY), 'every dated dollar', 'dated after election day, Nov. 3, 2026 (v8: company lines in Illinois)')
+fact2('after_eday_parts', ', '.join(sorted({p[0] for p in PIECES if p[0] != 'lobbying' and p[1] > EDAY})), 'every dated dollar', 'parts with dollars dated after election day')
 Y0 = END - _td(days=364); M3 = _d(END.year, END.month, END.day) - _td(days=91)
 fact2('win_year_start', Y0.isoformat(), 'derived', '12 months ending on end_date'); fact2('win_3m_start', M3.isoformat(), 'derived', 'three months (92 days) ending on end_date')
 PARTS = [('people', 'People who list Anthropic as their employer (their own money)'), ('company', 'Anthropic PBC: gifts in state politics'),

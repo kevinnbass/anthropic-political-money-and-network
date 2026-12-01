@@ -18,12 +18,12 @@ This repository rebuilds two figures (`figures/anthropic-political-money-tall.pn
 python build.py --check
 ```
 
-It rebuilds everything into a scratch folder and fails unless the tables and pages are byte-identical to the committed ones, the PNGs pixel-identical, the 72 checks pass with every control caught, and the generated documents are current. `python build.py` rebuilds in place. The steps: `tools/build_tables.py` (money card tables), `tools/build_tables2.py` and `tools/build_tables2_v3.py` (network card tables), `tools/build_cards.py` (pages), `tools/render.py` (PNGs), `tools/number_sources.py`, `tools/checks.py`.
+It rebuilds everything into a scratch folder and fails unless the tables and pages are byte-identical to the committed ones, the PNGs pixel-identical, the 77 checks pass with every control caught, and the generated documents are current. `python build.py` rebuilds in place. The steps: `tools/build_tables.py` (money card tables), `tools/build_tables2.py` and `tools/build_tables2_v3.py` (network card tables), `tools/build_cards.py` (pages), `tools/render.py` (PNGs), `tools/number_sources.py`, `tools/checks.py`.
 
-## Verify one number end to end: the $76.3 million
+## Verify one number end to end: the $76.8 million
 
-1. On the card it is `tables/facts.tsv` key `grand_total` ($76,284,186); `build/card_numbers.tsv` registers the printed text against that key, and check C1 re-derives every registered number.
-2. It is the sum of the seven rows of `tables/grand_total_parts.tsv` (check C3 adds them a second way): people $18,282,043, company $6,890,400, Public First Action announced $40,000,000, lobbying $9,690,000, AnthroPAC $315,750, Texas PAC $465,000, lobbyists $640,993.
+1. On the card it is `tables/facts.tsv` key `grand_total` ($76,768,299); `build/card_numbers.tsv` registers the printed text against that key, and check C1 re-derives every registered number.
+2. It is the sum of the seven rows of `tables/grand_total_parts.tsv` (check C3 adds them a second way): people $18,307,793, company $7,348,763, Public First Action announced $40,000,000, lobbying $9,690,000, AnthroPAC $315,750, Texas PAC $465,000, lobbyists $640,993.
 3. Take one part, AnthroPAC ($315,750): `tools/build_tables.py` section 6 sums the rows of `data/inputs/congress/research/money-trace-20261126/network/anthropac_gifts.tsv` whose kind is contribution or void and whose source is AnthroPAC's own report, plus the rows whose kind is a refund reported by the recipient ($5,000 in all). Check X2 recomputes it from that file.
 4. Each row of that file names its filing: `file` is the FEC filing number, `tran` the transaction id, `line` the schedule line. AnthroPAC is FEC committee C00946111; its reports, and the recipients' reports that show the refunds, are public on fec.gov under those numbers.
 5. `docs/NUMBER_SOURCES.tsv` does steps 1 to 3 for every number printed on the two tall cards: the value, the table and row or the expression, the input files, and the public source.

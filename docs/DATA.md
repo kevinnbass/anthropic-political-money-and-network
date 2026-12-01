@@ -214,6 +214,12 @@ The people's total computed four ways (all must agree).
 
 columns: source, usd
 
+### tables/state_lines.tsv
+
+
+
+columns: giver, class, date, usd, recipient, source
+
 ### tables/superpacs.tsv
 
 Their gifts to super PACs by recipient.
@@ -384,7 +390,7 @@ columns: period, person_key, name, name_as_filed, date, gross_usd, other_usd, re
 
 ### data/inputs/congress/research/money-trace-20261126/donor_other_federal_duplicates.tsv
 
-pairs the duplicate rules R1, R1-amend, R2 found and kept as suspected (a check allows exactly these). From `congress/research/money-trace-20261126/donor_other_federal_duplicates.tsv` (congress project, scripts/donor_full.py); extract; not hashed by v5; file time after v5 (2026-12-01T05:14:16Z): changed after v5, v5 bytes not kept; gives the same tables (build --check). 22 rows whose status starts "kept" (the only rows the check reads); columns period, status, rule, committee_id, date, kept_tran_id, other_tran_id, kept_amount, other_amount
+pairs the duplicate rules R1, R1-amend, R2 found and kept as suspected (a check allows exactly these). From `congress/research/money-trace-20261126/donor_other_federal_duplicates.tsv` (congress project, scripts/donor_full.py); extract; not hashed by v5; file time after v5 (2026-12-01T06:37:30Z): changed after v5, v5 bytes not kept; gives the same tables (build --check). 22 rows whose status starts "kept" (the only rows the check reads); columns period, status, rule, committee_id, date, kept_tran_id, other_tran_id, kept_amount, other_amount
 
 columns: period, status, rule, committee_id, date, kept_tran_id, other_tran_id, kept_amount, other_amount
 
@@ -402,9 +408,15 @@ columns: state, searched, through, source, control, control_pass
 
 ### data/inputs/congress/research/money-trace-20261126/donor_state_register_lines.tsv
 
-every state-register line whose employer or occupation names Anthropic, each with one disposition (counted, duplicate, not counted: new person or company). From `congress/research/money-trace-20261126/donor_state_register_lines.tsv` (congress project, scripts/donor_full.py (state register reader)); not hashed by v5; file time after v5 (2026-12-01T05:14:21Z): changed after v5, v5 bytes not kept; gives the same tables (build --check).
+every state-register line whose employer or occupation names Anthropic, each with one disposition (counted, duplicate, not counted: new person or company). From `congress/research/money-trace-20261126/donor_state_register_lines.tsv` (congress project, scripts/donor_full.py (state register reader)); not hashed by v5; file time after v5 (2026-12-01T06:37:34Z): changed after v5, v5 bytes not kept; gives the same tables (build --check).
 
-columns: state, register, file, line, record_id, filing_id, form, tran_id, name_as_filed, employer, occupation, date, usd, recipient, recipient_id, kind, person_key, tie, disposition, reason, row_source
+columns: state, register, file, line, record_id, filing_id, form, tran_id, name_as_filed, employer, occupation, date, usd, recipient, recipient_id, kind, amend, giver_class, person_key, tie, disposition, reason, row_source
+
+### data/inputs/congress/research/money-trace-20261126/donor_state_searchable.tsv
+
+per state: whether its registers are searchable in full for an employer (whole period on disk, employer box filled, every file read), with the reason. From `congress/research/money-trace-20261126/donor_state_searchable.tsv` (congress project, money trace (research/money-trace-20261126)); not hashed by v5; file time after v5 (2026-12-01T06:37:34Z): changed after v5, v5 bytes not kept; gives the same tables (build --check).
+
+columns: state, first_date_on_disk, latest_date_on_disk, whole_period_jan2025_to_latest, employer_box, files_read_by_scanner, lane_screens, verdict, reason
 
 ### data/inputs/congress/research/money-trace-20261126/donor_superpac.tsv
 
@@ -453,6 +465,12 @@ columns: line, giver_group, giver_as_filed, date, amount_usd, recipient, channel
 their totals by channel. From `congress/research/money-trace-20261126/outside/company_read_totals.tsv` (congress project, money trace (research/money-trace-20261126)); same bytes as v5 read.
 
 columns: standing, channel, lines, usd, usd_second_computation
+
+### data/inputs/congress/research/money-trace-20261126/outside/company_register_lines.tsv
+
+every state-register line whose giver is Anthropic PBC or its state PACs, each with one disposition (v8: the lines counted = yes (new) are added beside company_read.tsv). From `congress/research/money-trace-20261126/outside/company_register_lines.tsv` (congress project, money trace (research/money-trace-20261126)); not hashed by v5; file time after v5 (2026-12-01T06:37:34Z): changed after v5, v5 bytes not kept; gives the same tables (build --check).
+
+columns: state, recipient, date, usd, giver_as_filed, giver_class, kind, counted, why, company_read_line, same_gift_as, register, file, line, tran_id, side, recipient_type_as_filed, recipient_id, amend
 
 ### data/inputs/congress/research/money-trace-20261126/outside/outside_rows_8872.tsv
 

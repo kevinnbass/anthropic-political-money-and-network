@@ -49,3 +49,27 @@ def dup_problems(rows, allowed=frozenset()):
     return out
 
 
+
+
+# v8: the project's first-name variant rule, verbatim from scripts/donor_full.py (SHORT and first_variant), for check X14 (donor_full.py sha256 fe6368ad09a423a691bfe683695bbdb5d9026a6ed349cfeb3b5519a9d05eb781, read 2026-12-01)
+SHORT = {"TIMOTHY": ["TIM"], "THOMAS": ["TOM"], "MATTHEW": ["MATT"], "MATT": ["MATTHEW"], "MICHAEL": ["MIKE"], "MIKE": ["MICHAEL"], "NICHOLAS": ["NICK"], "SAMUEL": ["SAM"],
+         "WILLIAM": ["WILL", "BILL"], "BENJAMIN": ["BEN"], "DANIEL": ["DAN"], "ANDREW": ["ANDY", "DREW"], "JACOB": ["JAKE"], "CHRISTOPHER": ["CHRIS"], "ROBERT": ["ROB", "BOB"],
+         "ELIZABETH": ["LIZ", "BETH"], "KATHERINE": ["KATE", "KATIE"], "ALEXANDER": ["ALEX"], "JEFFREY": ["JEFF"], "DAVID": ["DAVE"], "JOSEPH": ["JOE"], "STEVEN": ["STEVE"],
+         "MONTGOMERY": ["MONTY"], "MONTY": ["MONTGOMERY"], "NATHANIEL": ["NATE", "NATHAN"], "JONATHAN": ["JON"], "EDWIN": ["ED"], "RAPHAEL": ["RAFE"],
+         "HENRY": ["HANK"]}      # HENRY/HANK added 2026-11-30 (round 4: Cal-Access files "Dempsey, Hank", Anthropic PBC; the giver is DEMPSEY,HENRY)
+
+
+def first_variant(a, b):
+    """Two filed first names that are one name: equal letters, a short form of SHORT, or one letter apart (6+ letters, same initial:
+    Nicolas / Nicholas)."""
+    a, b = re.sub(r"[^A-Z]", "", (a or "").upper()), re.sub(r"[^A-Z]", "", (b or "").upper())
+    if not a or not b:
+        return False
+    if a == b or b in SHORT.get(a, []) or a in SHORT.get(b, []):
+        return True
+    if min(len(a), len(b)) >= 6 and a[0] == b[0] and abs(len(a) - len(b)) <= 1:
+        if len(a) == len(b):
+            return sum(x != y for x, y in zip(a, b)) == 1
+        s_, l_ = (a, b) if len(a) < len(b) else (b, a)
+        return any(l_[:i] + l_[i + 1:] == s_ for i in range(len(l_)))
+    return False

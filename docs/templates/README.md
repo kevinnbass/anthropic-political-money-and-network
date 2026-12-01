@@ -2,9 +2,7 @@
 
 Two figures, built from public records, and everything needed to build them again: the data, the code, the checks and the audit record.
 
-This is v7. It replaces v6 and v5, whose two tall figures are kept in `figures/v6/` and `figures/v5/`; `CHANGES.md` says what changed.
-
-> **The money card's total is known to be low (Dec. 1, 2026).** A check of the state registers, made after this version, found gifts that this version does not count: about $640,000 more from people who list Anthropic as their employer (read from the state registers line by line), and about $345,000 in Anthropic PBC's own gifts in Illinois, Arkansas and Maryland. The corrected total is about $76.6 million, not $75.6 million. The count of states searchable in full is also being re-derived. A corrected version, independently checked, will replace this one; until then read the $75.6 million as a floor. The network card is not affected.
+This is v8. It replaces v6 (v7 was not published), and v6's and v5's two tall figures are kept in `figures/v6/` and `figures/v5/`; `CHANGES.md` says what changed.
 
 ## The money card
 
@@ -82,6 +80,6 @@ Open an issue on this repository. Name the card, the number or sentence as print
 - `figures/`: the two figures; `figures/variants/`: the same cards cut short and square (same build, same checks).
 - `data/inputs/`: the frozen inputs, with `MANIFEST.tsv`. `sources/`: saved pages and filings, with `SOURCES.tsv`.
 - `tables/`, `build/`: what the build writes. `tools/`: the build. `scripts/`: the documents and the snapshot.
-- `figures/v5/`, `figures/v6/`: the v5 and v6 tall figures, replaced by v7.
-- `docs/`: `METHOD.md` (the counting rules), `NUMBER_SOURCES.tsv`, `DATA.md`, `CHECKS.md`, `ROUNDS.md`, `CLEAN_CLONE_CHECK.txt`. `audit/`: the audit record. `CHANGES.md`: v1 to v7.
+- `figures/v5/`, `figures/v6/`: the v5 and v6 tall figures, replaced by v8.
+- `docs/`: `METHOD.md` (the counting rules), `NUMBER_SOURCES.tsv`, `DATA.md`, `CHECKS.md`, `ROUNDS.md`, `CLEAN_CLONE_CHECK.txt`. `audit/`: the audit record. `CHANGES.md`: v1 to v8.
 - Licence: see `NOTICE`.

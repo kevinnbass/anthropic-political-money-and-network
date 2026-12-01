@@ -9,7 +9,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from paths import ROOT, T, B as OUT, PUBLIC  # noqa: E402
 OUT.mkdir(parents=True, exist_ok=True)
 CSS = (ROOT / 'tools' / 'card_style.css').read_text()
-BUILT = 'Nov. 30, 2026'
+BUILT = 'Dec. 1, 2026'   # v8, the money card (v5-v7 printed Nov. 30, 2026)
+BUILT2 = 'Nov. 30, 2026'   # the network card, unchanged since v5
 REPO = ''   # v2: these cards are not in the public repository (checked 2026-11-30), so the footer names no repository
 INK, MUT, MUT2, RULE, ACC, ACCD, NAVY, OLIVE, OCHRE = '#141413', '#4A4843', '#77736A', '#E1DCD0', '#C96442', '#9A3E20', '#3D4F6B', '#6F7B62', '#A8842C'
 MON = ['Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.']
@@ -108,8 +109,17 @@ GROUPS = [('Congress', 'grp_congress', ['senate', 'house']),
           ('The company’s other money', 'gt_notgifts', ['pfa', 'lobspend'])]
 DST = {'senate': 'Senators', 'house': 'House members', 'party': 'Party and other committees', 'noreport': 'In no report yet',
        'jfc': 'Other joint committees', 'cands': 'Federal candidates', 'pacs': 'Other PACs', 'superpac': 'Super PACs',
-       'state': 'State, local candidates, parties', 'g527': 'Gov., AG, legislative groups', 'ballot': 'Ballot measures',
+       'state': 'Candidates, parties, PACs', 'g527': 'Gov., AG, legislative groups', 'ballot': 'Ballot measures',
        'pfa': 'Public First Action, announced', 'lobspend': 'Federal lobbying'}
+def eday_note():
+    # v8: dollars dated after election day are in the last bar; say so where the timeline ends
+    if F1['after_eday_usd'] <= 0: return ''
+    if SHORT: return f' Nov.: {fv("after_eday_usd", "mk")} after election day'.replace(' after election day', ' post-election') + '.'
+    return f' Last bar to {fv("end_date", "dshort")}; {fv("after_eday_usd", "mk")} after election day.'
+def split_(cls_):
+    # v8: who gave the money in a state bar, from tables/state_lines.tsv by recipient class (people, company, Texas PAC; zero parts left out)
+    parts_ = [(lab, f'sl_{g}_{cls_}') for g, lab in (('people', 'people'), ('company', 'company'), ('pac', 'TX PAC')) if F1[f'sl_{g}_{cls_}'] > 0]
+    return ', '.join(f'{lab} {fv(k, "mk")}' for lab, k in parts_)
 def flow_svg():
     FL = rd('flow.tsv'); NO = {r['node']: r for r in rd('nodes.tsv')}
     # the Texas PAC is drawn apart from AnthroPAC: its ribbon (pac -> state) gets its own source
@@ -128,10 +138,10 @@ def flow_svg():
     Hl = y
     subs = {'senate': f'{cell("nodes.tsv", {"node": "senate"}, "reach", "int")} of 100 senators got some',
             'house': f'{cell("nodes.tsv", {"node": "house"}, "reach", "int")} of 433 House members got some',
-            'state': f'people {fv("state_usd", "mk")}, company {_reg(mk(F1["co_parties"] + F1["co_cands"] + F1["co_ownpacs"]), "sum", "co_parties+co_cands+co_ownpacs", "mk")}, TX PAC {fv("co_tx_pac", "mk")}',
+            'state': split_('state'), 'g527': split_('g527'), 'ballot': split_('ballot'),
             'pfa': 'a nonprofit; bar drawn shorter (break)', 'noreport': 'members’ and candidates’ gifts', 'party': 'direct, and passed on by members, candidates'}
     if SHORT:
-        subs = {k_: v_ for k_, v_ in subs.items() if k_ in (('state', 'pfa', 'noreport', 'party') if SQUARE else ('state', 'pfa'))}
+        subs = {k_: v_ for k_, v_ in subs.items() if k_ in (('state', 'g527', 'ballot', 'pfa', 'noreport', 'party') if SQUARE else ('state', 'g527', 'ballot', 'pfa'))}
     GR_ = [GROUPS[0], ('Parties, joint cttees, candidates', 'grp_parties_c', GROUPS[1][2] + GROUPS[2][2])] + GROUPS[3:]
     dv = {}
     for _, _, ks in GR_:
@@ -140,8 +150,8 @@ def flow_svg():
     for gname, gkey, ks in GR_:
         gy = y; y += 12
         for d in ks:
-            h = dv[d] * k; need = (21 if d in subs else 12) if not SHORT else (19.5 if d in subs else 11.5); slot = max(h, need); R[d] = (y + (slot - h) / 2, h, y, slot); y += slot + (3 if not SHORT else 2)
-        G[gname] = (gy, y, gkey); y += (6 if not SHORT else 4)
+            h = dv[d] * k; need = (20 if d in subs else 12) if not SHORT else (19 if d in subs else 11.5); slot = max(h, need); R[d] = (y + (slot - h) / 2, h, y, slot); y += slot + (3 if not SHORT else 2)
+        G[gname] = (gy, y, gkey); y += (3 if not SHORT else 2)   # v8: tighter between groups (two more split lines in the States group)
     Ht = max(Hl, y) + 2
     out = [f'<svg width="{W}" height="{Ht:.0f}" viewBox="0 0 {W} {Ht:.0f}" role="img" aria-label="flow of money by giver and destination">', hatch_defs(),
            f'<defs><pattern id="hO" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="4" height="4" fill="#F3EAD2"/><rect width="1.6" height="4" fill="{OCHRE}"/></pattern></defs>']
@@ -214,7 +224,8 @@ def time_svg():
     xs = {}
     for i, r in enumerate(MO):
         x = 30 + i * bw; y = base; xs[r['month']] = x
-        bwi = bw if r['month'] != '2026-11' else max(bw * 2 / 30, 2.6) + 2
+        # the last month is drawn only as wide as its days on file (Nov. 1 to the end date, v8: Nov. 17)
+        bwi = bw if r['month'] != '2026-11' else max(bw * int(str(F1['end_date'])[8:10]) / 30, 2.6) + 2
         for k, _, c, p in KINDS1:
             v = float(r[k])
             if v <= 0: continue
@@ -233,7 +244,8 @@ def time_svg():
             out.append(f'<text x="{x + 1:.1f}" y="{H - 4}" font-size="8.4" font-weight="700" fill="{MUT}">{lit(r["month"][:4], "axis year")}</text>')
         elif r['month'][5:] in ('04', '07', '10'):
             out.append(f'<text x="{x + 1:.1f}" y="{H - 4}" font-size="8" fill="{MUT2}">{lit(MON[int(r["month"][5:]) - 1].rstrip("."), "axis month")}</text>')
-    xe = xs['2026-11'] + max(bw * 2 / 30, 2.6) + 1.6   # election day, Nov. 3: right of the Nov. 1-2 sliver, never over it
+    # election day, Nov. 3: at its day inside November (v8: November now runs past it, so the line is drawn at the day, not after the sliver)
+    xe = xs['2026-11'] + 1 + max(bw * 2.5 / 30, 2.6) if str(F1['end_date']) > '2026-11-03' else xs['2026-11'] + max(bw * 2 / 30, 2.6) + 1.6
     out.append(f'<line x1="{xe:.1f}" x2="{xe:.1f}" y1="{top - 20}" y2="{base}" stroke="{INK}" stroke-width="1" stroke-dasharray="2 2"/>'
                f'<path d="M{xe:.1f},{top - 20} L{xe:.1f},{top - 11} L{xe - 7:.1f},{top - 15.5} Z" fill="{INK}"/>'
                f'<text x="{xe - 10:.1f}" y="{top - 12}" font-size="8.2" text-anchor="end" fill="{INK}">election day, {lit("Nov. 3", "general election date 2026")}</text>')
@@ -255,7 +267,7 @@ def pfa_line():
             f'no filing shows whose money paid for what.')
 def nc_line(short=False):
     if short: return f'Not counted: {fv("nc_state_usd", "mk")} of state gifts by {fv("nc_state_n", "int")} more people who list Anthropic.'
-    return f'Not counted: {fv("nc_state_usd", "mk")} from {fv("nc_state_n", "int")} more people who list Anthropic, no gift to a member or federal candidate.'
+    return f'Not counted: {fv("nc_state_usd", "mk")} from {fv("nc_state_n", "int")} more people who list Anthropic but gave to no member, {fv("cand_surnames", "str")}.'
 def tx_line():
     return f'Texas PAC: {fv("tx_rep_in", "mk")} in to {fv("tx_rep_through", "dshort")}, {"all" if F1["tx_all_people"] == 1 else "not all"} from people who list Anthropic; {fv("co_tx_pac", "mk")} out.'
 def parts_grid():
@@ -289,7 +301,11 @@ def parts_grid():
                ''.join(tile(*x, rows=True) for x in gifts[:2]) + ''.join(tile(*x) for x in gifts[2:])
                + f'<div style="grid-column:3/5;grid-row:2;font-size:8.6px;line-height:1.25;color:#4A4843;margin-top:-4px">{tx_line()}</div>') + '</div>'
             f'<div class="sh" style="margin-top:6px">The company’s other money, a nonprofit and lobbying: {_reg(mk(F1["gt_pfa"] + F1["gt_lobbying"]), "sum", "gt_pfa+gt_lobbying", "mk")}</div>'
-            f'<div style="display:grid;grid-template-columns:1fr 1fr;gap:6px">' + tile(*other[0], keep_b=True) + tile(*other[1]) + '</div>')
+            f'<div style="display:grid;grid-template-columns:1fr 1fr;gap:6px">'
+            + (tile(*other[0], keep_b=True) + tile(*other[1]) if not SHORT else
+               # v8 (tall-short): Public First Action's onward money sits beside its tile, under the lobbying tile (moved from the Congress paragraph, for room)
+               tile(*other[0], keep_b=True, rows=True) + tile(*other[1])
+               + f'<div style="grid-column:2;grid-row:2;font-size:8.6px;line-height:1.25;color:#4A4843;margin-top:-4px">{pfa_line()}</div>') + '</div>')
 def card1():
     CUR['card'] = 1; part('head')
     head = (f'{fv("grand_total", "mil1")} in political money from four kinds of giver (Anthropic, PACs in its name, its lobbyists, people who list it as employer): '
@@ -299,8 +315,8 @@ def card1():
     defs2 = (f'<svg width="0" height="0" style="position:absolute"><defs><pattern id="hR2" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="3.2" height="3.2" fill="#FFFFFF"/><rect width="1.5" height="3.2" fill="{INK}"/></pattern>'
              f'<pattern id="hI2" width="3" height="3" patternUnits="userSpaceOnUse"><rect width="3" height="3" fill="#FFFFFF"/><circle cx="1.5" cy="1.5" r="0.8" fill="{INK}"/></pattern></defs></svg>')
     svg = flow_svg()
-    bs_ = (f'<div class="bs">Width = dollars, except bars with a break (drawn shorter). Gifts placed by the receiving committees’ reports (Congress: members’ own). {sw(INK)} Dem. {sw("url(#hR2)")} Rep. {sw("url(#hI2)")} ind. States: at least ({fv("state_full", "int")} states searchable in full).</div>'
-           if not SHORT else f'<div class="bs">Width = dollars, except bars with a break. Gifts placed by the receiving committees’ reports. {sw(INK)} D {sw("url(#hR2)")} R {sw("url(#hI2)")} I. States: at least ({fv("state_full", "int")} states searchable in full).</div>')
+    bs_ = (f'<div class="bs">Width = dollars, except bars with a break (drawn shorter). Gifts placed by the receiving committees’ reports (Congress: members’ own). {sw(INK)} Dem. {sw("url(#hR2)")} Rep. {sw("url(#hI2)")} ind. States: at least ({fv("state_full", "int")} states searchable in full by employer).</div>'
+           if not SHORT else f'<div class="bs">Width = dollars, except bars with a break. Gifts placed by the receiving committees’ reports. {sw(INK)} D {sw("url(#hR2)")} R {sw("url(#hI2)")} I. States: at least ({fv("state_full", "int")} states searchable in full by employer).</div>')
     flow = (f'<div class="box">{defs2}<div class="bh">Who gave it, kept apart, and where it is now</div>{bs_}{svg}</div>')
     part('pair')
     left = (f'<div class="box" style="margin-top:0"><div class="bh" style="font-size:12.6px">In Congress, on two bases</div>'
@@ -314,13 +330,13 @@ def card1():
     pair = f'<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px">{left}{right}</div>'
     if SHORT:
         pair = (f'<div class="note" style="margin-top:6px"><b>In Congress, two bases.</b> All givers: {fv("reach_any3", "int")} of 533 members ({fv("reach_any3_S", "int")} S, {fv("reach_any3_H", "int")} H). '
-                f'The people alone: {fv("givers_to_members", "int")} gave {fv("ct_members_sum", "mk")} to {fv("reach_all", "int")} members, {fv("reach_none", "int")} got none; {fv("mem_own", "mk")} of it is on members’ own reports. {"" if SQUARE else nc_line(True) + " "}{pfa_line()}</div>')
+                f'The people alone: {fv("givers_to_members", "int")} gave {fv("ct_members_sum", "mk")} to {fv("reach_all", "int")} members, {fv("reach_none", "int")} got none; {fv("mem_own", "mk")} of it is on members’ own reports. {"" if SQUARE else nc_line(True)}</div>')
     part('time')
     tm = (f'<div class="box"><div class="bh">By month: the two {fv("pfa_each", "mil0")} announcements, then {fv("gt_top_month_nopfa", "monyr")}, {fv("gt_top_usd_nopfa", "mk")} of the rest</div>'
-          f'<div class="bs" style="margin-bottom:2px">Every part of the {fv("grand_total", "mk")}, by the date of each dollar; lobbying spread over the days of the quarter reported. Not drawn: {fv("gt_before_2025", "mk")} before 2025. The year: {fv("win_year_start", "dlong")} to {fv("end_date", "dlong")}.</div>{time_svg()}{tkey()}</div>')
+          f'<div class="bs" style="margin-bottom:2px">Every part of the {fv("grand_total", "mk")}, by the date of each dollar; lobbying spread over the days of the quarter reported. Not drawn: {fv("gt_before_2025", "mk")} before 2025. The year: {fv("win_year_start", "dlong")} to {fv("end_date", "dlong")}.{eday_note()}</div>{time_svg()}{tkey()}</div>')
     if SHORT:
         tm = (f'<div class="box" style="padding-bottom:5px"><div class="bh">By month: the two {fv("pfa_each", "mil0")} announcements, then {fv("gt_top_month_nopfa", "monyr")}, {fv("gt_top_usd_nopfa", "mk")} of the rest</div>'
-              f'<div class="bs" style="margin-bottom:2px">By date of each dollar; lobbying spread over its quarter; {fv("gt_before_2025", "mk")} before 2025 not drawn.</div>{time_svg()}{tkey()}</div>')
+              f'<div class="bs" style="margin-bottom:2px">By date of each dollar; lobbying spread over its quarter; {fv("gt_before_2025", "mk")} before 2025 not drawn.{eday_note()}</div>{time_svg()}{tkey()}</div>')
     part('notes')
     notes = ('' if SHORT else
              f'<div class="note" style="margin-top:6px"><b>The PACs.</b> AnthroPAC, Anthropic’s federal PAC, gave {fv("pac_total", "usd")} in {fv("pac_first", "mon")}–{fv("pac_last", "mon")} {lit("2026", "year")}, including {fv("pac_party_each", "usd")} to each of the four party committees for Senate and House races ({fv("pac_party_names", "str")}). '
@@ -329,7 +345,7 @@ def card1():
              f'<b>Lobbyists:</b> named on Anthropic’s reports for the quarter of the gift; gifts to members only. {{LIM}}</div>')
     part('limits')
     # v7: "Not seen" runs on in the notes paragraph (a whole block moved; its own box had no room left)
-    lim = (f'<b>Not seen:</b> gifts of {lit("$200", "FEC itemisation threshold, saved page")} or less in an election cycle to one candidate (not itemized); post-election reports due Dec. 3, 2026; people who list Anthropic but gave to no member or candidate.')
+    lim = (f'<b>Not seen:</b> gifts of {lit("$200", "FEC itemisation threshold, saved page")} or less in an election cycle to one candidate (not itemized); post-election reports due Dec. 3, 2026; people who list Anthropic but gave to no member or candidate, or only to other candidates.')
     notes = notes.replace('{LIM}', lim); lim = ''
     part('foot')
     foot = (f'<div class="foot" style="margin-top:7px"><b>A gift is the person’s own money. A record shows dates and amounts, not a motive. Lawful as filed unless a record shows otherwise; nothing shows the company directed any gift.</b> '
@@ -471,14 +487,14 @@ def c2_notes():
               f'Dollar figures omit gifts of people listing Anthropic as employer, AnthroPAC, its lobbying; member counts include them.</div>')
         st = (f'<div class="fn2"><b>Checked</b> rows only. <b>Under correction:</b> outside-spending sums. Pack tables of {lit("Nov. 30, 2026", "c2 table date (built_utc)")}, member table {fv("join_mtime_utc", "str")}; members serving Nov. 26, 2026.</div>')
         ft = (f'<div class="ft2"><b>A gift is the person’s own money; a grant is the funder’s. A tie is stated as the document states it; nothing here shows coordination or a motive. A record shows dates and amounts, not a motive.</b> '
-              f'Sources: 990s, grant lists; FEC, lobbying, travel filings; witness lists. Built {BUILT}.</div>')
+              f'Sources: 990s, grant lists; FEC, lobbying, travel filings; witness lists. Built {BUILT2}.</div>')
         return fn, st, ft
     fn = (f'<div class="fn2">*The Open Philanthropy Action Fund, Coefficient Giving’s advocacy arm. Grants are awarded, paid or recommended; the {fv("grants_txt", "str")} includes {fv("ai_rec_usd", "mk")} that SFF recommended with no payment record on file (an open question; without it {fv("ai_norec_usd", "mk")}). Tax filings lag, so 2025–2026 are floors. A grant to a group is not money to a member. '
           f'The dollar figures leave out the gifts of people who list Anthropic as employer, AnthroPAC and Anthropic’s lobbying spend; the member counts include them, and Anthropic’s witnesses. People who list Anthropic as employer, here: the pack’s gated count.</div>')
     st = (f'<div class="fn2"><b>Checked:</b> a member counts only on a row confirmed against the original document' + ('' if SHORT else f' ({fv("record_confirmed", "intc")} rows; {fv("record_held", "intc")} held and not counted; pack tables of {fv("built_utc", "utc")})')
           + f'. <b>Under correction:</b> outside-spending sums, so no dollar figure is printed for it. Pack tables of {lit("Nov. 30, 2026", "c2 table date (built_utc)")}, member table {fv("join_mtime_utc", "str")}; members serving Nov. 26, 2026.</div>')
     ft = (f'<div class="ft2"><b>A gift is the person’s own money; a grant is the funder’s. A tie is stated as the document states it; nothing here shows coordination or a motive. A record shows dates and amounts, not a motive.</b> '
-          f'Sources: IRS 990s and funders’ grant lists; FEC, lobbying and travel filings; hearing witness lists; staff and fellowship pages. Built {BUILT}.</div>')
+          f'Sources: IRS 990s and funders’ grant lists; FEC, lobbying and travel filings; hearing witness lists; staff and fellowship pages. Built {BUILT2}.</div>')
     return fn, st, ft
 def page2(title, body_html, width=430, square=False):
     extra = '' if not square else f'html,body{{width:{SQ}px !important}} body{{height:{SQ}px;padding:20px 24px 14px;display:flex;flex-direction:column}} body>*{{flex-shrink:0}} .ft2{{margin-top:auto}} .s2{{margin-top:8px;padding-top:5px}} .big{{font-size:85% }} .mrow{{margin-top:4px;padding:3px 0 3px 7px}}'

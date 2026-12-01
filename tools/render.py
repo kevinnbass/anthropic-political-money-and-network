@@ -30,6 +30,13 @@ def main(argv: list[str]) -> int:
                 "({w: document.documentElement.scrollWidth, h: document.documentElement.scrollHeight,"
                 " bh: Math.ceil(document.body.getBoundingClientRect().height)})"
             )
+            # v8: no text of a figure may run past its own SVG's edge (a bar label was cut off: "parties, PA")
+            clipped = page.evaluate(
+                "[...document.querySelectorAll('svg')].flatMap(sv => { const R = sv.getBoundingClientRect(); if (R.width < 20) return [];"
+                " return [...sv.querySelectorAll('text')].filter(t => { const r = t.getBoundingClientRect(); return r.width > 0 && (r.right > R.right + 0.5 || r.left < R.left - 0.5); })"
+                ".map(t => t.textContent.slice(0, 40)); })")
+            if clipped:
+                raise RuntimeError(f"{job['html']}: text cut off at a figure's edge: {clipped[:5]}")
             if m["w"] > width:
                 raise RuntimeError(f"{job['html']}: sideways overflow {m} width={width}")
             if height:

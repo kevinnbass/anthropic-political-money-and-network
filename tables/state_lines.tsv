@@ -1,0 +1,548 @@
+giver	class	date	usd	recipient	source
+people	state	2026-02-03	32000.00	Jonathan Kreiss-Tomkins	donor_state.tsv
+people	state	2026-02-04	70000.00	Jonathan Kreiss-Tomkins	donor_state.tsv
+people	state	2026-02-04	50000.00	Jonathan Kreiss-Tomkins	donor_state.tsv
+people	state	2026-02-04	50000.00	Jonathan Kreiss-Tomkins	donor_state.tsv
+people	state	2026-03-27	70000.00	Jonathan Kreiss-Tomkins	donor_state.tsv
+people	state	2026-05-07	100000.00	Jonathan Kreiss-Tomkins	donor_state.tsv
+people	ballot	2025-06-03	9800.00	CALIFORNIANS FOR RESPONSIBLE ARTIFICIAL INTELLIGENCE, SPONSORED BY ENCODE AI CORPORATION	donor_state.tsv
+people	state	2025-05-11	500.00	Michael Tubbs for Lieutenant Governor 2026	donor_state.tsv
+people	ballot	2025-09-30	100.00	Yes on 50, The Election Rigging Response Act, Governor Newsom?s Ballot Measure Committee	donor_state.tsv
+people	state	2025-04-17	500.00	ActBlue California	donor_state.tsv
+people	ballot	2025-09-19	1000.00	Yes on 50, The Election Rigging Response Act, Governor Newsom?s Ballot Measure Committee	donor_state.tsv
+people	state	2025-07-10	79.00	California YIMBY Victory Fund	donor_state.tsv
+people	state	2025-08-10	79.00	California YIMBY Victory Fund	donor_state.tsv
+people	state	2025-09-10	79.00	California YIMBY Victory Fund	donor_state.tsv
+people	state	2025-10-10	79.00	California YIMBY Victory Fund	donor_state.tsv
+people	state	2025-11-10	79.00	California YIMBY Victory Fund	donor_state.tsv
+people	state	2025-12-10	79.00	California YIMBY Victory Fund	donor_state.tsv
+people	ballot	2025-07-18	4000.00	CALIFORNIANS FOR RESPONSIBLE ARTIFICIAL INTELLIGENCE, SPONSORED BY ENCODE AI CORPORATION	donor_state.tsv
+people	ballot	2025-12-28	9800.00	CALIFORNIANS FOR RESPONSIBLE ARTIFICIAL INTELLIGENCE, SPONSORED BY ENCODE AI CORPORATION	donor_state.tsv
+people	state	2025-11-24	500.00	ActBlue California	donor_state.tsv
+people	state	2025-11-10	803.02	Rob Bonta for CA Attorney General 2026	donor_state.tsv
+people	state	2025-11-06	250.00	Rob Bonta for CA Attorney General 2026	donor_state.tsv
+people	state	2026-01-10	79.00	California YIMBY Victory Fund	donor_state.tsv
+people	state	2026-02-10	79.00	California YIMBY Victory Fund	donor_state.tsv
+people	state	2026-03-10	79.00	California YIMBY Victory Fund	donor_state.tsv
+people	state	2026-02-01	9800.00	Michael Tubbs for Lieutenant Governor 2026	donor_state.tsv
+people	state	2026-05-10	79.00	California YIMBY Victory Fund	donor_state.tsv
+people	state	2026-05-08	500.00	ActBlue California	donor_state.tsv
+people	state	2026-05-12	39200.00	Katie Porter for Governor 2026	donor_state.tsv
+people	state	2026-05-12	39200.00	Katie Porter for Governor 2026	donor_state.tsv
+people	state	2026-02-11	500.00	ActBlue California	donor_state.tsv
+people	state	2026-03-12	500.00	ActBlue California	donor_state.tsv
+people	ballot	2026-03-16	9800.00	CALIFORNIANS FOR RESPONSIBLE ARTIFICIAL INTELLIGENCE, SPONSORED BY ENCODE AI CORPORATION	donor_state.tsv
+people	ballot	2026-03-19	9800.00	CALIFORNIANS FOR RESPONSIBLE ARTIFICIAL INTELLIGENCE, SPONSORED BY ENCODE AI CORPORATION	donor_state.tsv
+people	ballot	2026-03-26	9800.00	CALIFORNIANS FOR RESPONSIBLE ARTIFICIAL INTELLIGENCE, SPONSORED BY ENCODE AI CORPORATION	donor_state.tsv
+people	ballot	2026-04-21	9800.00	CALIFORNIANS FOR RESPONSIBLE ARTIFICIAL INTELLIGENCE, SPONSORED BY ENCODE AI CORPORATION	donor_state.tsv
+people	ballot	2026-05-05	9800.00	CALIFORNIANS FOR RESPONSIBLE ARTIFICIAL INTELLIGENCE, SPONSORED BY ENCODE AI CORPORATION	donor_state.tsv
+people	state	2026-04-09	150.00	ActBlue California	donor_state.tsv
+people	state	2026-04-09	250.00	ActBlue California	donor_state.tsv
+people	state	2026-06-01	9800.00	Rob Bonta for CA Attorney General 2026	donor_state.tsv
+people	state	2026-06-01	9800.00	Rob Bonta for CA Attorney General 2026	donor_state.tsv
+people	state	2023-10-05	1000.00	Re-Elect Scott Wiener for State Senate 2024	donor_state.tsv
+people	state	2026-09-13	15000.00	Becerra for Governor 2026	donor_state.tsv
+people	state	2026-09-05	9800.00	Ben Allen for Insurance Commissioner 2026	donor_state.tsv
+people	state	2026-07-26	5900.00	Katherine Koehlmoos for State Senate 2028	donor_state.tsv
+people	state	2026-07-16	5000.00	Becerra for Governor 2026	donor_state.tsv
+people	state	2026-07-14	19600.00	Becerra for Governor 2026	donor_state.tsv
+people	state	2026-07-13	19300.00	Becerra for Governor 2026	donor_state.tsv
+people	state	2026-07-13	39200.00	Becerra for Governor 2026	donor_state.tsv
+people	state	2026-07-13	19600.00	Becerra for Governor 2026	donor_state.tsv
+people	state	2026-07-13	39200.00	Becerra for Governor 2026	donor_state.tsv
+people	state	2026-07-10	39200.00	Becerra for Governor 2026	donor_state.tsv
+people	state	2026-07-08	25000.00	Becerra for Governor 2026	donor_state.tsv
+people	state	2026-07-08	14200.00	Becerra for Governor 2026	donor_state.tsv
+people	state	2026-07-06	19900.00	Becerra for Governor 2026	donor_state.tsv
+people	state	2026-07-03	39200.00	Becerra for Governor 2026	donor_state.tsv
+people	state	2026-07-02	39200.00	Becerra for Governor 2026	donor_state.tsv
+people	state	2026-06-30	39200.00	Becerra for Governor 2026	donor_state.tsv
+people	ballot	2026-06-23	9800.00	CALIFORNIANS FOR RESPONSIBLE ARTIFICIAL INTELLIGENCE, SPONSORED BY ENCODE AI CORPORATION	donor_state.tsv
+people	state	2026-06-10	79.00	California YIMBY Victory Fund	donor_state.tsv
+people	state	2026-06-01	11800.00	Diane Dixon Assembly 2024 Officeholder Account	donor_state.tsv
+people	state	2026-06-01	-6900.00	Diane Dixon Assembly 2024 Officeholder Account	donor_state.tsv
+people	state	2026-06-01	5900.00	Menjivar for Senate 2026	donor_state.tsv
+people	state	2026-06-01	9800.00	Limon for State Controller 2030	donor_state.tsv
+people	state	2026-06-01	2000.00	Limon for State Controller 2030	donor_state.tsv
+people	state	2026-06-01	5900.00	Johnson for Assembly 2026	donor_state.tsv
+people	state	2026-06-01	9800.00	Sabrina Cervantes for Secretary of State 2030	donor_state.tsv
+people	state	2026-06-01	2000.00	Sabrina Cervantes for Secretary of State 2030	donor_state.tsv
+people	state	2026-06-01	5900.00	Christopher Cabaldon for Senate 2028	donor_state.tsv
+people	state	2026-06-01	9800.00	Eloise Reyes for Attorney General 2030	donor_state.tsv
+people	state	2026-06-01	2000.00	Eloise Reyes for Attorney General 2030	donor_state.tsv
+people	state	2026-06-01	39200.00	Becerra for Governor 2026	donor_state.tsv
+people	state	2026-06-01	39200.00	Becerra for Governor 2026	donor_state.tsv
+people	state	2026-06-01	5900.00	Jeff Gonzalez for Assembly 2026	donor_state.tsv
+people	state	2026-06-01	39200.00	Becerra for Governor 2026	donor_state.tsv
+people	state	2026-06-01	14200.00	Becerra for Governor 2026	donor_state.tsv
+people	state	2026-06-01	5900.00	Susan Rubio for Senate 2026	donor_state.tsv
+people	state	2026-06-01	5900.00	Valley Families for Melissa Hurtado for Senate 2026	donor_state.tsv
+people	state	2026-06-01	5900.00	Robert Rivas for Assembly 2026	donor_state.tsv
+people	state	2026-06-01	19600.00	ActBlue California	donor_state.tsv
+people	state	2026-06-01	5900.00	Rebecca Bauer-Kahan for Assembly 2026	donor_state.tsv
+people	state	2026-06-01	5900.00	Catherine Blakespear for Senate 2026	donor_state.tsv
+people	state	2026-06-01	5900.00	Buffy Wicks for Assembly 2026	donor_state.tsv
+people	state	2026-05-29	39200.00	Becerra for Governor 2026	donor_state.tsv
+people	state	2026-05-28	17000.00	Becerra for Governor 2026	donor_state.tsv
+people	state	2026-05-28	8000.00	Becerra for Governor 2026	donor_state.tsv
+people	state	2026-05-28	39200.00	Becerra for Governor 2026	donor_state.tsv
+people	state	2026-05-26	9800.00	Rob Bonta for CA Attorney General 2026	donor_state.tsv
+people	state	2026-05-26	13200.00	Becerra for Governor 2026	donor_state.tsv
+people	state	2026-05-26	13000.00	Becerra for Governor 2026	donor_state.tsv
+people	state	2026-05-26	19600.00	ActBlue California	donor_state.tsv
+people	state	2026-05-24	9800.00	Rob Bonta for CA Attorney General 2026	donor_state.tsv
+people	state	2026-05-24	19600.00	ActBlue California	donor_state.tsv
+people	state	2026-05-22	14200.00	Becerra for Governor 2026	donor_state.tsv
+people	state	2026-05-22	25000.00	Becerra for Governor 2026	donor_state.tsv
+people	state	2026-05-20	39200.00	Becerra for Governor 2026	donor_state.tsv
+people	state	2026-05-20	39200.00	Becerra for Governor 2026	donor_state.tsv
+people	state	2026-05-20	39200.00	Becerra for Governor 2026	donor_state.tsv
+people	ballot	2026-05-17	9800.00	CALIFORNIANS FOR RESPONSIBLE ARTIFICIAL INTELLIGENCE, SPONSORED BY ENCODE AI CORPORATION	donor_state.tsv
+people	state	2026-04-10	79.00	California YIMBY Victory Fund	donor_state.tsv
+people	state	2024-10-10	350.00	ActBlue California	donor_state.tsv
+people	state	2024-08-30	200.00	ActBlue California	donor_state.tsv
+people	state	2024-08-18	100.00	ActBlue California	donor_state.tsv
+people	state	2024-07-22	9100.00	Michael Tubbs for Lieutenant Governor 2026	donor_state.tsv
+people	state	2024-06-30	100.00	ActBlue California	donor_state.tsv
+people	state	2024-06-22	500.00	ActBlue California	donor_state.tsv
+people	state	2024-05-23	100.00	ActBlue California	donor_state.tsv
+people	state	2024-04-27	500.00	ActBlue California	donor_state.tsv
+people	state	2024-04-20	150.00	ActBlue California	donor_state.tsv
+people	state	2024-04-19	100.00	ActBlue California	donor_state.tsv
+people	state	2024-03-25	500.00	ActBlue California	donor_state.tsv
+people	state	2026-04-07	4000.00	Klobuchar, Amy Gov Committee	donor_state.tsv
+people	state	2026-06-15	4000.00	Klobuchar, Amy Gov Committee	donor_state.tsv
+people	state	2026-04-07	4000.00	Klobuchar, Amy Gov Committee	donor_state.tsv
+people	state	2026-07-15	4000.00	Klobuchar, Amy Gov Committee	donor_state.tsv
+people	state	2026-04-07	2000.00	Klobuchar, Amy Gov Committee	donor_state.tsv
+people	state	2026-04-07	4000.00	Klobuchar, Amy Gov Committee	donor_state.tsv
+people	state	2026-06-19	4000.00	Klobuchar, Amy Gov Committee	donor_state.tsv
+people	state	2026-06-10	4000.00	Klobuchar, Amy Gov Committee	donor_state.tsv
+people	state	2026-06-09	4000.00	Klobuchar, Amy Gov Committee	donor_state.tsv
+people	state	2025-07-02	1450.00	BENNET FOR GOVERNOR	donor_state.tsv
+people	state	2025-11-24	5300.00	BLACKBURN, MARSHA	donor_state.tsv
+people	state	2025-11-24	4300.00	BLACKBURN, MARSHA	donor_state.tsv
+people	state	2026-06-27	5300.00	BLACKBURN, MARSHA	donor_state.tsv
+people	state	2026-06-23	5300.00	BLACKBURN, MARSHA	donor_state.tsv
+people	state	2026-06-24	5300.00	BLACKBURN, MARSHA	donor_state.tsv
+people	state	2026-06-24	5300.00	BLACKBURN, MARSHA	donor_state.tsv
+people	state	2026-06-25	5300.00	BLACKBURN, MARSHA	donor_state.tsv
+people	state	2026-06-25	5300.00	BLACKBURN, MARSHA	donor_state.tsv
+people	state	2026-06-25	5300.00	BLACKBURN, MARSHA	donor_state.tsv
+people	state	2026-06-25	5300.00	BLACKBURN, MARSHA	donor_state.tsv
+people	state	2026-06-23	5300.00	BLACKBURN, MARSHA	donor_state.tsv
+people	state	2026-06-23	5300.00	BLACKBURN, MARSHA	donor_state.tsv
+people	state	2026-07-01	5300.00	BLACKBURN, MARSHA	donor_state.tsv
+people	state	2026-09-07	5300.00	BLACKBURN, MARSHA	donor_state.tsv
+people	state	2025-09-16	6000.00	Post, Matt Friends of (1015569)	donor_state.tsv
+people	state	2025-09-16	6000.00	Post, Matt Friends of (1015569)	donor_state.tsv
+people	state	2025-09-17	6000.00	Post, Matt Friends of (1015569)	donor_state.tsv
+people	state	2025-09-17	500.00	Post, Matt Friends of (1015569)	donor_state.tsv
+people	state	2025-09-21	6000.00	Post, Matt Friends of (1015569)	donor_state.tsv
+people	state	2025-11-16	1000.00	Post, Matt Friends of (1015569)	donor_state.tsv
+people	state	2026-07-06	6000.00	Moore, Wes For Maryland (1013630)	donor_state.tsv
+people	state	2026-07-07	6000.00	Moore, Wes For Maryland (1013630)	donor_state.tsv
+people	state	2026-08-17	6000.00	Post, Matt Friends of (1015569)	donor_state.tsv
+people	state	2026-09-17	6000.00	Miller, Aruna Friends of (1006195)	donor_state.tsv
+people	state	2026-09-17	6000.00	Moore, Wes For Maryland (1013630)	donor_state.tsv
+people	state	2026-09-20	6000.00	Moore, Wes For Maryland (1013630)	donor_state.tsv
+people	state	2026-09-20	6000.00	Moore, Wes For Maryland (1013630)	donor_state.tsv
+people	state	2026-09-20	6000.00	Post, Matt Friends of (1015569)	donor_state.tsv
+people	state	2026-09-20	6000.00	Post, Matt Friends of (1015569)	donor_state.tsv
+people	state	2026-09-23	4000.00	Moore, Wes For Maryland (1013630)	donor_state.tsv
+people	state	2026-09-24	6000.00	Post, Matt Friends of (1015569)	donor_state.tsv
+people	state	2026-09-24	6000.00	Post, Matt Friends of (1015569)	donor_state.tsv
+people	state	2026-09-25	6000.00	Post, Matt Friends of (1015569)	donor_state.tsv
+people	state	2026-07-23	7500.00	Keisha for Governor [100663]	donor_state.tsv
+people	state	2026-08-12	8400.00	Keisha for Governor [100663]	donor_state.tsv
+people	state	2026-09-15	8400.00	Committee to Elect Penny Brown Reynolds [103195]	donor_state.tsv
+people	state	2026-02-10	1500.00	Friends of Edgar Gonzalez Jr [35804]	donor_state.tsv
+people	state	2026-02-10	1500.00	Friends of Edgar Gonzalez Jr [35804]	donor_state.tsv
+people	state	2026-02-11	2500.00	Daniel Didech Campaign Committee [34241]	donor_state.tsv
+people	state	2026-02-11	2500.00	Daniel Didech Campaign Committee [34241]	donor_state.tsv
+people	state	2026-02-17	1000.00	Friends of Jaime M Andrade Jr [25532]	donor_state.tsv
+people	state	2026-02-17	1000.00	Friends of Jaime M Andrade Jr [25532]	donor_state.tsv
+people	state	2026-02-27	1000.00	Citizens for Hammond [23263]	donor_state.tsv
+people	state	2026-03-05	1000.00	People for Laura Faver Dias [37151]	donor_state.tsv
+people	state	2026-03-05	1000.00	People for Laura Faver Dias [37151]	donor_state.tsv
+people	state	2026-03-07	1000.00	Friends for Jennifer [34008]	donor_state.tsv
+people	state	2026-03-07	1000.00	Friends for Jennifer [34008]	donor_state.tsv
+people	state	2026-03-29	1000.00	Friends for State Rep Anthony DeLuca [20309]	donor_state.tsv
+people	state	2026-03-29	1000.00	Friends for State Rep Anthony DeLuca [20309]	donor_state.tsv
+people	state	2026-04-02	1000.00	Friends of Michelle Mussman [22346]	donor_state.tsv
+people	state	2026-04-02	1000.00	Friends of Michelle Mussman [22346]	donor_state.tsv
+people	state	2026-05-19	1500.00	Citizens for Lightford [13872]	donor_state.tsv
+people	state	2026-05-19	1500.00	Citizens for Lightford [13872]	donor_state.tsv
+people	state	2026-06-29	2000.00	Friends of Sue Rezin [22250]	donor_state.tsv
+people	state	2026-07-02	1000.00	Friends for Anna Moeller [25879]	donor_state.tsv
+people	state	2026-07-02	1000.00	Friends for Anna Moeller [25879]	donor_state.tsv
+people	state	2026-07-10	7300.00	Daniel Didech Campaign Committee [34241]	donor_state.tsv
+people	state	2026-07-10	7300.00	Daniel Didech Campaign Committee [34241]	donor_state.tsv
+people	state	2026-07-11	7300.00	Daniel Didech Campaign Committee [34241]	donor_state.tsv
+people	state	2026-07-13	7300.00	Daniel Didech Campaign Committee [34241]	donor_state.tsv
+people	state	2026-07-22	1000.00	Committee to Elect Meg Loughran Cappel [35742]	donor_state.tsv
+people	state	2026-07-22	1000.00	Committee to Elect Meg Loughran Cappel [35742]	donor_state.tsv
+people	state	2026-07-22	2500.00	Raoul for Illinois [18261]	donor_state.tsv
+people	state	2026-07-22	2500.00	Raoul for Illinois [18261]	donor_state.tsv
+people	state	2026-07-25	7300.00	Friends for Jennifer [34008]	donor_state.tsv
+people	state	2026-07-25	7300.00	Friends for Jennifer [34008]	donor_state.tsv
+people	state	2026-07-25	7300.00	Friends for Jennifer [34008]	donor_state.tsv
+people	state	2026-07-26	7300.00	Friends for Jennifer [34008]	donor_state.tsv
+people	state	2026-07-31	1000.00	Friends of Bob Morgan [32872]	donor_state.tsv
+people	state	2026-07-31	1000.00	Friends of Bob Morgan [32872]	donor_state.tsv
+people	state	2026-08-05	7300.00	Daniel Didech Campaign Committee [34241]	donor_state.tsv
+people	state	2026-08-05	3100.00	Daniel Didech Campaign Committee [34241]	donor_state.tsv
+people	state	2026-08-12	7300.00	Daniel Didech Campaign Committee [34241]	donor_state.tsv
+people	state	2026-08-29	7300.00	Friends for Jennifer [34008]	donor_state.tsv
+people	state	2026-08-29	3100.00	Friends for Jennifer [34008]	donor_state.tsv
+people	state	2026-08-29	7300.00	Friends for Jennifer [34008]	donor_state.tsv
+people	state	2026-10-13	75123.00	People for Emanuel Chris Welch [19328]	donor_state.tsv
+people	state	2026-10-14	7300.00	Citizens for Castro [21074]	donor_state.tsv
+people	state	2026-10-14	73000.00	Friends of Don Harmon for State Senate [16283]	donor_state.tsv
+people	state	2026-10-15	13500.00	Friends of John Curran [18949]	donor_state.tsv
+people	state	2026-10-15	16500.00	Raoul for Illinois [18261]	donor_state.tsv
+people	state	2026-10-20	20000.00	Raoul for Illinois [18261]	donor_state.tsv
+people	state	2025-12-06	100.00	Abbas Alawieh for State Senate [0611835]	donor_state.tsv
+people	state	2026-09-13	4000.00	JOCELYN BENSON FOR GOVERNOR [0521875]	donor_state.tsv
+people	state	2026-09-13	5000.00	Garlin Gilchrist for Michigan [0612275]	donor_state.tsv
+people	state	2026-09-13	5500.00	Garlin Gilchrist for Michigan [0612275]	donor_state.tsv
+people	g527	2026-09-21	200000.00	DGA VICTORY FUND [0518169]	donor_state.tsv
+people	state	2026-09-28	3325.00	Garlin Gilchrist for Michigan [0612275]	donor_state.tsv
+people	state	2026-09-28	2000.00	Eli Savit for Attorney General [0606504]	donor_state.tsv
+people	state	2026-10-09	192.31	MICHIGAN SENATE DEMOCRATIC FUND [0503510]	donor_state.tsv
+people	state	2026-10-15	8325.00	JOCELYN BENSON FOR GOVERNOR [0521875]	donor_state.tsv
+people	state	2026-10-16	8325.00	Garlin Gilchrist for Michigan [0612275]	donor_state.tsv
+people	state	2026-10-16	8325.00	Garlin Gilchrist for Michigan [0612275]	donor_state.tsv
+people	state	2026-10-16	8325.00	JOCELYN BENSON FOR GOVERNOR [0521875]	donor_state.tsv
+people	state	2026-10-17	8325.00	Garlin Gilchrist for Michigan [0612275]	donor_state.tsv
+people	g527	2026-09-01	200000.00	DGA Victory Fund [41174]	donor_state.tsv
+people	g527	2026-09-11	200000.00	DGA Victory Fund [41174]	donor_state.tsv
+people	g527	2026-09-14	50000.00	DGA Victory Fund [41174]	donor_state.tsv
+people	g527	2026-09-28	200000.00	DGA Victory Fund [41174]	donor_state.tsv
+people	state	2025-06-18	166.66	COMMITTEE TO ELECT BRYAN COHN [STA-NBU2YS-C-001]	donor_state.tsv
+people	state	2026-01-17	66.66	EARLS FOR JUSTICE [STA-I2K60N-C-001]	donor_state.tsv
+people	state	2026-07-13	6800.00	EARLS FOR JUSTICE [STA-I2K60N-C-001]	donor_state.tsv
+people	state	2026-09-22	1000.00	EARLS FOR JUSTICE [STA-I2K60N-C-001]	donor_state.tsv
+people	state	2026-10-21	6200.00	The Speaker Fund [1828]	donor_state.tsv
+people	state	2026-10-21	6200.00	Brian Egolf Speaker Fund [1828]	donor_state.tsv
+people	state	2026-10-27	31000.00	Democratic Party of New Mexico [1710]	donor_state.tsv
+people	state	2026-07-13	7500.00	Friends of Sara Agerton [20220111]	donor_state.tsv
+people	state	2026-07-23	7500.00	FRIEND OF EILEEN ALBILLAR [20250277]	donor_state.tsv
+people	state	2026-08-11	25000.00	Shapiro for Pennsylvania [20160016]	donor_state.tsv
+people	state	2026-08-14	25000.00	Shapiro for Pennsylvania [20160016]	donor_state.tsv
+people	state	2026-08-15	25000.00	Shapiro for Pennsylvania [20160016]	donor_state.tsv
+people	state	2026-08-17	25000.00	Shapiro for Pennsylvania [20160016]	donor_state.tsv
+people	state	2026-09-28	5000.00	Friends of Sara Agerton [20220111]	donor_state.tsv
+people	state	2024-06-30	500.00	ActBlue California	donor_state.tsv
+people	state	2024-05-30	500.00	David Chiu for City Attorney 2024	donor_state.tsv
+people	state	2024-09-21	1000.00	Patrick Ahrens for Assembly 2024	donor_state.tsv
+people	state	2026-06-01	5900.00	Menjivar for Senate 2026	donor_state.tsv
+people	state	2026-06-01	5900.00	Johnson for Assembly 2026	donor_state.tsv
+people	state	2026-06-01	5900.00	Christopher Cabaldon for Senate 2028	donor_state.tsv
+people	state	2026-05-26	9800.00	Rob Bonta for CA Attorney General 2026	donor_state.tsv
+people	state	2026-05-24	9800.00	Rob Bonta for CA Attorney General 2026	donor_state.tsv
+people	state	2026-05-26	13000.00	Becerra for Governor 2026	donor_state.tsv
+people	state	2026-06-01	5900.00	Susan Rubio for Senate 2026	donor_state.tsv
+people	state	2026-06-01	5900.00	Valley Families for Melissa Hurtado for Senate 2026	donor_state.tsv
+people	state	2026-06-01	5900.00	Robert Rivas for Assembly 2026	donor_state.tsv
+people	state	2026-06-01	5900.00	Buffy Wicks for Assembly 2026	donor_state.tsv
+people	state	2026-06-01	5900.00	Rebecca Bauer-Kahan for Assembly 2026	donor_state.tsv
+people	state	2026-06-01	5900.00	Catherine Blakespear for Senate 2026	donor_state.tsv
+people	state	2026-08-23	100.00	ActBlue California	donor_state.tsv
+people	state	2026-09-11	500.00	ActBlue California	donor_state.tsv
+people	state	2026-09-11	500.00	ActBlue California	donor_state.tsv
+people	state	2026-09-11	500.00	ActBlue California	donor_state.tsv
+people	state	2026-09-11	500.00	ActBlue California	donor_state.tsv
+people	state	2026-09-11	500.00	ActBlue California	donor_state.tsv
+people	state	2026-08-09	250.00	ActBlue California	donor_state.tsv
+people	state	2026-09-05	250.00	ActBlue California	donor_state.tsv
+people	state	2026-09-05	150.00	ActBlue California	donor_state.tsv
+people	state	2026-09-05	162.00	ActBlue California	donor_state.tsv
+people	state	2026-09-14	1000.00	Becerra for Governor 2026	donor_state.tsv
+people	ballot	2026-09-25	9800.00	CALIFORNIANS FOR RESPONSIBLE ARTIFICIAL INTELLIGENCE, SPONSORED BY ENCODE AI CORPORATION	donor_state.tsv
+people	ballot	2026-09-25	9800.00	CALIFORNIANS FOR RESPONSIBLE ARTIFICIAL INTELLIGENCE, SPONSORED BY ENCODE AI CORPORATION	donor_state.tsv
+people	state	2026-10-10	79.00	California YIMBY Victory Fund	donor_state.tsv
+people	state	2026-06-01	5900.00	Sanchez for Assembly 2026	donor_state.tsv
+people	state	2026-07-10	79.00	California YIMBY Victory Fund	donor_state.tsv
+people	state	2026-08-10	79.00	California YIMBY Victory Fund	donor_state.tsv
+people	state	2026-09-10	79.00	California YIMBY Victory Fund	donor_state.tsv
+people	g527	2026-09-08	100000.00	DGA Victory Fund	donor_state.tsv
+people	state	2025-06-30	450.00	MATT BALL FOR COLORADO	donor_state.tsv
+people	state	2025-07-27	1450.00	BENNET FOR GOVERNOR	donor_state.tsv
+people	state	2025-08-07	-1450.00	BENNET FOR GOVERNOR	donor_state.tsv
+people	state	2026-01-22	100.00	IRIS4COLORADO	donor_state.tsv
+people	state	2026-02-16	2000.00	ROCKY MOUNTAIN WAY	donor_state.tsv
+people	state	2026-05-14	725.00	AMERICAN DREAM FOR ALL PAC	donor_state.tsv
+people	state	2026-05-14	150.00	AMERICAN DREAM FOR ALL PAC	donor_state.tsv
+people	state	2026-06-15	725.00	AMERICAN DREAM FOR ALL PAC	donor_state.tsv
+people	state	2026-08-21	1400.00	PHIL WEISER FOR COLORADO	donor_state.tsv
+people	state	2026-08-21	1450.00	PHIL WEISER FOR COLORADO	donor_state.tsv
+people	state	2026-08-21	1400.00	PHIL WEISER FOR COLORADO	donor_state.tsv
+people	state	2026-08-21	1450.00	PHIL WEISER FOR COLORADO	donor_state.tsv
+people	state	2026-08-22	1400.00	PHIL WEISER FOR COLORADO	donor_state.tsv
+people	state	2026-08-22	1450.00	PHIL WEISER FOR COLORADO	donor_state.tsv
+people	state	2026-08-22	1450.00	PHIL WEISER FOR COLORADO	donor_state.tsv
+people	state	2026-08-22	1400.00	PHIL WEISER FOR COLORADO	donor_state.tsv
+people	state	2026-08-26	1400.00	PHIL WEISER FOR COLORADO	donor_state.tsv
+people	state	2026-08-26	1450.00	PHIL WEISER FOR COLORADO	donor_state.tsv
+people	state	2026-08-26	1400.00	PHIL WEISER FOR COLORADO	donor_state.tsv
+people	state	2026-08-26	1450.00	PHIL WEISER FOR COLORADO	donor_state.tsv
+people	state	2026-08-27	1450.00	PHIL WEISER FOR COLORADO	donor_state.tsv
+people	state	2026-08-28	1400.00	PHIL WEISER FOR COLORADO	donor_state.tsv
+people	state	2026-09-03	600.00	PHIL WEISER FOR COLORADO	donor_state.tsv
+people	state	2026-09-03	1450.00	PHIL WEISER FOR COLORADO	donor_state.tsv
+people	state	2026-09-03	1400.00	PHIL WEISER FOR COLORADO	donor_state.tsv
+people	state	2026-10-15	725.00	GIDDY UP PAC	donor_state.tsv
+people	state	2026-03-27	123.00	Texans for Chip Roy	donor_state.tsv
+people	state	2026-03-30	49877.00	Texans for Chip Roy	donor_state.tsv
+people	state	2026-08-17	25000.00	#PROJECTREDTX	donor_state.tsv
+people	state	2026-10-13	50.00	The PAC for America's Future -TX	donor_state.tsv
+people	state	2026-10-09	192.31	ActBlue Texas	donor_state.tsv
+people	state	2026-10-06	100000.00	Burrows, Dustin R. (The Honorable)	donor_state.tsv
+people	state	2026-10-06	300000.00	Texans for Greg Abbott	donor_state.tsv
+company	ballot	2026-03-23	500000.00	Daniel Lurie Ballot Measure Committee - Safe, Affordable MUNI for a Thriving San Francisco [1479782]	company_read.tsv line 15
+company	g527	2026-03-30	250000.00	Democratic Governors Association (EIN 521304889)	company_read.tsv line 16
+company	g527	2026-05-06	250000.00	Republican Attorneys General Association (EIN 464501717)	company_read.tsv line 17
+company	state	2026-06-02	5900.00	Sabrina Cervantes for Secretary of State 2030 [1478172]	company_read.tsv line 18
+company	state	2026-06-02	5900.00	Patrick Ahrens for Assembly 2026 [1476866]	company_read.tsv line 19
+company	state	2026-06-02	5900.00	Robert Rivas for Assembly 2026 [1476818]	company_read.tsv line 20
+company	state	2026-06-02	5900.00	Limon for State Controller 2030 [1479206]	company_read.tsv line 21
+company	state	2026-06-02	5900.00	Buffy Wicks for Assembly 2026 [1477654]	company_read.tsv line 22
+company	state	2026-06-02	4000.00	Cottie Petrie-Norris for Assembly 2026 [1476936]	company_read.tsv line 23
+company	state	2026-06-02	3000.00	Angelique Ashby for Senate 2026 [1456818]	company_read.tsv line 24
+company	state	2026-06-02	3000.00	Jesse Gabriel for Assembly 2026 [1476845]	company_read.tsv line 25
+company	state	2026-06-02	3000.00	Steve Padilla for State Senate 2026 [1457367]	company_read.tsv line 26
+company	state	2026-06-02	2000.00	Dr. Akilah Weber Pierson for State Senate 2028 1478674	company_read.tsv line 27
+company	state	2026-06-02	2000.00	Josh Becker for Senate 2028 1477807	company_read.tsv line 28
+company	g527	2026-07-08	50000.00	Republican Attorneys General Association (EIN 464501717)	company_read.tsv line 32
+company	state	2026-07-15	10000.00	FRIENDS OF MIKE HILGERS [7425]	company_read.tsv line 34
+company	state	2026-07-23	5900.00	Sabrina Cervantes for Secretary of State 2030 [1478172]	company_read.tsv line 36
+company	state	2026-07-23	5900.00	Christopher Cabaldon for Senate 2028 [1477017]	company_read.tsv line 37
+company	state	2026-07-23	5900.00	Limon for State Controller 2030 [1479206]	company_read.tsv line 38
+company	state	2026-07-23	5900.00	Steve Padilla for State Senate 2026 [1457367]	company_read.tsv line 39
+company	state	2026-07-23	5900.00	Buffy Wicks for Assembly 2026 [1477654]	company_read.tsv line 40
+company	state	2026-07-23	5900.00	Patrick Ahrens for Assembly 2026 [1476866]	company_read.tsv line 41
+company	state	2026-07-23	5900.00	Catherine Stefani for Assembly 2026 [1477293]	company_read.tsv line 42
+company	state	2026-07-23	5900.00	Blanca Rubio for Assembly 2026 [1477068]	company_read.tsv line 43
+company	state	2026-07-23	5900.00	Rebecca Bauer-Kahan for Assembly 2026 [1478383]	company_read.tsv line 44
+company	state	2026-07-23	5900.00	Robert Rivas for Assembly 2026 [1476818]	company_read.tsv line 45
+company	state	2026-07-23	3000.00	TINA MCKINNOR FOR ASSEMBLY 2026 [1476547]	company_read.tsv line 46
+company	state	2026-07-23	3000.00	Mia Bonta for Assembly 2026 [1477774]	company_read.tsv line 47
+company	g527	2026-07-24	250000.00	Democratic Legislative Campaign Committee (EIN 521870839)	company_read.tsv line 48
+company	g527	2026-07-24	250000.00	Democratic Attorneys General Association, Inc. (EIN 134220019)	company_read.tsv line 49
+company	state	2026-08-04	5900.00	Matt Haney for Assembly 2026 [1476944]	company_read.tsv line 50
+company	state	2026-08-04	3000.00	Lori Wilson for Assembly 2026 [1477317]	company_read.tsv line 51
+company	state	2026-08-04	3000.00	Blanca Pacheco for Assembly 2026 [1476868]	company_read.tsv line 52
+company	state	2026-08-05	850000.00	California Democratic Party 741666	company_read.tsv line 53
+company	g527	2026-08-06	100000.00	Republican State Leadership Committee - RSLC (EIN 050532524)	company_read.tsv line 56
+company	g527	2026-08-06	82500.00	Republican State Leadership Committee - RSLC (EIN 050532524)	company_read.tsv line 57
+company	g527	2026-08-06	10000.00	Republican State Leadership Committee - RSLC (EIN 050532524)	company_read.tsv line 58
+company	g527	2026-08-06	7500.00	Republican State Leadership Committee - RSLC (EIN 050532524)	company_read.tsv line 59
+company	state	2026-08-14	100000.00	Florida Republican Senatorial Campaign C	company_read.tsv line 61
+company	state	2026-08-14	100000.00	Florida House Republican Campaign Commit	company_read.tsv line 62
+company	state	2026-08-17	25000.00	Friends of Jennifer Canady [79996]	company_read.tsv line 63
+company	state	2026-08-17	25000.00	Panhandle Prosperity	company_read.tsv line 64
+company	state	2026-08-17	15000.00	Friends of Mike Giallombardo	company_read.tsv line 65
+company	state	2026-08-17	15000.00	Friends of Sarasota [74365]	company_read.tsv line 66
+company	state	2026-08-17	10000.00	The Right Path For Florida	company_read.tsv line 67
+company	state	2026-08-17	250.00	A New Day PAC [12234]	company_read.tsv line 68
+company	g527	2026-08-19	500000.00	Republican Governors Association (EIN 113655877)	company_read.tsv line 70
+company	state	2026-09-09	25000.00	Republican Party of Florida	company_read.tsv line 71
+company	g527	2026-09-10	100000.00	Democratic Governors Association (EIN 521304889)	company_read.tsv line 72
+company	state	2026-09-15	5000.00	Indiana Republican State Committee, Inc [17]	company_read.tsv line 73
+company	state	2026-09-15	500.00	Committee to Elect Jake Teshka [7330]	company_read.tsv line 74
+company	state	2026-09-16	1500.00	House Republican Campaign Committee [374]	company_read.tsv line 75
+company	ballot	2026-09-17	250000.00	Yes on RTM - Connect Bay Area Transit 1483907	company_read.tsv line 76
+company	state	2026-09-21	1000.00	Matt Lehman for State Representative [5693]	company_read.tsv line 79
+company	state	2026-09-22	50000.00	Republican Party of Florida	company_read.tsv line 80
+company	g527	2026-09-23	250000.00	Republican Governors Association (EIN 113655877)	company_read.tsv line 81
+company	state	2026-09-28	500.00	Indiana House Democratic Caucus [760]	company_read.tsv line 85
+company	state	2026-09-28	250.00	Senate Democrats Victory PAC [4286]	company_read.tsv line 86
+company	state	2026-09-28	250.00	Democratic Senate Majority PAC [1866]	company_read.tsv line 87
+company	state	2026-09-29	250.00	Democratic Leadership PAC [1863]	company_read.tsv line 88
+company	ballot	2026-09-30	500000.00	Yes on Prop 1, Californians for Homes, Jobs and Affordability 2026 1485601	company_read.tsv line 90
+company	state	2026-09-30	440000.00	ANTHROPIC PBC	company_read.tsv line 91
+company	g527	2026-09-30	400000.00	Democratic Governors Association (EIN 521304889)	company_read.tsv line 93
+company	state	2026-10-19	82000.00	Anthropic PBC [106053]	company_read.tsv line 96
+company	state	2026-10-20	1200.00	Mary Fosse [FOSSM--201]	company_read.tsv line 100
+company	state	2026-10-20	1200.00	My-Linh Thai (My-Linh T Thai) [THAIM  006]	company_read.tsv line 101
+company	state	2026-10-20	1200.00	Lisa Z. Wellman (Lisa Wellman) [WELLL  040]	company_read.tsv line 102
+company	state	2026-10-20	1200.00	Mia Su-Ling Gregerson [GREGM  188]	company_read.tsv line 103
+company	state	2026-10-20	1200.00	Manka Dhingra [DHINM  052]	company_read.tsv line 104
+company	state	2026-10-20	1200.00	Jesse Salomon [SALOJ  227]	company_read.tsv line 105
+company	state	2026-10-20	1200.00	Jamie Pedersen [PEDEJ  104]	company_read.tsv line 106
+company	state	2026-10-20	1200.00	LIIAS MARKO S (Marko Liias) [LIIAM  204]	company_read.tsv line 107
+company	state	2026-10-20	1200.00	Shelley Ann Kloba (Shelley Kloba) [KLOBS  033]	company_read.tsv line 108
+company	state	2026-10-20	1200.00	Lovelett, Elizabeth P (LIZ LOVELETT) [LOVEE  221]	company_read.tsv line 109
+company	state	2026-10-20	1200.00	BRANDY DONAGHY (Brandy Donaghy) [DONAB  208]	company_read.tsv line 110
+company	state	2026-10-22	1200.00	WASHINGTON SENATE DEMOCRATIC CAMPAIGN (WSDC) [WASHSD 101]	company_read.tsv line 111
+company	state	2026-10-22	1200.00	Marcus M. Riccelli (Marcus Riccelli) [RICCM  210]	company_read.tsv line 112
+company	state	2026-10-22	1200.00	Chris Gildon [GILDC  371]	company_read.tsv line 113
+company	state	2026-10-22	1200.00	HOUSE DEMOCRATIC CAMPAIGN COMMITTEE (HDCC) [HOUSDC 507]	company_read.tsv line 114
+company	state	2026-10-22	1200.00	Monica Jurado Stonier [STONM  687]	company_read.tsv line 115
+company	state	2026-10-22	1200.00	Adrian E. Cortes (Adrian Cortes) [CORTA  604]	company_read.tsv line 116
+company	state	2026-10-22	1200.00	House Republican Organizational Committee (HROC) [HOUSRO 507]	company_read.tsv line 117
+company	state	2026-10-22	1200.00	Osman Salahuddin [SALAO--391]	company_read.tsv line 118
+company	state	2026-10-22	1200.00	Victoria  Hunt (Victoria Hunt) [HUNTV  027]	company_read.tsv line 119
+company	state	2026-10-22	1200.00	Vandana Slatter [SLATV  102]	company_read.tsv line 120
+company	state	2026-10-22	1200.00	Laurie Jinkins [JINKL  407]	company_read.tsv line 121
+company	state	2026-10-22	1200.00	Peter Abbarno [ABBAP  531]	company_read.tsv line 122
+company	state	2026-10-23	1200.00	Andrew R Stokesbary (Drew Stokesbary) [STOKA  092]	company_read.tsv line 124
+company	state	2026-10-23	1200.00	Shelly Short [SHORS  101]	company_read.tsv line 125
+company	state	2026-10-23	1200.00	Chipalo Street [STREC2-442]	company_read.tsv line 126
+company	state	2026-10-23	1200.00	Sharlett Mena [MENAS2 504]	company_read.tsv line 127
+company	state	2026-10-23	1200.00	June Robinson [ROBIJ  206]	company_read.tsv line 128
+company	state	2026-10-24	90000.00	ANTHROPIC PBC	company_read.tsv line 129
+company	state	2026-10-25	1200.00	Travis S. Couture (Travis Couture) [COUTT  528]	company_read.tsv line 131
+company	state	2026-10-26	7500.00	The Leadership Council [LEADC  148]	company_read.tsv line 132
+company	state	2026-10-26	1200.00	April R Connors (April Connors) [CONNA--861]	company_read.tsv line 133
+company	state	2026-10-26	1200.00	MCCLINTOCK STEPHANIE A (Stephanie McClintock) [MCCLS  686]	company_read.tsv line 134
+company	state	2026-10-26	1200.00	Senate Republican Campaign Committee (SRCC) [SENARC 148]	company_read.tsv line 135
+company	state	2026-10-26	1200.00	Joshua Penner [PENNJ  360]	company_read.tsv line 136
+company	state	2026-10-26	1200.00	Stephanie Barnard [BARNS--909]	company_read.tsv line 137
+company	state	2026-10-26	1200.00	Alejandro Ybarra (Alex Ybarra) [YBARA2 848]	company_read.tsv line 138
+company	state	2026-10-26	1200.00	NIKKI TORRES (Nikki Torres) [TORRN3-301]	company_read.tsv line 139
+company	state	2026-10-26	1200.00	MUZZALL RONALD E (Ron Muzzall) [MUZZR  277]	company_read.tsv line 140
+company	state	2026-10-27	1200.00	Joe Fitzgibbon (JOSEPH FITZGIBBON) [FITZJ  166]	company_read.tsv line 141
+company	state	2026-10-27	1200.00	Chris Corry [CORRC *908]	company_read.tsv line 142
+company	state	2026-10-29	525000.00	California Democratic Party 741666	company_read.tsv line 143
+company	state	2026-10-29	150000.00	California Voter Education and Research Alliance 1483303	company_read.tsv line 144
+company	state	2026-10-29	45000.00	Democratic Central Committee of Siskiyou County 982768	company_read.tsv line 145
+company	state	2026-10-29	45000.00	Democratic Party of Orange County 742006	company_read.tsv line 146
+company	state	2026-10-29	45000.00	Fresno County Democratic Central Committee 743910	company_read.tsv line 147
+company	state	2026-10-29	45000.00	San Francisco Democratic County Central Committee 742051	company_read.tsv line 148
+company	state	2026-10-29	45000.00	San Mateo County Democratic Central Committee 882509	company_read.tsv line 149
+company	state	2026-10-30	40000.00	KENNEDY FUND [KENNF  103]	company_read.tsv line 150
+company	state	2026-10-30	40000.00	Evergreen Leadership Fund [REAGF  507]	company_read.tsv line 151
+company	state	2026-10-30	10000.00	Courage PAC [PAC-C--763]	company_read.tsv line 152
+company	state	2026-10-30	5900.00	Cottie Petrie-Norris for Assembly 2026 1476936	company_read.tsv line 153
+company	state	2026-10-30	2900.00	TINA MCKINNOR FOR ASSEMBLY 2026 [1476547]	company_read.tsv line 154
+company	state	2026-10-30	2900.00	Lori Wilson for Assembly 2026 [1477317]	company_read.tsv line 155
+company	state	2026-10-30	2900.00	Gail Pellerin for Assembly 2026 [1476812]	company_read.tsv line 156
+company	state	2026-10-30	2900.00	Bryan for Assembly 2026 1477262	company_read.tsv line 157
+company	state	2026-10-30	2900.00	Chris Ward for Assembly 2026 1477391	company_read.tsv line 158
+company	state	2026-10-30	2900.00	Josh Lowenthal for Assembly 2026 1477066	company_read.tsv line 159
+company	state	2026-10-30	2900.00	Liz Ortega for Assembly 2026 1476938	company_read.tsv line 160
+company	state	2026-11-02	100000.00	California Democratic Party 741666	company_read.tsv line 161
+company	state	2026-07-27	12500.00	Bay Area Legislative Leaders PAC	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20185433
+company	state	2026-07-23	3000.00	Jerry McNerney for State Senate 2028	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20188408
+company	state	2026-08-04	3000.00	Nick Schultz for Assembly 2026	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20188779
+company	state	2026-08-04	3000.00	Friends of Solache for Assembly 2026	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20439085
+company	state	2026-07-23	3000.00	Sade Elhawary for Assembly 2026	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20536592
+company	state	2026-07-23	3000.00	David Alvarez for Assembly 2026	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20263401
+company	state	2026-08-04	3000.00	Dawn Addis for Assembly 2026	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20211079
+company	state	2026-08-04	3000.00	Soria for Senate 2026	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20544372
+company	state	2026-07-23	3000.00	Josh Lowenthal for Assembly 2026	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20539337
+company	state	2026-07-23	2000.00	Patel for Assembly 2026	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20340027
+company	state	2026-08-04	3000.00	John Harabedian For Assembly 2026	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20241219
+company	state	2026-07-23	3000.00	Arreguin for Senate 2028	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20242154
+company	state	2026-07-23	2000.00	Sabrina Cervantes for Secretary of State 2030	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20433212
+company	state	2026-07-23	3900.00	Sabrina Cervantes for Secretary of State 2030	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20433213
+company	state	2026-08-04	3000.00	Caloza for Assembly 2026	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20256300
+company	state	2026-07-23	3000.00	Mark Gonzalez for Assembly 2026	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20550907
+company	state	2026-08-04	4000.00	Ash Kalra for Assembly 2026	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20545220
+company	state	2026-08-04	3000.00	Mike Fong For Assembly 2026	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20297077
+company	state	2026-07-23	3000.00	Pilar Schiavo for Assembly 2026	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20379003
+company	state	2026-07-23	3000.00	LOLA SMALLWOOD-CUEVAS FOR SENATE 2026	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20301307
+company	state	2026-07-23	3000.00	Juan Carrillo for Assembly 2026	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20531671
+company	state	2026-07-23	9800.00	Rob Bonta for CA Attorney General 2026	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20534442
+company	state	2026-08-09	-9800.00	Rob Bonta for CA Attorney General 2026	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20534443
+company	state	2026-07-23	3000.00	Dave Cortese for Senate 2028	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20573282
+company	state	2026-08-04	3000.00	Bryan for Assembly 2026	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20344922
+company	state	2026-08-04	3000.00	Avila Farias for State Assembly 2026	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20350264
+company	state	2026-07-23	3000.00	Liz Ortega-Toro for Assembly 2026	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20544176
+company	state	2026-07-23	3000.00	Chris Ward for Assembly 2026	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20388580
+company	state	2026-07-23	3000.00	Cecilia Aguiar-Curry for Assembly 2026	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20559045
+company	state	2026-08-04	3000.00	Sasha Renee Perez for Senate 2028	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20411537
+company	state	2026-08-13	-3000.00	Sasha Renee Perez for Senate 2028	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20411538
+company	state	2026-07-23	3000.00	Celeste Rodriguez for Assembly 2026	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20414399
+company	state	2026-08-04	3000.00	ROBERT GARCIA FOR ASSEMBLY 2026	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20420142
+company	state	2026-07-23	3000.00	Gail Pellerin for Assembly 2026	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20431170
+company	state	2026-07-23	2000.00	Colonel (Ret.) Tom Umberg for Board of Equalization 2026	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20447489
+company	state	2026-07-23	4000.00	Lena Gonzalez for State Controller 2030	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20456986
+company	state	2026-07-23	3000.00	RANSOM FOR ASSEMBLY 2026	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 20532660
+company	state	2026-10-30	5800.00	Lena Gonzalez for State Controller 2030	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 1431665
+company	state	2026-10-30	6800.00	Eloise Reyes for Attorney General 2030	company_register_lines.tsv CA lanes/sweep-state-money/pages/ca-calaccess.zip line 1436042
+company	state	2026-10-14	4000.00	Citizens for Laura M Murphy	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6561164
+company	state	2026-10-14	10000.00	Friends of Omar Aquino	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6561165
+company	state	2026-10-14	4000.00	Julie Morrison for State Senate	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6561222
+company	state	2026-10-14	4000.00	Friends of Robyn Gabel	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6562988
+company	state	2026-10-15	4000.00	McCombie for Illinois	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6567000
+company	state	2026-10-15	4000.00	Friends of Sue Rezin	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6567466
+company	state	2026-10-16	1500.00	Committee to Elect Margaret DeLaRosa	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6581898
+company	state	2026-10-16	4000.00	Friends of Ryan Spain	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6582253
+company	state	2026-10-19	14600.00	Raoul for Illinois	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6582526
+company	state	2026-10-19	1000.00	Friends of Jeff Keicher	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6582687
+company	state	2026-10-20	1000.00	Citizens for Patrick Windhorst	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6583150
+company	state	2026-10-20	7300.00	Daniel Didech Campaign Committee	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6583585
+company	state	2026-10-21	1500.00	Friends of Marti Deuter	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6583642
+company	state	2026-10-22	4000.00	Citizens for Cassidy	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6584549
+company	state	2026-10-23	1500.00	Friends of Camille Y Lilly	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6584814
+company	state	2026-10-25	7300.00	Friends of Kam Buckner	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6584931
+company	state	2026-10-25	2700.00	Friends of Kam Buckner	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6584932
+company	state	2026-10-23	4000.00	Ellman for IL Senate D21	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6585085
+company	state	2026-10-26	4000.00	Faraci for Senate	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6585120
+company	state	2026-10-23	29100.00	ISDF, NFP	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6585185
+company	state	2026-10-27	1500.00	Friends of Adriane Johnson	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6585483
+company	state	2026-10-27	4000.00	House Republican Organization	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6585533
+company	state	2026-10-27	7300.00	Citizens for Elizabeth Hernandez	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6585602
+company	state	2026-10-27	2700.00	Citizens for Elizabeth Hernandez	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6585603
+company	state	2026-10-26	1500.00	Joyce for Senate	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6585619
+company	state	2026-10-27	4000.00	Senate Republican Victory Fund	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6585762
+company	state	2026-10-28	1500.00	Porfirio For The People	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6585794
+company	state	2026-10-28	4000.00	Friends of Mike Halpin	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6585888
+company	state	2026-10-29	4000.00	Friends of Suzy Glowiak	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6585970
+company	state	2026-10-29	1500.00	Friends of Tracy Katz Muhl for State Representative	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6586255
+company	state	2026-10-30	1500.00	Mary Beth Canty for Illinois	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6586364
+company	state	2026-10-30	1500.00	Friends of Mike Kelly	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6586378
+company	state	2026-11-02	4000.00	Friends for Larry Walsh Jr	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6586959
+company	state	2026-11-02	14500.00	Democrats for the Illinois House	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6587028
+company	state	2026-11-02	14600.00	Democrats for the Illinois House	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6587029
+company	state	2026-11-04	10000.00	Friends of Don Harmon for State Senate	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6587741
+company	state	2026-11-04	2700.00	Committee to Elect Jay C Hoffman	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6587817
+company	state	2026-11-04	7300.00	Committee to Elect Jay C Hoffman	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6587818
+company	state	2026-11-05	1500.00	Stadelman for State Senate	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6587889
+company	state	2026-11-08	2700.00	Friends for Jennifer	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6588238
+company	state	2026-11-08	7300.00	Friends for Jennifer	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6588239
+company	state	2026-11-09	7300.00	Daniel Didech Campaign Committee	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6588390
+company	state	2026-11-05	4000.00	Friends for Celina Villanueva	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6588610
+company	state	2026-11-10	7300.00	Citizens for Michael E Hastings	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6588797
+company	state	2026-11-10	2700.00	Citizens for Michael E Hastings	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6588798
+company	state	2026-11-12	1500.00	Friends of Robert Martwick	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6588825
+company	state	2026-11-17	2700.00	Friends for Eva Dina Delgado	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6590300
+company	state	2026-11-17	7300.00	Friends for Eva Dina Delgado	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6590301
+company	state	2026-11-16	4000.00	Friends of Bob Morgan	company_register_lines.tsv IL lanes/sweep-state-money/pages/il-receipts.txt line 6590555
+company	state	2026-09-28	10000.00	Senate Leadership PAC	company_register_lines.tsv AR lanes/k-states-c/pages/ar-bulk-2026.csv line 6776
+company	state	2026-09-28	10000.00	Arkansas Conservative Legislative PAC	company_register_lines.tsv AR lanes/k-states-c/pages/ar-bulk-2026.csv line 6778
+company	state	2026-09-23	10000.00	Build Strengthen & Empower PAC	company_register_lines.tsv AR lanes/k-states-c/pages/ar-bulk-2026.csv line 158904
+company	state	2026-09-28	2500.00	House Democratic Caucus Leadership PAC	company_register_lines.tsv AR lanes/k-states-c/pages/ar-bulk-2026.csv line 196128
+company	state	2026-09-22	10000.00	Team SHS (Sarah Huckabee Sanders) PAC	company_register_lines.tsv AR lanes/k-states-c/pages/ar-bulk-2026.csv line 264514
+company	state	2026-09-18	10000.00	Pillar PAC.	company_register_lines.tsv AR lanes/k-states-c/pages/ar-bulk-2026.csv line 322192
+company	state	2026-10-20	1000.00	Bhandari, Harry (H.B.) Friends of	company_register_lines.tsv MD lanes/k-states-b/pages/md-bulk-2026-retained.csv line 473
+company	state	2026-10-20	1000.00	Lam, Clarence Friends of	company_register_lines.tsv MD lanes/k-states-b/pages/md-bulk-2026-retained.csv line 505
+company	state	2026-10-21	6000.00	Pena-Melnyk, Joseline Friends Of	company_register_lines.tsv MD lanes/k-states-b/pages/md-bulk-2026-retained.csv line 509
+company	state	2026-10-21	1000.00	Gile, Dawn Committee to Elect	company_register_lines.tsv MD lanes/k-states-b/pages/md-bulk-2026-retained.csv line 510
+company	state	2026-10-21	1000.00	Roberts, Denise Friends of	company_register_lines.tsv MD lanes/k-states-b/pages/md-bulk-2026-retained.csv line 511
+company	state	2026-10-21	6000.00	Moore, Wes For Maryland	company_register_lines.tsv MD lanes/k-states-b/pages/md-bulk-2026-retained.csv line 513
+company	state	2026-10-20	6000.00	Ferguson, Bill Citizens for	company_register_lines.tsv MD lanes/k-states-b/pages/md-bulk-2026-retained.csv line 515
+company	state	2026-10-20	1000.00	Johnson, Andre Elect	company_register_lines.tsv MD lanes/k-states-b/pages/md-bulk-2026-retained.csv line 516
+company	state	2026-10-23	962.77	Fennell, Diana M. Friends of	company_register_lines.tsv MD lanes/k-states-b/pages/md-bulk-2026-retained.csv line 517
+company	state	2026-10-21	2500.00	Hayes, Antonio Citizens for	company_register_lines.tsv MD lanes/k-states-b/pages/md-bulk-2026-retained.csv line 518
+company	state	2026-10-21	1000.00	Hester, Katie (Kathryn) Fry Friends of	company_register_lines.tsv MD lanes/k-states-b/pages/md-bulk-2026-retained.csv line 519
+company	state	2026-10-21	2500.00	Valderrama-Lobo, Kris Citizens for	company_register_lines.tsv MD lanes/k-states-b/pages/md-bulk-2026-retained.csv line 523
+company	state	2026-10-20	1000.00	Amprey, Marlon Citizens for	company_register_lines.tsv MD lanes/k-states-b/pages/md-bulk-2026-retained.csv line 528
+company	state	2026-10-20	1000.00	Washington, Alonzo Friends for	company_register_lines.tsv MD lanes/k-states-b/pages/md-bulk-2026-retained.csv line 531
+company	state	2026-10-20	1000.00	Pruski, Andrew Friends of	company_register_lines.tsv MD lanes/k-states-b/pages/md-bulk-2026-retained.csv line 532
+company	state	2026-10-20	1000.00	Wilson, C.T. Committee To Elect	company_register_lines.tsv MD lanes/k-states-b/pages/md-bulk-2026-retained.csv line 533
+company	state	2026-10-22	1000.00	Moon, David Friends of	company_register_lines.tsv MD lanes/k-states-b/pages/md-bulk-2026-retained.csv line 535
+pac	state	2026-09-30	200000.00	Texans for Greg Abbott	company_read.tsv line 1
+pac	state	2026-09-30	25000.00	Ken King Campaign	company_read.tsv line 2
+pac	state	2026-10-12	200000.00	Texas Conservative Majority PAC	company_read.tsv line 3
+pac	state	2026-10-12	5000.00	Dennis Paul Campaign	company_read.tsv line 4
+pac	state	2026-10-12	5000.00	Guillen Campaign	company_read.tsv line 5
+pac	state	2026-10-12	5000.00	John McQueeny Campaign	company_read.tsv line 6
+pac	state	2026-10-12	5000.00	Morgan Meyer Campaign	company_read.tsv line 7
+pac	state	2026-10-12	5000.00	Angie Chen Button Campaign	company_read.tsv line 8
+pac	state	2026-10-12	5000.00	Lacey Hull Campaign	company_read.tsv line 9
+pac	state	2026-10-12	5000.00	Charlie Geren Campaign	company_read.tsv line 10
+pac	state	2026-10-12	5000.00	Jeff Leach Campaign	company_read.tsv line 11

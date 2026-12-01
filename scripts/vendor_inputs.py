@@ -78,6 +78,8 @@ MONEY = {
  'network/receipts.tsv': 'receipts of network committees as their FEC reports list them (Public First Action and others)',
  'network/members_summary.tsv': 'per member: outside spending by network committees', 'reattributions_applied.tsv': 'gifts reattributed by the filer',
  'outside/company_read.tsv': "Anthropic PBC's own gifts, read line by line", 'outside/company_read_totals.tsv': 'their totals by channel',
+ 'outside/company_register_lines.tsv': "every state-register line whose giver is Anthropic PBC or its state PACs, each with one disposition (v8: the lines counted = yes (new) are added beside company_read.tsv)",
+ 'donor_state_searchable.tsv': 'per state: whether its registers are searchable in full for an employer (whole period on disk, employer box filled, every file read), with the reason',
 }
 for rel, what in MONEY.items():
     copy(MT / rel, f'congress/research/money-trace-20261126/{rel}', what, 'congress project, money trace (research/money-trace-20261126)')

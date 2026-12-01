@@ -122,7 +122,7 @@ def c4(plant):
     bad = [x for x in ((b, 'rankings'), (c, 'card_totals'), (d, 'donors')) if abs(x[0] - a) > 0.01]
     people = len({r['person_key'] for r in G}); reach = sum(1 for r in C if f(r['card_total']) > 0); mem = sum(f(r['card_total']) for r in C)
     if (people, reach) != (F1['emp_people'], F1['reach_all']) or abs(mem - F1['ct_members_sum']) > 0.01: bad.append(('headline', people, reach, mem))
-    if abs(F1['co_second_way'] - F1['co_total']) > 0.01: bad.append('company two ways')
+    if abs(F1['co_second_way'] + F1['co_new'] - F1['co_total']) > 0.01: bad.append('company two ways')   # v8: company_read totals + the new register lines
     if abs(F1['superpac_second_way'] - F1['of_superpac']) > 0.01: bad.append('super PAC two ways')
     if F2['any_second_way'] != F2['any']: bad.append('457 two ways')
     if any(r['n'] != r['n_join'] for r in rd(T / 'c2_kinds.tsv')): bad.append('kinds two ways')
@@ -197,8 +197,8 @@ check('C7 no address, email, phone, "employees", reason for a gift, control, int
 # C8 the fairness lines and the footer, once per card; no grand total of unlike kinds
 def c8(plant):
     bad = []
-    need1 = ['A gift is the person’s own money', 'A record shows dates and amounts, not a motive', 'Lawful as filed unless a record shows otherwise', 'Built Nov. 30, 2026.']
-    need2 = ['A gift is the person’s own money; a grant is the funder’s', 'A tie is stated as the document states it', 'A record shows dates and amounts, not a motive', 'Built Nov. 30, 2026.', 'Under correction']
+    need1 = ['A gift is the person’s own money', 'A record shows dates and amounts, not a motive', 'Lawful as filed unless a record shows otherwise', 'Built ' + BC.BUILT + '.']
+    need2 = ['A gift is the person’s own money; a grant is the funder’s', 'A tie is stated as the document states it', 'A record shows dates and amounts, not a motive', 'Built ' + BC.BUILT2 + '.', 'Under correction']
     GP = {r['part']: r for r in rd(T / 'grand_total_parts.tsv')}
     parts_txt = [BC.FMT['mk'](GP[k]['usd']) for k in ('people', 'company', 'pfa', 'lobbying', 'lobbyists')] + [BC.FMT['mk'](F1['gt_anthropac'] + F1['gt_txpac'])]
     for (c, v), h in HTML.items():
@@ -396,9 +396,10 @@ mk1('M8 lobbyists rule; employer basis with the $94K; refunds; own state PACs; f
     lambda t, hh, v: ('named on Anthropic’s reports for the quarter of the gift' not in t or BC.FMT['mk'](F1['emp_lines_blank_usd']) not in t or 'refunded by recipients' in t
                       or BC.FMT['mk'](F1['co_ownpacs']) not in t or 'not yet filed' not in t or 'Lobbyists: anyone' in t) and 'fault', variants=('',))
 mk1('M9 bars drawn shorter are marked and said once; distinct state labels', ('except bars with a break', 'width = dollars'),
-    lambda t, hh, v: ('except bars with a break' not in t or 'State, local candidates, parties' not in t or 'Gov., AG, legislative groups' not in t or "Governors’, AGs’ groups" in t) and 'fault')
-mk1('M10 one rounding rule, half up', ('$1.3M Ballot', '$1.2M Ballot'),
-    lambda t, hh, v: (BC.FMT['mk'](1250000) != '$1.3M' or BC.FMT['mk'](F1['co_ballot']) not in t or re.search(r'\$\d+\.\d\dM', t)) and 'fault')
+    lambda t, hh, v: ('except bars with a break' not in t or 'Candidates, parties, PACs' not in t or 'Gov., AG, legislative groups' not in t or "Governors’, AGs’ groups" in t) and 'fault')
+BALLOT_TXT = BC.FMT['mk'](F1['sl_people_ballot'] + F1['sl_company_ballot'] + F1['sl_pac_ballot'])   # v8: the ballot bar holds every giver's ballot-measure money
+mk1('M10 one rounding rule, half up', (BALLOT_TXT + ' Ballot', '$0.01M Ballot'),
+    lambda t, hh, v: (BC.FMT['mk'](1250000) != '$1.3M' or (BALLOT_TXT + ' Ballot') not in t or re.search(r'\$\d+\.\d\dM', t)) and 'fault')
 mk1('M11 sources dated Nov. 26–30; every variant says who funded the Texas PAC (v7: from its reports) and short and square who is counted', ('Nov. 26–30', 'Nov. 26'),
     lambda t, hh, v: ('Nov. 26–30, 2026' not in t or (v != '' and 'Texas PAC: ' not in t) or (v == '' and 'its reports show' not in t) or 'from people who list Anthropic' not in t
                       or 'not in the records held' in t or (v != '' and 'Counted: people who gave to a member or candidate' not in t)) and 'fault')
@@ -558,13 +559,14 @@ def x5(plant):
     return ok, f'summed people lines {len(S)} = {tot:,.2f} (people part {F1["gt_people"]:,.2f}); Form 8872 lines matched to more than one summed line: {multi or "none"}; 8872 lines among the summed: {len(inside)}'
 check('X5 no Form 8872 line is summed in addition to its register line; the people part is exactly its summed lines', x5, plant=True)
 def x6(plant):
-    cov = [r for r in rd(M / 'donor_state_coverage.tsv') if re.fullmatch(r'[A-Z]{2}', r['state'])]
-    full = {r['state'] for r in cov if r['searched'].startswith(('yes', 'searched'))}
-    n = F1['state_full'] if not plant else len([r for r in cov if r['searched'].startswith(('yes', 'searched'))])
-    printed = [v for v in ('', '-short', '-square') if f'({n} states searchable in full)' in card_text(HTML[('1', v)])]
-    ok = n == len(full) and len(printed) == 3
-    return ok, f'distinct states searched in full {len(full)} ({", ".join(sorted(full))}); fact {F1["state_full"]}; printed on {len(printed)} of 3 files'
-check('X6 the states searched in full are counted as distinct states, not rows, on every variant', x6, plant=True)
+    # v8: the count is of states whose registers are searchable in full for a person's employer (donor_state_searchable.tsv verdict), one row per state
+    S_ = rd(M / 'donor_state_searchable.tsv')
+    full = {r['state'] for r in S_ if r['verdict'] == 'searchable in full'}
+    n = F1['state_full'] if not plant else len([r for r in rd(M / 'donor_state_coverage.tsv') if re.fullmatch(r'[A-Z]{2}', r['state']) and r['searched'].startswith(('yes', 'searched'))])
+    printed = [v for v in ('', '-short', '-square') if f'({n} states searchable in full by employer)' in card_text(HTML[('1', v)])]
+    ok = n == len(full) and len(S_) == len({r['state'] for r in S_}) and len(printed) == 3
+    return ok, f'states searchable in full for employer {len(full)} ({", ".join(sorted(full))}); fact {F1["state_full"]}; printed on {len(printed)} of 3 files'
+check('X6 the states searchable in full are counted from the per-state verdicts (v8), not rows or files, on every variant', x6, plant=True)
 def x7(plant):
     S = XC.load_summed()
     if plant:   # the merged three-state DGA Victory Fund gift split back into one line per state register
@@ -635,6 +637,68 @@ def x11(plant):
     ok = not both and abs(sum(f(r['usd']) for r in nc) - F1['nc_state_usd']) < 0.01 and len(keys) == F1['nc_state_n']
     return ok, f"not counted: {len(nc)} lines, {sum(f(r['usd']) for r in nc):,.2f}, {len(keys)} people; of them among the summed people: {both or 'none'}"
 check('X11 the people not counted are in no summed line, and their figure is computed from the register lines', x11, plant=True)
+
+# ---- v8: the confirm-v7 findings (X12-X16)
+def x12(plant):
+    CRc = [r for r in rd(M / 'outside/company_read.tsv') if r['verdict'] in ('confirmed', 'corrected', 'qualified')]
+    NEW = [r for r in rd(M / 'outside/company_register_lines.tsv') if r['counted'].startswith('yes (new)')]
+    if plant:   # a company_read line copied into the new register lines
+        c0 = next(r for r in CRc if r['giver_group'] == 'Anthropic PBC'); NEW = NEW + [dict(NEW[0], date=c0['date'], usd=c0['amount_usd'], recipient=c0['recipient'])]
+    OFFICE = {'ASSEMBLY', 'GOVERNOR', 'LT', 'LIEUTENANT', 'TREASURER', 'CONTROLLER', 'ATTORNEY', 'GENERAL', 'SECRETARY', 'SUPERINTENDENT', 'DISTRICT', 'MAYOR',
+              'COUNTY', 'CITY', 'CA', 'IL', 'MD', 'AR', 'REPRESENTATIVE', 'STATEWIDE', 'BOARD', 'SUPERVISOR', 'JUDGE', 'COMPTROLLER', 'DELEGATE'}
+    sig = lambda x: set(XC.words(re.sub(r'\(EIN[^)]*\)|\[[^]]*\]', '', x))) - XC.STOP - OFFICE
+    both = [(r['date'], r['usd'], r['recipient'][:40], c['recipient'][:40]) for r in NEW for c in CRc
+            if abs(f(c['amount_usd']) - f(r['usd'])) <= 1 and abs((XC.d(c['date']) - XC.d(r['date'])).days) <= XC.DAYS and sig(c['recipient']) & sig(r['recipient'])]
+    ga = [r for r in rd(M / 'outside/company_register_lines.tsv') if r['state'] == 'GA' and 'not decidable' in r['why']]
+    ok = not both and not [r for r in NEW if r['state'] == 'GA'] and abs(sum(f(r['usd']) for r in NEW) - F1['co_new']) < 0.01 and abs(F1['co_read_total'] + F1['co_new'] - F1['co_total']) < 0.01 and abs(F1['co_total'] - GP['company']) < 0.01
+    return ok, (f"new company register lines {len(NEW)} = {sum(f(r['usd']) for r in NEW):,.2f}; also in company_read.tsv: {both[:2] or 'none'}; company part = company_read {F1['co_read_total']:,.2f} + new {F1['co_new']:,.2f}; "
+                f"Georgia lines not decidable, not counted: {len(ga)}, {sum(f(r['usd']) for r in ga):,.2f}")
+check('X12 the company\u2019s new register lines are counted once, beside company_read.tsv, and the undecidable Georgia lines not at all', x12, plant=True)
+G527_CHECK = re.compile(r"\bDGA\b|DEMOCRATIC GOVERNORS|REPUBLICAN GOVERNORS|\bRGA\b|ATTORNEYS GENERAL|\bDAGA\b|\bRAGA\b|STATE LEADERSHIP COMMITTEE|\bRSLC\b|LEGISLATIVE CAMPAIGN COMMITTEE|\bDLCC\b", re.I)   # the class rule, restated
+def x13(plant):
+    SLt = rd(T / 'state_lines.tsv')
+    if plant:   # a DGA line moved into the candidates bar
+        r0 = next(r for r in SLt if r['class'] == 'g527'); SLt = SLt + [dict(r0, **{'class': 'state'})]
+    bad = [r['recipient'][:40] for r in SLt if (r['class'] == 'g527') != bool(G527_CHECK.search(r['recipient']))]
+    FLt = rd(T / 'flow.tsv'); bars = collections.Counter()
+    for r in FLt:
+        if r['target'] in ('state', 'g527', 'ballot'): bars[r['target']] += f(r['usd'])
+    cls_sum = collections.Counter()
+    for r in SLt: cls_sum[r['class']] += f(r['usd'])
+    same = all(abs(bars[k] - cls_sum[k]) < 0.01 for k in ('state', 'g527', 'ballot'))
+    lab = all(w in card_text(HTML[('1', v)]) for v in ('', '-short', '-square') for w in ('Candidates, parties, PACs', 'Gov., AG, legislative groups', 'Ballot measures'))
+    return not bad and same and lab, f"state lines {len(SLt)}; in the wrong class: {bad[:3] or 'none'}; bars = classes: {same} ({', '.join(f'{k} {bars[k]:,.0f}' for k in ('state', 'g527', 'ballot'))}); labels printed: {lab}"
+check('X13 every dollar in a state bar belongs to its label\u2019s recipient class, whoever gave it', x13, plant=True)
+import donor_full_rules as DR  # noqa: E402
+def x14(plant):
+    RL = rd(M / 'donor_state_register_lines.tsv'); D_ = {r['person_key'].split('#')[0] for r in rd(M / 'donors.tsv')}
+    nc = [r for r in RL if r['disposition'].startswith('not counted: new person') and 'Political Action Committee - Texas' not in r['recipient']]
+    if plant: nc = nc + [dict(nc[0], name_as_filed='Joseph, Nicolas')]   # a giver's spelling variant
+    hits = []
+    for r in nc:
+        k = XC.key(r['name_as_filed']); sur, first = k.split(',', 1)
+        for d in D_:
+            ds, df = d.split(',', 1) if ',' in d else (d, '')
+            if re.sub(r'[^A-Z]', '', ds) == re.sub(r'[^A-Z]', '', sur) and DR.first_variant(first, df.split()[0] if df else ''): hits.append((r['name_as_filed'], d))
+    txt = [v for v in ('', '-square') if f'gave to no member, {F1["cand_surnames"]}' in card_text(HTML[('1', v)])]
+    return not hits and len(txt) == 2, f"not-counted people {len({XC.key(r['name_as_filed']) for r in nc})}; in the giver table under a spelling variant (donor_full.first_variant): {hits or 'none'}; complement of the counted rule printed on {len(txt)} of 2"
+check('X14 no one in the not-counted figure is a counted giver under another spelling, and the line is the counted rule\u2019s complement', x14, plant=True)
+def x15(plant):
+    S = XC.load_summed()
+    if plant: S = [x for x in S if not (x['state'] == 'GA' and x['_k'] == 'JERMYN,ADAM')]
+    ga = [x for x in S if x['state'] == 'GA']
+    bl = sum(f(x['usd']) for x in S if x['_k'].startswith('BLEICH,') and x['state'] == 'CO')
+    ok = abs(sum(f(x['usd']) for x in ga) - 24300) < 0.01 and len(ga) == 3 and abs(bl - 1450) < 0.01
+    return ok, f"Georgia people lines summed: {len(ga)}, {sum(f(x['usd']) for x in ga):,.2f} ({'; '.join(x['name_as_filed'] + ' ' + x['usd'] for x in ga)}); Bleich, Colorado, net {bl:,.2f}"
+check('X15 the three Georgia gifts that carry employer Anthropic are summed; Bleich nets $1,450 in Colorado', x15, plant=True)
+def x16(plant):
+    P_ = rd(T / 'grand_total_parts.tsv'); last = max(r['last'] for r in P_ if r['part'] != 'lobbying')
+    end = F1['end_date'] if not plant else '2026-11-02'
+    dl = BC.FMT['dlong'](end)
+    head_ok = all(f'year to {dl}' in card_text(HTML[('1', v)]) for v in ('', '-short', '-square'))
+    note_ok = F1['after_eday_usd'] <= 0 or all(BC.FMT['mk'](F1['after_eday_usd']) in card_text(HTML[('1', v)]) for v in ('', '-short', '-square'))
+    return end == last and head_ok and note_ok, f"end date {end} = latest dated dollar {last}; headline year to {dl} on 3 files: {head_ok}; dated after election day {F1['after_eday_usd']:,.2f}, said on every file: {note_ok}"
+check('X16 the end date is the latest dated dollar, printed in the headline, and dollars after election day are said where the timeline ends', x16, plant=True)
 
 n_ok = sum(1 for r in RESULTS if r[1]); n_bad = len(RESULTS) - n_ok; ctl = [r[3] for r in RESULTS if r[3] is not None]
 line = f'checks: PASS {n_ok} FAIL {n_bad} (controls caught {sum(ctl)} of {len(ctl)})'

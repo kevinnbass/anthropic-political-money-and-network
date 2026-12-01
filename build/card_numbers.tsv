@@ -1,10 +1,10 @@
 card	part	printed	kind	ref	fmt	variant
-1	head	$76.3 million	fact	grand_total	mil1	full
+1	head	$76.8 million	fact	grand_total	mil1	full
 1	head	94%	fact	gt_year_share	pct0	full
-1	head	Nov. 2, 2026	fact	end_date	dlong	full
+1	head	Nov. 17, 2026	fact	end_date	dlong	full
 1	head	124	fact	people_all_n	int	full
 1	head	$18.3M	cell	grand_total_parts.tsv :: part=people :: usd	mk	full
-1	head	$6.9M	cell	grand_total_parts.tsv :: part=company :: usd	mk	full
+1	head	$7.3M	cell	grand_total_parts.tsv :: part=company :: usd	mk	full
 1	head	$781K	sum	gt_anthropac+gt_txpac	mk	full
 1	head	30	fact	lob_people	int	full
 1	head	$641K	cell	grand_total_parts.tsv :: part=lobbyists :: usd	mk	full
@@ -15,25 +15,29 @@ card	part	printed	kind	ref	fmt	variant
 1	head	$5.6M	fact	lob_spend_2026y	mk	full
 1	head	$9.7M	cell	grand_total_parts.tsv :: part=lobbying :: usd	mk	full
 1	head	$40 million	fact	pfa_announced	mil0	full
-1	head	88%	fact	gt_year_nopfa_share	pct0	full
-1	head	$26.6M	fact	gt_gifts	mk	full
+1	head	87%	fact	gt_year_nopfa_share	pct0	full
+1	head	$27.1M	fact	gt_gifts	mk	full
 1	head	$49.7M	sum	gt_pfa+gt_lobbying	mk	full
 1	flow	78	cell	nodes.tsv :: node=senate :: reach	int	full
 1	flow	232	cell	nodes.tsv :: node=house :: reach	int	full
-1	flow	$3.9M	fact	state_usd	mk	full
-1	flow	$3.1M	sum	co_parties+co_cands+co_ownpacs	mk	full
-1	flow	$465K	fact	co_tx_pac	mk	full
+1	flow	$2.9M	fact	sl_people_state	mk	full
+1	flow	$3.6M	fact	sl_company_state	mk	full
+1	flow	$465K	fact	sl_pac_state	mk	full
+1	flow	$950K	fact	sl_people_g527	mk	full
+1	flow	$2.5M	fact	sl_company_g527	mk	full
+1	flow	$113K	fact	sl_people_ballot	mk	full
+1	flow	$1.3M	fact	sl_company_ballot	mk	full
 1	flow	124	fact	people_all_n	int	full
 1	flow	30	fact	lob_people	int	full
 1	flow	$641K	fact	lob_total	mk	full
 1	flow	$316K	fact	pac_total	mk	full
 1	flow	$465K	fact	co_tx_pac	mk	full
 1	flow	$18.3M	cell	nodes.tsv :: node=src_people :: usd	mk	full
-1	flow	$56.6M	sum	gt_company+gt_pfa+gt_lobbying	mk	full
+1	flow	$57.0M	sum	gt_company+gt_pfa+gt_lobbying	mk	full
 1	flow	$6.3M	fact	grp_congress	mk	full
 1	flow	$4.6M	sum	grp_parties+nodes.cands	mk	full
 1	flow	$4.4M	fact	grp_outside	mk	full
-1	flow	$11.3M	fact	grp_states	mk	full
+1	flow	$11.8M	fact	grp_states	mk	full
 1	flow	$49.7M	sum	gt_pfa+gt_lobbying	mk	full
 1	flow	$2.6M	cell	nodes.tsv :: node=senate :: usd	mk	full
 1	flow	$3.7M	cell	nodes.tsv :: node=house :: usd	mk	full
@@ -43,12 +47,12 @@ card	part	printed	kind	ref	fmt	variant
 1	flow	$1.5M	cell	nodes.tsv :: node=cands :: usd	mk	full
 1	flow	$4.0M	cell	nodes.tsv :: node=superpac :: usd	mk	full
 1	flow	$392K	cell	nodes.tsv :: node=pacs :: usd	mk	full
-1	flow	$7.5M	cell	nodes.tsv :: node=state :: usd	mk	full
-1	flow	$2.5M	cell	nodes.tsv :: node=g527 :: usd	mk	full
-1	flow	$1.3M	cell	nodes.tsv :: node=ballot :: usd	mk	full
+1	flow	$6.9M	cell	nodes.tsv :: node=state :: usd	mk	full
+1	flow	$3.5M	cell	nodes.tsv :: node=g527 :: usd	mk	full
+1	flow	$1.4M	cell	nodes.tsv :: node=ballot :: usd	mk	full
 1	flow	$40.0M	cell	grand_total_parts.tsv :: part=pfa :: usd	mk	full
 1	flow	$9.7M	cell	grand_total_parts.tsv :: part=lobbying :: usd	mk	full
-1	flow	16	fact	state_full	int	full
+1	flow	11	fact	state_full	int	full
 1	pair	310	fact	reach_any3	int	full
 1	pair	78	fact	reach_any3_S	int	full
 1	pair	232	fact	reach_any3_H	int	full
@@ -64,6 +68,7 @@ card	part	printed	kind	ref	fmt	variant
 1	pair	$911K	fact	mem_noreport	mk	full
 1	pair	$155K	fact	nc_state_usd	mk	full
 1	pair	35	fact	nc_state_n	int	full
+1	pair	Wiener or El-Sayed	fact	cand_surnames	str	full
 1	pair	Six	fact	pfa_gave_n	word_cap	full
 1	pair	$30.3M	fact	pfa_gave_usd	mk	full
 1	pair	Dec. 24, 2025	fact	pfa_gave_first	dlong	full
@@ -72,10 +77,12 @@ card	part	printed	kind	ref	fmt	variant
 1	time	$20 million	fact	pfa_each	mil0	full
 1	time	Sept. 2026	fact	gt_top_month_nopfa	monyr	full
 1	time	$8.1M	fact	gt_top_usd_nopfa	mk	full
-1	time	$76.3M	fact	grand_total	mk	full
+1	time	$76.8M	fact	grand_total	mk	full
 1	time	$1.1M	fact	gt_before_2025	mk	full
-1	time	Nov. 3, 2025	fact	win_year_start	dlong	full
-1	time	Nov. 2, 2026	fact	end_date	dlong	full
+1	time	Nov. 18, 2025	fact	win_year_start	dlong	full
+1	time	Nov. 17, 2026	fact	end_date	dlong	full
+1	time	Nov. 17	fact	end_date	dshort	full
+1	time	$68K	fact	after_eday_usd	mk	full
 1	time	$2M	literal	axis tick		full
 1	time	$4M	literal	axis tick		full
 1	time	$6M	literal	axis tick		full
@@ -204,13 +211,13 @@ card	part	printed	kind	ref	fmt	variant
 2	foot	Nov. 30, 23:26 UTC	fact	built_utc	utc	full
 2	foot	Nov. 30, 2026	literal	c2 table date (built_utc)		full
 2	foot	23:05 UTC	fact	join_mtime_utc	str	full
-1	head	$76.3 million	fact	grand_total	mil1	-short
+1	head	$76.8 million	fact	grand_total	mil1	-short
 1	head	94%	fact	gt_year_share	pct0	-short
-1	head	Nov. 2, 2026	fact	end_date	dlong	-short
+1	head	Nov. 17, 2026	fact	end_date	dlong	-short
 1	head	124	fact	people_all_n	int	-short
 1	head	$18.3M	cell	grand_total_parts.tsv :: part=people :: usd	mk	-short
 1	head	$612K	fact	co_ownpacs	mk	-short
-1	head	$6.9M	cell	grand_total_parts.tsv :: part=company :: usd	mk	-short
+1	head	$7.3M	cell	grand_total_parts.tsv :: part=company :: usd	mk	-short
 1	head	$781K	sum	gt_anthropac+gt_txpac	mk	-short
 1	head	30	fact	lob_people	int	-short
 1	head	$641K	cell	grand_total_parts.tsv :: part=lobbyists :: usd	mk	-short
@@ -221,28 +228,36 @@ card	part	printed	kind	ref	fmt	variant
 1	head	$5.6M	fact	lob_spend_2026y	mk	-short
 1	head	$9.7M	cell	grand_total_parts.tsv :: part=lobbying :: usd	mk	-short
 1	head	$40 million	fact	pfa_announced	mil0	-short
-1	head	88%	fact	gt_year_nopfa_share	pct0	-short
-1	head	$26.6M	fact	gt_gifts	mk	-short
+1	head	87%	fact	gt_year_nopfa_share	pct0	-short
+1	head	$27.1M	fact	gt_gifts	mk	-short
 1	head	$1.0M	fact	tx_rep_in	mk	-short
 1	head	Oct. 25	fact	tx_rep_through	dshort	-short
 1	head	$465K	fact	co_tx_pac	mk	-short
 1	head	$49.7M	sum	gt_pfa+gt_lobbying	mk	-short
+1	head	Six	fact	pfa_gave_n	word_cap	-short
+1	head	$30.3M	fact	pfa_gave_usd	mk	-short
+1	head	Dec. 24, 2025	fact	pfa_gave_first	dlong	-short
+1	head	Sept. 16, 2026	fact	pfa_gave_last	dlong	-short
 1	flow	78	cell	nodes.tsv :: node=senate :: reach	int	-short
 1	flow	232	cell	nodes.tsv :: node=house :: reach	int	-short
-1	flow	$3.9M	fact	state_usd	mk	-short
-1	flow	$3.1M	sum	co_parties+co_cands+co_ownpacs	mk	-short
-1	flow	$465K	fact	co_tx_pac	mk	-short
+1	flow	$2.9M	fact	sl_people_state	mk	-short
+1	flow	$3.6M	fact	sl_company_state	mk	-short
+1	flow	$465K	fact	sl_pac_state	mk	-short
+1	flow	$950K	fact	sl_people_g527	mk	-short
+1	flow	$2.5M	fact	sl_company_g527	mk	-short
+1	flow	$113K	fact	sl_people_ballot	mk	-short
+1	flow	$1.3M	fact	sl_company_ballot	mk	-short
 1	flow	124	fact	people_all_n	int	-short
 1	flow	30	fact	lob_people	int	-short
 1	flow	$641K	fact	lob_total	mk	-short
 1	flow	$316K	fact	pac_total	mk	-short
 1	flow	$465K	fact	co_tx_pac	mk	-short
 1	flow	$18.3M	cell	nodes.tsv :: node=src_people :: usd	mk	-short
-1	flow	$56.6M	sum	gt_company+gt_pfa+gt_lobbying	mk	-short
+1	flow	$57.0M	sum	gt_company+gt_pfa+gt_lobbying	mk	-short
 1	flow	$6.3M	fact	grp_congress	mk	-short
 1	flow	$4.6M	sum	grp_parties+nodes.cands	mk	-short
 1	flow	$4.4M	fact	grp_outside	mk	-short
-1	flow	$11.3M	fact	grp_states	mk	-short
+1	flow	$11.8M	fact	grp_states	mk	-short
 1	flow	$49.7M	sum	gt_pfa+gt_lobbying	mk	-short
 1	flow	$2.6M	cell	nodes.tsv :: node=senate :: usd	mk	-short
 1	flow	$3.7M	cell	nodes.tsv :: node=house :: usd	mk	-short
@@ -252,12 +267,12 @@ card	part	printed	kind	ref	fmt	variant
 1	flow	$1.5M	cell	nodes.tsv :: node=cands :: usd	mk	-short
 1	flow	$4.0M	cell	nodes.tsv :: node=superpac :: usd	mk	-short
 1	flow	$392K	cell	nodes.tsv :: node=pacs :: usd	mk	-short
-1	flow	$7.5M	cell	nodes.tsv :: node=state :: usd	mk	-short
-1	flow	$2.5M	cell	nodes.tsv :: node=g527 :: usd	mk	-short
-1	flow	$1.3M	cell	nodes.tsv :: node=ballot :: usd	mk	-short
+1	flow	$6.9M	cell	nodes.tsv :: node=state :: usd	mk	-short
+1	flow	$3.5M	cell	nodes.tsv :: node=g527 :: usd	mk	-short
+1	flow	$1.4M	cell	nodes.tsv :: node=ballot :: usd	mk	-short
 1	flow	$40.0M	cell	grand_total_parts.tsv :: part=pfa :: usd	mk	-short
 1	flow	$9.7M	cell	grand_total_parts.tsv :: part=lobbying :: usd	mk	-short
-1	flow	16	fact	state_full	int	-short
+1	flow	11	fact	state_full	int	-short
 1	pair	310	fact	reach_any3	int	-short
 1	pair	78	fact	reach_any3_S	int	-short
 1	pair	232	fact	reach_any3_H	int	-short
@@ -286,17 +301,14 @@ card	part	printed	kind	ref	fmt	variant
 1	pair	$5.5M	fact	mem_own	mk	-short
 1	pair	$155K	fact	nc_state_usd	mk	-short
 1	pair	35	fact	nc_state_n	int	-short
-1	pair	Six	fact	pfa_gave_n	word_cap	-short
-1	pair	$30.3M	fact	pfa_gave_usd	mk	-short
-1	pair	Dec. 24, 2025	fact	pfa_gave_first	dlong	-short
-1	pair	Sept. 16, 2026	fact	pfa_gave_last	dlong	-short
 1	time	$20 million	fact	pfa_each	mil0	-short
 1	time	Sept. 2026	fact	gt_top_month_nopfa	monyr	-short
 1	time	$8.1M	fact	gt_top_usd_nopfa	mk	-short
-1	time	$76.3M	fact	grand_total	mk	-short
+1	time	$76.8M	fact	grand_total	mk	-short
 1	time	$1.1M	fact	gt_before_2025	mk	-short
-1	time	Nov. 3, 2025	fact	win_year_start	dlong	-short
-1	time	Nov. 2, 2026	fact	end_date	dlong	-short
+1	time	Nov. 18, 2025	fact	win_year_start	dlong	-short
+1	time	Nov. 17, 2026	fact	end_date	dlong	-short
+1	time	$68K	fact	after_eday_usd	mk	-short
 1	time	$4M	literal	axis tick		-short
 1	time	$8M	literal	axis tick		-short
 1	time	2025	literal	axis year		-short
@@ -314,6 +326,7 @@ card	part	printed	kind	ref	fmt	variant
 1	time	Sept. 2026	fact	gt_top_month_nopfa	monyr	-short
 1	time	$8.1M	fact	gt_top_usd_nopfa	mk	-short
 1	time	$1.1M	fact	gt_before_2025	mk	-short
+1	time	$68K	fact	after_eday_usd	mk	-short
 1	time	$4M	literal	axis tick		-short
 1	time	$8M	literal	axis tick		-short
 1	time	2025	literal	axis year		-short
@@ -409,13 +422,13 @@ card	part	printed	kind	ref	fmt	variant
 2	foot	23:05 UTC	fact	join_mtime_utc	str	-short
 2	foot	Nov. 30, 2026	literal	c2 table date (built_utc)		-short
 2	foot	23:05 UTC	fact	join_mtime_utc	str	-short
-1	head	$76.3 million	fact	grand_total	mil1	-square
+1	head	$76.8 million	fact	grand_total	mil1	-square
 1	head	94%	fact	gt_year_share	pct0	-square
-1	head	Nov. 2, 2026	fact	end_date	dlong	-square
+1	head	Nov. 17, 2026	fact	end_date	dlong	-square
 1	head	124	fact	people_all_n	int	-square
 1	head	$18.3M	cell	grand_total_parts.tsv :: part=people :: usd	mk	-square
 1	head	$612K	fact	co_ownpacs	mk	-square
-1	head	$6.9M	cell	grand_total_parts.tsv :: part=company :: usd	mk	-square
+1	head	$7.3M	cell	grand_total_parts.tsv :: part=company :: usd	mk	-square
 1	head	$781K	sum	gt_anthropac+gt_txpac	mk	-square
 1	head	30	fact	lob_people	int	-square
 1	head	$641K	cell	grand_total_parts.tsv :: part=lobbyists :: usd	mk	-square
@@ -426,27 +439,32 @@ card	part	printed	kind	ref	fmt	variant
 1	head	$5.6M	fact	lob_spend_2026y	mk	-square
 1	head	$9.7M	cell	grand_total_parts.tsv :: part=lobbying :: usd	mk	-square
 1	head	$40 million	fact	pfa_announced	mil0	-square
-1	head	88%	fact	gt_year_nopfa_share	pct0	-square
+1	head	87%	fact	gt_year_nopfa_share	pct0	-square
 1	head	$49.7M	sum	gt_pfa+gt_lobbying	mk	-square
-1	head	$26.6M	fact	gt_gifts	mk	-square
+1	head	$27.1M	fact	gt_gifts	mk	-square
 1	head	$155K	fact	nc_state_usd	mk	-square
 1	head	35	fact	nc_state_n	int	-square
+1	head	Wiener or El-Sayed	fact	cand_surnames	str	-square
 1	flow	78	cell	nodes.tsv :: node=senate :: reach	int	-square
 1	flow	232	cell	nodes.tsv :: node=house :: reach	int	-square
-1	flow	$3.9M	fact	state_usd	mk	-square
-1	flow	$3.1M	sum	co_parties+co_cands+co_ownpacs	mk	-square
-1	flow	$465K	fact	co_tx_pac	mk	-square
+1	flow	$2.9M	fact	sl_people_state	mk	-square
+1	flow	$3.6M	fact	sl_company_state	mk	-square
+1	flow	$465K	fact	sl_pac_state	mk	-square
+1	flow	$950K	fact	sl_people_g527	mk	-square
+1	flow	$2.5M	fact	sl_company_g527	mk	-square
+1	flow	$113K	fact	sl_people_ballot	mk	-square
+1	flow	$1.3M	fact	sl_company_ballot	mk	-square
 1	flow	124	fact	people_all_n	int	-square
 1	flow	30	fact	lob_people	int	-square
 1	flow	$641K	fact	lob_total	mk	-square
 1	flow	$316K	fact	pac_total	mk	-square
 1	flow	$465K	fact	co_tx_pac	mk	-square
 1	flow	$18.3M	cell	nodes.tsv :: node=src_people :: usd	mk	-square
-1	flow	$56.6M	sum	gt_company+gt_pfa+gt_lobbying	mk	-square
+1	flow	$57.0M	sum	gt_company+gt_pfa+gt_lobbying	mk	-square
 1	flow	$6.3M	fact	grp_congress	mk	-square
 1	flow	$4.6M	sum	grp_parties+nodes.cands	mk	-square
 1	flow	$4.4M	fact	grp_outside	mk	-square
-1	flow	$11.3M	fact	grp_states	mk	-square
+1	flow	$11.8M	fact	grp_states	mk	-square
 1	flow	$49.7M	sum	gt_pfa+gt_lobbying	mk	-square
 1	flow	$2.6M	cell	nodes.tsv :: node=senate :: usd	mk	-square
 1	flow	$3.7M	cell	nodes.tsv :: node=house :: usd	mk	-square
@@ -456,12 +474,12 @@ card	part	printed	kind	ref	fmt	variant
 1	flow	$1.5M	cell	nodes.tsv :: node=cands :: usd	mk	-square
 1	flow	$4.0M	cell	nodes.tsv :: node=superpac :: usd	mk	-square
 1	flow	$392K	cell	nodes.tsv :: node=pacs :: usd	mk	-square
-1	flow	$7.5M	cell	nodes.tsv :: node=state :: usd	mk	-square
-1	flow	$2.5M	cell	nodes.tsv :: node=g527 :: usd	mk	-square
-1	flow	$1.3M	cell	nodes.tsv :: node=ballot :: usd	mk	-square
+1	flow	$6.9M	cell	nodes.tsv :: node=state :: usd	mk	-square
+1	flow	$3.5M	cell	nodes.tsv :: node=g527 :: usd	mk	-square
+1	flow	$1.4M	cell	nodes.tsv :: node=ballot :: usd	mk	-square
 1	flow	$40.0M	cell	grand_total_parts.tsv :: part=pfa :: usd	mk	-square
 1	flow	$9.7M	cell	grand_total_parts.tsv :: part=lobbying :: usd	mk	-square
-1	flow	16	fact	state_full	int	-square
+1	flow	11	fact	state_full	int	-square
 1	pair	310	fact	reach_any3	int	-square
 1	pair	78	fact	reach_any3_S	int	-square
 1	pair	232	fact	reach_any3_H	int	-square
@@ -488,17 +506,14 @@ card	part	printed	kind	ref	fmt	variant
 1	pair	212	fact	reach_all	int	-square
 1	pair	321	fact	reach_none	int	-square
 1	pair	$5.5M	fact	mem_own	mk	-square
-1	pair	Six	fact	pfa_gave_n	word_cap	-square
-1	pair	$30.3M	fact	pfa_gave_usd	mk	-square
-1	pair	Dec. 24, 2025	fact	pfa_gave_first	dlong	-square
-1	pair	Sept. 16, 2026	fact	pfa_gave_last	dlong	-square
 1	time	$20 million	fact	pfa_each	mil0	-square
 1	time	Sept. 2026	fact	gt_top_month_nopfa	monyr	-square
 1	time	$8.1M	fact	gt_top_usd_nopfa	mk	-square
-1	time	$76.3M	fact	grand_total	mk	-square
+1	time	$76.8M	fact	grand_total	mk	-square
 1	time	$1.1M	fact	gt_before_2025	mk	-square
-1	time	Nov. 3, 2025	fact	win_year_start	dlong	-square
-1	time	Nov. 2, 2026	fact	end_date	dlong	-square
+1	time	Nov. 18, 2025	fact	win_year_start	dlong	-square
+1	time	Nov. 17, 2026	fact	end_date	dlong	-square
+1	time	$68K	fact	after_eday_usd	mk	-square
 1	time	$2M	literal	axis tick		-square
 1	time	$4M	literal	axis tick		-square
 1	time	$6M	literal	axis tick		-square
@@ -518,6 +533,7 @@ card	part	printed	kind	ref	fmt	variant
 1	time	Sept. 2026	fact	gt_top_month_nopfa	monyr	-square
 1	time	$8.1M	fact	gt_top_usd_nopfa	mk	-square
 1	time	$1.1M	fact	gt_before_2025	mk	-square
+1	time	$68K	fact	after_eday_usd	mk	-square
 1	time	$2M	literal	axis tick		-square
 1	time	$4M	literal	axis tick		-square
 1	time	$6M	literal	axis tick		-square
