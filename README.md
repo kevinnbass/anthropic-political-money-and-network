@@ -58,7 +58,7 @@ python -m playwright install chromium
 python build.py --check
 ```
 
-`build.py --check` rebuilds every table, both card pages and all six PNGs into a scratch folder from the inputs in `data/inputs/`, and fails unless each rebuilt table and page equals the committed one byte for byte, each PNG equals the committed one pixel for pixel (tolerance 0), and all checks pass with their controls. It reads nothing outside the repository and uses no network. It takes about 6 seconds on the author’s machine (docs/CLEAN_CLONE_CHECK.txt). The last line reads `CHECK PASSED`. `python build.py` rebuilds in place.
+`build.py --check` rebuilds every table, both card pages and all six PNGs into a scratch folder from the inputs in `data/inputs/`, and fails unless each rebuilt table and page equals the committed one byte for byte, each PNG equals the committed one pixel for pixel (tolerance 0), and all checks pass with their controls. It reads nothing outside the repository and uses no network. It takes about 7 seconds on the author’s machine (docs/CLEAN_CLONE_CHECK.txt). The last line reads `CHECK PASSED`. `python build.py` rebuilds in place.
 
 What is needed: Python 3.14, the packages in `requirements.txt` (Playwright, Pillow), and Chromium headless shell 151.0.7922.34 (Playwright 1.62.0's build 1234). The fonts are in `fonts/` (Inter and Noto Serif, SIL Open Font License 1.1). The PNGs were made on Linux; another system or Chromium build may render text a pixel differently, and then the PNG comparison fails while the tables and pages still match. See docs/REPRODUCIBILITY.md.
 
