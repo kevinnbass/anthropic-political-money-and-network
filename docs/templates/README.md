@@ -2,7 +2,7 @@
 
 Two figures, built from public records, and everything needed to build them again: the data, the code, the checks and the audit record.
 
-This is v8. It replaces v6 (v7 was not published), and v6's and v5's two tall figures are kept in `figures/v6/` and `figures/v5/`; `CHANGES.md` says what changed.
+This is v9. It replaces v6 (v7 and v8 were not published), and v6's and v5's two tall figures are kept in `figures/v6/` and `figures/v5/`; `CHANGES.md` says what changed.
 
 ## The money card
 
@@ -12,7 +12,7 @@ This is v8. It replaces v6 (v7 was not published), and v6's and v5's two tall fi
 
 - It adds up seven parts, kept apart on the card: people who list Anthropic as their employer, Anthropic PBC's own gifts, the {{f1:pfa_announced:mil0}} Anthropic announced for Public First Action, Anthropic's federal lobbying, AnthroPAC, a Texas PAC in Anthropic's name, and the gifts of lobbyists Anthropic hired.
 - A flow figure shows where each part went: members of Congress, parties and joint committees, candidates, super PACs and other PACs, states, the nonprofit, lobbying.
-- A timeline shows every part by the date of each dollar, from 2025 to the election.
+- A timeline shows every part by the date of each dollar, from 2025 to {{f1:end_date:dlong}}, the latest dated dollar; {{f1:after_eday_usd:mk}} of it is dated after election day (Nov. 3, 2026).
 
 ## The network card
 
@@ -80,6 +80,6 @@ Open an issue on this repository. Name the card, the number or sentence as print
 - `figures/`: the two figures; `figures/variants/`: the same cards cut short and square (same build, same checks).
 - `data/inputs/`: the frozen inputs, with `MANIFEST.tsv`. `sources/`: saved pages and filings, with `SOURCES.tsv`.
 - `tables/`, `build/`: what the build writes. `tools/`: the build. `scripts/`: the documents and the snapshot.
-- `figures/v5/`, `figures/v6/`: the v5 and v6 tall figures, replaced by v8.
-- `docs/`: `METHOD.md` (the counting rules), `NUMBER_SOURCES.tsv`, `DATA.md`, `CHECKS.md`, `ROUNDS.md`, `CLEAN_CLONE_CHECK.txt`. `audit/`: the audit record. `CHANGES.md`: v1 to v8.
+- `figures/v5/`, `figures/v6/`: the v5 and v6 tall figures, replaced by v9.
+- `docs/`: `METHOD.md` (the counting rules), `NUMBER_SOURCES.tsv`, `DATA.md`, `CHECKS.md`, `ROUNDS.md`, `CLEAN_CLONE_CHECK.txt`. `audit/`: the audit record. `CHANGES.md`: v1 to v9.
 - Licence: see `NOTICE`.

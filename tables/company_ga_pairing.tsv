@@ -1,0 +1,5 @@
+date	usd	recipient_as_filed	register_line	pac_payment	difference_usd	reading
+2026-10-08	3177.67	Sam for Georgia, Inc.	lanes/k-states-georgia/pages/ga-2026-TCON.csv line 298666	2026-10-08 3300.00 to Samuel Park (lanes/k-states-georgia/pages/ga-2026-TEXP.csv line 98375)	122.33	the Georgia PAC's payment, net of a processing fee: not counted again
+2026-10-22	3300.00	Dudgeon For Senate	lanes/k-states-georgia/pages/peach-current-2026-q4.csv line 1969			after the Georgia PAC's last report (Oct. 20, 2026), no payment of it matches: not counted until its next report shows who paid
+2026-10-22	10000.00	Impact Georgia PAC	lanes/k-states-georgia/pages/peach-current-2026-q4.csv line 2071			after the Georgia PAC's last report (Oct. 20, 2026), no payment of it matches: not counted until its next report shows who paid
+2026-10-21	3300.00	Matt Brass for State Senate	lanes/k-states-georgia/pages/peach-current-2026-q4.csv line 2142			after the Georgia PAC's last report (Oct. 20, 2026), no payment of it matches: not counted until its next report shows who paid

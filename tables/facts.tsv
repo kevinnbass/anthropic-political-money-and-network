@@ -128,10 +128,10 @@ state_n	13	donor_state.tsv	states with a kept gift
 state_gov_usd	1534600.0	donor_state.tsv	governor = yes
 state_first	2023-10-05	donor_state.tsv	min date
 state_last	2026-10-27	donor_state.tsv	max date
-state_full	11	donor_state_searchable.tsv	"states searchable in full for an employer (verdict ""searchable in full"")"
-state_full_list	AK, AR, CA, CO, IL, MN, ND, NM, PA, TX, WV	donor_state_searchable.tsv	those states
+state_full	10	donor_state_searchable.tsv	"states searchable in full for an employer (verdict ""searchable in full"")"
+state_full_list	AK, AR, CA, CO, GA, MN, NM, PA, TX, WV	donor_state_searchable.tsv	those states
 state_full_screen	MI	donor_state_searchable.tsv	in full only by an earlier lane screen whose export is not on disk (not counted in state_full)
-state_part	18	donor_state_searchable.tsv	states searchable in part
+state_part	19	donor_state_searchable.tsv	states searchable in part
 state_blocked	7	donor_state_searchable.tsv	states not searchable
 state_full_rows	123	donor_state_coverage.tsv	rows of the coverage table searched in full (v5 printed a count of these rows)
 pac_total	315750.0	network/anthropac_gifts.tsv	contributions + voids (AnthroPAC's own reports) less refunds reported by recipients
@@ -196,16 +196,17 @@ nc_state_usd	154695.0	donor_state_register_lines.tsv	not counted: new person, le
 nc_state_n	35	donor_state_register_lines.tsv	distinct people (surname, first given name)
 nc_state_lines	49	donor_state_register_lines.tsv	their lines
 co_read_total	6890400.0	outside/company_read.tsv	every confirmed/corrected Anthropic PBC line
-co_new	458362.77	outside/company_register_lines.tsv	company register lines counted = yes (new)
-co_new_n	111	outside/company_register_lines.tsv	their lines
+co_new	452462.77	outside/company_register_lines.tsv	company register lines counted = yes (new)
+co_new_n	109	outside/company_register_lines.tsv	their lines
 co_new_AR	52500.0	outside/company_register_lines.tsv	new company lines, AR
-co_new_CA	121000.0	outside/company_register_lines.tsv	new company lines, CA
+co_new_CA	115100.0	outside/company_register_lines.tsv	new company lines, CA
 co_new_IL	249900.0	outside/company_register_lines.tsv	new company lines, IL
 co_new_MD	34962.77	outside/company_register_lines.tsv	new company lines, MD
-co_ga_undecided	19777.67	outside/company_register_lines.tsv	Georgia lines under the company name that match no payment of its Georgia PAC: not decidable, not counted
-co_ga_undecided_n	4	outside/company_register_lines.tsv	their lines
-co_total	7348762.77	company_read.tsv + company_register_lines.tsv	the company part: confirmed/corrected lines and the new register lines
-co_lines	235	company_read.tsv + company_register_lines.tsv	lines
+co_ga_paired	3177.67	tables/company_ga_pairing.tsv	Georgia lines under the company's name paired with a payment of its Georgia PAC (net of a fee)
+co_ga_undecided	16600.0	tables/company_ga_pairing.tsv	Georgia lines under the company's name after its Georgia PAC's last report: not counted until a later report shows who paid
+co_ga_undecided_n	3	tables/company_ga_pairing.tsv	their lines
+co_total	7342862.77	company_read.tsv + company_register_lines.tsv	the company part: confirmed/corrected lines and the new register lines
+co_lines	233	company_read.tsv + company_register_lines.tsv	lines
 co_first	2026-03-23	company_read.tsv + company_register_lines.tsv	first
 co_last	2026-11-17	outside/company_read.tsv	last
 co_qualified_527	615000.0	outside/company_read.tsv	qualified lines, not counted
@@ -226,7 +227,7 @@ ended_sum	7512226.98	donor_gifts.tsv	own + party/other + in no report
 sl_people_state	2885994.96	tables/state_lines.tsv	people money to recipient class state
 sl_people_g527	950000.0	tables/state_lines.tsv	people money to recipient class g527
 sl_people_ballot	112900.0	tables/state_lines.tsv	people money to recipient class ballot
-sl_company_state	3598762.77	tables/state_lines.tsv	company money to recipient class state
+sl_company_state	3592862.77	tables/state_lines.tsv	company money to recipient class state
 sl_company_g527	2500000.0	tables/state_lines.tsv	company money to recipient class g527
 sl_company_ballot	1250000.0	tables/state_lines.tsv	company money to recipient class ballot
 sl_pac_state	465000.0	tables/state_lines.tsv	pac money to recipient class state
@@ -259,42 +260,42 @@ people_other_routes_n	77	donor_other_federal + donor_state	people with a kept li
 mem_own	5484984.77	rankings.tsv	serving members: on their own committees reports
 mem_party	751685.22	rankings.tsv	serving members: passed on to party and other committees
 mem_noreport	911177.99	rankings.tsv	serving members: in no report yet
-gifts_all	27078299.07	flow.tsv sources (people, PACs, lobbyists, company)	every gift drawn, all givers
-gifts_all_2026	25804471.57	same rows	dated 2026
-gifts_all_2026_share	0.952958	derived	share dated 2026
+gifts_all	27072399.07	flow.tsv sources (people, PACs, lobbyists, company)	every gift drawn, all givers
+gifts_all_2026	25798571.57	same rows	dated 2026
+gifts_all_2026_share	0.952947	derived	share dated 2026
 emp_2026_share	0.91743	donor_gifts.tsv	member gifts dated 2026, share
-gifts_all_flow_check	27078299.07	flow.tsv	sum of ribbons (must equal gifts_all)
+gifts_all_flow_check	27072399.07	flow.tsv	sum of ribbons (must equal gifts_all)
 aug_usd	554176.5	monthly.tsv	Aug. 2026 (for the time-strip title check)
 grp_congress	6346727.79	flow.tsv	group congress: senate+house
 grp_parties	3103858.21	flow.tsv	group parties: party+noreport+jfc
 grp_outside	4357129.68	flow.tsv	group outside: superpac+pacs
-grp_states	11762657.73	flow.tsv	group states: state+g527+ballot
-all_in_window	26938273.05	monthly_all.tsv	Jan 2025 - Nov 2026
+grp_states	11756757.73	flow.tsv	group states: state+g527+ballot
+all_in_window	26932373.05	monthly_all.tsv	Jan 2025 - Nov 2026
 all_before_2025	140026.02	same rows	dated before 2025 (not drawn)
 all_top_month	2026-09	monthly_all.tsv	largest month
 all_top_usd	7454464.21	monthly_all.tsv	largest month dollars
 all_2nd_month	2026-06	monthly_all.tsv	second
 all_2nd_usd	3588250.94	monthly_all.tsv	second dollars
-all_top2_share	0.407807	monthly_all.tsv	two largest months share of all
+all_top2_share	0.407896	monthly_all.tsv	two largest months share of all
 end_date	2026-11-17	every dated dollar (gifts, PAC lines, announcements)	latest date on file
 after_eday_usd	68300.0	every dated dollar	dated after election day, Nov. 3, 2026 (v8: company lines in Illinois)
 after_eday_parts	company	every dated dollar	parts with dollars dated after election day
 win_year_start	2025-11-18	derived	12 months ending on end_date
 win_3m_start	2026-08-18	derived	three months (92 days) ending on end_date
 gt_people	18307793.28	grand_total_parts.tsv	People who list Anthropic as their employer (their own money)
-gt_company	7348762.77	grand_total_parts.tsv	Anthropic PBC: gifts in state politics
+gt_company	7342862.77	grand_total_parts.tsv	Anthropic PBC: gifts in state politics
 gt_pfa	40000000.0	grand_total_parts.tsv	Anthropic PBC: announced for Public First Action
 gt_lobbying	9690000.0	grand_total_parts.tsv	Anthropic PBC: lobbying (its and its firms’ reports)
 gt_anthropac	315750.0	grand_total_parts.tsv	AnthroPAC, its federal PAC
 gt_txpac	465000.0	grand_total_parts.tsv	Texas PAC in its name
 gt_lobbyists	640993.02	grand_total_parts.tsv	Lobbyists it hired (their own money)
-grand_total	76768299.07	grand_total_parts.tsv	sum of the seven parts (unlike kinds; parts printed beside it)
-gt_year	72132794.7	grand_total_parts.tsv	dated in the 12 months to end_date (lobbying quarters spread by day)
+grand_total	76762399.07	grand_total_parts.tsv	sum of the seven parts (unlike kinds; parts printed beside it)
+gt_year	72126894.7	grand_total_parts.tsv	dated in the 12 months to end_date (lobbying quarters spread by day)
 gt_3m	13033043.15	grand_total_parts.tsv	dated in the three months to end_date
-gt_year_share	0.939617	derived	past-year share
-gt_3m_share	0.169771	derived	past-three-months share
-gt_gifts	27078299.07	derived	the gift parts only (must equal gifts_all)
-mk_window_sum	75708273.04	monthly_parts.tsv	Jan 2025 - Nov 2026, all parts
+gt_year_share	0.939612	derived	past-year share
+gt_3m_share	0.169784	derived	past-three-months share
+gt_gifts	27072399.07	derived	the gift parts only (must equal gifts_all)
+mk_window_sum	75702373.04	monthly_parts.tsv	Jan 2025 - Nov 2026, all parts
 gt_before_2025	1060026.03	derived	dated before 2025 (not drawn)
 gt_top_month_nopfa	2026-09	monthly_parts.tsv	largest month without the announcements
 gt_top_usd_nopfa	8142507.69	monthly_parts.tsv	its dollars
@@ -312,9 +313,9 @@ pfa_gave_lines	24	network/receipts.tsv	counted lines
 pfa_gave_n	6	network/receipts.tsv	committees
 pfa_gave_first	2025-12-24	network/receipts.tsv	first
 pfa_gave_last	2026-09-16	network/receipts.tsv	last
-gt_nopfa	36768299.07	derived	grand total without the $40M announcements
-gt_year_nopfa_share	0.873927	derived	past-year share without Public First Action
-gt_3m_nopfa_share	0.354464	derived	past-three-month share without Public First Action
+gt_nopfa	36762399.07	derived	grand total without the $40M announcements
+gt_year_nopfa_share	0.873906	derived	past-year share without Public First Action
+gt_3m_nopfa_share	0.354521	derived	past-three-month share without Public First Action
 pac_refunds	5000.0	network/anthropac_gifts.tsv	refunds reported by recipients (netted in pac_total and the card total since v5)
 pac_party_names	DCCC, DSCC, NRCC, NRSC	network/anthropac_gifts.tsv	the four party committees as filed
 emp_lines_blank_usd	94000.0	donor_gifts.tsv	member gifts counted on lines that do not file Anthropic (the person files it on other lines)

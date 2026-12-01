@@ -402,7 +402,7 @@ mk1('M10 one rounding rule, half up', (BALLOT_TXT + ' Ballot', '$0.01M Ballot'),
     lambda t, hh, v: (BC.FMT['mk'](1250000) != '$1.3M' or (BALLOT_TXT + ' Ballot') not in t or re.search(r'\$\d+\.\d\dM', t)) and 'fault')
 mk1('M11 sources dated Nov. 26–30; every variant says who funded the Texas PAC (v7: from its reports) and short and square who is counted', ('Nov. 26–30', 'Nov. 26'),
     lambda t, hh, v: ('Nov. 26–30, 2026' not in t or (v != '' and 'Texas PAC: ' not in t) or (v == '' and 'its reports show' not in t) or 'from people who list Anthropic' not in t
-                      or 'not in the records held' in t or (v != '' and 'Counted: people who gave to a member or candidate' not in t)) and 'fault')
+                      or 'not in the records held' in t or (v != '' and f'Counted: people who gave to a member, {F1["cand_surnames"]}' not in t)) and 'fault')
 def m12(plant):
     h = (HERE / 'pages/anthropic-donation-public-first-action.html').read_text(errors='ignore')
     if plant: h = h.replace('2026-07-21', '2026-07-30')
@@ -642,14 +642,22 @@ check('X11 the people not counted are in no summed line, and their figure is com
 def x12(plant):
     CRc = [r for r in rd(M / 'outside/company_read.tsv') if r['verdict'] in ('confirmed', 'corrected', 'qualified')]
     NEW = [r for r in rd(M / 'outside/company_register_lines.tsv') if r['counted'].startswith('yes (new)')]
-    if plant:   # a company_read line copied into the new register lines
-        c0 = next(r for r in CRc if r['giver_group'] == 'Anthropic PBC'); NEW = NEW + [dict(NEW[0], date=c0['date'], usd=c0['amount_usd'], recipient=c0['recipient'])]
+    if plant:   # v9 control: the Cervantes split (Schedule A $2,000 + $3,900 of the late-report $5,900 that company_read.tsv counts) put back as new lines
+        sp = [r for r in rd(M / 'outside/company_register_lines.tsv') if 'Cervantes' in r['recipient'] and r['usd'] in ('2000.00', '3900.00')]
+        NEW = NEW + [dict(r, counted='yes (new)') for r in sp]
     OFFICE = {'ASSEMBLY', 'GOVERNOR', 'LT', 'LIEUTENANT', 'TREASURER', 'CONTROLLER', 'ATTORNEY', 'GENERAL', 'SECRETARY', 'SUPERINTENDENT', 'DISTRICT', 'MAYOR',
               'COUNTY', 'CITY', 'CA', 'IL', 'MD', 'AR', 'REPRESENTATIVE', 'STATEWIDE', 'BOARD', 'SUPERVISOR', 'JUDGE', 'COMPTROLLER', 'DELEGATE'}
     sig = lambda x: set(XC.words(re.sub(r'\(EIN[^)]*\)|\[[^]]*\]', '', x))) - XC.STOP - OFFICE
     both = [(r['date'], r['usd'], r['recipient'][:40], c['recipient'][:40]) for r in NEW for c in CRc
             if abs(f(c['amount_usd']) - f(r['usd'])) <= 1 and abs((XC.d(c['date']) - XC.d(r['date'])).days) <= XC.DAYS and sig(c['recipient']) & sig(r['recipient'])]
     ga = [r for r in rd(M / 'outside/company_register_lines.tsv') if r['state'] == 'GA' and 'not decidable' in r['why']]
+    # v9: a split of one counted gift (two to four new lines of one recipient and date whose amounts sum, within $1, to a company_read line)
+    import itertools
+    grp = collections.defaultdict(list)
+    for r in NEW: grp[(r['date'], r['recipient'][:30].upper())].append(f(r['usd']))
+    splits = [(k, c['amount_usd']) for k, v in grp.items() if len(v) >= 2 for c in CRc
+              if c['date'] == k[0] and sig(c['recipient']) & sig(k[1]) and any(abs(sum(cb) - f(c['amount_usd'])) <= 1 for n_ in range(2, min(4, len(v)) + 1) for cb in itertools.combinations(v, n_))]
+    both = both + splits
     ok = not both and not [r for r in NEW if r['state'] == 'GA'] and abs(sum(f(r['usd']) for r in NEW) - F1['co_new']) < 0.01 and abs(F1['co_read_total'] + F1['co_new'] - F1['co_total']) < 0.01 and abs(F1['co_total'] - GP['company']) < 0.01
     return ok, (f"new company register lines {len(NEW)} = {sum(f(r['usd']) for r in NEW):,.2f}; also in company_read.tsv: {both[:2] or 'none'}; company part = company_read {F1['co_read_total']:,.2f} + new {F1['co_new']:,.2f}; "
                 f"Georgia lines not decidable, not counted: {len(ga)}, {sum(f(r['usd']) for r in ga):,.2f}")
@@ -680,7 +688,7 @@ def x14(plant):
         for d in D_:
             ds, df = d.split(',', 1) if ',' in d else (d, '')
             if re.sub(r'[^A-Z]', '', ds) == re.sub(r'[^A-Z]', '', sur) and DR.first_variant(first, df.split()[0] if df else ''): hits.append((r['name_as_filed'], d))
-    txt = [v for v in ('', '-square') if f'gave to no member, {F1["cand_surnames"]}' in card_text(HTML[('1', v)])]
+    txt = [v for v in ('', '-square') if f'with no counted gift to a member, {F1["cand_surnames"]}' in card_text(HTML[('1', v)])]
     return not hits and len(txt) == 2, f"not-counted people {len({XC.key(r['name_as_filed']) for r in nc})}; in the giver table under a spelling variant (donor_full.first_variant): {hits or 'none'}; complement of the counted rule printed on {len(txt)} of 2"
 check('X14 no one in the not-counted figure is a counted giver under another spelling, and the line is the counted rule\u2019s complement', x14, plant=True)
 def x15(plant):
@@ -699,6 +707,27 @@ def x16(plant):
     note_ok = F1['after_eday_usd'] <= 0 or all(BC.FMT['mk'](F1['after_eday_usd']) in card_text(HTML[('1', v)]) for v in ('', '-short', '-square'))
     return end == last and head_ok and note_ok, f"end date {end} = latest dated dollar {last}; headline year to {dl} on 3 files: {head_ok}; dated after election day {F1['after_eday_usd']:,.2f}, said on every file: {note_ok}"
 check('X16 the end date is the latest dated dollar, printed in the headline, and dollars after election day are said where the timeline ends', x16, plant=True)
+
+# ---- v9 (X17-X18)
+def x17(plant):
+    # the sentence that says who is counted names the same set on every file: a member, and the two candidates of the counted rule
+    pats = {'': r'names as filed who gave to (a member[^(.;]*?) \(', '-short': r'Counted: people who gave to (a member[^;]*);', '-square': r'Counted: people who gave to (a member[^;]*);'}
+    got = {}
+    for v, pat in pats.items():
+        t = card_text(HTML[('1', v)])
+        if plant and v == '-square': t = t.replace(f'gave to a member, {F1["cand_surnames"]};', 'gave to a member or candidate;')
+        m = re.search(pat, t); got[v] = m.group(1).strip() if m else None
+    want = f'a member, {F1["cand_surnames"]}'
+    return all(x == want for x in got.values()), f'counted-rule set per file: {got}; the rule (donor_gifts is_candidate sets): {want}'
+check('X17 the counted-rule sentence names the same set on all three files, as the rule states it', x17, plant=True)
+def x18(plant):
+    PA = rd(T / 'company_ga_pairing.tsv')
+    paired = [r for r in PA if r['pac_payment']]; open_ = [r for r in PA if not r['pac_payment']]
+    usd_open = sum(f(r['usd']) for r in open_) + (100 if plant else 0)
+    shown = [v for v in ('', '-short', '-square') if (BC.FMT['usd' if v == '' else 'mk'](usd_open) + ' filed in Georgia') in card_text(HTML[('1', v)])]
+    in_part = abs(GP['company'] - F1['co_total']) < 0.01 and not any(r['usd'] == x['usd'] and r['date'] == x['date'] for r in PA for x in rd(M / 'outside/company_register_lines.tsv') if x['counted'] != 'no' and x['state'] == 'GA')
+    return len(shown) == 3 and in_part and len(paired) == 1, f"Georgia lines under the company's name: paired with a PAC payment {len(paired)} ({'; '.join(r['recipient_as_filed'] + ' ' + r['usd'] + ' = ' + r['pac_payment'] for r in paired)}); not counted {len(open_)}, {usd_open:,.2f}, said on {len(shown)} of 3 files"
+check('X18 the Georgia lines filed under the company\u2019s name: one paired with its PAC\u2019s payment, the rest not counted and said so on every file', x18, plant=True)
 
 n_ok = sum(1 for r in RESULTS if r[1]); n_bad = len(RESULTS) - n_ok; ctl = [r[3] for r in RESULTS if r[3] is not None]
 line = f'checks: PASS {n_ok} FAIL {n_bad} (controls caught {sum(ctl)} of {len(ctl)})'

@@ -111,6 +111,13 @@ DST = {'senate': 'Senators', 'house': 'House members', 'party': 'Party and other
        'jfc': 'Other joint committees', 'cands': 'Federal candidates', 'pacs': 'Other PACs', 'superpac': 'Super PACs',
        'state': 'Candidates, parties, PACs', 'g527': 'Gov., AG, legislative groups', 'ballot': 'Ballot measures',
        'pfa': 'Public First Action, announced', 'lobspend': 'Federal lobbying'}
+GA_IN_FLOW = [False]
+def ga_line(short=False, flow=False):
+    # v9: Georgia lines under the company's name dated after its Georgia PAC's last report (tables/company_ga_pairing.tsv): not counted, said once
+    if F1['co_ga_undecided'] <= 0: return ''
+    if flow: return f'Not counted: {fv("co_ga_undecided", "mk" if short else "usd")} filed in Georgia in its name after its PAC’s last report, until a report shows who paid.'
+    if short: return f'Not counted: {fv("co_ga_undecided", "mk")} filed in Georgia under the company’s name after its PAC’s last report, until a report shows who paid.'
+    return f'Not counted: {fv("co_ga_undecided", "usd")} filed in Georgia under the company’s name after that PAC’s last report, until a later report shows who paid.'
 def eday_note():
     # v8: dollars dated after election day are in the last bar; say so where the timeline ends
     if F1['after_eday_usd'] <= 0: return ''
@@ -180,6 +187,16 @@ def flow_svg():
         for i, t in enumerate(ls):
             out.append(f'<text x="{x0 - 4}" y="{cy + i * 11:.1f}" text-anchor="end" font-size="9.8" font-weight="700" fill="{INK}">{esc(t)}</text>')
         out.append(f'<text x="{x0 - 4}" y="{cy + len(ls) * 11:.1f}" text-anchor="end" font-size="9" fill="{MUT}">{sub[s]}</text>')
+        if s == 'company':
+            # v9: the company's Georgia lines not counted, said under its own label where the figure has room (else in the notes or foot)
+            GA_IN_FLOW[0] = False
+            if F1['co_ga_undecided'] > 0:
+                import textwrap
+                wl = textwrap.wrap(ga_line(SHORT, flow=True), 20 if SHORT else 17); y0 = cy + (len(ls) + 1) * 11 + 3; lh = 9.0
+                if y0 + len(wl) * lh <= max(Hl, y) - 2:
+                    GA_IN_FLOW[0] = True
+                    for i, w in enumerate(wl):
+                        out.append(f'<text x="{x0 - 4}" y="{y0 + i * lh:.1f}" text-anchor="end" font-size="7.8" fill="{MUT}">{esc(w)}</text>')
     for gname, (gy, gy2, gkey) in G.items():
         if gkey == 'gt_notgifts': tot_txt = ' · ' + _reg(mk(F1['gt_pfa'] + F1['gt_lobbying']), 'sum', 'gt_pfa+gt_lobbying', 'mk')
         elif gkey == 'grp_parties_c': tot_txt = ' · ' + _reg(mk(F1['grp_parties'] + float(NO['cands']['usd'])), 'sum', 'grp_parties+nodes.cands', 'mk')
@@ -267,7 +284,7 @@ def pfa_line():
             f'no filing shows whose money paid for what.')
 def nc_line(short=False):
     if short: return f'Not counted: {fv("nc_state_usd", "mk")} of state gifts by {fv("nc_state_n", "int")} more people who list Anthropic.'
-    return f'Not counted: {fv("nc_state_usd", "mk")} from {fv("nc_state_n", "int")} more people who list Anthropic but gave to no member, {fv("cand_surnames", "str")}.'
+    return f'Not counted: {fv("nc_state_usd", "mk")} from {fv("nc_state_n", "int")} who list Anthropic with no counted gift to a member, {fv("cand_surnames", "str")}.'
 def tx_line():
     return f'Texas PAC: {fv("tx_rep_in", "mk")} in to {fv("tx_rep_through", "dshort")}, {"all" if F1["tx_all_people"] == 1 else "not all"} from people who list Anthropic; {fv("co_tx_pac", "mk")} out.'
 def parts_grid():
@@ -340,8 +357,8 @@ def card1():
     part('notes')
     notes = ('' if SHORT else
              f'<div class="note" style="margin-top:6px"><b>The PACs.</b> AnthroPAC, Anthropic’s federal PAC, gave {fv("pac_total", "usd")} in {fv("pac_first", "mon")}–{fv("pac_last", "mon")} {lit("2026", "year")}, including {fv("pac_party_each", "usd")} to each of the four party committees for Senate and House races ({fv("pac_party_names", "str")}). '
-             f'The Texas PAC is registered with the Texas Ethics Commission as “Anthropic PBC Political Action Committee - Texas”; its reports show {fv("tx_rep_in", "usd")} in through {fv("tx_rep_through", "dlong")}, {"all" if F1["tx_all_people"] == 1 else "not all"} from people who list Anthropic, and {fv("co_tx_pac", "usd")} out. Company state gifts incl. {fv("co_ownpacs", "mk")} into its own Georgia and Tennessee PACs. '
-             f'<b>The people</b> are {fv("people_all_n", "int")} names as filed who gave to a member or candidate ({fv("people_names_pairs", "int")} pairs may each be one person, kept apart). Gifts to members count where they file Anthropic on other lines ({fv("emp_lines_blank_usd", "mk")}); other gifts only on lines filing Anthropic; their {fv("of_anthropac", "usd")} into AnthroPAC and {fv("state_into_ownpac", "usd")} into the Texas PAC are not counted twice. '
+             f'The Texas PAC is registered with the Texas Ethics Commission as “Anthropic PBC Political Action Committee - Texas”; its reports show {fv("tx_rep_in", "usd")} in through {fv("tx_rep_through", "dlong")}, {"all" if F1["tx_all_people"] == 1 else "not all"} from people who list Anthropic, and {fv("co_tx_pac", "usd")} out. Company state gifts incl. {fv("co_ownpacs", "mk")} into its own Georgia and Tennessee PACs. {"" if GA_IN_FLOW[0] else ga_line()} '
+             f'<b>The people</b> are {fv("people_all_n", "int")} names as filed who gave to a member, {fv("cand_surnames", "str")} ({fv("people_names_pairs", "int")} pairs may each be one person, kept apart). Gifts to members count where they file Anthropic on other lines ({fv("emp_lines_blank_usd", "mk")}); other gifts only on lines filing Anthropic; their {fv("of_anthropac", "usd")} into AnthroPAC and {fv("state_into_ownpac", "usd")} into the Texas PAC are not counted twice. '
              f'<b>Lobbyists:</b> named on Anthropic’s reports for the quarter of the gift; gifts to members only. {{LIM}}</div>')
     part('limits')
     # v7: "Not seen" runs on in the notes paragraph (a whole block moved; its own box had no room left)
@@ -356,7 +373,7 @@ def card1():
         txnote = (tx_line() + ' ') if SQUARE else ''   # tall-short: under the PACs tile; square: here
         PIECES1['txnote'] = txnote
         foot = (f'<div class="foot" style="margin-top:7px"><b>A gift is the person’s own money. A record shows dates and amounts, not a motive. Lawful as filed unless a record shows otherwise; nothing shows the company directed any gift.</b> '
-                f'Counted: people who gave to a member or candidate; PAC money once, as gifts out; †lobbyists named on its reports that quarter, gifts to members only. {txnote}Not seen: gifts of {lit("$200", "FEC itemisation threshold, saved page")} or less a cycle to a candidate; reports due Dec. 3. Sources: filings on file Nov. 26–30, 2026; Anthropic. Built {BUILT}.</div>')
+                f'Counted: people who gave to a member, {fv("cand_surnames", "str")}; PAC money once, as gifts out; †lobbyists named on its reports that quarter, gifts to members only. {txnote}{"" if GA_IN_FLOW[0] else ga_line(True)} Not seen: gifts of {lit("$200", "FEC itemisation threshold, saved page")} or less a cycle to a candidate; reports due Dec. 3. Sources: filings on file Nov. 26–30, 2026; Anthropic. Built {BUILT}.</div>')
     _tx = PIECES1.get('txnote', ''); PIECES1.clear(); PIECES1.update(txnote=_tx, head=head, dek=dek, flow=flow, pair=pair, tm=tm, foot=foot, left=left, right=right)
     return page('Anthropic and politics', 'The money on the record', '', head, dek, flow + pair + tm + notes + lim + foot, 'Anthropic political money'), head
 

@@ -15,7 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 STEPS = ['build_tables.py', 'crosscheck_527.py', 'build_tables2.py', 'build_tables2_v3.py', 'build_cards.py', 'RENDER', 'number_sources.py', 'checks.py']
 COMPARED = ['tables', 'build']
-EXPECT_CHECKS = 77
+EXPECT_CHECKS = 79
 
 
 def run(out, log):

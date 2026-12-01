@@ -34,6 +34,7 @@ card	part	printed	kind	ref	fmt	variant
 1	flow	$465K	fact	co_tx_pac	mk	full
 1	flow	$18.3M	cell	nodes.tsv :: node=src_people :: usd	mk	full
 1	flow	$57.0M	sum	gt_company+gt_pfa+gt_lobbying	mk	full
+1	flow	$16,600	fact	co_ga_undecided	usd	full
 1	flow	$6.3M	fact	grp_congress	mk	full
 1	flow	$4.6M	sum	grp_parties+nodes.cands	mk	full
 1	flow	$4.4M	fact	grp_outside	mk	full
@@ -52,7 +53,7 @@ card	part	printed	kind	ref	fmt	variant
 1	flow	$1.4M	cell	nodes.tsv :: node=ballot :: usd	mk	full
 1	flow	$40.0M	cell	grand_total_parts.tsv :: part=pfa :: usd	mk	full
 1	flow	$9.7M	cell	grand_total_parts.tsv :: part=lobbying :: usd	mk	full
-1	flow	11	fact	state_full	int	full
+1	flow	10	fact	state_full	int	full
 1	pair	310	fact	reach_any3	int	full
 1	pair	78	fact	reach_any3_S	int	full
 1	pair	232	fact	reach_any3_H	int	full
@@ -109,6 +110,7 @@ card	part	printed	kind	ref	fmt	variant
 1	notes	$465,000	fact	co_tx_pac	usd	full
 1	notes	$612K	fact	co_ownpacs	mk	full
 1	notes	124	fact	people_all_n	int	full
+1	notes	Wiener or El-Sayed	fact	cand_surnames	str	full
 1	notes	3	fact	people_names_pairs	int	full
 1	notes	$94K	fact	emp_lines_blank_usd	mk	full
 1	notes	$197,727	fact	of_anthropac	usd	full
@@ -254,6 +256,7 @@ card	part	printed	kind	ref	fmt	variant
 1	flow	$465K	fact	co_tx_pac	mk	-short
 1	flow	$18.3M	cell	nodes.tsv :: node=src_people :: usd	mk	-short
 1	flow	$57.0M	sum	gt_company+gt_pfa+gt_lobbying	mk	-short
+1	flow	$17K	fact	co_ga_undecided	mk	-short
 1	flow	$6.3M	fact	grp_congress	mk	-short
 1	flow	$4.6M	sum	grp_parties+nodes.cands	mk	-short
 1	flow	$4.4M	fact	grp_outside	mk	-short
@@ -272,7 +275,7 @@ card	part	printed	kind	ref	fmt	variant
 1	flow	$1.4M	cell	nodes.tsv :: node=ballot :: usd	mk	-short
 1	flow	$40.0M	cell	grand_total_parts.tsv :: part=pfa :: usd	mk	-short
 1	flow	$9.7M	cell	grand_total_parts.tsv :: part=lobbying :: usd	mk	-short
-1	flow	11	fact	state_full	int	-short
+1	flow	10	fact	state_full	int	-short
 1	pair	310	fact	reach_any3	int	-short
 1	pair	78	fact	reach_any3_S	int	-short
 1	pair	232	fact	reach_any3_H	int	-short
@@ -341,6 +344,7 @@ card	part	printed	kind	ref	fmt	variant
 1	time	Oct	literal	axis month		-short
 1	time	Nov. 3	literal	general election date 2026		-short
 1	limits	$200	literal	FEC itemisation threshold, saved page		-short
+1	foot	Wiener or El-Sayed	fact	cand_surnames	str	-short
 1	foot	$200	literal	FEC itemisation threshold, saved page		-short
 2	head	$931 million	fact	grants_txt	mtxt	-short
 2	head	26	fact	people_to_hill	int	-short
@@ -461,6 +465,7 @@ card	part	printed	kind	ref	fmt	variant
 1	flow	$465K	fact	co_tx_pac	mk	-square
 1	flow	$18.3M	cell	nodes.tsv :: node=src_people :: usd	mk	-square
 1	flow	$57.0M	sum	gt_company+gt_pfa+gt_lobbying	mk	-square
+1	flow	$17K	fact	co_ga_undecided	mk	-square
 1	flow	$6.3M	fact	grp_congress	mk	-square
 1	flow	$4.6M	sum	grp_parties+nodes.cands	mk	-square
 1	flow	$4.4M	fact	grp_outside	mk	-square
@@ -479,7 +484,7 @@ card	part	printed	kind	ref	fmt	variant
 1	flow	$1.4M	cell	nodes.tsv :: node=ballot :: usd	mk	-square
 1	flow	$40.0M	cell	grand_total_parts.tsv :: part=pfa :: usd	mk	-square
 1	flow	$9.7M	cell	grand_total_parts.tsv :: part=lobbying :: usd	mk	-square
-1	flow	11	fact	state_full	int	-square
+1	flow	10	fact	state_full	int	-square
 1	pair	310	fact	reach_any3	int	-square
 1	pair	78	fact	reach_any3_S	int	-square
 1	pair	232	fact	reach_any3_H	int	-square
@@ -553,6 +558,7 @@ card	part	printed	kind	ref	fmt	variant
 1	foot	$1.0M	fact	tx_rep_in	mk	-square
 1	foot	Oct. 25	fact	tx_rep_through	dshort	-square
 1	foot	$465K	fact	co_tx_pac	mk	-square
+1	foot	Wiener or El-Sayed	fact	cand_surnames	str	-square
 1	foot	$200	literal	FEC itemisation threshold, saved page		-square
 1	foot	$40 million	fact	pfa_announced	mil0	-square
 1	foot	Six	fact	pfa_gave_n	word_cap	-square

@@ -8,6 +8,7 @@ from pathlib import Path
 from datetime import date
 import sys; sys.path.insert(0, str(Path(__file__).resolve().parent))
 from paths import ROOT, T, M, REPO, LAKE, SRC  # noqa: E402
+import donor_full_rules as DFR  # noqa: E402
 T.mkdir(parents=True, exist_ok=True)
 IN = {
  'donor_gifts': M / 'donor_gifts.tsv', 'card_totals': M / 'card_totals.tsv', 'rankings': M / 'rankings.tsv',
@@ -374,9 +375,26 @@ assert all(r['giver_class'] == 'company' for r in CNEW)
 fact('co_new', sum(f(r['usd']) for r in CNEW), 'outside/company_register_lines.tsv', 'company register lines counted = yes (new)')
 fact('co_new_n', len(CNEW), 'outside/company_register_lines.tsv', 'their lines')
 for st_ in sorted({r['state'] for r in CNEW}): fact(f'co_new_{st_}', sum(f(r['usd']) for r in CNEW if r['state'] == st_), 'outside/company_register_lines.tsv', f'new company lines, {st_}')
+# v9: the Georgia lines filed under the company's name that the fixer could not pair with a payment of its Georgia PAC (filer 106053). One is the
+# PAC's payment net of a processing fee (the confirm-v8 check): the same day, the PAC paid the candidate an amount at most 5% above the line, and the
+# recipient committee carries the payee's given name or a short form of it (Sam for Georgia / Samuel Park). Paired lines are the PAC's gifts out
+# (not counted again); the others are dated after the PAC's last report and stay not counted until a later report shows who paid.
 _ga = [r for r in CRL if r['counted'] == 'no' and r['state'] == 'GA' and 'not decidable' in r['why']]
-fact('co_ga_undecided', sum(f(r['usd']) for r in _ga), 'outside/company_register_lines.tsv', 'Georgia lines under the company name that match no payment of its Georgia PAC: not decidable, not counted')
-fact('co_ga_undecided_n', len(_ga), 'outside/company_register_lines.tsv', 'their lines')
+_pacpay = [r for r in CRL if r['state'] == 'GA' and r['giver_class'] == 'company_pac']
+def _given(n): return [w for w in re.findall(r'[A-Z]+', n.upper()) if len(w) > 2]
+PAIR = []
+for r in _ga:
+    m = [p for p in _pacpay if p['date'] == r['date'] and 0 <= f(p['usd']) - f(r['usd']) <= 0.05 * f(r['usd'])
+         and any(DFR.first_variant(a, b) or b.startswith(a) for a in _given(r['recipient']) for b in _given(p['recipient']))]
+    PAIR.append({'date': r['date'], 'usd': r['usd'], 'recipient_as_filed': r['recipient'], 'register_line': f"{r['file']} line {r['line']}",
+                 'pac_payment': (f"{m[0]['date']} {m[0]['usd']} to {m[0]['recipient']} ({m[0]['file']} line {m[0]['line']})" if len(m) == 1 else ''),
+                 'difference_usd': (round(f(m[0]['usd']) - f(r['usd']), 2) if len(m) == 1 else ''),
+                 'reading': ("the Georgia PAC's payment, net of a processing fee: not counted again" if len(m) == 1 else
+                             "after the Georgia PAC's last report (Oct. 20, 2026), no payment of it matches: not counted until its next report shows who paid")})
+wtsv('company_ga_pairing.tsv', ['date', 'usd', 'recipient_as_filed', 'register_line', 'pac_payment', 'difference_usd', 'reading'], PAIR)
+fact('co_ga_paired', sum(f(r['usd']) for r in PAIR if r['pac_payment']), 'tables/company_ga_pairing.tsv', "Georgia lines under the company's name paired with a payment of its Georgia PAC (net of a fee)")
+fact('co_ga_undecided', sum(f(r['usd']) for r in PAIR if not r['pac_payment']), 'tables/company_ga_pairing.tsv', "Georgia lines under the company's name after its Georgia PAC's last report: not counted until a later report shows who paid")
+fact('co_ga_undecided_n', sum(1 for r in PAIR if not r['pac_payment']), 'tables/company_ga_pairing.tsv', 'their lines')
 fact('co_total', sum(v for (g, c), v in CO.items() if g == 'Anthropic PBC') + sum(f(r['usd']) for r in CNEW), 'company_read.tsv + company_register_lines.tsv', 'the company part: confirmed/corrected lines and the new register lines')
 fact('co_lines', sum(n for (g, c), n in CON.items() if g == 'Anthropic PBC') + len(CNEW), 'company_read.tsv + company_register_lines.tsv', 'lines')
 fact('co_first', min([r['date'] for r in CR if r['giver_group'] == 'Anthropic PBC'] + [r['date'] for r in CNEW]), 'company_read.tsv + company_register_lines.tsv', 'first'); fact('co_last', max([r['date'] for r in CR if r['giver_group'] == 'Anthropic PBC'] + [r['date'] for r in CNEW]), 'outside/company_read.tsv', 'last')
