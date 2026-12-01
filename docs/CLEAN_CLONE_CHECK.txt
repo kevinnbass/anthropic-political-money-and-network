@@ -1,4 +1,4 @@
-Clean-clone check of commit 96de4df (v9), run 2026-12-01T07:38:38Z
+Clean-clone check of commit 286d3b8 (v10), run 2026-12-01T07:48:39Z
 Machine: Ubuntu 26.04.1 LTS, Python 3.14.4, Playwright 1.62.0, Chromium headless shell 151.0.7922.34 (build 1234)
 
 The repository was cloned into a fresh scratch folder and checked inside agent-sandbox: only the clone writable, the project
@@ -15,12 +15,12 @@ probe: network not reachable: URLError
 
 == 2. git clone <repository> <clone>; agent-sandbox --rw <clone> --hide <projects>/anthropic --hide <code>/huang-three-chairmen-ties --hide <code>/anthropic-political-money-and-network --no-net -- env PLAYWRIGHT_BROWSERS_PATH=<scratch>/pw-browsers python3 build.py --check
 output folder: <sandbox tmp>/…
-build_tables.py        exit 0    0.2 s
+build_tables.py        exit 0    0.3 s
 crosscheck_527.py      exit 0    0.1 s
-build_tables2.py       exit 0    0.1 s
+build_tables2.py       exit 0    0.0 s
 build_tables2_v3.py    exit 0    0.1 s
 build_cards.py         exit 0    0.0 s
-RENDER                 exit 0    6.3 s
+RENDER                 exit 0    5.6 s
 number_sources.py      exit 0    0.0 s
 checks.py              exit 0    0.6 s
 checks: PASS 79 FAIL 0 (controls caught 79 of 79)
@@ -40,7 +40,7 @@ exit 0
 output folder: <sandbox tmp>/…
 build_tables.py        exit 0    0.3 s
 crosscheck_527.py      exit 0    0.1 s
-build_tables2.py       exit 0    0.0 s
+build_tables2.py       exit 0    0.1 s
 build_tables2_v3.py    exit 0    0.1 s
 build_cards.py         exit 0    0.0 s
 RENDER                 exit 0    5.0 s
@@ -63,12 +63,12 @@ exit 0
 output folder: <sandbox tmp>/…
 build_tables.py        exit 0    0.3 s
 crosscheck_527.py      exit 0    0.1 s
-build_tables2.py       exit 0    0.1 s
+build_tables2.py       exit 0    0.0 s
 build_tables2_v3.py    exit 0    0.1 s
 build_cards.py         exit 0    0.0 s
-RENDER                 exit 0    5.4 s
+RENDER                 exit 0    5.2 s
 number_sources.py      exit 0    0.0 s
-checks.py              exit 0    0.6 s
+checks.py              exit 0    0.5 s
 checks: PASS 79 FAIL 0 (controls caught 79 of 79)
 figures/anthropic-network-and-congress-tall.png: identical pixels (bytes identical too)
 figures/anthropic-political-money-tall.png: identical pixels
@@ -95,7 +95,11 @@ DIFFERENCE build/number_sources.tsv: bytes differ
 CHECK FAILED in 7 s
 exit 1 (the check fails, as it must)
 
-== 5. the delivered files (sha256): figures/ against ~/Downloads/anthropic-congress-one-card-v9/
-figures/anthropic-political-money-tall.png: 6b0e88a48194a93109faad824a7e891c30ada8657ffe7a296d97e96b7b46871b = delivered
+== 5. the delivered files (sha256): figures/ against ~/Downloads/anthropic-congress-one-card-v10/
+figures/anthropic-political-money-tall.png: 9feaa32caf7d3ccdcfa92a545debd6f7b1cf5d72e61d88fc4dbce0b01df08983 = delivered
 figures/anthropic-network-and-congress-tall.png: f0a2a4eeea0dd04803e786234fcd0883d2774afb9a8b020bcd1752ee9a21aaf7 = delivered
+figures/variants/anthropic-political-money-tall-short.png: f94811a3dfa3538072d6a6bf117097d89e1b68e114ce4fe29b831a3ecdefc859 = delivered
+figures/variants/anthropic-political-money-square.png: 879e0ddab0d8f9a7f7c3903378bb81fbc3032171ca7ca5740f02861fafbcb016 = delivered
+figures/variants/anthropic-network-and-congress-tall-short.png: 964c83f12b41d4e62461557595562346132c1de359fab40719038e8f687b0d43 = delivered
+figures/variants/anthropic-network-and-congress-square.png: 8acc332bebcc07c7b1965071d8e46ec7c70307b506764d759b4d1dfdf7a59b38 = delivered
 figures/v5/anthropic-network-and-congress-tall.png = figures/anthropic-network-and-congress-tall.png: True
