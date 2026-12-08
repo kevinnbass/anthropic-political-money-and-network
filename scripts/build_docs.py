@@ -74,8 +74,16 @@ def audit_table():
                     ('read-v3-money', 'independent read of v3, money card'), ('read-v3-network', 'independent read of v3, network card'),
                     ('confirm-v4', 'confirm-only pass on v4, both cards'), ('confirm-v7', 'confirm-only check of v7 (not published), money card; 58 new state rows opened on the registers'),
                     ('confirm-v8', 'confirm-only check of v8 (not published), money card; 111 new company lines opened on the filings'),
-                    ('confirm-v9', 'confirm-only check of v9 (not published), money card; total recomputed, fill rates measured again')):
+                    ('confirm-v9', 'confirm-only check of v9 (not published), money card; total recomputed, fill rates measured again'),
+                    ('confirm-v12', 'confirm-only check of v11 (network card) and v12 (money card): every number and sentence that moved, recomputed from the inputs and the saved FEC reports')):
         p = AUD / d
+        if d == 'confirm-v12':   # its own form: verdicts in capitals, and claims made wrong on purpose (controls.tsv) counted apart
+            C = rd(p / 'confirm.tsv'); K = {r['claim_id'] for r in rd(p / 'controls.tsv')}; real = [r for r in C if r['claim_id'] not in K]
+            ok = sum(1 for r in real if r['verdict'] == 'CONFIRMED'); wd = sum(1 for r in real if r['verdict'] == 'CONFIRMED, WORDING')
+            ref = sum(1 for r in C if r['claim_id'] in K and r['verdict'] == 'NOT CONFIRMED')
+            rows.append([f'`audit/{d}/`', what, f'{len(real)} claims checked, {ok} confirmed, {wd} confirmed with a wording point, {len(real) - ok - wd} not; '
+                         f'{ref} of {len(K)} claims made wrong on purpose refused', f'{len(rd(p / "dispositions.tsv"))} (documents only; no number and no picture changed)'])
+            continue
         if d.startswith('confirm'):
             C = rd(p / 'confirm.tsv'); conf = sum(1 for r in C if r['verdict'].startswith('confirmed'))
             fixed_in = {'confirm-v4': 'v5', 'confirm-v7': 'v8, published in v10', 'confirm-v8': 'v9, published in v10', 'confirm-v9': 'v10'}[d]

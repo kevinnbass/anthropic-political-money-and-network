@@ -372,7 +372,7 @@ columns: row_id, date, speaker
 
 ### data/inputs/congress/research/members_network.csv
 
-the pack member join: one row per member, the evidence row ids of each kind of tie. From `congress/research/members_network.csv` (congress pack, scripts/build_join.py); replaced for v11: the file as it stood in the pack's release of 2026-12-08 (public commit c8b3e2b). the card prints the file time of this table (original_file_time_utc)
+the pack member join: one row per member, the evidence row ids of each kind of tie. From `congress/research/members_network.csv` (congress pack, scripts/build_join.py); replaced for v11: the pack's working file at the pack's release of 2026-12-08 (public commit c8b3e2b); the public copy holds the same rows in a later build of the same day (its build stamp differs). the card prints the file time of this table (original_file_time_utc)
 
 columns: row_id, key, member_bioguide, member_name, party, chamber, state, district, cohort, fec_candidate_id, t1_n, t1_usd, t1_ids, t1_ctx_ids, t2_n, t2_usd, t2_ids, t2_ctx_ids, t3a_n, t3a_usd, t3a_ids, t3a_ctx_ids, t3b_n, t3b_usd, t3b_ids, t3b_ctx_ids, t4a_n, t4a_usd, t4a_ids, t4a_ctx_ids, t4b_n, t4b_usd, t4b_ids, t4b_ctx_ids, t5_n, t5_usd, t5_ids, t5_ctx_ids, t6_n, t6_usd, t6_ids, t6_ctx_ids, t7_n, t7_usd, t7_ids, t7_ctx_ids, t8_n, t8_usd, t8_ids, t8_ctx_ids, t9_n, t9_usd, t9_ids, t9_ctx_ids, t10_n, t10_usd, t10_ids, t10_ctx_ids, t11_n, t11_usd, t11_ids, t11_ctx_ids, t12_n, t12_usd, t12_ids, t12_ctx_ids, t3b_support_usd, t3b_oppose_usd, t5_directions, t11_stances, bills_sponsored_n, bills_sponsored, bills_restrict_n, bills_promote_n, bills_other_n, bills_cosponsored_n, lda_filings_naming_sponsored_bills_n, lda_filings_naming_sponsored_bills_ids, horizon_fellows_n, horizon_fellows, policy_shop_docs_as_chair_n, any_connection, source_url, quote_300, checked_utc, note
 
@@ -546,7 +546,7 @@ columns: row_id, event, entity_id, traveler, date, source_type
 
 ### data/inputs/congress/story/data.json
 
-the pack's computed objects (story/data.json) the network card reads. From `congress/story/data.json` (congress pack, scripts/story_data.py); replaced for v11: the file as it stood in the pack's release of 2026-12-08 (public commit c8b3e2b). whole, as the pack wrote it (v5 to v10 held a file with four fields set back to the values v5 read)
+the pack's computed objects (story/data.json) the network card reads. From `congress/story/data.json` (congress pack, scripts/story_data.py); replaced for v11: the pack's working file at the pack's release of 2026-12-08 (public commit c8b3e2b); not part of the public copy. whole, as the pack wrote it (v5 to v10 held a file with four fields set back to the values v5 read)
 
 JSON object; top-level keys: built_utc, as_of, members_n, vacant, any, none, dist, only_indirect, party, kinds, members, direct, alt_network_title, pac, lob, superpac, committees, committees_n_txt, scale, lobbying, bills, people, words, record, anthropic
 

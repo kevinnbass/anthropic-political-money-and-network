@@ -1,0 +1,6 @@
+run on confirm.tsv: 269 checks, 0 failed
+control run on scratch/confirm_control.tsv (one figure: others_usd=190711487 -> others_usd=190741487; one quotation: $916 million in grants for AI -> $917 million in grants for AI): 269 checks, 2 failed
+  control FAIL N01: quotation not found in card-2.html: '$917 million in grants for AI, biosecurity and related work'
+  control FAIL N04: others_usd='190741487' recomputed as '190711487'
+control: caught both changes (FAIL as required)
+PASS checks 269 failed 0 claims 24 control caught 2 of 2

@@ -1,0 +1,10 @@
+committees 7 | report files read 245
+C00562777: lines in the reports held 2 ($2,000,000.00); counted on the card 2 ($2,000,000.00); in a report but not counted 0 []; counted but in no report held 0 []; post-general reports held [('2058750', 'F3XN', '20261015', '20261123')]
+C00684258: lines in the reports held 1 ($50,000.00); counted on the card 1 ($50,000.00); in a report but not counted 0 []; counted but in no report held 0 []; post-general reports held [('2059224', 'F3XN', '20261015', '20261123')]
+C00922229: lines in the reports held 3 ($3,500,000.00); counted on the card 3 ($3,500,000.00); in a report but not counted 0 []; counted but in no report held 0 []; post-general reports held [('2058705', 'F3XN', '20261015', '20261123')]
+C00928374: lines in the reports held 10 ($15,398,985.04); counted on the card 10 ($15,398,985.04); in a report but not counted 0 []; counted but in no report held 0 []; post-general reports held [('2056692', 'F3XN', '20261001', '20261123')]
+C00928390: lines in the reports held 7 ($7,935,067.63); counted on the card 7 ($7,935,067.63); in a report but not counted 0 []; counted but in no report held 0 []; post-general reports held [('2056666', 'F3XN', '20261001', '20261123')]
+C00930503: lines in the reports held 1 ($1,000,000.00); counted on the card 1 ($1,000,000.00); in a report but not counted 0 []; counted but in no report held 0 []; post-general reports held [('2056871', 'F3XN', '20261001', '20261123')]
+C00933564: lines in the reports held 1 ($500,000.00); counted on the card 1 ($500,000.00); in a report but not counted 0 []; counted but in no report held 0 []; post-general reports held [('2058768', 'F3XN', '20261015', '20261123')]
+control: the search finds the line of UnidosUS Action PAC: True
+RESULT lines in a report held but not counted: 0 | counted but in no report held: 0

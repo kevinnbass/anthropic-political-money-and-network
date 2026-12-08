@@ -42,19 +42,21 @@ def manifest(dest, orig, what, producer, status, note='', orig_time=None):
 
 
 WHOLE = f'replaced for v11: the file as it stood in {RELEASE}'
+WORK = f"replaced for v11: the pack's working file at {RELEASE}"   # round 14: the public copy's member table is a later build of the same day; story/data.json is not in it
 PART = f'replaced for v11: from {RELEASE}'
 
 
-def copy(src, dest_rel, what, producer, note=''):
+def copy(src, dest_rel, what, producer, note='', status=None):
     dest = INP / dest_rel; dest.parent.mkdir(parents=True, exist_ok=True); shutil.copyfile(src, dest)
-    manifest(dest, src, what, producer, WHOLE, note)
+    manifest(dest, src, what, producer, status or WHOLE, note)
 
 
 # ---- the pack's computed objects, the member join, the figure pages
 copy(CONG / 'story/data.json', 'congress/story/data.json', "the pack's computed objects (story/data.json) the network card reads", 'congress pack, scripts/story_data.py',
-     'whole, as the pack wrote it (v5 to v10 held a file with four fields set back to the values v5 read)')
+     'whole, as the pack wrote it (v5 to v10 held a file with four fields set back to the values v5 read)', status=WORK + '; not part of the public copy')
 copy(CONG / 'research/members_network.csv', 'congress/research/members_network.csv', 'the pack member join: one row per member, the evidence row ids of each kind of tie',
-     'congress pack, scripts/build_join.py', 'the card prints the file time of this table (original_file_time_utc)')
+     'congress pack, scripts/build_join.py', 'the card prints the file time of this table (original_file_time_utc)',
+     status=WORK + '; the public copy holds the same rows in a later build of the same day (its build stamp differs)')
 for g in sorted(CONG.glob('figures/congress-*.html')):
     if re.match(r'congress-(01|05|21|24|25|26)-', g.name):
         copy(g, f'congress/figures/{g.name}', 'a pack figure page the network card reads numbers from', 'congress pack figure builders')

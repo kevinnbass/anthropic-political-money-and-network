@@ -1,0 +1,9 @@
+snapshot    sha256 82a71fcad8cabc412acabdfa5ac7cd82125b5bc8215a206157fe3c67fd6f64b1
+public copy sha256 a1a68eebfeb98b5c108e37b2c4b95fe240375248a13004b605291bf710d89814
+pack's working file sha256 82a71fcad8cabc412acabdfa5ac7cd82125b5bc8215a206157fe3c67fd6f64b1 | equal to the snapshot's: True
+lines 1088 1088
+lines that differ 1086 | equal once the build stamp is taken out 1086
+stamps on the snapshot's differing lines    {'2026-12-08T17:10:06Z': 1086}
+stamps on the public copy's differing lines {'2026-12-08T17:33:39Z': 1086}
+control: one cell changed in a copy of the snapshot is seen: True
+RESULT same rows and cells; the build stamp differs
