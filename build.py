@@ -80,7 +80,7 @@ def main(argv):
                     bad.append(f'{d}/{p}: bytes differ')
                 else:
                     n_same += 1
-        a = sorted(p.relative_to(ROOT) for p in (ROOT / 'figures').rglob('*.png') if not {'v5', 'v6'} & set(p.relative_to(ROOT / 'figures').parts))   # figures/v5, v6: kept, not built
+        a = sorted(p.relative_to(ROOT) for p in (ROOT / 'figures').rglob('*.png') if not {'v5', 'v6', 'v10'} & set(p.relative_to(ROOT / 'figures').parts))   # figures/v5, v6, v10: kept, not built
         b = sorted(p.relative_to(out) for p in (out / 'figures').rglob('*.png'))
         for p in sorted(set(a) ^ set(b)):
             bad.append(f'{p}: only in {"the repository" if p in a else "the rebuild"}')

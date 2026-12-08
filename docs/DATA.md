@@ -264,19 +264,19 @@ text (excerpt)
 
 ### data/inputs/congress/README.md
 
-the pack README: two sentences the build tests. From `congress/README.md` (congress pack); excerpt; not hashed by v5; file time after v5 (2026-12-01T03:01:08Z): changed after v5, v5 bytes not kept; gives the same tables (build --check). the lines the build or a check reads; the whole file is not part of this repository
+the pack README: two sentences the build tests. From `congress/README.md` (congress pack); excerpt; replaced for v11: from the pack's release of 2026-12-08 (public commit c8b3e2b). the lines the build or a check reads; the whole file is not part of this repository
 
 text (excerpt)
 
 ### data/inputs/congress/case_roles.tsv
 
-each extracted row's binding role in the pack's case.json (evidence or other; empty if unbound). From `congress/case.json` (congress pack, case.json); extract; not hashed by v5; file time after v5 (2026-12-01T02:28:21Z): changed after v5, v5 bytes not kept; gives the same tables (build --check). the role of every row in the extracts above; case.json itself (93 MB) is not part of this repository
+each extracted row's binding role in the pack's case.json (evidence or other; empty if unbound). From `congress/case.json` (congress pack, case.json); extract; replaced for v11: from the pack's release of 2026-12-08 (public commit c8b3e2b). the role of every row in the extracts above; case.json itself (93 MB) is not part of this repository
 
 columns: row_id, role
 
 ### data/inputs/congress/figures/congress-01-connection-grid.html
 
-a pack figure page the network card reads numbers from. From `congress/figures/congress-01-connection-grid.html` (congress pack figure builders); changed after v5 (v5 bytes not kept); gives the same tables (build --check).
+a pack figure page the network card reads numbers from. From `congress/figures/congress-01-connection-grid.html` (congress pack figure builders); replaced for v11: the file as it stood in the pack's release of 2026-12-08 (public commit c8b3e2b).
 
 text
 
@@ -288,7 +288,7 @@ text
 
 ### data/inputs/congress/figures/congress-21-grants-to-intermediaries.html
 
-a pack figure page the network card reads numbers from. From `congress/figures/congress-21-grants-to-intermediaries.html` (congress pack figure builders); changed after v5 (v5 bytes not kept); gives the same tables (build --check).
+a pack figure page the network card reads numbers from. From `congress/figures/congress-21-grants-to-intermediaries.html` (congress pack figure builders); replaced for v11: the file as it stood in the pack's release of 2026-12-08 (public commit c8b3e2b).
 
 text
 
@@ -318,7 +318,7 @@ columns: row_id, name
 
 ### data/inputs/congress/research/gap-sweep-20261127/promotion/PG16-20261128/effect.json
 
-grants for AI and related work with and without SFF recommendations that have no payment record. From `congress/research/gap-sweep-20261127/promotion/PG16-20261128/effect.json` (congress pack, promotion PG16); not hashed by v5; file time before v5 (2026-11-28T09:11:08Z): the bytes v5 read.
+grants for AI and related work with and without SFF recommendations that have no payment record. From `computed for this repository: the pack's research/gap-sweep-20261127/promotion/PG16-20261128/effect.py run on a copy, on the pack's release of 2026-12-08 (public commit c8b3e2b)` (congress pack, promotion PG16 (its script, run again)); recomputed for v11 on the pack's release of 2026-12-08 (public commit c8b3e2b). the pack's own effect.json is of 2026-11-28 and was not rewritten; the script's two forms were emptied for the run, because the pack already holds them (docs/ROUNDS.md, round 12)
 
 JSON object; top-level keys: before, after, basis, by_figure, story, scenarios, member_join_control
 
@@ -348,9 +348,15 @@ columns: row_id, paired_award, basis
 
 ### data/inputs/congress/research/grants.csv
 
-network funders’ grants bound as evidence with a positive amount (the only ones the build counts); note kept only where it holds 990_group=approved_future, the one text the build tests. From `congress/research/grants.csv` (congress pack (gated rows)); extract; not hashed by v5; file time after v5 (2026-12-01T02:28:55Z): changed after v5, v5 bytes not kept; gives the same tables (build --check). 2007 rows; columns row_id, payer, payee, payee_id, amount_usd, date, fiscal_year, purpose, program, member_facing_function, note (the rest of the table is not read)
+network funders’ grants bound as evidence with a positive amount (the only ones the build counts); note kept only where it holds 990_group=approved_future, the one text the build tests. From `congress/research/grants.csv` (congress pack (gated rows)); extract; replaced for v11: from the pack's release of 2026-12-08 (public commit c8b3e2b). 1912 rows; columns row_id, payer, payee, payee_id, amount_usd, date, fiscal_year, purpose, program, member_facing_function, note (the rest of the table is not read)
 
 columns: row_id, payer, payee, payee_id, amount_usd, date, fiscal_year, purpose, program, member_facing_function, note
+
+### data/inputs/congress/research/grants_dba_names.csv
+
+grant rows of any role whose recipient cell states a second name of the organisation ('dba'): the build counts the two names as one organisation, whether or not the row's money is counted. From `congress/research/grants.csv` (congress pack (gated rows)); extract; replaced for v11: from the pack's release of 2026-12-08 (public commit c8b3e2b). 2 rows; columns row_id, payee (the rest of the table is not read)
+
+columns: row_id, payee
 
 ### data/inputs/congress/research/hard_money.csv
 
@@ -366,7 +372,7 @@ columns: row_id, date, speaker
 
 ### data/inputs/congress/research/members_network.csv
 
-the pack member join: one row per member, the evidence row ids of each kind of tie. From `congress/research/members_network.csv` (congress pack, scripts/build_join.py); changed after v5 (v5 bytes not kept); gives the same tables (build --check). the card prints the file time of the table v5 read (v5_file_time_utc, from v5 tables/c2_facts.tsv join_mtime_utc)
+the pack member join: one row per member, the evidence row ids of each kind of tie. From `congress/research/members_network.csv` (congress pack, scripts/build_join.py); replaced for v11: the file as it stood in the pack's release of 2026-12-08 (public commit c8b3e2b). the card prints the file time of this table (original_file_time_utc)
 
 columns: row_id, key, member_bioguide, member_name, party, chamber, state, district, cohort, fec_candidate_id, t1_n, t1_usd, t1_ids, t1_ctx_ids, t2_n, t2_usd, t2_ids, t2_ctx_ids, t3a_n, t3a_usd, t3a_ids, t3a_ctx_ids, t3b_n, t3b_usd, t3b_ids, t3b_ctx_ids, t4a_n, t4a_usd, t4a_ids, t4a_ctx_ids, t4b_n, t4b_usd, t4b_ids, t4b_ctx_ids, t5_n, t5_usd, t5_ids, t5_ctx_ids, t6_n, t6_usd, t6_ids, t6_ctx_ids, t7_n, t7_usd, t7_ids, t7_ctx_ids, t8_n, t8_usd, t8_ids, t8_ctx_ids, t9_n, t9_usd, t9_ids, t9_ctx_ids, t10_n, t10_usd, t10_ids, t10_ctx_ids, t11_n, t11_usd, t11_ids, t11_ctx_ids, t12_n, t12_usd, t12_ids, t12_ctx_ids, t3b_support_usd, t3b_oppose_usd, t5_directions, t11_stances, bills_sponsored_n, bills_sponsored, bills_restrict_n, bills_promote_n, bills_other_n, bills_cosponsored_n, lda_filings_naming_sponsored_bills_n, lda_filings_naming_sponsored_bills_ids, horizon_fellows_n, horizon_fellows, policy_shop_docs_as_chair_n, any_connection, source_url, quote_300, checked_utc, note
 
@@ -540,7 +546,7 @@ columns: row_id, event, entity_id, traveler, date, source_type
 
 ### data/inputs/congress/story/data.json
 
-the pack's computed objects (story/data.json) the network card reads. From `congress/story/data.json` (congress pack, scripts/story_data.py); reconstructed. the file v5 read (built 2026-11-30T23:26:15Z, sha256 d89971efb67392e2184e55543344524d6dd7f40e167803015e620ded70ac94f0) was rewritten by the pack at 2026-12-01T03:01:05Z and no copy was kept. This is the later file with the four fields that differ restored to the values v5 read (from v5 tables/c2_facts.tsv): built_utc 2026-12-01T03:01:05Z -> 2026-11-30T23:26:15Z, record {"record.confirmed": 41332, "record.held": 87512, "record.none_found": 5351, "record.rows": 134660} -> {"confirmed": 41381, "held": 87444, "none_found": 5351, "rows": 134641}. Every other value the build reads gives the same tables as v5 (build --check).
+the pack's computed objects (story/data.json) the network card reads. From `congress/story/data.json` (congress pack, scripts/story_data.py); replaced for v11: the file as it stood in the pack's release of 2026-12-08 (public commit c8b3e2b). whole, as the pack wrote it (v5 to v10 held a file with four fields set back to the values v5 read)
 
 JSON object; top-level keys: built_utc, as_of, members_n, vacant, any, none, dist, only_indirect, party, kinds, members, direct, alt_network_title, pac, lob, superpac, committees, committees_n_txt, scale, lobbying, bills, people, words, record, anthropic
 

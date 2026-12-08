@@ -6,7 +6,7 @@ Last run: `checks: PASS 79 FAIL 0 (controls caught 79 of 79)`
 
 ## C1 printed number = its source (fact, cell, sum)
 
-- result: PASS: 634 registered, 546 re-derived; 0 differ []
+- result: PASS: 634 registered, 550 re-derived; 0 differ []
 - control: planted fault: `if plant: nums[5]['printed'] = nums[5]['printed'] + '9'` (last run: caught)
 
 ## C2 every number on the card is registered
@@ -51,7 +51,7 @@ Last run: `checks: PASS 79 FAIL 0 (controls caught 79 of 79)`
 
 ## C10 inputs unchanged since tables were built
 
-- result: PASS: inputs changed since the tables: []
+- result: PASS: inputs changed since the tables, or not as the manifest records them: []
 - control: planted fault: `if plant and r['name'] == 'donor_gifts': h = 'x'` (last run: caught)
 
 ## C11 one rounding everywhere ($X.XM, $XXXK)
@@ -259,7 +259,7 @@ Last run: `checks: PASS 79 FAIL 0 (controls caught 79 of 79)`
 - result: ?: 
 - control: planted fault: `if plant: ok = ok and 'nothing' == 'x'`
 
-## W1 largest member-facing grantee: CAIS Action Fund, 8 grants summed, Tallinn, years (tall)
+## W1 largest member-facing grantee: CAIS Action Fund, its grants summed, Tallinn, years (tall)
 
 - result: ?: 
 - control: planted fault: the first card file’s text with “Largest member-facing grantee” replaced by “Largest member-facing grant” must fail
@@ -279,10 +279,10 @@ Last run: `checks: PASS 79 FAIL 0 (controls caught 79 of 79)`
 - result: PASS: ok on full
 - control: planted fault: the first card file’s text with “fill="none" stroke="#F3EEE3" stroke-width="1"/>” replaced by “fill="#E3A84B"/>” must fail (last run: caught)
 
-## W5 grantees in the card’s period: 268, 250 others, filled, dollars printed
+## W5 grantees in the card’s period and the others beyond the 18 drawn, filled, dollars printed
 
-- result: ?: 
-- control: planted fault: the first card file’s text with “250 others” replaced by “251 others” must fail
+- result: PASS: ok on full, -short, -square
+- control: planted fault: the first card file’s text with “`f'{int(F2["others_1526_n"])} others'` (computed)” replaced by “`f'{int(F2["others_1526_n"]) + 1} others'` (computed)” must fail (last run: caught)
 
 ## W6 member-facing groups counted as organisations (17)
 
@@ -321,7 +321,7 @@ Last run: `checks: PASS 79 FAIL 0 (controls caught 79 of 79)`
 
 ## X3 record counts equal the current pack table, with its time beside them (tall)
 
-- result: PASS: story/data.json built 2026-11-30T23:26:15Z: confirmed 41381, held 87444; tall prints (41,381 rows; 87,444 held and not counted; pack tables of Nov. 30, 23:26 UTC)
+- result: PASS: story/data.json built 2026-12-08T17:24:56Z: confirmed 41237, held 87607; tall prints (41,237 rows; 87,607 held and not counted; pack tables of Dec. 8, 17:24 UTC)
 - control: planted fault: `if plant: d['confirmed'] = 41415` (last run: caught)
 
 ## X4 one definition of the network, the same words on all three (PLAN 1.1a tiers)

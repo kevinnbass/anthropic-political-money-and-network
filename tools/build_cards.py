@@ -10,7 +10,7 @@ from paths import ROOT, T, B as OUT, PUBLIC  # noqa: E402
 OUT.mkdir(parents=True, exist_ok=True)
 CSS = (ROOT / 'tools' / 'card_style.css').read_text()
 BUILT = 'Dec. 1, 2026'   # v8, the money card (v5-v7 printed Nov. 30, 2026)
-BUILT2 = 'Nov. 30, 2026'   # the network card, unchanged since v5
+BUILT2 = 'Dec. 8, 2026'   # the network card, v11 (v5 to v10 printed Nov. 30, 2026)
 REPO = ''   # v2: these cards are not in the public repository (checked 2026-11-30), so the footer names no repository
 INK, MUT, MUT2, RULE, ACC, ACCD, NAVY, OLIVE, OCHRE = '#141413', '#4A4843', '#77736A', '#E1DCD0', '#C96442', '#9A3E20', '#3D4F6B', '#6F7B62', '#A8842C'
 MON = ['Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.']
@@ -39,7 +39,8 @@ FMT = {'usd': lambda v: f'${float(v):,.0f}', 'M1': lambda v: M(v, 1), 'M2': lamb
        'dshort': lambda v: (lambda d: f'{MON[d.month - 1]} {d.day}')(date.fromisoformat(str(v))),
        'monyr': lambda v: f'{MON[int(str(v)[5:7]) - 1]} {str(v)[:4]}',
        'word_cap': lambda v: ['Zero', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten'][int(float(v))],
-       'utc': lambda v: (lambda d: f'{MON[d.month - 1]} {d.day}, {str(v)[11:16]} UTC')(date.fromisoformat(str(v)[:10]))}
+       'utc': lambda v: (lambda d: f'{MON[d.month - 1]} {d.day}, {str(v)[11:16]} UTC')(date.fromisoformat(str(v)[:10])),
+       'utcday': lambda v: (lambda d: f'{MON[d.month - 1]} {d.day}, {d.year}')(date.fromisoformat(str(v)[:10]))}
 NUMS = []; CUR = {'card': 0, 'part': ''}
 def _reg(p, kind, ref, fmt): NUMS.append((CUR['card'], CUR['part'], p, kind, ref, fmt)); return p
 def fv(key, fmt):
@@ -502,14 +503,14 @@ def c2_notes():
     if SHORT:
         fn = (f'<div class="fn2">*Coefficient Giving, SFF (Tallinn), Good Ventures, FLI, its Action Fund, Schmidt funds, SFF co-funders. Incl. {fv("ai_rec_usd", "mk")} SFF recommended with no payment record (open; without it {fv("ai_norec_usd", "mk")}); 2025–26 floors; a grant to a group is not money to a member; {fv("mf_rows", "int")} grants, {fv("mf_usd", "mk")}, to {fv("mf_orgs", "int")} member-facing groups (any cause, year). '
               f'Dollar figures omit gifts of people listing Anthropic as employer, AnthroPAC, its lobbying; member counts include them.</div>')
-        st = (f'<div class="fn2"><b>Checked</b> rows only. <b>Under correction:</b> outside-spending sums. Pack tables of {lit("Nov. 30, 2026", "c2 table date (built_utc)")}, member table {fv("join_mtime_utc", "str")}; members serving Nov. 26, 2026.</div>')
+        st = (f'<div class="fn2"><b>Checked</b> rows only. <b>Under correction:</b> outside-spending sums. Pack tables of {fv("built_utc", "utcday")}, member table {fv("join_mtime_utc", "str")}; members serving Nov. 26, 2026.</div>')
         ft = (f'<div class="ft2"><b>A gift is the person’s own money; a grant is the funder’s. A tie is stated as the document states it; nothing here shows coordination or a motive. A record shows dates and amounts, not a motive.</b> '
               f'Sources: 990s, grant lists; FEC, lobbying, travel filings; witness lists. Built {BUILT2}.</div>')
         return fn, st, ft
     fn = (f'<div class="fn2">*The Open Philanthropy Action Fund, Coefficient Giving’s advocacy arm. Grants are awarded, paid or recommended; the {fv("grants_txt", "str")} includes {fv("ai_rec_usd", "mk")} that SFF recommended with no payment record on file (an open question; without it {fv("ai_norec_usd", "mk")}). Tax filings lag, so 2025–2026 are floors. A grant to a group is not money to a member. '
           f'The dollar figures leave out the gifts of people who list Anthropic as employer, AnthroPAC and Anthropic’s lobbying spend; the member counts include them, and Anthropic’s witnesses. People who list Anthropic as employer, here: the pack’s gated count.</div>')
     st = (f'<div class="fn2"><b>Checked:</b> a member counts only on a row confirmed against the original document' + ('' if SHORT else f' ({fv("record_confirmed", "intc")} rows; {fv("record_held", "intc")} held and not counted; pack tables of {fv("built_utc", "utc")})')
-          + f'. <b>Under correction:</b> outside-spending sums, so no dollar figure is printed for it. Pack tables of {lit("Nov. 30, 2026", "c2 table date (built_utc)")}, member table {fv("join_mtime_utc", "str")}; members serving Nov. 26, 2026.</div>')
+          + f'. <b>Under correction:</b> outside-spending sums, so no dollar figure is printed for it. Pack tables of {fv("built_utc", "utcday")}, member table {fv("join_mtime_utc", "str")}; members serving Nov. 26, 2026.</div>')
     ft = (f'<div class="ft2"><b>A gift is the person’s own money; a grant is the funder’s. A tie is stated as the document states it; nothing here shows coordination or a motive. A record shows dates and amounts, not a motive.</b> '
           f'Sources: IRS 990s and funders’ grant lists; FEC, lobbying and travel filings; hearing witness lists; staff and fellowship pages. Built {BUILT2}.</div>')
     return fn, st, ft
@@ -524,7 +525,7 @@ def card2():
     part('foot'); fn, st, ft = c2_notes()
     if SHORT:
         res = res.replace('font-size:44px', 'font-size:36px').replace('<div class="sub">Each block is one grantee, drawn to scale.</div>', '').replace(' grantees</span></div>', ' grantees; each block below is one grantee, to scale</span></div>')
-        st = ''; fn = fn.replace('member counts include them.</div>', f'member counts include them. <b>Under correction:</b> outside-spending sums. Pack tables of {lit("Nov. 30, 2026", "c2 table date (built_utc)")}, member table {fv("join_mtime_utc", "str")}; members serving Nov. 26, 2026.</div>')
+        st = ''; fn = fn.replace('member counts include them.</div>', f'member counts include them. <b>Under correction:</b> outside-spending sums. Pack tables of {fv("built_utc", "utcday")}, member table {fv("join_mtime_utc", "str")}; members serving Nov. 26, 2026.</div>')
         mx = mx.replace('<div class="s2">Congress</div><div style="display:flex;align-items:baseline;gap:8px;margin:4px 0 6px">', '<div style="display:flex;align-items:baseline;gap:8px;margin:10px 0 6px;border-top:0.6px solid #3B4C6B;padding-top:6px">')
     body = f'<h1 class="h2"{" style=\"font-size:15.6px;line-height:1.14\"" if SHORT else ""}>{head}</h1><div class="d2"{" style=\"font-size:9.2px;margin-top:5px\"" if SHORT else ""}>{dek}</div>{res}{spl}{acts}{money}{mx}{kd}{fn}{st}{ft}'
     if SHORT: body = body.replace('margin-top:12px;font-family', 'margin-top:8px;font-family').replace('font-size:11.2px;line-height:1.35', 'font-size:10.6px;line-height:1.3')

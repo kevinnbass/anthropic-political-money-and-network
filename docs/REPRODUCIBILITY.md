@@ -11,9 +11,9 @@ It rebuilds, from `data/inputs/` alone, every table in `tables/`, every file in 
 
 `docs/CLEAN_CLONE_CHECK.txt` is the transcript of this check run on a fresh clone in a sandbox where only the clone could be written, the projects the inputs came from could not be read, and there was no network; with a control (one input byte changed) that made it fail.
 
-## The figures are the v5 cards
+## The figures and the v5 cards
 
-The two tall PNGs in `figures/` are byte-identical to the v5 cards delivered on 2026-11-30 (sha256 in `docs/CLEAN_CLONE_CHECK.txt`). The table and page builders are the v5 builders with their paths moved into the repository (`tools/paths.py`) and these changes, none of which changes a printed character or a pixel:
+When this repository was made, its two tall PNGs were byte-identical to the v5 cards delivered on 2026-11-30. The money card changed in v6 to v10 and the network card in v11 (`CHANGES.md`); until v11 the network card was v5's. `docs/CLEAN_CLONE_CHECK.txt` is the transcript of the clean-clone check of v10; it has not been run again for v11. The table and page builders are the v5 builders with their paths moved into the repository (`tools/paths.py`) and these changes, none of which changes a printed character or a pixel:
 
 - The fonts are loaded from `fonts/` instead of the system's font folders, and a comment naming a local file was removed from the style sheet.
 - The network table builder reads the pack's rows from extracts (`tools/pack.py`) instead of importing the pack's figure script; the two lake queries and the Senate LDA responses are read from saved files; the duplicate rules are a verbatim copy (`tools/donor_full_rules.py`).
@@ -23,9 +23,14 @@ The two tall PNGs in `figures/` are byte-identical to the v5 cards delivered on 
 
 The congress project rewrites its tables often. `data/inputs/MANIFEST.tsv` gives every input's status:
 
+- "replaced for v11": the network card's pack objects whose bytes changed, taken from the project as it stood after its release of 2026-12-08 (`scripts/refresh_network_inputs.py`): `story/data.json` whole, as the project wrote it; the member table; two figure pages; the grants extract and the role extract (95 rows fewer); the README excerpt; and one new extract, `grants_dba_names.csv`. Inputs of the network card whose bytes did not change keep their earlier status.
+- "recomputed for v11": `effect.json`, the grants total with and without the recommendation rows that have no payment record. The project's own file is of 2026-11-28; its script was run again on a copy, on the project as it stood on 2026-12-08 (`docs/ROUNDS.md`, round 12).
+
+The statuses below are those of the money card's inputs and of the network card's inputs that did not change:
+
 - "same bytes as v5 read": the sha256 equals the one v5 recorded.
 - "changed after v5 ... gives the same tables": the bytes v5 read were not kept; the later file gives tables identical to v5's (shown by `build.py --check`, since the committed tables are v5's except as listed above).
-- "reconstructed": `data/inputs/congress/story/data.json`. The file v5 read (built 2026-11-30T23:26:15Z) was overwritten by the project a few hours later and no copy was kept. The repository holds the later file with the four values that differ (its build time and the three record counts) set back to what v5 read, as v5's own table recorded them; the manifest gives both sets of values. Every other value the build reads gives v5's tables.
+- "reconstructed" (v5 to v10 only; replaced in v11 by the whole file): `data/inputs/congress/story/data.json`. The file v5 read (built 2026-11-30T23:26:15Z) was overwritten by the project a few hours later and no copy was kept. The repository holds the later file with the four values that differ (its build time and the three record counts) set back to what v5 read, as v5's own table recorded them; the manifest gives both sets of values. Every other value the build reads gives v5's tables.
 - "extract" and "excerpt": only the rows, columns or passages the build and the checks read.
 
 ## Software

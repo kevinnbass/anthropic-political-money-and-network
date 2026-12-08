@@ -73,10 +73,10 @@ From the congress pack's plan (`data/inputs/congress/PLAN.md`, sections 1.1 and 
 
 ### Ties and counts
 
-- A **tie** is a confirmed record linking a member to the network: a row the project checked against the original document. 41,381 rows were confirmed and 87,444 held and not counted when these figures were built.
+- A **tie** is a confirmed record linking a member to the network: a row the project checked against the original document. 41,237 rows were confirmed and 87,607 held and not counted when these figures were built.
 - **Indirect**: a tie through a third party's own act: the own gift of a lobbyist at a firm with a network client, or outside spending by a super PAC that took network money.
 - 457 of 533 members have at least one tie; 341 a direct one (`tables/c2_v3_members.tsv`).
-- **Grants**: $930,987,108 for AI, biosecurity and related work, 2015 to 2026, by the seven largest network funders, to 268 grantees; it includes $63,735,000 that SFF recommended with no payment record (without it $867,252,108). Tax filings lag, so 2025 and 2026 are floors.
+- **Grants**: $915,808,108 for AI, biosecurity and related work, 2015 to 2026, by the seven largest network funders, to 262 grantees; it includes $48,556,000 that SFF recommended with no payment record (without it $867,252,108). Tax filings lag, so 2025 and 2026 are floors.
 - **Witnesses**: 73 appearances before committees by 40 witnesses (counted by surname), 63 for funded groups, 5 for Anthropic, 5 for Schmidt groups.
 - The dollar figures on the network card leave out the gifts of people who list Anthropic as employer, AnthroPAC and Anthropic's lobbying (they are on the money card); the member counts include them.
 

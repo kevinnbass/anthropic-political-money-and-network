@@ -1,5 +1,10 @@
 """Make the frozen input snapshot (data/inputs/) and the saved sources (sources/) from the projects they came from.
 
+NOTE (v11): this script made the snapshot of v5 to v10. For the network card it sets story/data.json back to the values v5 read
+and words every status against v5. Since v11 the network card reads the pack as it stands: its pack objects are replaced by
+scripts/refresh_network_inputs.py. Do not run this script as it stands: it would undo that, and it would also take in the
+money trace tables as they are today, which moves the money card (README, "What is known to be open").
+
 This runs only where those projects are (the author's machine); a clone never needs it. It is kept so that the snapshot can be
 remade and audited. Usage:
 

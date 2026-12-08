@@ -118,11 +118,14 @@ fact('mf_names', len(MFo), 'grants.csv member-facing rows, figure 21 name key', 
 # identity proven by the filings themselves: a trailing parenthetical abbreviation, and a "dba" line naming both of an organisation's names
 def okey(v): return gkey(re.sub(r'\s*\([A-Z]{2,6}\)\s*$', '', v or ''))
 alias = {}
-for r in MF:
-    m = re.match(r'(.+?)\s*\(dba\s+(.+?)\)', r['payee'] or '', re.I)
-    if m: alias[okey(m.group(1))] = okey(m.group(2)); alias[okey(r['payee'])] = okey(m.group(2))
+# v11: the source line that states both names may be a row whose money is not counted (a recommendation that repeats ledger
+# payments); its statement of the two names stands whatever the row's role, so it is read from grants_dba_names.csv (any role)
+DBA = [r['payee'] for r in rd(PACK / 'research/grants_dba_names.csv')]
+for payee in [r['payee'] for r in MF] + DBA:
+    m = re.match(r'(.+?)\s*\(dba\s+(.+?)\)', payee or '', re.I)
+    if m: alias[okey(m.group(1))] = okey(m.group(2)); alias[okey(payee)] = okey(m.group(2))
 ORG = {alias.get(okey(r['payee']), okey(r['payee'])) for r in MF}
-fact('mf_orgs', len(ORG), 'grants.csv member-facing rows', 'organisations: parenthetical abbreviations and dba names folded (identity stated in the filing)')
+fact('mf_orgs', len(ORG), 'grants.csv member-facing rows', 'organisations: parenthetical abbreviations and dba names folded (identity stated in the filing; dba lines of any role, grants_dba_names.csv)')
 fact('mf_has_horizon', 'yes' if any(k.startswith('HORIZON') for k in MFo) else 'no', 'grants.csv', 'Horizon among member-facing grantees')
 fact('mf_cais_n', len(cais), 'grants.csv', 'CAIS Action Fund member-facing grant rows')
 fact('mf_cais_first', min((r['date'] or r['fiscal_year'])[:4] for r in cais), 'grants.csv', 'first year'); fact('mf_cais_last', max((r['date'] or r['fiscal_year'])[:4] for r in cais), 'grants.csv', 'last year')
@@ -132,7 +135,7 @@ fact('horizon_rows_usd', sum(b.amt(r['amount_usd']) for r in HZ), 'grants.csv', 
 cls_ = lambda o: 'anthropic' if o.upper().startswith('ANTHROPIC') else 'schmidt' if 'SCHMIDT' in o.upper() else 'funded'
 for c_ in ('anthropic', 'schmidt', 'funded'): fact(f'witk_{c_}', sum(1 for x in A if cls_(x[2]) == c_), 'c2_v3_witnesses.tsv', f'appearances, {c_} capacity')
 # --- member table date
-fact('join_mtime_utc', next(r['v5_file_time_utc'] for r in rd(INP / 'MANIFEST.tsv') if r['path'] == 'data/inputs/congress/research/members_network.csv')[11:16] + ' UTC', 'research/members_network.csv', 'file time of the member table v5 read (data/inputs/MANIFEST.tsv v5_file_time_utc)')
+fact('join_mtime_utc', next(r['original_file_time_utc'] for r in rd(INP / 'MANIFEST.tsv') if r['path'] == 'data/inputs/congress/research/members_network.csv')[11:16] + ' UTC', 'research/members_network.csv', 'file time of the member table in the snapshot (data/inputs/MANIFEST.tsv original_file_time_utc)')
 with open(T / 'c2_facts.tsv', 'w', newline='') as fh:
     w = csv.DictWriter(fh, ['key', 'value', 'source', 'how'], delimiter='\t', lineterminator='\n'); w.writeheader(); w.writerows(FACTS)
 print({r['key']: r['value'] for r in FACTS if r['key'] in have and r['key'].startswith(('wit_', 'hill_', 'ai_', 'mf_', 'hastings', 'direct_nonanth_pre', 'travel_', 'sup_comm', 'join_', 'mcCaleb', 'rule_', 'horizon_choose'))})

@@ -116,24 +116,24 @@ card	part	printed	kind	ref	fmt	variant
 1	notes	$197,727	fact	of_anthropac	usd	full
 1	notes	$515,000	fact	state_into_ownpac	usd	full
 1	limits	$200	literal	FEC itemisation threshold, saved page		full
-2	head	$931 million	fact	grants_txt	mtxt	full
+2	head	$916 million	fact	grants_txt	mtxt	full
 2	head	26	fact	people_to_hill	int	full
 2	head	73	fact	wit_appearances	int	full
 2	head	40	fact	wit_people	int	full
-2	mech	250	fact	others_1526_n	int	full
-2	mech	$202.5M	fact	others_1526_usd	mk	full
+2	mech	244	fact	others_1526_n	int	full
+2	mech	$190.7M	fact	others_1526_usd	mk	full
 2	mech	$108M	cell	c2_grantees.tsv :: grantee=Center for Security and Emerging Technology :: usd_txt	str	full
 2	mech	$93.3M	cell	c2_grantees.tsv :: grantee=Epoch :: usd_txt	str	full
 2	mech	$84.5M	cell	c2_grantees.tsv :: grantee=RAND Corporation :: usd_txt	str	full
 2	mech	$11.9M	cell	c2_grantees.tsv :: grantee=HORIZON INSTITUTE FOR PUBLIC SERVICE :: usd_txt	str	full
-2	mech	70	fact	mf_rows	int	full
-2	mech	$21.1M	fact	mf_usd	mk	full
+2	mech	65	fact	mf_rows	int	full
+2	mech	$17.4M	fact	mf_usd	mk	full
 2	mech	17	fact	mf_orgs	int	full
-2	mech	$931M	fact	grants_txt	str	full
+2	mech	$916M	fact	grants_txt	str	full
 2	mech	7	fact	funders_n	int	full
-2	mech	268	fact	grantees_1526	int	full
-2	mech	$6.0M	fact	mf_cais_usd	mk	full
-2	mech	8	fact	mf_cais_n	int	full
+2	mech	262	fact	grantees_1526	int	full
+2	mech	$4.4M	fact	mf_cais_usd	mk	full
+2	mech	7	fact	mf_cais_n	int	full
 2	mech	Jaan Tallinn	fact	mf_cais_payers	str	full
 2	mech	2023	fact	mf_cais_first	str	full
 2	mech	2025	fact	mf_cais_last	str	full
@@ -205,14 +205,14 @@ card	part	printed	kind	ref	fmt	variant
 2	kinds	2	cell	c2_kinds.tsv :: key=holdings :: n	int	full
 2	kinds	2	cell	c2_kinds.tsv :: key=holdings :: D	int	full
 2	kinds	0	cell	c2_kinds.tsv :: key=holdings :: R	int	full
-2	foot	$931M	fact	grants_txt	str	full
-2	foot	$63.7M	fact	ai_rec_usd	mk	full
+2	foot	$916M	fact	grants_txt	str	full
+2	foot	$48.6M	fact	ai_rec_usd	mk	full
 2	foot	$867.3M	fact	ai_norec_usd	mk	full
-2	foot	41,381	fact	record_confirmed	intc	full
-2	foot	87,444	fact	record_held	intc	full
-2	foot	Nov. 30, 23:26 UTC	fact	built_utc	utc	full
-2	foot	Nov. 30, 2026	literal	c2 table date (built_utc)		full
-2	foot	23:05 UTC	fact	join_mtime_utc	str	full
+2	foot	41,237	fact	record_confirmed	intc	full
+2	foot	87,607	fact	record_held	intc	full
+2	foot	Dec. 8, 17:24 UTC	fact	built_utc	utc	full
+2	foot	Dec. 8, 2026	fact	built_utc	utcday	full
+2	foot	17:10 UTC	fact	join_mtime_utc	str	full
 1	head	$76.8 million	fact	grand_total	mil1	-short
 1	head	94%	fact	gt_year_share	pct0	-short
 1	head	Nov. 17, 2026	fact	end_date	dlong	-short
@@ -346,19 +346,19 @@ card	part	printed	kind	ref	fmt	variant
 1	limits	$200	literal	FEC itemisation threshold, saved page		-short
 1	foot	Wiener or El-Sayed	fact	cand_surnames	str	-short
 1	foot	$200	literal	FEC itemisation threshold, saved page		-short
-2	head	$931 million	fact	grants_txt	mtxt	-short
+2	head	$916 million	fact	grants_txt	mtxt	-short
 2	head	26	fact	people_to_hill	int	-short
 2	head	73	fact	wit_appearances	int	-short
 2	head	40	fact	wit_people	int	-short
-2	mech	250	fact	others_1526_n	int	-short
-2	mech	$202.5M	fact	others_1526_usd	mk	-short
+2	mech	244	fact	others_1526_n	int	-short
+2	mech	$190.7M	fact	others_1526_usd	mk	-short
 2	mech	$108M	cell	c2_grantees.tsv :: grantee=Center for Security and Emerging Technology :: usd_txt	str	-short
 2	mech	$93.3M	cell	c2_grantees.tsv :: grantee=Epoch :: usd_txt	str	-short
 2	mech	$84.5M	cell	c2_grantees.tsv :: grantee=RAND Corporation :: usd_txt	str	-short
 2	mech	$11.9M	cell	c2_grantees.tsv :: grantee=HORIZON INSTITUTE FOR PUBLIC SERVICE :: usd_txt	str	-short
-2	mech	$931M	fact	grants_txt	str	-short
+2	mech	$916M	fact	grants_txt	str	-short
 2	mech	7	fact	funders_n	int	-short
-2	mech	268	fact	grantees_1526	int	-short
+2	mech	262	fact	grantees_1526	int	-short
 2	mech	26	fact	people_to_hill	int	-short
 2	mech	73	fact	wit_appearances	int	-short
 2	mech	40	fact	wit_people	int	-short
@@ -417,15 +417,15 @@ card	part	printed	kind	ref	fmt	variant
 2	kinds	37	cell	c2_kinds.tsv :: key=people :: n	int	-short
 2	kinds	8	literal	kinds shown		-short
 2	kinds	11	literal	kinds in all		-short
-2	foot	$63.7M	fact	ai_rec_usd	mk	-short
+2	foot	$48.6M	fact	ai_rec_usd	mk	-short
 2	foot	$867.3M	fact	ai_norec_usd	mk	-short
-2	foot	70	fact	mf_rows	int	-short
-2	foot	$21.1M	fact	mf_usd	mk	-short
+2	foot	65	fact	mf_rows	int	-short
+2	foot	$17.4M	fact	mf_usd	mk	-short
 2	foot	17	fact	mf_orgs	int	-short
-2	foot	Nov. 30, 2026	literal	c2 table date (built_utc)		-short
-2	foot	23:05 UTC	fact	join_mtime_utc	str	-short
-2	foot	Nov. 30, 2026	literal	c2 table date (built_utc)		-short
-2	foot	23:05 UTC	fact	join_mtime_utc	str	-short
+2	foot	Dec. 8, 2026	fact	built_utc	utcday	-short
+2	foot	17:10 UTC	fact	join_mtime_utc	str	-short
+2	foot	Dec. 8, 2026	fact	built_utc	utcday	-short
+2	foot	17:10 UTC	fact	join_mtime_utc	str	-short
 1	head	$76.8 million	fact	grand_total	mil1	-square
 1	head	94%	fact	gt_year_share	pct0	-square
 1	head	Nov. 17, 2026	fact	end_date	dlong	-square
@@ -565,19 +565,19 @@ card	part	printed	kind	ref	fmt	variant
 1	foot	$30.3M	fact	pfa_gave_usd	mk	-square
 1	foot	Dec. 24, 2025	fact	pfa_gave_first	dlong	-square
 1	foot	Sept. 16, 2026	fact	pfa_gave_last	dlong	-square
-2	square	$931 million	fact	grants_txt	mtxt	-square
+2	square	$916 million	fact	grants_txt	mtxt	-square
 2	square	26	fact	people_to_hill	int	-square
 2	square	73	fact	wit_appearances	int	-square
 2	square	40	fact	wit_people	int	-square
-2	square	250	fact	others_1526_n	int	-square
-2	square	$202.5M	fact	others_1526_usd	mk	-square
+2	square	244	fact	others_1526_n	int	-square
+2	square	$190.7M	fact	others_1526_usd	mk	-square
 2	square	$108M	cell	c2_grantees.tsv :: grantee=Center for Security and Emerging Technology :: usd_txt	str	-square
 2	square	$93.3M	cell	c2_grantees.tsv :: grantee=Epoch :: usd_txt	str	-square
 2	square	$84.5M	cell	c2_grantees.tsv :: grantee=RAND Corporation :: usd_txt	str	-square
 2	square	$11.9M	cell	c2_grantees.tsv :: grantee=HORIZON INSTITUTE FOR PUBLIC SERVICE :: usd_txt	str	-square
-2	square	$931M	fact	grants_txt	str	-square
+2	square	$916M	fact	grants_txt	str	-square
 2	square	7	fact	funders_n	int	-square
-2	square	268	fact	grantees_1526	int	-square
+2	square	262	fact	grantees_1526	int	-square
 2	square	26	fact	people_to_hill	int	-square
 2	square	73	fact	wit_appearances	int	-square
 2	square	40	fact	wit_people	int	-square
@@ -626,10 +626,10 @@ card	part	printed	kind	ref	fmt	variant
 2	square	457	fact	any	int	-square
 2	square	533	fact	members	int	-square
 2	square	341	fact	direct_any	int	-square
-2	square	$63.7M	fact	ai_rec_usd	mk	-square
+2	square	$48.6M	fact	ai_rec_usd	mk	-square
 2	square	$867.3M	fact	ai_norec_usd	mk	-square
-2	square	70	fact	mf_rows	int	-square
-2	square	$21.1M	fact	mf_usd	mk	-square
+2	square	65	fact	mf_rows	int	-square
+2	square	$17.4M	fact	mf_usd	mk	-square
 2	square	17	fact	mf_orgs	int	-square
-2	square	Nov. 30, 2026	literal	c2 table date (built_utc)		-square
-2	square	23:05 UTC	fact	join_mtime_utc	str	-square
+2	square	Dec. 8, 2026	fact	built_utc	utcday	-square
+2	square	17:10 UTC	fact	join_mtime_utc	str	-square

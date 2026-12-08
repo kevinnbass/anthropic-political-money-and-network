@@ -235,7 +235,9 @@ def c10(plant):
             h = hashlib.sha256((ROOT / r['path']).read_bytes()).hexdigest()
             if plant and r['name'] == 'donor_gifts': h = 'x'
             if h != r['sha256']: bad.append(r['name'])
-    return not bad, f'inputs changed since the tables: {bad}'
+    for r in rd(ROOT / 'data/inputs/MANIFEST.tsv'):   # v11: every file of the snapshot, the extracts included, hashes as the manifest records it
+        if hashlib.sha256((ROOT / r['path']).read_bytes()).hexdigest() != r['sha256']: bad.append('manifest: ' + r['path'])
+    return not bad, f'inputs changed since the tables, or not as the manifest records them: {bad}'
 check('C10 inputs unchanged since tables were built', c10, plant=True)
 
 # C11 one rounding: no two-decimal millions anywhere
@@ -473,7 +475,7 @@ def mk2b(name, plant, test, variants=('', '-short', '-square')):
             if r: bad.append((v or 'full', r))
         return not bad, f'{bad[:3]}' if bad else 'ok on ' + ', '.join(v or 'full' for v in variants)
     check(name, fn, plant=plant)
-mk2b('W1 largest member-facing grantee: CAIS Action Fund, 8 grants summed, Tallinn, years (tall)', ('Largest member-facing grantee', 'Largest member-facing grant'),
+mk2b('W1 largest member-facing grantee: CAIS Action Fund, its grants summed, Tallinn, years (tall)', ('Largest member-facing grantee', 'Largest member-facing grant'),
      lambda t, hh, v: (f'Largest member-facing grantee: CAIS Action Fund, {BC.FMT["mk"](F2["mf_cais_usd"])} in {int(F2["mf_cais_n"])} grants from Jaan Tallinn, {F2["mf_cais_first"]}–{F2["mf_cais_last"]}.' not in t or 'Largest member-facing grant:' in t) and 'fault', variants=('',))
 mk2b('W2 witnesses from network groups, split by capacity from the rows', ('witnesses from network groups', 'of its witnesses'),
      lambda t, hh, v: ('by 40 witnesses from network groups' not in t or 'of its witnesses' in t or not re.search(f'{int(F2["witk_funded"])} for funded groups, {int(F2["witk_anthropic"])} (for )?Anthropic, {int(F2["witk_schmidt"])} Schmidt', t)
@@ -482,7 +484,7 @@ mk2b('W3 "helps fund"; Horizon grant labelled general and project support', ('he
      lambda t, hh, v: ('a fellowship it helps fund' not in t or 'general and project support' not in t or 'GENERAL SUPPORT' not in F2['horizon_purposes']) and 'fault')
 mk2b('W4 Horizon and the member-facing swatch do not share a colour (tall); "not Horizon"', ('fill="none" stroke="#F3EEE3" stroke-width="1"/>', 'fill="#E3A84B"/>'),
      lambda t, hh, v: ('<rect x="0.5" y="64" width="' in hh and 'height="12" fill="none" stroke="#F3EEE3"' not in hh) or ('not Horizon' not in t) or F2['mf_has_horizon'] != 'no' and 'fault', variants=('',))
-mk2b('W5 grantees in the card’s period: 268, 250 others, filled, dollars printed', ('250 others', '251 others'),
+mk2b('W5 grantees in the card’s period and the others beyond the 18 drawn, filled, dollars printed', (f'{int(F2["others_1526_n"])} others', f'{int(F2["others_1526_n"]) + 1} others'),
      lambda t, hh, v: (f'{int(F2["grantees_1526"])} grantees' not in t or f'{int(F2["others_1526_n"])} others' not in t or BC.FMT['mk'](F2['others_1526_usd']) not in t or abs(F2['ai_usd_rows'] - F2['ai_usd']) > 1) and 'fault')
 mk2b('W6 member-facing groups counted as organisations (17)', ('17 member-facing', '20 member-facing'),
      lambda t, hh, v: (f'{int(F2["mf_orgs"])} member-facing groups' not in t or int(F2['mf_orgs']) != 17) and 'fault')

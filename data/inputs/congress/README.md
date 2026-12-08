@@ -1,6 +1,6 @@
 EXCERPT, not the whole page.
 source: congress pack README.md
-saved copy: congress/README.md sha256 9cbb96e95c4e6998728f552c130f7cb709b7573a5dfde523486ab992ea8f5822 bytes 402314 (file time 2026-12-01T03:01:08Z)
+saved copy: congress/README.md sha256 68309e6d3965b68336259002e92a67600456299fa9d299cc7bb3956ab1b59878 bytes 402422 (file time 2026-12-08T17:24:58Z)
 passages: each passage a card quotes or the build or a check reads, with context; passages are separated by a line […]
 ====
 mbers. Tom Cotton has 12 linked reports and Brian Mast has 10. 10 serving members hosted Horizon fellows. | Report counts use verified stand-alone sponsor keys and the network-funded issue line for multi-line clients. Lobbying reports record which measures were named. The programme pays fellows and each fellow and office choose each other. | | 18 | congress-18-lobbying-bills-and-issues | The figure counts 214 unique quarterly lobbying reports with a filing UUID in the 2016–2026 window. It ranks 22 bills named in at least three reports. The top bills in the displayed client counts are S. 1260 (117th) (9), S. 1705 (119th) (9), S. 2296
