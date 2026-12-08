@@ -13,7 +13,7 @@ It rebuilds, from `data/inputs/` alone, every table in `tables/`, every file in 
 
 ## The figures and the v5 cards
 
-When this repository was made, its two tall PNGs were byte-identical to the v5 cards delivered on 2026-11-30. The money card changed in v6 to v10 and the network card in v11 (`CHANGES.md`); until v11 the network card was v5's. `docs/CLEAN_CLONE_CHECK.txt` is the transcript of the clean-clone check of v10; it has not been run again for v11. The table and page builders are the v5 builders with their paths moved into the repository (`tools/paths.py`) and these changes, none of which changes a printed character or a pixel:
+When this repository was made, its two tall PNGs were byte-identical to the v5 cards delivered on 2026-11-30. The money card changed in v6 to v10 and in v12, and the network card in v11 (`CHANGES.md`); until v11 the network card was v5's. `docs/CLEAN_CLONE_CHECK.txt` is the transcript of the clean-clone check of v10; it has not been run again for v11 or v12. The table and page builders are the v5 builders with their paths moved into the repository (`tools/paths.py`) and these changes, none of which changes a printed character or a pixel:
 
 - The fonts are loaded from `fonts/` instead of the system's font folders, and a comment naming a local file was removed from the style sheet.
 - The network table builder reads the pack's rows from extracts (`tools/pack.py`) instead of importing the pack's figure script; the two lake queries and the Senate LDA responses are read from saved files; the duplicate rules are a verbatim copy (`tools/donor_full_rules.py`).
@@ -25,8 +25,9 @@ The congress project rewrites its tables often. `data/inputs/MANIFEST.tsv` gives
 
 - "replaced for v11": the network card's pack objects whose bytes changed, taken from the project as it stood after its release of 2026-12-08 (`scripts/refresh_network_inputs.py`): `story/data.json` whole, as the project wrote it; the member table; two figure pages; the grants extract and the role extract (95 rows fewer); the README excerpt; and one new extract, `grants_dba_names.csv`. Inputs of the network card whose bytes did not change keep their earlier status.
 - "recomputed for v11": `effect.json`, the grants total with and without the recommendation rows that have no payment record. The project's own file is of 2026-11-28; its script was run again on a copy, on the project as it stood on 2026-12-08 (`docs/ROUNDS.md`, round 12).
+- "replaced for v12": three of the money card's tables (`network/anthropac_gifts.tsv`, `network/members_summary.tsv`, `network/receipts.tsv`), as the project read them again on 2026-12-06 (`scripts/refresh_money_network_tables.py`).
 
-The statuses below are those of the money card's inputs and of the network card's inputs that did not change:
+The statuses below are those of the inputs that did not change:
 
 - "same bytes as v5 read": the sha256 equals the one v5 recorded.
 - "changed after v5 ... gives the same tables": the bytes v5 read were not kept; the later file gives tables identical to v5's (shown by `build.py --check`, since the committed tables are v5's except as listed above).

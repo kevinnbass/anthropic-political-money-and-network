@@ -7,7 +7,7 @@ This repository rebuilds two figures (`figures/anthropic-political-money-tall.pn
 ## Layout
 
 - `build.py`: the one command. `tools/`: the build (`paths.py` holds every path). `scripts/`: the documents (`build_docs.py`, `build_readme.py`) and the snapshot maker (`vendor_inputs.py`, which runs only on the author's machine).
-- `data/inputs/`: the inputs, laid out as in the projects they came from; `data/inputs/MANIFEST.tsv` gives each file's original path, sha256, producer, date and status (same bytes as the figures read, changed later, extract, excerpt, replaced for v11, recomputed for v11).
+- `data/inputs/`: the inputs, laid out as in the projects they came from; `data/inputs/MANIFEST.tsv` gives each file's original path, sha256, producer, date and status (same bytes as the figures read, changed later, extract, excerpt, replaced for v11, recomputed for v11, replaced for v12).
 - `sources/`: saved pages and filings; `sources/SOURCES.tsv` gives each one's address, sha256 and whether it is whole or an excerpt.
 - `tables/` (the build's tables), `build/` (the card pages, the number registry, the check results), `figures/` (the PNGs).
 - `docs/`: `METHOD.md`, `NUMBER_SOURCES.tsv`, `DATA.md`, `CHECKS.md`, `ROUNDS.md`, `REPRODUCIBILITY.md`, `CLEAN_CLONE_CHECK.txt`. `audit/`: the independent reads and the confirm pass.
@@ -22,9 +22,9 @@ It rebuilds everything into a scratch folder and fails unless the tables and pag
 
 ## Verify one number end to end: the $76.8 million
 
-1. On the card it is `tables/facts.tsv` key `grand_total` ($76,762,399); `build/card_numbers.tsv` registers the printed text against that key, and check C1 re-derives every registered number.
-2. It is the sum of the seven rows of `tables/grand_total_parts.tsv` (check C3 adds them a second way): people $18,307,793, company $7,342,863, Public First Action announced $40,000,000, lobbying $9,690,000, AnthroPAC $315,750, Texas PAC $465,000, lobbyists $640,993.
-3. Take one part, AnthroPAC ($315,750): `tools/build_tables.py` section 6 sums the rows of `data/inputs/congress/research/money-trace-20261126/network/anthropac_gifts.tsv` whose kind is contribution or void and whose source is AnthroPAC's own report, plus the rows whose kind is a refund reported by the recipient ($5,000 in all). Check X2 recomputes it from that file.
+1. On the card it is `tables/facts.tsv` key `grand_total` ($76,756,649); `build/card_numbers.tsv` registers the printed text against that key, and check C1 re-derives every registered number.
+2. It is the sum of the seven rows of `tables/grand_total_parts.tsv` (check C3 adds them a second way): people $18,307,793, company $7,342,863, Public First Action announced $40,000,000, lobbying $9,690,000, AnthroPAC $310,000, Texas PAC $465,000, lobbyists $640,993.
+3. Take one part, AnthroPAC ($310,000): `tools/build_tables.py` section 6 sums the rows of `data/inputs/congress/research/money-trace-20261126/network/anthropac_gifts.tsv` whose kind is contribution or void and whose source is AnthroPAC's own report, plus the rows whose kind is a refund reported by the recipient ($5,000 in all). Check X2 recomputes it from that file.
 4. Each row of that file names its filing: `file` is the FEC filing number, `tran` the transaction id, `line` the schedule line. AnthroPAC is FEC committee C00946111; its reports, and the recipients' reports that show the refunds, are public on fec.gov under those numbers.
 5. `docs/NUMBER_SOURCES.tsv` does steps 1 to 3 for every number printed on the two tall cards: the value, the table and row or the expression, the input files, and the public source.
 
@@ -32,7 +32,7 @@ A part on a page rather than a filing: the $40,000,000 is two announcements; `da
 
 ## Rebuild after an input changes
 
-1. Put the new file at its path under `data/inputs/` and update its row in `data/inputs/MANIFEST.tsv` (sha256, bytes, date, status, where it came from). On the author's machine, `scripts/refresh_network_inputs.py` replaces the network card's pack objects (used for v11); `scripts/vendor_inputs.py` made the whole snapshot of v5 to v10 and would set the network card's inputs back to the values v5 read, so it is not run as it stands.
+1. Put the new file at its path under `data/inputs/` and update its row in `data/inputs/MANIFEST.tsv` (sha256, bytes, date, status, where it came from). On the author's machine, `scripts/refresh_network_inputs.py` replaces the network card's pack objects (used for v11) and `scripts/refresh_money_network_tables.py` three of the money card's tables (used for v12); `scripts/vendor_inputs.py` made the whole snapshot of v5 to v10 and would set the network card's inputs back to the values v5 read, so it is not run as it stands.
 2. `python build.py` (rebuilds tables, pages, PNGs, runs the checks). Read `build/checks.txt`: a failing check names what moved.
 3. `python scripts/build_docs.py` and `python scripts/build_readme.py` (regenerate the documents), then `python build.py --check`, then commit the inputs, tables, pages, figures and documents together. Record the round in `docs/ROUNDS.md`.
 

@@ -2,7 +2,7 @@
 
 Two figures, built from public records, and everything needed to build them again: the data, the code, the checks and the audit record.
 
-This is v11. Its network card replaces v10's: 95 grant recommendations that repeat payments already counted from the donor's own ledger are no longer counted, so the card reads $916M in grants where v10 read $931M. Its money card is v10's, unchanged. v10 replaced v6 (v7, v8 and v9 were not published). v10's network figure is kept in `figures/v10/`, and v6's and v5's two tall figures in `figures/v6/` and `figures/v5/`; `CHANGES.md` says what changed.
+This is v12. Its money card replaces v10's: AnthroPAC's own reports and the reports of the committees Public First Action funded are read as the project held them on Dec. 6, 2026, so AnthroPAC reads $310,000 where v10 read $315,750 and the total $76,756,649 where v10 read $76,762,399; the headline figure is the same. Its network card is v11's, which replaced v10's: 95 grant recommendations that repeat payments already counted from the donor's own ledger are no longer counted, so the card reads $916M in grants where v10 read $931M. v10 replaced v6 (v7, v8 and v9 were not published). v10's two tall figures are kept in `figures/v10/`, and v6's and v5's in `figures/v6/` and `figures/v5/`; `CHANGES.md` says what changed.
 
 ## The money card
 
@@ -42,10 +42,10 @@ This is v11. Its network card replaces v10's: 95 grant recommendations that repe
 | Anthropic PBC: gifts in state politics | $7,342,863 | $7,342,863 | 2026-03-23 | 2026-11-17 |
 | Anthropic PBC: announced for Public First Action | $40,000,000 | $40,000,000 | 2026-02-12 | 2026-07-21 |
 | Anthropic PBC: lobbying (its and its firms’ reports) | $9,690,000 | $6,041,739 | 2023-01-01 | 2026-09-30 |
-| AnthroPAC, its federal PAC | $315,750 | $315,750 | 2026-06-29 | 2026-09-30 |
+| AnthroPAC, its federal PAC | $310,000 | $310,000 | 2026-06-29 | 2026-10-21 |
 | Texas PAC in its name | $465,000 | $465,000 | 2026-09-30 | 2026-10-12 |
 | Lobbyists it hired (their own money) | $640,993 | $448,752 | 2023-01-23 | 2026-06-30 |
-| **All seven** | **$76,762,399** | **$72,126,895** |  |  |
+| **All seven** | **$76,756,649** | **$72,121,145** |  |  |
 
 The year runs from Nov. 18, 2025 to Nov. 17, 2026, the last dated dollar. Lobbying is spread evenly over the days of the quarter its report covers. This table is written by `scripts/build_readme.py` from `tables/grand_total_parts.tsv`.
 
@@ -68,13 +68,12 @@ Read `AGENTS.md`. It gives the layout, the one command, how to trace any number 
 
 ## What is known to be open
 
-- FEC reports not in the money card: post-general reports, due Dec. 3, 2026, and year-end reports, due Jan. 31, 2027 (FEC page in `sources/pages/`). Lobbying reports after Sept. 30, 2026 and lobbyists' gifts after June 30, 2026 were not yet filed when it was built. The money card counts what was on file Nov. 26 to 30, 2026.
-- The money card is v10's and three of its source tables have changed in the project since (read again on Dec. 6, 2026); they are not taken in this version. A trial build with them moves these printed figures: AnthroPAC $315,750 to $310,000 (June to October 2026), the PACs in Anthropic's name $781K to $775K, the total $76,762,399 to $76,756,649 (the headline stays $76.8 million), and seven committees, not six, reporting $30.4M, not $30.3M, from Public First Action.
-- The inputs are a frozen snapshot: the money card's as its figures read them (Nov. 26 to Dec. 1, 2026), the network card's from the project as it stood on Dec. 8, 2026. `data/inputs/MANIFEST.tsv` gives each file's date and status.
+- The money card is of two dates. AnthroPAC's own reports and the reports of the committees Public First Action funded are as the project read them on Dec. 6, 2026 (AnthroPAC's post-general report among them). Everything else on it is as on file Nov. 26 to Dec. 1, 2026: people's gifts, the company's gifts and the lobbyists' gifts do not yet take in the post-general reports of the committees that received them (due Dec. 3, 2026), so those parts are floors. Year-end reports are due Jan. 31, 2027 (FEC page in `sources/pages/`). Lobbying reports after Sept. 30, 2026 and lobbyists' gifts after June 30, 2026 were not yet filed when those tables were read.
+- The inputs are a frozen snapshot: the money card's as its figures read them (Nov. 26 to Dec. 1, 2026; three tables as of Dec. 6), the network card's from the project as it stood on Dec. 8, 2026. `data/inputs/MANIFEST.tsv` gives each file's date and status.
 - IRS Form 8872 cross-check (v6; `tables/people_527_crosscheck.tsv`, rule in `tools/crosscheck_527.py`; nothing from it is added to any total). Of 39 Form 8872 lines whose employer box names Anthropic, 8 ($959,000) are already counted, each exactly once: 1 through members (donor_gifts.tsv); 7 through state (donor_state.tsv). 31 ($67,216) have no counted line: 27 ActBlue Non-Federal conduit copies ($65,466), for which no summed state line was found (ActBlue Non-Federal passes gifts on to state and local recipients; the gift passed on may be to a recipient in a state not searched), and these gifts to the filing group: Douglas Wilson to Run for Something PAC, 2023-12-31, $1,000; Samuel Bowman to Swing Left Non-Federal, 2024-02-06, $300; Peter Gebauer to The Arena 527, 2024-03-05, $300; Peter Gebauer to The Arena 527, 2024-06-25, $150. They are listed, not added. Checks X5 (no Form 8872 line summed on top of its register line), X7 (no gift summed once per register: multi-state committees such as the DGA Victory Fund, filed in several states, are one line) and X8 (the company’s own Form 8872 gifts summed once; the DGA’s $750,000 once) pass, each with a planted fault that fails. IRS Form 8872 has been read for people only in reports posted after March 2026 (and the few earlier lines above); earlier reports are not read.
 - On the network card, the grants set aside in v11: 95 recommendations on the Survival and Flourishing Fund's page that name Jaan Tallinn as funder are the same money as payments counted from his own ledger ($27,790,000 over all causes and years; $15,179,000 of it was in the card's figure). For each, the ledger lists payments to the same recipient that add exactly to the recommended amount. Neither page says the two are the same money: it is inferred from the recipient and the exact sums. Both saved pages were read for every pair by an AI model, which also had to refuse six planted pairs that do not match, and did; no person checked it. 7 more recommendations that looked like repeats ($1,831,000) were not confirmed and stay counted, and 40 with ledger payments to the same recipient that do not add exactly were not read.
 - On the network card, open in the project's tables and not yet applied (the card will be rebuilt when they are): one grant of $750,000 (GR2172, Future of Life Institute to the Federation of American Scientists) that a review found to be a payment of an award already counted (GR251); three more, $11,790,000 (GR2129, GR2130, GR2150, Good Ventures to Redwood Research), proposed as such and not yet reviewed. Either would lower the printed network grants figure, $916M (headline, mechanism panel, footer), by up to $12.54M. And Reed Hastings's $200,000 gift to the Democratic Governors Association (Sept. 21, 2026, IRS Form 8872) is not yet in the tables: if counted it would move his printed $1.0M.
-- v11's network card has had no independent confirm check yet; the reads and checks below are of earlier versions.
+- v11's network card and v12's money card have had no independent confirm check yet; the reads and checks below are of earlier versions.
 - Audit record: two independent reads of each card and one confirm-only pass, each finding with one written disposition:
 
 | Folder | What | Read | Findings with one disposition each |
@@ -102,6 +101,6 @@ Open an issue on this repository. Name the card, the number or sentence as print
 - `figures/`: the two figures; `figures/variants/`: the same cards cut short and square (same build, same checks).
 - `data/inputs/`: the frozen inputs, with `MANIFEST.tsv`. `sources/`: saved pages and filings, with `SOURCES.tsv`.
 - `tables/`, `build/`: what the build writes. `tools/`: the build. `scripts/`: the documents and the snapshot.
-- `figures/v5/`, `figures/v6/`: the v5 and v6 tall figures, replaced by v10. `figures/v10/`: v10's network figure, replaced by v11.
-- `docs/`: `METHOD.md` (the counting rules), `NUMBER_SOURCES.tsv`, `DATA.md`, `CHECKS.md`, `ROUNDS.md`, `CLEAN_CLONE_CHECK.txt`. `audit/`: the audit record. `CHANGES.md`: v1 to v11.
+- `figures/v5/`, `figures/v6/`: the v5 and v6 tall figures, replaced by v10. `figures/v10/`: v10's two tall figures (its network figure replaced by v11, its money figure by v12).
+- `docs/`: `METHOD.md` (the counting rules), `NUMBER_SOURCES.tsv`, `DATA.md`, `CHECKS.md`, `ROUNDS.md`, `CLEAN_CLONE_CHECK.txt`. `audit/`: the audit record. `CHANGES.md`: v1 to v12.
 - Licence: see `NOTICE`.

@@ -5,7 +5,7 @@ card	part	printed	kind	ref	fmt	variant
 1	head	124	fact	people_all_n	int	full
 1	head	$18.3M	cell	grand_total_parts.tsv :: part=people :: usd	mk	full
 1	head	$7.3M	cell	grand_total_parts.tsv :: part=company :: usd	mk	full
-1	head	$781K	sum	gt_anthropac+gt_txpac	mk	full
+1	head	$775K	sum	gt_anthropac+gt_txpac	mk	full
 1	head	30	fact	lob_people	int	full
 1	head	$641K	cell	grand_total_parts.tsv :: part=lobbyists :: usd	mk	full
 1	head	$40.0M	cell	grand_total_parts.tsv :: part=pfa :: usd	mk	full
@@ -30,7 +30,7 @@ card	part	printed	kind	ref	fmt	variant
 1	flow	124	fact	people_all_n	int	full
 1	flow	30	fact	lob_people	int	full
 1	flow	$641K	fact	lob_total	mk	full
-1	flow	$316K	fact	pac_total	mk	full
+1	flow	$310K	fact	pac_total	mk	full
 1	flow	$465K	fact	co_tx_pac	mk	full
 1	flow	$18.3M	cell	nodes.tsv :: node=src_people :: usd	mk	full
 1	flow	$57.0M	sum	gt_company+gt_pfa+gt_lobbying	mk	full
@@ -70,10 +70,10 @@ card	part	printed	kind	ref	fmt	variant
 1	pair	$155K	fact	nc_state_usd	mk	full
 1	pair	35	fact	nc_state_n	int	full
 1	pair	Wiener or El-Sayed	fact	cand_surnames	str	full
-1	pair	Six	fact	pfa_gave_n	word_cap	full
-1	pair	$30.3M	fact	pfa_gave_usd	mk	full
+1	pair	Seven	fact	pfa_gave_n	word_cap	full
+1	pair	$30.4M	fact	pfa_gave_usd	mk	full
 1	pair	Dec. 24, 2025	fact	pfa_gave_first	dlong	full
-1	pair	Sept. 16, 2026	fact	pfa_gave_last	dlong	full
+1	pair	Oct. 27, 2026	fact	pfa_gave_last	dlong	full
 1	pair	$80K	fact	lob_sub_2023	mk	full
 1	time	$20 million	fact	pfa_each	mil0	full
 1	time	Sept. 2026	fact	gt_top_month_nopfa	monyr	full
@@ -99,9 +99,9 @@ card	part	printed	kind	ref	fmt	variant
 1	time	July	literal	axis month		full
 1	time	Oct	literal	axis month		full
 1	time	Nov. 3	literal	general election date 2026		full
-1	notes	$315,750	fact	pac_total	usd	full
+1	notes	$310,000	fact	pac_total	usd	full
 1	notes	June	fact	pac_first	mon	full
-1	notes	September	fact	pac_last	mon	full
+1	notes	October	fact	pac_last	mon	full
 1	notes	2026	literal	year		full
 1	notes	$15,000	fact	pac_party_each	usd	full
 1	notes	DCCC, DSCC, NRCC, NRSC	fact	pac_party_names	str	full
@@ -220,7 +220,7 @@ card	part	printed	kind	ref	fmt	variant
 1	head	$18.3M	cell	grand_total_parts.tsv :: part=people :: usd	mk	-short
 1	head	$612K	fact	co_ownpacs	mk	-short
 1	head	$7.3M	cell	grand_total_parts.tsv :: part=company :: usd	mk	-short
-1	head	$781K	sum	gt_anthropac+gt_txpac	mk	-short
+1	head	$775K	sum	gt_anthropac+gt_txpac	mk	-short
 1	head	30	fact	lob_people	int	-short
 1	head	$641K	cell	grand_total_parts.tsv :: part=lobbyists :: usd	mk	-short
 1	head	$40.0M	cell	grand_total_parts.tsv :: part=pfa :: usd	mk	-short
@@ -236,10 +236,10 @@ card	part	printed	kind	ref	fmt	variant
 1	head	Oct. 25	fact	tx_rep_through	dshort	-short
 1	head	$465K	fact	co_tx_pac	mk	-short
 1	head	$49.7M	sum	gt_pfa+gt_lobbying	mk	-short
-1	head	Six	fact	pfa_gave_n	word_cap	-short
-1	head	$30.3M	fact	pfa_gave_usd	mk	-short
+1	head	Seven	fact	pfa_gave_n	word_cap	-short
+1	head	$30.4M	fact	pfa_gave_usd	mk	-short
 1	head	Dec. 24, 2025	fact	pfa_gave_first	dlong	-short
-1	head	Sept. 16, 2026	fact	pfa_gave_last	dlong	-short
+1	head	Oct. 27, 2026	fact	pfa_gave_last	dlong	-short
 1	flow	78	cell	nodes.tsv :: node=senate :: reach	int	-short
 1	flow	232	cell	nodes.tsv :: node=house :: reach	int	-short
 1	flow	$2.9M	fact	sl_people_state	mk	-short
@@ -252,7 +252,7 @@ card	part	printed	kind	ref	fmt	variant
 1	flow	124	fact	people_all_n	int	-short
 1	flow	30	fact	lob_people	int	-short
 1	flow	$641K	fact	lob_total	mk	-short
-1	flow	$316K	fact	pac_total	mk	-short
+1	flow	$310K	fact	pac_total	mk	-short
 1	flow	$465K	fact	co_tx_pac	mk	-short
 1	flow	$18.3M	cell	nodes.tsv :: node=src_people :: usd	mk	-short
 1	flow	$57.0M	sum	gt_company+gt_pfa+gt_lobbying	mk	-short
@@ -289,10 +289,10 @@ card	part	printed	kind	ref	fmt	variant
 1	pair	$5.5M	fact	mem_own	mk	-short
 1	pair	$752K	fact	mem_party	mk	-short
 1	pair	$911K	fact	mem_noreport	mk	-short
-1	pair	Six	fact	pfa_gave_n	word_cap	-short
-1	pair	$30.3M	fact	pfa_gave_usd	mk	-short
+1	pair	Seven	fact	pfa_gave_n	word_cap	-short
+1	pair	$30.4M	fact	pfa_gave_usd	mk	-short
 1	pair	Dec. 24, 2025	fact	pfa_gave_first	dlong	-short
-1	pair	Sept. 16, 2026	fact	pfa_gave_last	dlong	-short
+1	pair	Oct. 27, 2026	fact	pfa_gave_last	dlong	-short
 1	pair	$80K	fact	lob_sub_2023	mk	-short
 1	pair	310	fact	reach_any3	int	-short
 1	pair	78	fact	reach_any3_S	int	-short
@@ -433,7 +433,7 @@ card	part	printed	kind	ref	fmt	variant
 1	head	$18.3M	cell	grand_total_parts.tsv :: part=people :: usd	mk	-square
 1	head	$612K	fact	co_ownpacs	mk	-square
 1	head	$7.3M	cell	grand_total_parts.tsv :: part=company :: usd	mk	-square
-1	head	$781K	sum	gt_anthropac+gt_txpac	mk	-square
+1	head	$775K	sum	gt_anthropac+gt_txpac	mk	-square
 1	head	30	fact	lob_people	int	-square
 1	head	$641K	cell	grand_total_parts.tsv :: part=lobbyists :: usd	mk	-square
 1	head	$40.0M	cell	grand_total_parts.tsv :: part=pfa :: usd	mk	-square
@@ -461,7 +461,7 @@ card	part	printed	kind	ref	fmt	variant
 1	flow	124	fact	people_all_n	int	-square
 1	flow	30	fact	lob_people	int	-square
 1	flow	$641K	fact	lob_total	mk	-square
-1	flow	$316K	fact	pac_total	mk	-square
+1	flow	$310K	fact	pac_total	mk	-square
 1	flow	$465K	fact	co_tx_pac	mk	-square
 1	flow	$18.3M	cell	nodes.tsv :: node=src_people :: usd	mk	-square
 1	flow	$57.0M	sum	gt_company+gt_pfa+gt_lobbying	mk	-square
@@ -498,10 +498,10 @@ card	part	printed	kind	ref	fmt	variant
 1	pair	$5.5M	fact	mem_own	mk	-square
 1	pair	$752K	fact	mem_party	mk	-square
 1	pair	$911K	fact	mem_noreport	mk	-square
-1	pair	Six	fact	pfa_gave_n	word_cap	-square
-1	pair	$30.3M	fact	pfa_gave_usd	mk	-square
+1	pair	Seven	fact	pfa_gave_n	word_cap	-square
+1	pair	$30.4M	fact	pfa_gave_usd	mk	-square
 1	pair	Dec. 24, 2025	fact	pfa_gave_first	dlong	-square
-1	pair	Sept. 16, 2026	fact	pfa_gave_last	dlong	-square
+1	pair	Oct. 27, 2026	fact	pfa_gave_last	dlong	-square
 1	pair	$80K	fact	lob_sub_2023	mk	-square
 1	pair	310	fact	reach_any3	int	-square
 1	pair	78	fact	reach_any3_S	int	-square
@@ -561,10 +561,10 @@ card	part	printed	kind	ref	fmt	variant
 1	foot	Wiener or El-Sayed	fact	cand_surnames	str	-square
 1	foot	$200	literal	FEC itemisation threshold, saved page		-square
 1	foot	$40 million	fact	pfa_announced	mil0	-square
-1	foot	Six	fact	pfa_gave_n	word_cap	-square
-1	foot	$30.3M	fact	pfa_gave_usd	mk	-square
+1	foot	Seven	fact	pfa_gave_n	word_cap	-square
+1	foot	$30.4M	fact	pfa_gave_usd	mk	-square
 1	foot	Dec. 24, 2025	fact	pfa_gave_first	dlong	-square
-1	foot	Sept. 16, 2026	fact	pfa_gave_last	dlong	-square
+1	foot	Oct. 27, 2026	fact	pfa_gave_last	dlong	-square
 2	square	$916 million	fact	grants_txt	mtxt	-square
 2	square	26	fact	people_to_hill	int	-square
 2	square	73	fact	wit_appearances	int	-square

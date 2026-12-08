@@ -55,7 +55,7 @@ A lobbyist counts only for a gift made in a quarter for which a filing names tha
 ### Not counted, or not seen
 
 - Gifts of $200 or less in an election cycle to one candidate: committees need not itemize them (FEC page in `sources/pages/`).
-- Reports not yet filed: post-general reports due Dec. 3, 2026; lobbying reports after Sept. 30, 2026; lobbyists' gifts after June 30, 2026.
+- Reports not read or not yet filed: the post-general reports due Dec. 3, 2026, other than AnthroPAC's own and those of the committees Public First Action funded (read as of Dec. 6, 2026; v12); lobbying reports after Sept. 30, 2026; lobbyists' gifts after June 30, 2026.
 - People who list Anthropic but gave to no member or candidate; gifts on lines that do not file Anthropic, other than gifts to members as above.
 - Rows the project holds but has not confirmed against the original document.
 

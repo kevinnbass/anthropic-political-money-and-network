@@ -7,7 +7,7 @@ This repository rebuilds two figures (`figures/anthropic-political-money-tall.pn
 ## Layout
 
 - `build.py`: the one command. `tools/`: the build (`paths.py` holds every path). `scripts/`: the documents (`build_docs.py`, `build_readme.py`) and the snapshot maker (`vendor_inputs.py`, which runs only on the author's machine).
-- `data/inputs/`: the inputs, laid out as in the projects they came from; `data/inputs/MANIFEST.tsv` gives each file's original path, sha256, producer, date and status (same bytes as the figures read, changed later, extract, excerpt, replaced for v11, recomputed for v11).
+- `data/inputs/`: the inputs, laid out as in the projects they came from; `data/inputs/MANIFEST.tsv` gives each file's original path, sha256, producer, date and status (same bytes as the figures read, changed later, extract, excerpt, replaced for v11, recomputed for v11, replaced for v12).
 - `sources/`: saved pages and filings; `sources/SOURCES.tsv` gives each one's address, sha256 and whether it is whole or an excerpt.
 - `tables/` (the build's tables), `build/` (the card pages, the number registry, the check results), `figures/` (the PNGs).
 - `docs/`: `METHOD.md`, `NUMBER_SOURCES.tsv`, `DATA.md`, `CHECKS.md`, `ROUNDS.md`, `REPRODUCIBILITY.md`, `CLEAN_CLONE_CHECK.txt`. `audit/`: the independent reads and the confirm pass.
@@ -32,7 +32,7 @@ A part on a page rather than a filing: the {{f1:gt_pfa:usd}} is two announcement
 
 ## Rebuild after an input changes
 
-1. Put the new file at its path under `data/inputs/` and update its row in `data/inputs/MANIFEST.tsv` (sha256, bytes, date, status, where it came from). On the author's machine, `scripts/refresh_network_inputs.py` replaces the network card's pack objects (used for v11); `scripts/vendor_inputs.py` made the whole snapshot of v5 to v10 and would set the network card's inputs back to the values v5 read, so it is not run as it stands.
+1. Put the new file at its path under `data/inputs/` and update its row in `data/inputs/MANIFEST.tsv` (sha256, bytes, date, status, where it came from). On the author's machine, `scripts/refresh_network_inputs.py` replaces the network card's pack objects (used for v11) and `scripts/refresh_money_network_tables.py` three of the money card's tables (used for v12); `scripts/vendor_inputs.py` made the whole snapshot of v5 to v10 and would set the network card's inputs back to the values v5 read, so it is not run as it stands.
 2. `python build.py` (rebuilds tables, pages, PNGs, runs the checks). Read `build/checks.txt`: a failing check names what moved.
 3. `python scripts/build_docs.py` and `python scripts/build_readme.py` (regenerate the documents), then `python build.py --check`, then commit the inputs, tables, pages, figures and documents together. Record the round in `docs/ROUNDS.md`.
 

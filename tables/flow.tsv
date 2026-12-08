@@ -10,8 +10,8 @@ people	pacs	356729.68	of_pac+of_other
 people	state	2885994.96	sl_people_state
 people	g527	950000.0	sl_people_g527
 people	ballot	112900.0	sl_people_ballot
-pac	senate	92500.0	pac_members_S_usd
-pac	house	128250.0	pac_members_H_usd
+pac	senate	89000.0	pac_members_S_usd
+pac	house	126000.0	pac_members_H_usd
 pac	party	60000.0	pac_party
 pac	pacs	35000.0	pac_other+pac_members_x_usd
 lobby	senate	213602.0	lob_S

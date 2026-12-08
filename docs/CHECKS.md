@@ -16,7 +16,7 @@ Last run: `checks: PASS 79 FAIL 0 (controls caught 79 of 79)`
 
 ## C3 ribbons, nodes, sources; grand total = its parts = figure = timeline
 
-- result: PASS: 15 nodes, 23 ribbons; grand total 76,762,399.07 = 7 parts; figure + PFA + lobbying = total; timeline = total; 0 faults []
+- result: PASS: 15 nodes, 23 ribbons; grand total 76,756,649.07 = 7 parts; figure + PFA + lobbying = total; timeline = total; 0 faults []
 - control: planted fault: `if plant: FL[0]['usd'] = str(f(FL[0]['usd']) + 1) / if plant == 'gt': gt += 1` (last run: caught)
 
 ## C4 top line four ways; second-way recomputations
@@ -61,7 +61,7 @@ Last run: `checks: PASS 79 FAIL 0 (controls caught 79 of 79)`
 
 ## C12 the past-year and past-three-month windows, a second way
 
-- result: PASS: windows 2025-11-18 and 2026-08-18 to 2026-11-17: lobbying day by day 6,041,739 / 1,009,130; shares 0.9396 / 0.1698; []
+- result: PASS: windows 2025-11-18 and 2026-08-18 to 2026-11-17: lobbying day by day 6,041,739 / 1,009,130; shares 0.9396 / 0.1697; []
 - control: planted fault: `if plant: ly += 1e6` (last run: caught)
 
 ## C13 people per route, a second way
@@ -194,10 +194,10 @@ Last run: `checks: PASS 79 FAIL 0 (controls caught 79 of 79)`
 - result: PASS: ok on full, -short, -square
 - control: planted fault: the first card file’s text with “`BALLOT_TXT + ' Ballot'` (computed)” replaced by “$0.01M Ballot” must fail (last run: caught)
 
-## M11 sources dated Nov. 26–30; every variant says who funded the Texas PAC (v7: from its reports) and short and square who is counted
+## M11 sources dated Nov. 26–Dec. 6; every variant says who funded the Texas PAC (v7: from its reports) and short and square who is counted
 
 - result: ?: 
-- control: planted fault: the first card file’s text with “Nov. 26–30” replaced by “Nov. 26” must fail
+- control: planted fault: the first card file’s text with “Nov. 26–Dec. 6” replaced by “Nov. 26” must fail
 
 ## M12 the July 21 announcement date rests on a saved, dated primary page
 
@@ -316,7 +316,7 @@ Last run: `checks: PASS 79 FAIL 0 (controls caught 79 of 79)`
 
 ## X2 AnthroPAC netted of the refunds its recipients reported; totals and all three variants follow
 
-- result: PASS: AnthroPAC net 315,750.00 (2 refunds -5,000); House 128,250.00; grand total 76,762,399.07; printed on all three
+- result: PASS: AnthroPAC net 310,000.00 (2 refunds -5,000); House 126,000.00; grand total 76,756,649.07; printed on all three
 - control: planted fault: `if plant: net = sum(f(r['amount']) for r in own)` (last run: caught)
 
 ## X3 record counts equal the current pack table, with its time beside them (tall)
@@ -351,7 +351,7 @@ Last run: `checks: PASS 79 FAIL 0 (controls caught 79 of 79)`
 
 ## X9 no dollar is counted both as a gift into one of the company’s own PACs and as that PAC’s gift out
 
-- result: PASS: summed people lines into the company's own PACs: 0; people's gifts into AnthroPAC on file 140 lines, not summed (class anthropac); PACs' gifts out counted: AnthroPAC 315,750, Texas PAC 465,000; gifts into the Texas PAC not summed 515,000; company into its Georgia and Tennessee PACs counted in, Tennessee PAC's 530,000 out not added
+- result: PASS: summed people lines into the company's own PACs: 0; people's gifts into AnthroPAC on file 140 lines, not summed (class anthropac); PACs' gifts out counted: AnthroPAC 310,000, Texas PAC 465,000; gifts into the Texas PAC not summed 515,000; company into its Georgia and Tennessee PACs counted in, Tennessee PAC's 530,000 out not added
 - control: planted fault: `if plant:   # a gift into the Texas PAC put back in the people part, while the PAC's gifts out stay counted` (last run: caught)
 
 ## X10 the Texas PAC’s reported receipts are all lines from people who list Anthropic, as the cards say

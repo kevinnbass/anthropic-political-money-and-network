@@ -450,19 +450,19 @@ columns: member_key, bioguide, member, date, amount_usd, lobbyist, lobbyist_id, 
 
 ### data/inputs/congress/research/money-trace-20261126/network/anthropac_gifts.tsv
 
-AnthroPAC's gifts (its own FEC reports) and refunds its recipients reported. From `congress/research/money-trace-20261126/network/anthropac_gifts.tsv` (congress project, money trace (research/money-trace-20261126)); same bytes as v5 read.
+AnthroPAC's gifts (its own FEC reports) and refunds its recipients reported. From `congress/research/money-trace-20261126/network/anthropac_gifts.tsv` (congress project, money trace (research/money-trace-20261126)); replaced for v12: the file as it stood in the project's tables of 2026-12-06. v5 to v11 held the file as v5 read it (2026-11-30)
 
 columns: date, amount, kind, line, recipient_id, recipient, recipient_as_filed, recipient_type, member_bioguide, member_name, member_key, candidate_id_as_filed, candidate_as_filed, purpose, memo_code, file, line_no, tran, source, note
 
 ### data/inputs/congress/research/money-trace-20261126/network/members_summary.tsv
 
-per member: outside spending by network committees. From `congress/research/money-trace-20261126/network/members_summary.tsv` (congress project, money trace (research/money-trace-20261126)); same bytes as v5 read.
+per member: outside spending by network committees. From `congress/research/money-trace-20261126/network/members_summary.tsv` (congress project, money trace (research/money-trace-20261126)); replaced for v12: the file as it stood in the project's tables of 2026-12-06. v5 to v11 held the file as v5 read it (2026-11-30)
 
 columns: member_bioguide, member_name, party, chamber, state, district, race_key, seat_up_in_2026, member_is_candidate_in_race, candidacy_source, network_ads_supporting_member, network_ads_opposing_member, network_ads_supporting_others_in_race, network_ads_opposing_others_in_race, pfa_direct_ads_supporting_member, pfa_direct_ads_opposing_member, pfa_direct_ads_supporting_others_in_race, pfa_direct_ads_opposing_others_in_race, pfa_chain_ads_supporting_member, pfa_chain_ads_opposing_member, pfa_chain_ads_supporting_others_in_race, pfa_chain_ads_opposing_others_in_race, other_chains_ads_supporting_member, other_chains_ads_opposing_member, other_chains_ads_supporting_others_in_race, other_chains_ads_opposing_others_in_race, network_ads_total, network_committees, documented, proportional_lo, proportional_hi, up_to, pfa_proportional_lo, pfa_proportional_hi, pfa_up_to, company_proportional_lo, company_proportional_hi, company_up_to, anthropac_proportional_lo, anthropac_proportional_hi, anthropac_up_to, pfa_direct_proportional_lo, pfa_direct_proportional_hi, pfa_direct_up_to, pfa_direct_dated_before_first_gift, pfa_direct_dated_on_or_after_first_gift, network_ads_before_first_network_receipt, network_ads_on_or_after_first_network_receipt, pfa_direct_up_to_running_cap, proportional_lo_all_ads, proportional_hi_all_ads, up_to_all_ads, pfa_direct_proportional_lo_all_ads, pfa_direct_proportional_hi_all_ads, pfa_direct_up_to_all_ads, ads_without_a_range, all_outside_ads, anthropac_to_own_committees, anthropac_to_joint_committees, anthropac_to_leadership_pac, dossier, basis
 
 ### data/inputs/congress/research/money-trace-20261126/network/receipts.tsv
 
-receipts of network committees as their FEC reports list them (Public First Action and others). From `congress/research/money-trace-20261126/network/receipts.tsv` (congress project, money trace (research/money-trace-20261126)); same bytes as v5 read.
+receipts of network committees as their FEC reports list them (Public First Action and others). From `congress/research/money-trace-20261126/network/receipts.tsv` (congress project, money trace (research/money-trace-20261126)); replaced for v12: the file as it stood in the project's tables of 2026-12-06. v5 to v11 held the file as v5 read it (2026-11-30)
 
 columns: recipient_id, recipient, recipient_tier, donor, donor_name_as_filed, donor_tier, date, amount, counted, line, file, tran, memo_code, basis, text
 

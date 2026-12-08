@@ -9,11 +9,12 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from paths import ROOT, T, B as OUT, PUBLIC  # noqa: E402
 OUT.mkdir(parents=True, exist_ok=True)
 CSS = (ROOT / 'tools' / 'card_style.css').read_text()
-BUILT = 'Dec. 1, 2026'   # v8, the money card (v5-v7 printed Nov. 30, 2026)
+BUILT = 'Dec. 8, 2026'   # v12, the money card (v8 to v11 printed Dec. 1, 2026; v5-v7 Nov. 30, 2026)
 BUILT2 = 'Dec. 8, 2026'   # the network card, v11 (v5 to v10 printed Nov. 30, 2026)
 REPO = ''   # v2: these cards are not in the public repository (checked 2026-11-30), so the footer names no repository
 INK, MUT, MUT2, RULE, ACC, ACCD, NAVY, OLIVE, OCHRE = '#141413', '#4A4843', '#77736A', '#E1DCD0', '#C96442', '#9A3E20', '#3D4F6B', '#6F7B62', '#A8842C'
 MON = ['Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.']
+MONFULL = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
 def rd(n): return list(csv.DictReader(open(T / n, newline='', encoding='utf-8'), delimiter='\t'))
 def load(n):
     F = {}
@@ -34,7 +35,7 @@ FMT = {'usd': lambda v: f'${float(v):,.0f}', 'M1': lambda v: M(v, 1), 'M2': lamb
        'int': lambda v: f'{int(float(v))}', 'intc': lambda v: f'{int(float(v)):,}', 'pct0': lambda v: f'{_hu(100 * float(v), 0)}%',
        'str': lambda v: str(v), 'x0': lambda v: f'{float(v):.0f}',
        'mtxt': lambda v: str(v).replace('M', ' million'),
-       'mon': lambda v: f'{MON[int(str(v)[5:7]) - 1].rstrip(".")}' if str(v)[5:7] != '09' else 'September',
+       'mon': lambda v: MONFULL[int(str(v)[5:7]) - 1],   # v12: the month's whole name (before, the abbreviation without its point, September apart: October gave "Oct")
        'dlong': lambda v: (lambda d: f'{MON[d.month - 1]} {d.day}, {d.year}')(date.fromisoformat(str(v))),
        'dshort': lambda v: (lambda d: f'{MON[d.month - 1]} {d.day}')(date.fromisoformat(str(v))),
        'monyr': lambda v: f'{MON[int(str(v)[5:7]) - 1]} {str(v)[:4]}',
@@ -363,18 +364,18 @@ def card1():
              f'<b>Lobbyists:</b> named on Anthropic’s reports for the quarter of the gift; gifts to members only. {{LIM}}</div>')
     part('limits')
     # v7: "Not seen" runs on in the notes paragraph (a whole block moved; its own box had no room left)
-    lim = (f'<b>Not seen:</b> gifts of {lit("$200", "FEC itemisation threshold, saved page")} or less in an election cycle to one candidate (not itemized); post-election reports due Dec. 3, 2026; people who list Anthropic but gave to no member or candidate, or only to other candidates.')
+    lim = (f'<b>Not seen:</b> gifts of {lit("$200", "FEC itemisation threshold, saved page")} or less in an election cycle to one candidate (not itemized); most post-election reports due Dec. 3, 2026; people who list Anthropic but gave to no member or candidate, or only to other candidates.')
     notes = notes.replace('{LIM}', lim); lim = ''
     part('foot')
     foot = (f'<div class="foot" style="margin-top:7px"><b>A gift is the person’s own money. A record shows dates and amounts, not a motive. Lawful as filed unless a record shows otherwise; nothing shows the company directed any gift.</b> '
-            f'Sources: FEC, state and lobbying filings on file Nov. 26–30, 2026; Texas Ethics Commission; Anthropic’s announcements; FEC pages. Built {BUILT}.</div>')
+            f'Sources: FEC, state and lobbying filings on file Nov. 26–Dec. 6, 2026; Texas Ethics Commission; Anthropic’s announcements; FEC pages. Built {BUILT}.</div>')
     if SHORT:
         lim = ''
         # v7: in the square this goes under the flow figure (a whole block moved: the foot had no room)
         txnote = (tx_line() + ' ') if SQUARE else ''   # tall-short: under the PACs tile; square: here
         PIECES1['txnote'] = txnote
         foot = (f'<div class="foot" style="margin-top:7px"><b>A gift is the person’s own money. A record shows dates and amounts, not a motive. Lawful as filed unless a record shows otherwise; nothing shows the company directed any gift.</b> '
-                f'Counted: people who gave to a member, {fv("cand_surnames", "str")}; PAC money once, as gifts out; †lobbyists named on its reports that quarter, gifts to members only. {txnote}{"" if GA_IN_FLOW[0] else ga_line(True)} Not seen: gifts of {lit("$200", "FEC itemisation threshold, saved page")} or less a cycle to a candidate; reports due Dec. 3. Sources: filings on file Nov. 26–30, 2026; Anthropic. Built {BUILT}.</div>')
+                f'Counted: people who gave to a member, {fv("cand_surnames", "str")}; PAC money once, as gifts out; †lobbyists named on its reports that quarter, gifts to members only. {txnote}{"" if GA_IN_FLOW[0] else ga_line(True)} Not seen: gifts of {lit("$200", "FEC itemisation threshold, saved page")} or less a cycle to a candidate; most reports due Dec. 3. Sources: filings on file Nov. 26–Dec. 6, 2026; Anthropic. Built {BUILT}.</div>')
     _tx = PIECES1.get('txnote', ''); PIECES1.clear(); PIECES1.update(txnote=_tx, head=head, dek=dek, flow=flow, pair=pair, tm=tm, foot=foot, left=left, right=right)
     return page('Anthropic and politics', 'The money on the record', '', head, dek, flow + pair + tm + notes + lim + foot, 'Anthropic political money'), head
 

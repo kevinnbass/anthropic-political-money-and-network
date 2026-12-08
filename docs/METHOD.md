@@ -22,13 +22,13 @@ Anthropic PBC's own gifts to state candidates, parties, ballot measures, section
 
 ### Public First Action, announced ($40,000,000)
 
-"Announced" means Anthropic said it: $20 million on Feb. 12, 2026 ("Anthropic is contributing $20 million to Public First Action") and $20 million on July 21, 2026 ("bringing our total support to $40 million"). Public First Action is a nonprofit that files no list of donors; no filing shows the money paid, or whose money paid for any ad it funded. Anthropic's own words, quoted on the card: the money "cannot be used to influence the election of any candidate for federal, state, or local office". Separately, 6 political committees reported $30.3M from Public First Action on their own FEC reports (Dec. 24, 2025 to Sept. 16, 2026; `tables/pfa_gave.tsv`, filings 1942380, 1975047, 1982850, 1997879, 1997889, 2000860, 2004796, 2007298, 2009185, 2011820, 2020738, 2020829, 2047581). That money is not added to the total.
+"Announced" means Anthropic said it: $20 million on Feb. 12, 2026 ("Anthropic is contributing $20 million to Public First Action") and $20 million on July 21, 2026 ("bringing our total support to $40 million"). Public First Action is a nonprofit that files no list of donors; no filing shows the money paid, or whose money paid for any ad it funded. Anthropic's own words, quoted on the card: the money "cannot be used to influence the election of any candidate for federal, state, or local office". Separately, 7 political committees reported $30.4M from Public First Action on their own FEC reports (Dec. 24, 2025 to Oct. 27, 2026; `tables/pfa_gave.tsv`, filings 1942380, 1975047, 1997889, 2000860, 2004796, 2007298, 2009185, 2011820, 2020738, 2020829, 2047581, 2056808, 2056821, 2059224). That money is not added to the total.
 
 ### Federal lobbying ($9,690,000)
 
 Anthropic's own quarterly LD-2 reports from 2024 (which include what it paid its firms), and for 2023, before it filed its own, the income its prime firm reported from it ($200,000). A subcontractor's $80K filed as "on behalf of Anthropic" is inside the prime firm's income and is not added. On the timeline a quarter's spending is spread evenly over its days.
 
-### AnthroPAC ($315,750)
+### AnthroPAC ($310,000)
 
 Anthropic's federal PAC: its contributions as its own FEC reports list them, net of its voids, and net of the $5,000 of refunds its recipients reported (`network/anthropac_gifts.tsv`). It gave $15,000 to each of the four national party committees (DCCC, DSCC, NRCC, NRSC).
 
@@ -55,7 +55,7 @@ A lobbyist counts only for a gift made in a quarter for which a filing names tha
 ### Not counted, or not seen
 
 - Gifts of $200 or less in an election cycle to one candidate: committees need not itemize them (FEC page in `sources/pages/`).
-- Reports not yet filed: post-general reports due Dec. 3, 2026; lobbying reports after Sept. 30, 2026; lobbyists' gifts after June 30, 2026.
+- Reports not read or not yet filed: the post-general reports due Dec. 3, 2026, other than AnthroPAC's own and those of the committees Public First Action funded (read as of Dec. 6, 2026; v12); lobbying reports after Sept. 30, 2026; lobbyists' gifts after June 30, 2026.
 - People who list Anthropic but gave to no member or candidate; gifts on lines that do not file Anthropic, other than gifts to members as above.
 - Rows the project holds but has not confirmed against the original document.
 

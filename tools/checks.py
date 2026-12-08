@@ -402,8 +402,8 @@ mk1('M9 bars drawn shorter are marked and said once; distinct state labels', ('e
 BALLOT_TXT = BC.FMT['mk'](F1['sl_people_ballot'] + F1['sl_company_ballot'] + F1['sl_pac_ballot'])   # v8: the ballot bar holds every giver's ballot-measure money
 mk1('M10 one rounding rule, half up', (BALLOT_TXT + ' Ballot', '$0.01M Ballot'),
     lambda t, hh, v: (BC.FMT['mk'](1250000) != '$1.3M' or (BALLOT_TXT + ' Ballot') not in t or re.search(r'\$\d+\.\d\dM', t)) and 'fault')
-mk1('M11 sources dated Nov. 26–30; every variant says who funded the Texas PAC (v7: from its reports) and short and square who is counted', ('Nov. 26–30', 'Nov. 26'),
-    lambda t, hh, v: ('Nov. 26–30, 2026' not in t or (v != '' and 'Texas PAC: ' not in t) or (v == '' and 'its reports show' not in t) or 'from people who list Anthropic' not in t
+mk1('M11 sources dated Nov. 26–Dec. 6; every variant says who funded the Texas PAC (v7: from its reports) and short and square who is counted', ('Nov. 26–Dec. 6', 'Nov. 26'),
+    lambda t, hh, v: ('Nov. 26–Dec. 6, 2026' not in t or (v != '' and 'Texas PAC: ' not in t) or (v == '' and 'its reports show' not in t) or 'from people who list Anthropic' not in t
                       or 'not in the records held' in t or (v != '' and f'Counted: people who gave to a member, {F1["cand_surnames"]}' not in t)) and 'fault')
 def m12(plant):
     h = (HERE / 'pages/anthropic-donation-public-first-action.html').read_text(errors='ignore')
