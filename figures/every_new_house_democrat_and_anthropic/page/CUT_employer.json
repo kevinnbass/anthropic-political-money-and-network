@@ -1,0 +1,35 @@
+{
+ "sha256": "4a8206db2280eb70cfbc0523dc87485abca644476566da1791c7158481c9c3de",
+ "document": "PAC for Good, FEC Form 3X, filing 2053516, page 62 of the PDF, receipt A",
+ "page": 62,
+ "box": [
+  594,
+  3061,
+  2095,
+  3338
+ ],
+ "words": "Name of Employer (for Individual) Anthropic",
+ "marked_words": "Anthropic",
+ "marks": [
+  [
+   2,
+   160,
+   429,
+   275
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1501,
+   277
+  ]
+ ],
+ "row_words": [
+  "Name of Employer (for Individual) Anthropic"
+ ],
+ "address": "https://docquery.fec.gov/pdf/221/202612029945827221/202612029945827221.pdf",
+ "page_sha256": "1d35a078ceb91016e4b7676d3e71ca2183587a84b0183b81340d1e5230814caa",
+ "how": "a whole part of the page, rendered from the PDF at 864 dots an inch, nothing set anew"
+}

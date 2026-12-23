@@ -1,0 +1,35 @@
+{
+ "sha256": "8543d72adfc7a195a87fa1f67b805fe8f96b903a299d22285e930e9b8f3a0a00",
+ "document": "PAC for Good, FEC Form 3X, filing 2053516, page 62 of the PDF, receipt A",
+ "page": 62,
+ "box": [
+  2722,
+  3394,
+  4680,
+  3825
+ ],
+ "words": "Aggregate Year-to-Date 581000.00",
+ "marked_words": "581000.00",
+ "marks": [
+  [
+   1211,
+   194,
+   1697,
+   334
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1958,
+   431
+  ]
+ ],
+ "row_words": [
+  "Aggregate Year-to-Date 581000.00"
+ ],
+ "address": "https://docquery.fec.gov/pdf/221/202612029945827221/202612029945827221.pdf",
+ "page_sha256": "1d35a078ceb91016e4b7676d3e71ca2183587a84b0183b81340d1e5230814caa",
+ "how": "a whole part of the page, rendered from the PDF at 864 dots an inch, nothing set anew"
+}

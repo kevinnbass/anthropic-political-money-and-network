@@ -1,0 +1,80 @@
+{
+ "card": {
+  "title": [
+   "Every new House Democrat has campaign",
+   "money from people at Anthropic"
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "“New” means never in the House before, by the Clerk's list of December 17, 2026. Gifts to a member's own",
+   "campaign or PAC, January 1, 2025 to November 23, 2026, from people who name Anthropic as their employer.",
+   "It's their own money, it's legal, and the form gives no reason. Without that one researcher it would be 51. By the",
+   "same count people at Google gave to 67 of the 74, at OpenAI to 35. One of the 33 had ads from a super PAC",
+   "funded mostly by Public First Action. No filing says whose money paid for them.",
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21."
+  ]
+ },
+ "picture": {
+  "kind": "newhouse",
+  "table": "new_democrats",
+  "tables": [
+   "new_democrats",
+   "new_republicans"
+  ],
+  "high": 3600,
+  "title_size": 134,
+  "election": "2026-11-03",
+  "day": "2026-11-13",
+  "groups": [
+   {
+    "table": "new_democrats",
+    "first": "first_gift",
+    "name": "New Democrats",
+    "big": "74 of 74"
+   },
+   {
+    "table": "new_republicans",
+    "sum": "net_usd",
+    "name": "New Republicans",
+    "big": "0 of 33"
+   }
+  ],
+  "parts": [
+   {
+    "head": "50 by Election Day",
+    "under": [
+     "November 3, 2026"
+    ],
+    "color": "#dd9474"
+   },
+   {
+    "head": "24 ten days later",
+    "under": [
+     "One AI researcher",
+     "gave to all of them"
+    ],
+    "color": "#9a3e20"
+   }
+  ],
+  "empty": "Not one gift",
+  "print": {
+   "cuts": [
+    [
+     "CUT_employer",
+     "CUT_job"
+    ],
+    [
+     "CUT_day",
+     "CUT_sum"
+    ],
+    [
+     "CUT_for",
+     "CUT_all"
+    ]
+   ],
+   "label": "That day the researcher gave to 83 House Democrats, $581,000 in all",
+   "beneath": "One of the 166 gifts, in the report to the Federal Election Commission"
+  }
+ }
+}

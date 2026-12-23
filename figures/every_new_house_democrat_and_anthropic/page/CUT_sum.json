@@ -1,0 +1,28 @@
+{
+ "sha256": "1c6022755ae8b02290cda6d02a2771e69cccad80ba91a9b17a7848b658fca72a",
+ "document": "PAC for Good, FEC Form 3X, filing 2053516, page 62 of the PDF, receipt A",
+ "page": 62,
+ "box": [
+  4880,
+  2533,
+  6840,
+  2962
+ ],
+ "words": "Amount of Each Receipt this Period 3500.00",
+ "marked_words": "",
+ "marks": [],
+ "rows": [
+  [
+   0,
+   0,
+   1960,
+   429
+  ]
+ ],
+ "row_words": [
+  "Amount of Each Receipt this Period 3500.00"
+ ],
+ "address": "https://docquery.fec.gov/pdf/221/202612029945827221/202612029945827221.pdf",
+ "page_sha256": "1d35a078ceb91016e4b7676d3e71ca2183587a84b0183b81340d1e5230814caa",
+ "how": "a whole part of the page, rendered from the PDF at 864 dots an inch, nothing set anew"
+}

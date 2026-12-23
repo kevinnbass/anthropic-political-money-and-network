@@ -1,0 +1,7 @@
+source_id	what	address	saved	sha256_of_the_saved_file
+S1	PAC for Good (C00768887), report to the Federal Election Commission, filing 2053516, received December 2, 2026, 11 PM Eastern time	https://docquery.fec.gov/pdf/221/202612029945827221/202612029945827221.pdf	Dec. 23, 2026	1d35a078ceb91016e4b7676d3e71ca2183587a84b0183b81340d1e5230814caa
+S2	Clerk of the House, list of the members-elect of the 120th Congress, December 17, 2026	https://clerk.house.gov/xml/lists/unofficial-120-member-elect-data.xml	Dec. 23, 2026	98479e3e8899a7bbe22b59d5b78cdaf1d559f824ce7fe2b1fa77a119d95104b1
+S3	Federal Election Commission, search of gifts by employer Anthropic, 2025 and 2026, 4,461 rows	https://www.fec.gov/data/receipts/individual-contributions/?contributor_employer=anthropic&two_year_transaction_period=2026	Dec. 23, 2026	882482c96433fe7f098240aa96ab18e10c73663c00e5551c67f88a687ac2e3d3
+S4	SAFE AI Act, discussion draft of Reps. Beyer, Jacobs and Maloy, December 2, 2026	https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf	Dec. 9, 2026	5f3b7d44aa7e2bd7aea572c2a88c0f3cb94e5878b545f15b9853192ed29c3f6f
+S5	Dario Amodei, We Must Pace the Frontier, Part 2, November 2026	https://darioamodei.com/post/we-must-pace-the-frontier-part-2	Dec. 23, 2026	4ebbc9650b890668b79f4442a4e9d87412999f60d5292cbe38f7b261e734ca73
+S6	Anthropic, prospectus, Form 424(b)(4), filed November 19, 2026	https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm	Dec. 4, 2026	b0936702c0c543b21d527c669731bb2ef30d9372742f1b16bc3174ab03a6af55

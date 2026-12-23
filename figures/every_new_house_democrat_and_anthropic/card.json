@@ -1,0 +1,1357 @@
+{
+ "card": {
+  "beneath": "One of the 166 gifts, in the report to the Federal Election Commission",
+  "columns": 2,
+  "cuts": [
+   {
+    "address": "https://docquery.fec.gov/pdf/221/202612029945827221/202612029945827221.pdf",
+    "cut": "CUT_employer",
+    "marks": [
+     [
+      2,
+      160,
+      429,
+      275
+     ]
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      1501,
+      277
+     ]
+    ],
+    "says": "Name of Employer (for Individual) Anthropic"
+   },
+   {
+    "address": "https://docquery.fec.gov/pdf/221/202612029945827221/202612029945827221.pdf",
+    "cut": "CUT_job",
+    "marks": [],
+    "rows": [
+     [
+      0,
+      0,
+      1165,
+      254
+     ]
+    ],
+    "says": "Occupation (for Individual) AI Researcher"
+   },
+   {
+    "address": "https://docquery.fec.gov/pdf/221/202612029945827221/202612029945827221.pdf",
+    "cut": "CUT_day",
+    "marks": [],
+    "rows": [
+     [
+      0,
+      0,
+      1785,
+      452
+     ]
+    ],
+    "says": "Date of Receipt M M / D D / Y Y Y Y 11 13 2026"
+   },
+   {
+    "address": "https://docquery.fec.gov/pdf/221/202612029945827221/202612029945827221.pdf",
+    "cut": "CUT_sum",
+    "marks": [],
+    "rows": [
+     [
+      0,
+      0,
+      1960,
+      429
+     ]
+    ],
+    "says": "Amount of Each Receipt this Period 3500.00"
+   },
+   {
+    "address": "https://docquery.fec.gov/pdf/221/202612029945827221/202612029945827221.pdf",
+    "cut": "CUT_for",
+    "marks": [],
+    "rows": [
+     [
+      0,
+      0,
+      1782,
+      120
+     ]
+    ],
+    "says": "Earmarked for Adrian Boafo for Congress"
+   },
+   {
+    "address": "https://docquery.fec.gov/pdf/221/202612029945827221/202612029945827221.pdf",
+    "cut": "CUT_all",
+    "marks": [
+     [
+      1211,
+      194,
+      1697,
+      334
+     ]
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      1958,
+      431
+     ]
+    ],
+    "says": "Aggregate Year-to-Date 581000.00"
+   }
+  ],
+  "early": 50,
+  "empty": "Not one gift",
+  "foot": [
+   "“New” means never in the House before, by the Clerk’s list of December 17, 2026. Gifts to a member’s own",
+   "campaign or PAC, January 1, 2025 to November 23, 2026, from people who name Anthropic as their employer.",
+   "It’s their own money, it’s legal, and the form gives no reason. Without that one researcher it would be 51. By the",
+   "same count people at Google gave to 67 of the 74, at OpenAI to 35. One of the 33 had ads from a super PAC",
+   "funded mostly by Public First Action. No filing says whose money paid for them.",
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21."
+  ],
+  "foot_size": 56,
+  "groups": [
+   {
+    "big": "74 of 74",
+    "name": "New Democrats"
+   },
+   {
+    "big": "0 of 33",
+    "name": "New Republicans"
+   }
+  ],
+  "high": 3600,
+  "kind": "newhouse",
+  "label": "That day the researcher gave to 83 House Democrats, $581,000 in all",
+  "late": 24,
+  "none": 33,
+  "parts": [
+   {
+    "color": "#dd9474",
+    "head": "50 by Election Day",
+    "under": [
+     "November 3, 2026"
+    ]
+   },
+   {
+    "color": "#9a3e20",
+    "head": "24 ten days later",
+    "under": [
+     "One AI researcher",
+     "gave to all of them"
+    ]
+   }
+  ],
+  "title": [
+   "Every new House Democrat has campaign",
+   "money from people at Anthropic"
+  ],
+  "title_size": 134,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2736,
+    252
+   ],
+   "text": "Every new House Democrat has campaign"
+  },
+  {
+   "box": [
+    130,
+    286,
+    2123,
+    412
+   ],
+   "text": "money from people at Anthropic"
+  },
+  {
+   "box": [
+    130,
+    3425,
+    2750,
+    3485
+   ],
+   "text": "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21."
+  },
+  {
+   "box": [
+    130,
+    3346,
+    2054,
+    3399
+   ],
+   "text": "funded mostly by Public First Action. No filing says whose money paid for them."
+  },
+  {
+   "box": [
+    130,
+    3265,
+    2760,
+    3320
+   ],
+   "text": "same count people at Google gave to 67 of the 74, at OpenAI to 35. One of the 33 had ads from a super PAC"
+  },
+  {
+   "box": [
+    130,
+    3185,
+    2792,
+    3239
+   ],
+   "text": "It’s their own money, it’s legal, and the form gives no reason. Without that one researcher it would be 51. By the"
+  },
+  {
+   "box": [
+    130,
+    3104,
+    2803,
+    3159
+   ],
+   "text": "campaign or PAC, January 1, 2025 to November 23, 2026, from people who name Anthropic as their employer."
+  },
+  {
+   "box": [
+    130,
+    3024,
+    2684,
+    3078
+   ],
+   "text": "“New” means never in the House before, by the Clerk’s list of December 17, 2026. Gifts to a member’s own"
+  },
+  {
+   "box": [
+    130,
+    491,
+    751,
+    553
+   ],
+   "text": "New Democrats"
+  },
+  {
+   "box": [
+    130,
+    603,
+    1113,
+    789
+   ],
+   "text": "74 of 74"
+  },
+  {
+   "box": [
+    2044,
+    490,
+    2715,
+    569
+   ],
+   "text": "New Republicans"
+  },
+  {
+   "box": [
+    2044,
+    606,
+    2869,
+    789
+   ],
+   "text": "0 of 33"
+  },
+  {
+   "box": [
+    130,
+    1476,
+    764,
+    1545
+   ],
+   "text": "50 by Election Day"
+  },
+  {
+   "box": [
+    130,
+    1563,
+    668,
+    1621
+   ],
+   "text": "November 3, 2026"
+  },
+  {
+   "box": [
+    1330,
+    1476,
+    1898,
+    1545
+   ],
+   "text": "24 ten days later"
+  },
+  {
+   "box": [
+    1330,
+    1563,
+    1847,
+    1613
+   ],
+   "text": "One AI researcher"
+  },
+  {
+   "box": [
+    1330,
+    1646,
+    1855,
+    1708
+   ],
+   "text": "gave to all of them"
+  },
+  {
+   "box": [
+    2044,
+    1476,
+    2441,
+    1546
+   ],
+   "text": "Not one gift"
+  },
+  {
+   "box": [
+    130,
+    1786,
+    2474,
+    1864
+   ],
+   "text": "That day the researcher gave to 83 House Democrats, $581,000 in all"
+  },
+  {
+   "box": [
+    130,
+    1887,
+    2092,
+    1950
+   ],
+   "text": "One of the 166 gifts, in the report to the Federal Election Commission"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    858,
+    236,
+    964
+   ],
+   "name": "new Democrat 1"
+  },
+  {
+   "box": [
+    130,
+    978,
+    236,
+    1084
+   ],
+   "name": "new Democrat 2"
+  },
+  {
+   "box": [
+    130,
+    1098,
+    236,
+    1204
+   ],
+   "name": "new Democrat 3"
+  },
+  {
+   "box": [
+    130,
+    1218,
+    236,
+    1324
+   ],
+   "name": "new Democrat 4"
+  },
+  {
+   "box": [
+    130,
+    1338,
+    236,
+    1444
+   ],
+   "name": "new Democrat 5"
+  },
+  {
+   "box": [
+    250,
+    858,
+    356,
+    964
+   ],
+   "name": "new Democrat 6"
+  },
+  {
+   "box": [
+    250,
+    978,
+    356,
+    1084
+   ],
+   "name": "new Democrat 7"
+  },
+  {
+   "box": [
+    250,
+    1098,
+    356,
+    1204
+   ],
+   "name": "new Democrat 8"
+  },
+  {
+   "box": [
+    250,
+    1218,
+    356,
+    1324
+   ],
+   "name": "new Democrat 9"
+  },
+  {
+   "box": [
+    250,
+    1338,
+    356,
+    1444
+   ],
+   "name": "new Democrat 10"
+  },
+  {
+   "box": [
+    370,
+    858,
+    476,
+    964
+   ],
+   "name": "new Democrat 11"
+  },
+  {
+   "box": [
+    370,
+    978,
+    476,
+    1084
+   ],
+   "name": "new Democrat 12"
+  },
+  {
+   "box": [
+    370,
+    1098,
+    476,
+    1204
+   ],
+   "name": "new Democrat 13"
+  },
+  {
+   "box": [
+    370,
+    1218,
+    476,
+    1324
+   ],
+   "name": "new Democrat 14"
+  },
+  {
+   "box": [
+    370,
+    1338,
+    476,
+    1444
+   ],
+   "name": "new Democrat 15"
+  },
+  {
+   "box": [
+    490,
+    858,
+    596,
+    964
+   ],
+   "name": "new Democrat 16"
+  },
+  {
+   "box": [
+    490,
+    978,
+    596,
+    1084
+   ],
+   "name": "new Democrat 17"
+  },
+  {
+   "box": [
+    490,
+    1098,
+    596,
+    1204
+   ],
+   "name": "new Democrat 18"
+  },
+  {
+   "box": [
+    490,
+    1218,
+    596,
+    1324
+   ],
+   "name": "new Democrat 19"
+  },
+  {
+   "box": [
+    490,
+    1338,
+    596,
+    1444
+   ],
+   "name": "new Democrat 20"
+  },
+  {
+   "box": [
+    610,
+    858,
+    716,
+    964
+   ],
+   "name": "new Democrat 21"
+  },
+  {
+   "box": [
+    610,
+    978,
+    716,
+    1084
+   ],
+   "name": "new Democrat 22"
+  },
+  {
+   "box": [
+    610,
+    1098,
+    716,
+    1204
+   ],
+   "name": "new Democrat 23"
+  },
+  {
+   "box": [
+    610,
+    1218,
+    716,
+    1324
+   ],
+   "name": "new Democrat 24"
+  },
+  {
+   "box": [
+    610,
+    1338,
+    716,
+    1444
+   ],
+   "name": "new Democrat 25"
+  },
+  {
+   "box": [
+    730,
+    858,
+    836,
+    964
+   ],
+   "name": "new Democrat 26"
+  },
+  {
+   "box": [
+    730,
+    978,
+    836,
+    1084
+   ],
+   "name": "new Democrat 27"
+  },
+  {
+   "box": [
+    730,
+    1098,
+    836,
+    1204
+   ],
+   "name": "new Democrat 28"
+  },
+  {
+   "box": [
+    730,
+    1218,
+    836,
+    1324
+   ],
+   "name": "new Democrat 29"
+  },
+  {
+   "box": [
+    730,
+    1338,
+    836,
+    1444
+   ],
+   "name": "new Democrat 30"
+  },
+  {
+   "box": [
+    850,
+    858,
+    956,
+    964
+   ],
+   "name": "new Democrat 31"
+  },
+  {
+   "box": [
+    850,
+    978,
+    956,
+    1084
+   ],
+   "name": "new Democrat 32"
+  },
+  {
+   "box": [
+    850,
+    1098,
+    956,
+    1204
+   ],
+   "name": "new Democrat 33"
+  },
+  {
+   "box": [
+    850,
+    1218,
+    956,
+    1324
+   ],
+   "name": "new Democrat 34"
+  },
+  {
+   "box": [
+    850,
+    1338,
+    956,
+    1444
+   ],
+   "name": "new Democrat 35"
+  },
+  {
+   "box": [
+    970,
+    858,
+    1076,
+    964
+   ],
+   "name": "new Democrat 36"
+  },
+  {
+   "box": [
+    970,
+    978,
+    1076,
+    1084
+   ],
+   "name": "new Democrat 37"
+  },
+  {
+   "box": [
+    970,
+    1098,
+    1076,
+    1204
+   ],
+   "name": "new Democrat 38"
+  },
+  {
+   "box": [
+    970,
+    1218,
+    1076,
+    1324
+   ],
+   "name": "new Democrat 39"
+  },
+  {
+   "box": [
+    970,
+    1338,
+    1076,
+    1444
+   ],
+   "name": "new Democrat 40"
+  },
+  {
+   "box": [
+    1090,
+    858,
+    1196,
+    964
+   ],
+   "name": "new Democrat 41"
+  },
+  {
+   "box": [
+    1090,
+    978,
+    1196,
+    1084
+   ],
+   "name": "new Democrat 42"
+  },
+  {
+   "box": [
+    1090,
+    1098,
+    1196,
+    1204
+   ],
+   "name": "new Democrat 43"
+  },
+  {
+   "box": [
+    1090,
+    1218,
+    1196,
+    1324
+   ],
+   "name": "new Democrat 44"
+  },
+  {
+   "box": [
+    1090,
+    1338,
+    1196,
+    1444
+   ],
+   "name": "new Democrat 45"
+  },
+  {
+   "box": [
+    1210,
+    858,
+    1316,
+    964
+   ],
+   "name": "new Democrat 46"
+  },
+  {
+   "box": [
+    1210,
+    978,
+    1316,
+    1084
+   ],
+   "name": "new Democrat 47"
+  },
+  {
+   "box": [
+    1210,
+    1098,
+    1316,
+    1204
+   ],
+   "name": "new Democrat 48"
+  },
+  {
+   "box": [
+    1210,
+    1218,
+    1316,
+    1324
+   ],
+   "name": "new Democrat 49"
+  },
+  {
+   "box": [
+    1210,
+    1338,
+    1316,
+    1444
+   ],
+   "name": "new Democrat 50"
+  },
+  {
+   "box": [
+    1330,
+    858,
+    1436,
+    964
+   ],
+   "name": "new Democrat 51"
+  },
+  {
+   "box": [
+    1330,
+    978,
+    1436,
+    1084
+   ],
+   "name": "new Democrat 52"
+  },
+  {
+   "box": [
+    1330,
+    1098,
+    1436,
+    1204
+   ],
+   "name": "new Democrat 53"
+  },
+  {
+   "box": [
+    1330,
+    1218,
+    1436,
+    1324
+   ],
+   "name": "new Democrat 54"
+  },
+  {
+   "box": [
+    1330,
+    1338,
+    1436,
+    1444
+   ],
+   "name": "new Democrat 55"
+  },
+  {
+   "box": [
+    1450,
+    858,
+    1556,
+    964
+   ],
+   "name": "new Democrat 56"
+  },
+  {
+   "box": [
+    1450,
+    978,
+    1556,
+    1084
+   ],
+   "name": "new Democrat 57"
+  },
+  {
+   "box": [
+    1450,
+    1098,
+    1556,
+    1204
+   ],
+   "name": "new Democrat 58"
+  },
+  {
+   "box": [
+    1450,
+    1218,
+    1556,
+    1324
+   ],
+   "name": "new Democrat 59"
+  },
+  {
+   "box": [
+    1450,
+    1338,
+    1556,
+    1444
+   ],
+   "name": "new Democrat 60"
+  },
+  {
+   "box": [
+    1570,
+    858,
+    1676,
+    964
+   ],
+   "name": "new Democrat 61"
+  },
+  {
+   "box": [
+    1570,
+    978,
+    1676,
+    1084
+   ],
+   "name": "new Democrat 62"
+  },
+  {
+   "box": [
+    1570,
+    1098,
+    1676,
+    1204
+   ],
+   "name": "new Democrat 63"
+  },
+  {
+   "box": [
+    1570,
+    1218,
+    1676,
+    1324
+   ],
+   "name": "new Democrat 64"
+  },
+  {
+   "box": [
+    1570,
+    1338,
+    1676,
+    1444
+   ],
+   "name": "new Democrat 65"
+  },
+  {
+   "box": [
+    1690,
+    858,
+    1796,
+    964
+   ],
+   "name": "new Democrat 66"
+  },
+  {
+   "box": [
+    1690,
+    978,
+    1796,
+    1084
+   ],
+   "name": "new Democrat 67"
+  },
+  {
+   "box": [
+    1690,
+    1098,
+    1796,
+    1204
+   ],
+   "name": "new Democrat 68"
+  },
+  {
+   "box": [
+    1690,
+    1218,
+    1796,
+    1324
+   ],
+   "name": "new Democrat 69"
+  },
+  {
+   "box": [
+    1690,
+    1338,
+    1796,
+    1444
+   ],
+   "name": "new Democrat 70"
+  },
+  {
+   "box": [
+    1810,
+    858,
+    1916,
+    964
+   ],
+   "name": "new Democrat 71"
+  },
+  {
+   "box": [
+    1810,
+    978,
+    1916,
+    1084
+   ],
+   "name": "new Democrat 72"
+  },
+  {
+   "box": [
+    1810,
+    1098,
+    1916,
+    1204
+   ],
+   "name": "new Democrat 73"
+  },
+  {
+   "box": [
+    1810,
+    1218,
+    1916,
+    1324
+   ],
+   "name": "new Democrat 74"
+  },
+  {
+   "box": [
+    2044,
+    858,
+    2150,
+    964
+   ],
+   "name": "new Republican 1"
+  },
+  {
+   "box": [
+    2044,
+    978,
+    2150,
+    1084
+   ],
+   "name": "new Republican 2"
+  },
+  {
+   "box": [
+    2044,
+    1098,
+    2150,
+    1204
+   ],
+   "name": "new Republican 3"
+  },
+  {
+   "box": [
+    2044,
+    1218,
+    2150,
+    1324
+   ],
+   "name": "new Republican 4"
+  },
+  {
+   "box": [
+    2044,
+    1338,
+    2150,
+    1444
+   ],
+   "name": "new Republican 5"
+  },
+  {
+   "box": [
+    2164,
+    858,
+    2270,
+    964
+   ],
+   "name": "new Republican 6"
+  },
+  {
+   "box": [
+    2164,
+    978,
+    2270,
+    1084
+   ],
+   "name": "new Republican 7"
+  },
+  {
+   "box": [
+    2164,
+    1098,
+    2270,
+    1204
+   ],
+   "name": "new Republican 8"
+  },
+  {
+   "box": [
+    2164,
+    1218,
+    2270,
+    1324
+   ],
+   "name": "new Republican 9"
+  },
+  {
+   "box": [
+    2164,
+    1338,
+    2270,
+    1444
+   ],
+   "name": "new Republican 10"
+  },
+  {
+   "box": [
+    2284,
+    858,
+    2390,
+    964
+   ],
+   "name": "new Republican 11"
+  },
+  {
+   "box": [
+    2284,
+    978,
+    2390,
+    1084
+   ],
+   "name": "new Republican 12"
+  },
+  {
+   "box": [
+    2284,
+    1098,
+    2390,
+    1204
+   ],
+   "name": "new Republican 13"
+  },
+  {
+   "box": [
+    2284,
+    1218,
+    2390,
+    1324
+   ],
+   "name": "new Republican 14"
+  },
+  {
+   "box": [
+    2284,
+    1338,
+    2390,
+    1444
+   ],
+   "name": "new Republican 15"
+  },
+  {
+   "box": [
+    2404,
+    858,
+    2510,
+    964
+   ],
+   "name": "new Republican 16"
+  },
+  {
+   "box": [
+    2404,
+    978,
+    2510,
+    1084
+   ],
+   "name": "new Republican 17"
+  },
+  {
+   "box": [
+    2404,
+    1098,
+    2510,
+    1204
+   ],
+   "name": "new Republican 18"
+  },
+  {
+   "box": [
+    2404,
+    1218,
+    2510,
+    1324
+   ],
+   "name": "new Republican 19"
+  },
+  {
+   "box": [
+    2404,
+    1338,
+    2510,
+    1444
+   ],
+   "name": "new Republican 20"
+  },
+  {
+   "box": [
+    2524,
+    858,
+    2630,
+    964
+   ],
+   "name": "new Republican 21"
+  },
+  {
+   "box": [
+    2524,
+    978,
+    2630,
+    1084
+   ],
+   "name": "new Republican 22"
+  },
+  {
+   "box": [
+    2524,
+    1098,
+    2630,
+    1204
+   ],
+   "name": "new Republican 23"
+  },
+  {
+   "box": [
+    2524,
+    1218,
+    2630,
+    1324
+   ],
+   "name": "new Republican 24"
+  },
+  {
+   "box": [
+    2524,
+    1338,
+    2630,
+    1444
+   ],
+   "name": "new Republican 25"
+  },
+  {
+   "box": [
+    2644,
+    858,
+    2750,
+    964
+   ],
+   "name": "new Republican 26"
+  },
+  {
+   "box": [
+    2644,
+    978,
+    2750,
+    1084
+   ],
+   "name": "new Republican 27"
+  },
+  {
+   "box": [
+    2644,
+    1098,
+    2750,
+    1204
+   ],
+   "name": "new Republican 28"
+  },
+  {
+   "box": [
+    2644,
+    1218,
+    2750,
+    1324
+   ],
+   "name": "new Republican 29"
+  },
+  {
+   "box": [
+    2644,
+    1338,
+    2750,
+    1444
+   ],
+   "name": "new Republican 30"
+  },
+  {
+   "box": [
+    2764,
+    858,
+    2870,
+    964
+   ],
+   "name": "new Republican 31"
+  },
+  {
+   "box": [
+    2764,
+    978,
+    2870,
+    1084
+   ],
+   "name": "new Republican 32"
+  },
+  {
+   "box": [
+    2764,
+    1098,
+    2870,
+    1204
+   ],
+   "name": "new Republican 33"
+  },
+  {
+   "box": [
+    130,
+    1972,
+    1433,
+    2201
+   ],
+   "name": "CUT_employer"
+  },
+  {
+   "box": [
+    1445,
+    1972,
+    2870,
+    2201
+   ],
+   "name": "CUT_job"
+  },
+  {
+   "box": [
+    130,
+    2213,
+    1433,
+    2564
+   ],
+   "name": "CUT_day"
+  },
+  {
+   "box": [
+    1445,
+    2213,
+    2870,
+    2564
+   ],
+   "name": "CUT_sum"
+  },
+  {
+   "box": [
+    130,
+    2576,
+    1433,
+    2912
+   ],
+   "name": "CUT_for"
+  },
+  {
+   "box": [
+    1445,
+    2576,
+    2870,
+    2912
+   ],
+   "name": "CUT_all"
+  }
+ ],
+ "size": 1
+}

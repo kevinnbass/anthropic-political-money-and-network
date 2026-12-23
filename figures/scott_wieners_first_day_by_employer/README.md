@@ -7,7 +7,7 @@ On October 22, 2025 Scott Wiener, the author of California's AI safety law, [ann
 **It is their own money, and it is legal.** No employer gave anything. The givers told the campaign where they work, and this page sorts the gifts by that answer.
 
 - **The tables:** [every gift of the day](tables/gifts_of_the_day.tsv), [the day by employer](tables/by_employer.tsv), [the 20 employers that are counted, each in its own words](tables/employers_counted.tsv), [the grants of Open Philanthropy to them](tables/open_philanthropy_grants_by_that_day.tsv), [the passages quoted](tables/quotations.tsv).
-- **All gifts of people at Anthropic to this campaign:** [the 86 gifts](tables/gifts_from_people_at_anthropic.tsv), [who got the most](tables/most_from_people_at_anthropic.tsv), [the gifts to joint funds](tables/gifts_to_joint_funds.tsv).
+- **All gifts of people at Anthropic to this campaign:** [the 86 gifts](tables/gifts_from_people_at_anthropic.tsv) since January 1, 2025, [who got the most](tables/most_from_people_at_anthropic.tsv), [the gifts to joint funds](tables/gifts_to_joint_funds.tsv).
 - **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256.
 - **What it does not show:** [LIMITS.md](LIMITS.md).
 
@@ -85,7 +85,7 @@ Wiener does not name anybody from these dinners, and the list of gifts does not 
 
 ## People at Anthropic, all gifts so far
 
-In the reports received through December 9, 2026 people who name Anthropic as their employer have given Wiener's campaign $225,829, in 86 gifts from 50 people. No campaign of anybody else who will sit in the new Congress got more from them:
+From January 1, 2025 to November 23, 2026, by the reports received through December 9, 2026, people who name Anthropic as their employer have given Wiener's campaign $225,829, in 86 gifts from 50 people. No campaign of anybody else who will sit in the new Congress got more from them:
 
 | | To the campaign | Given to joint funds | The most of it that can have reached the campaign | Together |
 | --- | ---: | ---: | ---: | ---: |
@@ -95,11 +95,15 @@ In the reports received through December 9, 2026 people who name Anthropic as th
 | Jon Ossoff, Senate, Georgia | 5,940 | 212,999 | 87,000 | 92,940 |
 | Pete Ricketts, Senate, Nebraska | 14,500 | 200,000 | 63,000 | 77,500 |
 
+The campaign's [first report](https://docquery.fec.gov/dcdev/posted/1956518.fec) goes back to 2023 and has two more gifts from people at Anthropic, $3,300 each: one of June 28, 2023, and one of June 12, 2023 that was paid back on August 13, 2023.
+
 A joint fund splits each gift between a campaign and other committees, often the party. One person may give one campaign [$3,500 for each election](https://www.fec.gov/help-candidates-and-committees/candidate-taking-receipts/contribution-limits/), $7,000 for the primary and the general election of 2026. The third column counts for each giver no more than was left under that limit. Wiener is first even so, but for Rutinel it is close at that limit. Rutinel's [own](https://docquery.fec.gov/dcdev/posted/2026990.fec) [reports](https://docquery.fec.gov/dcdev/posted/2059129.fec) name the givers behind the money from joint funds, and among them is one person at Anthropic, with $3,500.
 
 ## Who told part of it
 
 The San Francisco Standard had the total two days later, the campaign "announced it had raised more than $730,000 in its first day" ([The Standard](https://sfstandard.com/2025/10/24/scott-wiener-raises-730k-first-day-campaign-nancy-pelosi/)). Mission Local wrote after the election: "Scott Wiener was the AI-safety world's congressional pick." ([Mission Local](https://missionlocal.org/2026/11/scott-wiener-ai-regulation-congress-anthropic-openai/)). The first day sorted by employer was not found anywhere.
+
+Corrected on Dec. 23, 2026: the sum of $225,829, the 86 gifts and the 50 people are for the time since January 1, 2025. The page had not said so, and two gifts of June 2023 were missing from it. No table and no other number changed.
 
 ## Check it
 

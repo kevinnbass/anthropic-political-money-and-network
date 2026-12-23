@@ -1,0 +1,28 @@
+{
+ "sha256": "61131521a7d89230b802b913e424f7cf568b972fa61471eb9f89e24f5dd68690",
+ "document": "PAC for Good, FEC Form 3X, filing 2053516, page 62 of the PDF, receipt A",
+ "page": 62,
+ "box": [
+  4882,
+  1933,
+  6667,
+  2385
+ ],
+ "words": "Date of Receipt M M / D D / Y Y Y Y 11 13 2026",
+ "marked_words": "",
+ "marks": [],
+ "rows": [
+  [
+   0,
+   0,
+   1785,
+   452
+  ]
+ ],
+ "row_words": [
+  "Date of Receipt M M / D D / Y Y Y Y 11 13 2026"
+ ],
+ "address": "https://docquery.fec.gov/pdf/221/202612029945827221/202612029945827221.pdf",
+ "page_sha256": "1d35a078ceb91016e4b7676d3e71ca2183587a84b0183b81340d1e5230814caa",
+ "how": "a whole part of the page, rendered from the PDF at 864 dots an inch, nothing set anew"
+}
