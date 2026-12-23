@@ -1,0 +1,42 @@
+{
+ "sha256": "d5c2c0290219f832cc8fe6d54816ddfbb9056d1b9effc41b0896dac1e8143e95",
+ "document": "Advisory Committee on Business Appointments, letter to Rishi Sunak, September 2025",
+ "box": [
+  25,
+  686,
+  4277,
+  1019
+ ],
+ "words": "introduced initiatives and policies that could be seen as beneficial to a company such as Anthropic, directly or indirectly.",
+ "marked_words": "beneficial to a company such as Anthropic,",
+ "marks": [
+  [
+   44,
+   201,
+   2836,
+   330
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3713,
+   131
+  ],
+  [
+   0,
+   199,
+   4252,
+   333
+  ]
+ ],
+ "row_words": [
+  "introduced initiatives and policies that could be seen as",
+  "beneficial to a company such as Anthropic, directly or indirectly."
+ ],
+ "address": "https://www.gov.uk/government/publications/sunak-rishi-prime-minister-acoba-advice/advice-letter-rishi-sunak-senior-advisor-anthropic-pbc",
+ "page_sha256": "5458ca5eed96cd4e2d2ac0a126ea16342f6d2be31437f1e1c996d0bd64882f33",
+ "seen": "2026-12-23T13:43:16Z",
+ "how": "two lines of one paragraph at a width of 548 pixels"
+}

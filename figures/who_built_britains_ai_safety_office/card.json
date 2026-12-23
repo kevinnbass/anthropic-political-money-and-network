@@ -1,0 +1,505 @@
+{
+ "card": {
+  "colors": {
+   "company": "#c96442",
+   "job": "#dd9474",
+   "other": "#77736a",
+   "set_up": "#dfe6e4"
+  },
+  "company": "Anthropic",
+  "foot": [
+   "All of it is allowed. The same letter says that Sunak’s job can’t reasonably be seen as a reward, and the pay goes",
+   "to charity. We found nothing that says what Booth-Smith did for the office, so the chief of staff isn’t counted",
+   "among the three. Hogarth is still its head. Christiano got no shares as a trustee."
+  ],
+  "foot_size": 56,
+  "heads": [
+   "They set it up, then went to Anthropic",
+   "Also there in 2023"
+  ],
+  "high": 3300,
+  "kind": "office",
+  "letter": {
+   "address": "https://www.gov.uk/government/publications/sunak-rishi-prime-minister-acoba-advice/advice-letter-rishi-sunak-senior-advisor-anthropic-pbc",
+   "label": [
+    "The government’s own committee to Rishi Sunak, September 2025:",
+    "The prime minister had …"
+   ],
+   "marks": [
+    [
+     44,
+     201,
+     2836,
+     330
+    ]
+   ],
+   "rows": [
+    [
+     0,
+     0,
+     3713,
+     131
+    ],
+    [
+     0,
+     199,
+     4252,
+     333
+    ]
+   ],
+   "says": "introduced initiatives and policies that could be seen as beneficial to a company such as Anthropic, directly or indirectly."
+  },
+  "people": [
+   {
+    "job": true,
+    "set_up": true,
+    "tie": "job, 2025",
+    "was": "prime minister, announced the office",
+    "who": "Rishi Sunak"
+   },
+   {
+    "job": true,
+    "set_up": true,
+    "tie": "job, 2026",
+    "was": "vice chair of its board of experts",
+    "who": "Matt Clifford"
+   },
+   {
+    "job": true,
+    "set_up": true,
+    "tie": "job, by 2026",
+    "was": "co-founder of the office",
+    "who": "Nitarshan Rajkumar"
+   },
+   {
+    "job": true,
+    "set_up": false,
+    "tie": "job, 2025",
+    "was": "the prime minister’s chief of staff",
+    "who": "Liam Booth-Smith"
+   },
+   {
+    "job": false,
+    "set_up": false,
+    "tie": "had stock, had to sell it",
+    "was": "head of the office",
+    "who": "Ian Hogarth"
+   },
+   {
+    "job": false,
+    "set_up": false,
+    "tie": "trustee until 2024",
+    "was": "on its board of experts",
+    "who": "Paul Christiano"
+   }
+  ],
+  "title": [
+   "Who built Britain’s",
+   "AI safety office"
+  ],
+  "title_size": 170,
+  "under": "",
+  "under_": "Three of the people who set it up went to work for Anthropic"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1545,
+    252
+   ],
+   "text": "Who built Britain’s"
+  },
+  {
+   "box": [
+    130,
+    286,
+    1315,
+    446
+   ],
+   "text": "AI safety office"
+  },
+  {
+   "box": [
+    130,
+    3131,
+    2031,
+    3185
+   ],
+   "text": "among the three. Hogarth is still its head. Christiano got no shares as a trustee."
+  },
+  {
+   "box": [
+    130,
+    3051,
+    2725,
+    3105
+   ],
+   "text": "to charity. We found nothing that says what Booth-Smith did for the office, so the chief of staff isn’t counted"
+  },
+  {
+   "box": [
+    130,
+    2971,
+    2824,
+    3025
+   ],
+   "text": "All of it is allowed. The same letter says that Sunak’s job can’t reasonably be seen as a reward, and the pay goes"
+  },
+  {
+   "box": [
+    130,
+    498,
+    2212,
+    572
+   ],
+   "text": "Three of the people who set it up went to work for Anthropic"
+  },
+  {
+   "box": [
+    130,
+    638,
+    1269,
+    700
+   ],
+   "text": "They set it up, then went to Anthropic"
+  },
+  {
+   "box": [
+    130,
+    1464,
+    687,
+    1514
+   ],
+   "text": "Also there in 2023"
+  },
+  {
+   "box": [
+    2360,
+    1437.0,
+    2820,
+    1532.0
+   ],
+   "text": "Anthropic"
+  },
+  {
+   "box": [
+    166,
+    754,
+    619,
+    817
+   ],
+   "text": "Rishi Sunak"
+  },
+  {
+   "box": [
+    166,
+    848,
+    1110,
+    904
+   ],
+   "text": "prime minister, announced the office"
+  },
+  {
+   "box": [
+    1692,
+    780,
+    1978,
+    842
+   ],
+   "text": "job, 2025"
+  },
+  {
+   "box": [
+    166,
+    990,
+    653,
+    1053
+   ],
+   "text": "Matt Clifford"
+  },
+  {
+   "box": [
+    166,
+    1084,
+    996,
+    1140
+   ],
+   "text": "vice chair of its board of experts"
+  },
+  {
+   "box": [
+    1692,
+    1016,
+    1979,
+    1078
+   ],
+   "text": "job, 2026"
+  },
+  {
+   "box": [
+    166,
+    1226,
+    932,
+    1305
+   ],
+   "text": "Nitarshan Rajkumar"
+  },
+  {
+   "box": [
+    166,
+    1320,
+    782,
+    1365
+   ],
+   "text": "co-founder of the office"
+  },
+  {
+   "box": [
+    1647,
+    1252,
+    2023,
+    1314
+   ],
+   "text": "job, by 2026"
+  },
+  {
+   "box": [
+    166,
+    1580,
+    872,
+    1643
+   ],
+   "text": "Liam Booth-Smith"
+  },
+  {
+   "box": [
+    166,
+    1674,
+    1009,
+    1730
+   ],
+   "text": "the prime minister’s chief of staff"
+  },
+  {
+   "box": [
+    1692,
+    1606,
+    1978,
+    1668
+   ],
+   "text": "job, 2025"
+  },
+  {
+   "box": [
+    166,
+    1817,
+    620,
+    1896
+   ],
+   "text": "Ian Hogarth"
+  },
+  {
+   "box": [
+    166,
+    1910,
+    620,
+    1955
+   ],
+   "text": "head of the office"
+  },
+  {
+   "box": [
+    1508,
+    1842,
+    2161,
+    1899
+   ],
+   "text": "had stock, had to sell it"
+  },
+  {
+   "box": [
+    166,
+    2052,
+    755,
+    2115
+   ],
+   "text": "Paul Christiano"
+  },
+  {
+   "box": [
+    166,
+    2146,
+    747,
+    2202
+   ],
+   "text": "on its board of experts"
+  },
+  {
+   "box": [
+    1581,
+    2077,
+    2089,
+    2127
+   ],
+   "text": "trustee until 2024"
+  },
+  {
+   "box": [
+    130,
+    2309,
+    2295,
+    2374
+   ],
+   "text": "The government’s own committee to Rishi Sunak, September 2025:"
+  },
+  {
+   "box": [
+    130,
+    2401,
+    893,
+    2466
+   ],
+   "text": "The prime minister had …"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    2310,
+    720,
+    2870,
+    2230
+   ],
+   "name": "the company"
+  },
+  {
+   "box": [
+    130,
+    720,
+    1360,
+    932
+   ],
+   "name": "box Rishi Sunak"
+  },
+  {
+   "box": [
+    1360,
+    850,
+    2310,
+    864
+   ],
+   "name": "line Rishi Sunak"
+  },
+  {
+   "box": [
+    130,
+    956,
+    1360,
+    1168
+   ],
+   "name": "box Matt Clifford"
+  },
+  {
+   "box": [
+    1360,
+    1086,
+    2310,
+    1100
+   ],
+   "name": "line Matt Clifford"
+  },
+  {
+   "box": [
+    130,
+    1192,
+    1360,
+    1404
+   ],
+   "name": "box Nitarshan Rajkumar"
+  },
+  {
+   "box": [
+    1360,
+    1322,
+    2310,
+    1336
+   ],
+   "name": "line Nitarshan Rajkumar"
+  },
+  {
+   "box": [
+    130,
+    1546,
+    1360,
+    1758
+   ],
+   "name": "box Liam Booth-Smith"
+  },
+  {
+   "box": [
+    1360,
+    1676,
+    2310,
+    1690
+   ],
+   "name": "line Liam Booth-Smith"
+  },
+  {
+   "box": [
+    130,
+    1782,
+    1360,
+    1994
+   ],
+   "name": "box Ian Hogarth"
+  },
+  {
+   "box": [
+    1360,
+    1912,
+    2310,
+    1918
+   ],
+   "name": "line Ian Hogarth"
+  },
+  {
+   "box": [
+    130,
+    2018,
+    1360,
+    2230
+   ],
+   "name": "box Paul Christiano"
+  },
+  {
+   "box": [
+    1360,
+    2148,
+    2310,
+    2154
+   ],
+   "name": "line Paul Christiano"
+  },
+  {
+   "box": [
+    130,
+    2492,
+    2529,
+    2603
+   ],
+   "name": "line 1 of the letter"
+  },
+  {
+   "box": [
+    130,
+    2611,
+    2870,
+    2724
+   ],
+   "name": "line 2 of the letter"
+  }
+ ],
+ "size": 1
+}

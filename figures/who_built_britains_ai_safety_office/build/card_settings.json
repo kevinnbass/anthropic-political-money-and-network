@@ -1,0 +1,91 @@
+{
+ "card": {
+  "title": [
+   "Who built Britain's",
+   "AI safety office"
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "All of it is allowed. The same letter says that Sunak's job can't reasonably be seen as a reward, and the pay goes",
+   "to charity. We found nothing that says what Booth-Smith did for the office, so the chief of staff isn't counted",
+   "among the three. Hogarth is still its head. Christiano got no shares as a trustee."
+  ]
+ },
+ "picture": {
+  "kind": "office",
+  "table": "people",
+  "tables": [
+   "people"
+  ],
+  "high": 3300,
+  "title_size": 170,
+  "three": "one_of_the_three_who_set_it_up_and_went_to_anthropic",
+  "company": "Anthropic",
+  "count": "Three of the people who set it up went to work for Anthropic",
+  "heads": [
+   "They set it up, then went to Anthropic",
+   "Also there in 2023"
+  ],
+  "colors": {
+   "company": "#c96442",
+   "job": "#dd9474",
+   "other": "#77736a",
+   "set_up": "#dfe6e4"
+  },
+  "people": [
+   {
+    "who": "Rishi Sunak",
+    "was": "prime minister, announced the office",
+    "tie": "job, 2025",
+    "year": "2025",
+    "job": true,
+    "set_up": true
+   },
+   {
+    "who": "Matt Clifford",
+    "was": "vice chair of its board of experts",
+    "tie": "job, 2026",
+    "year": "2026",
+    "job": true,
+    "set_up": true
+   },
+   {
+    "who": "Nitarshan Rajkumar",
+    "was": "co-founder of the office",
+    "tie": "job, by 2026",
+    "year": "2026",
+    "job": true,
+    "set_up": true
+   },
+   {
+    "who": "Liam Booth-Smith",
+    "was": "the prime minister's chief of staff",
+    "tie": "job, 2025",
+    "year": "2025",
+    "job": true,
+    "set_up": false
+   },
+   {
+    "who": "Ian Hogarth",
+    "was": "head of the office",
+    "tie": "had stock, had to sell it",
+    "year": "2023",
+    "job": false,
+    "set_up": false
+   },
+   {
+    "who": "Paul Christiano",
+    "was": "on its board of experts",
+    "tie": "trustee until 2024",
+    "year": "2024",
+    "job": false,
+    "set_up": false
+   }
+  ],
+  "letter": [
+   "The government's own committee to Rishi Sunak, September 2025:",
+   "The prime minister had …"
+  ]
+ }
+}
