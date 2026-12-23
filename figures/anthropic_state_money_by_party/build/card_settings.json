@@ -1,0 +1,58 @@
+{
+ "card": {
+  "title": [
+   "Anthropic gave to Democrats in California",
+   "and to Republicans in Tennessee and Florida"
+  ],
+  "under": "Company gifts to parties and politicians reported by Dec. 21, 2026",
+  "foot_size": 66,
+  "foot": [
+   "In Tennessee the money went through the company's own PAC. In Illinois, Georgia and",
+   "Washington State it gave to both parties. In California's legislature 55 Democrats and",
+   "no Republican got a check from Anthropic. Google gave to 66 Democrats and 18 Republicans",
+   "there. In Congress, Anthropic's PAC gave to 49 Republicans and 38 Democrats.",
+   "All of it is legal and in public filings."
+  ]
+ },
+ "picture": {
+  "kind": "states",
+  "table": "by_state",
+  "tables": [
+   "by_state"
+  ],
+  "high": 3320,
+  "title_size": 136,
+  "under_low": 89,
+  "sizes": {
+   "gap": 150,
+   "wide": 392,
+   "state": 172,
+   "runs": 96,
+   "number": 146,
+   "party": 69
+  },
+  "states": [
+   {
+    "state": "California",
+    "runs": [
+     "Democrats",
+     "run the state"
+    ]
+   },
+   {
+    "state": "Tennessee",
+    "runs": [
+     "Republicans",
+     "run the state"
+    ]
+   },
+   {
+    "state": "Florida",
+    "runs": [
+     "Republicans",
+     "run the state"
+    ]
+   }
+  ]
+ }
+}

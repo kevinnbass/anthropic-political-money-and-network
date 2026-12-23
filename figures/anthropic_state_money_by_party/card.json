@@ -1,0 +1,414 @@
+{
+ "card": {
+  "foot": [
+   "In Tennessee the money went through the company’s own PAC. In Illinois, Georgia and",
+   "Washington State it gave to both parties. In California’s legislature 55 Democrats and",
+   "no Republican got a check from Anthropic. Google gave to 66 Democrats and 18 Republicans",
+   "there. In Congress, Anthropic’s PAC gave to 49 Republicans and 38 Democrats.",
+   "All of it is legal and in public filings."
+  ],
+  "foot_size": 66,
+  "high": 3320,
+  "kind": "states",
+  "sizes": {
+   "gap": 150,
+   "number": 146,
+   "party": 69,
+   "runs": 96,
+   "state": 172,
+   "wide": 392
+  },
+  "states": [
+   {
+    "bars": [
+     {
+      "number": "$1,976,000",
+      "party": "Democrats",
+      "usd": 1976000
+     },
+     {
+      "number": "$0",
+      "party": "Republicans",
+      "usd": 0
+     }
+    ],
+    "runs": [
+     "Democrats",
+     "run the state"
+    ],
+    "state": "California"
+   },
+   {
+    "bars": [
+     {
+      "number": "$0",
+      "party": "Democrats",
+      "usd": 0
+     },
+     {
+      "number": "$530,000",
+      "party": "Republicans",
+      "usd": 530000
+     }
+    ],
+    "runs": [
+     "Republicans",
+     "run the state"
+    ],
+    "state": "Tennessee"
+   },
+   {
+    "bars": [
+     {
+      "number": "$0",
+      "party": "Democrats",
+      "usd": 0
+     },
+     {
+      "number": "$415,000",
+      "party": "Republicans",
+      "usd": 415000
+     }
+    ],
+    "runs": [
+     "Republicans",
+     "run the state"
+    ],
+    "state": "Florida"
+   }
+  ],
+  "title": [
+   "Anthropic gave to Democrats in California",
+   "and to Republicans in Tennessee and Florida"
+  ],
+  "title_size": 136,
+  "under": "Company gifts to parties and politicians reported by Dec. 21, 2026",
+  "under_low": 89
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2707,
+    252
+   ],
+   "text": "Anthropic gave to Democrats in California"
+  },
+  {
+   "box": [
+    130,
+    286,
+    2859,
+    412
+   ],
+   "text": "and to Republicans in Tennessee and Florida"
+  },
+  {
+   "box": [
+    130,
+    460,
+    2866,
+    552
+   ],
+   "text": "Company gifts to parties and politicians reported by Dec. 21, 2026"
+  },
+  {
+   "box": [
+    130,
+    3143,
+    1112,
+    3205
+   ],
+   "text": "All of it is legal and in public filings."
+  },
+  {
+   "box": [
+    130,
+    3054,
+    2392,
+    3117
+   ],
+   "text": "there. In Congress, Anthropic’s PAC gave to 49 Republicans and 38 Democrats."
+  },
+  {
+   "box": [
+    130,
+    2965,
+    2790,
+    3028
+   ],
+   "text": "no Republican got a check from Anthropic. Google gave to 66 Democrats and 18 Republicans"
+  },
+  {
+   "box": [
+    130,
+    2876,
+    2533,
+    2939
+   ],
+   "text": "Washington State it gave to both parties. In California’s legislature 55 Democrats and"
+  },
+  {
+   "box": [
+    130,
+    2787,
+    2587,
+    2850
+   ],
+   "text": "In Tennessee the money went through the company’s own PAC. In Illinois, Georgia and"
+  },
+  {
+   "box": [
+    130,
+    683,
+    968,
+    814
+   ],
+   "text": "California"
+  },
+  {
+   "box": [
+    130,
+    878,
+    618,
+    949
+   ],
+   "text": "Democrats"
+  },
+  {
+   "box": [
+    130,
+    990,
+    694,
+    1061
+   ],
+   "text": "run the state"
+  },
+  {
+   "box": [
+    130,
+    1174,
+    969,
+    1319
+   ],
+   "text": "$1,976,000"
+  },
+  {
+   "box": [
+    150,
+    2578,
+    501,
+    2630
+   ],
+   "text": "Democrats"
+  },
+  {
+   "box": [
+    652,
+    2343,
+    843,
+    2479
+   ],
+   "text": "$0"
+  },
+  {
+   "box": [
+    551,
+    2578,
+    943,
+    2643
+   ],
+   "text": "Republicans"
+  },
+  {
+   "box": [
+    1093,
+    682,
+    1944,
+    814
+   ],
+   "text": "Tennessee"
+  },
+  {
+   "box": [
+    1093,
+    877,
+    1638,
+    968
+   ],
+   "text": "Republicans"
+  },
+  {
+   "box": [
+    1093,
+    990,
+    1657,
+    1061
+   ],
+   "text": "run the state"
+  },
+  {
+   "box": [
+    1194,
+    2343,
+    1385,
+    2479
+   ],
+   "text": "$0"
+  },
+  {
+   "box": [
+    1114,
+    2578,
+    1465,
+    2630
+   ],
+   "text": "Democrats"
+  },
+  {
+   "box": [
+    1200,
+    2029,
+    1906,
+    2174
+   ],
+   "text": "$530,000"
+  },
+  {
+   "box": [
+    1514,
+    2578,
+    1906,
+    2643
+   ],
+   "text": "Republicans"
+  },
+  {
+   "box": [
+    2056,
+    683,
+    2664,
+    815
+   ],
+   "text": "Florida"
+  },
+  {
+   "box": [
+    2056,
+    877,
+    2601,
+    968
+   ],
+   "text": "Republicans"
+  },
+  {
+   "box": [
+    2056,
+    990,
+    2620,
+    1061
+   ],
+   "text": "run the state"
+  },
+  {
+   "box": [
+    2156,
+    2343,
+    2347,
+    2479
+   ],
+   "text": "$0"
+  },
+  {
+   "box": [
+    2076,
+    2578,
+    2427,
+    2630
+   ],
+   "text": "Democrats"
+  },
+  {
+   "box": [
+    2163,
+    2097,
+    2869,
+    2242
+   ],
+   "text": "$415,000"
+  },
+  {
+   "box": [
+    2477,
+    2578,
+    2869,
+    2643
+   ],
+   "text": "Republicans"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    1342,
+    522,
+    2511
+   ],
+   "name": "Democrats in California",
+   "usd": 1976000
+  },
+  {
+   "box": [
+    551,
+    2510,
+    943,
+    2511
+   ],
+   "name": "Republicans in California",
+   "usd": 0
+  },
+  {
+   "box": [
+    1093,
+    2510,
+    1485,
+    2511
+   ],
+   "name": "Democrats in Tennessee",
+   "usd": 0
+  },
+  {
+   "box": [
+    1514,
+    2197,
+    1906,
+    2511
+   ],
+   "name": "Republicans in Tennessee",
+   "usd": 530000
+  },
+  {
+   "box": [
+    2056,
+    2510,
+    2448,
+    2511
+   ],
+   "name": "Democrats in Florida",
+   "usd": 0
+  },
+  {
+   "box": [
+    2477,
+    2265,
+    2869,
+    2511
+   ],
+   "name": "Republicans in Florida",
+   "usd": 415000
+  }
+ ],
+ "size": 1
+}

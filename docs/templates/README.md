@@ -4,6 +4,12 @@ Two figures, built from public records, and everything needed to build them agai
 
 This is v12. Its money card replaces v10's: AnthroPAC's own reports and the reports of the committees Public First Action funded are read as the project held them on Dec. 6, 2026, so AnthroPAC reads {{f1:pac_total:usd}} where v10 read $315,750 and the total {{f1:grand_total:usd}} where v10 read $76,762,399; the headline figure is the same. Its network card is v11's, which replaced v10's: 95 grant recommendations that repeat payments already counted from the donor's own ledger are no longer counted, so the card reads {{f2:grants_txt:str}} in grants where v10 read $931M. v10 replaced v6 (v7, v8 and v9 were not published). v10's two tall figures are kept in `figures/v10/`, and v6's and v5's in `figures/v6/` and `figures/v5/`; `CHANGES.md` says what changed.
 
+## Single findings
+
+One page each, with its card, its tables and a check of its own. They are not part of `build.py`.
+
+- [In California Anthropic gave $1,976,000 to Democrats and nothing to Republicans. In Tennessee and Florida it gave $945,000 to Republicans and nothing to Democrats](figures/anthropic_state_money_by_party/) · The company's own gifts to politicians and parties, as the three states' registers had them by December 21, 2026, every check with its day. Beside them stand the gifts of Google, Amazon and Meta to the same legislature, two votes on AI, and the states where both parties got money from Anthropic. The page says what it does not show.
+
 ## The money card
 
 ![The money card](figures/anthropic-political-money-tall.png)
