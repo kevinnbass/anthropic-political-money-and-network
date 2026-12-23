@@ -1,0 +1,63 @@
+{
+ "card": {
+  "title": [
+   "Three papers in one month,",
+   "the same expert"
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "It was no secret, Vox had the names of the five trustees in July 2023. We don't know what Christiano told",
+   "London or Sacramento. Trustees get no shares, and they are there to keep the company honest. Christiano was",
+   "one until April 2024."
+  ]
+ },
+ "picture": {
+  "kind": "verdicts",
+  "table": "papers",
+  "tables": [
+   "papers"
+  ],
+  "high": 2980,
+  "title_size": 170,
+  "asks": "says_trustee_of_anthropic",
+  "words": [
+   "not a word",
+   "yes"
+  ],
+  "said_under": [
+   "Paul Christiano was a trustee of Anthropic,",
+   "with a say in who sits on its board"
+  ],
+  "question": [
+   "A trustee of Anthropic",
+   "at the time?"
+  ],
+  "papers": [
+   {
+    "id": "S2",
+    "iso": "2023-09-07",
+    "place": "London, September 7, 2023",
+    "what": "The government's report on its board of AI experts:",
+    "cut": "CUT_london",
+    "yes": false
+   },
+   {
+    "id": "S3",
+    "iso": "2023-09-13",
+    "place": "Sacramento, September 13, 2023",
+    "what": "The release on Scott Wiener's first AI safety bill:",
+    "cut": "CUT_sacramento",
+    "yes": false
+   },
+   {
+    "id": "S5",
+    "iso": "2023-09-19",
+    "place": "Anthropic, September 19, 2023",
+    "what": "One of \"the initial Trustees\":",
+    "cut": "CUT_trust",
+    "yes": true
+   }
+  ]
+ }
+}

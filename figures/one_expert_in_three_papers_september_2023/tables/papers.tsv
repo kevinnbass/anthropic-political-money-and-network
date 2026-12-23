@@ -1,0 +1,7 @@
+day	paper	source_id	says_that_christiano_is	names_christiano	names_anthropic	says_trustee_of_anthropic
+2023-09-07	London, press release	S1	Head of the Alignment Research Centre	2	1	no
+2023-09-07	London, first report of the taskforce	S2	co-founder of ARC, before that at OpenAI	1	2	no
+2023-09-13	Sacramento, press release on SB 294	S3	founder of Alignment Research Center (ARC)	1	0	no
+2023-09-19	Anthropic, Responsible Scaling Policy	S4	the policy follows a framework by Christiano and ARC Evals	2	its own paper	no
+2023-09-19	Anthropic, page on its trust	S5	one of the five initial trustees	2	its own paper	yes
+2023-10-30	Byline Times, on conflicts of interest at the taskforce	S10	worked at OpenAI until 2021	5	0	no

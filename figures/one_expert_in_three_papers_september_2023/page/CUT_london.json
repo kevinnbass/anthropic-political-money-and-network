@@ -1,0 +1,42 @@
+{
+ "sha256": "4f6cb1f97e7a16544dd31ecf650587f327b6043e452610cf175b104562798986",
+ "document": "Frontier AI Taskforce, first progress report, London, September 7, 2023",
+ "box": [
+  25,
+  285,
+  4531,
+  619
+ ],
+ "words": "He is co-founder of ARC , the Alignment Research Centre and previously ran the language model alignment team at OpenAI.",
+ "marked_words": "language model alignment team at OpenAI.",
+ "marks": [
+  [
+   1502,
+   202,
+   4343,
+   331
+  ]
+ ],
+ "rows": [
+  [
+   788,
+   0,
+   4506,
+   134
+  ],
+  [
+   0,
+   200,
+   4389,
+   334
+  ]
+ ],
+ "row_words": [
+  "He is co-founder of ARC , the Alignment Research Centre",
+  "and previously ran the language model alignment team at OpenAI."
+ ],
+ "address": "https://www.gov.uk/government/publications/frontier-ai-taskforce-first-progress-report/frontier-ai-taskforce-first-progress-report",
+ "page_sha256": "6df447969bd43cbefd611f66d001b39fb2fd4608027c83175182ac859086fb1e",
+ "seen": "2026-12-23T13:55:27Z",
+ "how": "parts of two lines of one paragraph at a width of 604 pixels"
+}

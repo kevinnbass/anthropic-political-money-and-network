@@ -1,0 +1,35 @@
+{
+ "sha256": "2355cd7455911b9f39c60e252abff1ebfdf01404cac6c5d8a8e2f47bae7be22e",
+ "document": "Anthropic, The Long-Term Benefit Trust, September 19, 2023",
+ "box": [
+  32,
+  1073,
+  3710,
+  1205
+ ],
+ "words": "Paul Christiano : Founder of the Alignment Research Center",
+ "marked_words": "Paul Christiano :",
+ "marks": [
+  [
+   38,
+   2,
+   1022,
+   129
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3678,
+   132
+  ]
+ ],
+ "row_words": [
+  "Paul Christiano : Founder of the Alignment Research Center"
+ ],
+ "address": "https://www.anthropic.com/news/the-long-term-benefit-trust",
+ "page_sha256": "74502692bc9ba8f7fb4212c0b68b6d4bcb5b9945e262a0cb61dd1c1f0498deaa",
+ "seen": "2026-12-23T13:55:28Z",
+ "how": "one line of the list of the initial trustees"
+}

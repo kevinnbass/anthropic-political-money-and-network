@@ -1,0 +1,42 @@
+{
+ "sha256": "8a8ace6711ac9b5fa246c7c2f919daba37e51cb36038178b0ec58111130f9474",
+ "document": "Sen. Scott Wiener, press release, Sacramento, September 13, 2023",
+ "box": [
+  34,
+  252,
+  4345,
+  558
+ ],
+ "words": "Paul Christiano, founder of Alignment Research Center (ARC), which was consulted in the development of the bill.",
+ "marked_words": "consulted in the development of the bill.",
+ "marks": [
+  [
+   743,
+   186,
+   3348,
+   303
+  ]
+ ],
+ "rows": [
+  [
+   324,
+   0,
+   4311,
+   123
+  ],
+  [
+   0,
+   184,
+   3356,
+   306
+  ]
+ ],
+ "row_words": [
+  "Paul Christiano, founder of Alignment Research Center (ARC),",
+  "which was consulted in the development of the bill."
+ ],
+ "address": "https://sd11.senate.ca.gov/news/senator-wiener-introduces-safety-framework-artificial-intelligence-legislation-1",
+ "page_sha256": "6500f0e43703712de909fd46c7ee84e108efa1c006506980acc6552110cc996d",
+ "seen": "2026-12-23T13:55:28Z",
+ "how": "parts of two lines of one paragraph at a width of 632 pixels"
+}

@@ -1,0 +1,8 @@
+Three papers in one month, the same expert
+Paul Christiano was a trustee of Anthropic, with a say in who sits on its board
+London, September 7, 2023, The government’s report on its board of AI experts: “He is co-founder of ARC, the Alignment Research Centre and previously ran the language model alignment team at OpenAI.” A trustee of Anthropic at the time? not a word.
+Sacramento, September 13, 2023, The release on Scott Wiener’s first AI safety bill: “Paul Christiano, founder of Alignment Research Center (ARC), which was consulted in the development of the bill.” A trustee of Anthropic at the time? not a word.
+Anthropic, September 19, 2023, One of “the initial Trustees”: “Paul Christiano: Founder of the Alignment Research Center” A trustee of Anthropic at the time? yes.
+It was no secret, Vox had the names of the five trustees in July 2023. We don’t know what Christiano told
+London or Sacramento. Trustees get no shares, and they are there to keep the company honest. Christiano was
+one until April 2024.

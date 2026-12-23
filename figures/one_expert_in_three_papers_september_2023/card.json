@@ -1,0 +1,327 @@
+{
+ "card": {
+  "foot": [
+   "It was no secret, Vox had the names of the five trustees in July 2023. We don’t know what Christiano told",
+   "London or Sacramento. Trustees get no shares, and they are there to keep the company honest. Christiano was",
+   "one until April 2024."
+  ],
+  "foot_size": 56,
+  "high": 2980,
+  "kind": "verdicts",
+  "papers": [
+   {
+    "address": "https://www.gov.uk/government/publications/frontier-ai-taskforce-first-progress-report/frontier-ai-taskforce-first-progress-report",
+    "cut": "CUT_london",
+    "marks": [
+     [
+      1502,
+      202,
+      4343,
+      331
+     ]
+    ],
+    "place": "London, September 7, 2023",
+    "rows": [
+     [
+      788,
+      0,
+      4506,
+      134
+     ],
+     [
+      0,
+      200,
+      4389,
+      334
+     ]
+    ],
+    "says": "He is co-founder of ARC, the Alignment Research Centre and previously ran the language model alignment team at OpenAI.",
+    "verdict": "not a word",
+    "what": "The government’s report on its board of AI experts:",
+    "yes": false
+   },
+   {
+    "address": "https://sd11.senate.ca.gov/news/senator-wiener-introduces-safety-framework-artificial-intelligence-legislation-1",
+    "cut": "CUT_sacramento",
+    "marks": [
+     [
+      743,
+      186,
+      3348,
+      303
+     ]
+    ],
+    "place": "Sacramento, September 13, 2023",
+    "rows": [
+     [
+      324,
+      0,
+      4311,
+      123
+     ],
+     [
+      0,
+      184,
+      3356,
+      306
+     ]
+    ],
+    "says": "Paul Christiano, founder of Alignment Research Center (ARC), which was consulted in the development of the bill.",
+    "verdict": "not a word",
+    "what": "The release on Scott Wiener’s first AI safety bill:",
+    "yes": false
+   },
+   {
+    "address": "https://www.anthropic.com/news/the-long-term-benefit-trust",
+    "cut": "CUT_trust",
+    "marks": [
+     [
+      38,
+      2,
+      1022,
+      129
+     ]
+    ],
+    "place": "Anthropic, September 19, 2023",
+    "rows": [
+     [
+      0,
+      0,
+      3678,
+      132
+     ]
+    ],
+    "says": "Paul Christiano: Founder of the Alignment Research Center",
+    "verdict": "yes",
+    "what": "One of “the initial Trustees”:",
+    "yes": true
+   }
+  ],
+  "question": [
+   "A trustee of Anthropic",
+   "at the time?"
+  ],
+  "title": [
+   "Three papers in one month,",
+   "the same expert"
+  ],
+  "title_size": 170,
+  "under": "",
+  "under_": [
+   "Paul Christiano was a trustee of Anthropic,",
+   "with a say in who sits on its board"
+  ]
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2270,
+    285
+   ],
+   "text": "Three papers in one month,"
+  },
+  {
+   "box": [
+    130,
+    319,
+    1397,
+    478
+   ],
+   "text": "the same expert"
+  },
+  {
+   "box": [
+    130,
+    2811,
+    616,
+    2865
+   ],
+   "text": "one until April 2024."
+  },
+  {
+   "box": [
+    130,
+    2731,
+    2822,
+    2785
+   ],
+   "text": "London or Sacramento. Trustees get no shares, and they are there to keep the company honest. Christiano was"
+  },
+  {
+   "box": [
+    130,
+    2650,
+    2667,
+    2705
+   ],
+   "text": "It was no secret, Vox had the names of the five trustees in July 2023. We don’t know what Christiano told"
+  },
+  {
+   "box": [
+    130,
+    531,
+    1562,
+    604
+   ],
+   "text": "Paul Christiano was a trustee of Anthropic,"
+  },
+  {
+   "box": [
+    130,
+    631,
+    1260,
+    704
+   ],
+   "text": "with a say in who sits on its board"
+  },
+  {
+   "box": [
+    2254,
+    806,
+    2825,
+    862
+   ],
+   "text": "A trustee of Anthropic"
+  },
+  {
+   "box": [
+    2386,
+    879,
+    2694,
+    925
+   ],
+   "text": "at the time?"
+  },
+  {
+   "box": [
+    2287,
+    1054,
+    2793,
+    1132
+   ],
+   "text": "not a word"
+  },
+  {
+   "box": [
+    130,
+    1022,
+    1062,
+    1091
+   ],
+   "text": "London, September 7, 2023"
+  },
+  {
+   "box": [
+    130,
+    1112,
+    1578,
+    1174
+   ],
+   "text": "The government’s report on its board of AI experts:"
+  },
+  {
+   "box": [
+    2287,
+    1558,
+    2793,
+    1636
+   ],
+   "text": "not a word"
+  },
+  {
+   "box": [
+    130,
+    1526,
+    1265,
+    1595
+   ],
+   "text": "Sacramento, September 13, 2023"
+  },
+  {
+   "box": [
+    130,
+    1615,
+    1482,
+    1678
+   ],
+   "text": "The release on Scott Wiener’s first AI safety bill:"
+  },
+  {
+   "box": [
+    2418,
+    2068,
+    2661,
+    2178
+   ],
+   "text": "yes"
+  },
+  {
+   "box": [
+    130,
+    2031,
+    1186,
+    2100
+   ],
+   "text": "Anthropic, September 19, 2023"
+  },
+  {
+   "box": [
+    130,
+    2120,
+    912,
+    2170
+   ],
+   "text": "One of “the initial Trustees”:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    1194,
+    2459,
+    1304
+   ],
+   "name": "line 1 of paper 1"
+  },
+  {
+   "box": [
+    130,
+    1312,
+    2870,
+    1422
+   ],
+   "name": "line 2 of paper 1"
+  },
+  {
+   "box": [
+    130,
+    1698,
+    2870,
+    1809
+   ],
+   "name": "line 1 of paper 2"
+  },
+  {
+   "box": [
+    130,
+    1817,
+    2445,
+    1927
+   ],
+   "name": "line 2 of paper 2"
+  },
+  {
+   "box": [
+    130,
+    2203,
+    2870,
+    2327
+   ],
+   "name": "line 1 of paper 3"
+  }
+ ],
+ "size": 1
+}
