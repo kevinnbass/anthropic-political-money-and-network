@@ -1,0 +1,10 @@
+page_of_the_transcript	speaker	words
+158	Mike Kuiken	One of the areas that the Commission's research working group is looking at right now is the open source ecosystem, and how, if you look at something like hugging face, 17 of the top 20 open source models are currently Chinese models.
+158	Mike Kuiken	How should we think about the open source ecosystem as we look at it through sort of India and the frugal AI approach?
+158	Soumya Bhowmick, Observer Research Foundation	I wouldn't have a specific answer to that
+159	Tarun Chhabra	I think, though, it's important to be very clear about what some of the risks are of using China's AI models.
+159	Tarun Chhabra	They include what some researchers have called sleeper agents, where you could kind of activate it -- activate certain behaviors in the models that you don't want to see
+159	Tarun Chhabra	using models where the product has actually been built from what's called distillation, which is essentially kind of industrial espionage as well.
+159	Tarun Chhabra	That, that actually has nothing to do whether, whether -- with whether a model is open or proprietary.
+159	Tarun Chhabra	It's really about whether you trust the vendor.
+160	Tarun Chhabra	And we need to have a framework for trust there as well, independent of the question of whether models are open or proprietary.

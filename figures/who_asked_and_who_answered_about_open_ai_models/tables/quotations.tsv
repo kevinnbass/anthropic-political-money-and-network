@@ -1,0 +1,28 @@
+id	source_id	place	words	page_of_the_file
+Q1	S1	page 685	The Commission seeks to hold itself to the highest standards of transparency in carrying out its mission.	697
+Q2	S1	page 685	Commissioners who believe they have an actual or perceived conflict of interest must recuse themselves from the source or subject matter of the conflict.	697
+Q3	S1	page 685	There were no recusals by Commissioners from any portions of the 2026 Report cycle.	697
+Q4	S1	page iii	with all 10 members (two appointments remain vacant) voting unanimously to approve and submit it to Congress	5
+Q5	S1	page 670	a member of Anthropic's National Security and Public Sector Advisory Council	682
+Q6	S1	page 519	Restrict deployment in sensitive applications unless safeguards are demonstrated.	531
+Q7	S1	page 519	Direct the Secretary to restrict or prohibit the commercial provision or deployment of designated models where identified risks cannot be adequately mitigated.	531
+Q8	S2	page 95	Tarun Chhabra, a distinguished visiting fellow at the Hoover Institution. Previously he served as deputy assistant to the president and coordinator for technology and national security at the National Security Council.	97
+Q9	S2	page 158	One of the areas that the Commission's research working group is looking at right now is the open source ecosystem, and how, if you look at something like hugging face, 17 of the top 20 open source models are currently Chinese models.	160
+Q10	S2	page 158	How should we think about the open source ecosystem as we look at it through sort of India and the frugal AI approach?	160
+Q11	S2	page 158	I wouldn't have a specific answer to that	160
+Q12	S2	page 159	I think, though, it's important to be very clear about what some of the risks are of using China's AI models.	161
+Q13	S2	page 159	They include what some researchers have called sleeper agents, where you could kind of activate it -- activate certain behaviors in the models that you don't want to see	161
+Q14	S2	page 159	using models where the product has actually been built from what's called distillation, which is essentially kind of industrial espionage as well.	161
+Q15	S2	page 159	That, that actually has nothing to do whether, whether -- with whether a model is open or proprietary.	161
+Q16	S2	page 159	It's really about whether you trust the vendor.	161
+Q17	S2	page 160	And we need to have a framework for trust there as well, independent of the question of whether models are open or proprietary.	162
+Q18	S3	page 1	Distinguished Visiting Fellow, Hoover Institution, Stanford University	1
+Q19	S4	the biography	the head of national security policy at Anthropic	1
+Q20	S5	page 1	Head of National Security, Anthropic	1
+Q21	S6	Mike Kuiken	He also serves on the U.S.-China Economic and Security Review Commission	-
+Q22	S6	on the council	help Anthropic support the U.S. government and closely allied democracies	-
+Q23	S8	title	Sleeper Agents	-
+Q24	S9	first paragraphs	India is the second-largest market for Claude.ai	-
+Q25	S9	first paragraphs	Today, as we officially open our Bengaluru office	-
+Q26	S10	first paragraph	Anthropic has never advocated for a ban on open-weights models.	-
+Q27	S11	second sentence	He will move into a new advisory position at the AI company focused on geopolitics and national security policy.	-

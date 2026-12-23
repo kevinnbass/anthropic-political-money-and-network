@@ -1,0 +1,75 @@
+{
+ "sha256": "681112b8446e33039b3d7f71b99f2b01b48379ffc8494356ed29e95f27ac30b7",
+ "document": "The same commission, 2026 Annual Report to Congress, page 685, page 697 of the PDF",
+ "page": 697,
+ "printed_page": 685,
+ "box": [
+  600,
+  2158,
+  4476,
+  2993
+ ],
+ "words": "The Commission seeks to hold itself to the highest standards of transparency in carrying out its mission. In accordance with its policy for avoiding conflicts of interest, Commissioners who believe they have an actual or perceived conflict of interest must recuse themselves from the source or subject matter of the conflict. There were no recusals by Commissioners from any portions of the 2026 Report cycle.",
+ "marked_words": "There were no recusals by Commissioners from any portions of the 2026 Report cycle.",
+ "marks": [
+  [
+   3512,
+   470,
+   3853,
+   584
+  ],
+  [
+   23,
+   590,
+   3853,
+   704
+  ],
+  [
+   23,
+   710,
+   756,
+   824
+  ]
+ ],
+ "softly_marked_words": "Commissioners who believe they have an actual or perceived conflict of interest must recuse themselves",
+ "soft_marks": [
+  [
+   2279,
+   230,
+   3853,
+   344
+  ],
+  [
+   23,
+   350,
+   3854,
+   464
+  ],
+  [
+   23,
+   470,
+   657,
+   584
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3876,
+   835
+  ]
+ ],
+ "row_words": [
+  "The Commission seeks to hold itself to the highest standards of",
+  "transparency in carrying out its mission. In accordance with its",
+  "policy for avoiding conflicts of interest, Commissioners who believe",
+  "they have an actual or perceived conflict of interest must recuse",
+  "themselves from the source or subject matter of the conflict. There",
+  "were no recusals by Commissioners from any portions of the 2026",
+  "Report cycle."
+ ],
+ "address": "https://www.uscc.gov/sites/default/files/2026-11/2026_Annual_Report_to_Congress.pdf",
+ "page_sha256": "ad58f77881158f39fce79ef1f2598842dad54ae866bcddddb963f0f401af263c",
+ "how": "a block of the page, rendered from the PDF at 864 dots an inch, nothing set anew"
+}

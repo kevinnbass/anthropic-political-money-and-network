@@ -1,0 +1,7 @@
+Who asked, and who answered
+The U.S.-China Commission’s hearing on India, February 17, 2026. Near the end there’s a question on open AI models.
+Mike Kuiken asks, vice chair of the commission: “How should we think about the open source ecosystem as we look at it through sort of India and the frugal AI approach?” not in the record of the hearing: On Anthropic’s advisory council.
+Tarun Chhabra answers, introduced as a fellow of the Hoover Institution: “I think, though, it’s important to be very clear about what some of the risks are of using China’s AI models.” not in the record of the hearing: Then Anthropic’s head of national security.
+The commission then asked Congress to restrict China’s open models. Report, page 685: “Commissioners who believe they have an actual or perceived conflict of interest must recuse themselves”, and then: “There were no recusals by Commissioners from any portions of the 2026 Report cycle.”
+Both ties are in the official bios. The rule is for members who believe they have a conflict. Chhabra also said that
+it’s not about open or closed, but about trusting the vendor. The commission only gives advice.

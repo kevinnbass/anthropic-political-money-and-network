@@ -1,0 +1,297 @@
+{
+ "card": {
+  "foot": [
+   "Both ties are in the official bios. The rule is for members who believe they have a conflict. Chhabra also said that",
+   "it’s not about open or closed, but about trusting the vendor. The commission only gives advice."
+  ],
+  "foot_size": 56,
+  "high": 3370,
+  "kind": "asked",
+  "left_out": "not in the record of the hearing",
+  "people": [
+   {
+    "address": "https://www.uscc.gov/sites/default/files/2026-03/February_17_2026_Hearing_Transcript.pdf",
+    "cut": "CUT_asks",
+    "job": "On Anthropic’s advisory council",
+    "marks": [
+     [
+      1062,
+      24,
+      5208,
+      151
+     ],
+     [
+      558,
+      318,
+      4804,
+      445
+     ],
+     [
+      558,
+      613,
+      3998,
+      740
+     ]
+    ],
+    "name": "Mike Kuiken asks",
+    "page": 158,
+    "record": "vice chair of the commission",
+    "says": "How should we think about the open source ecosystem as we look at it through sort of India and the frugal AI approach?"
+   },
+   {
+    "address": "https://www.uscc.gov/sites/default/files/2026-03/February_17_2026_Hearing_Transcript.pdf",
+    "cut": "CUT_answers",
+    "job": "Then Anthropic’s head of national security",
+    "marks": [
+     [
+      1364,
+      24,
+      5107,
+      151
+     ],
+     [
+      558,
+      320,
+      5208,
+      446
+     ],
+     [
+      558,
+      614,
+      2990,
+      740
+     ]
+    ],
+    "name": "Tarun Chhabra answers",
+    "page": 159,
+    "record": "introduced as a fellow of the Hoover Institution",
+    "says": "I think, though, it’s important to be very clear about what some of the risks are of using China’s AI models."
+   }
+  ],
+  "rule": {
+   "address": "https://www.uscc.gov/sites/default/files/2026-11/2026_Annual_Report_to_Congress.pdf",
+   "condition": "Commissioners who believe they have an actual or perceived conflict of interest must recuse themselves",
+   "cut": "CUT_rule",
+   "head": "The commission then asked Congress to restrict China’s open models. Report, page 685:",
+   "marks": [
+    [
+     3512,
+     470,
+     3853,
+     584
+    ],
+    [
+     23,
+     590,
+     3853,
+     704
+    ],
+    [
+     23,
+     710,
+     756,
+     824
+    ]
+   ],
+   "page": 685,
+   "quote": "“There were no recusals”",
+   "says": "There were no recusals by Commissioners from any portions of the 2026 Report cycle.",
+   "soft": [
+    [
+     2279,
+     230,
+     3853,
+     344
+    ],
+    [
+     23,
+     350,
+     3854,
+     464
+    ],
+    [
+     23,
+     470,
+     657,
+     584
+    ]
+   ]
+  },
+  "title": [
+   "Who asked, and who answered"
+  ],
+  "title_size": 176,
+  "under": "",
+  "under_": [
+   "The U.S.-China Commission’s hearing on India, February 17, 2026.",
+   "Near the end there’s a question on open AI models."
+  ]
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2641,
+    281
+   ],
+   "text": "Who asked, and who answered"
+  },
+  {
+   "box": [
+    130,
+    3201,
+    2414,
+    3255
+   ],
+   "text": "it’s not about open or closed, but about trusting the vendor. The commission only gives advice."
+  },
+  {
+   "box": [
+    130,
+    3121,
+    2824,
+    3175
+   ],
+   "text": "Both ties are in the official bios. The rule is for members who believe they have a conflict. Chhabra also said that"
+  },
+  {
+   "box": [
+    130,
+    332,
+    2170,
+    400
+   ],
+   "text": "The U.S.-China Commission’s hearing on India, February 17, 2026."
+  },
+  {
+   "box": [
+    130,
+    425,
+    1716,
+    492
+   ],
+   "text": "Near the end there’s a question on open AI models."
+  },
+  {
+   "box": [
+    130,
+    589,
+    830,
+    656
+   ],
+   "text": "Mike Kuiken asks"
+  },
+  {
+   "box": [
+    130,
+    690,
+    846,
+    734
+   ],
+   "text": "vice chair of the commission"
+  },
+  {
+   "box": [
+    1616,
+    592,
+    2870,
+    672
+   ],
+   "text": "On Anthropic’s advisory council"
+  },
+  {
+   "box": [
+    2096,
+    690,
+    2870,
+    745
+   ],
+   "text": "not in the record of the hearing"
+  },
+  {
+   "box": [
+    130,
+    1307,
+    1092,
+    1375
+   ],
+   "text": "Tarun Chhabra answers"
+  },
+  {
+   "box": [
+    130,
+    1408,
+    1296,
+    1452
+   ],
+   "text": "introduced as a fellow of the Hoover Institution"
+  },
+  {
+   "box": [
+    1196,
+    1310,
+    2870,
+    1390
+   ],
+   "text": "Then Anthropic’s head of national security"
+  },
+  {
+   "box": [
+    2096,
+    1408,
+    2870,
+    1463
+   ],
+   "text": "not in the record of the hearing"
+  },
+  {
+   "box": [
+    130,
+    2028,
+    2665,
+    2091
+   ],
+   "text": "The commission then asked Congress to restrict China’s open models. Report, page 685:"
+  },
+  {
+   "box": [
+    126,
+    2139,
+    2397,
+    2283
+   ],
+   "text": "“There were no recusals”"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    769,
+    2870,
+    1199
+   ],
+   "name": "print 1"
+  },
+  {
+   "box": [
+    130,
+    1487,
+    2870,
+    1917
+   ],
+   "name": "print 2"
+  },
+  {
+   "box": [
+    130,
+    2343,
+    2870,
+    2961
+   ],
+   "name": "print 3"
+  }
+ ],
+ "size": 1
+}

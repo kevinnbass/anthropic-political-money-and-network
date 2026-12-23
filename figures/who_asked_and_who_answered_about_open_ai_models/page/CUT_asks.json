@@ -1,0 +1,50 @@
+{
+ "sha256": "cfcd78ddf1e1fc658c1051ab5f68953e535acc32ad699d6ca5d50d9b24f36b61",
+ "document": "U.S.-China Economic and Security Review Commission, transcript of the hearing of February 17, 2026, page 158, page 160 of the PDF",
+ "page": 160,
+ "printed_page": 158,
+ "box": [
+  667,
+  3269,
+  5928,
+  4037
+ ],
+ "words": "9    How should we think about the open source 10 ecosystem as we look at it through sort of 11 India and the frugal AI approach? How should",
+ "marked_words": "How should we think about the open source ecosystem as we look at it through sort of India and the frugal AI approach?",
+ "marks": [
+  [
+   1062,
+   24,
+   5208,
+   151
+  ],
+  [
+   558,
+   318,
+   4804,
+   445
+  ],
+  [
+   558,
+   613,
+   3998,
+   740
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   5261,
+   768
+  ]
+ ],
+ "row_words": [
+  "9    How should we think about the open source",
+  "10 ecosystem as we look at it through sort of",
+  "11 India and the frugal AI approach? How should"
+ ],
+ "address": "https://www.uscc.gov/sites/default/files/2026-03/February_17_2026_Hearing_Transcript.pdf",
+ "page_sha256": "3a3fedf4f7664a0b19d9417605c82451d4f7af575cd71a72f644f12cef0cb185",
+ "how": "a block of the page, rendered from the PDF at 864 dots an inch, nothing set anew"
+}
