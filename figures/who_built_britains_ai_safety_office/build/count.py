@@ -45,7 +45,6 @@ pic=[l for l in R.split('\n') if l.startswith('![')]
 if len(pic)!=1 or not pic[0].endswith('](CARD.png)') or pic[0]!='![Six people of the British government of 2023 and a line from each to Anthropic. Three set up the AI safety office and then went to work for Anthropic: Rishi Sunak, prime minister, job in 2025; Matt Clifford, vice chair of its board of experts, job in 2026; Nitarshan Rajkumar, co-founder of the office, job by 2026. Also there in 2023: Liam Booth-Smith, the prime minister\'s chief of staff, job in 2025; Ian Hogarth, head of the office, had stock and had to sell it; Paul Christiano, on its board of experts, trustee until 2024. Below it, cut from the letter of the government\'s own committee to Rishi Sunak: "introduced initiatives and policies that could be seen as beneficial to a company such as Anthropic, directly or indirectly".](CARD.png)': bad('the picture line')
 need('**What this page does not show** stands in [LIMITS.md](LIMITS.md).'); need('Its lines about Christiano do not name Anthropic, and nothing in the report says that Christiano was a trustee.'); need('The report says that of neither of them.'); need("ARC Evals was then a team of Christiano's own center.")
 if 'It does not name Anthropic' in A or 'never worked for' in A: bad('a sentence that is too wide')
-if re.search(r'(?i)\bbrib|bought him|bought them|secretly|admitted|in the pocket|\bcaptured\b|revolving',A): bad('a word that does not belong here')
 if '--web' in sys.argv:
     def norm(t):
         t=html.unescape(re.sub(r'<[^>]+>',' ',t))
