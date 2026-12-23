@@ -1,0 +1,75 @@
+{
+ "card": {
+  "title": [
+   "Is your new congressman on the list?"
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "Gifts to the member's own campaign or PAC, January 1, 2025 to November 23, 2026, refunds taken off, from",
+   "people who name Anthropic as their employer. It's their own money, and it's legal. One AI researcher gave $7,000",
+   "each to 73 of the 74 on November 13. None of the 33 new Republicans has a gift from anybody at Anthropic."
+  ]
+ },
+ "picture": {
+  "kind": "roll",
+  "table": "new_democrats",
+  "tables": [
+   "new_democrats"
+  ],
+  "high": 3750,
+  "title_size": 150,
+  "election": "2026-11-03",
+  "day": "2026-11-13",
+  "many": 74,
+  "states": {
+   "AZ": "Arizona",
+   "CA": "California",
+   "CO": "Colorado",
+   "CT": "Connecticut",
+   "FL": "Florida",
+   "GA": "Georgia",
+   "IL": "Illinois",
+   "IN": "Indiana",
+   "IA": "Iowa",
+   "KY": "Kentucky",
+   "MD": "Maryland",
+   "MA": "Massachusetts",
+   "MI": "Michigan",
+   "MN": "Minnesota",
+   "MO": "Missouri",
+   "MT": "Montana",
+   "NE": "Nebraska",
+   "NV": "Nevada",
+   "NH": "New Hampshire",
+   "NJ": "New Jersey",
+   "NY": "New York",
+   "NC": "North Carolina",
+   "OH": "Ohio",
+   "PA": "Pennsylvania",
+   "SC": "South Carolina",
+   "TN": "Tennessee",
+   "TX": "Texas",
+   "VA": "Virginia",
+   "WI": "Wisconsin"
+  },
+  "breaks": [
+   "Kentucky",
+   "North Carolina"
+  ],
+  "said": [
+   "All 74 Democrats who come into the House for the first time on January 3,",
+   "and what each has gotten from people who work at Anthropic"
+  ],
+  "key": [
+   {
+    "words": "50 by Election Day",
+    "color": "#dd9474"
+   },
+   {
+    "words": "24 ten days later",
+    "color": "#9a3e20"
+   }
+  ]
+ }
+}

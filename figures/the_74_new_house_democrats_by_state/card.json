@@ -1,0 +1,3682 @@
+{
+ "card": {
+  "breaks": [
+   "Kentucky",
+   "North Carolina"
+  ],
+  "foot": [
+   "Gifts to the member’s own campaign or PAC, January 1, 2025 to November 23, 2026, refunds taken off, from",
+   "people who name Anthropic as their employer. It’s their own money, and it’s legal. One AI researcher gave $7,000",
+   "each to 73 of the 74 on November 13. None of the 33 new Republicans has a gift from anybody at Anthropic."
+  ],
+  "foot_size": 56,
+  "high": 3750,
+  "key": [
+   {
+    "color": "#dd9474",
+    "words": "50 by Election Day"
+   },
+   {
+    "color": "#9a3e20",
+    "words": "24 ten days later"
+   }
+  ],
+  "kind": "roll",
+  "said": [
+   "All 74 Democrats who come into the House for the first time on January 3,",
+   "and what each has gotten from people who work at Anthropic"
+  ],
+  "states": [
+   {
+    "rows": [
+     {
+      "district": "1",
+      "dollars": "$39,113",
+      "late": false,
+      "name": "Amish Shah"
+     },
+     {
+      "district": "6",
+      "dollars": "$10,500",
+      "late": false,
+      "name": "JoAnna Mendoza"
+     }
+    ],
+    "state": "Arizona"
+   },
+   {
+    "rows": [
+     {
+      "district": "1",
+      "dollars": "$7,150",
+      "late": false,
+      "name": "Mike McGuire"
+     },
+     {
+      "district": "4",
+      "dollars": "$7,500",
+      "late": false,
+      "name": "Eric Jones"
+     },
+     {
+      "district": "6",
+      "dollars": "$10,500",
+      "late": false,
+      "name": "Richard J. Pan"
+     },
+     {
+      "district": "11",
+      "dollars": "$225,829",
+      "late": false,
+      "name": "Scott Wiener"
+     },
+     {
+      "district": "22",
+      "dollars": "$22,513",
+      "late": false,
+      "name": "Randy Villegas"
+     },
+     {
+      "district": "26",
+      "dollars": "$21,000",
+      "late": false,
+      "name": "Jacqui V. Irwin"
+     },
+     {
+      "district": "34",
+      "dollars": "$7,000",
+      "late": true,
+      "name": "Angela Gonzales-Torres"
+     },
+     {
+      "district": "48",
+      "dollars": "$14,513",
+      "late": false,
+      "name": "Marni von Wilpert"
+     }
+    ],
+    "state": "California"
+   },
+   {
+    "rows": [
+     {
+      "district": "1",
+      "dollars": "$14,000",
+      "late": false,
+      "name": "Melat Kiros"
+     },
+     {
+      "district": "4",
+      "dollars": "$13,100",
+      "late": false,
+      "name": "Eileen Laubacher"
+     },
+     {
+      "district": "5",
+      "dollars": "$10,500",
+      "late": false,
+      "name": "Jessica Killin"
+     },
+     {
+      "district": "8",
+      "dollars": "$213,388",
+      "late": false,
+      "name": "Manny Rutinel"
+     }
+    ],
+    "state": "Colorado"
+   },
+   {
+    "rows": [
+     {
+      "district": "1",
+      "dollars": "$33,500",
+      "late": false,
+      "name": "Luke Bronin"
+     }
+    ],
+    "state": "Connecticut"
+   },
+   {
+    "rows": [
+     {
+      "district": "22",
+      "dollars": "$10,500",
+      "late": false,
+      "name": "Pia P. Dandiya"
+     },
+     {
+      "district": "24",
+      "dollars": "$7,000",
+      "late": true,
+      "name": "Oliver G. Gilbert III"
+     }
+    ],
+    "state": "Florida"
+   },
+   {
+    "rows": [
+     {
+      "district": "13",
+      "dollars": "$7,000",
+      "late": true,
+      "name": "Jasmine Clark"
+     }
+    ],
+    "state": "Georgia"
+   },
+   {
+    "rows": [
+     {
+      "district": "2",
+      "dollars": "$7,000",
+      "late": true,
+      "name": "Donna Black Miller"
+     },
+     {
+      "district": "4",
+      "dollars": "$7,000",
+      "late": true,
+      "name": "Patty García"
+     },
+     {
+      "district": "7",
+      "dollars": "$7,000",
+      "late": true,
+      "name": "La Shawn K. Ford"
+     },
+     {
+      "district": "9",
+      "dollars": "$38,500",
+      "late": false,
+      "name": "Daniel Biss"
+     }
+    ],
+    "state": "Illinois"
+   },
+   {
+    "rows": [
+     {
+      "district": "5",
+      "dollars": "$7,000",
+      "late": true,
+      "name": "J. D. Ford"
+     }
+    ],
+    "state": "Indiana"
+   },
+   {
+    "rows": [
+     {
+      "district": "1",
+      "dollars": "$11,805",
+      "late": false,
+      "name": "Christina Bohannan"
+     },
+     {
+      "district": "2",
+      "dollars": "$22,149",
+      "late": false,
+      "name": "Lindsay James"
+     },
+     {
+      "district": "3",
+      "dollars": "$17,735",
+      "late": false,
+      "name": "Sarah Trone Garriott"
+     }
+    ],
+    "state": "Iowa"
+   },
+   {
+    "rows": [
+     {
+      "district": "6",
+      "dollars": "$18,013",
+      "late": false,
+      "name": "Zach Dembo"
+     }
+    ],
+    "state": "Kentucky"
+   },
+   {
+    "rows": [
+     {
+      "district": "5",
+      "dollars": "$7,000",
+      "late": true,
+      "name": "Adrian Boafo"
+     }
+    ],
+    "state": "Maryland"
+   },
+   {
+    "rows": [
+     {
+      "district": "6",
+      "dollars": "$7,500",
+      "late": false,
+      "name": "Dan Arrigg Koh"
+     }
+    ],
+    "state": "Massachusetts"
+   },
+   {
+    "rows": [
+     {
+      "district": "4",
+      "dollars": "$12,124",
+      "late": false,
+      "name": "Sean McCann"
+     },
+     {
+      "district": "7",
+      "dollars": "$14,513",
+      "late": false,
+      "name": "William Lawrence"
+     },
+     {
+      "district": "10",
+      "dollars": "$26,705",
+      "late": false,
+      "name": "Christina Hines"
+     },
+     {
+      "district": "11",
+      "dollars": "$7,000",
+      "late": true,
+      "name": "Jeremy Moss"
+     },
+     {
+      "district": "13",
+      "dollars": "$7,000",
+      "late": true,
+      "name": "Donavan McKinney"
+     }
+    ],
+    "state": "Michigan"
+   },
+   {
+    "rows": [
+     {
+      "district": "1",
+      "dollars": "$11,500",
+      "late": false,
+      "name": "Jake Johnson"
+     },
+     {
+      "district": "2",
+      "dollars": "$14,000",
+      "late": false,
+      "name": "Matt Little"
+     }
+    ],
+    "state": "Minnesota"
+   },
+   {
+    "rows": [
+     {
+      "district": "2",
+      "dollars": "$11,013",
+      "late": false,
+      "name": "Fred Wellman"
+     }
+    ],
+    "state": "Missouri"
+   },
+   {
+    "rows": [
+     {
+      "district": "1",
+      "dollars": "$11,611",
+      "late": false,
+      "name": "Sam Forstag"
+     }
+    ],
+    "state": "Montana"
+   },
+   {
+    "rows": [
+     {
+      "district": "2",
+      "dollars": "$11,513",
+      "late": false,
+      "name": "Denise Powell"
+     }
+    ],
+    "state": "Nebraska"
+   },
+   {
+    "rows": [
+     {
+      "district": "2",
+      "dollars": "$11,500",
+      "late": false,
+      "name": "Teresa Benitez-Thompson"
+     }
+    ],
+    "state": "Nevada"
+   },
+   {
+    "rows": [
+     {
+      "district": "1",
+      "dollars": "$21,250",
+      "late": false,
+      "name": "Stefany Shaheen"
+     }
+    ],
+    "state": "New Hampshire"
+   },
+   {
+    "rows": [
+     {
+      "district": "2",
+      "dollars": "$14,000",
+      "late": true,
+      "name": "Zack Mullock"
+     },
+     {
+      "district": "7",
+      "dollars": "$43,513",
+      "late": false,
+      "name": "Rebecca A. Bennett"
+     },
+     {
+      "district": "12",
+      "dollars": "$7,000",
+      "late": true,
+      "name": "Adam Hamawy"
+     }
+    ],
+    "state": "New Jersey"
+   },
+   {
+    "rows": [
+     {
+      "district": "7",
+      "dollars": "$7,010",
+      "late": false,
+      "name": "Claire Valdez"
+     },
+     {
+      "district": "10",
+      "dollars": "$46,300",
+      "late": false,
+      "name": "Brad Lander"
+     },
+     {
+      "district": "12",
+      "dollars": "$7,000",
+      "late": true,
+      "name": "Micah Lasher"
+     },
+     {
+      "district": "13",
+      "dollars": "$7,000",
+      "late": true,
+      "name": "Darializa Avila Chevalier"
+     },
+     {
+      "district": "17",
+      "dollars": "$12,592",
+      "late": false,
+      "name": "Cait Conley"
+     }
+    ],
+    "state": "New York"
+   },
+   {
+    "rows": [
+     {
+      "district": "3",
+      "dollars": "$7,000",
+      "late": true,
+      "name": "Raymond E. Smith, Jr."
+     },
+     {
+      "district": "5",
+      "dollars": "$7,000",
+      "late": true,
+      "name": "Chuck Hubbard"
+     },
+     {
+      "district": "6",
+      "dollars": "$7,000",
+      "late": true,
+      "name": "Cyril Jefferson"
+     },
+     {
+      "district": "9",
+      "dollars": "$7,000",
+      "late": true,
+      "name": "Richard Ojeda II"
+     },
+     {
+      "district": "11",
+      "dollars": "$15,335",
+      "late": false,
+      "name": "Jamie Ager"
+     },
+     {
+      "district": "13",
+      "dollars": "$7,000",
+      "late": true,
+      "name": "Paul Barringer"
+     },
+     {
+      "district": "14",
+      "dollars": "$7,000",
+      "late": true,
+      "name": "LaKesha Womack"
+     }
+    ],
+    "state": "North Carolina"
+   },
+   {
+    "rows": [
+     {
+      "district": "7",
+      "dollars": "$15,316",
+      "late": false,
+      "name": "Brian Poindexter"
+     },
+     {
+      "district": "10",
+      "dollars": "$7,513",
+      "late": false,
+      "name": "Kristina Knickerbocker"
+     },
+     {
+      "district": "15",
+      "dollars": "$11,013",
+      "late": false,
+      "name": "Don R. Leonard"
+     }
+    ],
+    "state": "Ohio"
+   },
+   {
+    "rows": [
+     {
+      "district": "1",
+      "dollars": "$12,124",
+      "late": false,
+      "name": "Bob Harvie"
+     },
+     {
+      "district": "3",
+      "dollars": "$7,000",
+      "late": true,
+      "name": "Christopher M. Rabb"
+     },
+     {
+      "district": "7",
+      "dollars": "$12,124",
+      "late": false,
+      "name": "Robert R. Brooks"
+     },
+     {
+      "district": "8",
+      "dollars": "$11,013",
+      "late": false,
+      "name": "Paige G. Cognetti"
+     },
+     {
+      "district": "10",
+      "dollars": "$11,013",
+      "late": false,
+      "name": "Janelle Stelson"
+     }
+    ],
+    "state": "Pennsylvania"
+   },
+   {
+    "rows": [
+     {
+      "district": "1",
+      "dollars": "$11,500",
+      "late": false,
+      "name": "Nancy Lacore"
+     }
+    ],
+    "state": "South Carolina"
+   },
+   {
+    "rows": [
+     {
+      "district": "4",
+      "dollars": "$7,000",
+      "late": true,
+      "name": "Victoria Broderick"
+     }
+    ],
+    "state": "Tennessee"
+   },
+   {
+    "rows": [
+     {
+      "district": "9",
+      "dollars": "$7,000",
+      "late": true,
+      "name": "Leticia Gutierrez"
+     },
+     {
+      "district": "15",
+      "dollars": "$25,304",
+      "late": false,
+      "name": "Bobby Pulido"
+     },
+     {
+      "district": "23",
+      "dollars": "$10,500",
+      "late": false,
+      "name": "Katy Padilla Stout"
+     },
+     {
+      "district": "30",
+      "dollars": "$7,000",
+      "late": true,
+      "name": "Frederick Douglas Haynes III"
+     },
+     {
+      "district": "35",
+      "dollars": "$22,516",
+      "late": false,
+      "name": "Johnny C. Garcia"
+     }
+    ],
+    "state": "Texas"
+   },
+   {
+    "rows": [
+     {
+      "district": "1",
+      "dollars": "$11,013",
+      "late": false,
+      "name": "Shannon L. Taylor"
+     }
+    ],
+    "state": "Virginia"
+   },
+   {
+    "rows": [
+     {
+      "district": "1",
+      "dollars": "$12,013",
+      "late": false,
+      "name": "Mitchell Berman"
+     },
+     {
+      "district": "3",
+      "dollars": "$32,079",
+      "late": false,
+      "name": "Rebecca J. Cooke"
+     }
+    ],
+    "state": "Wisconsin"
+   }
+  ],
+  "title": [
+   "Is your new congressman on the list?"
+  ],
+  "title_size": 150,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2686,
+    268
+   ],
+   "text": "Is your new congressman on the list?"
+  },
+  {
+   "box": [
+    130,
+    3580,
+    2750,
+    3635
+   ],
+   "text": "each to 73 of the 74 on November 13. None of the 33 new Republicans has a gift from anybody at Anthropic."
+  },
+  {
+   "box": [
+    130,
+    3494,
+    2851,
+    3554
+   ],
+   "text": "people who name Anthropic as their employer. It’s their own money, and it’s legal. One AI researcher gave $7,000"
+  },
+  {
+   "box": [
+    130,
+    3413,
+    2747,
+    3468
+   ],
+   "text": "Gifts to the member’s own campaign or PAC, January 1, 2025 to November 23, 2026, refunds taken off, from"
+  },
+  {
+   "box": [
+    130,
+    316,
+    2368,
+    382
+   ],
+   "text": "All 74 Democrats who come into the House for the first time on January 3,"
+  },
+  {
+   "box": [
+    130,
+    405,
+    1996,
+    470
+   ],
+   "text": "and what each has gotten from people who work at Anthropic"
+  },
+  {
+   "box": [
+    206,
+    524,
+    771,
+    586
+   ],
+   "text": "50 by Election Day"
+  },
+  {
+   "box": [
+    937,
+    524,
+    1444,
+    586
+   ],
+   "text": "24 ten days later"
+  },
+  {
+   "box": [
+    130,
+    667,
+    336,
+    711
+   ],
+   "text": "Arizona"
+  },
+  {
+   "box": [
+    228,
+    735,
+    248,
+    775
+   ],
+   "text": "1"
+  },
+  {
+   "box": [
+    825,
+    729,
+    999,
+    783
+   ],
+   "text": "$39,113"
+  },
+  {
+   "box": [
+    274,
+    734,
+    555,
+    776
+   ],
+   "text": "Amish Shah"
+  },
+  {
+   "box": [
+    216,
+    801,
+    248,
+    843
+   ],
+   "text": "6"
+  },
+  {
+   "box": [
+    806,
+    796,
+    999,
+    850
+   ],
+   "text": "$10,500"
+  },
+  {
+   "box": [
+    274,
+    802,
+    685,
+    843
+   ],
+   "text": "JoAnna Mendoza"
+  },
+  {
+   "box": [
+    130,
+    886,
+    390,
+    930
+   ],
+   "text": "California"
+  },
+  {
+   "box": [
+    228,
+    954,
+    248,
+    994
+   ],
+   "text": "1"
+  },
+  {
+   "box": [
+    854,
+    948,
+    999,
+    1002
+   ],
+   "text": "$7,150"
+  },
+  {
+   "box": [
+    274,
+    953,
+    601,
+    995
+   ],
+   "text": "Mike McGuire"
+  },
+  {
+   "box": [
+    215,
+    1021,
+    248,
+    1061
+   ],
+   "text": "4"
+  },
+  {
+   "box": [
+    836,
+    1015,
+    999,
+    1069
+   ],
+   "text": "$7,500"
+  },
+  {
+   "box": [
+    274,
+    1021,
+    518,
+    1062
+   ],
+   "text": "Eric Jones"
+  },
+  {
+   "box": [
+    216,
+    1087,
+    248,
+    1129
+   ],
+   "text": "6"
+  },
+  {
+   "box": [
+    806,
+    1082,
+    999,
+    1136
+   ],
+   "text": "$10,500"
+  },
+  {
+   "box": [
+    274,
+    1088,
+    608,
+    1129
+   ],
+   "text": "Richard J. Pan"
+  },
+  {
+   "box": [
+    209,
+    1155,
+    248,
+    1195
+   ],
+   "text": "11"
+  },
+  {
+   "box": [
+    771,
+    1149,
+    999,
+    1203
+   ],
+   "text": "$225,829"
+  },
+  {
+   "box": [
+    274,
+    1154,
+    578,
+    1196
+   ],
+   "text": "Scott Wiener"
+  },
+  {
+   "box": [
+    187,
+    1221,
+    248,
+    1262
+   ],
+   "text": "22"
+  },
+  {
+   "box": [
+    812,
+    1216,
+    999,
+    1270
+   ],
+   "text": "$22,513"
+  },
+  {
+   "box": [
+    274,
+    1222,
+    619,
+    1273
+   ],
+   "text": "Randy Villegas"
+  },
+  {
+   "box": [
+    186,
+    1288,
+    248,
+    1330
+   ],
+   "text": "26"
+  },
+  {
+   "box": [
+    806,
+    1283,
+    999,
+    1337
+   ],
+   "text": "$21,000"
+  },
+  {
+   "box": [
+    274,
+    1289,
+    611,
+    1340
+   ],
+   "text": "Jacqui V. Irwin"
+  },
+  {
+   "box": [
+    182,
+    1355,
+    248,
+    1397
+   ],
+   "text": "34"
+  },
+  {
+   "box": [
+    835,
+    1350,
+    999,
+    1404
+   ],
+   "text": "$7,000"
+  },
+  {
+   "box": [
+    274,
+    1356,
+    437,
+    1407
+   ],
+   "text": "Angela"
+  },
+  {
+   "box": [
+    274,
+    1413,
+    656,
+    1455
+   ],
+   "text": "Gonzales-Torres"
+  },
+  {
+   "box": [
+    183,
+    1480,
+    248,
+    1522
+   ],
+   "text": "48"
+  },
+  {
+   "box": [
+    822,
+    1475,
+    999,
+    1529
+   ],
+   "text": "$14,513"
+  },
+  {
+   "box": [
+    274,
+    1481,
+    687,
+    1532
+   ],
+   "text": "Marni von Wilpert"
+  },
+  {
+   "box": [
+    130,
+    1565,
+    375,
+    1609
+   ],
+   "text": "Colorado"
+  },
+  {
+   "box": [
+    228,
+    1633,
+    248,
+    1673
+   ],
+   "text": "1"
+  },
+  {
+   "box": [
+    805,
+    1627,
+    999,
+    1681
+   ],
+   "text": "$14,000"
+  },
+  {
+   "box": [
+    274,
+    1633,
+    536,
+    1674
+   ],
+   "text": "Melat Kiros"
+  },
+  {
+   "box": [
+    215,
+    1700,
+    248,
+    1740
+   ],
+   "text": "4"
+  },
+  {
+   "box": [
+    823,
+    1694,
+    999,
+    1748
+   ],
+   "text": "$13,100"
+  },
+  {
+   "box": [
+    274,
+    1700,
+    678,
+    1741
+   ],
+   "text": "Eileen Laubacher"
+  },
+  {
+   "box": [
+    217,
+    1767,
+    248,
+    1808
+   ],
+   "text": "5"
+  },
+  {
+   "box": [
+    806,
+    1761,
+    999,
+    1815
+   ],
+   "text": "$10,500"
+  },
+  {
+   "box": [
+    274,
+    1767,
+    572,
+    1808
+   ],
+   "text": "Jessica Killin"
+  },
+  {
+   "box": [
+    217,
+    1833,
+    248,
+    1875
+   ],
+   "text": "8"
+  },
+  {
+   "box": [
+    778,
+    1828,
+    999,
+    1882
+   ],
+   "text": "$213,388"
+  },
+  {
+   "box": [
+    274,
+    1834,
+    608,
+    1885
+   ],
+   "text": "Manny Rutinel"
+  },
+  {
+   "box": [
+    130,
+    1918,
+    462,
+    1962
+   ],
+   "text": "Connecticut"
+  },
+  {
+   "box": [
+    228,
+    1986,
+    248,
+    2026
+   ],
+   "text": "1"
+  },
+  {
+   "box": [
+    794,
+    1980,
+    999,
+    2034
+   ],
+   "text": "$33,500"
+  },
+  {
+   "box": [
+    274,
+    1986,
+    552,
+    2027
+   ],
+   "text": "Luke Bronin"
+  },
+  {
+   "box": [
+    130,
+    2070,
+    315,
+    2114
+   ],
+   "text": "Florida"
+  },
+  {
+   "box": [
+    187,
+    2137,
+    248,
+    2178
+   ],
+   "text": "22"
+  },
+  {
+   "box": [
+    806,
+    2132,
+    999,
+    2186
+   ],
+   "text": "$10,500"
+  },
+  {
+   "box": [
+    274,
+    2138,
+    607,
+    2189
+   ],
+   "text": "Pia P. Dandiya"
+  },
+  {
+   "box": [
+    185,
+    2204,
+    248,
+    2245
+   ],
+   "text": "24"
+  },
+  {
+   "box": [
+    835,
+    2199,
+    999,
+    2253
+   ],
+   "text": "$7,000"
+  },
+  {
+   "box": [
+    274,
+    2204,
+    695,
+    2246
+   ],
+   "text": "Oliver G. Gilbert III"
+  },
+  {
+   "box": [
+    130,
+    2289,
+    341,
+    2344
+   ],
+   "text": "Georgia"
+  },
+  {
+   "box": [
+    196,
+    2356,
+    248,
+    2398
+   ],
+   "text": "13"
+  },
+  {
+   "box": [
+    835,
+    2351,
+    999,
+    2405
+   ],
+   "text": "$7,000"
+  },
+  {
+   "box": [
+    274,
+    2356,
+    608,
+    2398
+   ],
+   "text": "Jasmine Clark"
+  },
+  {
+   "box": [
+    130,
+    2441,
+    300,
+    2485
+   ],
+   "text": "Illinois"
+  },
+  {
+   "box": [
+    218,
+    2508,
+    248,
+    2549
+   ],
+   "text": "2"
+  },
+  {
+   "box": [
+    835,
+    2503,
+    999,
+    2557
+   ],
+   "text": "$7,000"
+  },
+  {
+   "box": [
+    274,
+    2509,
+    710,
+    2550
+   ],
+   "text": "Donna Black Miller"
+  },
+  {
+   "box": [
+    215,
+    2576,
+    248,
+    2616
+   ],
+   "text": "4"
+  },
+  {
+   "box": [
+    835,
+    2570,
+    999,
+    2624
+   ],
+   "text": "$7,000"
+  },
+  {
+   "box": [
+    274,
+    2575,
+    560,
+    2627
+   ],
+   "text": "Patty García"
+  },
+  {
+   "box": [
+    220,
+    2643,
+    248,
+    2683
+   ],
+   "text": "7"
+  },
+  {
+   "box": [
+    835,
+    2637,
+    999,
+    2691
+   ],
+   "text": "$7,000"
+  },
+  {
+   "box": [
+    274,
+    2642,
+    685,
+    2684
+   ],
+   "text": "La Shawn K. Ford"
+  },
+  {
+   "box": [
+    216,
+    2709,
+    248,
+    2751
+   ],
+   "text": "9"
+  },
+  {
+   "box": [
+    795,
+    2704,
+    999,
+    2758
+   ],
+   "text": "$38,500"
+  },
+  {
+   "box": [
+    274,
+    2710,
+    530,
+    2751
+   ],
+   "text": "Daniel Biss"
+  },
+  {
+   "box": [
+    130,
+    2794,
+    326,
+    2838
+   ],
+   "text": "Indiana"
+  },
+  {
+   "box": [
+    217,
+    2862,
+    248,
+    2903
+   ],
+   "text": "5"
+  },
+  {
+   "box": [
+    835,
+    2856,
+    999,
+    2910
+   ],
+   "text": "$7,000"
+  },
+  {
+   "box": [
+    274,
+    2862,
+    493,
+    2903
+   ],
+   "text": "J. D. Ford"
+  },
+  {
+   "box": [
+    130,
+    2946,
+    257,
+    2990
+   ],
+   "text": "Iowa"
+  },
+  {
+   "box": [
+    228,
+    3014,
+    248,
+    3054
+   ],
+   "text": "1"
+  },
+  {
+   "box": [
+    820,
+    3008,
+    999,
+    3062
+   ],
+   "text": "$11,805"
+  },
+  {
+   "box": [
+    274,
+    3013,
+    734,
+    3055
+   ],
+   "text": "Christina Bohannan"
+  },
+  {
+   "box": [
+    218,
+    3080,
+    248,
+    3121
+   ],
+   "text": "2"
+  },
+  {
+   "box": [
+    814,
+    3075,
+    999,
+    3129
+   ],
+   "text": "$22,149"
+  },
+  {
+   "box": [
+    274,
+    3081,
+    624,
+    3132
+   ],
+   "text": "Lindsay James"
+  },
+  {
+   "box": [
+    216,
+    3147,
+    248,
+    3189
+   ],
+   "text": "3"
+  },
+  {
+   "box": [
+    824,
+    3142,
+    999,
+    3196
+   ],
+   "text": "$17,735"
+  },
+  {
+   "box": [
+    274,
+    3147,
+    744,
+    3189
+   ],
+   "text": "Sarah Trone Garriott"
+  },
+  {
+   "box": [
+    1065,
+    667,
+    1322,
+    722
+   ],
+   "text": "Kentucky"
+  },
+  {
+   "box": [
+    1151,
+    734,
+    1183,
+    776
+   ],
+   "text": "6"
+  },
+  {
+   "box": [
+    1756,
+    729,
+    1934,
+    783
+   ],
+   "text": "$18,013"
+  },
+  {
+   "box": [
+    1209,
+    735,
+    1513,
+    776
+   ],
+   "text": "Zach Dembo"
+  },
+  {
+   "box": [
+    1065,
+    819,
+    1319,
+    874
+   ],
+   "text": "Maryland"
+  },
+  {
+   "box": [
+    1152,
+    887,
+    1183,
+    928
+   ],
+   "text": "5"
+  },
+  {
+   "box": [
+    1770,
+    881,
+    1934,
+    935
+   ],
+   "text": "$7,000"
+  },
+  {
+   "box": [
+    1209,
+    887,
+    1511,
+    928
+   ],
+   "text": "Adrian Boafo"
+  },
+  {
+   "box": [
+    1065,
+    971,
+    1474,
+    1015
+   ],
+   "text": "Massachusetts"
+  },
+  {
+   "box": [
+    1151,
+    1038,
+    1183,
+    1080
+   ],
+   "text": "6"
+  },
+  {
+   "box": [
+    1771,
+    1033,
+    1934,
+    1087
+   ],
+   "text": "$7,500"
+  },
+  {
+   "box": [
+    1209,
+    1039,
+    1564,
+    1090
+   ],
+   "text": "Dan Arrigg Koh"
+  },
+  {
+   "box": [
+    1065,
+    1123,
+    1312,
+    1178
+   ],
+   "text": "Michigan"
+  },
+  {
+   "box": [
+    1150,
+    1191,
+    1183,
+    1231
+   ],
+   "text": "4"
+  },
+  {
+   "box": [
+    1762,
+    1185,
+    1934,
+    1239
+   ],
+   "text": "$12,124"
+  },
+  {
+   "box": [
+    1209,
+    1190,
+    1543,
+    1232
+   ],
+   "text": "Sean McCann"
+  },
+  {
+   "box": [
+    1155,
+    1258,
+    1183,
+    1298
+   ],
+   "text": "7"
+  },
+  {
+   "box": [
+    1757,
+    1252,
+    1934,
+    1306
+   ],
+   "text": "$14,513"
+  },
+  {
+   "box": [
+    1209,
+    1258,
+    1622,
+    1299
+   ],
+   "text": "William Lawrence"
+  },
+  {
+   "box": [
+    1130,
+    1324,
+    1183,
+    1366
+   ],
+   "text": "10"
+  },
+  {
+   "box": [
+    1738,
+    1319,
+    1934,
+    1373
+   ],
+   "text": "$26,705"
+  },
+  {
+   "box": [
+    1209,
+    1324,
+    1565,
+    1366
+   ],
+   "text": "Christina Hines"
+  },
+  {
+   "box": [
+    1144,
+    1392,
+    1183,
+    1432
+   ],
+   "text": "11"
+  },
+  {
+   "box": [
+    1770,
+    1386,
+    1934,
+    1440
+   ],
+   "text": "$7,000"
+  },
+  {
+   "box": [
+    1209,
+    1392,
+    1525,
+    1443
+   ],
+   "text": "Jeremy Moss"
+  },
+  {
+   "box": [
+    1131,
+    1458,
+    1183,
+    1500
+   ],
+   "text": "13"
+  },
+  {
+   "box": [
+    1770,
+    1453,
+    1934,
+    1507
+   ],
+   "text": "$7,000"
+  },
+  {
+   "box": [
+    1209,
+    1459,
+    1665,
+    1510
+   ],
+   "text": "Donavan McKinney"
+  },
+  {
+   "box": [
+    1065,
+    1543,
+    1349,
+    1587
+   ],
+   "text": "Minnesota"
+  },
+  {
+   "box": [
+    1163,
+    1611,
+    1183,
+    1651
+   ],
+   "text": "1"
+  },
+  {
+   "box": [
+    1753,
+    1605,
+    1934,
+    1659
+   ],
+   "text": "$11,500"
+  },
+  {
+   "box": [
+    1209,
+    1611,
+    1537,
+    1652
+   ],
+   "text": "Jake Johnson"
+  },
+  {
+   "box": [
+    1153,
+    1677,
+    1183,
+    1718
+   ],
+   "text": "2"
+  },
+  {
+   "box": [
+    1740,
+    1672,
+    1934,
+    1726
+   ],
+   "text": "$14,000"
+  },
+  {
+   "box": [
+    1209,
+    1678,
+    1441,
+    1719
+   ],
+   "text": "Matt Little"
+  },
+  {
+   "box": [
+    1065,
+    1762,
+    1295,
+    1806
+   ],
+   "text": "Missouri"
+  },
+  {
+   "box": [
+    1153,
+    1829,
+    1183,
+    1870
+   ],
+   "text": "2"
+  },
+  {
+   "box": [
+    1766,
+    1824,
+    1934,
+    1878
+   ],
+   "text": "$11,013"
+  },
+  {
+   "box": [
+    1209,
+    1830,
+    1531,
+    1871
+   ],
+   "text": "Fred Wellman"
+  },
+  {
+   "box": [
+    1065,
+    1914,
+    1304,
+    1958
+   ],
+   "text": "Montana"
+  },
+  {
+   "box": [
+    1163,
+    1982,
+    1183,
+    2022
+   ],
+   "text": "1"
+  },
+  {
+   "box": [
+    1781,
+    1976,
+    1934,
+    2030
+   ],
+   "text": "$11,611"
+  },
+  {
+   "box": [
+    1209,
+    1981,
+    1508,
+    2033
+   ],
+   "text": "Sam Forstag"
+  },
+  {
+   "box": [
+    1065,
+    2066,
+    1322,
+    2110
+   ],
+   "text": "Nebraska"
+  },
+  {
+   "box": [
+    1153,
+    2133,
+    1183,
+    2174
+   ],
+   "text": "2"
+  },
+  {
+   "box": [
+    1769,
+    2128,
+    1934,
+    2182
+   ],
+   "text": "$11,513"
+  },
+  {
+   "box": [
+    1209,
+    2134,
+    1535,
+    2175
+   ],
+   "text": "Denise Powell"
+  },
+  {
+   "box": [
+    1065,
+    2218,
+    1269,
+    2262
+   ],
+   "text": "Nevada"
+  },
+  {
+   "box": [
+    1153,
+    2285,
+    1183,
+    2326
+   ],
+   "text": "2"
+  },
+  {
+   "box": [
+    1753,
+    2280,
+    1934,
+    2334
+   ],
+   "text": "$11,500"
+  },
+  {
+   "box": [
+    1209,
+    2286,
+    1364,
+    2327
+   ],
+   "text": "Teresa"
+  },
+  {
+   "box": [
+    1209,
+    2344,
+    1656,
+    2395
+   ],
+   "text": "Benitez-Thompson"
+  },
+  {
+   "box": [
+    1065,
+    2428,
+    1491,
+    2483
+   ],
+   "text": "New Hampshire"
+  },
+  {
+   "box": [
+    1163,
+    2496,
+    1183,
+    2536
+   ],
+   "text": "1"
+  },
+  {
+   "box": [
+    1744,
+    2490,
+    1934,
+    2544
+   ],
+   "text": "$21,250"
+  },
+  {
+   "box": [
+    1209,
+    2495,
+    1608,
+    2547
+   ],
+   "text": "Stefany Shaheen"
+  },
+  {
+   "box": [
+    1065,
+    2580,
+    1380,
+    2635
+   ],
+   "text": "New Jersey"
+  },
+  {
+   "box": [
+    1153,
+    2647,
+    1183,
+    2688
+   ],
+   "text": "2"
+  },
+  {
+   "box": [
+    1740,
+    2642,
+    1934,
+    2696
+   ],
+   "text": "$14,000"
+  },
+  {
+   "box": [
+    1209,
+    2648,
+    1523,
+    2689
+   ],
+   "text": "Zack Mullock"
+  },
+  {
+   "box": [
+    1155,
+    2715,
+    1183,
+    2755
+   ],
+   "text": "7"
+  },
+  {
+   "box": [
+    1743,
+    2709,
+    1934,
+    2763
+   ],
+   "text": "$43,513"
+  },
+  {
+   "box": [
+    1209,
+    2715,
+    1673,
+    2756
+   ],
+   "text": "Rebecca A. Bennett"
+  },
+  {
+   "box": [
+    1133,
+    2781,
+    1183,
+    2822
+   ],
+   "text": "12"
+  },
+  {
+   "box": [
+    1770,
+    2776,
+    1934,
+    2830
+   ],
+   "text": "$7,000"
+  },
+  {
+   "box": [
+    1209,
+    2782,
+    1569,
+    2833
+   ],
+   "text": "Adam Hamawy"
+  },
+  {
+   "box": [
+    1065,
+    2866,
+    1320,
+    2910
+   ],
+   "text": "New York"
+  },
+  {
+   "box": [
+    1155,
+    2934,
+    1183,
+    2974
+   ],
+   "text": "7"
+  },
+  {
+   "box": [
+    1783,
+    2928,
+    1934,
+    2982
+   ],
+   "text": "$7,010"
+  },
+  {
+   "box": [
+    1209,
+    2933,
+    1513,
+    2975
+   ],
+   "text": "Claire Valdez"
+  },
+  {
+   "box": [
+    1130,
+    3000,
+    1183,
+    3042
+   ],
+   "text": "10"
+  },
+  {
+   "box": [
+    1727,
+    2995,
+    1934,
+    3049
+   ],
+   "text": "$46,300"
+  },
+  {
+   "box": [
+    1209,
+    3001,
+    1495,
+    3042
+   ],
+   "text": "Brad Lander"
+  },
+  {
+   "box": [
+    1133,
+    3067,
+    1183,
+    3108
+   ],
+   "text": "12"
+  },
+  {
+   "box": [
+    1770,
+    3062,
+    1934,
+    3116
+   ],
+   "text": "$7,000"
+  },
+  {
+   "box": [
+    1209,
+    3068,
+    1524,
+    3109
+   ],
+   "text": "Micah Lasher"
+  },
+  {
+   "box": [
+    1131,
+    3134,
+    1183,
+    3176
+   ],
+   "text": "13"
+  },
+  {
+   "box": [
+    1770,
+    3129,
+    1934,
+    3183
+   ],
+   "text": "$7,000"
+  },
+  {
+   "box": [
+    1209,
+    3135,
+    1530,
+    3176
+   ],
+   "text": "Darializa Avila"
+  },
+  {
+   "box": [
+    1209,
+    3192,
+    1429,
+    3234
+   ],
+   "text": "Chevalier"
+  },
+  {
+   "box": [
+    1136,
+    3260,
+    1183,
+    3300
+   ],
+   "text": "17"
+  },
+  {
+   "box": [
+    1747,
+    3254,
+    1934,
+    3308
+   ],
+   "text": "$12,592"
+  },
+  {
+   "box": [
+    1209,
+    3259,
+    1483,
+    3311
+   ],
+   "text": "Cait Conley"
+  },
+  {
+   "box": [
+    2001,
+    667,
+    2391,
+    711
+   ],
+   "text": "North Carolina"
+  },
+  {
+   "box": [
+    2087,
+    734,
+    2119,
+    776
+   ],
+   "text": "3"
+  },
+  {
+   "box": [
+    2706,
+    729,
+    2870,
+    783
+   ],
+   "text": "$7,000"
+  },
+  {
+   "box": [
+    2145,
+    734,
+    2655,
+    786
+   ],
+   "text": "Raymond E. Smith, Jr."
+  },
+  {
+   "box": [
+    2088,
+    802,
+    2119,
+    843
+   ],
+   "text": "5"
+  },
+  {
+   "box": [
+    2706,
+    796,
+    2870,
+    850
+   ],
+   "text": "$7,000"
+  },
+  {
+   "box": [
+    2145,
+    801,
+    2517,
+    843
+   ],
+   "text": "Chuck Hubbard"
+  },
+  {
+   "box": [
+    2087,
+    868,
+    2119,
+    910
+   ],
+   "text": "6"
+  },
+  {
+   "box": [
+    2706,
+    863,
+    2870,
+    917
+   ],
+   "text": "$7,000"
+  },
+  {
+   "box": [
+    2145,
+    868,
+    2485,
+    920
+   ],
+   "text": "Cyril Jefferson"
+  },
+  {
+   "box": [
+    2087,
+    935,
+    2119,
+    977
+   ],
+   "text": "9"
+  },
+  {
+   "box": [
+    2706,
+    930,
+    2870,
+    984
+   ],
+   "text": "$7,000"
+  },
+  {
+   "box": [
+    2145,
+    935,
+    2515,
+    987
+   ],
+   "text": "Richard Ojeda II"
+  },
+  {
+   "box": [
+    2080,
+    1003,
+    2119,
+    1043
+   ],
+   "text": "11"
+  },
+  {
+   "box": [
+    2680,
+    997,
+    2870,
+    1051
+   ],
+   "text": "$15,335"
+  },
+  {
+   "box": [
+    2145,
+    1003,
+    2412,
+    1054
+   ],
+   "text": "Jamie Ager"
+  },
+  {
+   "box": [
+    2067,
+    1069,
+    2119,
+    1111
+   ],
+   "text": "13"
+  },
+  {
+   "box": [
+    2706,
+    1064,
+    2870,
+    1118
+   ],
+   "text": "$7,000"
+  },
+  {
+   "box": [
+    2145,
+    1070,
+    2474,
+    1121
+   ],
+   "text": "Paul Barringer"
+  },
+  {
+   "box": [
+    2066,
+    1137,
+    2119,
+    1177
+   ],
+   "text": "14"
+  },
+  {
+   "box": [
+    2706,
+    1131,
+    2870,
+    1185
+   ],
+   "text": "$7,000"
+  },
+  {
+   "box": [
+    2145,
+    1137,
+    2567,
+    1178
+   ],
+   "text": "LaKesha Womack"
+  },
+  {
+   "box": [
+    2001,
+    1221,
+    2126,
+    1265
+   ],
+   "text": "Ohio"
+  },
+  {
+   "box": [
+    2091,
+    1289,
+    2119,
+    1329
+   ],
+   "text": "7"
+  },
+  {
+   "box": [
+    2693,
+    1283,
+    2870,
+    1337
+   ],
+   "text": "$15,316"
+  },
+  {
+   "box": [
+    2145,
+    1289,
+    2529,
+    1330
+   ],
+   "text": "Brian Poindexter"
+  },
+  {
+   "box": [
+    2066,
+    1355,
+    2119,
+    1397
+   ],
+   "text": "10"
+  },
+  {
+   "box": [
+    2723,
+    1350,
+    2870,
+    1404
+   ],
+   "text": "$7,513"
+  },
+  {
+   "box": [
+    2145,
+    1356,
+    2669,
+    1397
+   ],
+   "text": "Kristina Knickerbocker"
+  },
+  {
+   "box": [
+    2068,
+    1423,
+    2119,
+    1464
+   ],
+   "text": "15"
+  },
+  {
+   "box": [
+    2702,
+    1417,
+    2870,
+    1471
+   ],
+   "text": "$11,013"
+  },
+  {
+   "box": [
+    2145,
+    1423,
+    2507,
+    1464
+   ],
+   "text": "Don R. Leonard"
+  },
+  {
+   "box": [
+    2001,
+    1507,
+    2357,
+    1562
+   ],
+   "text": "Pennsylvania"
+  },
+  {
+   "box": [
+    2099,
+    1575,
+    2119,
+    1615
+   ],
+   "text": "1"
+  },
+  {
+   "box": [
+    2698,
+    1569,
+    2870,
+    1623
+   ],
+   "text": "$12,124"
+  },
+  {
+   "box": [
+    2145,
+    1575,
+    2405,
+    1616
+   ],
+   "text": "Bob Harvie"
+  },
+  {
+   "box": [
+    2087,
+    1641,
+    2119,
+    1683
+   ],
+   "text": "3"
+  },
+  {
+   "box": [
+    2706,
+    1636,
+    2870,
+    1690
+   ],
+   "text": "$7,000"
+  },
+  {
+   "box": [
+    2145,
+    1641,
+    2628,
+    1693
+   ],
+   "text": "Christopher M. Rabb"
+  },
+  {
+   "box": [
+    2091,
+    1709,
+    2119,
+    1749
+   ],
+   "text": "7"
+  },
+  {
+   "box": [
+    2698,
+    1703,
+    2870,
+    1757
+   ],
+   "text": "$12,124"
+  },
+  {
+   "box": [
+    2145,
+    1709,
+    2539,
+    1750
+   ],
+   "text": "Robert R. Brooks"
+  },
+  {
+   "box": [
+    2088,
+    1775,
+    2119,
+    1817
+   ],
+   "text": "8"
+  },
+  {
+   "box": [
+    2702,
+    1770,
+    2870,
+    1824
+   ],
+   "text": "$11,013"
+  },
+  {
+   "box": [
+    2145,
+    1775,
+    2554,
+    1827
+   ],
+   "text": "Paige G. Cognetti"
+  },
+  {
+   "box": [
+    2066,
+    1842,
+    2119,
+    1884
+   ],
+   "text": "10"
+  },
+  {
+   "box": [
+    2702,
+    1837,
+    2870,
+    1891
+   ],
+   "text": "$11,013"
+  },
+  {
+   "box": [
+    2145,
+    1842,
+    2499,
+    1884
+   ],
+   "text": "Janelle Stelson"
+  },
+  {
+   "box": [
+    2001,
+    1927,
+    2398,
+    1971
+   ],
+   "text": "South Carolina"
+  },
+  {
+   "box": [
+    2099,
+    1995,
+    2119,
+    2035
+   ],
+   "text": "1"
+  },
+  {
+   "box": [
+    2689,
+    1989,
+    2870,
+    2043
+   ],
+   "text": "$11,500"
+  },
+  {
+   "box": [
+    2145,
+    1995,
+    2470,
+    2046
+   ],
+   "text": "Nancy Lacore"
+  },
+  {
+   "box": [
+    2001,
+    2079,
+    2289,
+    2123
+   ],
+   "text": "Tennessee"
+  },
+  {
+   "box": [
+    2086,
+    2147,
+    2119,
+    2187
+   ],
+   "text": "4"
+  },
+  {
+   "box": [
+    2706,
+    2141,
+    2870,
+    2195
+   ],
+   "text": "$7,000"
+  },
+  {
+   "box": [
+    2145,
+    2147,
+    2561,
+    2188
+   ],
+   "text": "Victoria Broderick"
+  },
+  {
+   "box": [
+    2001,
+    2231,
+    2155,
+    2275
+   ],
+   "text": "Texas"
+  },
+  {
+   "box": [
+    2087,
+    2298,
+    2119,
+    2340
+   ],
+   "text": "9"
+  },
+  {
+   "box": [
+    2706,
+    2293,
+    2870,
+    2347
+   ],
+   "text": "$7,000"
+  },
+  {
+   "box": [
+    2145,
+    2298,
+    2526,
+    2340
+   ],
+   "text": "Leticia Gutierrez"
+  },
+  {
+   "box": [
+    2068,
+    2366,
+    2119,
+    2407
+   ],
+   "text": "15"
+  },
+  {
+   "box": [
+    2667,
+    2360,
+    2870,
+    2414
+   ],
+   "text": "$25,304"
+  },
+  {
+   "box": [
+    2145,
+    2366,
+    2455,
+    2417
+   ],
+   "text": "Bobby Pulido"
+  },
+  {
+   "box": [
+    2056,
+    2432,
+    2119,
+    2474
+   ],
+   "text": "23"
+  },
+  {
+   "box": [
+    2677,
+    2427,
+    2870,
+    2481
+   ],
+   "text": "$10,500"
+  },
+  {
+   "box": [
+    2145,
+    2432,
+    2557,
+    2484
+   ],
+   "text": "Katy Padilla Stout"
+  },
+  {
+   "box": [
+    2054,
+    2499,
+    2119,
+    2541
+   ],
+   "text": "30"
+  },
+  {
+   "box": [
+    2706,
+    2494,
+    2870,
+    2548
+   ],
+   "text": "$7,000"
+  },
+  {
+   "box": [
+    2145,
+    2500,
+    2569,
+    2551
+   ],
+   "text": "Frederick Douglas"
+  },
+  {
+   "box": [
+    2145,
+    2558,
+    2373,
+    2609
+   ],
+   "text": "Haynes III"
+  },
+  {
+   "box": [
+    2056,
+    2624,
+    2119,
+    2666
+   ],
+   "text": "35"
+  },
+  {
+   "box": [
+    2684,
+    2619,
+    2870,
+    2673
+   ],
+   "text": "$22,516"
+  },
+  {
+   "box": [
+    2145,
+    2624,
+    2548,
+    2676
+   ],
+   "text": "Johnny C. Garcia"
+  },
+  {
+   "box": [
+    2001,
+    2709,
+    2207,
+    2764
+   ],
+   "text": "Virginia"
+  },
+  {
+   "box": [
+    2099,
+    2777,
+    2119,
+    2817
+   ],
+   "text": "1"
+  },
+  {
+   "box": [
+    2702,
+    2771,
+    2870,
+    2825
+   ],
+   "text": "$11,013"
+  },
+  {
+   "box": [
+    2145,
+    2776,
+    2561,
+    2828
+   ],
+   "text": "Shannon L. Taylor"
+  },
+  {
+   "box": [
+    2001,
+    2861,
+    2281,
+    2905
+   ],
+   "text": "Wisconsin"
+  },
+  {
+   "box": [
+    2099,
+    2929,
+    2119,
+    2969
+   ],
+   "text": "1"
+  },
+  {
+   "box": [
+    2691,
+    2923,
+    2870,
+    2977
+   ],
+   "text": "$12,013"
+  },
+  {
+   "box": [
+    2145,
+    2929,
+    2525,
+    2970
+   ],
+   "text": "Mitchell Berman"
+  },
+  {
+   "box": [
+    2087,
+    2995,
+    2119,
+    3037
+   ],
+   "text": "3"
+  },
+  {
+   "box": [
+    2673,
+    2990,
+    2870,
+    3044
+   ],
+   "text": "$32,079"
+  },
+  {
+   "box": [
+    2145,
+    2995,
+    2571,
+    3037
+   ],
+   "text": "Rebecca J. Cooke"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    522,
+    182,
+    574
+   ],
+   "name": "key #dd9474"
+  },
+  {
+   "box": [
+    861,
+    522,
+    913,
+    574
+   ],
+   "name": "key #9a3e20"
+  },
+  {
+   "box": [
+    130,
+    737,
+    168,
+    775
+   ],
+   "name": "Arizona 1"
+  },
+  {
+   "box": [
+    130,
+    804,
+    168,
+    842
+   ],
+   "name": "Arizona 6"
+  },
+  {
+   "box": [
+    130,
+    956,
+    168,
+    994
+   ],
+   "name": "California 1"
+  },
+  {
+   "box": [
+    130,
+    1023,
+    168,
+    1061
+   ],
+   "name": "California 4"
+  },
+  {
+   "box": [
+    130,
+    1090,
+    168,
+    1128
+   ],
+   "name": "California 6"
+  },
+  {
+   "box": [
+    130,
+    1157,
+    168,
+    1195
+   ],
+   "name": "California 11"
+  },
+  {
+   "box": [
+    130,
+    1224,
+    168,
+    1262
+   ],
+   "name": "California 22"
+  },
+  {
+   "box": [
+    130,
+    1291,
+    168,
+    1329
+   ],
+   "name": "California 26"
+  },
+  {
+   "box": [
+    130,
+    1358,
+    168,
+    1396
+   ],
+   "name": "California 34"
+  },
+  {
+   "box": [
+    130,
+    1483,
+    168,
+    1521
+   ],
+   "name": "California 48"
+  },
+  {
+   "box": [
+    130,
+    1635,
+    168,
+    1673
+   ],
+   "name": "Colorado 1"
+  },
+  {
+   "box": [
+    130,
+    1702,
+    168,
+    1740
+   ],
+   "name": "Colorado 4"
+  },
+  {
+   "box": [
+    130,
+    1769,
+    168,
+    1807
+   ],
+   "name": "Colorado 5"
+  },
+  {
+   "box": [
+    130,
+    1836,
+    168,
+    1874
+   ],
+   "name": "Colorado 8"
+  },
+  {
+   "box": [
+    130,
+    1988,
+    168,
+    2026
+   ],
+   "name": "Connecticut 1"
+  },
+  {
+   "box": [
+    130,
+    2140,
+    168,
+    2178
+   ],
+   "name": "Florida 22"
+  },
+  {
+   "box": [
+    130,
+    2207,
+    168,
+    2245
+   ],
+   "name": "Florida 24"
+  },
+  {
+   "box": [
+    130,
+    2359,
+    168,
+    2397
+   ],
+   "name": "Georgia 13"
+  },
+  {
+   "box": [
+    130,
+    2511,
+    168,
+    2549
+   ],
+   "name": "Illinois 2"
+  },
+  {
+   "box": [
+    130,
+    2578,
+    168,
+    2616
+   ],
+   "name": "Illinois 4"
+  },
+  {
+   "box": [
+    130,
+    2645,
+    168,
+    2683
+   ],
+   "name": "Illinois 7"
+  },
+  {
+   "box": [
+    130,
+    2712,
+    168,
+    2750
+   ],
+   "name": "Illinois 9"
+  },
+  {
+   "box": [
+    130,
+    2864,
+    168,
+    2902
+   ],
+   "name": "Indiana 5"
+  },
+  {
+   "box": [
+    130,
+    3016,
+    168,
+    3054
+   ],
+   "name": "Iowa 1"
+  },
+  {
+   "box": [
+    130,
+    3083,
+    168,
+    3121
+   ],
+   "name": "Iowa 2"
+  },
+  {
+   "box": [
+    130,
+    3150,
+    168,
+    3188
+   ],
+   "name": "Iowa 3"
+  },
+  {
+   "box": [
+    1065,
+    737,
+    1103,
+    775
+   ],
+   "name": "Kentucky 6"
+  },
+  {
+   "box": [
+    1065,
+    889,
+    1103,
+    927
+   ],
+   "name": "Maryland 5"
+  },
+  {
+   "box": [
+    1065,
+    1041,
+    1103,
+    1079
+   ],
+   "name": "Massachusetts 6"
+  },
+  {
+   "box": [
+    1065,
+    1193,
+    1103,
+    1231
+   ],
+   "name": "Michigan 4"
+  },
+  {
+   "box": [
+    1065,
+    1260,
+    1103,
+    1298
+   ],
+   "name": "Michigan 7"
+  },
+  {
+   "box": [
+    1065,
+    1327,
+    1103,
+    1365
+   ],
+   "name": "Michigan 10"
+  },
+  {
+   "box": [
+    1065,
+    1394,
+    1103,
+    1432
+   ],
+   "name": "Michigan 11"
+  },
+  {
+   "box": [
+    1065,
+    1461,
+    1103,
+    1499
+   ],
+   "name": "Michigan 13"
+  },
+  {
+   "box": [
+    1065,
+    1613,
+    1103,
+    1651
+   ],
+   "name": "Minnesota 1"
+  },
+  {
+   "box": [
+    1065,
+    1680,
+    1103,
+    1718
+   ],
+   "name": "Minnesota 2"
+  },
+  {
+   "box": [
+    1065,
+    1832,
+    1103,
+    1870
+   ],
+   "name": "Missouri 2"
+  },
+  {
+   "box": [
+    1065,
+    1984,
+    1103,
+    2022
+   ],
+   "name": "Montana 1"
+  },
+  {
+   "box": [
+    1065,
+    2136,
+    1103,
+    2174
+   ],
+   "name": "Nebraska 2"
+  },
+  {
+   "box": [
+    1065,
+    2288,
+    1103,
+    2326
+   ],
+   "name": "Nevada 2"
+  },
+  {
+   "box": [
+    1065,
+    2498,
+    1103,
+    2536
+   ],
+   "name": "New Hampshire 1"
+  },
+  {
+   "box": [
+    1065,
+    2650,
+    1103,
+    2688
+   ],
+   "name": "New Jersey 2"
+  },
+  {
+   "box": [
+    1065,
+    2717,
+    1103,
+    2755
+   ],
+   "name": "New Jersey 7"
+  },
+  {
+   "box": [
+    1065,
+    2784,
+    1103,
+    2822
+   ],
+   "name": "New Jersey 12"
+  },
+  {
+   "box": [
+    1065,
+    2936,
+    1103,
+    2974
+   ],
+   "name": "New York 7"
+  },
+  {
+   "box": [
+    1065,
+    3003,
+    1103,
+    3041
+   ],
+   "name": "New York 10"
+  },
+  {
+   "box": [
+    1065,
+    3070,
+    1103,
+    3108
+   ],
+   "name": "New York 12"
+  },
+  {
+   "box": [
+    1065,
+    3137,
+    1103,
+    3175
+   ],
+   "name": "New York 13"
+  },
+  {
+   "box": [
+    1065,
+    3262,
+    1103,
+    3300
+   ],
+   "name": "New York 17"
+  },
+  {
+   "box": [
+    2001,
+    737,
+    2039,
+    775
+   ],
+   "name": "North Carolina 3"
+  },
+  {
+   "box": [
+    2001,
+    804,
+    2039,
+    842
+   ],
+   "name": "North Carolina 5"
+  },
+  {
+   "box": [
+    2001,
+    871,
+    2039,
+    909
+   ],
+   "name": "North Carolina 6"
+  },
+  {
+   "box": [
+    2001,
+    938,
+    2039,
+    976
+   ],
+   "name": "North Carolina 9"
+  },
+  {
+   "box": [
+    2001,
+    1005,
+    2039,
+    1043
+   ],
+   "name": "North Carolina 11"
+  },
+  {
+   "box": [
+    2001,
+    1072,
+    2039,
+    1110
+   ],
+   "name": "North Carolina 13"
+  },
+  {
+   "box": [
+    2001,
+    1139,
+    2039,
+    1177
+   ],
+   "name": "North Carolina 14"
+  },
+  {
+   "box": [
+    2001,
+    1291,
+    2039,
+    1329
+   ],
+   "name": "Ohio 7"
+  },
+  {
+   "box": [
+    2001,
+    1358,
+    2039,
+    1396
+   ],
+   "name": "Ohio 10"
+  },
+  {
+   "box": [
+    2001,
+    1425,
+    2039,
+    1463
+   ],
+   "name": "Ohio 15"
+  },
+  {
+   "box": [
+    2001,
+    1577,
+    2039,
+    1615
+   ],
+   "name": "Pennsylvania 1"
+  },
+  {
+   "box": [
+    2001,
+    1644,
+    2039,
+    1682
+   ],
+   "name": "Pennsylvania 3"
+  },
+  {
+   "box": [
+    2001,
+    1711,
+    2039,
+    1749
+   ],
+   "name": "Pennsylvania 7"
+  },
+  {
+   "box": [
+    2001,
+    1778,
+    2039,
+    1816
+   ],
+   "name": "Pennsylvania 8"
+  },
+  {
+   "box": [
+    2001,
+    1845,
+    2039,
+    1883
+   ],
+   "name": "Pennsylvania 10"
+  },
+  {
+   "box": [
+    2001,
+    1997,
+    2039,
+    2035
+   ],
+   "name": "South Carolina 1"
+  },
+  {
+   "box": [
+    2001,
+    2149,
+    2039,
+    2187
+   ],
+   "name": "Tennessee 4"
+  },
+  {
+   "box": [
+    2001,
+    2301,
+    2039,
+    2339
+   ],
+   "name": "Texas 9"
+  },
+  {
+   "box": [
+    2001,
+    2368,
+    2039,
+    2406
+   ],
+   "name": "Texas 15"
+  },
+  {
+   "box": [
+    2001,
+    2435,
+    2039,
+    2473
+   ],
+   "name": "Texas 23"
+  },
+  {
+   "box": [
+    2001,
+    2502,
+    2039,
+    2540
+   ],
+   "name": "Texas 30"
+  },
+  {
+   "box": [
+    2001,
+    2627,
+    2039,
+    2665
+   ],
+   "name": "Texas 35"
+  },
+  {
+   "box": [
+    2001,
+    2779,
+    2039,
+    2817
+   ],
+   "name": "Virginia 1"
+  },
+  {
+   "box": [
+    2001,
+    2931,
+    2039,
+    2969
+   ],
+   "name": "Wisconsin 1"
+  },
+  {
+   "box": [
+    2001,
+    2998,
+    2039,
+    3036
+   ],
+   "name": "Wisconsin 3"
+  }
+ ],
+ "size": 1
+}
