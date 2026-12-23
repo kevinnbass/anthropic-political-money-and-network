@@ -1,0 +1,69 @@
+{
+ "sha256": "2cd143ad88d1364167b4f9c0d5a2988d5fe9c712ae640dac88a1739c4ea0412f",
+ "document": "Lawfare, October 21, 2025",
+ "box": [
+  37,
+  1632,
+  3189,
+  2129
+ ],
+ "words": "And so we started having conversations with a lot of different people. And the first version of our AI safety bill, SB 1047, was the result of those conversations.",
+ "marked_words": "first version of our AI safety bill, SB 1047,",
+ "marks": [
+  [
+   1999,
+   194,
+   3116,
+   282
+  ],
+  [
+   34,
+   386,
+   1072,
+   494
+  ]
+ ],
+ "rows": [
+  [
+   908,
+   0,
+   3026,
+   114
+  ],
+  [
+   29,
+   192,
+   1559,
+   305
+  ],
+  [
+   1561,
+   192,
+   3152,
+   285
+  ],
+  [
+   31,
+   384,
+   1303,
+   497
+  ],
+  [
+   1305,
+   384,
+   3090,
+   477
+  ]
+ ],
+ "row_words": [
+  "And so we started having conversations",
+  "with a lot of different people.",
+  "And the first version of our AI",
+  "safety bill, SB 1047, was",
+  "the result of those conversations."
+ ],
+ "address": "https://www.lawfaremedia.org/article/scaling-laws--sen.-scott-wiener-on-california-senate-bill-53",
+ "page_sha256": "596d977d581316868c9cffa6be628efe637d32af664c7568b3be8fa19d724d51",
+ "seen": "2026-12-23T11:06:44Z",
+ "how": "the page as saved on December 23, 2026, its transcript unfolded, opened at a width of 424"
+}

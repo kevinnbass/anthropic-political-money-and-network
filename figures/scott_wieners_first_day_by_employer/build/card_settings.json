@@ -1,0 +1,116 @@
+{
+ "card": {
+  "title": [
+   "Scott Wiener's first-day money:",
+   "almost half came from people in AI"
+  ],
+  "under": "",
+  "foot_size": 58,
+  "foot": [
+   "It's their own money, and it's legal. No employer gave anything. Scott Wiener named nobody from the",
+   "dinners, and the list of gifts doesn't say who was there. \"AI safety world\" is our group: organizations",
+   "that work on the risks of AI or fund that work. Listed gifts, from the campaign's report to the FEC."
+  ]
+ },
+ "picture": {
+  "kind": "firstday",
+  "table": "by_employer",
+  "tables": [
+   "quotations",
+   "by_employer"
+  ],
+  "high": 3660,
+  "title_size": 158,
+  "who": [
+   "Wiener wrote California's AI safety law. These are the gifts of October 22, 2025,",
+   "the first day of the campaign for Congress, by where people work."
+  ],
+  "rows": [
+   4,
+   6,
+   10
+  ],
+  "lines": {
+   "Centre for Effective Altruism": [
+    "Centre for",
+    "Effective",
+    "Altruism"
+   ],
+   "Google DeepMind": [
+    "Google",
+    "DeepMind"
+   ],
+   "MATS Research": [
+    "MATS",
+    "Research"
+   ],
+   "Redwood Research": [
+    "Redwood",
+    "Research"
+   ],
+   "80,000 Hours": [
+    "80,000",
+    "Hours"
+   ],
+   "Open Philanthropy": [
+    "Open",
+    "Philanthropy"
+   ],
+   "AI Futures Project": [
+    "AI Futures",
+    "Project"
+   ],
+   "Alignment Research Center": [
+    "Alignment",
+    "Research Center"
+   ],
+   "Future of Life Institute": [
+    "Future of",
+    "Life Institute"
+   ],
+   "Palisade Research": [
+    "Palisade",
+    "Research"
+   ],
+   "Safe Superintelligence": [
+    "Safe",
+    "Superintelligence"
+   ]
+  },
+  "small": {
+   "under": 5000,
+   "words": "The three small ones: Institute for AI Policy and Strategy, Manifund, Encode AI"
+  },
+  "keys": [
+   [
+    "AI safety world",
+    "AI safety world"
+   ],
+   [
+    "Anthropic",
+    "Anthropic"
+   ],
+   [
+    "AI lab",
+    "other AI labs"
+   ]
+  ],
+  "people": "Where the 56 people work",
+  "also": {
+   "Open Philanthropy": "now Coefficient Giving"
+  },
+  "over": "The day before, a podcast with Scott Wiener came out",
+  "said": [
+   {
+    "cut": "CUT_dinners",
+    "row": "Q03",
+    "label": "On why AI:"
+   },
+   {
+    "cut": "CUT_first",
+    "row": "Q04",
+    "label": "And further on:"
+   }
+  ]
+ }
+}

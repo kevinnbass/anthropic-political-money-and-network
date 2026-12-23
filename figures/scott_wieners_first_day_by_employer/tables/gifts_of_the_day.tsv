@@ -1,0 +1,337 @@
+transaction	last_name	first_name	city	state	for_the_election	date	dollars	employer_as_filed	job_as_filed	employer	counts_as
+IA2903	A Hood	Stuart	San Francisco	CA	primary 2026	2025-10-22	250.00	ParadeDB	Software Engineer	ParadeDB	other
+IA2807	Abele	Emma	Berkeley	CA	primary 2026	2025-10-22	3500.00	Protective Equipment Inc.	Non-profit Executive	Protective Equipment Inc.	other
+IA3007	Abele	Emma	Berkeley	CA	general 2026	2025-10-22	3500.00	Protective Equipment Inc.	Non-profit Executive	Protective Equipment Inc.	other
+IA2922	Allen	Norman	Erkeley	CA	primary 2026	2025-10-22	500.00	N/A	Not Employed	none named	no employer
+IA2790	Alstromer	Gustaf	San Francisco	CA	primary 2026	2025-10-22	250.00	Y Combinator	Partner	Y Combinator	other
+IA2912	Bell	Matthew	San Francisco	CA	general 2026	2025-10-22	3500.00	Anthropic	Member Of Technical Staff	Anthropic	AI lab
+IA3219	Bell	Matthew	San Francisco	CA	primary 2026	2025-10-22	200.00	Anthropic	Member Of Technical Staff	Anthropic	AI lab
+IA2867	Bergal	Asya	Berkeley	CA	general 2026	2025-10-22	2300.00	Open Philanthropy	Senior Program Associate	Open Philanthropy	AI safety world
+IA2955	Bergal	Asya	Berkeley	CA	general 2026	2025-10-22	1200.00	Open Philanthropy	Senior Program Associate	Open Philanthropy	AI safety world
+IA2956	Bergal	Asya	Berkeley	CA	primary 2026	2025-10-22	2800.00	Open Philanthropy	Senior Program Associate	Open Philanthropy	AI safety world
+IA3008	Bergal	Asya	Berkeley	CA	primary 2026	2025-10-22	700.00	Open Philanthropy	Senior Program Associate	Open Philanthropy	AI safety world
+IA2816	Biddulph	Caleb	Berkeley	CA	primary 2026	2025-10-22	3500.00	Caleb Biddulph	Researcher	Caleb Biddulph	other
+IA3139	Biddulph	Caleb	Berkeley	CA	general 2026	2025-10-22	3500.00	Caleb Biddulph	Researcher	Caleb Biddulph	other
+IA2966	Bills	Steven	San Francisco	CA	primary 2026	2025-10-22	3500.00	Anthropic	Ai Researcher	Anthropic	AI lab
+IA3172	Bills	Steven	San Francisco	CA	general 2026	2025-10-22	3500.00	Anthropic	Ai Researcher	Anthropic	AI lab
+IA2937	Blume	Michael	Oakland	CA	primary 2026	2025-10-22	3500.00	Google	Software Engineer	Google	other
+IA3195	Blume	Michael	Oakland	CA	general 2026	2025-10-22	3500.00	Google	Software Engineer	Google	other
+IA2967	Boak	Stephen	Los Altos	CA	primary 2026	2025-10-22	500.00	N/A	Not Employed	none named	no employer
+IA2607	Bondurant	Will	San Francisco	CA	primary 2026	2025-10-22	2500.00	Pareto Health	Financier	Pareto Health	other
+IA3211	Bondurant	Will	San Francisco	CA	general 2026	2025-10-22	1000.00	Pareto Health	Financier	Pareto Health	other
+IA2418	Bredenberg	Jacqueline	Cambridge	MA	primary 2026	2025-10-22	53.00	Coordinates Operations	Software Engineer	Coordinates Operations	other
+IA2822	Brinich-Langlois	Patrick	Berkeley	CA	primary 2026	2025-10-22	3500.00	Academia.edu	Software Engineer	Academia.edu	other
+IA3135	Brinich-Langlois	Patrick	Berkeley	CA	general 2026	2025-10-22	3500.00	Academia.edu	Software Engineer	Academia.edu	other
+IA2894	Brown	George	Los Altos	CA	primary 2026	2025-10-22	250.00	N/A	Not Employed	none named	no employer
+IA2160	Brown	Rick	Petaluma	CA	primary 2026	2025-10-22	100.00	N/A	Not Employed	none named	no employer
+IA2862	Calegari	Ninive	San Francisco	CA	primary 2026	2025-10-22	250.00	The Teacher Salary Project	Chief Executive Officer	The Teacher Salary Project	other
+IA2911	Calvin	Nathan	Washington	DC	primary 2026	2025-10-22	2500.00	Encode Ai	General Counsel	Encode AI	AI safety world
+IA2829	Campodonico	Dominic	San Francisco	CA	primary 2026	2025-10-22	250.00	Gordon Rees Scully Mansukhani	Attorney	Gordon Rees Scully Mansukhani	other
+IA2901	Cash	Jay	San Francisco	CA	primary 2026	2025-10-22	250.00	Legends Global Moscone Center	Catering Sales Manager	Legends Global Moscone Center	other
+IA2809	Chan	Lawrence	Berkeley	CA	primary 2026	2025-10-22	3500.00	Metr	Researcher	METR	AI safety world
+IA3142	Chan	Lawrence	Berkeley	CA	general 2026	2025-10-22	3500.00	Metr	Researcher	METR	AI safety world
+IA2849	Chaplin	Leah	Philadelphia	PA	primary 2026	2025-10-22	1000.00	N/A	Not Employed	none named	no employer
+IA2947	Chen	Austin	San Francisco	CA	primary 2026	2025-10-22	3500.00	Manifund	Founder	Manifund	AI safety world
+IA2957	Cheng	Sarah	Cambridge	MA	primary 2026	2025-10-22	3500.00	Centre For Effective Altruism	Software Engineer	Centre for Effective Altruism	AI safety world
+IA3208	Cheng	Sarah	Cambridge	MA	general 2026	2025-10-22	3500.00	Centre For Effective Altruism	Software Engineer	Centre for Effective Altruism	AI safety world
+IA2405	Cheung	Angela	San Francisco	CA	primary 2026	2025-10-22	50.00	N/A	Not Employed	none named	no employer
+IA2386	Cleaveland	Ken	San Francisco	CA	primary 2026	2025-10-22	100.00	N/A	Not Employed	none named	no employer
+IA2803	Clifford	Albert	Greenbrae	CA	primary 2026	2025-10-22	250.00	N/A	Not Employed	none named	no employer
+IA2609	Coghlan	John Philip	San Francisco	CA	primary 2026	2025-10-22	3000.00	Life360	Director	Life360	other
+IA2404	Cohen	Ellie	San Anselmo	CA	primary 2026	2025-10-22	50.00	The Climate Center	Ceo	The Climate Center	other
+IA2811	Cohen	Michael	San Francisco	CA	primary 2026	2025-10-22	3500.00	Uc Berkeley	Researcher	Uc Berkeley	other
+IA3229	Cohen	Michael	San Francisco	CA	general 2026	2025-10-22	3500.00	Uc Berkeley	Researcher	Uc Berkeley	other
+IA2802	Conybeare	Sebastian	New York	NY	primary 2026	2025-10-22	3500.00	N/A	Not Employed	none named	no employer
+IA3157	Conybeare	Sebastian	New York	NY	general 2026	2025-10-22	3500.00	N/A	Not Employed	none named	no employer
+IA2939	Cooper	Robin	San Francisco	CA	primary 2026	2025-10-22	250.00	Self Employed	Psychiatrist	Self Employed	other
+IA2411	D Mathes	Benjamin	San Francisco	CA	primary 2026	2025-10-22	100.00	Google	Senior Product Manager	Google	other
+IA2872	Denning	Bruce	San Francisco	CA	primary 2026	2025-10-22	1000.00	N/A	Not Employed	none named	no employer
+IA2538	Dick-Endrizzi	Regina	San Francisco	CA	primary 2026	2025-10-22	25.00	City and County of San Francisco	Strategic Initiatives	City and County of San Francisco	other
+IA2820	Doyle	Kathryn	San Francisco	CA	general 2026	2025-10-22	3500.00	Draper Richards Kaplan Foundation	Principal	Draper Richards Kaplan Foundation	other
+IA3137	Doyle	Kathryn	San Francisco	CA	primary 2026	2025-10-22	200.00	Draper Richards Kaplan Foundation	Principal	Draper Richards Kaplan Foundation	other
+IA2406	Dressel	Don	San Francisco	CA	primary 2026	2025-10-22	10.00	Self-Employed	Therapist	Self-Employed	other
+IA2885	Drew	Tamsen	San Francisco	CA	primary 2026	2025-10-22	500.00	N/A	Not Employed	none named	no employer
+IA2815	Dripps	Lionel	Washington	DC	primary 2026	2025-10-22	250.00	Voter Participation Center	Civic Engagement Specialist	Voter Participation Center	other
+IA2599	Duarte	Rachel	Berkeley	CA	primary 2026	2025-10-22	3500.00	Rachel Duarte	Philanthropic Executive	Rachel Duarte	other
+IA2401	Edewards	Jonathan	Los Angeles	CA	primary 2026	2025-10-22	100.00	Citrust Insurance Agency	Insurance Agent	Citrust Insurance Agency	other
+IA2938	Eisenpress	Benjamin	Santa Cruz	CA	primary 2026	2025-10-22	3500.00	Future Of Life Institute	Director Of Operations	Future of Life Institute	AI safety world
+IA3203	Eisenpress	Benjamin	Santa Cruz	CA	general 2026	2025-10-22	3500.00	Future Of Life Institute	Director Of Operations	Future of Life Institute	AI safety world
+IA2887	Elbaum	George	San Francisco	CA	primary 2026	2025-10-22	500.00	George J Elbaum Inc	Principal	George J Elbaum Inc	other
+IA2836	Eliosoff	Jacob	Manhattan	NY	primary 2026	2025-10-22	3500.00	Calibrated Markets, LLC	Investment Manager	Calibrated Markets, LLC	other
+IA3130	Eliosoff	Jacob	Manhattan	NY	general 2026	2025-10-22	3500.00	Calibrated Markets, LLC	Investment Manager	Calibrated Markets, LLC	other
+IA2913	Ellwood	Paul	San Francisco	CA	primary 2026	2025-10-22	250.00	OpenAI	Engineering Manager	OpenAI	AI lab
+IA2933	Elmendorf	Chris	San Francisco	CA	primary 2026	2025-10-22	250.00	University Of California	Professor	University Of California	other
+IA2910	Elmgren	Karson	San Francisco	CA	primary 2026	2025-10-22	3500.00	Institute for AI Policy and Strategy	Researcher	Institute for AI Policy and Strategy	AI safety world
+IA2856	Emery	Jim	San Francisco	CA	primary 2026	2025-10-22	200.00	N/A	Not Employed	none named	no employer
+IA2391	Englander	Joshua	Sherman Oaks	CA	primary 2026	2025-10-22	100.00	Hntb Corporation	Government Relations	Hntb Corporation	other
+IA2888	Everett	Ray	San Jose	CA	primary 2026	2025-10-22	500.00	PrivacyClue	Tech Consultant	PrivacyClue	other
+IA2960	Eversole	Benjamin	San Leandro	CA	primary 2026	2025-10-22	1000.00	Jackson Lewis P.C.	Attorney	Jackson Lewis P.C.	other
+IA2914	Farhi	David	Burlingame	CA	primary 2026	2025-10-22	3500.00	Safe SuperIntelligence	Research Advisor	Safe Superintelligence	AI lab
+IA3200	Farhi	David	Burlingame	CA	general 2026	2025-10-22	3500.00	Safe SuperIntelligence	Research Advisor	Safe Superintelligence	AI lab
+IA2963	Fastiff	Eric	San Francisco	CA	primary 2026	2025-10-22	250.00	Lieff Cabraser Heimann and Bernstein, 	Attorney	Lieff Cabraser Heimann and Bernstein,	other
+IA2904	Federman	Daniel	San Francisco	CA	primary 2026	2025-10-22	500.00	Aqp, Inc.	Founding Engineer	Aqp, Inc.	other
+IA2883	Fernandez	Dorothy	Wheatland	WY	primary 2026	2025-10-22	250.00	Morrison Foerster	Attorney	Morrison Foerster	other
+IA2932	Fingal-Surma	Laura	San Francisco	CA	primary 2026	2025-10-22	1000.00	Infill Studio	Principal	Infill Studio	other
+IA2791	Fisch	Alex	Culver City	CA	primary 2026	2025-10-22	250.00	California Department Of Justice	Lawyer	California Department Of Justice	other
+IA2870	Floyd	Aric	Berkeley	CA	primary 2026	2025-10-22	3500.00	80,000 Hours	Producer	80,000 Hours	AI safety world
+IA3202	Floyd	Aric	Berkeley	CA	general 2026	2025-10-22	3500.00	80,000 Hours	Producer	80,000 Hours	AI safety world
+IA2158	Foote	Laura	San Francisco	CA	primary 2026	2025-10-22	100.00	YIMBY Action	Executive Director	YIMBY Action	other
+IA2965	Foster	Lauren	San Francisco	CA	primary 2026	2025-10-22	3500.00	Age Bold	Researcher	Age Bold	other
+IA3173	Foster	Lauren	San Francisco	CA	general 2026	2025-10-22	3500.00	Age Bold	Researcher	Age Bold	other
+IA2868	Fraser	Jean	San Francisco	CA	primary 2026	2025-10-22	1000.00	Presidio Trust	Chief Executive Officer	Presidio Trust	other
+IA2961	Friedman	William	San Jose	CA	primary 2026	2025-10-22	3500.00	William Friedman	Writer	William Friedman	other
+IA3175	Friedman	William	San Jose	CA	general 2026	2025-10-22	3500.00	William Friedman	Writer	William Friedman	other
+IA2602	Gal	Peter	Los Angeles	CA	primary 2026	2025-10-22	1000.00	Comcast Nbc Universal	Creative Executive	Comcast Nbc Universal	other
+IA2167	Gannon	Mellody	San Francisco	CA	primary 2026	2025-10-22	25.00	N/A	Not Employed	none named	no employer
+IA2906	Gao	Leo	San Francisco	CA	primary 2026	2025-10-22	3500.00	OpenAI	Research Engineer	OpenAI	AI lab
+IA3197	Gao	Leo	San Francisco	CA	general 2026	2025-10-22	3500.00	OpenAI	Research Engineer	OpenAI	AI lab
+IA2946	Garcia	Katharyn	Oakland	CA	primary 2026	2025-10-22	3500.00	Mithrl	Software Engineer	Mithrl	other
+IA3182	Garcia	Katharyn	Oakland	CA	general 2026	2025-10-22	3500.00	Mithrl	Software Engineer	Mithrl	other
+IA2890	Gelt	Jerilyn	San Francisco	CA	primary 2026	2025-10-22	500.00	N/A	Not Employed	none named	no employer
+IA2919	Getten	Thomas	San Francisco	CA	primary 2026	2025-10-22	1000.00	Airbnb	Program Manager	Airbnb	other
+IA2972	Gil	Juan	Berkeley	CA	primary 2026	2025-10-22	3500.00	Mats Research	Program Lead	MATS Research	AI safety world
+IA3169	Gil	Juan	Berkeley	CA	general 2026	2025-10-22	3500.00	Mats Research	Program Lead	MATS Research	AI safety world
+IA2916	Gilbert	Jesse	Lexington	MA	primary 2026	2025-10-22	3500.00	CivAI	Software Engineer	CivAI	AI safety world
+IA3191	Gilbert	Jesse	Lexington	MA	general 2026	2025-10-22	3500.00	CivAI	Software Engineer	CivAI	AI safety world
+IA2908	Given	Thomas	San Francisco	CA	primary 2026	2025-10-22	3000.00	N/A	Not Employed	none named	no employer
+IA2819	Goetzl	Randall	San Francisco	CA	primary 2026	2025-10-22	250.00	N/A	Retired	none named	no employer
+IA2837	Gordon-Creed	Geoffrey	San Francisco	CA	primary 2026	2025-10-22	250.00	Gordon-Creed, Kelley, Holl and Sugerma	Attorney	Gordon-Creed, Kelley, Holl and Sugerma	other
+IA2897	Govindaiah	Likith	New York	NY	primary 2026	2025-10-22	3500.00	Jane Street	Trader	Jane Street	other
+IA3193	Govindaiah	Likith	New York	NY	general 2026	2025-10-22	3500.00	Jane Street	Trader	Jane Street	other
+IA2172	Gray	Caden	San Francisco	CA	primary 2026	2025-10-22	25.00	N/A	Not Employed	none named	no employer
+IA2399	Haas	James	San Francisco	CA	primary 2026	2025-10-22	100.00	N/A	Not Employed	none named	no employer
+IA2788	Hale	Giselle	Redwood City	CA	primary 2026	2025-10-22	3500.00	Abundance Network	Managing Partner	Abundance Network	other
+IA3209	Hale	Giselle	Redwood City	CA	general 2026	2025-10-22	200.00	Abundance Network	Managing Partner	Abundance Network	other
+IA2840	Hall	Timothy M	Los Angeles	CA	primary 2026	2025-10-22	2500.00	University of California, Los Angeles	Psychiatrist	University of California, Los Angeles	other
+IA3129	Hall	Timothy M	Los Angeles	CA	general 2026	2025-10-22	1000.00	University of California, Los Angeles	Psychiatrist	University of California, Los Angeles	other
+IA2899	Hallacy	Chris	San Francisco	CA	primary 2026	2025-10-22	3500.00	OpenAI	Member Of The Technical Staff	OpenAI	AI lab
+IA3004	Hallacy	Chris	San Francisco	CA	general 2026	2025-10-22	3500.00	OpenAI	Member Of The Technical Staff	OpenAI	AI lab
+IA2848	Halstead	Scott	San Francisco	CA	primary 2026	2025-10-22	250.00	N/A	Not Employed	none named	no employer
+IA2844	Hanlon	Brian	Sacramento	CA	primary 2026	2025-10-22	250.00	California Yimby	Housing Advocate	California Yimby	other
+IA2842	Hanrahan Pierce	Kathryn	San Francisco	CA	primary 2026	2025-10-22	500.00	Apple	Program Manager	Apple	other
+IA2812	Hansen	Stephen	Sacramento	CA	primary 2026	2025-10-22	500.00	Lighthouse Public Affairs	Partner	Lighthouse Public Affairs	other
+IA2929	Hebbar	Vivek	Berkeley	CA	primary 2026	2025-10-22	3500.00	Redwood Research	Researcher	Redwood Research	AI safety world
+IA3186	Hebbar	Vivek	Berkeley	CA	general 2026	2025-10-22	3500.00	Redwood Research	Researcher	Redwood Research	AI safety world
+IA2416	Hesterberg	Adam	Cambridge	MA	primary 2026	2025-10-22	53.00	Harvard University	Lecturer	Harvard University	other
+IA2801	Hickey	Laurence	San Francisco	CA	primary 2026	2025-10-22	500.00	Great Works Inc	Chief Financial Officer	Great Works Inc	other
+IA2177	Hill	Bert	San Francisco	CA	primary 2026	2025-10-22	100.00	Self-Employed	Teacher, Video Producer	Self-Employed	other
+IA2918	Hubinger	Evan	Alameda	CA	primary 2026	2025-10-22	3500.00	Anthropic	Research Scientist	Anthropic	AI lab
+IA3185	Hubinger	Evan	Alameda	CA	general 2026	2025-10-22	3500.00	Anthropic	Research Scientist	Anthropic	AI lab
+IA2968	Ihli	Eric	San Francisco	CA	primary 2026	2025-10-22	3500.00	Vanta	Software Engineer	Vanta	other
+IA3171	Ihli	Eric	San Francisco	CA	general 2026	2025-10-22	3500.00	Vanta	Software Engineer	Vanta	other
+IA2857	Jaffe	Brian	Larkspur	CA	primary 2026	2025-10-22	3500.00	Thoma Bravo	Partner	Thoma Bravo	other
+IA3178	Jaffe	Brian	Larkspur	CA	general 2026	2025-10-22	3500.00	Thoma Bravo	Partner	Thoma Bravo	other
+IA2610	Jawhar	Sami	Berkeley	CA	primary 2026	2025-10-22	3500.00	Metr	Software Engineer	METR	AI safety world
+IA3165	Jawhar	Sami	Berkeley	CA	general 2026	2025-10-22	3500.00	Metr	Software Engineer	METR	AI safety world
+IA2186	Jentzsch	Derek	San Francisco	CA	primary 2026	2025-10-22	100.00	Broderickhaight	Founder	Broderickhaight	other
+IA2430	Joffrion	Wade	San Francisco	CA	primary 2026	2025-10-22	100.00	N/A	Retired	none named	no employer
+IA2174	Johnson	Aaron	San Francisco	CA	primary 2026	2025-10-22	100.00	Lrrc	Lawyer	Lrrc	other
+IA2881	Johnston	Karin	San Francisco	CA	primary 2026	2025-10-22	1000.00	HMS Associates	President	HMS Associates	other
+IA2845	Jordan	Andrew	Palo Alto	CA	general 2026	2025-10-22	3500.00	Andrew Jordan	Fabricator	Andrew Jordan	other
+IA3013	Jordan	Andrew	Palo Alto	CA	primary 2026	2025-10-22	200.00	Andrew Jordan	Fabricator	Andrew Jordan	other
+IA2959	Juniewicz	Isabel	Oakland	CA	primary 2026	2025-10-22	3500.00	Open Philanthropy	Researcher	Open Philanthropy	AI safety world
+IA3176	Juniewicz	Isabel	Oakland	CA	general 2026	2025-10-22	3500.00	Open Philanthropy	Researcher	Open Philanthropy	AI safety world
+IA2949	Junius	Andrew	Sausalito	CA	primary 2026	2025-10-22	500.00	Reuben, Junius And Rose, LLP	Attorney	Reuben, Junius And Rose, LLP	other
+IA2889	Kastner	Alexander	Berkeley	CA	primary 2026	2025-10-22	3500.00	Mats	Researcher	MATS Research	AI safety world
+IA3201	Kastner	Alexander	Berkeley	CA	general 2026	2025-10-22	3500.00	Mats	Researcher	MATS Research	AI safety world
+IA2920	Kaufman	Jeff	Somerville	MA	primary 2026	2025-10-22	3500.00	SecureBio	Director	SecureBio	AI safety world
+IA3184	Kaufman	Jeff	Somerville	MA	general 2026	2025-10-22	3500.00	SecureBio	Director	SecureBio	AI safety world
+IA2970	Keenan	Michael	Berkeley	CA	primary 2026	2025-10-22	3500.00	Michael Keenan	Software Developer	Michael Keenan	other
+IA3170	Keenan	Michael	Berkeley	CA	general 2026	2025-10-22	3500.00	Michael Keenan	Software Developer	Michael Keenan	other
+IA2839	Keene	Christopher	San Francisco	CA	primary 2026	2025-10-22	250.00	VMware	Manager	VMware	other
+IA2863	Kellermann	Antony	Arlington	MA	primary 2026	2025-10-22	3500.00	Antony Kellermann	Researcher	Antony Kellermann	other
+IA3204	Kellermann	Antony	Arlington	MA	general 2026	2025-10-22	3500.00	Antony Kellermann	Researcher	Antony Kellermann	other
+IA2600	Kelly	Adrian	San Francisco	CA	primary 2026	2025-10-22	1000.00	Burnbot	Mechanical Engineer	Burnbot	other
+IA2601	Kelly	Adrian	San Francisco	CA	primary 2026	2025-10-22	1000.00	Burnbot	Mechanical Engineer	Burnbot	other
+IA2864	Keys	Daniel	Berkeley	CA	primary 2026	2025-10-22	3500.00	N/A	Not Employed	none named	no employer
+IA3192	Keys	Daniel	Berkeley	CA	general 2026	2025-10-22	3500.00	N/A	Not Employed	none named	no employer
+IA2884	Kijewski	Joseph	Berkeley	CA	primary 2026	2025-10-22	3500.00	Everlaw	Software Engineer	Everlaw	other
+IA3222	Kijewski	Joseph	Berkeley	CA	general 2026	2025-10-22	3500.00	Everlaw	Software Engineer	Everlaw	other
+IA2503	Kirschner	Aron	Oakland	CA	primary 2026	2025-10-22	25.00	N/A	Not Employed	none named	no employer
+IA2855	Kirsner	William	Washington	DC	primary 2026	2025-10-22	1000.00	United States Government	Attorney	United States Government	other
+IA2950	Klein	Jacob	New York	NY	primary 2026	2025-10-22	750.00	Anthropic	Technician	Anthropic	AI lab
+IA2951	Koehler	Arden	Alameda	CA	primary 2026	2025-10-22	3500.00	80,000 Hours	Manager	80,000 Hours	AI safety world
+IA3215	Koehler	Arden	Alameda	CA	general 2026	2025-10-22	2500.00	80,000 Hours	Manager	80,000 Hours	AI safety world
+IA2921	Koussis	Damien	Harrisburg	PA	primary 2026	2025-10-22	1000.00	Open Philanthropy	Operations Associate	Open Philanthropy	AI safety world
+IA2821	Kramer	Suzanne	San Francisco	CA	primary 2026	2025-10-22	250.00	N/A	Not Employed	none named	no employer
+IA2926	Krieger	Kaitlyn	San Francisco	CA	general 2026	2025-10-22	3500.00	N/A	Not Employed	none named	no employer
+IA3217	Krieger	Kaitlyn	San Francisco	CA	primary 2026	2025-10-22	200.00	N/A	Not Employed	none named	no employer
+IA2925	Krieger	Michel	San Francisco	CA	general 2026	2025-10-22	3500.00	N/A	Not Employed	none named	no employer
+IA3218	Krieger	Michel	San Francisco	CA	primary 2026	2025-10-22	200.00	N/A	Not Employed	none named	no employer
+IA2813	Kumar	Abhishek	San Francisco	CA	primary 2026	2025-10-22	250.00	N/A	Not Employed	none named	no employer
+IA2900	Kwa	Thomas	Berkeley	CA	primary 2026	2025-10-22	3500.00	Metr	Technical Researcher	METR	AI safety world
+IA3199	Kwa	Thomas	Berkeley	CA	general 2026	2025-10-22	3500.00	Metr	Technical Researcher	METR	AI safety world
+IA2207	Lack	Jonathan	San Francisco	CA	primary 2026	2025-10-22	50.00	N/A	Not Employed	none named	no employer
+IA2852	Lack	Jonathan	San Francisco	CA	primary 2026	2025-10-22	200.00	N/A	Not Employed	none named	no employer
+IA2792	Lazarus	Kate	San Francisco	CA	primary 2026	2025-10-22	500.00	Kwun Bhansali Lazarus LLP	Attorney	Kwun Bhansali Lazarus LLP	other
+IA2798	Leike	Jan	San Francisco	CA	primary 2026	2025-10-22	3500.00	Anthropic	Member Of Technical Staff	Anthropic	AI lab
+IA3159	Leike	Jan	San Francisco	CA	general 2026	2025-10-22	3500.00	Anthropic	Member Of Technical Staff	Anthropic	AI lab
+IA2962	Lempel	Howard	Berkeley	CA	primary 2026	2025-10-22	3500.00	80,000 Hours	Strategy Advisor	80,000 Hours	AI safety world
+IA3174	Lempel	Howard	Berkeley	CA	general 2026	2025-10-22	3500.00	80,000 Hours	Strategy Advisor	80,000 Hours	AI safety world
+IA2800	Levin	Trevor	Washington	DC	primary 2026	2025-10-22	3500.00	Open Philanthropy	Senior Program Associate	Open Philanthropy	AI safety world
+IA3158	Levin	Trevor	Washington	DC	general 2026	2025-10-22	3500.00	Open Philanthropy	Senior Program Associate	Open Philanthropy	AI safety world
+IA2927	Li	Angelina	Berkeley	CA	general 2026	2025-10-22	1200.00	California Earthquake Authority	Earthquake Specialist	California Earthquake Authority	other
+IA2931	Li	Angelina	Berkeley	CA	primary 2026	2025-10-22	3500.00	California Earthquake Authority	Earthquake Specialist	California Earthquake Authority	other
+IA3216	Li	Angelina	Berkeley	CA	general 2026	2025-10-22	2300.00	California Earthquake Authority	Earthquake Specialist	California Earthquake Authority	other
+IA2891	Liew	Jeremy	San Francisco	CA	general 2026	2025-10-22	3500.00	Jeremy Liew	Venture Capital Partner Consultant	Jeremy Liew	other
+IA3221	Liew	Jeremy	San Francisco	CA	primary 2026	2025-10-22	200.00	Jeremy Liew	Venture Capital Partner Consultant	Jeremy Liew	other
+IA2973	Lifland	Eli	Berkeley	CA	primary 2026	2025-10-22	3500.00	Ai Futures Project	Researcher	AI Futures Project	AI safety world
+IA3167	Lifland	Eli	Berkeley	CA	general 2026	2025-10-22	3500.00	Ai Futures Project	Researcher	AI Futures Project	AI safety world
+IA2612	Lofgren	Peter	Burlingame	CA	primary 2026	2025-10-22	3500.00	Anthropic	Software Engineer	Anthropic	AI lab
+IA3161	Lofgren	Peter	Burlingame	CA	general 2026	2025-10-22	3500.00	Anthropic	Software Engineer	Anthropic	AI lab
+IA2831	Lux	Lucas	San Francisco	CA	primary 2026	2025-10-22	500.00	Google	Lawyer	Google	other
+IA2817	Lyman	John	Oakland	CA	primary 2026	2025-10-22	2500.00	Outcurve	Managing Partner	Outcurve	other
+IA3138	Lyman	John	Oakland	CA	general 2026	2025-10-22	2500.00	Outcurve	Managing Partner	Outcurve	other
+IA2879	Magnani	Thomas	Sebastopol	CA	primary 2026	2025-10-22	250.00	Arnold & Porter Kaye Scholer LLP	Attorney	Arnold & Porter Kaye Scholer LLP	other
+IA2924	Mahoney	Patrick	San Francisco	CA	primary 2026	2025-10-22	250.00	N/A	Not Employed	none named	no employer
+IA2861	Mallen	Alex	Berkeley	CA	primary 2026	2025-10-22	3500.00	Redwood Research	Researcher	Redwood Research	AI safety world
+IA3180	Mallen	Alex	Berkeley	CA	general 2026	2025-10-22	3500.00	Redwood Research	Researcher	Redwood Research	AI safety world
+IA2808	Martin-Rutherford	John	Louisville	KY	primary 2026	2025-10-22	250.00	N/A	Not Employed	none named	no employer
+IA2917	Mavrides	Dylan	Apex	NC	primary 2026	2025-10-22	3500.00	Jane Street	Quantitative Trader	Jane Street	other
+IA3194	Mavrides	Dylan	Apex	NC	general 2026	2025-10-22	3500.00	Jane Street	Quantitative Trader	Jane Street	other
+IA2860	Mayer	Ben	Los Angeles	CA	primary 2026	2025-10-22	3500.00	N/A	Not Employed	none named	no employer
+IA3179	Mayer	Ben	Los Angeles	CA	general 2026	2025-10-22	3500.00	N/A	Not Employed	none named	no employer
+IA2810	McCluskey	Peter	Berkeley	CA	primary 2026	2025-10-22	3500.00	Peter McCluskey	Stock Market Speculator	Peter McCluskey	other
+IA3141	McCluskey	Peter	Berkeley	CA	general 2026	2025-10-22	3500.00	Peter McCluskey	Stock Market Speculator	Peter McCluskey	other
+IA2945	McKenzie	Ian	Berkeley	CA	primary 2026	2025-10-22	3500.00	DeepMind	Research Engineer	Google DeepMind	AI lab
+IA3187	McKenzie	Ian	Berkeley	CA	general 2026	2025-10-22	3500.00	DeepMind	Research Engineer	Google DeepMind	AI lab
+IA2895	McNeely	Ken	San Francisco	CA	primary 2026	2025-10-22	2500.00	N/A	Not Employed	none named	no employer
+IA2825	Meier	Elizabeth	San Francisco	CA	primary 2026	2025-10-22	2500.00	Self-Employed	Real Estate	Self-Employed	other
+IA2796	Mennen	Alex	Oakland	CA	primary 2026	2025-10-22	3500.00	Pure Storage	Software Engineer	Pure Storage	other
+IA3160	Mennen	Alex	Oakland	CA	general 2026	2025-10-22	3500.00	Pure Storage	Software Engineer	Pure Storage	other
+IA2964	Messinger	Chana	Berkeley	CA	primary 2026	2025-10-22	3500.00	80,000 Hours	Head Of Video	80,000 Hours	AI safety world
+IA2878	Millar	Lindsay	San Francisco	CA	primary 2026	2025-10-22	300.00	Dataminr	Vice President, Sales	Dataminr	other
+IA2606	Minnis	Aaron	San Francisco	CA	primary 2026	2025-10-22	1000.00	Minnis & Smallets Llp	Attorney	Minnis & Smallets Llp	other
+IA2850	Muehlhauser	Luke	San Francisco	CA	primary 2026	2025-10-22	3500.00	Open Philanthropy	Senior Research Analyst	Open Philanthropy	AI safety world
+IA3005	Muehlhauser	Luke	San Francisco	CA	general 2026	2025-10-22	3500.00	Open Philanthropy	Senior Research Analyst	Open Philanthropy	AI safety world
+IA2827	Mullen	Jarrett	San Francisco	CA	primary 2026	2025-10-22	250.00	City Of El Cerrito	Urban Planner	City Of El Cerrito	other
+IA2978	Mustin	Jonathan	Berkeley	CA	primary 2026	2025-10-22	1000.00	Epoch Ai	Software Engineer	Epoch AI	AI safety world
+IA2830	Nadeau	Maxwell	Berkeley	CA	primary 2026	2025-10-22	3500.00	Open Philanthropy	Senior Program Associate	Open Philanthropy	AI safety world
+IA3134	Nadeau	Maxwell	Berkeley	CA	general 2026	2025-10-22	3480.00	Open Philanthropy	Senior Program Associate	Open Philanthropy	AI safety world
+IA2873	Nation	Joe	South Lake Tahoe	CA	primary 2026	2025-10-22	250.00	Stanford University	Professor	Stanford University	other
+IA2596	Neyman	Eric	Berkeley	CA	primary 2026	2025-10-22	3500.00	Alignment Research Center	Computer Researcher	Alignment Research Center	AI safety world
+IA3166	Neyman	Eric	Berkeley	CA	general 2026	2025-10-22	3500.00	Alignment Research Center	Computer Researcher	Alignment Research Center	AI safety world
+IA2806	Nitishinskaya	Evgenia	San Francisco	CA	primary 2026	2025-10-22	3500.00	OpenAI	Research Engineer	OpenAI	AI lab
+IA3156	Nitishinskaya	Evgenia	San Francisco	CA	general 2026	2025-10-22	3500.00	OpenAI	Research Engineer	OpenAI	AI lab
+IA2159	Nosowsky	Deborah	San Francisco	CA	primary 2026	2025-10-22	100.00	N/A	Not Employed	none named	no employer
+IA2187	Nowinski	Daniel	Washington	DC	primary 2026	2025-10-22	100.00	Educational Credit Management Corporat	Data Science	Educational Credit Management Corporat	other
+IA2843	Olmstead-Rose	Lester	San Francisco	CA	primary 2026	2025-10-22	250.00	La Piana Consulting	Nonprofit Consultant	La Piana Consulting	other
+IA2954	Orr	David	Los Altos	CA	primary 2026	2025-10-22	3500.00	Google DeepMind	Software Engineer	Google DeepMind	AI lab
+IA3189	Orr	David	Los Altos	CA	general 2026	2025-10-22	3500.00	Google DeepMind	Software Engineer	Google DeepMind	AI lab
+IA2818	Outterson	Eric	Sunnyvale	CA	primary 2026	2025-10-22	250.00	N/A	Not Employed	none named	no employer
+IA2886	Pam	Robin	San Francisco	CA	general 2026	2025-10-22	2500.00	N/A	Not Employed	none named	no employer
+IA3010	Pam	Robin	San Francisco	CA	primary 2026	2025-10-22	200.00	N/A	Not Employed	none named	no employer
+IA2882	Pearson	Joseph	Glen Ellen	CA	primary 2026	2025-10-22	2000.00	Sparc	Chief Executive Officer	Sparc	other
+IA2942	Perkins	John	Healdsburg	CA	primary 2026	2025-10-22	500.00	Ava Energy	Lawyer	Ava Energy	other
+IA2394	Perron	Celeste	San Francisco	CA	primary 2026	2025-10-22	10.00	Talkspace	Marketing Consultant	Talkspace	other
+IA2398	Perron	Celeste	San Francisco	CA	primary 2026	2025-10-22	20.00	Talkspace	Marketing Consultant	Talkspace	other
+IA2393	Plack	Linda	San Francisco	CA	primary 2026	2025-10-22	100.00	San Francisco Unified School District	Substitute Teacher	San Francisco Unified School District	other
+IA2898	Putnam	Kent	Burlingame	CA	primary 2026	2025-10-22	500.00	Putnam Automotive	Auto Dealer	Putnam Automotive	other
+IA2804	Raffin	Thomas	San Francisco	CA	primary 2026	2025-10-22	250.00	Telegraph Hill Partners	Managing Director	Telegraph Hill Partners	other
+IA2832	Raful	Philip Bruce	San Rafael	CA	primary 2026	2025-10-22	250.00	Philip Bruce Raful	Real Estate Appraiser	Philip Bruce Raful	other
+IA2797	Reed	Kevin	San Francisco	CA	primary 2026	2025-10-22	250.00	The Green Cross	President	The Green Cross	other
+IA2824	Reinhardt	Erika	Covina	CA	general 2026	2025-10-22	3500.00	Spark Climate Solutions	Executive Director	Spark Climate Solutions	other
+IA3136	Reinhardt	Erika	Covina	CA	primary 2026	2025-10-22	200.00	Spark Climate Solutions	Executive Director	Spark Climate Solutions	other
+IA2869	Reinhardt	Peter	San Francisco	CA	primary 2026	2025-10-22	3500.00	Charm Industrial, Inc.	Executive	Charm Industrial, Inc.	other
+IA3223	Reinhardt	Peter	San Francisco	CA	general 2026	2025-10-22	200.00	Charm Industrial, Inc.	Executive	Charm Industrial, Inc.	other
+IA2896	Robertson	Chip	Pacific Palisades	CA	primary 2026	2025-10-22	1500.00	Chip Robertson	Lawyer	Chip Robertson	other
+IA2944	Rockwell	Page	San Francisco	CA	primary 2026	2025-10-22	3500.00	Page Rockwell	Writer	Page Rockwell	other
+IA3196	Rockwell	Page	San Francisco	CA	general 2026	2025-10-22	3500.00	Page Rockwell	Writer	Page Rockwell	other
+IA2854	Rogstad	Eric	Lafayette	CA	primary 2026	2025-10-22	3500.00	N/A	Not Employed	none named	no employer
+IA3177	Rogstad	Eric	Lafayette	CA	general 2026	2025-10-22	3500.00	N/A	Not Employed	none named	no employer
+IA2833	Rose	Eli	Berkeley	CA	primary 2026	2025-10-22	3500.00	Open Philanthropy	Program Officer	Open Philanthropy	AI safety world
+IA3133	Rose	Eli	Berkeley	CA	general 2026	2025-10-22	3500.00	Open Philanthropy	Program Officer	Open Philanthropy	AI safety world
+IA2847	Rosen	Zachary	San Francisco	CA	general 2026	2025-10-22	3500.00	Abundance Network	Co-Founder	Abundance Network	other
+IA3011	Rosen	Zachary	San Francisco	CA	primary 2026	2025-10-22	200.00	Abundance Network	Co-Founder	Abundance Network	other
+IA2909	Rosner	Robert	San Francisco	CA	primary 2026	2025-10-22	1000.00	N/A	Not Employed	none named	no employer
+IA2828	Rosselli	Sal	San Francisco	CA	primary 2026	2025-10-22	500.00	National Union of Healthcare Workers	Organizer	National Union of Healthcare Workers	other
+IA2880	Roth	Jerry	San Francisco	CA	primary 2026	2025-10-22	1000.00	RothGlobal Law	Arbitrator	RothGlobal Law	other
+IA2603	Roup	Oliver	San Francisco	CA	primary 2026	2025-10-22	1000.00	VigLink	Internet Executive	VigLink	other
+IA2826	Rubey	Kim	Lafayette	CA	primary 2026	2025-10-22	250.00	N/A	Not Employed	none named	no employer
+IA2865	Rusenko	David	San Francisco	CA	primary 2026	2025-10-22	3500.00	Leap Forward Ventures	Managing Partner	Leap Forward Ventures	other
+IA3006	Rusenko	David	San Francisco	CA	general 2026	2025-10-22	3500.00	Leap Forward Ventures	Managing Partner	Leap Forward Ventures	other
+IA2851	Rutigliano	Carey	Tucson	AZ	primary 2026	2025-10-22	250.00	Appfire	Finance Advisor	Appfire	other
+IA2794	Sanger	Catherine	San Francisco	CA	primary 2026	2025-10-22	500.00	Catherine Sanger	Educator	Catherine Sanger	other
+IA3210	Sangiacomo	James	San Francisco	CA	primary 2026	2025-10-22	1000.00	Trinity Properties	Principal	Trinity Properties	other
+IA2805	Schoch	William	San Francisco	CA	primary 2026	2025-10-22	250.00	WesPay	Executive	WesPay	other
+IA2611	Schrage	Elliot	Palo Alto	CA	primary 2026	2025-10-22	1000.00	N/A	Not Employed	none named	no employer
+IA2935	Schreiner	Sam	Pittsburgh	PA	primary 2026	2025-10-22	3500.00	Aurora Innovation	Software Engineer	Aurora Innovation	other
+IA3183	Schreiner	Sam	Pittsburgh	PA	general 2026	2025-10-22	3500.00	Aurora Innovation	Software Engineer	Aurora Innovation	other
+IA2974	Scott	Kyle	Berkeley	CA	general 2026	2025-10-22	2500.00	N/A	Not Employed	none named	no employer
+IA2975	Scott	Kyle	Berkeley	CA	primary 2026	2025-10-22	3500.00	N/A	Not Employed	none named	no employer
+IA3214	Scott	Kyle	Berkeley	CA	general 2026	2025-10-22	1000.00	N/A	Not Employed	none named	no employer
+IA2977	Shibayama	Kasey	San Francisco	CA	primary 2026	2025-10-22	3500.00	Open Philanthropy	Program Associate	Open Philanthropy	AI safety world
+IA3212	Shibayama	Kasey	San Francisco	CA	general 2026	2025-10-22	900.00	Open Philanthropy	Program Associate	Open Philanthropy	AI safety world
+IA2182	Silver	Carol Ruth	San Francisco	CA	primary 2026	2025-10-22	36.00	N/A	Not Employed	none named	no employer
+IA2971	Sinclair	Adeline	San Francisco	CA	primary 2026	2025-10-22	1000.00	Anthropic	Recruiter	Anthropic	AI lab
+IA2940	Siskind	Scott	Oakland	CA	primary 2026	2025-10-22	1000.00	Lorien Psychiatry	Doctor	Lorien Psychiatry	other
+IA2156	Skinkle	Robert	San Francisco	CA	primary 2026	2025-10-22	100.00	N/A	Not Employed	none named	no employer
+IA2915	Slaughter	Daniel	San Francisco	CA	primary 2026	2025-10-22	500.00	Vangaurd Properties	Realtor	Vangaurd Properties	other
+IA2893	Slifka	David	Rye	NY	primary 2026	2025-10-22	500.00	Bluem Ventures	Investmentor	Bluem Ventures	other
+IA2795	Smith	Michael	Newark	DE	general 2026	2025-10-22	3500.00	Cornerstone Research	Analyst	Cornerstone Research	other
+IA2799	Smith	Michael	Newark	DE	primary 2026	2025-10-22	3500.00	Cornerstone Research	Analyst	Cornerstone Research	other
+IA2892	Smithline	Todd	San Francisco	CA	primary 2026	2025-10-22	1000.00	Bonterms	Chief Executive Officer	Bonterms	other
+IA2877	Snyder-Beattie	Andrew	Washington	DC	primary 2026	2025-10-22	3500.00	Open Philanthropy	Program Director	Open Philanthropy	AI safety world
+IA3207	Snyder-Beattie	Andrew	Washington	DC	general 2026	2025-10-22	3500.00	Open Philanthropy	Program Director	Open Philanthropy	AI safety world
+IA2928	Sparks	Jeffrey	Richmond	CA	primary 2026	2025-10-22	500.00	California Senate	District Director	California Senate	other
+IA2604	Specht	Rachel	San Francisco	CA	primary 2026	2025-10-22	1000.00	N/A	Not Employed	none named	no employer
+IA2953	Steidley	John	Berkeley	CA	primary 2026	2025-10-22	3500.00	Palisade Research	Chief Of Staff	Palisade Research	AI safety world
+IA3198	Steidley	John	Berkeley	CA	general 2026	2025-10-22	3500.00	Palisade Research	Chief Of Staff	Palisade Research	AI safety world
+IA2905	Steig	Anika	San Francisco	CA	primary 2026	2025-10-22	500.00	Kmm Strategies	Senior Political Strategist	Kmm Strategies	other
+IA2943	Stephens	Sally	San Francisco	CA	primary 2026	2025-10-22	250.00	N/A	Not Employed	none named	no employer
+IA2866	Stone	Charles	Belmont	CA	primary 2026	2025-10-22	500.00	Goethals & Stone, Pc	Attorney	Goethals & Stone, Pc	other
+IA2948	Sullivan	Michael	San Francisco	CA	general 2026	2025-10-22	2300.00	Orrick, Herrington and Sutcliffe	Attorney	Orrick, Herrington and Sutcliffe	other
+IA3009	Sullivan	Michael	San Francisco	CA	primary 2026	2025-10-22	200.00	Orrick, Herrington and Sutcliffe	Attorney	Orrick, Herrington and Sutcliffe	other
+IA2164	Sutton	Beverly	San Francisco	CA	primary 2026	2025-10-22	50.00	N/A	Not Employed	none named	no employer
+IA2841	Tannenbaum	Rhonda	Walnut Creek	CA	primary 2026	2025-10-22	250.00	Rhonda Tannenbaum	Property Manager	Rhonda Tannenbaum	other
+IA2838	Tansev	Erdal	San Francisco	CA	primary 2026	2025-10-22	250.00	N/A	Not Employed	none named	no employer
+IA2858	Taylor	Maria	Berkeley	CA	primary 2026	2025-10-22	3500.00	Remote.com	Research Fellow	Remote.com	other
+IA3181	Taylor	Maria	Berkeley	CA	general 2026	2025-10-22	3500.00	Remote.com	Research Fellow	Remote.com	other
+IA2907	Thomas	Drake	Berkeley	CA	primary 2026	2025-10-22	3500.00	Anthropic	Member Of Technical Staff	Anthropic	AI lab
+IA3190	Thomas	Drake	Berkeley	CA	general 2026	2025-10-22	3500.00	Anthropic	Member Of Technical Staff	Anthropic	AI lab
+IA2952	Thornton	Charles	Truckee	CA	primary 2026	2025-10-22	500.00	N/A	Not Employed	none named	no employer
+IA2902	Tollinger	Preston	Los Altos	CA	general 2026	2025-10-22	3500.00	N/A	Not Employed	none named	no employer
+IA3220	Tollinger	Preston	Los Altos	CA	primary 2026	2025-10-22	200.00	N/A	Not Employed	none named	no employer
+IA2184	Topping	Megan	San Francisco	CA	primary 2026	2025-10-22	100.00	N/A	Not Employed	none named	no employer
+IA2969	Townsend-Last	Simon	San Francisco	CA	primary 2026	2025-10-22	1000.00	Notion	Engineer	Notion	other
+IA2597	Tracy	Tyler	Berkeley	CA	primary 2026	2025-10-22	3500.00	Redwood Research	Ai Safety Researcher	Redwood Research	AI safety world
+IA3163	Tracy	Tyler	Berkeley	CA	general 2026	2025-10-22	3500.00	Redwood Research	Ai Safety Researcher	Redwood Research	AI safety world
+IA2930	Tyrrell	Gerry	Minneapolis	MN	primary 2026	2025-10-22	500.00	Hennepin County	Social Worker	Hennepin County	other
+IA2834	Van Nostrand	Elizabeth	Berkeley	CA	primary 2026	2025-10-22	3500.00	North Sea Analytics Co	Researcher	North Sea Analytics Co	other
+IA3132	Van Nostrand	Elizabeth	Berkeley	CA	general 2026	2025-10-22	3500.00	North Sea Analytics Co	Researcher	North Sea Analytics Co	other
+IA2859	Van Nostrand	Richard	Rochester	NY	primary 2026	2025-10-22	3500.00	N/A	Not Employed	none named	no employer
+IA3206	Van Nostrand	Richard	Rochester	NY	general 2026	2025-10-22	3500.00	N/A	Not Employed	none named	no employer
+IA2823	Voshell	Kate	San Francisco	CA	primary 2026	2025-10-22	250.00	Capital Impact Partners	Program Manager	Capital Impact Partners	other
+IA2789	Vukic	Sinisa	San Francisco	CA	primary 2026	2025-10-22	250.00	Concentra Medical	Operations Director	Concentra Medical	other
+IA2934	Waksberg	Arlene	San Francisco	CA	primary 2026	2025-10-22	500.00	N/A	Not Employed	none named	no employer
+IA2181	Waldman	Marilyn	San Francisco	CA	primary 2026	2025-10-22	100.00	N/A	Not Employed	none named	no employer
+IA2814	Webster	Christopher	San Francisco	CA	primary 2026	2025-10-22	3500.00	Open Philanthropy	Information Technician	Open Philanthropy	AI safety world
+IA3140	Webster	Christopher	San Francisco	CA	general 2026	2025-10-22	3500.00	Open Philanthropy	Information Technician	Open Philanthropy	AI safety world
+IA2392	Weingarten	Morey	San Francisco	CA	primary 2026	2025-10-22	100.00	N/A	Not Employed	none named	no employer
+IA2871	Weiss	Izaak	Boulder	CO	primary 2026	2025-10-22	1000.00	Ibm	Software Engineer	Ibm	other
+IA2853	West	Benjamin	Berkeley	CA	primary 2026	2025-10-22	3500.00	Model Evaluation Threat Research	Member Of Technical Staff	METR	AI safety world
+IA3168	West	Benjamin	Berkeley	CA	general 2026	2025-10-22	3500.00	Model Evaluation Threat Research	Member Of Technical Staff	METR	AI safety world
+IA2941	White	Kate	San Francisco	CA	primary 2026	2025-10-22	500.00	Arup	Principal	Arup	other
+IA2846	Wise	Julia	Somerville	MA	primary 2026	2025-10-22	3500.00	Centre For Effective Altruism	Community Liaison	Centre for Effective Altruism	AI safety world
+IA3012	Wise	Julia	Somerville	MA	general 2026	2025-10-22	3500.00	Centre For Effective Altruism	Community Liaison	Centre for Effective Altruism	AI safety world
+IA2958	Wolfe	Jason	Albany	CA	primary 2026	2025-10-22	3500.00	OpenAI	Researcher	OpenAI	AI lab
+IA3205	Wolfe	Jason	Albany	CA	general 2026	2025-10-22	3500.00	OpenAI	Researcher	OpenAI	AI lab
+IA2595	Wong	Carol	San Francisco	CA	primary 2026	2025-10-22	3700.00	Carol Wong	Clothing Designer	Carol Wong	other
+IA2923	Woolverton	Kate	Alameda	CA	primary 2026	2025-10-22	3500.00	Google	Software Engineer	Google	other
+IA3188	Woolverton	Kate	Alameda	CA	general 2026	2025-10-22	3500.00	Google	Software Engineer	Google	other
+IA2976	Wright	Benjamin	San Francisco	CA	primary 2026	2025-10-22	3500.00	Anthropic	Ai Researcher	Anthropic	AI lab
+IA3213	Wright	Benjamin	San Francisco	CA	general 2026	2025-10-22	500.00	Anthropic	Ai Researcher	Anthropic	AI lab
+IA2605	Wu	Gabriel	San Francisco	CA	primary 2026	2025-10-22	3500.00	OpenAI	Researcher	OpenAI	AI lab
+IA3162	Wu	Gabriel	San Francisco	CA	general 2026	2025-10-22	3500.00	OpenAI	Researcher	OpenAI	AI lab
+IA2793	You	Joshua	Brooklyn	NY	general 2026	2025-10-22	500.00	Epoch Ai	Researcher	Epoch AI	AI safety world
+IA2874	You	Joshua	Brooklyn	NY	general 2026	2025-10-22	1000.00	Epoch Ai	Researcher	Epoch AI	AI safety world
+IA2875	You	Joshua	Brooklyn	NY	primary 2026	2025-10-22	3500.00	Epoch Ai	Researcher	Epoch AI	AI safety world
+IA2876	You	Joshua	Brooklyn	NY	primary 2026	2025-10-22	5500.00	Epoch Ai	Researcher	Epoch AI	AI safety world
+IA4931	You	Joshua	Brooklyn	NY	general 2026	2025-10-22	2000.00	Epoch Ai	Researcher	Epoch AI	AI safety world
+IA2835	Zabel	Claire	Berkeley	CA	primary 2026	2025-10-22	3500.00	Open Philanthropy	Program Director	Open Philanthropy	AI safety world
+IA3131	Zabel	Claire	Berkeley	CA	general 2026	2025-10-22	3500.00	Open Philanthropy	Program Director	Open Philanthropy	AI safety world
+IA2598	Zbikowski	Conrad	Minneapolis	MN	primary 2026	2025-10-22	3500.00	Conrad LLC	Principal Consultant	Conrad LLC	other
+IA2183	Ziebell	Dennis	San Francisco	CA	primary 2026	2025-10-22	100.00	Orphan Andys	Business Owner	Orphan Andys	other
+IA2608	Ziegler	Daniel	Berkeley	CA	primary 2026	2025-10-22	3500.00	Anthropic Pbc	Machine Learning Researcher	Anthropic	AI lab
+IA3164	Ziegler	Daniel	Berkeley	CA	general 2026	2025-10-22	3500.00	Anthropic Pbc	Machine Learning Researcher	Anthropic	AI lab
+IA2168	Zotto	Benjamin	San Francisco	CA	primary 2026	2025-10-22	100.00	Sphere Computer	Writer	Sphere Computer	other

@@ -1,0 +1,1390 @@
+{
+ "card": {
+  "also": {
+   "Open Philanthropy": "now Coefficient Giving"
+  },
+  "blocks": [
+   [
+    {
+     "kind": "AI safety world",
+     "lines": [
+      "Open",
+      "Philanthropy"
+     ],
+     "name": "Open Philanthropy",
+     "said": "$68,380",
+     "usd": 68380
+    },
+    {
+     "kind": "Anthropic",
+     "lines": [
+      "Anthropic"
+     ],
+     "name": "Anthropic",
+     "said": "$51,450",
+     "usd": 51450
+    },
+    {
+     "kind": "AI lab",
+     "lines": [
+      "OpenAI"
+     ],
+     "name": "OpenAI",
+     "said": "$35,250",
+     "usd": 35250
+    },
+    {
+     "kind": "AI safety world",
+     "lines": [
+      "METR"
+     ],
+     "name": "METR",
+     "said": "$28,000",
+     "usd": 28000
+    }
+   ],
+   [
+    {
+     "kind": "AI safety world",
+     "lines": [
+      "80,000",
+      "Hours"
+     ],
+     "name": "80,000 Hours",
+     "said": "$23,500",
+     "usd": 23500
+    },
+    {
+     "kind": "AI safety world",
+     "lines": [
+      "Redwood",
+      "Research"
+     ],
+     "name": "Redwood Research",
+     "said": "$21,000",
+     "usd": 21000
+    },
+    {
+     "kind": "AI safety world",
+     "lines": [
+      "Centre for",
+      "Effective",
+      "Altruism"
+     ],
+     "name": "Centre for Effective Altruism",
+     "said": "$14,000",
+     "usd": 14000
+    },
+    {
+     "kind": "AI lab",
+     "lines": [
+      "Google",
+      "DeepMind"
+     ],
+     "name": "Google DeepMind",
+     "said": "$14,000",
+     "usd": 14000
+    },
+    {
+     "kind": "AI safety world",
+     "lines": [
+      "MATS",
+      "Research"
+     ],
+     "name": "MATS Research",
+     "said": "$14,000",
+     "usd": 14000
+    },
+    {
+     "kind": "AI safety world",
+     "lines": [
+      "Epoch AI"
+     ],
+     "name": "Epoch AI",
+     "said": "$13,500",
+     "usd": 13500
+    }
+   ],
+   [
+    {
+     "kind": "AI safety world",
+     "lines": [
+      "AI Futures",
+      "Project"
+     ],
+     "name": "AI Futures Project",
+     "said": "$7,000",
+     "usd": 7000
+    },
+    {
+     "kind": "AI safety world",
+     "lines": [
+      "Alignment",
+      "Research Center"
+     ],
+     "name": "Alignment Research Center",
+     "said": "$7,000",
+     "usd": 7000
+    },
+    {
+     "kind": "AI safety world",
+     "lines": [
+      "CivAI"
+     ],
+     "name": "CivAI",
+     "said": "$7,000",
+     "usd": 7000
+    },
+    {
+     "kind": "AI safety world",
+     "lines": [
+      "Future of",
+      "Life Institute"
+     ],
+     "name": "Future of Life Institute",
+     "said": "$7,000",
+     "usd": 7000
+    },
+    {
+     "kind": "AI safety world",
+     "lines": [
+      "Palisade",
+      "Research"
+     ],
+     "name": "Palisade Research",
+     "said": "$7,000",
+     "usd": 7000
+    },
+    {
+     "kind": "AI lab",
+     "lines": [
+      "Safe",
+      "Superintelligence"
+     ],
+     "name": "Safe Superintelligence",
+     "said": "$7,000",
+     "usd": 7000
+    },
+    {
+     "kind": "AI safety world",
+     "lines": [
+      "SecureBio"
+     ],
+     "name": "SecureBio",
+     "said": "$7,000",
+     "usd": 7000
+    },
+    {
+     "kind": "AI safety world",
+     "lines": [
+      "Institute for AI Policy and Strategy"
+     ],
+     "name": "Institute for AI Policy and Strategy",
+     "said": "$3,500",
+     "usd": 3500
+    },
+    {
+     "kind": "AI safety world",
+     "lines": [
+      "Manifund"
+     ],
+     "name": "Manifund",
+     "said": "$3,500",
+     "usd": 3500
+    },
+    {
+     "kind": "AI safety world",
+     "lines": [
+      "Encode AI"
+     ],
+     "name": "Encode AI",
+     "said": "$2,500",
+     "usd": 2500
+    }
+   ]
+  ],
+  "day": 692662,
+  "foot": [
+   "It’s their own money, and it’s legal. No employer gave anything. Scott Wiener named nobody from the",
+   "dinners, and the list of gifts doesn’t say who was there. “AI safety world” is our group: organizations",
+   "that work on the risks of AI or fund that work. Listed gifts, from the campaign’s report to the FEC."
+  ],
+  "foot_size": 58,
+  "heads": [
+   [
+    "56 people at AI labs and in AI safety",
+    "$341,580"
+   ],
+   [
+    "everybody else",
+    "$351,082"
+   ]
+  ],
+  "high": 3660,
+  "keys": [
+   [
+    "AI safety world",
+    "AI safety world"
+   ],
+   [
+    "Anthropic",
+    "Anthropic"
+   ],
+   [
+    "AI lab",
+    "other AI labs"
+   ]
+  ],
+  "kind": "firstday",
+  "over": "The day before, a podcast with Scott Wiener came out",
+  "papers": [
+   {
+    "cut": "CUT_dinners",
+    "label": "On why AI:",
+    "marks": [
+     [
+      1510,
+      2,
+      3037,
+      90
+     ]
+    ],
+    "rows": [
+     [
+      28,
+      0,
+      1506,
+      114
+     ],
+     [
+      1509,
+      0,
+      3330,
+      93
+     ],
+     [
+      33,
+      192,
+      1644,
+      306
+     ],
+     [
+      1650,
+      192,
+      3029,
+      305
+     ]
+    ],
+    "says": "And so I ended up attending a series of dinners and salons with a significant number of people, really impressive AI minds"
+   },
+   {
+    "cut": "CUT_first",
+    "label": "And further on:",
+    "marks": [
+     [
+      1999,
+      194,
+      3116,
+      282
+     ],
+     [
+      34,
+      386,
+      1072,
+      494
+     ]
+    ],
+    "rows": [
+     [
+      908,
+      0,
+      3026,
+      114
+     ],
+     [
+      29,
+      192,
+      1559,
+      305
+     ],
+     [
+      1561,
+      192,
+      3152,
+      285
+     ],
+     [
+      31,
+      384,
+      1303,
+      497
+     ],
+     [
+      1305,
+      384,
+      3090,
+      477
+     ]
+    ],
+    "says": "And so we started having conversations with a lot of different people. And the first version of our AI safety bill, SB 1047, was the result of those conversations."
+   }
+  ],
+  "part": 341580,
+  "people": 56,
+  "tiny": {
+   "under": 5000,
+   "words": "The three small ones: Institute for AI Policy and Strategy, Manifund, Encode AI"
+  },
+  "title": [
+   "Scott Wiener’s first-day money:",
+   "almost half came from people in AI"
+  ],
+  "title_size": 158,
+  "under": "",
+  "who": [
+   "Wiener wrote California’s AI safety law. These are the gifts of October 22, 2025,",
+   "the first day of the campaign for Congress, by where people work."
+  ],
+  "work": "Where the 56 people work"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2426,
+    273
+   ],
+   "text": "Scott Wiener’s first-day money:"
+  },
+  {
+   "box": [
+    130,
+    307,
+    2644,
+    454
+   ],
+   "text": "almost half came from people in AI"
+  },
+  {
+   "box": [
+    130,
+    3489,
+    2533,
+    3545
+   ],
+   "text": "that work on the risks of AI or fund that work. Listed gifts, from the campaign’s report to the FEC."
+  },
+  {
+   "box": [
+    130,
+    3408,
+    2589,
+    3463
+   ],
+   "text": "dinners, and the list of gifts doesn’t say who was there. “AI safety world” is our group: organizations"
+  },
+  {
+   "box": [
+    130,
+    3326,
+    2651,
+    3382
+   ],
+   "text": "It’s their own money, and it’s legal. No employer gave anything. Scott Wiener named nobody from the"
+  },
+  {
+   "box": [
+    130,
+    522,
+    2862,
+    598
+   ],
+   "text": "Wiener wrote California’s AI safety law. These are the gifts of October 22, 2025,"
+  },
+  {
+   "box": [
+    130,
+    618,
+    2408,
+    694
+   ],
+   "text": "the first day of the campaign for Congress, by where people work."
+  },
+  {
+   "box": [
+    130,
+    778,
+    855,
+    927
+   ],
+   "text": "$341,580"
+  },
+  {
+   "box": [
+    130,
+    944,
+    1146,
+    1003
+   ],
+   "text": "56 people at AI labs and in AI safety"
+  },
+  {
+   "box": [
+    2145,
+    778,
+    2870,
+    927
+   ],
+   "text": "$351,082"
+  },
+  {
+   "box": [
+    2434,
+    944,
+    2870,
+    1003
+   ],
+   "text": "everybody else"
+  },
+  {
+   "box": [
+    170,
+    1182,
+    1044,
+    1249
+   ],
+   "text": "Where the 56 people work"
+  },
+  {
+   "box": [
+    150,
+    1298,
+    374,
+    1384
+   ],
+   "text": "Open"
+  },
+  {
+   "box": [
+    150,
+    1401,
+    680,
+    1487
+   ],
+   "text": "Philanthropy"
+  },
+  {
+   "box": [
+    150,
+    1498,
+    520,
+    1586
+   ],
+   "text": "$68,380"
+  },
+  {
+   "box": [
+    150,
+    1744,
+    680,
+    1796
+   ],
+   "text": "now Coefficient Giving"
+  },
+  {
+   "box": [
+    1173,
+    1298,
+    1587,
+    1384
+   ],
+   "text": "Anthropic"
+  },
+  {
+   "box": [
+    1173,
+    1396,
+    1543,
+    1484
+   ],
+   "text": "$51,450"
+  },
+  {
+   "box": [
+    1943,
+    1298,
+    2255,
+    1384
+   ],
+   "text": "OpenAI"
+  },
+  {
+   "box": [
+    1943,
+    1396,
+    2313,
+    1484
+   ],
+   "text": "$35,250"
+  },
+  {
+   "box": [
+    2471,
+    1299,
+    2722,
+    1366
+   ],
+   "text": "METR"
+  },
+  {
+   "box": [
+    2471,
+    1396,
+    2841,
+    1484
+   ],
+   "text": "$28,000"
+  },
+  {
+   "box": [
+    150,
+    1853,
+    344,
+    1903
+   ],
+   "text": "80,000"
+  },
+  {
+   "box": [
+    150,
+    1918,
+    308,
+    1960
+   ],
+   "text": "Hours"
+  },
+  {
+   "box": [
+    150,
+    1978,
+    384,
+    2034
+   ],
+   "text": "$23,500"
+  },
+  {
+   "box": [
+    794,
+    1853,
+    1042,
+    1895
+   ],
+   "text": "Redwood"
+  },
+  {
+   "box": [
+    794,
+    1918,
+    1041,
+    1960
+   ],
+   "text": "Research"
+  },
+  {
+   "box": [
+    794,
+    1978,
+    1028,
+    2034
+   ],
+   "text": "$21,000"
+  },
+  {
+   "box": [
+    1369,
+    1853,
+    1637,
+    1895
+   ],
+   "text": "Centre for"
+  },
+  {
+   "box": [
+    1369,
+    1918,
+    1604,
+    1960
+   ],
+   "text": "Effective"
+  },
+  {
+   "box": [
+    1369,
+    1983,
+    1595,
+    2025
+   ],
+   "text": "Altruism"
+  },
+  {
+   "box": [
+    1369,
+    2043,
+    1603,
+    2099
+   ],
+   "text": "$14,000"
+  },
+  {
+   "box": [
+    1753,
+    1853,
+    1941,
+    1906
+   ],
+   "text": "Google"
+  },
+  {
+   "box": [
+    1753,
+    1918,
+    2023,
+    1971
+   ],
+   "text": "DeepMind"
+  },
+  {
+   "box": [
+    1753,
+    1978,
+    1987,
+    2034
+   ],
+   "text": "$14,000"
+  },
+  {
+   "box": [
+    2136,
+    1853,
+    2295,
+    1895
+   ],
+   "text": "MATS"
+  },
+  {
+   "box": [
+    2136,
+    1918,
+    2383,
+    1960
+   ],
+   "text": "Research"
+  },
+  {
+   "box": [
+    2136,
+    1978,
+    2370,
+    2034
+   ],
+   "text": "$14,000"
+  },
+  {
+   "box": [
+    2520,
+    1853,
+    2754,
+    1906
+   ],
+   "text": "Epoch AI"
+  },
+  {
+   "box": [
+    2520,
+    1913,
+    2754,
+    1969
+   ],
+   "text": "$13,500"
+  },
+  {
+   "box": [
+    150,
+    2153,
+    311,
+    2178
+   ],
+   "text": "AI Futures"
+  },
+  {
+   "box": [
+    150,
+    2192,
+    263,
+    2224
+   ],
+   "text": "Project"
+  },
+  {
+   "box": [
+    150,
+    2228,
+    268,
+    2262
+   ],
+   "text": "$7,000"
+  },
+  {
+   "box": [
+    478,
+    2153,
+    641,
+    2185
+   ],
+   "text": "Alignment"
+  },
+  {
+   "box": [
+    478,
+    2192,
+    741,
+    2217
+   ],
+   "text": "Research Center"
+  },
+  {
+   "box": [
+    478,
+    2228,
+    596,
+    2262
+   ],
+   "text": "$7,000"
+  },
+  {
+   "box": [
+    806,
+    2153,
+    889,
+    2178
+   ],
+   "text": "CivAI"
+  },
+  {
+   "box": [
+    806,
+    2189,
+    924,
+    2223
+   ],
+   "text": "$7,000"
+  },
+  {
+   "box": [
+    1134,
+    2153,
+    1277,
+    2178
+   ],
+   "text": "Future of"
+  },
+  {
+   "box": [
+    1134,
+    2192,
+    1332,
+    2217
+   ],
+   "text": "Life Institute"
+  },
+  {
+   "box": [
+    1134,
+    2228,
+    1252,
+    2262
+   ],
+   "text": "$7,000"
+  },
+  {
+   "box": [
+    1461,
+    2153,
+    1593,
+    2178
+   ],
+   "text": "Palisade"
+  },
+  {
+   "box": [
+    1461,
+    2192,
+    1609,
+    2217
+   ],
+   "text": "Research"
+  },
+  {
+   "box": [
+    1461,
+    2228,
+    1579,
+    2262
+   ],
+   "text": "$7,000"
+  },
+  {
+   "box": [
+    1789,
+    2153,
+    1861,
+    2178
+   ],
+   "text": "Safe"
+  },
+  {
+   "box": [
+    1789,
+    2192,
+    2065,
+    2224
+   ],
+   "text": "Superintelligence"
+  },
+  {
+   "box": [
+    1789,
+    2228,
+    1907,
+    2262
+   ],
+   "text": "$7,000"
+  },
+  {
+   "box": [
+    2117,
+    2153,
+    2279,
+    2178
+   ],
+   "text": "SecureBio"
+  },
+  {
+   "box": [
+    2117,
+    2189,
+    2235,
+    2223
+   ],
+   "text": "$7,000"
+  },
+  {
+   "box": [
+    130,
+    2338,
+    1673,
+    2380
+   ],
+   "text": "The three small ones: Institute for AI Policy and Strategy, Manifund, Encode AI"
+  },
+  {
+   "box": [
+    2599,
+    2334,
+    2870,
+    2372
+   ],
+   "text": "other AI labs"
+  },
+  {
+   "box": [
+    2288,
+    2334,
+    2499,
+    2381
+   ],
+   "text": "Anthropic"
+  },
+  {
+   "box": [
+    1867,
+    2334,
+    2188,
+    2381
+   ],
+   "text": "AI safety world"
+  },
+  {
+   "box": [
+    130,
+    2479,
+    1924,
+    2546
+   ],
+   "text": "The day before, a podcast with Scott Wiener came out"
+  },
+  {
+   "box": [
+    130,
+    2571,
+    402,
+    2627
+   ],
+   "text": "On why AI:"
+  },
+  {
+   "box": [
+    1530,
+    2572,
+    1906,
+    2616
+   ],
+   "text": "And further on:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    1022,
+    1055,
+    1142
+   ],
+   "name": "bar AI safety world",
+   "usd": 233880
+  },
+  {
+   "box": [
+    1055,
+    1022,
+    1278,
+    1142
+   ],
+   "name": "bar AI lab",
+   "usd": 56250
+  },
+  {
+   "box": [
+    1278,
+    1022,
+    1481,
+    1142
+   ],
+   "name": "bar Anthropic",
+   "usd": 51450
+  },
+  {
+   "box": [
+    1481,
+    1022,
+    2870,
+    1142
+   ],
+   "name": "bar rest",
+   "usd": 351082
+  },
+  {
+   "box": [
+    130,
+    1270,
+    1146,
+    1820
+   ],
+   "holds": [
+    "Open",
+    "Philanthropy",
+    "$68,380",
+    "now Coefficient Giving"
+   ],
+   "name": "Open Philanthropy",
+   "usd": 68380
+  },
+  {
+   "box": [
+    1153,
+    1270,
+    1916,
+    1820
+   ],
+   "holds": [
+    "Anthropic",
+    "$51,450"
+   ],
+   "name": "Anthropic",
+   "usd": 51450
+  },
+  {
+   "box": [
+    1923,
+    1270,
+    2444,
+    1820
+   ],
+   "holds": [
+    "OpenAI",
+    "$35,250"
+   ],
+   "name": "OpenAI",
+   "usd": 35250
+  },
+  {
+   "box": [
+    2451,
+    1270,
+    2863,
+    1820
+   ],
+   "holds": [
+    "METR",
+    "$28,000"
+   ],
+   "name": "METR",
+   "usd": 28000
+  },
+  {
+   "box": [
+    130,
+    1827,
+    767,
+    2124
+   ],
+   "holds": [
+    "80,000",
+    "Hours",
+    "$23,500"
+   ],
+   "name": "80,000 Hours",
+   "usd": 23500
+  },
+  {
+   "box": [
+    774,
+    1827,
+    1342,
+    2124
+   ],
+   "holds": [
+    "Redwood",
+    "Research",
+    "$21,000"
+   ],
+   "name": "Redwood Research",
+   "usd": 21000
+  },
+  {
+   "box": [
+    1349,
+    1827,
+    1726,
+    2124
+   ],
+   "holds": [
+    "Centre for",
+    "Effective",
+    "Altruism",
+    "$14,000"
+   ],
+   "name": "Centre for Effective Altruism",
+   "usd": 14000
+  },
+  {
+   "box": [
+    1733,
+    1827,
+    2109,
+    2124
+   ],
+   "holds": [
+    "Google",
+    "DeepMind",
+    "$14,000"
+   ],
+   "name": "Google DeepMind",
+   "usd": 14000
+  },
+  {
+   "box": [
+    2116,
+    1827,
+    2493,
+    2124
+   ],
+   "holds": [
+    "MATS",
+    "Research",
+    "$14,000"
+   ],
+   "name": "MATS Research",
+   "usd": 14000
+  },
+  {
+   "box": [
+    2500,
+    1827,
+    2863,
+    2124
+   ],
+   "holds": [
+    "Epoch AI",
+    "$13,500"
+   ],
+   "name": "Epoch AI",
+   "usd": 13500
+  },
+  {
+   "box": [
+    130,
+    2131,
+    451,
+    2302
+   ],
+   "holds": [
+    "AI Futures",
+    "Project",
+    "$7,000"
+   ],
+   "name": "AI Futures Project",
+   "usd": 7000
+  },
+  {
+   "box": [
+    458,
+    2131,
+    779,
+    2302
+   ],
+   "holds": [
+    "Alignment",
+    "Research Center",
+    "$7,000"
+   ],
+   "name": "Alignment Research Center",
+   "usd": 7000
+  },
+  {
+   "box": [
+    786,
+    2131,
+    1107,
+    2302
+   ],
+   "holds": [
+    "CivAI",
+    "$7,000"
+   ],
+   "name": "CivAI",
+   "usd": 7000
+  },
+  {
+   "box": [
+    1114,
+    2131,
+    1434,
+    2302
+   ],
+   "holds": [
+    "Future of",
+    "Life Institute",
+    "$7,000"
+   ],
+   "name": "Future of Life Institute",
+   "usd": 7000
+  },
+  {
+   "box": [
+    1441,
+    2131,
+    1762,
+    2302
+   ],
+   "holds": [
+    "Palisade",
+    "Research",
+    "$7,000"
+   ],
+   "name": "Palisade Research",
+   "usd": 7000
+  },
+  {
+   "box": [
+    1769,
+    2131,
+    2090,
+    2302
+   ],
+   "holds": [
+    "Safe",
+    "Superintelligence",
+    "$7,000"
+   ],
+   "name": "Safe Superintelligence",
+   "usd": 7000
+  },
+  {
+   "box": [
+    2097,
+    2131,
+    2418,
+    2302
+   ],
+   "holds": [
+    "SecureBio",
+    "$7,000"
+   ],
+   "name": "SecureBio",
+   "usd": 7000
+  },
+  {
+   "box": [
+    2425,
+    2131,
+    2582,
+    2302
+   ],
+   "holds": [
+    "Institute for AI Policy and Strategy",
+    "$3,500"
+   ],
+   "name": "Institute for AI Policy and Strategy",
+   "usd": 3500
+  },
+  {
+   "box": [
+    2589,
+    2131,
+    2746,
+    2302
+   ],
+   "holds": [
+    "Manifund",
+    "$3,500"
+   ],
+   "name": "Manifund",
+   "usd": 3500
+  },
+  {
+   "box": [
+    2753,
+    2131,
+    2863,
+    2302
+   ],
+   "holds": [
+    "Encode AI",
+    "$2,500"
+   ],
+   "name": "Encode AI",
+   "usd": 2500
+  },
+  {
+   "box": [
+    2539,
+    2331,
+    2583,
+    2375
+   ],
+   "name": "key AI lab"
+  },
+  {
+   "box": [
+    2228,
+    2331,
+    2272,
+    2375
+   ],
+   "name": "key Anthropic"
+  },
+  {
+   "box": [
+    1807,
+    2331,
+    1851,
+    2375
+   ],
+   "name": "key AI safety world"
+  },
+  {
+   "box": [
+    130,
+    2643,
+    1075,
+    2746
+   ],
+   "name": "line 1 of CUT_dinners"
+  },
+  {
+   "box": [
+    130,
+    2756,
+    1283,
+    2859
+   ],
+   "name": "line 2 of CUT_dinners"
+  },
+  {
+   "box": [
+    130,
+    2869,
+    1156,
+    2972
+   ],
+   "name": "line 3 of CUT_dinners"
+  },
+  {
+   "box": [
+    130,
+    2982,
+    1015,
+    3085
+   ],
+   "name": "line 4 of CUT_dinners"
+  },
+  {
+   "box": [
+    1530,
+    2643,
+    2862,
+    2746
+   ],
+   "name": "line 1 of CUT_first"
+  },
+  {
+   "box": [
+    1530,
+    2756,
+    2507,
+    2859
+   ],
+   "name": "line 2 of CUT_first"
+  },
+  {
+   "box": [
+    1530,
+    2869,
+    2544,
+    2972
+   ],
+   "name": "line 3 of CUT_first"
+  },
+  {
+   "box": [
+    1530,
+    2982,
+    2351,
+    3085
+   ],
+   "name": "line 4 of CUT_first"
+  },
+  {
+   "box": [
+    1530,
+    3095,
+    2661,
+    3198
+   ],
+   "name": "line 5 of CUT_first"
+  }
+ ],
+ "size": 1
+}

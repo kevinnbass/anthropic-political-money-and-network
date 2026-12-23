@@ -8,6 +8,7 @@ This is v12. Its money card replaces v10's: AnthroPAC's own reports and the repo
 
 One page each, with its card, its tables and a check of its own. They are not part of `build.py`.
 
+- [Almost half of the money on Scott Wiener's first day running for Congress came from 56 people at AI labs and in the AI safety world](figures/scott_wieners_first_day_by_employer/) · The 336 listed gifts of October 22, 2025 from 232 people, $692,662, sorted by the employer that each giver named: $341,580 from people at Anthropic, OpenAI and other labs and at organizations that work on the risks of AI. It is their own money and legal, no employer gave anything. Beside it stands what Wiener told on how the first AI bill began. The page does not show who was at the dinners.
 - [In California Anthropic gave $1,976,000 to Democrats and nothing to Republicans. In Tennessee and Florida it gave $945,000 to Republicans and nothing to Democrats](figures/anthropic_state_money_by_party/) · The company's own gifts to politicians and parties, as the three states' registers had them by December 21, 2026, every check with its day. Beside them stand the gifts of Google, Amazon and Meta to the same legislature, two votes on AI, and the states where both parties got money from Anthropic. The page says what it does not show.
 
 ## The money card

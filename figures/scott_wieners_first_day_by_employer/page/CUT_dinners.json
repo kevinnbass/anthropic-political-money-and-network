@@ -1,0 +1,56 @@
+{
+ "sha256": "f1a0018df43c4f068d78ee1308c25afb3474cb2b4fa36d56658081f74a12e675",
+ "document": "Lawfare, October 21, 2025",
+ "box": [
+  37,
+  96,
+  3367,
+  402
+ ],
+ "words": "And so I ended up attending a series of dinners and salons with a significant number of people, really impressive AI minds",
+ "marked_words": "a series of dinners and salons",
+ "marks": [
+  [
+   1510,
+   2,
+   3037,
+   90
+  ]
+ ],
+ "rows": [
+  [
+   28,
+   0,
+   1506,
+   114
+  ],
+  [
+   1509,
+   0,
+   3330,
+   93
+  ],
+  [
+   33,
+   192,
+   1644,
+   306
+  ],
+  [
+   1650,
+   192,
+   3029,
+   305
+  ]
+ ],
+ "row_words": [
+  "And so I ended up attending",
+  "a series of dinners and salons with",
+  "a significant number of people,",
+  "really impressive AI minds"
+ ],
+ "address": "https://www.lawfaremedia.org/article/scaling-laws--sen.-scott-wiener-on-california-senate-bill-53",
+ "page_sha256": "596d977d581316868c9cffa6be628efe637d32af664c7568b3be8fa19d724d51",
+ "seen": "2026-12-23T11:11:34Z",
+ "how": "the page as saved on December 23, 2026, its transcript unfolded, opened at a width of 452"
+}

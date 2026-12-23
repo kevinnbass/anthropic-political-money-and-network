@@ -1,0 +1,87 @@
+name	employer_as_filed	job_as_filed	date	dollars	filing	line
+Lin, Tao	Anthropic Pbc	Member Of Technical Staff	2025-10-21	3500.00	2045906	line SA11AI;line_no 1195;tran IA2980;ledger
+Lin, Tao	Anthropic Pbc	Member Of Technical Staff	2025-10-21	3500.00	2045906	line SA11AI;line_no 1197;tran IA3015;ledger
+Bell, Matthew	Anthropic	Member Of Technical Staff	2025-10-22	200.00	2045906	line SA11AI;line_no 91;tran IA3219;ledger
+Bell, Matthew	Anthropic	Member Of Technical Staff	2025-10-22	3500.00	2045906	line SA11AI;line_no 89;tran IA2912;ledger
+Bills, Steven	Anthropic	Ai Researcher	2025-10-22	3500.00	2045906	line SA11AI;line_no 131;tran IA2966;ledger
+Bills, Steven	Anthropic	Ai Researcher	2025-10-22	3500.00	2045906	line SA11AI;line_no 133;tran IA3172;ledger
+Hubinger, Evan	Anthropic	Research Scientist	2025-10-22	3500.00	2045906	line SA11AI;line_no 901;tran IA3185;ledger
+Hubinger, Evan	Anthropic	Research Scientist	2025-10-22	3500.00	2045906	line SA11AI;line_no 903;tran IA2918;ledger
+KRIEGER, MICHEL	ANTHROPIC	CHIEF PRODUCT OFFICER	2025-10-22	200.00	1953256	line conduit 24T;tran SA11AI_750512774#2;candidate_extra_lines
+KRIEGER, MICHEL	ANTHROPIC	CHIEF PRODUCT OFFICER	2025-10-22	3500.00	1953256	line conduit 24T;tran SA11AI_750512774#1;candidate_extra_lines
+Klein, Jacob	Anthropic	Technician	2025-10-22	750.00	2045906	line SA11AI;line_no 1067;tran IA2950;ledger
+Leike, Jan	Anthropic	Member Of Technical Staff	2025-10-22	3500.00	2045906	line SA11AI;line_no 1157;tran IA3159;ledger
+Leike, Jan	Anthropic	Member Of Technical Staff	2025-10-22	3500.00	2045906	line SA11AI;line_no 1159;tran IA2798;ledger
+Lofgren, Peter	Anthropic	Software Engineer	2025-10-22	3500.00	2045906	line SA11AI;line_no 1201;tran IA2612;ledger
+Lofgren, Peter	Anthropic	Software Engineer	2025-10-22	3500.00	2045906	line SA11AI;line_no 1203;tran IA3161;ledger
+Sinclair, Adeline	Anthropic	Recruiter	2025-10-22	1000.00	2045906	line SA11AI;line_no 1835;tran IA2971;ledger
+Thomas, Drake	Anthropic	Member Of Technical Staff	2025-10-22	3500.00	2045906	line SA11AI;line_no 1981;tran IA3190;ledger
+Thomas, Drake	Anthropic	Member Of Technical Staff	2025-10-22	3500.00	2045906	line SA11AI;line_no 1983;tran IA2907;ledger
+Wright, Benjamin	Anthropic	Ai Researcher	2025-10-22	500.00	2045906	line SA11AI;line_no 2173;tran IA3213;ledger
+Wright, Benjamin	Anthropic	Ai Researcher	2025-10-22	3500.00	2045906	line SA11AI;line_no 2175;tran IA2976;ledger
+Ziegler, Daniel	Anthropic Pbc	Machine Learning Researcher	2025-10-22	3500.00	2045906	line SA11AI;line_no 2224;tran IA2608;ledger
+Ziegler, Daniel	Anthropic Pbc	Machine Learning Researcher	2025-10-22	3500.00	2045906	line SA11AI;line_no 2226;tran IA3164;ledger
+WESLEY GURNEE, ROBERT	ANTHROPIC	SCIENTIST	2025-10-24	50.00	1953256	line conduit;tran SA11AI_750769289;candidate_extra_lines
+Nordby, Ross	Anthropic PBC	Member Of Technical Staff	2025-11-16	3500.00	2045906	line SA11AI;line_no 1452;tran IA3661;ledger
+Bowman, Samuel	Anthropic, Pbc	Ai Safety Researcher	2025-11-28	3500.00	2045906	line SA11AI;line_no 179;tran IA3913;ledger
+Maxwell, Timothy	Anthropic	Software Engineer	2025-12-06	3500.00	2045906	line SA11AI;line_no 1307;tran IA4077;ledger
+Maxwell, Timothy	Anthropic	Software Engineer	2025-12-06	3500.00	2045906	line SA11AI;line_no 1309;tran IA4071;ledger
+Bowman, Samuel	Anthropic, Pbc	Ai Safety Researcher	2025-12-22	1000.00	2045906	line SA11AI;line_no 181;tran IA4318;ledger
+Hurlimann, Sylvia	Anthropic PBC	Technical Staffer	2025-12-30	3500.00	2045906	line SA11AI;line_no 909;tran IA4424;ledger
+Hurlimann, Sylvia	Anthropic PBC	Technical Staffer	2025-12-30	3500.00	2045906	line SA11AI;line_no 910;tran IA4423;ledger
+Chen, Brian	Anthropic	Research Engineer	2025-12-31	1000.00	2045906	line SA11AI;line_no 305;tran IA4592;ledger
+Edwards-Appell, Elizabeth	Anthropic	Member Of Operations Staff	2025-12-31	3500.00	2045906	line SA11AI;line_no 484;tran IA4594;ledger
+Edwards-Appell, Elizabeth	Anthropic	Member Of Operations Staff	2025-12-31	3500.00	2045906	line SA11AI;line_no 486;tran IA4599;ledger
+Raible, Rebecca	Anthropic	Planning & Operations	2025-12-31	3500.00	2045906	line SA11AI;line_no 1596;tran IA4584;ledger
+Raible, Rebecca	Anthropic	Planning & Operations	2025-12-31	3500.00	2045906	line SA11AI;line_no 1598;tran IA4601;ledger
+Wonnacott, Andrew	Anthropic Pbc	Software Engineer	2025-12-31	3500.00	2045906	line SA11AI;line_no 2159;tran IA4589;ledger
+Olsson, Catherine	Anthropic	Software Engineer	2026-01-26	500.00	2045913	line SA11AI;line_no 1154;tran IA5169;ledger
+ROBERTS, JACOB	ANTHROPIC	SOFTWARE ENGINEER	2026-02-28	100.00	1955709	line conduit;tran SA11AI_781240155;candidate_extra_lines
+Saunders, William	Anthropic	Software Engineer	2026-03-31	3500.00	2045913	line SA11AI;line_no 1362;tran IA6918;ledger
+Saunders, William	Anthropic	Software Engineer	2026-03-31	3500.00	2045913	line SA11AI;line_no 1364;tran IA6912;ledger
+KEARNS, DEVON	ANTHROPIC	COMMUNICATIONS MANAGER	2026-04-10	120.00	1977432	line conduit;tran SA11AI_791519998;candidate_extra_lines
+ROBERTS, JACOB	ANTHROPIC	SOFTWARE ENGINEER	2026-04-16	10.00	1977432	line conduit;tran SA11AI_792909331;candidate_extra_lines
+Bowman, Samuel	Anthropic, Pbc	Ai Safety Researcher	2026-04-28	2500.00	2045924	line SA11AI;line_no 79;tran IA7851;ledger
+Chen, Brian	Anthropic	Research Engineer	2026-05-02	2500.00	2045924	line SA11AI;line_no 122;tran IA8111;ledger
+Kingsland, Neerav	Anthropic	Technology Strategist	2026-05-04	3500.00	2045924	line SA11AI;line_no 494;tran IA8147;ledger
+Kingsland, Neerav	Anthropic	Technology Strategist	2026-05-04	3500.00	2045924	line SA11AI;line_no 496;tran IA8150;ledger
+Fish, Kyle	Anthropic	Technical Program Manager	2026-05-11	3500.00	2045924	line SA11AI;line_no 243;tran IA8359;ledger
+Fish, Kyle	Anthropic	Technical Program Manager	2026-05-11	3500.00	2045924	line SA11AI;line_no 245;tran IA8367;ledger
+Kennedy, Emma	Anthropic	Data Science	2026-05-24	500.00	2045933	line SA11AI;line_no 660;tran IA8820;ledger
+Callahan, Andrew	Anthropic, Pbc	Member Of Technical Staff	2026-05-25	3500.00	2045933	line SA11AI;line_no 169;tran IA8831;ledger
+Callahan, Andrew	Anthropic, Pbc	Member Of Technical Staff	2026-05-25	3500.00	2045933	line SA11AI;line_no 171;tran IA8823;ledger
+Evans, Montgomery	Anthropic Pbc	Researcher	2026-05-27	3500.00	2045933	line SA11AI;line_no 330;tran IA8892;ledger
+Evans, Montgomery	Anthropic Pbc	Researcher	2026-05-27	3500.00	2045933	line SA11AI;line_no 332;tran IA8839;ledger
+Lee, Raphael	Anthropic	Member Of Technical Staff	2026-05-27	3500.00	2045933	line SA11AI;line_no 730;tran IA8843;ledger
+Lee, Raphael	Anthropic	Member Of Technical Staff	2026-05-27	3500.00	2045933	line SA11AI;line_no 732;tran IA8841;ledger
+Klein, Jacob	Anthropic	Technician	2026-05-28	250.00	2045933	line SA11AI;line_no 674;tran IA8938;ledger
+Wonnacott, Andrew	Anthropic Pbc	Software Engineer	2026-05-28	3500.00	2045933	line SA11AI;line_no 1282;tran IA8945;ledger
+Goldman-Wetzler, Jacob	Anthropic	Researcher	2026-05-31	3500.00	2045933	line SA11AI;line_no 486;tran IA9004;ledger
+Goldman-Wetzler, Jacob	Anthropic	Researcher	2026-05-31	3500.00	2045933	line SA11AI;line_no 488;tran IA9001;ledger
+Joseph, Nicholas	Anthropic	Member Of Technical Staff	2026-05-31	3500.00	2045933	line SA11AI;line_no 631;tran IA9003;ledger
+Joseph, Nicholas	Anthropic	Member Of Technical Staff	2026-05-31	3500.00	2045933	line SA11AI;line_no 633;tran IA8999;ledger
+Sohl-Dickstein, Jascha	Anthropic	Scientist	2026-05-31	3500.00	2045933	line SA11AI;line_no 1141;tran IA9005;ledger
+Sohl-Dickstein, Jascha	Anthropic	Scientist	2026-05-31	3500.00	2045933	line SA11AI;line_no 1143;tran IA8998;ledger
+Goldman, Brian	Anthropic	Software Engineer	2026-06-01	3500.00	2045933	line SA11AI;line_no 476;tran IA9070;ledger
+Goldman, Brian	Anthropic	Software Engineer	2026-06-01	3500.00	2045933	line SA11AI;line_no 478;tran IA9104;ledger
+Merrill, Nicholas	Anthropic	Software Engineer	2026-06-01	3500.00	2045933	line SA11AI;line_no 844;tran IA9058;ledger
+Merrill, Nicholas	Anthropic	Software Engineer	2026-06-01	3500.00	2045933	line SA11AI;line_no 846;tran IA9053;ledger
+Chen, Carol	Anthropic Pbc	Researcher	2026-06-02	3500.00	2045933	line SA11AI;line_no 199;tran IA9071;ledger
+Chen, Carol	Anthropic Pbc	Researcher	2026-06-02	3500.00	2045933	line SA11AI;line_no 201;tran IA9105;ledger
+Jermyn, Adam	Anthropic	Technical Staff	2026-06-13	3500.00	2045933	line SA11AI;line_no 625;tran IA9346;ledger
+Berkow, Wilson	Anthropic	Engineer	2026-06-27	999.00	2045933	line SA11AI;line_no 94;tran IA9786;ledger
+COHEN, DANIELLE	ANTHROPIC	PUBLIC RELATIONS	2026-06-29	100.00	2000535	line conduit;tran SA11AI_811916945;candidate_extra_lines
+Mccain, Robert Miles	Anthropic Pbc	Researcher	2026-07-24	500.00	2045938	line SA11AI;line_no 1402;tran IA11717;ledger
+Sachan, Kshitij	Anthropic	Researcher	2026-08-17	3500.00	2045938	line SA11AI;line_no 1864;tran IA12506;ledger
+LAI, MICHAEL	ANTHROPIC	PARTNERSHIPS	2026-09-05	3500.00	2033365	line conduit 24T;tran SA11AI_831920281;candidate_extra_lines
+Wee Arbus, Edwin	Anthropic	Communications Specialist	2026-09-10	500.00	2045938	line SA11AI;line_no 2267;tran IA13202;ledger
+Sethi, Raghav	Anthropic PBC	Member of Technical Staff	2026-09-17	500.00	2045938	line SA11AI;line_no 1951;tran IA13490;ledger
+Lewenstein, Joel	Anthropic	Designer	2026-10-09	1000.00	2045944	line SA11AI;line_no 292;tran IA14543;ledger
+Gupta, Rishi	Anthropic	Member of Technical Staff	2026-10-10	3500.00	2045944	line SA11AI;line_no 194;tran IA14573;ledger
+COHEN, DANIELLE	ANTHROPIC	PUBLIC RELATIONS	2026-10-13	50.00	2038132	line 765198 SA11AI tran SA11AI_847911727 (filer C00401224)
+Federman, Dan	Anthropic	Member of technical staff	2026-10-16	250.00	2058488	tran IA15029;efile;efile_grep/hits-20261204.tsv 2058488.fec IA15029
+Federman, Dan	Anthropic	Member of technical staff	2026-10-21	500.00	2058488	tran IA15248;efile;efile_grep/hits-20261204.tsv 2058488.fec IA15248
+Cloud, Kirkwood	Anthropic, PBC	Researcher	2026-10-26	3500.00	2043827	line F65;tran INC.F65.15491;candidate_extra_lines
+Serebryany, Igor	Ode with Anthropic	Engineer	2026-10-31	250.00	2058488	tran IA15776;efile;efile_grep/hits-20261204.tsv 2058488.fec IA15776
+Saunders, William	Anthropic		2026-11-13	3500.00	2053516	line 244 SA11AI tran 11569466 (filer C00768887)
+Saunders, William	Anthropic		2026-11-13	3500.00	2053516	line 327 SA11AI tran 11569549 (filer C00768887)
