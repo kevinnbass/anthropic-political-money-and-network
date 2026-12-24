@@ -1,0 +1,50 @@
+{
+ "sha256": "afbb3a86669f3f163facdf65dec579877c1c262f7b94271308faedfc2d143f0b",
+ "document": "Anthropic's draft bill, last edited September 29, 2026, page 29",
+ "box": [
+  1403,
+  1629,
+  6543,
+  1980
+ ],
+ "pad": 48,
+ "page": 29,
+ "words": "(3) DURATION.—A blocking order expires [45] days after entry unless earlier dissolved or renewed. Expiration is automatic, requires no action by any party or the",
+ "marked_words": "Expiration is automatic,",
+ "marks": [
+  [
+   1404,
+   236,
+   2821,
+   405
+  ]
+ ],
+ "rows": [
+  [
+   27,
+   48,
+   2339,
+   208
+  ],
+  [
+   2347,
+   48,
+   5124,
+   208
+  ],
+  [
+   27,
+   239,
+   2832,
+   399
+  ]
+ ],
+ "row_words": [
+  "(3) DURATION.—A blocking order",
+  "expires [45] days after entry unless earlier",
+  "dissolved or renewed. Expiration is automatic,"
+ ],
+ "address": "https://drive.google.com/file/d/1lJLyXL_2T6yc4rlKPqi6niMpfGucZ-oR/view",
+ "page_sha256": "9bc98f8db7e848fdd2d0cd3d6ca117f7dfc7937b62ba333943eda8bb688305a2",
+ "how": "Whole words of page 29, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}

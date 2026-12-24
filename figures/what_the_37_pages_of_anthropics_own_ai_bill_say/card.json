@@ -1,0 +1,274 @@
+{
+ "card": {
+  "foot": [
+   "The draft that Anthropic pitched to lawmakers, last edited September 29, 2026.",
+   "Numbers in brackets are still open. The yellow is in the original."
+  ],
+  "foot_size": 66,
+  "high": 3740,
+  "kind": "steps",
+  "steps": [
+   {
+    "cut": "CUT_ask",
+    "head": [
+     "First a private evaluator",
+     "has to write a paper on it."
+    ],
+    "marks": [
+     [
+      403,
+      235,
+      2102,
+      404
+     ]
+    ],
+    "n": "1",
+    "rows": [
+     [
+      40,
+      48,
+      3291,
+      208
+     ],
+     [
+      3297,
+      48,
+      5119,
+      208
+     ],
+     [
+      40,
+      239,
+      2113,
+      398
+     ]
+    ],
+    "words": "(2) ASSESSMENT.—The Agency may not apply for, or apply to renew, a blocking order unless it files an assessment,"
+   },
+   {
+    "cut": "CUT_pay",
+    "head": [
+     "The company may pay the evaluator."
+    ],
+    "marks": [],
+    "n": "2",
+    "rows": [
+     [
+      0,
+      0,
+      2845,
+      166
+     ],
+     [
+      2863,
+      0,
+      4982,
+      166
+     ],
+     [
+      0,
+      191,
+      2943,
+      356
+     ],
+     [
+      2961,
+      191,
+      4917,
+      356
+     ],
+     [
+      0,
+      381,
+      2523,
+      547
+     ]
+    ],
+    "words": "(3) COMPENSATION.—The person may accept compensation from the large frontier developer, provided that no payment to the person, and no amount of any payment, is conditioned on the results of the evaluation."
+   },
+   {
+    "cut": "CUT_days",
+    "head": [
+     "Then a judge may say stop. It ends by",
+     "itself after [45] days, unless it’s renewed."
+    ],
+    "marks": [
+     [
+      1404,
+      236,
+      2821,
+      405
+     ]
+    ],
+    "n": "3",
+    "rows": [
+     [
+      27,
+      48,
+      2339,
+      208
+     ],
+     [
+      2347,
+      48,
+      5124,
+      208
+     ],
+     [
+      27,
+      239,
+      2832,
+      399
+     ]
+    ],
+    "words": "(3) DURATION.—A blocking order expires [45] days after entry unless earlier dissolved or renewed. Expiration is automatic,"
+   }
+  ],
+  "title": [
+   "How to stop a dangerous AI,",
+   "in Anthropic’s own bill"
+  ],
+  "title_size": 206,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2789,
+    320
+   ],
+   "text": "How to stop a dangerous AI,"
+  },
+  {
+   "box": [
+    130,
+    354,
+    2198,
+    548
+   ],
+   "text": "in Anthropic’s own bill"
+  },
+  {
+   "box": [
+    130,
+    3563,
+    1911,
+    3625
+   ],
+   "text": "Numbers in brackets are still open. The yellow is in the original."
+  },
+  {
+   "box": [
+    130,
+    3474,
+    2387,
+    3537
+   ],
+   "text": "The draft that Anthropic pitched to lawmakers, last edited September 29, 2026."
+  },
+  {
+   "box": [
+    130,
+    670,
+    346,
+    908
+   ],
+   "text": "1"
+  },
+  {
+   "box": [
+    380,
+    670,
+    1510,
+    768
+   ],
+   "text": "First a private evaluator"
+  },
+  {
+   "box": [
+    380,
+    798,
+    1580,
+    896
+   ],
+   "text": "has to write a paper on it."
+  },
+  {
+   "box": [
+    130,
+    1492,
+    346,
+    1740
+   ],
+   "text": "2"
+  },
+  {
+   "box": [
+    380,
+    1492,
+    2131,
+    1589
+   ],
+   "text": "The company may pay the evaluator."
+  },
+  {
+   "box": [
+    130,
+    2483,
+    346,
+    2727
+   ],
+   "text": "3"
+  },
+  {
+   "box": [
+    380,
+    2483,
+    2160,
+    2582
+   ],
+   "text": "Then a judge may say stop. It ends by"
+  },
+  {
+   "box": [
+    380,
+    2611,
+    2327,
+    2718
+   ],
+   "text": "itself after [45] days, unless it’s renewed."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    380,
+    940,
+    2870,
+    1418
+   ],
+   "name": "the print CUT_ask"
+  },
+  {
+   "box": [
+    380,
+    1634,
+    2870,
+    2409
+   ],
+   "name": "the print CUT_pay"
+  },
+  {
+   "box": [
+    380,
+    2753,
+    2870,
+    3232
+   ],
+   "name": "the print CUT_days"
+  }
+ ],
+ "size": 1
+}

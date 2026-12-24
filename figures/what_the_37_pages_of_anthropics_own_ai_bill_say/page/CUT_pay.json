@@ -1,0 +1,56 @@
+{
+ "sha256": "86cb943d1fb885e150cb33d94be60227555ef0ca4deef7e2b3e20ed957542cd3",
+ "document": "Anthropic's draft bill, last edited September 29, 2026, page 13",
+ "box": [
+  1467,
+  2647,
+  6449,
+  3194
+ ],
+ "page": 13,
+ "words": "(3) COMPENSATION.—The person may accept compensation from the large frontier developer, provided that no payment to the person, and no amount of any payment, is conditioned on the results of the evaluation.",
+ "marked_words": "",
+ "marks": [],
+ "rows": [
+  [
+   0,
+   0,
+   2845,
+   166
+  ],
+  [
+   2863,
+   0,
+   4982,
+   166
+  ],
+  [
+   0,
+   191,
+   2943,
+   356
+  ],
+  [
+   2961,
+   191,
+   4917,
+   356
+  ],
+  [
+   0,
+   381,
+   2523,
+   547
+  ]
+ ],
+ "row_words": [
+  "(3) COMPENSATION.—The person may accept",
+  "compensation from the large frontier",
+  "developer, provided that no payment to the person,",
+  "and no amount of any payment, is",
+  "conditioned on the results of the evaluation."
+ ],
+ "address": "https://drive.google.com/file/d/1lJLyXL_2T6yc4rlKPqi6niMpfGucZ-oR/view",
+ "page_sha256": "9bc98f8db7e848fdd2d0cd3d6ca117f7dfc7937b62ba333943eda8bb688305a2",
+ "how": "Whole words of page 13, rendered from the PDF at 864 dots an inch. The yellow is in the file. Nothing set anew."
+}

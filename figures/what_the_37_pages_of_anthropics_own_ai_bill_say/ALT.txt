@@ -1,0 +1,6 @@
+How to stop a dangerous AI, in Anthropic’s own bill
+1. First a private evaluator has to write a paper on it. “(2) ASSESSMENT.—The Agency may not apply for, or apply to renew, a blocking order unless it files an assessment,”
+2. The company may pay the evaluator. “(3) COMPENSATION.—The person may accept compensation from the large frontier developer, provided that no payment to the person, and no amount of any payment, is conditioned on the results of the evaluation.”
+3. Then a judge may say stop. It ends by itself after [45] days, unless it’s renewed. “(3) DURATION.—A blocking order expires [45] days after entry unless earlier dissolved or renewed. Expiration is automatic,”
+The draft that Anthropic pitched to lawmakers, last edited September 29, 2026.
+Numbers in brackets are still open. The yellow is in the original.

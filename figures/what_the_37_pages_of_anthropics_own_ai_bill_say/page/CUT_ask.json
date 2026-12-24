@@ -1,0 +1,50 @@
+{
+ "sha256": "89b890361f4ea0a66bc6d4c30d80e5c464e4246eb8e0be87ed896e73bdf97fc3",
+ "document": "Anthropic's draft bill, last edited September 29, 2026, page 27",
+ "box": [
+  1403,
+  3631,
+  6538,
+  3981
+ ],
+ "pad": 48,
+ "page": 27,
+ "words": "(2) ASSESSMENT.—The Agency may not apply for, or apply to renew, a blocking order unless it files an assessment, made under section 8(i), that addresses the frontier",
+ "marked_words": "unless it files an assessment,",
+ "marks": [
+  [
+   403,
+   235,
+   2102,
+   404
+  ]
+ ],
+ "rows": [
+  [
+   40,
+   48,
+   3291,
+   208
+  ],
+  [
+   3297,
+   48,
+   5119,
+   208
+  ],
+  [
+   40,
+   239,
+   2113,
+   398
+  ]
+ ],
+ "row_words": [
+  "(2) ASSESSMENT.—The Agency may not apply for,",
+  "or apply to renew, a blocking",
+  "order unless it files an assessment,"
+ ],
+ "address": "https://drive.google.com/file/d/1lJLyXL_2T6yc4rlKPqi6niMpfGucZ-oR/view",
+ "page_sha256": "9bc98f8db7e848fdd2d0cd3d6ca117f7dfc7937b62ba333943eda8bb688305a2",
+ "how": "Whole words of page 27, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}

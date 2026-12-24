@@ -1,0 +1,53 @@
+{
+ "card": {
+  "title": [
+   "How to stop a dangerous AI,",
+   "in Anthropic's own bill"
+  ],
+  "under": "",
+  "foot_size": 66,
+  "foot": [
+   "The draft that Anthropic pitched to lawmakers, last edited September 29, 2026.",
+   "Numbers in brackets are still open. The yellow is in the original."
+  ]
+ },
+ "picture": {
+  "kind": "steps",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "column": "exact_words",
+  "high": 3740,
+  "title_size": 206,
+  "steps": [
+   {
+    "head": [
+     "First a private evaluator",
+     "has to write a paper on it."
+    ],
+    "row": "D26",
+    "heading": "(2) ASSESSMENT.—",
+    "cut": "CUT_ask"
+   },
+   {
+    "head": [
+     "The company may pay the evaluator."
+    ],
+    "row": "D07",
+    "heading": "(3) COMPENSATION.—",
+    "cut": "CUT_pay",
+    "own_mark": true
+   },
+   {
+    "head": [
+     "Then a judge may say stop. It ends by",
+     "itself after [45] days, unless it's renewed."
+    ],
+    "row": "D37",
+    "heading": "(3) DURATION.—",
+    "cut": "CUT_days"
+   }
+  ]
+ }
+}
