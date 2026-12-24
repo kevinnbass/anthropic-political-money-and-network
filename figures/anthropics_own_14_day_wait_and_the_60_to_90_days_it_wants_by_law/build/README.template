@@ -1,0 +1,144 @@
+# Anthropic wants a law that makes AI companies wait 60 to 90 days before a new model is used to improve the next one. For its own new model it waited 14 days in December 2026, under its own rules.
+
+PICTURE_LINE_HERE
+
+Anthropic makes the AI model Claude. On December 18, 2026 it wrote that it supports a law with waiting periods of perhaps 60 to 90 days for every company at the front of AI, itself included. Three days later it reported on its own first wait. It had finished training a new model on December 3, which it calls Model 8. For 14 days Model 8 was not to be used for research that makes future models more capable. Work on safety was allowed. Anthropic wrote the rules for that and published them, with parts left out.
+
+This page puts the law that it wants next to what it did, and it shows what the rulebook says. Anthropic says all of this openly.
+
+| | The law that Anthropic supports | Its own first wait |
+|---|---|---|
+| How long | "{Q2}" ([December 18](S1)) | 14 days ([December 21](S2)) |
+| For whom | "every frontier developer, including us" ([December 18](S1)) | "one model" ([December 21](S2)) |
+| Who sets the rules | The law. An agency could make the wait longer. ([November 30](S4)) | "rules we wrote and interpreted ourselves" ([December 21](S2)) |
+| Counted from December 3, 2026 | until {#d60} (60 days) or {#d90} (90 days) | until {#d14} |
+
+The days in the last row are our own count. Whether such a law would cover Model 8 is not known.
+
+- **The tables:** [the days of the wait](tables/the_wait_in_days.tsv), [three rules and what became of them](tables/three_rules.tsv), [the days in order](tables/days.tsv), [every quotation](tables/quotations.tsv).
+- **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256. The papers are Anthropic's own and are not copied here. The addresses lead to them.
+- **What speaks against it, and what this page does not show:** [LIMITS.md](LIMITS.md).
+
+## The law
+
+[Anthropic, December 18, 2026](S1):
+
+> {Q1}
+
+[Dario Amodei, the head of Anthropic, November 30, 2026](S4), in the essay "We Must Pace the Frontier, Part 2":
+
+> {Q4}
+
+In the same essay, on what Anthropic does by itself:
+
+> {Q6}
+>
+> {Q7}
+
+RSI is short for recursive self-improvement, AI that improves AI.
+
+## Why a wait at all
+
+[Anthropic, December 21, 2026](S2), on AI that improves AI:
+
+> {Q8}
+
+## The 14 days
+
+[The report of December 21, 2026](S2), "Piloting a speed limit on AI self-improvement":
+
+> {Q9}
+>
+> {Q10}
+>
+> {Q11}
+>
+> {Q12}
+
+## The rulebook
+
+Anthropic published [the policy for Model 8](S3), 11 pages, as it stood on the last day of the wait. Words in square brackets were changed by Anthropic for the public copy. A part of it is written for AI agents, programs that work for the staff and may run on Model 8.
+
+**What Model 8 was not to do,** page 2:
+
+> {Q28}
+
+**What an AI agent does when an employee asks for such work,** page 6:
+
+> {Q33}
+
+**No technical lock,** page 5:
+
+> {Q32}
+
+The report says about it:
+
+> {Q15}
+
+## Three rules, and what became of them
+
+| Rule in the policy | Page | What became of it |
+|---|---|---|
+{#rules}
+
+On the second and the third rule the policy says, page 2:
+
+> {Q29}
+
+Page 4 gives the reason for the third one:
+
+> {Q30}
+
+The report of December 21 says that results of math and science from the wait were hard to follow:
+
+> {Q21}
+>
+> {Q22}
+>
+> {Q23}
+
+"This rule" is the one on the results of math and science. It is not the wait itself.
+
+After the wait the work itself may be done with Model 8, page 4 of the policy:
+
+> {Q31}
+
+## What Anthropic says for it
+
+Before the work began:
+
+> {Q16}
+
+On how it went:
+
+> {Q17}
+>
+> {Q19}
+>
+> {Q20}
+
+On a law:
+
+> {Q24}
+
+On the next time:
+
+> {Q25}
+
+## The days in order
+
+| Day | What |
+|---|---|
+{#days}
+
+## Check it
+
+```sh
+python3 -IB build/count.py --check
+```
+
+It counts the days again, writes this page again from the tables and the quotations and compares every line. The last line is `PASS`. With your own copies of the four papers in a folder, `python3 -IB build/count.py --papers FOLDER` looks for every quotation in them. It knows the files by their SHA-256. For the policy it needs the program pdftotext. A web page changes now and then, and then its SHA-256 is another one.
+
+## Who read it
+
+The papers were read by Claude, an AI model made by Anthropic, the company on this page. So please open the policy yourself, page 6.

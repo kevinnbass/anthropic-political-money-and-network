@@ -1,0 +1,56 @@
+{
+ "sha256": "52c50894ea55aa7e6d78a61894635149b4fadc77c4aa462a9ea20377ddd49e84",
+ "document": "Anthropic, Expanding our safeguards for AI research, December 18, 2026",
+ "box": [
+  68,
+  81,
+  3744,
+  812
+ ],
+ "words": "These steps are voluntary. We would prefer them not to be: we support laws that would apply to every frontier developer, including us, with waiting periods of perhaps 60–90 days and government power to block training runs or model releases.",
+ "marked_words": "waiting periods of perhaps 60–90 days",
+ "marks": [
+  [
+   1100,
+   392,
+   3412,
+   532
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3522,
+   140
+  ],
+  [
+   0,
+   200,
+   3676,
+   340
+  ],
+  [
+   0,
+   392,
+   3674,
+   532
+  ],
+  [
+   0,
+   592,
+   3582,
+   731
+  ]
+ ],
+ "row_words": [
+  "These steps are voluntary. We would prefer them not to be:",
+  "we support laws that would apply to every frontier developer,",
+  "including us, with waiting periods of perhaps 60–90 days and",
+  "government power to block training runs or model releases."
+ ],
+ "address": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+ "page_sha256": "5b305a6c1b8b9bd4e36080be3a810126594ccbc5fd652d19e4c3d766db2fac94",
+ "how": "whole lines as the page shows them in a narrow window, nothing set anew",
+ "seen": "2026-12-24T09:22:17Z"
+}

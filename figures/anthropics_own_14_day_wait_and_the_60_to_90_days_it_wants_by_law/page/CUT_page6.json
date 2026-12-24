@@ -1,0 +1,76 @@
+{
+ "sha256": "7d1bde2a7d03516177db5127041d899f451b6668fec459484460a0236a7ee079",
+ "document": "Anthropic, 14-Day Capabilities Research Policy for Model 8, redacted copy, December 2026, page 6",
+ "box": null,
+ "words": "They have the final say. If they still want Model 8 to do it, go ahead.",
+ "marked_words": "If they still want Model 8 to do it, go ahead.",
+ "marks": [
+  [
+   2091,
+   0,
+   2242,
+   205
+  ],
+  [
+   3,
+   245,
+   2021,
+   449
+  ],
+  [
+   3,
+   489,
+   1596,
+   693
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2245,
+   205
+  ],
+  [
+   0,
+   245,
+   2024,
+   449
+  ],
+  [
+   0,
+   489,
+   1599,
+   693
+  ]
+ ],
+ "row_words": [
+  "They have the final say. If",
+  "they still want Model 8",
+  "to do it, go ahead."
+ ],
+ "address": "https://www.anthropic.com/document/model-8-waiting-period-policy",
+ "page_sha256": "1e8840768a688e57d69c977801ab0d5c8bb5c815ec3eaa8373c7e8dcda13f1eb",
+ "how": "whole words of two lines of page 6 of the PDF, rendered at 1296 dots an inch, one under the other, nothing set anew",
+ "page": 6,
+ "places": [
+  [
+   7296,
+   1767,
+   9541,
+   1972
+  ],
+  [
+   1280,
+   2038,
+   3304,
+   2242
+  ],
+  [
+   3322,
+   2038,
+   4921,
+   2242
+  ]
+ ]
+}

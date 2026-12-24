@@ -1,0 +1,73 @@
+{
+ "card": {
+  "title": [
+   "Anthropic asks for 60 to 90 days.",
+   "It took 14."
+  ],
+  "under": "",
+  "foot_size": 58,
+  "foot": [
+   "The wait: a new AI model may not yet be used to make the next one more capable.",
+   "The law would bind Anthropic, too. Its staff had to promise first not to do such",
+   "work, and by its own estimate 0.3% of the new model's use went there. Sources:",
+   "anthropic.com, December 18 and 21, 2026, and its policy for “Model 8”."
+  ]
+ },
+ "picture": {
+  "kind": "scale",
+  "table": "the_prints_on_the_card",
+  "tables": [
+   "the_prints_on_the_card"
+  ],
+  "high": 3480,
+  "title_size": 172,
+  "words": "words",
+  "low": "low",
+  "highest": "high",
+  "row_of": {
+   "CUT_page6": "P1",
+   "CUT_law": "P2"
+  },
+  "bars": [
+   {
+    "words": "Its own wait, this December",
+    "row": "B1",
+    "number": "{low:.0f} days",
+    "color": "#c96442"
+   },
+   {
+    "words": "The law it wants",
+    "row": "B2",
+    "number": "{low:.0f} to {high:.0f} days",
+    "color": "#3b4a5e",
+    "light": "#a9b2bf"
+   }
+  ],
+  "papers": [
+   {
+    "label": [
+     "Page 6 of its rules, for its AI agents, when an employee",
+     "asks for work that isn't allowed:"
+    ],
+    "label_size": 80,
+    "cuts": [
+     "CUT_page6"
+    ],
+    "sizes": [
+     1.0
+    ]
+   },
+   {
+    "label": [
+     "Anthropic on the law, December 18:"
+    ],
+    "cuts": [
+     "CUT_law"
+    ],
+    "sizes": [
+     0.7
+    ]
+   }
+  ]
+ }
+}

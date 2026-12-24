@@ -1,0 +1,5 @@
+id	words	low	high	where_it_stands_in_the_tables
+P1	They have the final say. If they still want Model 8 to do it, go ahead.			inside of Q33 in quotations.tsv, the words on yellow are Q34
+P2	These steps are voluntary. We would prefer them not to be: we support laws that would apply to every frontier developer, including us, with waiting periods of perhaps 60–90 days and government power to block training runs or model releases.			Q1 in quotations.tsv
+B1	Anthropic's own wait, in days	14	14	row 1 of the_wait_in_days.tsv
+B2	the law it wants, in days	60	90	rows 2 and 3 of the_wait_in_days.tsv

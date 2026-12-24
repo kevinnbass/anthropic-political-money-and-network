@@ -1,0 +1,16 @@
+# What speaks against a big reading, and what this page does not show
+
+- **The law would bind Anthropic, too.** It says "{Q3}". A company that waits 60 days alone falls behind the others. That is an answer to the question why it waited only 14 days.
+- **Anthropic said from the start that 14 days are less.** The essay of November 30, 2026: "{Q7}" ([the essay](S4)).
+- **By its own count the wait worked.** "{Q17}" The estimate was made with an AI agent of Anthropic: "{Q18}" ([the report](S2)). Nobody from outside has checked it, as far as these pages say.
+- **The staff was bound by the rules, too.** They had to promise first: "{Q16}" The words "go ahead" on page 6 are for the AI agent. They settle who decides, the agent or the employee. They don't allow the employee to break the policy. The same page has the agent report it if it strongly disagrees.
+- **No paper here says that an employee used these words to get the work done.** The report has one case of a researcher who began with such work, and it says that the researcher didn't know the policy applied and stopped.
+- **The rule that was lifted is one on results, and not the wait.** Anthropic lifted it openly and gave the reason. Its own first check found no such results in the training data.
+- **Whether a law would cover Model 8 is not known.** The essay speaks of a model "with significantly greater capabilities". The report says of Model 8: "{Q13}" Anthropic started the wait all the same: "{Q14}" So the days in February and March are only a count from December 3.
+- **The law isn't written.** The numbers are "perhaps 60–90 days". Amodei would make exceptions for work on safety: "{Q5}" No bill with these numbers is on this page.
+- **This page doesn't say that Model 8 is now used to improve the next model.** The papers say that it may be: "{Q31}" They don't say that it is.
+- **It is a first try, and Anthropic says so.** "{Q27}" ([the policy](S3), page 2).
+- **We don't know which model Model 8 is.** The policy says that the names of the models were replaced.
+- **The public copy of the policy has gaps.** "{Q26}" What is missing could change how a passage reads.
+- **We have not looked at how long other AI companies wait.** No paper here says that another one does.
+- **Curly quotation marks** are written as straight ones here. A long dash with spaces around it is written without them.

@@ -1,0 +1,305 @@
+{
+ "card": {
+  "bars": [
+   {
+    "color": "#c96442",
+    "high": 14.0,
+    "light": null,
+    "low": 14.0,
+    "number": "14 days",
+    "words": "Its own wait, this December"
+   },
+   {
+    "color": "#3b4a5e",
+    "high": 90.0,
+    "light": "#a9b2bf",
+    "low": 60.0,
+    "number": "60 to 90 days",
+    "words": "The law it wants"
+   }
+  ],
+  "foot": [
+   "The wait: a new AI model may not yet be used to make the next one more capable.",
+   "The law would bind Anthropic, too. Its staff had to promise first not to do such",
+   "work, and by its own estimate 0.3% of the new model’s use went there. Sources:",
+   "anthropic.com, December 18 and 21, 2026, and its policy for “Model 8”."
+  ],
+  "high": 3480,
+  "kind": "scale",
+  "papers": [
+   {
+    "after": [],
+    "cuts": [
+     {
+      "cut": "CUT_page6",
+      "marks": [
+       [
+        2091,
+        0,
+        2242,
+        205
+       ],
+       [
+        3,
+        245,
+        2021,
+        449
+       ],
+       [
+        3,
+        489,
+        1596,
+        693
+       ]
+      ],
+      "rows": [
+       [
+        0,
+        0,
+        2245,
+        205
+       ],
+       [
+        0,
+        245,
+        2024,
+        449
+       ],
+       [
+        0,
+        489,
+        1599,
+        693
+       ]
+      ],
+      "size": 1.0,
+      "words": "They have the final say. If they still want Model 8 to do it, go ahead."
+     }
+    ],
+    "label": [
+     "Page 6 of its rules, for its AI agents, when an employee",
+     "asks for work that isn’t allowed:"
+    ],
+    "label_size": 80,
+    "middle": false
+   },
+   {
+    "after": [],
+    "cuts": [
+     {
+      "cut": "CUT_law",
+      "marks": [
+       [
+        1100,
+        392,
+        3412,
+        532
+       ]
+      ],
+      "rows": [
+       [
+        0,
+        0,
+        3522,
+        140
+       ],
+       [
+        0,
+        200,
+        3676,
+        340
+       ],
+       [
+        0,
+        392,
+        3674,
+        532
+       ],
+       [
+        0,
+        592,
+        3582,
+        731
+       ]
+      ],
+      "size": 0.7,
+      "words": "These steps are voluntary. We would prefer them not to be: we support laws that would apply to every frontier developer, including us, with waiting periods of perhaps 60–90 days and government power to block training runs or model releases."
+     }
+    ],
+    "label": [
+     "Anthropic on the law, December 18:"
+    ],
+    "label_size": 92,
+    "middle": false
+   }
+  ],
+  "title": [
+   "Anthropic asks for 60 to 90 days.",
+   "It took 14."
+  ],
+  "title_size": 172,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2755,
+    288
+   ],
+   "text": "Anthropic asks for 60 to 90 days."
+  },
+  {
+   "box": [
+    130,
+    322,
+    885,
+    450
+   ],
+   "text": "It took 14."
+  },
+  {
+   "box": [
+    130,
+    3297,
+    2318,
+    3365
+   ],
+   "text": "anthropic.com, December 18 and 21, 2026, and its policy for “Model 8”."
+  },
+  {
+   "box": [
+    130,
+    3203,
+    2620,
+    3271
+   ],
+   "text": "work, and by its own estimate 0.3% of the new model’s use went there. Sources:"
+  },
+  {
+   "box": [
+    130,
+    3110,
+    2537,
+    3177
+   ],
+   "text": "The law would bind Anthropic, too. Its staff had to promise first not to do such"
+  },
+  {
+   "box": [
+    130,
+    3017,
+    2702,
+    3084
+   ],
+   "text": "The wait: a new AI model may not yet be used to make the next one more capable."
+  },
+  {
+   "box": [
+    130,
+    554,
+    967,
+    612
+   ],
+   "text": "Its own wait, this December"
+  },
+  {
+   "box": [
+    596,
+    670,
+    1054,
+    782
+   ],
+   "text": "14 days"
+  },
+  {
+   "box": [
+    130,
+    846,
+    624,
+    895
+   ],
+   "text": "The law it wants"
+  },
+  {
+   "box": [
+    174,
+    953,
+    973,
+    1065
+   ],
+   "text": "60 to 90 days"
+  },
+  {
+   "box": [
+    130,
+    1179,
+    2122,
+    1255
+   ],
+   "text": "Page 6 of its rules, for its AI agents, when an employee"
+  },
+  {
+   "box": [
+    130,
+    1277,
+    1288,
+    1337
+   ],
+   "text": "asks for work that isn’t allowed:"
+  },
+  {
+   "box": [
+    130,
+    2186,
+    1616,
+    2274
+   ],
+   "text": "Anthropic on the law, December 18:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    632,
+    556,
+    802
+   ],
+   "holds": [],
+   "name": "the bar Its own wait, this December"
+  },
+  {
+   "box": [
+    130,
+    915,
+    2870,
+    1085
+   ],
+   "holds": [
+    "60 to 90 days"
+   ],
+   "name": "the bar The law it wants"
+  },
+  {
+   "box": [
+    130,
+    1373,
+    2870,
+    2098
+   ],
+   "name": "the print CUT_page6"
+  },
+  {
+   "box": [
+    130,
+    2310,
+    2870,
+    2825
+   ],
+   "name": "the print CUT_law"
+  }
+ ],
+ "size": 1
+}
