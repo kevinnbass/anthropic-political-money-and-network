@@ -1,0 +1,80 @@
+{
+ "card": {
+  "title": [
+   "First the government, then Anthropic"
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "All of it is allowed. Cuéllar was one of three who led the report, 20 more names stand on it, and Scott Wiener",
+   "wrote the bill. At Anthropic Kelly works with nonprofits and schools. Nothing shows why the two went there.",
+   "OpenAI hires people from governments, too."
+  ]
+ },
+ "picture": {
+  "kind": "then_now",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "high": 2920,
+  "title_size": 170,
+  "said_under": [
+   "Two people who were helping the government with AI safety"
+  ],
+  "sides": [
+   "For the government",
+   "For Anthropic"
+  ],
+  "people": [
+   {
+    "name": "Elizabeth Kelly",
+    "tag": "ran the federal office that tests AI",
+    "then": {
+     "head": "August 29, 2024, a deal with Anthropic and OpenAI:",
+     "cuts": [
+      "CUT_nist"
+     ]
+    },
+    "now": {
+     "head": "December 2, 2025, Fortune:",
+     "cuts": [
+      "CUT_fortune"
+     ]
+    }
+   },
+   {
+    "name": "Tino Cuéllar",
+    "tag": "a former judge, led California's AI report with two others",
+    "then": {
+     "head": "June 17, 2025, page 1 of the report:",
+     "cuts": [
+      "CUT_rep1",
+      "CUT_rep2"
+     ]
+    },
+    "now": {
+     "head": "August 4, 2026, Anthropic:",
+     "cuts": [
+      "CUT_cgao"
+     ]
+    }
+   }
+  ],
+  "below_head": "The report led to a law, and Anthropic came out for it",
+  "below": [
+   {
+    "head": "The Assembly on the bill, July 16, 2025:",
+    "cuts": [
+     "CUT_law"
+    ]
+   },
+   {
+    "head": "Anthropic on the bill, September 8, 2025:",
+    "cuts": [
+     "CUT_sb53"
+    ]
+   }
+  ]
+ }
+}

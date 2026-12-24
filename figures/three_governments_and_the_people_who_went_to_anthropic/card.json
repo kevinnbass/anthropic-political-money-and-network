@@ -1,0 +1,523 @@
+{
+ "card": {
+  "below": [
+   {
+    "head": "The Assembly on the bill, July 16, 2025:",
+    "prints": [
+     {
+      "address": "https://apcp.assembly.ca.gov/system/files/2025-07/sb-53-wiener-apcp-analysis_0.pdf",
+      "cut": "CUT_law",
+      "marks": [
+       [
+        522,
+        2,
+        4659,
+        128
+       ]
+      ],
+      "rows": [
+       [
+        0,
+        0,
+        4670,
+        130
+       ]
+      ]
+     }
+    ],
+    "says": "This bill seeks to implement the recommendations of the Working Group Report."
+   },
+   {
+    "head": "Anthropic on the bill, September 8, 2025:",
+    "prints": [
+     {
+      "address": "https://www.anthropic.com/news/anthropic-is-endorsing-sb-53",
+      "cut": "CUT_sb53",
+      "marks": [
+       [
+        2279,
+        2,
+        4418,
+        131
+       ],
+       [
+        6,
+        202,
+        2623,
+        331
+       ]
+      ],
+      "rows": [
+       [
+        0,
+        0,
+        4458,
+        134
+       ],
+       [
+        0,
+        200,
+        2626,
+        334
+       ]
+      ]
+     }
+    ],
+    "says": "These requirements would formalize practices that Anthropic and many other frontier AI companies already follow."
+   }
+  ],
+  "below_head": "The report led to a law, and Anthropic came out for it",
+  "foot": [
+   "All of it is allowed. Cuéllar was one of three who led the report, 20 more names stand on it, and Scott Wiener",
+   "wrote the bill. At Anthropic Kelly works with nonprofits and schools. Nothing shows why the two went there.",
+   "OpenAI hires people from governments, too."
+  ],
+  "foot_size": 56,
+  "high": 2920,
+  "kind": "then_now",
+  "people": [
+   {
+    "name": "Elizabeth Kelly",
+    "now": {
+     "head": "December 2, 2025, Fortune:",
+     "prints": [
+      {
+       "address": "https://fortune.com/2025/12/02/anthropic-giving-tuesday-work-with-nonprofits/",
+       "cut": "CUT_fortune",
+       "marks": [
+        [
+         2210,
+         2,
+         2825,
+         103
+        ]
+       ],
+       "rows": [
+        [
+         0,
+         0,
+         1093,
+         106
+        ],
+        [
+         1095,
+         0,
+         2859,
+         106
+        ]
+       ]
+      }
+     ],
+     "says": "Elizabeth Kelly, Head of Beneficial Deployments at Anthropic."
+    },
+    "tag": "ran the federal office that tests AI",
+    "then": {
+     "head": "August 29, 2024, a deal with Anthropic and OpenAI:",
+     "prints": [
+      {
+       "address": "https://www.nist.gov/news-events/news/2024/08/us-ai-safety-institute-signs-agreements-regarding-ai-safety-research",
+       "cut": "CUT_nist",
+       "marks": [
+        [
+         884,
+         2,
+         1490,
+         127
+        ],
+        [
+         1498,
+         2,
+         3008,
+         127
+        ]
+       ],
+       "rows": [
+        [
+         0,
+         0,
+         1493,
+         130
+        ],
+        [
+         1496,
+         0,
+         3011,
+         130
+        ]
+       ]
+      }
+     ],
+     "says": "Elizabeth Kelly, director of the U.S. AI Safety Institute."
+    }
+   },
+   {
+    "name": "Tino Cuéllar",
+    "now": {
+     "head": "August 4, 2026, Anthropic:",
+     "prints": [
+      {
+       "address": "https://www.anthropic.com/news/tino-cuellar",
+       "cut": "CUT_cgao",
+       "marks": [
+        [
+         2399,
+         10,
+         3305,
+         138
+        ]
+       ],
+       "rows": [
+        [
+         0,
+         0,
+         2394,
+         130
+        ],
+        [
+         2397,
+         8,
+         4749,
+         141
+        ],
+        [
+         0,
+         208,
+         926,
+         330
+        ]
+       ]
+      }
+     ],
+     "says": "Mariano-Florentino (Tino) Cuéllar will join Anthropic as its first Chief Global Affairs Officer"
+    },
+    "tag": "a former judge, led California’s AI report with two others",
+    "then": {
+     "head": "June 17, 2025, page 1 of the report:",
+     "prints": [
+      {
+       "address": "https://arxiv.org/pdf/2506.17303",
+       "cut": "CUT_rep1",
+       "marks": [
+        [
+         6,
+         2,
+         523,
+         85
+        ]
+       ],
+       "rows": [
+        [
+         0,
+         0,
+         533,
+         87
+        ]
+       ]
+      },
+      {
+       "address": "https://arxiv.org/pdf/2506.17303",
+       "cut": "CUT_rep2",
+       "marks": [],
+       "rows": [
+        [
+         0,
+         0,
+         1392,
+         101
+        ]
+       ]
+      }
+     ],
+     "says": "Co-Leads Mariano-Florentino Cuéllar"
+    }
+   }
+  ],
+  "sides": [
+   "For the government",
+   "For Anthropic"
+  ],
+  "title": [
+   "First the government, then Anthropic"
+  ],
+  "title_size": 170,
+  "under": "",
+  "under_": [
+   "Two people who were helping the government with AI safety"
+  ]
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2852,
+    277
+   ],
+   "text": "First the government, then Anthropic"
+  },
+  {
+   "box": [
+    130,
+    2751,
+    1200,
+    2805
+   ],
+   "text": "OpenAI hires people from governments, too."
+  },
+  {
+   "box": [
+    130,
+    2672,
+    2720,
+    2725
+   ],
+   "text": "wrote the bill. At Anthropic Kelly works with nonprofits and schools. Nothing shows why the two went there."
+  },
+  {
+   "box": [
+    130,
+    2592,
+    2743,
+    2646
+   ],
+   "text": "All of it is allowed. Cuéllar was one of three who led the report, 20 more names stand on it, and Scott Wiener"
+  },
+  {
+   "box": [
+    130,
+    343,
+    2012,
+    410
+   ],
+   "text": "Two people who were helping the government with AI safety"
+  },
+  {
+   "box": [
+    130,
+    498,
+    894,
+    577
+   ],
+   "text": "For the government"
+  },
+  {
+   "box": [
+    1550,
+    497,
+    2083,
+    576
+   ],
+   "text": "For Anthropic"
+  },
+  {
+   "box": [
+    130,
+    628,
+    834,
+    726
+   ],
+   "text": "Elizabeth Kelly"
+  },
+  {
+   "box": [
+    874,
+    658,
+    1789,
+    706
+   ],
+   "text": "ran the federal office that tests AI"
+  },
+  {
+   "box": [
+    130,
+    755,
+    1435,
+    811
+   ],
+   "text": "August 29, 2024, a deal with Anthropic and OpenAI:"
+  },
+  {
+   "box": [
+    1550,
+    755,
+    2256,
+    807
+   ],
+   "text": "December 2, 2025, Fortune:"
+  },
+  {
+   "box": [
+    130,
+    1204,
+    707,
+    1282
+   ],
+   "text": "Tino Cuéllar"
+  },
+  {
+   "box": [
+    747,
+    1234,
+    2277,
+    1294
+   ],
+   "text": "a former judge, led California’s AI report with two others"
+  },
+  {
+   "box": [
+    130,
+    1331,
+    1001,
+    1387
+   ],
+   "text": "June 17, 2025, page 1 of the report:"
+  },
+  {
+   "box": [
+    1550,
+    1331,
+    2223,
+    1387
+   ],
+   "text": "August 4, 2026, Anthropic:"
+  },
+  {
+   "box": [
+    130,
+    1807,
+    2149,
+    1886
+   ],
+   "text": "The report led to a law, and Anthropic came out for it"
+  },
+  {
+   "box": [
+    130,
+    1915,
+    1121,
+    1971
+   ],
+   "text": "The Assembly on the bill, July 16, 2025:"
+  },
+  {
+   "box": [
+    130,
+    2134,
+    1159,
+    2190
+   ],
+   "text": "Anthropic on the bill, September 8, 2025:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    825,
+    1432,
+    962
+   ],
+   "name": "line 1 of then 1"
+  },
+  {
+   "box": [
+    130,
+    970,
+    1450,
+    1107
+   ],
+   "name": "line 2 of then 1"
+  },
+  {
+   "box": [
+    1550,
+    825,
+    2388,
+    929
+   ],
+   "name": "line 1 of now 1"
+  },
+  {
+   "box": [
+    1550,
+    937,
+    2870,
+    1041
+   ],
+   "name": "line 2 of now 1"
+  },
+  {
+   "box": [
+    130,
+    1401,
+    668,
+    1508
+   ],
+   "name": "line 1 of then 2"
+  },
+  {
+   "box": [
+    130,
+    1516,
+    1450,
+    1636
+   ],
+   "name": "line 2 of then 2"
+  },
+  {
+   "box": [
+    1550,
+    1401,
+    2870,
+    1498
+   ],
+   "name": "line 1 of now 2"
+  },
+  {
+   "box": [
+    1550,
+    1506,
+    2848,
+    1604
+   ],
+   "name": "line 2 of now 2"
+  },
+  {
+   "box": [
+    1550,
+    1612,
+    2092,
+    1705
+   ],
+   "name": "line 3 of now 2"
+  },
+  {
+   "box": [
+    130,
+    1985,
+    2870,
+    2088
+   ],
+   "name": "line 1 of below 1"
+  },
+  {
+   "box": [
+    130,
+    2204,
+    2870,
+    2313
+   ],
+   "name": "line 1 of below 2"
+  },
+  {
+   "box": [
+    130,
+    2321,
+    1765,
+    2430
+   ],
+   "name": "line 2 of below 2"
+  }
+ ],
+ "size": 1
+}

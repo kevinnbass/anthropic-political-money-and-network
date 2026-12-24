@@ -1,0 +1,35 @@
+{
+ "sha256": "0acfb72c319ce87dbf757ef595db4f71b3bb4b65a00a4e257be3f5f9c2e4a20c",
+ "document": "California Assembly Committee on Privacy and Consumer Protection, analysis of SB 53, July 2025, page 2 of the PDF",
+ "page": 2,
+ "box": [
+  849,
+  2263,
+  5519,
+  2393
+ ],
+ "words": "This bill seeks to implement the recommendations of the Working Group Report.",
+ "marked_words": "seeks to implement the recommendations of the Working Group Report",
+ "marks": [
+  [
+   522,
+   2,
+   4659,
+   128
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   4670,
+   130
+  ]
+ ],
+ "row_words": [
+  "This bill seeks to implement the recommendations of the Working Group Report."
+ ],
+ "address": "https://apcp.assembly.ca.gov/system/files/2025-07/sb-53-wiener-apcp-analysis_0.pdf",
+ "page_sha256": "61b551a6b8c083b0335a8060108fdbe049046761ed9f1459501fe61991e232e0",
+ "how": "pieces of lines of the page, rendered from the PDF at 864 dots an inch, nothing set anew"
+}

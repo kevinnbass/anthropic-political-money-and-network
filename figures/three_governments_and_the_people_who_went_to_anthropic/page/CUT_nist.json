@@ -1,0 +1,48 @@
+{
+ "sha256": "014ea2f8ebeef84ac3e98f39b732c0093484eafe8c7f57eeae3fc5e58481809f",
+ "document": "NIST, release of August 29, 2024",
+ "box": [
+  2219,
+  549,
+  5230,
+  679
+ ],
+ "words": "Elizabeth Kelly, director of the U.S. AI Safety Institute.",
+ "marked_words": "director of the U.S. AI Safety Institute.",
+ "marks": [
+  [
+   884,
+   2,
+   1490,
+   127
+  ],
+  [
+   1498,
+   2,
+   3008,
+   127
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1493,
+   130
+  ],
+  [
+   1496,
+   0,
+   3011,
+   130
+  ]
+ ],
+ "row_words": [
+  "Elizabeth Kelly, director of",
+  "the U.S. AI Safety Institute."
+ ],
+ "address": "https://www.nist.gov/news-events/news/2024/08/us-ai-safety-institute-signs-agreements-regarding-ai-safety-research",
+ "page_sha256": "32b8954c84d8bcc36481c0713c11ca495119363858d1a265fd3b5b5b67f984e9",
+ "seen": "2026-12-23T14:38:05Z",
+ "how": "pieces of lines of the page, set by a browser with the site's own type, nothing set anew"
+}

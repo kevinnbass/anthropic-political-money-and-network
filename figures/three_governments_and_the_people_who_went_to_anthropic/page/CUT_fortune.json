@@ -1,0 +1,42 @@
+{
+ "sha256": "39b2e2af7d8223cedc752c18c4acbd4b45062606489aa9e4562a9e3326059405",
+ "document": "Fortune, December 2, 2025, the line under the picture of the author",
+ "box": [
+  82,
+  130,
+  2941,
+  236
+ ],
+ "words": "Elizabeth Kelly, Head of Beneficial Deployments at Anthropic.",
+ "marked_words": "at Anthropic.",
+ "marks": [
+  [
+   2210,
+   2,
+   2825,
+   103
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1093,
+   106
+  ],
+  [
+   1095,
+   0,
+   2859,
+   106
+  ]
+ ],
+ "row_words": [
+  "Elizabeth Kelly, Head of",
+  "Beneficial Deployments at Anthropic."
+ ],
+ "address": "https://fortune.com/2025/12/02/anthropic-giving-tuesday-work-with-nonprofits/",
+ "page_sha256": "5d8105b4dbbde83f2350741569d39336f21d8b25f9ee48d513e2805417762ca9",
+ "seen": "2026-12-23T14:38:05Z",
+ "how": "pieces of lines of the page, set by a browser with the site's own type, nothing set anew"
+}

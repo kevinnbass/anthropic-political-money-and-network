@@ -1,0 +1,48 @@
+{
+ "sha256": "a3c310277008a8de02191315df947150b5c85b44da704bbe32a258b31caa220a",
+ "document": "Anthropic, September 8, 2025",
+ "box": [
+  80,
+  142,
+  4538,
+  476
+ ],
+ "words": "These requirements would formalize practices that Anthropic and many other frontier AI companies already follow.",
+ "marked_words": "practices that Anthropic and many other frontier AI companies already follow.",
+ "marks": [
+  [
+   2279,
+   2,
+   4418,
+   131
+  ],
+  [
+   6,
+   202,
+   2623,
+   331
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   4458,
+   134
+  ],
+  [
+   0,
+   200,
+   2626,
+   334
+  ]
+ ],
+ "row_words": [
+  "These requirements would formalize practices that Anthropic and many",
+  "other frontier AI companies already follow."
+ ],
+ "address": "https://www.anthropic.com/news/anthropic-is-endorsing-sb-53",
+ "page_sha256": "85cf3b2c1adc42573857c590b55b71a41d50f6d63587f5599850f8249ffc17ee",
+ "seen": "2026-12-23T14:38:05Z",
+ "how": "pieces of lines of the page, set by a browser with the site's own type, nothing set anew"
+}

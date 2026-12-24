@@ -1,0 +1,49 @@
+{
+ "sha256": "9631326668a5b9956f2500d71c6994f94cbaef7a2c3866d1f482d6703ad09422",
+ "document": "Anthropic, August 4, 2026",
+ "box": [
+  80,
+  134,
+  4829,
+  464
+ ],
+ "words": "Mariano-Florentino (Tino) Cuéllar will join Anthropic as its first Chief Global Affairs Officer,",
+ "marked_words": "join Anthropic",
+ "marks": [
+  [
+   2399,
+   10,
+   3305,
+   138
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2394,
+   130
+  ],
+  [
+   2397,
+   8,
+   4749,
+   141
+  ],
+  [
+   0,
+   208,
+   926,
+   330
+  ]
+ ],
+ "row_words": [
+  "Mariano-Florentino (Tino) Cuéllar will",
+  "join Anthropic as its first Chief Global",
+  "Affairs Officer,"
+ ],
+ "address": "https://www.anthropic.com/news/tino-cuellar",
+ "page_sha256": "adb75fdd7b7b355b36216419b21cde20589a7f75acd93b4f8e71481f534850c2",
+ "seen": "2026-12-23T14:38:05Z",
+ "how": "pieces of lines of the page, set by a browser with the site's own type, nothing set anew"
+}

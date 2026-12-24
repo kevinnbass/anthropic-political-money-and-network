@@ -1,0 +1,35 @@
+{
+ "sha256": "d75d22e8509ade3fb9ebc3c2155b6245605d2b6304c667ca47bf278ddb2cf9e0",
+ "document": "The California Report on Frontier AI Policy, June 17, 2025, page 1 of the PDF",
+ "page": 1,
+ "box": [
+  537,
+  1598,
+  1070,
+  1685
+ ],
+ "words": "Co-Leads",
+ "marked_words": "Co-Leads",
+ "marks": [
+  [
+   6,
+   2,
+   523,
+   85
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   533,
+   87
+  ]
+ ],
+ "row_words": [
+  "Co-Leads"
+ ],
+ "address": "https://arxiv.org/pdf/2506.17303",
+ "page_sha256": "a1cc2675aeaa83a1679046c45df197e09a117e8d88332b872b80d035544a11be",
+ "how": "pieces of lines of the page, rendered from the PDF at 864 dots an inch, nothing set anew"
+}
