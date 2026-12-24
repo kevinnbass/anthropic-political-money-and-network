@@ -70,7 +70,7 @@ if (O/'SHA256SUMS').exists():
         if sha(O/f)!=SUM[f]: bad('SHA256SUMS: '+f)
 for p in O.rglob('*'):
     if p.is_file() and p.suffix not in ('.png','.pdf','.mp4') and re.search('/(home|mnt|tmp)/',p.read_text(errors='ignore')): bad('a path of a computer in '+p.relative_to(O).as_posix())
-for z in 'sources.tsv=c1d9ebe1960c tables/anthropics_own_checks_named_here.tsv=9e5669199419 tables/anthropics_people_to_jennings.tsv=af29cd0e1ba0 tables/anthropics_side_to_bonta.tsv=275460917b5f tables/campaigns_for_2030.tsv=bfcc0e8226ea tables/days.tsv=da27ea6ae889 tables/four_companies_and_the_two_clubs.tsv=343f97831b69 tables/other_attorneys_general.tsv=04f8d8d222f9 tables/other_gifts_of_the_three.tsv=c312def6fe53 tables/people_who_gave_5000_and_more.tsv=9c8c54a36f33 tables/quotations.tsv=a57cc3529a0d tables/reports_of_bontas_campaign.tsv=6cec1e9997e2 tables/reports_of_the_two_clubs.tsv=45ea44776410 tables/the_fund_in_delaware.tsv=eb84032f89a1'.split():
+for z in 'sources.tsv=cb0f2aa8cbad tables/anthropics_own_checks_named_here.tsv=9e5669199419 tables/anthropics_people_to_jennings.tsv=8eeed98809d4 tables/anthropics_side_to_bonta.tsv=275460917b5f tables/campaigns_for_2030.tsv=bfcc0e8226ea tables/days.tsv=e1eba4707360 tables/four_companies_and_the_two_clubs.tsv=343f97831b69 tables/other_attorneys_general.tsv=04f8d8d222f9 tables/other_gifts_of_the_three.tsv=c312def6fe53 tables/people_who_gave_5000_and_more.tsv=9c8c54a36f33 tables/quotations.tsv=a57cc3529a0d tables/reports_of_bontas_campaign.tsv=6cec1e9997e2 tables/reports_of_the_two_clubs.tsv=45ea44776410 tables/the_fund_in_delaware.tsv=eb84032f89a1'.split():
     f,h=z.split('=')
     if not (O/f).exists() or sha(O/f)[:12]!=h: bad('another content than when this page was made: '+f)
 for z in Q:
@@ -103,7 +103,7 @@ for r in D:
 say(sum(c(r['dollars']) for r in Z if c(r['dollars'])<0)==-690000,'a return of $6,900')
 r2=[c(r['dollars']) for r in Y if r['to'].startswith('Kwame Raoul')]; say(sum(r2)+1460000==7070000 and r2.count(1460000)==1,'$14,600 less than the Chicago Sun-Times')
 say(len({r['to'] for r in Y})==9 and len({r['state'] for r in Y})==9 and len({r['to'] for r in Y if r['one_person_one_key']=='the company'})==4,'nine other states, the company in four of them')
-say([(r['day'],r['giver'],c(r['dollars'])) for r in JN]==[('2026-03-03','Peter Lofgren',120000),('2026-03-08','Tamera Lanham',120000)],"two people to Jennings' campaign")
+say([(r['day'],r['giver'],c(r['dollars'])) for r in JN]==[('2026-03-03','Peter Lofgren',120000)],"one person to Jennings' campaign")
 say(sorted(c(r['dollars']) for r in Y if r['state']=='NY')==[500000,900000,900000,900000],'four gifts in New York')
 r=R.split('\n')
 if len(r[0])>234: bad('the first line is too long')
