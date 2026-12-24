@@ -1,0 +1,84 @@
+{
+ "sha256": "831209d0590a26263ae6f34bac958e42951cdb244606863e276902992b8a5b34",
+ "box": null,
+ "document": "New York, S6953-B, the RAISE Act as passed on June 12, 2025, page 4, lines 34 and 35",
+ "words": "2. A large developer shall not deploy a frontier model if doing so would create an unreasonable risk of critical harm.",
+ "marked_words": "shall not deploy a frontier model",
+ "marks": [
+  [
+   2392,
+   0,
+   4234,
+   162
+  ],
+  [
+   10,
+   232,
+   1965,
+   391
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   4244,
+   162
+  ],
+  [
+   0,
+   232,
+   3676,
+   391
+  ],
+  [
+   0,
+   461,
+   3790,
+   602
+  ],
+  [
+   0,
+   672,
+   1976,
+   813
+  ]
+ ],
+ "row_words": [
+  "2. A large developer shall not deploy",
+  "a frontier model if doing so",
+  "would create an unreasonable risk",
+  "of critical harm."
+ ],
+ "places": [
+  [
+   1643,
+   7894,
+   5887,
+   8056
+  ],
+  [
+   5953,
+   7897,
+   9629,
+   8056
+  ],
+  [
+   1417,
+   8105,
+   5207,
+   8246
+  ],
+  [
+   5272,
+   8105,
+   7248,
+   8246
+  ]
+ ],
+ "left_out_after": null,
+ "page": 4,
+ "page_sha256": "b86253154bfd1e37773a9c3ffa49106f141ebe60ba8ba6ca6ece2b35bf1c5367",
+ "address": "https://legislation.nysenate.gov/pdf/bills/2025/S6953B",
+ "how": "pieces of the printed lines under each other, not a word left out between them, nothing set anew"
+}

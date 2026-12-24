@@ -1,0 +1,319 @@
+{
+ "card": {
+  "bars": [
+   {
+    "v": 30,
+    "words": "as passed: $30 million"
+   },
+   {
+    "v": 3,
+    "words": "now: $3 million"
+   }
+  ],
+  "changed": "Then the law was changed",
+  "fine": "The largest fine",
+  "foot": [
+   "To have no position isn’t to be against it, and Clark wrote it in public. In the",
+   "same thread Clark complained about the fines. We found no paper that says why the",
+   "law was changed. The new text is built on California’s law, which Anthropic had",
+   "endorsed before it was signed. The fines are for repeated violations. For a first",
+   "one it was $10 million, now it’s $1 million. New York’s law is in force from",
+   "January 1, 2027. Sources: X, New York State Legislature, New York City Council."
+  ],
+  "gone": "And this sentence is gone:",
+  "high": 3560,
+  "kind": "thenandnow",
+  "now": {
+   "cut": "CUT_today",
+   "marks": [
+    [
+     1695,
+     0,
+     3538,
+     182
+    ],
+    [
+     10,
+     252,
+     2242,
+     438
+    ]
+   ],
+   "size": 0.41,
+   "words": "For example, we support New York’s RAISE Act. And we believe strongly in the act’s transparency and reporting requirements."
+  },
+  "out": {
+   "cut": "CUT_ban",
+   "marks": [
+    [
+     2392,
+     0,
+     4234,
+     162
+    ],
+    [
+     10,
+     232,
+     1965,
+     391
+    ]
+   ],
+   "size": 0.6,
+   "words": "2. A large developer shall not deploy a frontier model if doing so would create an unreasonable risk of critical harm."
+  },
+  "then": {
+   "day": "June 13, 2025",
+   "lines": [
+    "“We @anthropicai haven’t taken",
+    "a position on this bill.”"
+   ],
+   "what": "the day after New York’s lawmakers passed it",
+   "who": "Jack Clark, co-founder of Anthropic, on X"
+  },
+  "title": [
+   "Anthropic supports New York’s AI law today.",
+   "The ban on releasing dangerous models is gone."
+  ],
+  "title_size": 120,
+  "today": {
+   "day": "October 5, 2026",
+   "what": "Anthropic’s witness, under oath, to New York’s City Council"
+  },
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2563,
+    237
+   ],
+   "text": "Anthropic supports New York’s AI law today."
+  },
+  {
+   "box": [
+    130,
+    271,
+    2784,
+    384
+   ],
+   "text": "The ban on releasing dangerous models is gone."
+  },
+  {
+   "box": [
+    130,
+    3377,
+    2609,
+    3445
+   ],
+   "text": "January 1, 2027. Sources: X, New York State Legislature, New York City Council."
+  },
+  {
+   "box": [
+    130,
+    3281,
+    2345,
+    3351
+   ],
+   "text": "one it was $10 million, now it’s $1 million. New York’s law is in force from"
+  },
+  {
+   "box": [
+    130,
+    3188,
+    2546,
+    3255
+   ],
+   "text": "endorsed before it was signed. The fines are for repeated violations. For a first"
+  },
+  {
+   "box": [
+    130,
+    3094,
+    2573,
+    3162
+   ],
+   "text": "law was changed. The new text is built on California’s law, which Anthropic had"
+  },
+  {
+   "box": [
+    130,
+    3000,
+    2759,
+    3068
+   ],
+   "text": "same thread Clark complained about the fines. We found no paper that says why the"
+  },
+  {
+   "box": [
+    130,
+    2906,
+    2420,
+    2974
+   ],
+   "text": "To have no position isn’t to be against it, and Clark wrote it in public. In the"
+  },
+  {
+   "box": [
+    130,
+    462,
+    922,
+    568
+   ],
+   "text": "June 13, 2025"
+  },
+  {
+   "box": [
+    966,
+    502,
+    2134,
+    558
+   ],
+   "text": "the day after New York’s lawmakers passed it"
+  },
+  {
+   "box": [
+    186,
+    615,
+    1861,
+    721
+   ],
+   "text": "“We @anthropicai haven’t taken"
+  },
+  {
+   "box": [
+    186,
+    737,
+    1328,
+    843
+   ],
+   "text": "a position on this bill.”"
+  },
+  {
+   "box": [
+    186,
+    892,
+    1192,
+    946
+   ],
+   "text": "Jack Clark, co-founder of Anthropic, on X"
+  },
+  {
+   "box": [
+    174,
+    1049,
+    1107,
+    1120
+   ],
+   "text": "Then the law was changed"
+  },
+  {
+   "box": [
+    174,
+    1142,
+    577,
+    1198
+   ],
+   "text": "The largest fine"
+  },
+  {
+   "box": [
+    204,
+    1228,
+    861,
+    1295
+   ],
+   "text": "as passed: $30 million"
+  },
+  {
+   "box": [
+    463,
+    1344,
+    908,
+    1405
+   ],
+   "text": "now: $3 million"
+  },
+  {
+   "box": [
+    174,
+    1474,
+    858,
+    1530
+   ],
+   "text": "And this sentence is gone:"
+  },
+  {
+   "box": [
+    130,
+    2199,
+    1042,
+    2306
+   ],
+   "text": "October 5, 2026"
+  },
+  {
+   "box": [
+    1086,
+    2239,
+    2610,
+    2296
+   ],
+   "text": "Anthropic’s witness, under oath, to New York’s City Council"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    174,
+    1212,
+    2826,
+    1308
+   ],
+   "name": "the fine as passed: $30 million",
+   "under": true
+  },
+  {
+   "box": [
+    174,
+    1328,
+    439,
+    1424
+   ],
+   "name": "the fine now: $3 million",
+   "under": true
+  },
+  {
+   "box": [
+    174,
+    1544,
+    2826,
+    2096
+   ],
+   "name": "the print CUT_ban",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    1012,
+    2870,
+    2140
+   ],
+   "name": "the change",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    2330,
+    2870,
+    2679
+   ],
+   "name": "the print CUT_today",
+   "under": true
+  }
+ ],
+ "size": 1
+}

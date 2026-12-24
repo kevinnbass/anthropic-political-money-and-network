@@ -1,0 +1,72 @@
+{
+ "card": {
+  "title": [
+   "Anthropic supports New York's AI law today.",
+   "The ban on releasing dangerous models is gone."
+  ],
+  "under": "",
+  "foot_size": 54,
+  "foot": [
+   "To have no position isn't to be against it, and Clark wrote it in public. In the",
+   "same thread Clark complained about the fines. We found no paper that says why the",
+   "law was changed. The new text is built on California's law, which Anthropic had",
+   "endorsed before it was signed. The fines are for repeated violations. For a first",
+   "one it was $10 million, now it's $1 million. New York's law is in force from",
+   "January 1, 2027. Sources: X, New York State Legislature, New York City Council."
+  ]
+ },
+ "picture": {
+  "kind": "thenandnow",
+  "table": "the_two_texts",
+  "tables": [
+   "the_two_texts",
+   "quotations"
+  ],
+  "said": "quotations",
+  "high": 3560,
+  "title_size": 120,
+  "then": {
+   "row": "CLARK1",
+   "quote": "We @anthropicai haven't taken a position on this bill.",
+   "lines": [
+    "\"We @anthropicai haven't taken",
+    "a position on this bill.\""
+   ],
+   "day": "June 13, 2025",
+   "what": "the day after New York's lawmakers passed it",
+   "who": "Jack Clark, co-founder of Anthropic, on X"
+  },
+  "changed": "Then the law was changed",
+  "fines": {
+   "key": "what_clark_wrote_on_june_13_2025",
+   "row": "multi-million dollar fines",
+   "columns": [
+    "passed_in_june_2025",
+    "the_law_since_march_2026"
+   ],
+   "over": "The largest fine",
+   "bars": [
+    {
+     "when": "as passed",
+     "words": "as passed: $30 million"
+    },
+    {
+     "when": "now",
+     "words": "now: $3 million"
+    }
+   ]
+  },
+  "out": {
+   "cut": "CUT_ban",
+   "size": 0.6,
+   "row": "narrowly focused on transparency and not overly prescriptive",
+   "over": "And this sentence is gone:"
+  },
+  "now": {
+   "cut": "CUT_today",
+   "size": 0.41,
+   "day": "October 5, 2026",
+   "what": "Anthropic's witness, under oath, to New York's City Council"
+  }
+ }
+}

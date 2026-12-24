@@ -1,0 +1,71 @@
+{
+ "sha256": "f7531d773e6fa1349a5ac8db04a1f71a88c8a3e4880a65ef10f2aac768a86342",
+ "box": null,
+ "document": "New York City Council, transcript of October 5, 2026, page 62",
+ "words": "For example, we support New York’s RAISE Act. And we believe strongly in the act’s transparency and reporting requirements.",
+ "marked_words": "we support New York’s RAISE Act.",
+ "marks": [
+  [
+   1695,
+   0,
+   3538,
+   182
+  ],
+  [
+   10,
+   252,
+   2242,
+   438
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3548,
+   182
+  ],
+  [
+   0,
+   252,
+   6399,
+   438
+  ],
+  [
+   0,
+   508,
+   6011,
+   694
+  ]
+ ],
+ "row_words": [
+  "For example, we support New",
+  "York’s RAISE Act. And we believe strongly in the",
+  "act’s transparency and reporting requirements."
+ ],
+ "places": [
+  [
+   5322,
+   3535,
+   8870,
+   3717
+  ],
+  [
+   2730,
+   4021,
+   9129,
+   4207
+  ],
+  [
+   2730,
+   4510,
+   8741,
+   4696
+  ]
+ ],
+ "left_out_after": null,
+ "page": 62,
+ "page_sha256": "0dc40516f788ab99014036778e3aac62e644ff759142586d9b1dac41965eff27",
+ "address": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16072068&GUID=9B847001-F259-4249-A1F5-164513F6E207",
+ "how": "pieces of the printed lines under each other, not a word left out between them, nothing set anew"
+}

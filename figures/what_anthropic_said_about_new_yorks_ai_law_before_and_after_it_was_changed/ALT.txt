@@ -1,0 +1,11 @@
+Anthropic supports New York’s AI law today. The ban on releasing dangerous models is gone.
+June 13, 2025, the day after New York’s lawmakers passed it: “We @anthropicai haven’t taken a position on this bill.” Jack Clark, co-founder of Anthropic, on X.
+Then the law was changed. The largest fine: as passed: $30 million, now: $3 million.
+And this sentence is gone: 2. A large developer shall not deploy a frontier model if doing so would create an unreasonable risk of critical harm.
+October 5, 2026, Anthropic’s witness, under oath, to New York’s City Council: For example, we support New York’s RAISE Act. And we believe strongly in the act’s transparency and reporting requirements.
+To have no position isn’t to be against it, and Clark wrote it in public. In the
+same thread Clark complained about the fines. We found no paper that says why the
+law was changed. The new text is built on California’s law, which Anthropic had
+endorsed before it was signed. The fines are for repeated violations. For a first
+one it was $10 million, now it’s $1 million. New York’s law is in force from
+January 1, 2027. Sources: X, New York State Legislature, New York City Council.

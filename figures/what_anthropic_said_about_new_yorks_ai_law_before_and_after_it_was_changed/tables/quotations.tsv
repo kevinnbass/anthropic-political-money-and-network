@@ -1,0 +1,20 @@
+id	source_id	who	words
+CLARK1	CLARK	Jack Clark, co-founder of Anthropic, June 13, 2025	Inside baseball policy thread: Last night, NY passed the RAISE act, which would establish some transparency requirements for frontier models. We @anthropicai haven’t taken a position on this bill. But I thought it’d be helpful to give some more context:
+CLARK2	CLARK	Jack Clark, June 13, 2025	We’ve given some feedback to this bill, like we do with many bills both at federal and state level. Despite improvements, we continue to have some concerns which I’ll lay out here:
+CLARK3	CLARK	Jack Clark, June 13, 2025	If the state believes there is a compliance deficiency in a lab’s safety plan, it’s not clear you’d get an opportunity to correct it before enforcement kicks in
+CLARK4	CLARK	Jack Clark, June 13, 2025	Definition of ‘safety incident’ is extremely broad/unclear and the turnaround time is v short (72 hours!). This could make for lots of unnecessary over-reporting that distracts you from actual big issues
+CLARK5	CLARK	Jack Clark, June 13, 2025	It also appears multi-million dollar fines could be imposed for minor, technical violations - this represents a real risk to smaller companies
+CLARK7	CLARK	Jack Clark, June 13, 2025	Any state proposals should be narrowly focused on transparency and not overly prescriptive. Ideally there would be a single rule for the country.
+BORES2	BORES	Alex Bores, author of the bill, June 13, 2025	Unfortunately, there’s a fair amount in this thread that is misleading and/or inflammatory, especially “multi-million dollar fines could be imposed for minor, technical violations - this represents a real risk to smaller companies.”
+BORES4	BORES	Alex Bores, June 13, 2025	In addition, maximum fines are typically only applied by courts for severe violations, and it’s scaremongering to suggest that the largest penalties will apply to minor infractions.
+BAN	S6953B	New York, S6953-B, as passed on June 12, 2025	A large developer shall not deploy a frontier model if doing so would create an unreasonable risk of critical harm.
+E1	ESSAY1	Dario Amodei, January 2026	California’s SB 53 and New York’s RAISE Act are examples of this kind of legislation, which Anthropic supported and which have successfully passed.
+E2	ESSAY2	Dario Amodei, June 2026	Thus, in 2025, Anthropic supported transparency legislation, helping to pass SB 53 in California, RAISE in NY, SB 315 in Illinois (in early 2026), and advocating for a transparency standard at the federal level
+PBR1	PBR	Anthropic, report on its public benefit, 2026	worked with lawmakers to strengthen and pass California’s SB 53, New York’s RAISE Act, and Illinois’s SB 315.
+ST1	STATEMENT	Anthropic, written opening statement, October 5, 2026	We’ve consistently called for outside oversight. For example, we support New York’s RAISE Act and believe strongly in the Act’s transparency and reporting requirements.
+GR2	TRANSCRIPT	Logan Graham, Anthropic, October 5, 2026	We support the RAISE Act.
+OSSE	TRANSCRIPT	Council member Chi Ossé, October 5, 2026	lobbied against the RAISE Act for a year.
+BORES1	BORES	Alex Bores, June 13, 2025	Jack, Anthropic has repeatedly stressed the urgency and importance of the public safety threats it’s addressing, but those issues seem surprisingly absent here.
+MEMO1	MEMO	New York, memo of A6453, on Anthropic	the window for proactive risk prevention is closing fast
+MEMO2	MEMO	New York, memo of A6453, on Anthropic	the federal legislative process will not be fast enough to address risks on the timescale about which we're concerned
+GR1	TRANSCRIPT	Logan Graham, Anthropic, October 5, 2026, under oath	For example, we support New York’s RAISE Act. And we believe strongly in the act’s transparency and reporting requirements.
