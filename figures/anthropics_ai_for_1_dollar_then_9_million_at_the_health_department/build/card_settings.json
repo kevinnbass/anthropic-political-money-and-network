@@ -1,0 +1,90 @@
+{
+ "card": {
+  "title": [
+   "The $1 was the trial.",
+   "This is the bill."
+  ],
+  "under": "",
+  "foot_size": 54,
+  "foot": [
+   "The ten others together have put in $2.9 million so far. A real competition is",
+   "planned at the Health Department, this is the bridge until then. How many people use",
+   "it isn't known. By the government's contract database, only contracts that name",
+   "Anthropic or Claude, without the Pentagon. Sources: GSA, USAspending, SAM.gov."
+  ]
+ },
+ "picture": {
+  "kind": "trialbill",
+  "table": "the_contracts",
+  "tables": [
+   "the_contracts"
+  ],
+  "high": 2980,
+  "title_size": 172,
+  "small": {
+   "number": "$1",
+   "when": "August 2025",
+   "what": [
+    "Claude, Anthropic's AI,",
+    "for any agency, up to a year"
+   ]
+  },
+  "large": {
+   "number": "$9,000,000",
+   "dollars": 9000000,
+   "when": "October 2026",
+   "what": [
+    "Claude",
+    "for the Health Department, for six months"
+   ]
+  },
+  "over": "They all bought Claude. How many offers did they get?",
+  "rows": [
+   {
+    "agencies": [
+     "Department of Health and Human Services"
+    ],
+    "name": "Health Department"
+   },
+   {
+    "agencies": [
+     "Department of Labor"
+    ],
+    "name": "Labor Department"
+   },
+   {
+    "agencies": [
+     "Department of Energy"
+    ],
+    "name": "Energy Department, one office"
+   },
+   {
+    "agencies": [
+     "National Endowment for the Arts"
+    ],
+    "name": "Arts endowment"
+   },
+   {
+    "name": "Seven other agencies"
+   }
+  ],
+  "prints": [
+   {
+    "cut": "CUT_july",
+    "size": 0.5,
+    "label": [
+     "In July the department wrote to",
+     "all bidders in its AI pilot:"
+    ]
+   },
+   {
+    "cut": "CUT_notice",
+    "size": 0.46,
+    "label": [
+     "In October it bought from Anthropic",
+     "without asking anybody else. Why?"
+    ]
+   }
+  ]
+ }
+}

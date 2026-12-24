@@ -1,0 +1,83 @@
+{
+ "sha256": "6162a7782e7bfb7728f27540f6c2f21429d6b0ed479b8e3596e9ca0b14a1091d",
+ "box": null,
+ "document": "SAM.gov, notice 7571TE27R00001 of the Health Department, October 19, 2026, Intent to Sole Source to Anthropic",
+ "words": "The capability is specific to one provider: Claude is Anthropic's proprietary model family, and the requirement is continuity of the existing Claude deployment already integrated into HHS infrastructure (see Section 4).",
+ "marked_words": "the existing Claude deployment",
+ "marks": [
+  [
+   818,
+   322,
+   2525,
+   457
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2711,
+   135
+  ],
+  [
+   0,
+   161,
+   3145,
+   296
+  ],
+  [
+   0,
+   322,
+   2952,
+   457
+  ],
+  [
+   0,
+   483,
+   2666,
+   618
+  ]
+ ],
+ "row_words": [
+  "The capability is specific to one provider: Claude is",
+  "Anthropic's proprietary model family, and the requirement",
+  "is continuity of the existing Claude deployment already",
+  "integrated into HHS infrastructure (see Section 4)."
+ ],
+ "places": [
+  [
+   66,
+   80,
+   2777,
+   215
+  ],
+  [
+   66,
+   272,
+   3211,
+   407
+  ],
+  [
+   66,
+   464,
+   3018,
+   599
+  ],
+  [
+   66,
+   656,
+   2732,
+   791
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://sam.gov/opp/3280f97fd5a045459cf5e0e31ea1415d/view",
+ "page_sha256": "13f6ae4efd31aa2df8f69fdc75d7582780bffd137de44f1523aec3cc7447252c",
+ "how": "whole lines of the page in a narrow window, in the page's own type, nothing set anew",
+ "seen": "2026-12-24T17:30:04Z",
+ "paper": [
+  249,
+  249,
+  249
+ ]
+}

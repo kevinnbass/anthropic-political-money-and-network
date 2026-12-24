@@ -1,0 +1,560 @@
+{
+ "card": {
+  "foot": [
+   "The ten others together have put in $2.9 million so far. A real competition is",
+   "planned at the Health Department, this is the bridge until then. How many people use",
+   "it isn’t known. By the government’s contract database, only contracts that name",
+   "Anthropic or Claude, without the Pentagon. Sources: GSA, USAspending, SAM.gov."
+  ],
+  "high": 2980,
+  "kind": "trialbill",
+  "over": "They all bought Claude. How many offers did they get?",
+  "prices": [
+   {
+    "number": "$1",
+    "what": [
+     "Claude, Anthropic’s AI,",
+     "for any agency, up to a year"
+    ],
+    "when": "August 2025"
+   },
+   {
+    "number": "$9,000,000",
+    "what": [
+     "Claude",
+     "for the Health Department, for six months"
+    ],
+    "when": "October 2026"
+   }
+  ],
+  "prints": [
+   {
+    "cut": "CUT_july",
+    "label": [
+     "In July the department wrote to",
+     "all bidders in its AI pilot:"
+    ],
+    "marks": [
+     [
+      1756,
+      0,
+      2041,
+      166
+     ],
+     [
+      8,
+      236,
+      1919,
+      402
+     ]
+    ],
+    "size": 0.5,
+    "words": "An existing footprint is not a basis for higher pricing"
+   },
+   {
+    "cut": "CUT_notice",
+    "label": [
+     "In October it bought from Anthropic",
+     "without asking anybody else. Why?"
+    ],
+    "marks": [
+     [
+      818,
+      322,
+      2525,
+      457
+     ]
+    ],
+    "size": 0.46,
+    "words": "The capability is specific to one provider: Claude is Anthropic’s proprietary model family, and the requirement is continuity of the existing Claude deployment already integrated into HHS infrastructure (see Section 4)."
+   }
+  ],
+  "rows": [
+   {
+    "buyers": 1,
+    "dollars": 9000000,
+    "name": "Health Department",
+    "offers": 1
+   },
+   {
+    "buyers": 1,
+    "dollars": 898539,
+    "name": "Labor Department",
+    "offers": 2
+   },
+   {
+    "buyers": 1,
+    "dollars": 59244,
+    "name": "Energy Department, one office",
+    "offers": 3
+   },
+   {
+    "buyers": 1,
+    "dollars": 29760,
+    "name": "Arts endowment",
+    "offers": 2
+   },
+   {
+    "buyers": 7,
+    "dollars": 1942762,
+    "name": "Seven other agencies",
+    "offers": 1
+   }
+  ],
+  "title": [
+   "The $1 was the trial.",
+   "This is the bill."
+  ],
+  "title_size": 172,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1698,
+    288
+   ],
+   "text": "The $1 was the trial."
+  },
+  {
+   "box": [
+    130,
+    322,
+    1246,
+    450
+   ],
+   "text": "This is the bill."
+  },
+  {
+   "box": [
+    130,
+    2797,
+    2720,
+    2865
+   ],
+   "text": "Anthropic or Claude, without the Pentagon. Sources: GSA, USAspending, SAM.gov."
+  },
+  {
+   "box": [
+    130,
+    2704,
+    2600,
+    2771
+   ],
+   "text": "it isn’t known. By the government’s contract database, only contracts that name"
+  },
+  {
+   "box": [
+    130,
+    2611,
+    2773,
+    2678
+   ],
+   "text": "planned at the Health Department, this is the bridge until then. How many people use"
+  },
+  {
+   "box": [
+    130,
+    2510,
+    2458,
+    2585
+   ],
+   "text": "The ten others together have put in $2.9 million so far. A real competition is"
+  },
+  {
+   "box": [
+    174,
+    539,
+    501,
+    770
+   ],
+   "text": "$1"
+  },
+  {
+   "box": [
+    177,
+    796,
+    553,
+    855
+   ],
+   "text": "August 2025"
+  },
+  {
+   "box": [
+    178,
+    872,
+    780,
+    931
+   ],
+   "text": "Claude, Anthropic’s AI,"
+  },
+  {
+   "box": [
+    178,
+    950,
+    917,
+    1009
+   ],
+   "text": "for any agency, up to a year"
+  },
+  {
+   "box": [
+    1184,
+    539,
+    2620,
+    786
+   ],
+   "text": "$9,000,000"
+  },
+  {
+   "box": [
+    1188,
+    796,
+    1588,
+    843
+   ],
+   "text": "October 2026"
+  },
+  {
+   "box": [
+    1188,
+    872,
+    1380,
+    919
+   ],
+   "text": "Claude"
+  },
+  {
+   "box": [
+    1188,
+    950,
+    2300,
+    1009
+   ],
+   "text": "for the Health Department, for six months"
+  },
+  {
+   "box": [
+    130,
+    1100,
+    1783,
+    1162
+   ],
+   "text": "They all bought Claude. How many offers did they get?"
+  },
+  {
+   "box": [
+    130,
+    1218,
+    660,
+    1274
+   ],
+   "text": "Health Department"
+  },
+  {
+   "box": [
+    1746,
+    1207,
+    2171,
+    1281
+   ],
+   "text": "$9,000,000"
+  },
+  {
+   "box": [
+    2560,
+    1220,
+    2728,
+    1265
+   ],
+   "text": "1 offer"
+  },
+  {
+   "box": [
+    130,
+    1336,
+    606,
+    1392
+   ],
+   "text": "Labor Department"
+  },
+  {
+   "box": [
+    1116,
+    1325,
+    1474,
+    1399
+   ],
+   "text": "$898,539"
+  },
+  {
+   "box": [
+    2560,
+    1337,
+    2756,
+    1383
+   ],
+   "text": "2 offers"
+  },
+  {
+   "box": [
+    130,
+    1454,
+    925,
+    1510
+   ],
+   "text": "Energy Department, one office"
+  },
+  {
+   "box": [
+    1052,
+    1443,
+    1361,
+    1517
+   ],
+   "text": "$59,244"
+  },
+  {
+   "box": [
+    2560,
+    1455,
+    2758,
+    1501
+   ],
+   "text": "3 offers"
+  },
+  {
+   "box": [
+    130,
+    1572,
+    561,
+    1617
+   ],
+   "text": "Arts endowment"
+  },
+  {
+   "box": [
+    1052,
+    1561,
+    1361,
+    1635
+   ],
+   "text": "$29,760"
+  },
+  {
+   "box": [
+    2560,
+    1573,
+    2756,
+    1619
+   ],
+   "text": "2 offers"
+  },
+  {
+   "box": [
+    130,
+    1689,
+    693,
+    1746
+   ],
+   "text": "Seven other agencies"
+  },
+  {
+   "box": [
+    1197,
+    1679,
+    1622,
+    1753
+   ],
+   "text": "$1,942,762"
+  },
+  {
+   "box": [
+    2560,
+    1692,
+    2858,
+    1737
+   ],
+   "text": "1 offer each"
+  },
+  {
+   "box": [
+    130,
+    1815,
+    971,
+    1870
+   ],
+   "text": "In July the department wrote to"
+  },
+  {
+   "box": [
+    130,
+    1889,
+    758,
+    1944
+   ],
+   "text": "all bidders in its AI pilot:"
+  },
+  {
+   "box": [
+    1294,
+    1815,
+    2247,
+    1870
+   ],
+   "text": "In October it bought from Anthropic"
+  },
+  {
+   "box": [
+    1294,
+    1889,
+    2238,
+    1944
+   ],
+   "text": "without asking anybody else. Why?"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    518,
+    1090,
+    1048
+   ],
+   "holds": [
+    "$1",
+    "August 2025",
+    "Claude, Anthropic’s AI,",
+    "for any agency, up to a year"
+   ],
+   "name": "the price $1"
+  },
+  {
+   "box": [
+    1140,
+    518,
+    2870,
+    1048
+   ],
+   "holds": [
+    "$9,000,000",
+    "October 2026",
+    "Claude",
+    "for the Health Department, for six months"
+   ],
+   "name": "the price $9,000,000"
+  },
+  {
+   "box": [
+    1020,
+    1206,
+    1720,
+    1282
+   ],
+   "name": "the bar Health Department"
+  },
+  {
+   "box": [
+    2280,
+    1214,
+    2341,
+    1275
+   ],
+   "name": "the offers Health Department"
+  },
+  {
+   "box": [
+    1020,
+    1324,
+    1090,
+    1400
+   ],
+   "name": "the bar Labor Department"
+  },
+  {
+   "box": [
+    2280,
+    1332,
+    2425,
+    1393
+   ],
+   "name": "the offers Labor Department"
+  },
+  {
+   "box": [
+    1020,
+    1442,
+    1026,
+    1518
+   ],
+   "name": "the bar Energy Department, one office"
+  },
+  {
+   "box": [
+    2280,
+    1450,
+    2509,
+    1511
+   ],
+   "name": "the offers Energy Department, one office"
+  },
+  {
+   "box": [
+    1020,
+    1560,
+    1026,
+    1636
+   ],
+   "name": "the bar Arts endowment"
+  },
+  {
+   "box": [
+    2280,
+    1568,
+    2425,
+    1629
+   ],
+   "name": "the offers Arts endowment"
+  },
+  {
+   "box": [
+    1020,
+    1678,
+    1171,
+    1754
+   ],
+   "name": "the bar Seven other agencies"
+  },
+  {
+   "box": [
+    2280,
+    1686,
+    2341,
+    1747
+   ],
+   "name": "the offers Seven other agencies"
+  },
+  {
+   "box": [
+    130,
+    1968,
+    1234,
+    2332
+   ],
+   "name": "the print CUT_july"
+  },
+  {
+   "box": [
+    1294,
+    1968,
+    2870,
+    2332
+   ],
+   "name": "the print CUT_notice"
+  }
+ ],
+ "size": 1
+}

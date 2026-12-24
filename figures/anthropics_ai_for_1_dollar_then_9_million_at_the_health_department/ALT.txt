@@ -1,0 +1,15 @@
+The $1 was the trial. This is the bill.
+$1: August 2025. Claude, Anthropic’s AI, for any agency, up to a year.
+$9,000,000: October 2026. Claude for the Health Department, for six months.
+They all bought Claude. How many offers did they get?
+Health Department: $9,000,000, 1 offer.
+Labor Department: $898,539, 2 offers.
+Energy Department, one office: $59,244, 3 offers.
+Arts endowment: $29,760, 2 offers.
+Seven other agencies: $1,942,762, 1 offer each.
+In July the department wrote to all bidders in its AI pilot: “An existing footprint is not a basis for higher pricing”
+In October it bought from Anthropic without asking anybody else. Why? “The capability is specific to one provider: Claude is Anthropic’s proprietary model family, and the requirement is continuity of the existing Claude deployment already integrated into HHS infrastructure (see Section 4).”
+The ten others together have put in $2.9 million so far. A real competition is
+planned at the Health Department, this is the bridge until then. How many people use
+it isn’t known. By the government’s contract database, only contracts that name
+Anthropic or Claude, without the Pentagon. Sources: GSA, USAspending, SAM.gov.

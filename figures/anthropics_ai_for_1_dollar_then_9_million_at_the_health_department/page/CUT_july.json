@@ -1,0 +1,57 @@
+{
+ "sha256": "b921cf0f21b6fd428f95b8fea0df648de35bb46928ff70f69044a76de2b7c0aa",
+ "box": null,
+ "document": "Health Department, HHS AI Power User Advanced Models and Features Pilot, No. 7571TE26R00004, Statement of Objectives of July 9, 2026, page 10, point 3",
+ "words": "An existing footprint is not a basis for higher pricing",
+ "marked_words": "not a basis for higher pricing",
+ "marks": [
+  [
+   1756,
+   0,
+   2041,
+   166
+  ],
+  [
+   8,
+   236,
+   1919,
+   402
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2049,
+   166
+  ],
+  [
+   0,
+   236,
+   1927,
+   402
+  ]
+ ],
+ "row_words": [
+  "An existing footprint is not",
+  "a basis for higher pricing"
+ ],
+ "places": [
+  [
+   5371,
+   8053,
+   7420,
+   8219
+  ],
+  [
+   7411,
+   8053,
+   9338,
+   8219
+  ]
+ ],
+ "page": 10,
+ "page_sha256": "7751743b8e725e4254c869633261f4fa2b1f78f4ff2f2f94729be64338e543ac",
+ "address": "https://sam.gov/opp/d60ae511937b410fa6f13473acbae762/view",
+ "how": "two pieces of one printed line, one under the other, the sentence goes on after them"
+}
