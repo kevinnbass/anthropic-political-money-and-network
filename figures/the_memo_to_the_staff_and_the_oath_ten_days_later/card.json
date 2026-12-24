@@ -1,0 +1,323 @@
+{
+ "card": {
+  "big_size": 88,
+  "foot": [
+   "Both can be true. Dario Amodei apologized for the tone on March 5: the memo",
+   "“does not reflect my careful or considered views”. The dashed line stands for one",
+   "more reason, on praise for Trump, and the sentence goes on after the last line.",
+   "The page has all of it. Sources: Anthropic v. U.S. Department of War, Documents",
+   "232 and 6-2. Anthropic announced $20 million for Public First Action on Feb. 12,",
+   "2026, and another $20 million on July 21."
+  ],
+  "high": 3350,
+  "kind": "rooms",
+  "rooms": [
+   {
+    "day": "2026-02-27",
+    "line": "To the staff, February 27, 2026:",
+    "prints": [
+     {
+      "big": "",
+      "cut": "CUT_some",
+      "left_out_after": null,
+      "marks": [
+       [
+        7103,
+        0,
+        8324,
+        195
+       ],
+       [
+        2,
+        265,
+        2858,
+        460
+       ]
+      ],
+      "rows": [
+       [
+        5680,
+        0,
+        8326,
+        195
+       ],
+       [
+        0,
+        265,
+        8172,
+        460
+       ],
+       [
+        0,
+        530,
+        1848,
+        725
+       ]
+      ],
+      "size": 0.314,
+      "words": [
+       "It is working on some Twitter morons, which doesn’t matter, but my main worry is how to make sure it doesn’t work on OpenAI employees."
+      ]
+     },
+     {
+      "big": "“we have supported AI regulation which is against their agenda”",
+      "cut": "CUT_why",
+      "left_out_after": 1,
+      "marks": [
+       [
+        5974,
+        0,
+        8048,
+        195
+       ],
+       [
+        2,
+        265,
+        621,
+        460
+       ],
+       [
+        4868,
+        740,
+        7864,
+        935
+       ],
+       [
+        2,
+        1005,
+        2772,
+        1200
+       ]
+      ],
+      "rows": [
+       [
+        0,
+        0,
+        8050,
+        195
+       ],
+       [
+        0,
+        265,
+        7359,
+        460
+       ],
+       [
+        4866,
+        740,
+        7867,
+        935
+       ],
+       [
+        0,
+        1005,
+        7815,
+        1200
+       ]
+      ],
+      "size": 0.325,
+      "words": [
+       "The real reasons DoW and the Trump admin do not like us is that we haven’t donated to Trump (while OpenAI/Greg [Brockman, OpenAI’s president] have donated a lot),",
+       "we have supported AI regulation which is against their agenda, we’ve told the truth about a number of AI policy issues"
+      ]
+     }
+    ]
+   },
+   {
+    "day": "2026-03-09",
+    "line": "To the court, ten days later, under oath:",
+    "prints": [
+     {
+      "big": "“publicly supported the Trump administration’s efforts”",
+      "cut": "CUT_court",
+      "left_out_after": null,
+      "marks": [
+       [
+        7387,
+        0,
+        8123,
+        207
+       ],
+       [
+        2,
+        277,
+        3918,
+        484
+       ]
+      ],
+      "rows": [
+       [
+        6455,
+        0,
+        8125,
+        207
+       ],
+       [
+        0,
+        277,
+        7983,
+        484
+       ],
+       [
+        0,
+        554,
+        4700,
+        761
+       ]
+      ],
+      "size": 0.322,
+      "words": [
+       "Anthropic publicly supported the Trump administration’s efforts to promote AI adoption throughout the federal government as part of its AI Action Plan for America."
+      ]
+     }
+    ]
+   }
+  ],
+  "title": [
+   "Anthropic’s CEO called some people",
+   "on here “Twitter morons”."
+  ],
+  "title_size": 172,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2861,
+    281
+   ],
+   "text": "Anthropic’s CEO called some people"
+  },
+  {
+   "box": [
+    130,
+    315,
+    2037,
+    438
+   ],
+   "text": "on here “Twitter morons”."
+  },
+  {
+   "box": [
+    130,
+    3160,
+    1413,
+    3235
+   ],
+   "text": "2026, and another $20 million on July 21."
+  },
+  {
+   "box": [
+    130,
+    3059,
+    2620,
+    3134
+   ],
+   "text": "232 and 6-2. Anthropic announced $20 million for Public First Action on Feb. 12,"
+  },
+  {
+   "box": [
+    130,
+    2965,
+    2617,
+    3033
+   ],
+   "text": "The page has all of it. Sources: Anthropic v. U.S. Department of War, Documents"
+  },
+  {
+   "box": [
+    130,
+    2872,
+    2549,
+    2939
+   ],
+   "text": "more reason, on praise for Trump, and the sentence goes on after the last line."
+  },
+  {
+   "box": [
+    130,
+    2779,
+    2636,
+    2846
+   ],
+   "text": "“does not reflect my careful or considered views”. The dashed line stands for one"
+  },
+  {
+   "box": [
+    130,
+    2686,
+    2566,
+    2753
+   ],
+   "text": "Both can be true. Dario Amodei apologized for the tone on March 5: the memo"
+  },
+  {
+   "box": [
+    130,
+    524,
+    1316,
+    603
+   ],
+   "text": "To the staff, February 27, 2026:"
+  },
+  {
+   "box": [
+    130,
+    1028,
+    2812,
+    1115
+   ],
+   "text": "“we have supported AI regulation which is against their agenda”"
+  },
+  {
+   "box": [
+    130,
+    1727,
+    1625,
+    1805
+   ],
+   "text": "To the court, ten days later, under oath:"
+  },
+  {
+   "box": [
+    130,
+    1872,
+    2494,
+    1958
+   ],
+   "text": "“publicly supported the Trump administration’s efforts”"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    632,
+    2870,
+    960
+   ],
+   "name": "the print CUT_some"
+  },
+  {
+   "box": [
+    130,
+    1140,
+    2870,
+    1630
+   ],
+   "name": "the print CUT_why"
+  },
+  {
+   "box": [
+    130,
+    1984,
+    2870,
+    2329
+   ],
+   "name": "the print CUT_court"
+  }
+ ],
+ "size": 1
+}

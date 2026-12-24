@@ -1,0 +1,57 @@
+{
+ "card": {
+  "title": [
+   "Anthropic's CEO called some people",
+   "on here \"Twitter morons\"."
+  ],
+  "under": "",
+  "foot_size": 58,
+  "foot": [
+   "Both can be true. Dario Amodei apologized for the tone on March 5: the memo",
+   "\"does not reflect my careful or considered views\". The dashed line stands for one",
+   "more reason, on praise for Trump, and the sentence goes on after the last line.",
+   "The page has all of it. Sources: Anthropic v. U.S. Department of War, Documents",
+   "232 and 6-2. Anthropic announced $20 million for Public First Action on Feb. 12,",
+   "2026, and another $20 million on July 21."
+  ]
+ },
+ "picture": {
+  "kind": "rooms",
+  "table": "the_days",
+  "tables": [
+   "the_days"
+  ],
+  "high": 3350,
+  "title_size": 172,
+  "big_size": 88,
+  "day": "day",
+  "rooms": [
+   {
+    "line": "To the staff, February 27, 2026:",
+    "day": "2026-02-27",
+    "cuts": [
+     {
+      "cut": "CUT_some",
+      "size": 0.314
+     },
+     {
+      "cut": "CUT_why",
+      "size": 0.325,
+      "big": "we have supported AI regulation which is against their agenda"
+     }
+    ]
+   },
+   {
+    "line": "To the court, ten days later, under oath:",
+    "day": "2026-03-09",
+    "cuts": [
+     {
+      "cut": "CUT_court",
+      "size": 0.322,
+      "big": "publicly supported the Trump administration's efforts"
+     }
+    ]
+   }
+  ]
+ }
+}

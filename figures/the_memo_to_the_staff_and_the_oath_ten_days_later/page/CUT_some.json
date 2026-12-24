@@ -1,0 +1,76 @@
+{
+ "sha256": "68c740e5bf87be20510d4230fa4becf31064bf5e5ea9b2c21594bd7202d4ac37",
+ "box": null,
+ "document": "Anthropic v. U.S. Department of War, Document 232, page 208 of 346, the memo of February 27, 2026",
+ "words": "It is working on some Twitter morons, which doesn’t matter, but my main worry is how to make sure it doesn’t work on OpenAI employees.",
+ "marked_words": "some Twitter morons, which doesn’t matter,",
+ "marks": [
+  [
+   7103,
+   0,
+   8324,
+   195
+  ],
+  [
+   2,
+   265,
+   2858,
+   460
+  ]
+ ],
+ "rows": [
+  [
+   5680,
+   0,
+   8326,
+   195
+  ],
+  [
+   0,
+   265,
+   8172,
+   460
+  ],
+  [
+   0,
+   530,
+   1848,
+   725
+  ]
+ ],
+ "row_words": [
+  "It is working on some Twitter",
+  "morons, which doesn’t matter, but my main worry is how to make sure it doesn’t work on",
+  "OpenAI employees."
+ ],
+ "places": [
+  [
+   6960,
+   7424,
+   9606,
+   7619
+  ],
+  [
+   1280,
+   7729,
+   9452,
+   7924
+  ],
+  [
+   1280,
+   8035,
+   3128,
+   8230
+  ]
+ ],
+ "address": "https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.232.0.pdf",
+ "page_sha256": "9b806b4e005bc969a325d3344faf547ef96d6955774fa64ad773ec5d97bb3030",
+ "how": "whole words of whole lines of the PDF, each at its place in the line, rendered at 1296 dots an inch, nothing set anew",
+ "page": 208,
+ "left_out_after": null,
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

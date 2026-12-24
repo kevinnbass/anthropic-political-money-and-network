@@ -1,0 +1,101 @@
+{
+ "sha256": "1c2a6d1baaeebf5e74a18872e883543a28b81c628dc8c91da72d12661443e256",
+ "box": null,
+ "document": "Anthropic v. U.S. Department of War, Document 232, page 207 of 346, the memo of February 27, 2026",
+ "words": "The real reasons DoW and the Trump admin do not like us is that we haven’t donated to Trump (while OpenAI/Greg [Brockman, OpenAI’s president] have donated a lot), we have supported AI regulation which is against their agenda, we’ve told the truth about a number of AI policy issues",
+ "marked_words": "we haven’t donated to Trump we have supported AI regulation which is against their agenda,",
+ "marks": [
+  [
+   5974,
+   0,
+   8048,
+   195
+  ],
+  [
+   2,
+   265,
+   621,
+   460
+  ],
+  [
+   4868,
+   740,
+   7864,
+   935
+  ],
+  [
+   2,
+   1005,
+   2772,
+   1200
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   8050,
+   195
+  ],
+  [
+   0,
+   265,
+   7359,
+   460
+  ],
+  [
+   4866,
+   740,
+   7867,
+   935
+  ],
+  [
+   0,
+   1005,
+   7815,
+   1200
+  ]
+ ],
+ "row_words": [
+  "The real reasons DoW and the Trump admin do not like us is that we haven’t donated to",
+  "Trump (while OpenAI/Greg [Brockman, OpenAI’s president] have donated a lot),",
+  "we have supported AI regulation",
+  "which is against their agenda, we’ve told the truth about a number of AI policy issues"
+ ],
+ "places": [
+  [
+   1280,
+   11827,
+   9330,
+   12022
+  ],
+  [
+   1280,
+   12132,
+   8639,
+   12327
+  ],
+  [
+   6146,
+   12438,
+   9147,
+   12633
+  ],
+  [
+   1280,
+   12743,
+   9095,
+   12938
+  ]
+ ],
+ "address": "https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.232.0.pdf",
+ "page_sha256": "9b806b4e005bc969a325d3344faf547ef96d6955774fa64ad773ec5d97bb3030",
+ "how": "whole words of whole lines of the PDF, each at its place in the line, rendered at 1296 dots an inch, nothing set anew",
+ "page": 207,
+ "left_out_after": 1,
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

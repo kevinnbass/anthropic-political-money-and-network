@@ -1,0 +1,76 @@
+{
+ "sha256": "e944af020e69fd04e5f94b05436cb10c40f3acda48099fc0d1c28ce7747ddcd0",
+ "box": null,
+ "document": "Declaration of Sarah Heck, March 9, 2026, Document 6-2, page 2 of 8, lines 23 to 25",
+ "words": "Anthropic publicly supported the Trump administration’s efforts to promote AI adoption throughout the federal government as part of its AI Action Plan for America.",
+ "marked_words": "publicly supported the Trump administration’s efforts",
+ "marks": [
+  [
+   7387,
+   0,
+   8123,
+   207
+  ],
+  [
+   2,
+   277,
+   3918,
+   484
+  ]
+ ],
+ "rows": [
+  [
+   6455,
+   0,
+   8125,
+   207
+  ],
+  [
+   0,
+   277,
+   7983,
+   484
+  ],
+  [
+   0,
+   554,
+   4700,
+   761
+  ]
+ ],
+ "row_words": [
+  "Anthropic publicly",
+  "supported the Trump administration’s efforts to promote AI adoption throughout the federal",
+  "government as part of its AI Action Plan for America."
+ ],
+ "places": [
+  [
+   8156,
+   10846,
+   9826,
+   11053
+  ],
+  [
+   1701,
+   11278,
+   9684,
+   11485
+  ],
+  [
+   1701,
+   11710,
+   6401,
+   11917
+  ]
+ ],
+ "address": "https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.6.2.pdf",
+ "page_sha256": "509fc5ae1c592cac2f6b7fb830e921100067cf8dd2eac50814121f52ae0111da",
+ "how": "whole words of whole lines of the PDF, each at its place in the line, rendered at 1296 dots an inch, nothing set anew",
+ "page": 2,
+ "left_out_after": null,
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,12 @@
+id	source_id	place	words
+Q1	S1	the memo, page 207 of the file	The real reasons DoW and the Trump admin do not like us is that we haven't donated to Trump (while OpenAI/Greg [Brockman, OpenAI's president] have donated a lot), we haven't given dictator-style praise to Trump (while Sam has), we have supported AI regulation which is against their agenda, we've told the truth about a number of AI policy issues
+Q2	S1	the memo, page 208 of the file	I think this attempted spin/gaslighting is not working very well on the general public or the media, where people mostly see OpenAI's deal with DoW as sketchy or suspicious, and see us as the heroes
+Q3	S1	the memo, page 208 of the file	It is working on some Twitter morons, which doesn't matter, but my main worry is how to make sure it doesn't work on OpenAI employees.
+Q4	S1	the memo, page 208 of the file	Due to selection effects, they're sort of a gullible bunch, but it seems important to push back on these narratives which Sam is peddling to his employees.
+Q5	S1	The Information, above the memo, page 205 of the file	Anthropic CEO Dario Amodei sent a 1,600-word memo to employees Friday as OpenAI announced a deal to provide AI to the Pentagon. The OpenAI move came hours after the Pentagon said it would sever ties with Anthropic
+Q6	S2	paragraph 5, page 2 of the file	Anthropic publicly supported the Trump administration's efforts to promote AI adoption throughout the federal government as part of its AI Action Plan for America.
+Q7	S2	paragraph 6, page 3 of the file	Importantly, in developing its relationship with the government, Anthropic has strived to build a reputation as a nonpartisan advocate dedicated to building a safer AI ecosystem.
+Q8	S2	paragraph 6, page 3 of the file	Anthropic recently donated over $20 million to Public First Action, a bipartisan nonprofit co-founded and co-led by Republican and Democratic former lawmakers, which supports public education about AI, promotes safeguards, and works to ensure America leads in the AI race.
+Q9	S3	the apology	I also want to apologize directly for a post internal to the company that was leaked to the press yesterday.
+Q10	S3	the apology	It was a difficult day for the company, and I apologize for the tone of the post. It does not reflect my careful or considered views. It was also written six days ago, and is an out-of-date assessment of the current situation.
+Q11	S1	the memo, page 208 of the file	we've actually held our red lines with integrity
