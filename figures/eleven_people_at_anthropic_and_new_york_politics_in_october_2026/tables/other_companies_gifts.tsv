@@ -1,0 +1,44 @@
+company	day	dollars	who_got_it	how_we_know	line_id
+Google	2026-10-01	10000.00	Upward NY Political Action Committee	same ZIP as a federal line that names the company	26207785
+Google	2026-10-02	25.00	James for NY 2026	same street as a line that names the company	26230033
+Google	2026-10-02	25.00	James for NY 2026	same ZIP as a federal line that names the company	26230178
+Google	2026-10-08	250.00	Friends for Kathy Hochul	same ZIP as a federal line that names the company	26257798
+Google	2026-10-09	5.00	James for NY 2026	same ZIP as a federal line that names the company	26238381
+Google	2026-10-09	10.00	NYC DSA Political Committee - New York City Democratic Socialists of America	same street as a line that names the company	26267504
+Google	2026-10-09	104.10	Blakeman for New York	named	26806068
+Google	2026-10-11	10.00	Courage To Change	same ZIP as a federal line that names the company	26243877
+Google	2026-10-12	50.00	David for Queens 2026	same ZIP as a federal line that names the company	26186712
+Google	2026-10-14	250.00	James for NY 2026	named	26239256
+Google	2026-10-14	200.00	Chloe Pierce for NY	named	26296379
+Google	2026-10-15	500.00	Eon Huntley 2026	named	26266138
+Google	2026-10-16	12.19	Victoria for State Senate	same ZIP as a federal line that names the company	26364102
+Google	2026-10-16	12.19	Gordon for Assembly	same ZIP as a federal line that names the company	26776618
+Google	2026-10-16	12.19	Friends of Josh Taveras	same ZIP as a federal line that names the company	26885266
+Google	2026-10-17	36.44	Blakeman for New York	named	26801444
+Google	2026-10-18	1500.00	Aber for Senate	named	26169804
+Google	2026-10-18	25.00	Working Families Party Inc.	same street as a line that names the company	26261833
+Google	2026-10-21	2000.00	Committee to Elect Hasa Kingo to Supreme Court	same ZIP as a federal line that names the company	26899169
+Google	2026-10-21	25.00	Gonzalez for New York 2026	same ZIP as a federal line that names the company	26925945
+Google	2026-10-23	50.00	NYC DSA Political Committee - New York City Democratic Socialists of America	same street as a line that names the company	26380552
+Google	2026-10-23	1000.00	James for NY 2026	named	26937563
+Google	2026-10-25	500.00	James for NY 2026	named	26930419
+Google	2026-10-26	10.00	New Kings Democrats	same ZIP as a federal line that names the company	26882197
+Google	2026-10-26	100.00	Vanessa for NY	same street as a line that names the company	26887924
+Google	2026-10-27	250.00	Friends Of Carl E Heastie	same street as a line that names the company	26594950
+Google	2026-10-28	25.00	Blakeman for New York	named	26891627
+Google	2026-10-31	250.00	Tony for New York	named	26902086
+Meta	2026-10-08	500.00	Friends for Kathy Hochul	same ZIP as a federal line that names the company	26261441
+Meta	2026-10-13	100.00	Saritha for New York	named	26272913
+Meta	2026-10-16	100.00	Keith for Assembly	named	26294035
+Meta	2026-10-21	200.00	David for Queens 2026	named	26586965
+Meta	2026-10-24	208.20	Saritha for New York	named	26840430
+Meta	2026-10-25	500.00	Alina for NY	named	26882843
+Meta	2026-10-31	1000.00	Saritha for New York	named	26841821
+Microsoft	2026-10-04	25.00	James for NY 2026	same ZIP as a federal line that names the company	26235848
+Microsoft	2026-10-04	50.00	Courage To Change	same ZIP as a federal line that names the company	26243823
+Microsoft	2026-10-11	50.00	James for NY 2026	same ZIP as a federal line that names the company	26237331
+Microsoft	2026-10-17	25.00	James for NY 2026	same street as a line that names the company	26239364
+Microsoft	2026-10-18	250.00	Friends for Kathy Hochul	same ZIP as a federal line that names the company	26259463
+Microsoft	2026-10-19	50.00	James for NY 2026	same street as a line that names the company	26236358
+Nvidia	2026-10-16	500.00	Aber for Senate	named	26169686
+Nvidia	2026-10-19	25.00	James for NY 2026	same ZIP as a federal line that names the company	26233785

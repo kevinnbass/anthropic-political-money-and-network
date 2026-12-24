@@ -1,0 +1,457 @@
+{
+ "card": {
+  "ask": {
+   "a": 56000,
+   "b": 569000,
+   "empty": [
+    "$569,000 stands there",
+    "with an empty box for the employer"
+   ],
+   "found": [
+    "$56,000 is all you find",
+    "if you search for Anthropic"
+   ],
+   "over": "People at Anthropic gave $625,000 in New York that month"
+  },
+  "asks": "The same eight gave to five lawmakers. Gray: everybody else",
+  "foot": [
+   "It’s their own money and it’s legal, and October was the month before the",
+   "election. Each of the eight gave the most that one person may give a lawmaker for",
+   "it. The $625,000 went to ten receivers, among them the Democrats’ state party, the",
+   "Speaker’s PAC and the attorney general. The law doesn’t ask for the employer, and",
+   "seven of the ten leave the box empty for everybody. Gonzalez and Bailey got $5,000",
+   "each from five of the eight. Companies, unions and PACs gave to the five",
+   "lawmakers, too, they aren’t counted here. No paper says why anybody gave. Source:",
+   "New York State Board of Elections."
+  ],
+  "high": 3300,
+  "kind": "eightandfour",
+  "lawmakers": [
+   {
+    "a": 24000,
+    "b": 100,
+    "n": 8,
+    "name": "Nily Rozic, Assembly"
+   },
+   {
+    "a": 25000,
+    "b": 2573,
+    "n": 5,
+    "name": "Kristen Gonzalez, Senate"
+   },
+   {
+    "a": 24000,
+    "b": 3600,
+    "n": 8,
+    "name": "Michaelle Solages, Assembly"
+   },
+   {
+    "a": 24000,
+    "b": 12686,
+    "n": 8,
+    "name": "Catalina Cruz, Assembly"
+   },
+   {
+    "a": 25000,
+    "b": 14660,
+    "n": 5,
+    "name": "Jamaal Bailey, Senate"
+   }
+  ],
+  "left": "8 work at Anthropic, $3,000 each",
+  "m": 4,
+  "n": 8,
+  "over": "the people who gave to Assembly member Nily Rozic, October 2026",
+  "right": "the other 4, $100 together",
+  "title": [
+   "12 people gave to one lawmaker in Albany.",
+   "8 work at Anthropic. The other 4 gave $100."
+  ],
+  "title_size": 126,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2560,
+    246
+   ],
+   "text": "12 people gave to one lawmaker in Albany."
+  },
+  {
+   "box": [
+    130,
+    280,
+    2659,
+    414
+   ],
+   "text": "8 work at Anthropic. The other 4 gave $100."
+  },
+  {
+   "box": [
+    130,
+    3131,
+    1212,
+    3185
+   ],
+   "text": "New York State Board of Elections."
+  },
+  {
+   "box": [
+    130,
+    3037,
+    2747,
+    3105
+   ],
+   "text": "lawmakers, too, they aren’t counted here. No paper says why anybody gave. Source:"
+  },
+  {
+   "box": [
+    130,
+    2943,
+    2396,
+    3011
+   ],
+   "text": "each from five of the eight. Companies, unions and PACs gave to the five"
+  },
+  {
+   "box": [
+    130,
+    2842,
+    2761,
+    2917
+   ],
+   "text": "seven of the ten leave the box empty for everybody. Gonzalez and Bailey got $5,000"
+  },
+  {
+   "box": [
+    130,
+    2748,
+    2687,
+    2816
+   ],
+   "text": "Speaker’s PAC and the attorney general. The law doesn’t ask for the employer, and"
+  },
+  {
+   "box": [
+    130,
+    2647,
+    2731,
+    2722
+   ],
+   "text": "it. The $625,000 went to ten receivers, among them the Democrats’ state party, the"
+  },
+  {
+   "box": [
+    130,
+    2554,
+    2682,
+    2621
+   ],
+   "text": "election. Each of the eight gave the most that one person may give a lawmaker for"
+  },
+  {
+   "box": [
+    130,
+    2460,
+    2394,
+    2528
+   ],
+   "text": "It’s their own money and it’s legal, and October was the month before the"
+  },
+  {
+   "box": [
+    170,
+    530,
+    1157,
+    597
+   ],
+   "text": "8 work at Anthropic, $3,000 each"
+  },
+  {
+   "box": [
+    1997,
+    530,
+    2766,
+    597
+   ],
+   "text": "the other 4, $100 together"
+  },
+  {
+   "box": [
+    170,
+    956,
+    1829,
+    1010
+   ],
+   "text": "the people who gave to Assembly member Nily Rozic, October 2026"
+  },
+  {
+   "box": [
+    130,
+    1118,
+    2032,
+    1182
+   ],
+   "text": "The same eight gave to five lawmakers. Gray: everybody else"
+  },
+  {
+   "box": [
+    130,
+    1244,
+    669,
+    1300
+   ],
+   "text": "Nily Rozic, Assembly"
+  },
+  {
+   "box": [
+    1054,
+    1231,
+    1372,
+    1308
+   ],
+   "text": "$24,000"
+  },
+  {
+   "box": [
+    1938,
+    1231,
+    2137,
+    1302
+   ],
+   "text": "$100"
+  },
+  {
+   "box": [
+    130,
+    1365,
+    780,
+    1418
+   ],
+   "text": "Kristen Gonzalez, Senate"
+  },
+  {
+   "box": [
+    1054,
+    1353,
+    1372,
+    1430
+   ],
+   "text": "$25,000"
+  },
+  {
+   "box": [
+    2062,
+    1353,
+    2330,
+    1430
+   ],
+   "text": "$2,573"
+  },
+  {
+   "box": [
+    130,
+    1487,
+    885,
+    1544
+   ],
+   "text": "Michaelle Solages, Assembly"
+  },
+  {
+   "box": [
+    1054,
+    1475,
+    1372,
+    1552
+   ],
+   "text": "$24,000"
+  },
+  {
+   "box": [
+    2063,
+    1475,
+    2331,
+    1552
+   ],
+   "text": "$3,600"
+  },
+  {
+   "box": [
+    130,
+    1609,
+    767,
+    1666
+   ],
+   "text": "Catalina Cruz, Assembly"
+  },
+  {
+   "box": [
+    1054,
+    1597,
+    1372,
+    1674
+   ],
+   "text": "$24,000"
+  },
+  {
+   "box": [
+    2395,
+    1597,
+    2713,
+    1674
+   ],
+   "text": "$12,686"
+  },
+  {
+   "box": [
+    130,
+    1731,
+    696,
+    1788
+   ],
+   "text": "Jamaal Bailey, Senate"
+  },
+  {
+   "box": [
+    1054,
+    1719,
+    1372,
+    1796
+   ],
+   "text": "$25,000"
+  },
+  {
+   "box": [
+    2504,
+    1719,
+    2822,
+    1796
+   ],
+   "text": "$14,660"
+  },
+  {
+   "box": [
+    130,
+    1874,
+    1988,
+    1946
+   ],
+   "text": "People at Anthropic gave $625,000 in New York that month"
+  },
+  {
+   "box": [
+    130,
+    2117,
+    741,
+    2180
+   ],
+   "text": "$56,000 is all you find"
+  },
+  {
+   "box": [
+    130,
+    2196,
+    864,
+    2252
+   ],
+   "text": "if you search for Anthropic"
+  },
+  {
+   "box": [
+    2230,
+    2117,
+    2870,
+    2177
+   ],
+   "text": "$569,000 stands there"
+  },
+  {
+   "box": [
+    1893,
+    2196,
+    2870,
+    2252
+   ],
+   "text": "with an empty box for the employer"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    488,
+    2870,
+    1048
+   ],
+   "holds": [
+    "8 work at Anthropic, $3,000 each",
+    "the other 4, $100 together",
+    "the people who gave to Assembly member Nily Rozic, October 2026"
+   ],
+   "name": "everybody who gave"
+  },
+  {
+   "box": [
+    1030,
+    1220,
+    1914,
+    1316
+   ],
+   "name": "the bar of Nily Rozic, Assembly",
+   "under": true
+  },
+  {
+   "box": [
+    1030,
+    1342,
+    2038,
+    1438
+   ],
+   "name": "the bar of Kristen Gonzalez, Senate",
+   "under": true
+  },
+  {
+   "box": [
+    1030,
+    1464,
+    2039,
+    1560
+   ],
+   "name": "the bar of Michaelle Solages, Assembly",
+   "under": true
+  },
+  {
+   "box": [
+    1030,
+    1586,
+    2371,
+    1682
+   ],
+   "name": "the bar of Catalina Cruz, Assembly",
+   "under": true
+  },
+  {
+   "box": [
+    1030,
+    1708,
+    2480,
+    1804
+   ],
+   "name": "the bar of Jamaal Bailey, Senate",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    1972,
+    2870,
+    2092
+   ],
+   "name": "all their gifts"
+  }
+ ],
+ "size": 1
+}

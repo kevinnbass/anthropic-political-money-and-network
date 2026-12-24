@@ -1,0 +1,71 @@
+{
+ "card": {
+  "title": [
+   "12 people gave to one lawmaker in Albany.",
+   "8 work at Anthropic. The other 4 gave $100."
+  ],
+  "under": "",
+  "foot_size": 54,
+  "foot": [
+   "It's their own money and it's legal, and October was the month before the",
+   "election. Each of the eight gave the most that one person may give a lawmaker for",
+   "it. The $625,000 went to ten receivers, among them the Democrats' state party, the",
+   "Speaker's PAC and the attorney general. The law doesn't ask for the employer, and",
+   "seven of the ten leave the box empty for everybody. Gonzalez and Bailey got $5,000",
+   "each from five of the eight. Companies, unions and PACs gave to the five",
+   "lawmakers, too, they aren't counted here. No paper says why anybody gave. Source:",
+   "New York State Board of Elections."
+  ]
+ },
+ "picture": {
+  "kind": "eightandfour",
+  "table": "five",
+  "tables": [
+   "five",
+   "gifts"
+  ],
+  "gifts": "gifts",
+  "high": 3300,
+  "title_size": 126,
+  "asks": "The same eight gave to five lawmakers. Gray: everybody else",
+  "first": {
+   "who": "Assembly member Nily Rozic",
+   "name": "Nily Rozic, Assembly",
+   "over": "the people who gave to Assembly member Nily Rozic, October 2026",
+   "left": "8 work at Anthropic, $3,000 each",
+   "right": "the other 4, $100 together"
+  },
+  "more": [
+   {
+    "who": "Senator Kristen Gonzalez",
+    "name": "Kristen Gonzalez, Senate"
+   },
+   {
+    "who": "Assembly member Michaelle Solages",
+    "name": "Michaelle Solages, Assembly"
+   },
+   {
+    "who": "Assembly member Catalina Cruz",
+    "name": "Catalina Cruz, Assembly"
+   },
+   {
+    "who": "Senator Jamaal Bailey",
+    "name": "Jamaal Bailey, Senate"
+   }
+  ],
+  "ask": {
+   "over": "People at Anthropic gave $625,000 in New York that month",
+   "all": "$625,000",
+   "found": "$56,000",
+   "empty": "$569,000",
+   "found_words": [
+    "$56,000 is all you find",
+    "if you search for Anthropic"
+   ],
+   "empty_words": [
+    "$569,000 stands there",
+    "with an empty box for the employer"
+   ]
+  }
+ }
+}
