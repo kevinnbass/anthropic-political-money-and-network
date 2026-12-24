@@ -1,0 +1,88 @@
+{
+ "sha256": "ae578d95f513119823fd92c44b405657fe5168a8e6e30a0ec1f0226eed3d2bb0",
+ "box": null,
+ "document": "Democratic Legislative Campaign Committee, About",
+ "words": "We are the campaign arm for more than 3,000 state legislators and thousands of candidates across all 50 states who are advancing Democratic values and standing up to the dangerous MAGA agenda every single day.",
+ "marked_words": "standing up to the dangerous MAGA agenda every single day.",
+ "marks": [
+  [
+   2189,
+   376,
+   4089,
+   508
+  ],
+  [
+   5,
+   564,
+   2035,
+   696
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   4041,
+   132
+  ],
+  [
+   0,
+   188,
+   3657,
+   320
+  ],
+  [
+   0,
+   376,
+   4094,
+   508
+  ],
+  [
+   0,
+   564,
+   2040,
+   696
+  ]
+ ],
+ "row_words": [
+  "We are the campaign arm for more than 3,000 state legislators",
+  "and thousands of candidates across all 50 states who are",
+  "advancing Democratic values and standing up to the dangerous",
+  "MAGA agenda every single day."
+ ],
+ "places": [
+  [
+   66,
+   416,
+   4107,
+   548
+  ],
+  [
+   66,
+   592,
+   3723,
+   724
+  ],
+  [
+   66,
+   768,
+   4160,
+   900
+  ],
+  [
+   66,
+   944,
+   2106,
+   1076
+  ]
+ ],
+ "address": "https://www.dlcc.org/about/",
+ "page_sha256": "24527b7c111073ca4a49929011b4eb5a815dcb32504533c74d5eb6a315bc01c9",
+ "how": "one whole sentence, whole lines as the page shows them in a narrow window, nothing set anew",
+ "seen": "2026-12-24T11:45:28Z",
+ "paper": [
+  254,
+  249,
+  247
+ ]
+}

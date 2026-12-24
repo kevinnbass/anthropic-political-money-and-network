@@ -1,0 +1,56 @@
+{
+ "sha256": "b83ab81f5c9b9f2ee515b123d965974eff2c9339cde263c16ea079672af75f9c",
+ "box": null,
+ "document": "Republican State Leadership Committee, About RSLC",
+ "words": "The Republican State Leadership Committee (RSLC) is focused on one goal: winning.",
+ "marked_words": "focused on one goal: winning.",
+ "marks": [
+  [
+   5,
+   196,
+   1559,
+   336
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2866,
+   140
+  ],
+  [
+   0,
+   196,
+   1564,
+   336
+  ]
+ ],
+ "row_words": [
+  "The Republican State Leadership Committee (RSLC) is",
+  "focused on one goal: winning."
+ ],
+ "places": [
+  [
+   66,
+   60,
+   2932,
+   200
+  ],
+  [
+   66,
+   216,
+   1630,
+   356
+  ]
+ ],
+ "address": "https://rslc.gop/about/",
+ "page_sha256": "743f6586d868ec031b510cc85e9560864439ae4b0d97f498c285f408aaf63144",
+ "how": "one whole sentence, whole lines as the page shows them in a narrow window, nothing set anew",
+ "seen": "2026-12-24T11:45:28Z",
+ "paper": [
+  253,
+  252,
+  253
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "card": {
+  "title": [
+   "They want to beat each other.",
+   "Anthropic gave to both."
+  ],
+  "under": "",
+  "foot_size": 58,
+  "foot": [
+   "It's legal and common: Google, Amazon, Meta and Oracle gave to both sides, too.",
+   "The seven national groups for state elections, with those for governors and",
+   "attorneys general, got $3,985,000 from Anthropic and more than that from Google",
+   "and from OpenAI. No paper we found ties a check to a law, a vote or a race. All",
+   "sums by the groups' own reports to the IRS through Nov. 23, 2026."
+  ]
+ },
+ "picture": {
+  "kind": "beat",
+  "table": "checks_from_anthropic",
+  "tables": [
+   "checks_from_anthropic"
+  ],
+  "high": 3430,
+  "title_size": 196,
+  "group": "group",
+  "side": "side",
+  "dollars": "dollars",
+  "wide": 1760,
+  "over": "Who fights over your state's legislature, and what Anthropic gave them in 2026:",
+  "sides": [
+   {
+    "head": "The Democrats' group says:",
+    "cut": "CUT_dem",
+    "size": 0.63,
+    "groups": [
+     "DLCC"
+    ],
+    "label": "Democratic Legislative Campaign Committee (DLCC)",
+    "side": "Democratic",
+    "color": "#275a82"
+   },
+   {
+    "head": "Two Republican groups. One of them says:",
+    "cut": "CUT_rep",
+    "size": 0.74,
+    "groups": [
+     "GOPAC",
+     "RSLC"
+    ],
+    "side": "Republican",
+    "color": "#b04130"
+   }
+  ]
+ }
+}

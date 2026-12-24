@@ -1,0 +1,9 @@
+source_id	what	address	saved	sha256_of_the_saved_file
+S1	Internal Revenue Service, all electronic reports of political organizations (Form 8872), its full data file of December 20, 2026	https://forms.irs.gov/app/pod/dataDownload/fullData	2026-12-24	90bfc808a82a407f5d6a969d1f0c477b508689161e3b7b84d3283ca00edebdad
+S2	Democratic Legislative Campaign Committee, "About"	https://www.dlcc.org/about/	2026-12-24	24527b7c111073ca4a49929011b4eb5a815dcb32504533c74d5eb6a315bc01c9
+S3	GOPAC, its first page	https://www.gopac.org/	2026-12-24	10306b7d903de0f689c14c1f72424b8cc91095dbc156d0de6b8a16f32448603b
+S4	GOPAC, "Our Mission"	https://www.gopac.org/our-mission-1	2026-12-24	d0c3337feb51d20f83d79f648cafa17022cde35b1762c5c3de17f0a6869646dc
+S5	GOPAC, "History"	https://www.gopac.org/history	2026-12-24	3e31e328aef398c6e0af33e185d208f80e8eedec4b695d96430e6f4d3ca3d898
+S6	Republican State Leadership Committee, "About RSLC"	https://rslc.gop/about/	2026-12-24	743f6586d868ec031b510cc85e9560864439ae4b0d97f498c285f408aaf63144
+S7	Anthropic, 2026 Public Benefit Report	https://assets.claude.com/a9ceec76a54d28d27affffcdab6faf7c142cd587.pdf	2026-12-24	1b3f5b38489a2f4245a584b62f3be8b05c04545acda0e23a87f73c611ac1ab8c
+S8	Politico, October 23, 2026, at Yahoo	https://www.yahoo.com/news/politics/articles/tech-giants-target-spending-florida-090000821.html	2026-12-24	fa65cc4711d3fc9b718097ccc2fde8e0a00367c1896a1d10b23144460fdded8e

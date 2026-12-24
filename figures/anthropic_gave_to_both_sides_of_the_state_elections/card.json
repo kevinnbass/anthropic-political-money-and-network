@@ -1,0 +1,308 @@
+{
+ "card": {
+  "against": [
+   {
+    "color": "#275a82",
+    "cut": {
+     "cut": "CUT_dem",
+     "marks": [
+      [
+       2189,
+       376,
+       4089,
+       508
+      ],
+      [
+       5,
+       564,
+       2035,
+       696
+      ]
+     ],
+     "rows": [
+      [
+       0,
+       0,
+       4041,
+       132
+      ],
+      [
+       0,
+       188,
+       3657,
+       320
+      ],
+      [
+       0,
+       376,
+       4094,
+       508
+      ],
+      [
+       0,
+       564,
+       2040,
+       696
+      ]
+     ],
+     "words": "We are the campaign arm for more than 3,000 state legislators and thousands of candidates across all 50 states who are advancing Democratic values and standing up to the dangerous MAGA agenda every single day."
+    },
+    "head": "The Democrats’ group says:",
+    "label": "Democratic Legislative Campaign Committee (DLCC)",
+    "parts": [
+     {
+      "dollars": 500000.0,
+      "name": "DLCC"
+     }
+    ],
+    "side": "Democratic",
+    "size": 0.63
+   },
+   {
+    "color": "#b04130",
+    "cut": {
+     "cut": "CUT_rep",
+     "marks": [
+      [
+       5,
+       196,
+       1559,
+       336
+      ]
+     ],
+     "rows": [
+      [
+       0,
+       0,
+       2866,
+       140
+      ],
+      [
+       0,
+       196,
+       1564,
+       336
+      ]
+     ],
+     "words": "The Republican State Leadership Committee (RSLC) is focused on one goal: winning."
+    },
+    "head": "Two Republican groups. One of them says:",
+    "label": "",
+    "parts": [
+     {
+      "dollars": 1135000.0,
+      "name": "GOPAC"
+     },
+     {
+      "dollars": 200000.0,
+      "name": "RSLC"
+     }
+    ],
+    "side": "Republican",
+    "size": 0.74
+   }
+  ],
+  "foot": [
+   "It’s legal and common: Google, Amazon, Meta and Oracle gave to both sides, too.",
+   "The seven national groups for state elections, with those for governors and",
+   "attorneys general, got $3,985,000 from Anthropic and more than that from Google",
+   "and from OpenAI. No paper we found ties a check to a law, a vote or a race. All",
+   "sums by the groups’ own reports to the IRS through Nov. 23, 2026."
+  ],
+  "high": 3430,
+  "kind": "beat",
+  "over": "Who fights over your state’s legislature, and what Anthropic gave them in 2026:",
+  "title": [
+   "They want to beat each other.",
+   "Anthropic gave to both."
+  ],
+  "title_size": 196,
+  "under": "",
+  "wide": 1760
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2805,
+    307
+   ],
+   "text": "They want to beat each other."
+  },
+  {
+   "box": [
+    130,
+    341,
+    2245,
+    525
+   ],
+   "text": "Anthropic gave to both."
+  },
+  {
+   "box": [
+    130,
+    3247,
+    2202,
+    3315
+   ],
+   "text": "sums by the groups’ own reports to the IRS through Nov. 23, 2026."
+  },
+  {
+   "box": [
+    130,
+    3153,
+    2564,
+    3221
+   ],
+   "text": "and from OpenAI. No paper we found ties a check to a law, a vote or a race. All"
+  },
+  {
+   "box": [
+    130,
+    3052,
+    2694,
+    3127
+   ],
+   "text": "attorneys general, got $3,985,000 from Anthropic and more than that from Google"
+  },
+  {
+   "box": [
+    130,
+    2959,
+    2452,
+    3026
+   ],
+   "text": "The seven national groups for state elections, with those for governors and"
+  },
+  {
+   "box": [
+    130,
+    2865,
+    2650,
+    2933
+   ],
+   "text": "It’s legal and common: Google, Amazon, Meta and Oracle gave to both sides, too."
+  },
+  {
+   "box": [
+    130,
+    594,
+    2660,
+    665
+   ],
+   "text": "Who fights over your state’s legislature, and what Anthropic gave them in 2026:"
+  },
+  {
+   "box": [
+    130,
+    762,
+    1207,
+    841
+   ],
+   "text": "The Democrats’ group says:"
+  },
+  {
+   "box": [
+    130,
+    1663,
+    1749,
+    1735
+   ],
+   "text": "Democratic Legislative Campaign Committee (DLCC)"
+  },
+  {
+   "box": [
+    833,
+    1462,
+    1606,
+    1621
+   ],
+   "text": "$500,000"
+  },
+  {
+   "box": [
+    130,
+    1859,
+    1764,
+    1939
+   ],
+   "text": "Two Republican groups. One of them says:"
+  },
+  {
+   "box": [
+    130,
+    2571,
+    708,
+    2640
+   ],
+   "text": "GOPAC $1,135,000"
+  },
+  {
+   "box": [
+    1626,
+    2571,
+    2126,
+    2640
+   ],
+   "text": "RSLC $200,000"
+  },
+  {
+   "box": [
+    1934,
+    2371,
+    2853,
+    2530
+   ],
+   "text": "$1,335,000"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    869,
+    2870,
+    1391
+   ],
+   "name": "the print CUT_dem"
+  },
+  {
+   "box": [
+    130,
+    1439,
+    789,
+    1639
+   ],
+   "name": "the bar of DLCC"
+  },
+  {
+   "box": [
+    130,
+    1967,
+    2870,
+    2300
+   ],
+   "name": "the print CUT_rep"
+  },
+  {
+   "box": [
+    130,
+    2348,
+    1626,
+    2548
+   ],
+   "name": "the bar of GOPAC"
+  },
+  {
+   "box": [
+    1626,
+    2348,
+    1890,
+    2548
+   ],
+   "name": "the bar of RSLC"
+  }
+ ],
+ "size": 1
+}
