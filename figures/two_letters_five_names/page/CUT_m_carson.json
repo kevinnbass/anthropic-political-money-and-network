@@ -1,0 +1,35 @@
+{
+ "sha256": "1497ef7d5dd4895229004c49811677a7cbd99a3c2a50416d07f259e867fd0de9",
+ "document": "The letter of March 5, 2026 to the heads of the Armed Services Committees, on the page of the Foundation for American Innovation",
+ "box": [
+  58,
+  93,
+  1092,
+  238
+ ],
+ "words": "Brad Carson,",
+ "marked_words": "Brad Carson,",
+ "marks": [
+  [
+   9,
+   2,
+   1027,
+   142
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1034,
+   145
+  ]
+ ],
+ "row_words": [
+  "Brad Carson,"
+ ],
+ "address": "https://www.thefai.org/posts/defense-and-ai-leaders-on-pentagon-s-attack-on-anthropic",
+ "page_sha256": "831bb37ef4d29a7e59d6fa440628c19a46aff7f1641c7dcab2763a0b2a770b5e",
+ "seen": "2026-12-24T07:25:58Z",
+ "how": "as the page shows it, nothing set anew"
+}

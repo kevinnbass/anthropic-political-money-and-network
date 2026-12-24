@@ -1,0 +1,35 @@
+{
+ "sha256": "78ca759e1a40423eb9b7501cf82a7880db49000d436c3f19c184dcbed64781d0",
+ "document": "The letter of March 5, 2026 to the heads of the Armed Services Committees, on the page of the Foundation for American Innovation",
+ "box": [
+  58,
+  96,
+  1250,
+  254
+ ],
+ "words": "Randy Manner,",
+ "marked_words": "Randy Manner,",
+ "marks": [
+  [
+   9,
+   2,
+   1186,
+   155
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1192,
+   158
+  ]
+ ],
+ "row_words": [
+  "Randy Manner,"
+ ],
+ "address": "https://www.thefai.org/posts/defense-and-ai-leaders-on-pentagon-s-attack-on-anthropic",
+ "page_sha256": "831bb37ef4d29a7e59d6fa440628c19a46aff7f1641c7dcab2763a0b2a770b5e",
+ "seen": "2026-12-24T07:25:57Z",
+ "how": "as the page shows it, nothing set anew"
+}

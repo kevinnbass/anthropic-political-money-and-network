@@ -1,0 +1,447 @@
+{
+ "card": {
+  "foot": [
+   "The group is Public First Action. Anthropic announced $20 million for",
+   "Public First Action on Feb. 12, 2026, and another $20 million on July 21.",
+   "The November letter says itself that the smuggling cases alone don’t",
+   "establish that Nvidia broke U.S. law."
+  ],
+  "high": 3400,
+  "kind": "letters",
+  "names": [
+   {
+    "cuts": [
+     "CUT_m_carson",
+     "CUT_n_carson"
+    ],
+    "name": "Brad Carson",
+    "rows": [
+     [
+      0,
+      0,
+      1034,
+      145
+     ],
+     [
+      15,
+      46,
+      874,
+      198
+     ]
+    ]
+   },
+   {
+    "cuts": [
+     "CUT_m_stewart",
+     "CUT_n_stewart"
+    ],
+    "name": "Chris Stewart",
+    "rows": [
+     [
+      0,
+      0,
+      1122,
+      146
+     ],
+     [
+      15,
+      46,
+      935,
+      199
+     ]
+    ]
+   },
+   {
+    "cuts": [
+     "CUT_m_hammond",
+     "CUT_n_hammond"
+    ],
+    "name": "Samuel Hammond",
+    "rows": [
+     [
+      0,
+      0,
+      1520,
+      146
+     ],
+     [
+      15,
+      46,
+      1211,
+      199
+     ]
+    ]
+   },
+   {
+    "cuts": [
+     "CUT_m_manner",
+     "CUT_n_manner"
+    ],
+    "name": "Randy Manner",
+    "rows": [
+     [
+      0,
+      0,
+      1192,
+      158
+     ],
+     [
+      15,
+      46,
+      1012,
+      198
+     ]
+    ]
+   },
+   {
+    "cuts": [
+     "CUT_m_plummer",
+     "CUT_n_plummer"
+    ],
+    "name": "Morgan Plummer",
+    "rows": [
+     [
+      0,
+      0,
+      1413,
+      158
+     ],
+     [
+      15,
+      46,
+      1172,
+      199
+     ]
+    ]
+   }
+  ],
+  "run_it": 2,
+  "sides": [
+   {
+    "cut": "CUT_m_ask",
+    "day": "March 5, 2026, to Congress",
+    "marks": [
+     [
+      6,
+      386,
+      2011,
+      508
+     ],
+     [
+      6,
+      578,
+      1684,
+      700
+     ],
+     [
+      6,
+      770,
+      677,
+      890
+     ]
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      1781,
+      127
+     ],
+     [
+      0,
+      192,
+      1959,
+      319
+     ],
+     [
+      0,
+      384,
+      2051,
+      511
+     ],
+     [
+      0,
+      576,
+      1724,
+      703
+     ],
+     [
+      0,
+      768,
+      683,
+      893
+     ]
+    ],
+    "to": [
+     "Hands off Anthropic."
+    ],
+    "tone": "company",
+    "words": "We further urge Congress to exercise its oversight authority against this inappropriate use of executive authority against Anthropic,"
+   },
+   {
+    "cut": "CUT_n_ask",
+    "day": "November 18, to the Justice Department",
+    "marks": [
+     [
+      642,
+      225,
+      5533,
+      387
+     ]
+    ],
+    "rows": [
+     [
+      3345,
+      46,
+      5475,
+      198
+     ],
+     [
+      46,
+      228,
+      1815,
+      381
+     ],
+     [
+      1819,
+      228,
+      3579,
+      381
+     ],
+     [
+      3583,
+      228,
+      5579,
+      381
+     ]
+    ],
+    "to": [
+     "Go look at Nvidia."
+    ],
+    "tone": "other",
+    "words": "we write to urge the Department of Justice to investigate Nvidia’s knowledge of and response to illegal chip smuggling operations"
+   }
+  ],
+  "tie": [
+   "These two run the group that Anthropic funds."
+  ],
+  "title": [
+   "Five people signed",
+   "both letters."
+  ],
+  "title_size": 220,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2023,
+    333
+   ],
+   "text": "Five people signed"
+  },
+  {
+   "box": [
+    130,
+    367,
+    1349,
+    530
+   ],
+   "text": "both letters."
+  },
+  {
+   "box": [
+    130,
+    3231,
+    1233,
+    3285
+   ],
+   "text": "establish that Nvidia broke U.S. law."
+  },
+  {
+   "box": [
+    130,
+    3138,
+    2255,
+    3205
+   ],
+   "text": "The November letter says itself that the smuggling cases alone don’t"
+  },
+  {
+   "box": [
+    130,
+    3037,
+    2342,
+    3112
+   ],
+   "text": "Public First Action on Feb. 12, 2026, and another $20 million on July 21."
+  },
+  {
+   "box": [
+    130,
+    2936,
+    2272,
+    3011
+   ],
+   "text": "The group is Public First Action. Anthropic announced $20 million for"
+  },
+  {
+   "box": [
+    130,
+    686,
+    1048,
+    758
+   ],
+   "text": "March 5, 2026, to Congress"
+  },
+  {
+   "box": [
+    130,
+    792,
+    1196,
+    897
+   ],
+   "text": "Hands off Anthropic."
+  },
+  {
+   "box": [
+    1530,
+    686,
+    2860,
+    757
+   ],
+   "text": "November 18, to the Justice Department"
+  },
+  {
+   "box": [
+    1530,
+    791,
+    2427,
+    876
+   ],
+   "text": "Go look at Nvidia."
+  },
+  {
+   "box": [
+    130,
+    1922,
+    2176,
+    2013
+   ],
+   "text": "These two run the group that Anthropic funds."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    928,
+    1470,
+    1456
+   ],
+   "name": "the print CUT_m_ask"
+  },
+  {
+   "box": [
+    1530,
+    928,
+    2870,
+    1456
+   ],
+   "name": "the print CUT_n_ask"
+  },
+  {
+   "box": [
+    130,
+    1516,
+    1470,
+    1692
+   ],
+   "name": "the print CUT_m_carson"
+  },
+  {
+   "box": [
+    1530,
+    1516,
+    2870,
+    1692
+   ],
+   "name": "the print CUT_n_carson"
+  },
+  {
+   "box": [
+    130,
+    1708,
+    1470,
+    1884
+   ],
+   "name": "the print CUT_m_stewart"
+  },
+  {
+   "box": [
+    1530,
+    1708,
+    2870,
+    1884
+   ],
+   "name": "the print CUT_n_stewart"
+  },
+  {
+   "box": [
+    130,
+    2063,
+    1470,
+    2239
+   ],
+   "name": "the print CUT_m_hammond"
+  },
+  {
+   "box": [
+    1530,
+    2063,
+    2870,
+    2239
+   ],
+   "name": "the print CUT_n_hammond"
+  },
+  {
+   "box": [
+    130,
+    2255,
+    1470,
+    2431
+   ],
+   "name": "the print CUT_m_manner"
+  },
+  {
+   "box": [
+    1530,
+    2255,
+    2870,
+    2431
+   ],
+   "name": "the print CUT_n_manner"
+  },
+  {
+   "box": [
+    130,
+    2447,
+    1470,
+    2623
+   ],
+   "name": "the print CUT_m_plummer"
+  },
+  {
+   "box": [
+    1530,
+    2447,
+    2870,
+    2623
+   ],
+   "name": "the print CUT_n_plummer"
+  }
+ ],
+ "size": 1
+}

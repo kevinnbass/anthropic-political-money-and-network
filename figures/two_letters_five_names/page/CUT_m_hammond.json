@@ -1,0 +1,35 @@
+{
+ "sha256": "3e2aa377d86b637248ee9baf700605338516fce3304c8b6adcd991cad4bc08cf",
+ "document": "The letter of March 5, 2026 to the heads of the Armed Services Committees, on the page of the Foundation for American Innovation",
+ "box": [
+  58,
+  96,
+  1578,
+  242
+ ],
+ "words": "Samuel Hammond,",
+ "marked_words": "Samuel Hammond,",
+ "marks": [
+  [
+   9,
+   2,
+   1513,
+   143
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1520,
+   146
+  ]
+ ],
+ "row_words": [
+  "Samuel Hammond,"
+ ],
+ "address": "https://www.thefai.org/posts/defense-and-ai-leaders-on-pentagon-s-attack-on-anthropic",
+ "page_sha256": "831bb37ef4d29a7e59d6fa440628c19a46aff7f1641c7dcab2763a0b2a770b5e",
+ "seen": "2026-12-24T07:25:57Z",
+ "how": "as the page shows it, nothing set anew"
+}

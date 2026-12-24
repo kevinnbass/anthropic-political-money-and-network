@@ -1,0 +1,36 @@
+{
+ "sha256": "16d5859b3cb75e4fce1dd168589375ecd8ea4757a9b03eb7dd0cfe0982ea328b",
+ "document": "The letter of November 18, 2026 to the Attorney General, page 3",
+ "box": [
+  803,
+  1235,
+  1987,
+  1388
+ ],
+ "pad": 46,
+ "page": 3,
+ "words": "Morgan Plummer,",
+ "marked_words": "Morgan Plummer,",
+ "marks": [
+  [
+   52,
+   43,
+   1166,
+   205
+  ]
+ ],
+ "rows": [
+  [
+   15,
+   46,
+   1172,
+   199
+  ]
+ ],
+ "row_words": [
+  "Morgan Plummer,"
+ ],
+ "address": "https://ari.us/wp-content/uploads/2026/11/ARI-NatSec-Leaders-DOJ.pdf",
+ "page_sha256": "cd75139f3fba59e34cc7d38472ee5ceb8c5f440d901dd165e6056ef2dd54c010",
+ "how": "Whole words of page 3, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}

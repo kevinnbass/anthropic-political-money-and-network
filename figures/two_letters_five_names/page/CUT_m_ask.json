@@ -1,0 +1,75 @@
+{
+ "sha256": "fab85e0d340b385199f6dfc99a90fbeec2c00728be33449f35c24bbfbefc8c22",
+ "document": "The letter of March 5, 2026 to the heads of the Armed Services Committees, on the page of the Foundation for American Innovation",
+ "box": [
+  64,
+  87,
+  2115,
+  980
+ ],
+ "words": "We further urge Congress to exercise its oversight authority against this inappropriate use of executive authority against Anthropic,",
+ "marked_words": "against this inappropriate use of executive authority against Anthropic,",
+ "marks": [
+  [
+   6,
+   386,
+   2011,
+   508
+  ],
+  [
+   6,
+   578,
+   1684,
+   700
+  ],
+  [
+   6,
+   770,
+   677,
+   890
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1781,
+   127
+  ],
+  [
+   0,
+   192,
+   1959,
+   319
+  ],
+  [
+   0,
+   384,
+   2051,
+   511
+  ],
+  [
+   0,
+   576,
+   1724,
+   703
+  ],
+  [
+   0,
+   768,
+   683,
+   893
+  ]
+ ],
+ "row_words": [
+  "We further urge Congress to",
+  "exercise its oversight authority",
+  "against this inappropriate use of",
+  "executive authority against",
+  "Anthropic,"
+ ],
+ "address": "https://www.thefai.org/posts/defense-and-ai-leaders-on-pentagon-s-attack-on-anthropic",
+ "page_sha256": "831bb37ef4d29a7e59d6fa440628c19a46aff7f1641c7dcab2763a0b2a770b5e",
+ "seen": "2026-12-24T07:26:26Z",
+ "how": "as the page shows it, nothing set anew"
+}

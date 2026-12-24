@@ -1,0 +1,36 @@
+{
+ "sha256": "6db04307b6ae915c269f3a48bb9fb7beec91c754192ca51f3b22b63e4b143ef3",
+ "document": "The letter of November 18, 2026 to the Attorney General, page 2",
+ "box": [
+  803,
+  7353,
+  1827,
+  7505
+ ],
+ "pad": 46,
+ "page": 2,
+ "words": "Randy Manner,",
+ "marked_words": "Randy Manner,",
+ "marks": [
+  [
+   52,
+   42,
+   1005,
+   204
+  ]
+ ],
+ "rows": [
+  [
+   15,
+   46,
+   1012,
+   198
+  ]
+ ],
+ "row_words": [
+  "Randy Manner,"
+ ],
+ "address": "https://ari.us/wp-content/uploads/2026/11/ARI-NatSec-Leaders-DOJ.pdf",
+ "page_sha256": "cd75139f3fba59e34cc7d38472ee5ceb8c5f440d901dd165e6056ef2dd54c010",
+ "how": "Whole words of page 2, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}

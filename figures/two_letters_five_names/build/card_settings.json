@@ -1,0 +1,74 @@
+{
+ "card": {
+  "title": [
+   "Five people signed",
+   "both letters."
+  ],
+  "under": "",
+  "foot_size": 66,
+  "foot": [
+   "The group is Public First Action. Anthropic announced $20 million for",
+   "Public First Action on Feb. 12, 2026, and another $20 million on July 21.",
+   "The November letter says itself that the smuggling cases alone don't",
+   "establish that Nvidia broke U.S. law."
+  ]
+ },
+ "picture": {
+  "kind": "letters",
+  "table": "signers",
+  "tables": [
+   "signers"
+  ],
+  "who": "name",
+  "both": [
+   "2026-03-05",
+   "2026-11-18"
+  ],
+  "high": 3400,
+  "title_size": 220,
+  "after": 2,
+  "sides": [
+   {
+    "day": "March 5, 2026, to Congress",
+    "to": [
+     "Hands off Anthropic."
+    ],
+    "tone": "company",
+    "cut": "CUT_m_ask"
+   },
+   {
+    "day": "November 18, to the Justice Department",
+    "to": [
+     "Go look at Nvidia."
+    ],
+    "tone": "other",
+    "cut": "CUT_n_ask"
+   }
+  ],
+  "names": [
+   {
+    "key": "carson",
+    "name": "Brad Carson"
+   },
+   {
+    "key": "stewart",
+    "name": "Chris Stewart"
+   },
+   {
+    "key": "hammond",
+    "name": "Samuel Hammond"
+   },
+   {
+    "key": "manner",
+    "name": "Randy Manner"
+   },
+   {
+    "key": "plummer",
+    "name": "Morgan Plummer"
+   }
+  ],
+  "tie": [
+   "These two run the group that Anthropic funds."
+  ]
+ }
+}

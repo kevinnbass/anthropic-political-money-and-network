@@ -1,0 +1,35 @@
+{
+ "sha256": "066bf1464fdd8e3b251872d983b23056de47cd1ddcd98cfe806005e1dea8f272",
+ "document": "The letter of March 5, 2026 to the heads of the Armed Services Committees, on the page of the Foundation for American Innovation",
+ "box": [
+  58,
+  96,
+  1471,
+  254
+ ],
+ "words": "Morgan Plummer,",
+ "marked_words": "Morgan Plummer,",
+ "marks": [
+  [
+   9,
+   2,
+   1406,
+   155
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1413,
+   158
+  ]
+ ],
+ "row_words": [
+  "Morgan Plummer,"
+ ],
+ "address": "https://www.thefai.org/posts/defense-and-ai-leaders-on-pentagon-s-attack-on-anthropic",
+ "page_sha256": "831bb37ef4d29a7e59d6fa440628c19a46aff7f1641c7dcab2763a0b2a770b5e",
+ "seen": "2026-12-24T07:26:05Z",
+ "how": "as the page shows it, nothing set anew"
+}
