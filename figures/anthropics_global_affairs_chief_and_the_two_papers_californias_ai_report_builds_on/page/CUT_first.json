@@ -1,0 +1,32 @@
+{
+ "sha256": "cb457edde1e79a159f8d7ea8c48123d2d4917ade2d856b2bc5e33bb79955ad28",
+ "box": null,
+ "document": "California Government Operations Agency, AI Safety in 2026 and Beyond, November 16, 2026, page 5 as printed, footnote 8",
+ "words": "California’s approach builds on Rishi Bommasani,",
+ "marked_words": null,
+ "marks": [],
+ "rows": [
+  [
+   0,
+   0,
+   4309,
+   182
+  ]
+ ],
+ "row_words": [
+  "California’s approach builds on Rishi Bommasani,"
+ ],
+ "address": "https://www.govops.ca.gov/wp-content/uploads/sites/11/2026/11/FINAL_-AI-Safety-in-2026-and-Beyond-v2.pdf",
+ "page_sha256": "b6c2197fefb0357b6ad254b8c9604e334b81447580a98c4dba9866d18581ec88",
+ "how": "whole words of one line of the PDF, rendered at 1296 dots an inch, nothing set anew",
+ "page": 6,
+ "places": [
+  [
+   1384,
+   11221,
+   5693,
+   11403
+  ]
+ ],
+ "left_out_after": null
+}

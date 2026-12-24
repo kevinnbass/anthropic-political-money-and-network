@@ -1,0 +1,39 @@
+{
+ "sha256": "b6ec059ba788727fdd17a979df33ceb2c07e5a019be785cb932dfac83fc67de8",
+ "box": null,
+ "document": "Carnegie Endowment, Trust but Verify: Implementing Frontier AI Policy in California and Beyond, November 10, 2026, page iv",
+ "words": "*** Work completed at Carnegie Endowment for International Peace, now at Anthropic",
+ "marked_words": "now at Anthropic",
+ "marks": [
+  [
+   3420,
+   0,
+   4296,
+   136
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   4309,
+   136
+  ]
+ ],
+ "row_words": [
+  "*** Work completed at Carnegie Endowment for International Peace, now at Anthropic"
+ ],
+ "address": "https://assets.carnegieendowment.org/files/FrontierAI-v8.pdf",
+ "page_sha256": "6ab32b08ec41e4c7084baff01a776b187b47407165dfe4ddcf877138c3efc35b",
+ "how": "whole words of one line of the PDF, rendered at 1296 dots an inch, nothing set anew",
+ "page": 5,
+ "places": [
+  [
+   1105,
+   11326,
+   5414,
+   11462
+  ]
+ ],
+ "left_out_after": null
+}

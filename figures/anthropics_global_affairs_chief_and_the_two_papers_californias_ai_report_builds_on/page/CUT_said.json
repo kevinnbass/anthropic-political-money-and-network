@@ -1,0 +1,83 @@
+{
+ "sha256": "e8282269899fe51e5f2aa0ba328347b315988ef9751beb2426569fbb3b73dc2d",
+ "box": null,
+ "document": "The Center Square, November 23, 2026, on the page of 860 AM The Answer",
+ "words": "“We are encouraged to see the governor’s report move the conversation forward, including in key areas like independent evaluations of model development,” said Tino Cuéllar, the chief global affairs officer at Anthropic, the company that runs the popular AI chatbot Claude.",
+ "marked_words": "the chief global affairs officer at Anthropic,",
+ "marks": [
+  [
+   734,
+   328,
+   3170,
+   466
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   4578,
+   138
+  ],
+  [
+   0,
+   164,
+   4531,
+   302
+  ],
+  [
+   0,
+   328,
+   4482,
+   466
+  ],
+  [
+   0,
+   492,
+   1749,
+   630
+  ]
+ ],
+ "row_words": [
+  "“We are encouraged to see the governor’s report move the conversation forward,",
+  "including in key areas like independent evaluations of model development,” said",
+  "Tino Cuéllar, the chief global affairs officer at Anthropic, the company that runs",
+  "the popular AI chatbot Claude."
+ ],
+ "places": [
+  [
+   66,
+   56,
+   4644,
+   194
+  ],
+  [
+   66,
+   248,
+   4597,
+   386
+  ],
+  [
+   66,
+   440,
+   4548,
+   578
+  ],
+  [
+   66,
+   632,
+   1815,
+   770
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://860amtheanswer.com/news/regional/14e7538e-9bd3-497d-9f44-e2946b6b5d8f",
+ "page_sha256": "b3df068780a0227298d12856ffad2fb4a2b0625f26f8b22c67ef623dc01b4b3f",
+ "how": "whole sentences of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-24T22:22:49Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

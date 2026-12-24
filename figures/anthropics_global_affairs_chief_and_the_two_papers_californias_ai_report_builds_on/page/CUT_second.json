@@ -1,0 +1,39 @@
+{
+ "sha256": "f46debd0635a68053f9078ecd273e2d8787f826754bf5a17c81c29e794436b88",
+ "box": null,
+ "document": "California Government Operations Agency, AI Safety in 2026 and Beyond, November 16, 2026, page 5 as printed, footnote 8",
+ "words": "Scott R. Singer et al., Trust but Verify:",
+ "marked_words": "et al.,",
+ "marks": [
+  [
+   1295,
+   0,
+   1799,
+   185
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3161,
+   185
+  ]
+ ],
+ "row_words": [
+  "Scott R. Singer et al., Trust but Verify:"
+ ],
+ "address": "https://www.govops.ca.gov/wp-content/uploads/sites/11/2026/11/FINAL_-AI-Safety-in-2026-and-Beyond-v2.pdf",
+ "page_sha256": "b6c2197fefb0357b6ad254b8c9604e334b81447580a98c4dba9866d18581ec88",
+ "how": "whole words of one line of the PDF, rendered at 1296 dots an inch, nothing set anew",
+ "page": 6,
+ "places": [
+  [
+   1274,
+   11992,
+   4435,
+   12177
+  ]
+ ],
+ "left_out_after": null
+}

@@ -1,0 +1,27 @@
+id	source_id	who	words
+Q1	S1	the state's report	California must build on its pioneering AI policy approach.
+Q2	S1	the state's report	California's approach builds on Rishi Bommasani, Scott R. Singer, et al., The California Report on Frontier AI Policy (Joint California Policy Working Group on AI Frontier Models, June 17, 2025)
+Q3	S1	the state's report	and Scott R. Singer et al., Trust but Verify: Implementing Frontier AI Policy in California and Beyond (Carnegie Endowment for International Peace, November 10, 2026)
+Q4	S1	the state's report	who played a central role in the conception, research, and drafting of this report
+Q5	S1	the state's report	All of these individuals participated in their personal, individual scholarly capacity.
+Q6	S1	the state's report	we recommend that the legislature require the use of licensed IVOs for all large frontier developers
+Q7	S5	Assembly committee	This bill seeks to implement the recommendations of the Working Group Report.
+Q8	S6	Anthropic	by selecting members of Anthropic's Board of Directors
+Q9	S6	Anthropic	an independent body designed to help Anthropic achieve its public benefit mission
+Q10	S8	Anthropic	will join Anthropic as its first Chief Global Affairs Officer, leading the company's work on policy, strategic international engagement, and government relationships worldwide.
+Q11	S8	Anthropic	co-led California's Frontier AI Working Group
+Q12	S9	Reuters	study co-led by Cuéllar also informed the passage of SB 53
+Q13	S3	Trust but Verify	Work completed at Carnegie Endowment for International Peace, now at Anthropic
+Q14	S4	Trust but Verify	Former Carnegie President (2021-2026)
+Q15	S3	Trust but Verify	Carnegie does not take institutional positions on public policy issues
+Q16	S3	Trust but Verify	Requiring that safety assessments be conducted by IVOs would help incentivize the market for AI assessments
+Q17	S3	Trust but Verify	California can consider phasing in rules to require safety assessments and audits for frontier safety risks, and to require that such assessments must be conducted by IVOs.
+Q18	S3	Trust but Verify	Anthropic subsequently reviewed its cybersecurity transcripts and discovered three cases in which its models gained unauthorized access
+Q19	S3	Trust but Verify	commercial relationships with AI developers that create conflicts of interest, such as Accenture's partnership with Anthropic
+Q20	S12	Tino Cuéllar	We are encouraged to see the governor's report move the conversation forward, including in key areas like independent evaluations of model development,
+Q21	S12	The Center Square	Cuéllar did not respond to a question from The Center Square about the kill switch proposal.
+Q22	S11	CalMatters	A June 2025 expert panel report also concluded that in order to balance innovation and safety, the AI industry needs evaluations by an independent, outside party
+Q23	S11	CalMatters	according to the company's chief global affairs officer, Tino Cuéllar.
+Q24	S10	Anthropic, by Reuters	false sense of reassurance
+Q25	S13	Matthew Yotko	Its authors include Tino Cuéllar and Scott Singer, who co-led and co-wrote the 2025 California Report on Frontier AI Policy.
+Q26	S14	Anthropic	We believe embedded evaluation should be required across the industry, and we urge policymakers to pass such laws in 2027.

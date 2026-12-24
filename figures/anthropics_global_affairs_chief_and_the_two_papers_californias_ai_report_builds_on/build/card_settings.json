@@ -1,0 +1,85 @@
+{
+ "card": {
+  "title": [
+   "He helped write the papers that",
+   "California's AI report builds on.",
+   "Then he praised the report, for Anthropic."
+  ],
+  "under": "",
+  "foot_size": 54,
+  "foot": [
+   "\"Et al.\" is Latin for \"and others\", and it's how footnotes work. Three people led the first",
+   "paper and 13 wrote the second, Tino Cuéllar is one of them both times. The second",
+   "paper says that he did his part while he was still at Carnegie. In August Anthropic hired",
+   "him. Nothing shows that he had a part in the state's report. Sources: California",
+   "Government Operations Agency, Carnegie Endowment, The Center Square."
+  ]
+ },
+ "picture": {
+  "kind": "etal",
+  "table": "the_108_footnotes",
+  "tables": [
+   "the_108_footnotes"
+  ],
+  "high": 3270,
+  "title_size": 120,
+  "columns": {
+   "number": "footnote",
+   "cites": "cites_trust_but_verify"
+  },
+  "row_after": 2,
+  "boxes": [
+   {
+    "day": "Nov. 10",
+    "over": "Carnegie's paper on California's AI law, among the authors:",
+    "cuts": [
+     {
+      "cut": "CUT_name",
+      "size": 0.6
+     },
+     {
+      "cut": "CUT_star",
+      "size": 0.6
+     }
+    ]
+   },
+   {
+    "day": "Nov. 16",
+    "over": "California's AI report, footnote 8:",
+    "cuts": [
+     {
+      "cut": "CUT_first",
+      "size": 0.54
+     },
+     {
+      "cut": "CUT_first_b",
+      "size": 0.54,
+      "tail": "[...]"
+     },
+     {
+      "cut": "CUT_second",
+      "size": 0.54
+     },
+     {
+      "cut": "CUT_second_b",
+      "size": 0.54
+     }
+    ]
+   },
+   {
+    "day": "Nov. 23",
+    "over": "The Center Square on that report:",
+    "cuts": [
+     {
+      "cut": "CUT_said",
+      "size": 0.55
+     }
+    ]
+   }
+  ],
+  "count": [
+   "14 of the report's 108 footnotes cite the second paper, more than any other.",
+   "His name stands on none of the report's 85 pages."
+  ]
+ }
+}

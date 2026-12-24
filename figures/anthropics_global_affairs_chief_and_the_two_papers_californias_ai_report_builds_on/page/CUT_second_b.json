@@ -1,0 +1,32 @@
+{
+ "sha256": "6012eb3245a094ce640837f8fe8e70aa630d82fb367d920537c9d1eed8ee9670",
+ "box": null,
+ "document": "California Government Operations Agency, AI Safety in 2026 and Beyond, November 16, 2026, page 5 as printed, footnote 8",
+ "words": "Implementing Frontier AI Policy in California and Beyond",
+ "marked_words": null,
+ "marks": [],
+ "rows": [
+  [
+   0,
+   0,
+   4928,
+   185
+  ]
+ ],
+ "row_words": [
+  "Implementing Frontier AI Policy in California and Beyond"
+ ],
+ "address": "https://www.govops.ca.gov/wp-content/uploads/sites/11/2026/11/FINAL_-AI-Safety-in-2026-and-Beyond-v2.pdf",
+ "page_sha256": "b6c2197fefb0357b6ad254b8c9604e334b81447580a98c4dba9866d18581ec88",
+ "how": "whole words of one line of the PDF, rendered at 1296 dots an inch, nothing set anew",
+ "page": 6,
+ "places": [
+  [
+   4442,
+   11992,
+   9370,
+   12177
+  ]
+ ],
+ "left_out_after": "(Carnegie Endowment for International Peace, November 10, 2026),"
+}

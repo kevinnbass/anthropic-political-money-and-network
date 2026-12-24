@@ -1,0 +1,343 @@
+{
+ "card": {
+  "boxes": [
+   {
+    "cuts": [
+     {
+      "cut": "CUT_name",
+      "marks": [
+       [
+        2229,
+        0,
+        3132,
+        164
+       ]
+      ],
+      "size": 0.6,
+      "tail": "",
+      "words": "Mariano-Florentino (Tino) Cuéllar***"
+     },
+     {
+      "cut": "CUT_star",
+      "marks": [
+       [
+        3420,
+        0,
+        4296,
+        136
+       ]
+      ],
+      "size": 0.6,
+      "tail": "",
+      "words": "*** Work completed at Carnegie Endowment for International Peace, now at Anthropic"
+     }
+    ],
+    "day": "Nov. 10",
+    "over": "Carnegie’s paper on California’s AI law, among the authors:"
+   },
+   {
+    "cuts": [
+     {
+      "cut": "CUT_first",
+      "marks": [],
+      "size": 0.54,
+      "tail": "",
+      "words": "California’s approach builds on Rishi Bommasani,"
+     },
+     {
+      "cut": "CUT_first_b",
+      "marks": [
+       [
+        1344,
+        0,
+        1849,
+        185
+       ]
+      ],
+      "size": 0.54,
+      "tail": "[...]",
+      "words": "Scott R. Singer, et al.,"
+     },
+     {
+      "cut": "CUT_second",
+      "marks": [
+       [
+        1295,
+        0,
+        1799,
+        185
+       ]
+      ],
+      "size": 0.54,
+      "tail": "",
+      "words": "Scott R. Singer et al., Trust but Verify:"
+     },
+     {
+      "cut": "CUT_second_b",
+      "marks": [],
+      "size": 0.54,
+      "tail": "",
+      "words": "Implementing Frontier AI Policy in California and Beyond"
+     }
+    ],
+    "day": "Nov. 16",
+    "over": "California’s AI report, footnote 8:"
+   },
+   {
+    "cuts": [
+     {
+      "cut": "CUT_said",
+      "marks": [
+       [
+        734,
+        328,
+        3170,
+        466
+       ]
+      ],
+      "size": 0.55,
+      "tail": "",
+      "words": "“We are encouraged to see the governor’s report move the conversation forward, including in key areas like independent evaluations of model development,” said Tino Cuéllar, the chief global affairs officer at Anthropic, the company that runs the popular AI chatbot Claude."
+     }
+    ],
+    "day": "Nov. 23",
+    "over": "The Center Square on that report:"
+   }
+  ],
+  "count": [
+   "14 of the report’s 108 footnotes cite the second paper, more than any other.",
+   "His name stands on none of the report’s 85 pages."
+  ],
+  "foot": [
+   "“Et al.” is Latin for “and others”, and it’s how footnotes work. Three people led the first",
+   "paper and 13 wrote the second, Tino Cuéllar is one of them both times. The second",
+   "paper says that he did his part while he was still at Carnegie. In August Anthropic hired",
+   "him. Nothing shows that he had a part in the state’s report. Sources: California",
+   "Government Operations Agency, Carnegie Endowment, The Center Square."
+  ],
+  "high": 3270,
+  "hits": [
+   8,
+   12,
+   32,
+   33,
+   34,
+   36,
+   46,
+   56,
+   62,
+   63,
+   65,
+   85,
+   88,
+   89
+  ],
+  "kind": "etal",
+  "notes": 108,
+  "row_after": 2,
+  "title": [
+   "He helped write the papers that",
+   "California’s AI report builds on.",
+   "Then he praised the report, for Anthropic."
+  ],
+  "title_size": 120,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1867,
+    237
+   ],
+   "text": "He helped write the papers that"
+  },
+  {
+   "box": [
+    130,
+    271,
+    1813,
+    384
+   ],
+   "text": "California’s AI report builds on."
+  },
+  {
+   "box": [
+    130,
+    418,
+    2410,
+    530
+   ],
+   "text": "Then he praised the report, for Anthropic."
+  },
+  {
+   "box": [
+    130,
+    3087,
+    2485,
+    3155
+   ],
+   "text": "Government Operations Agency, Carnegie Endowment, The Center Square."
+  },
+  {
+   "box": [
+    130,
+    2993,
+    2543,
+    3061
+   ],
+   "text": "him. Nothing shows that he had a part in the state’s report. Sources: California"
+  },
+  {
+   "box": [
+    130,
+    2899,
+    2814,
+    2967
+   ],
+   "text": "paper says that he did his part while he was still at Carnegie. In August Anthropic hired"
+  },
+  {
+   "box": [
+    130,
+    2805,
+    2717,
+    2873
+   ],
+   "text": "paper and 13 wrote the second, Tino Cuéllar is one of them both times. The second"
+  },
+  {
+   "box": [
+    130,
+    2712,
+    2755,
+    2779
+   ],
+   "text": "“Et al.” is Latin for “and others”, and it’s how footnotes work. Three people led the first"
+  },
+  {
+   "box": [
+    130,
+    592,
+    363,
+    646
+   ],
+   "text": "Nov. 10"
+  },
+  {
+   "box": [
+    393,
+    595,
+    2054,
+    658
+   ],
+   "text": "Carnegie’s paper on California’s AI law, among the authors:"
+  },
+  {
+   "box": [
+    130,
+    1004,
+    361,
+    1058
+   ],
+   "text": "Nov. 16"
+  },
+  {
+   "box": [
+    391,
+    1007,
+    1302,
+    1070
+   ],
+   "text": "California’s AI report, footnote 8:"
+  },
+  {
+   "box": [
+    1195,
+    1268,
+    1283,
+    1332
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    130,
+    1704,
+    2395,
+    1766
+   ],
+   "text": "14 of the report’s 108 footnotes cite the second paper, more than any other."
+  },
+  {
+   "box": [
+    130,
+    1913,
+    1568,
+    1976
+   ],
+   "text": "His name stands on none of the report’s 85 pages."
+  },
+  {
+   "box": [
+    130,
+    2026,
+    376,
+    2081
+   ],
+   "text": "Nov. 23"
+  },
+  {
+   "box": [
+    406,
+    2029,
+    1371,
+    2092
+   ],
+   "text": "The Center Square on that report:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    676,
+    2870,
+    950
+   ],
+   "name": "the box of Nov. 10",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    1088,
+    2870,
+    1648
+   ],
+   "name": "the box of Nov. 16",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    1784,
+    2870,
+    1884
+   ],
+   "name": "the footnotes"
+  },
+  {
+   "box": [
+    130,
+    2110,
+    2870,
+    2516
+   ],
+   "name": "the box of Nov. 23",
+   "under": true
+  }
+ ],
+ "size": 1
+}
