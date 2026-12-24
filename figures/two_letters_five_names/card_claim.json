@@ -1,0 +1,270 @@
+{
+ "card": {
+  "foot": [
+   "The client is AI Policy Network. It paid the firm, Skyline Capitol, $45,000 for",
+   "January to March 2026. We know of no rule that you have to put that on a letter.",
+   "Report: lda.gov, filed April 13, 2026."
+  ],
+  "high": 3290,
+  "kind": "titles",
+  "papers": [
+   {
+    "cuts": [
+     {
+      "cut": "CUT_sign",
+      "marks": [
+       [
+        897,
+        2,
+        2283,
+        139
+       ]
+      ],
+      "rows": [
+       [
+        0,
+        0,
+        2289,
+        141
+       ],
+       [
+        0,
+        192,
+        2274,
+        333
+       ]
+      ],
+      "size": 1.12,
+      "words": "Chris Stewart, Former Congressman, Utah’s Second Congressional District"
+     }
+    ],
+    "label": [
+     "On the letter for Anthropic, March 5, 2026:"
+    ]
+   },
+   {
+    "cuts": [
+     {
+      "cut": "CUT_who",
+      "marks": [
+       [
+        1701,
+        2,
+        2026,
+        92
+       ]
+      ],
+      "rows": [
+       [
+        0,
+        0,
+        2294,
+        94
+       ],
+       [
+        0,
+        120,
+        398,
+        194
+       ]
+      ],
+      "size": 1.08,
+      "words": "18. Name of each individual who acted as a lobbyist in this issue area"
+     },
+     {
+      "cut": "CUT_row",
+      "marks": [
+       [
+        20,
+        107,
+        236,
+        209
+       ],
+       [
+        606,
+        107,
+        907,
+        209
+       ]
+      ],
+      "rows": [
+       [
+        0,
+        0,
+        2384,
+        328
+       ]
+      ],
+      "size": 1.08,
+      "words": "Chris Stewart Former US Congressman 2013-2023"
+     }
+    ],
+    "label": [
+     "On a lobbying report for the same quarter:"
+    ]
+   },
+   {
+    "cuts": [
+     {
+      "cut": "CUT_issue",
+      "marks": [
+       [
+        387,
+        242,
+        1736,
+        335
+       ],
+       [
+        0,
+        362,
+        1197,
+        455
+       ]
+      ],
+      "rows": [
+       [
+        0,
+        0,
+        1446,
+        97
+       ],
+       [
+        0,
+        120,
+        1720,
+        217
+       ],
+       [
+        0,
+        240,
+        1742,
+        337
+       ],
+       [
+        0,
+        360,
+        1203,
+        457
+       ]
+      ],
+      "size": 1.08,
+      "words": "Issues regarding the awareness of the opportunities and risks of transformative AI, including extreme risks to public safety from uncontrolled superintelligence."
+     }
+    ],
+    "label": [
+     "What the lobbying was about, by the report:"
+    ]
+   }
+  ],
+  "title": [
+   "Former congressman on the letter.",
+   "Lobbyist on the form."
+  ],
+  "title_size": 164,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2724,
+    280
+   ],
+   "text": "Former congressman on the letter."
+  },
+  {
+   "box": [
+    130,
+    314,
+    1735,
+    469
+   ],
+   "text": "Lobbyist on the form."
+  },
+  {
+   "box": [
+    130,
+    3107,
+    1217,
+    3175
+   ],
+   "text": "Report: lda.gov, filed April 13, 2026."
+  },
+  {
+   "box": [
+    130,
+    3013,
+    2611,
+    3081
+   ],
+   "text": "January to March 2026. We know of no rule that you have to put that on a letter."
+  },
+  {
+   "box": [
+    130,
+    2912,
+    2464,
+    2987
+   ],
+   "text": "The client is AI Policy Network. It paid the firm, Skyline Capitol, $45,000 for"
+  },
+  {
+   "box": [
+    130,
+    573,
+    1912,
+    661
+   ],
+   "text": "On the letter for Anthropic, March 5, 2026:"
+  },
+  {
+   "box": [
+    130,
+    1205,
+    1902,
+    1294
+   ],
+   "text": "On a lobbying report for the same quarter:"
+  },
+  {
+   "box": [
+    130,
+    2096,
+    1975,
+    2185
+   ],
+   "text": "What the lobbying was about, by the report:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    697,
+    2870,
+    1113
+   ],
+   "name": "the print CUT_sign"
+  },
+  {
+   "box": [
+    130,
+    1330,
+    2870,
+    2004
+   ],
+   "name": "the print CUT_who"
+  },
+  {
+   "box": [
+    130,
+    2221,
+    2870,
+    2765
+   ],
+   "name": "the print CUT_issue"
+  }
+ ],
+ "size": 1
+}

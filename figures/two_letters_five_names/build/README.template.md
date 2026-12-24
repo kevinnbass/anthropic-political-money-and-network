@@ -37,6 +37,12 @@ Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and an
 - **Morgan Plummer, Americans for Responsible Innovation.** The group's statement of [March 5, 2026]({a:R1}), the day of the first letter, quotes "{q:R1}". The same statement says: "{q:R2}". The November letter prints the role.
 - **Samuel Hammond, Americans for Responsible Innovation.** Samuel Hammond is one of six people under "{q:T1}" on [the group's team page]({a:T1}), in a copy saved on Nov. 25, 2026. We have no copy from March, so the table does not say it for March.
 
+## The same quarter, two papers
+
+On the March letter stands "{q:M8}". The [lobbying report for January to March 2026]({a:L2}), filed on April 13, 2026, has a list with the heading "{q:L2}". Three names stand on it, and one row says: "{q:L3}". The issue on it: "{q:L4}" The client, AI Policy Network, paid the firm $45,000 for the quarter. We know of no rule that says a signer has to put such work on a letter.
+
+![Three cuts under one another: Chris Stewart's signature on the letter of March 5, 2026, as former congressman, line 18 of a lobbying report for the same quarter with Chris Stewart's name in the list of lobbyists, and what the lobbying was about by that report](CARD_CLAIM.png)
+
 ## What each letter asks for
 
 **March 5, 2026**, to Chairman Wicker, Ranking Member Reed, Chairman Rogers and Ranking Member Smith, [the letter]({a:M1}). The request on Anthropic, with the sentence before and the sentence after:

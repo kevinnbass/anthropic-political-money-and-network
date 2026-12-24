@@ -1,0 +1,62 @@
+{
+ "sha256": "92d45f4f3840bfe22c4788eb0ab5c197dc2a8acbbc703f7ea59636f748fe7a87",
+ "document": "Lobbying report of Skyline Capitol LLC for AI Policy Network Inc., first quarter of 2026, filed April 13, 2026, line 16",
+ "box": [
+  72,
+  60,
+  1814,
+  517
+ ],
+ "words": "Issues regarding the awareness of the opportunities and risks of transformative AI, including extreme risks to public safety from uncontrolled superintelligence.",
+ "marked_words": "extreme risks to public safety from uncontrolled superintelligence.",
+ "marks": [
+  [
+   387,
+   242,
+   1736,
+   335
+  ],
+  [
+   0,
+   362,
+   1197,
+   455
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1446,
+   97
+  ],
+  [
+   0,
+   120,
+   1720,
+   217
+  ],
+  [
+   0,
+   240,
+   1742,
+   337
+  ],
+  [
+   0,
+   360,
+   1203,
+   457
+  ]
+ ],
+ "row_words": [
+  "Issues regarding the awareness of the",
+  "opportunities and risks of transformative AI,",
+  "including extreme risks to public safety from",
+  "uncontrolled superintelligence."
+ ],
+ "address": "https://lda.gov/filings/public/filing/42b4acde-36b6-4c17-8c9d-4f80c363d76d/print/",
+ "page_sha256": "ad8993e1d59b54a9c7797a9ed69fbdf8a8532c29e4b09db0c7f6afed9a37081a",
+ "seen": "2026-12-24T07:56:21Z",
+ "how": "as the page shows it in a narrow window, nothing set anew"
+}

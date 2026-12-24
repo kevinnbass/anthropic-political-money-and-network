@@ -1,0 +1,68 @@
+{
+ "card": {
+  "title": [
+   "Former congressman on the letter.",
+   "Lobbyist on the form."
+  ],
+  "under": "",
+  "foot_size": 66,
+  "foot": [
+   "The client is AI Policy Network. It paid the firm, Skyline Capitol, $45,000 for",
+   "January to March 2026. We know of no rule that you have to put that on a letter.",
+   "Report: lda.gov, filed April 13, 2026."
+  ]
+ },
+ "picture": {
+  "kind": "titles",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "high": 3290,
+  "title_size": 164,
+  "words": "words",
+  "row_of": {
+   "CUT_sign": "M8",
+   "CUT_who": "L2",
+   "CUT_row": "L3",
+   "CUT_issue": "L4"
+  },
+  "papers": [
+   {
+    "label": [
+     "On the letter for Anthropic, March 5, 2026:"
+    ],
+    "cuts": [
+     "CUT_sign"
+    ],
+    "sizes": [
+     1.12
+    ]
+   },
+   {
+    "label": [
+     "On a lobbying report for the same quarter:"
+    ],
+    "cuts": [
+     "CUT_who",
+     "CUT_row"
+    ],
+    "sizes": [
+     1.08,
+     1.08
+    ]
+   },
+   {
+    "label": [
+     "What the lobbying was about, by the report:"
+    ],
+    "cuts": [
+     "CUT_issue"
+    ],
+    "sizes": [
+     1.08
+    ]
+   }
+  ]
+ }
+}

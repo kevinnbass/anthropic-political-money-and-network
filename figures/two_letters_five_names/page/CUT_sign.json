@@ -1,0 +1,42 @@
+{
+ "sha256": "784cedcba33d2dfb4eedeae3a60b35cc3cfd1174f5196d2846255d70de3189f3",
+ "document": "The letter of March 5, 2026 to the heads of the Armed Services Committees, on the page of the Foundation for American Innovation",
+ "box": [
+  72,
+  68,
+  2361,
+  401
+ ],
+ "words": "Chris Stewart, Former Congressman, Utah’s Second Congressional District",
+ "marked_words": "Former Congressman,",
+ "marks": [
+  [
+   897,
+   2,
+   2283,
+   139
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2289,
+   141
+  ],
+  [
+   0,
+   192,
+   2274,
+   333
+  ]
+ ],
+ "row_words": [
+  "Chris Stewart, Former Congressman,",
+  "Utah’s Second Congressional District"
+ ],
+ "address": "https://www.thefai.org/posts/defense-and-ai-leaders-on-pentagon-s-attack-on-anthropic",
+ "page_sha256": "831bb37ef4d29a7e59d6fa440628c19a46aff7f1641c7dcab2763a0b2a770b5e",
+ "seen": "2026-12-24T07:56:21Z",
+ "how": "as the page shows it in a narrow window, nothing set anew"
+}

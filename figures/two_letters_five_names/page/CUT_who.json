@@ -1,0 +1,42 @@
+{
+ "sha256": "a895d31e61b8228f1d6af8b4f600e9984f5e292a09314b58e24a6ab1db853cf7",
+ "document": "Lobbying report of Skyline Capitol LLC for AI Policy Network Inc., first quarter of 2026, filed April 13, 2026, line 18",
+ "box": [
+  56,
+  52,
+  2350,
+  246
+ ],
+ "words": "18. Name of each individual who acted as a lobbyist in this issue area",
+ "marked_words": "lobbyist",
+ "marks": [
+  [
+   1701,
+   2,
+   2026,
+   92
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2294,
+   94
+  ],
+  [
+   0,
+   120,
+   398,
+   194
+  ]
+ ],
+ "row_words": [
+  "18. Name of each individual who acted as a lobbyist in this",
+  "issue area"
+ ],
+ "address": "https://lda.gov/filings/public/filing/42b4acde-36b6-4c17-8c9d-4f80c363d76d/print/",
+ "page_sha256": "ad8993e1d59b54a9c7797a9ed69fbdf8a8532c29e4b09db0c7f6afed9a37081a",
+ "seen": "2026-12-24T08:01:00Z",
+ "how": "as the page shows it in a narrow window, nothing set anew"
+}

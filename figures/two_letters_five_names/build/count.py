@@ -70,6 +70,9 @@ lda.sort(key=lambda x:x['dt_posted'])
 for x in lda:
     if x['registrant']['name']!='SKYLINE CAPITOL LLC' or x['client']['name']!='AI POLICY NETWORK INC.' or not any((z['lobbyist']['first_name'],z['lobbyist']['last_name'])==('CHRIS','STEWART') for a in x['lobbying_activities'] for z in a['lobbyists']): bad('a lobbying report without Chris Stewart')
     if 'L1' in Q and not any(Q['L1']['words']==a['description'] for a in x['lobbying_activities']): bad('the sentence of the lobbying reports')
+q1=[x for x in lda if (x['filing_year'],x['filing_period'],x['filing_type'])==(2026,'first_quarter','Q1')]
+if len(q1)!=1 or q1[0]['income']!='45000.00' or q1[0]['dt_posted'][:10]!='2026-04-13' or q1[0]['filing_uuid'] not in S.get('L2',{'address':''})['address'] or len(q1[0]['lobbying_activities'])!=1 or q1[0]['lobbying_activities'][0]['description']!=Q.get('L4',{}).get('words') or len(q1[0]['lobbying_activities'][0]['lobbyists'])!=3 or Q.get('L3',{}).get('words') not in [z['lobbyist']['first_name'].title()+' '+z['lobbyist']['last_name'].title()+' '+(z['covered_position'] or '') for z in q1[0]['lobbying_activities'][0]['lobbyists']]: bad('the lobbying report of the first quarter of 2026')
+if Q.get('L2',{}).get('words')!='18. Name of each individual who acted as a lobbyist in this issue area': bad('line 18 of the form')
 if not any((x['filing_year'],x['filing_period'])==(2026,'first_quarter') for x in lda) or (lda[-1]['filing_year'],lda[-1]['filing_period'])!=(2026,'third_quarter'): bad('the quarters of the lobbying reports')
 # the two tables that are computed
 five=[['name','march_words','november_words']]+[[n,by[MAR,n]['words'],by[NOV,n]['words']] for n in FIVE]
@@ -111,7 +114,7 @@ for n,t in TAB.items():
     if len(got)!=len(t): bad(f'{n}: {len(got)-1} rows and not {len(t)-1}')
     for a,b in zip(got,t):
         if a!=b: bad(f'{n}: {a} and not {b}'[:300])
-have=(O/'README.md').read_text().split('\n## Draw the card again\n')[0].rstrip().split('\n'); want=R.rstrip().split('\n')
+have=re.split(r'\n## Draw the cards? again\n',(O/'README.md').read_text())[0].rstrip().split('\n'); want=R.rstrip().split('\n')
 if len(have)<3 or not (have[2]=='PICTURE_LINE_HERE' or re.fullmatch(r'!\[[^\]]{10,}\]\(CARD\.png\)',have[2])): bad('the picture line')
 else: have[2]=want[2]
 for n,a,b in (('README.md',have,want),('LIMITS.md',(O/'LIMITS.md').read_text().rstrip().split('\n'),X.rstrip().split('\n'))):
@@ -144,6 +147,7 @@ if not 0<=i<NT.find(Q['J2']['words'])<j or MT.find(Q['M2']['words'])!=MT.find(Q[
 if [d['day'] for d in D]!=['2026-02-12',MAR,'2026-07-21',NOV] or R.count('Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21.')!=1 or '40 million' in R+X: bad('the four days')
 for d in D:
     if day(d['day']) not in S.get(d['source_id'],{'what':''})['what']: bad('day and source: '+d['day'])
+if R.count('](CARD_CLAIM.png)')!=1: bad('the line of the second card')
 if 'November 18, 2026' not in NT or 'March 5, 2026' not in page: bad('the days of the letters')
 if len(have[0])>232: bad('the first line is too long')
 # a number typed in a text has to stand in a table, too
@@ -163,7 +167,7 @@ for k,s in S.items():
 for m in M+RO:
     if m['source_id'] not in S: bad('a line without a source: '+str(m)[:90])
 for m in re.findall(r'\]\(((?!https:|#)[^)]+)\)',R+X):
-    if not (O/m).exists(): bad('a link to nothing: '+m)
+    if m!='CARD_CLAIM.png' and not (O/m).exists(): bad('a link to nothing: '+m)     # the second card comes when the folder is finished
 for p in O.rglob('*'):
     if p.is_file() and p.suffix in ('.md','.tsv','.txt','.html','.json') and re.search('/(home|mnt|tmp)/',p.read_text()): bad('a path of a computer in '+p.name)
 if (O/'SHA256SUMS').exists():                                   # the finished folder has MANIFEST.sha256 in its place

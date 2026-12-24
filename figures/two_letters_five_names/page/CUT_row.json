@@ -1,0 +1,41 @@
+{
+ "sha256": "8937bfba78ddcc5073157879298a1c7f61fe38e65f337fe6abc0e1f7d8c42350",
+ "document": "Lobbying report of Skyline Capitol LLC for AI Policy Network Inc., first quarter of 2026, filed April 13, 2026, line 18",
+ "box": [
+  64,
+  32,
+  2448,
+  360
+ ],
+ "words": "Chris Stewart Former US Congressman 2013-2023",
+ "marked_words": "Chris Stewart",
+ "marks": [
+  [
+   20,
+   107,
+   236,
+   209
+  ],
+  [
+   606,
+   107,
+   907,
+   209
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2384,
+   328
+  ]
+ ],
+ "row_words": [
+  "Chris Stewart Former US Congressman 2013-2023"
+ ],
+ "address": "https://lda.gov/filings/public/filing/42b4acde-36b6-4c17-8c9d-4f80c363d76d/print/",
+ "page_sha256": "ad8993e1d59b54a9c7797a9ed69fbdf8a8532c29e4b09db0c7f6afed9a37081a",
+ "seen": "2026-12-24T08:01:00Z",
+ "how": "as the page shows it in a narrow window, nothing set anew"
+}
