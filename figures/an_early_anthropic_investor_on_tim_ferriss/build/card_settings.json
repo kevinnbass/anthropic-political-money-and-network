@@ -1,0 +1,124 @@
+{
+ "card": {
+  "title": [
+   "The burgers got a disclosure.",
+   "Anthropic didn't"
+  ],
+  "under": "",
+  "foot_size": 54,
+  "foot": [
+   "The Tim Ferriss Show, no. 686, August 10, 2023, tim.blog/podcast. It was public: Anthropic named him in 2021, and",
+   "CNBC wrote of it in June 2023. By Forbes neither he nor his foundation has a share in OpenAI. He also called the",
+   "risks of AI very serious. The minutes are those of the recording with its ads."
+  ]
+ },
+ "picture": {
+  "kind": "untold",
+  "table": "quotations",
+  "tables": [
+   "quotations",
+   "words_in_the_talk"
+  ],
+  "high": 3520,
+  "title_size": 150,
+  "who": [
+   "Facebook co-founder Dustin Moskovitz on The Tim Ferriss Show, August 2023,",
+   "about OpenAI and Anthropic: \"I think they're doing responsible things.\""
+  ],
+  "heads": [
+   "The tie he told listeners about",
+   "What he didn't tell them"
+  ],
+  "rows": [
+   {
+    "name": "Impossible Foods",
+    "what": "meatless burgers",
+    "icon": "burger",
+    "lead": [
+     "Impossible Foods where",
+     "the foundation"
+    ],
+    "told": [
+     "has actually taken",
+     "an investment"
+    ],
+    "untold": [],
+    "more": []
+   },
+   {
+    "name": "OpenAI",
+    "what": "makes ChatGPT",
+    "icon": "dark",
+    "lead": [
+     "Adam D'Angelo, who's a board",
+     "member of Asana, is also"
+    ],
+    "told": [
+     "on OpenAI board."
+    ],
+    "after": "Asana is his own company.",
+    "untold": [
+     "$30 million"
+    ],
+    "more": [
+     "from his foundation to OpenAI",
+     "in 2017, a gift and no share"
+    ]
+   },
+   {
+    "name": "Anthropic",
+    "what": "makes Claude",
+    "icon": "company",
+    "lead": [
+     "I know the Anthropic team",
+     "really well,"
+    ],
+    "told": [
+     "closely involved",
+     "with them."
+    ],
+    "untold": [
+     "His own money",
+     "was in it"
+    ],
+    "more": [
+     "since May 2021. One of its four",
+     "board seats was for the investors",
+     "of that round."
+    ]
+   }
+  ],
+  "ruler": {
+   "table": "words_in_the_talk",
+   "word": "investment",
+   "times": 1,
+   "head": [
+    "The word investment, in nearly 20,000 printed words: once."
+   ],
+   "long": "117:50",
+   "says": [
+    "the show, 118 minutes"
+   ],
+   "marks": [
+    {
+     "minute": "61:51",
+     "words": "investment",
+     "of": "the burgers",
+     "tone": "food"
+    },
+    {
+     "minute": "76:16",
+     "words": "responsible things",
+     "of": "OpenAI and Anthropic",
+     "tone": "dark"
+    },
+    {
+     "minute": "78:05",
+     "words": "closely involved with them",
+     "of": "Anthropic",
+     "tone": "company"
+    }
+   ]
+  }
+ }
+}

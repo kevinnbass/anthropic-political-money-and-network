@@ -1,0 +1,665 @@
+{
+ "card": {
+  "foot": [
+   "The Tim Ferriss Show, no. 686, August 10, 2023, tim.blog/podcast. It was public: Anthropic named him in 2021, and",
+   "CNBC wrote of it in June 2023. By Forbes neither he nor his foundation has a share in OpenAI. He also called the",
+   "risks of AI very serious. The minutes are those of the recording with its ads."
+  ],
+  "foot_size": 54,
+  "heads": [
+   "The tie he told listeners about",
+   "What he didn’t tell them"
+  ],
+  "high": 3520,
+  "kind": "untold",
+  "rows": [
+   {
+    "after": "",
+    "icon": "burger",
+    "lead": [
+     "“Impossible Foods where",
+     "the foundation"
+    ],
+    "more": [],
+    "name": "Impossible Foods",
+    "told": [
+     "has actually taken",
+     "an investment”"
+    ],
+    "untold": [],
+    "what": "meatless burgers"
+   },
+   {
+    "after": "Asana is his own company.",
+    "icon": "dark",
+    "lead": [
+     "“Adam D’Angelo, who’s a board",
+     "member of Asana, is also"
+    ],
+    "more": [
+     "from his foundation to OpenAI",
+     "in 2017, a gift and no share"
+    ],
+    "name": "OpenAI",
+    "told": [
+     "on OpenAI board.”"
+    ],
+    "untold": [
+     "$30 million"
+    ],
+    "what": "makes ChatGPT"
+   },
+   {
+    "after": "",
+    "icon": "company",
+    "lead": [
+     "“I know the Anthropic team",
+     "really well,"
+    ],
+    "more": [
+     "since May 2021. One of its four",
+     "board seats was for the investors",
+     "of that round."
+    ],
+    "name": "Anthropic",
+    "told": [
+     "closely involved",
+     "with them.”"
+    ],
+    "untold": [
+     "His own money",
+     "was in it"
+    ],
+    "what": "makes Claude"
+   }
+  ],
+  "ruler": {
+   "head": [
+    "The word investment, in nearly 20,000 printed words: once."
+   ],
+   "long": 117.83333333333333,
+   "marks": [
+    {
+     "at": 61.85,
+     "clock": "61:51",
+     "of": "the burgers",
+     "tone": "food",
+     "words": "“investment”"
+    },
+    {
+     "at": 76.26666666666667,
+     "clock": "76:16",
+     "of": "OpenAI and Anthropic",
+     "tone": "dark",
+     "words": "“responsible things”"
+    },
+    {
+     "at": 78.08333333333333,
+     "clock": "78:05",
+     "of": "Anthropic",
+     "tone": "company",
+     "words": "“closely involved with them”"
+    }
+   ],
+   "says": [
+    "the show, 118 minutes"
+   ]
+  },
+  "title": [
+   "The burgers got a disclosure.",
+   "Anthropic didn’t"
+  ],
+  "title_size": 150,
+  "under": "",
+  "who": [
+   "Facebook co-founder Dustin Moskovitz on The Tim Ferriss Show, August 2023,",
+   "about OpenAI and Anthropic: “I think they’re doing responsible things.”"
+  ]
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2135,
+    267
+   ],
+   "text": "The burgers got a disclosure."
+  },
+  {
+   "box": [
+    130,
+    301,
+    1243,
+    442
+   ],
+   "text": "Anthropic didn’t"
+  },
+  {
+   "box": [
+    130,
+    3354,
+    1875,
+    3405
+   ],
+   "text": "risks of AI very serious. The minutes are those of the recording with its ads."
+  },
+  {
+   "box": [
+    130,
+    3276,
+    2761,
+    3328
+   ],
+   "text": "CNBC wrote of it in June 2023. By Forbes neither he nor his foundation has a share in OpenAI. He also called the"
+  },
+  {
+   "box": [
+    130,
+    3197,
+    2805,
+    3250
+   ],
+   "text": "The Tim Ferriss Show, no. 686, August 10, 2023, tim.blog/podcast. It was public: Anthropic named him in 2021, and"
+  },
+  {
+   "box": [
+    130,
+    534,
+    2538,
+    600
+   ],
+   "text": "Facebook co-founder Dustin Moskovitz on The Tim Ferriss Show, August 2023,"
+  },
+  {
+   "box": [
+    130,
+    618,
+    2249,
+    684
+   ],
+   "text": "about OpenAI and Anthropic: “I think they’re doing responsible things.”"
+  },
+  {
+   "box": [
+    710,
+    750,
+    1637,
+    801
+   ],
+   "text": "The tie he told listeners about"
+  },
+  {
+   "box": [
+    1820,
+    750,
+    2563,
+    801
+   ],
+   "text": "What he didn’t tell them"
+  },
+  {
+   "box": [
+    130,
+    1117,
+    647,
+    1177
+   ],
+   "text": "Impossible Foods"
+  },
+  {
+   "box": [
+    130,
+    1189,
+    549,
+    1242
+   ],
+   "text": "meatless burgers"
+  },
+  {
+   "box": [
+    750,
+    885,
+    1379,
+    940
+   ],
+   "text": "“Impossible Foods where"
+  },
+  {
+   "box": [
+    750,
+    959,
+    1114,
+    1003
+   ],
+   "text": "the foundation"
+  },
+  {
+   "box": [
+    750,
+    1047,
+    1653,
+    1148
+   ],
+   "text": "has actually taken"
+  },
+  {
+   "box": [
+    750,
+    1170,
+    1507,
+    1251
+   ],
+   "text": "an investment”"
+  },
+  {
+   "box": [
+    130,
+    1647,
+    352,
+    1707
+   ],
+   "text": "OpenAI"
+  },
+  {
+   "box": [
+    130,
+    1718,
+    530,
+    1761
+   ],
+   "text": "makes ChatGPT"
+  },
+  {
+   "box": [
+    750,
+    1415,
+    1519,
+    1470
+   ],
+   "text": "“Adam D’Angelo, who’s a board"
+  },
+  {
+   "box": [
+    750,
+    1489,
+    1379,
+    1540
+   ],
+   "text": "member of Asana, is also"
+  },
+  {
+   "box": [
+    750,
+    1576,
+    1651,
+    1678
+   ],
+   "text": "on OpenAI board.”"
+  },
+  {
+   "box": [
+    750,
+    1697,
+    1425,
+    1752
+   ],
+   "text": "Asana is his own company."
+  },
+  {
+   "box": [
+    1860,
+    1417,
+    2418,
+    1520
+   ],
+   "text": "$30 million"
+  },
+  {
+   "box": [
+    1860,
+    1542,
+    2614,
+    1598
+   ],
+   "text": "from his foundation to OpenAI"
+  },
+  {
+   "box": [
+    1860,
+    1620,
+    2520,
+    1676
+   ],
+   "text": "in 2017, a gift and no share"
+  },
+  {
+   "box": [
+    130,
+    2137,
+    424,
+    2197
+   ],
+   "text": "Anthropic"
+  },
+  {
+   "box": [
+    130,
+    2208,
+    477,
+    2251
+   ],
+   "text": "makes Claude"
+  },
+  {
+   "box": [
+    750,
+    1905,
+    1429,
+    1960
+   ],
+   "text": "“I know the Anthropic team"
+  },
+  {
+   "box": [
+    750,
+    1979,
+    1008,
+    2034
+   ],
+   "text": "really well,"
+  },
+  {
+   "box": [
+    750,
+    2066,
+    1545,
+    2168
+   ],
+   "text": "closely involved"
+  },
+  {
+   "box": [
+    750,
+    2190,
+    1313,
+    2271
+   ],
+   "text": "with them.”"
+  },
+  {
+   "box": [
+    1860,
+    1918,
+    2620,
+    2020
+   ],
+   "text": "His own money"
+  },
+  {
+   "box": [
+    1860,
+    2042,
+    2266,
+    2123
+   ],
+   "text": "was in it"
+  },
+  {
+   "box": [
+    1860,
+    2156,
+    2635,
+    2212
+   ],
+   "text": "since May 2021. One of its four"
+  },
+  {
+   "box": [
+    1860,
+    2235,
+    2687,
+    2279
+   ],
+   "text": "board seats was for the investors"
+  },
+  {
+   "box": [
+    1860,
+    2313,
+    2195,
+    2357
+   ],
+   "text": "of that round."
+  },
+  {
+   "box": [
+    130,
+    2508,
+    2099,
+    2575
+   ],
+   "text": "The word investment, in nearly 20,000 printed words: once."
+  },
+  {
+   "box": [
+    1150,
+    2687,
+    1540,
+    2735
+   ],
+   "text": "“investment”"
+  },
+  {
+   "box": [
+    1134,
+    2753,
+    1540,
+    2805
+   ],
+   "text": "the burgers, 61:51"
+  },
+  {
+   "box": [
+    1931,
+    2687,
+    2530,
+    2747
+   ],
+   "text": "“responsible things”"
+  },
+  {
+   "box": [
+    1931,
+    2753,
+    2598,
+    2805
+   ],
+   "text": "OpenAI and Anthropic, 76:16"
+  },
+  {
+   "box": [
+    1974,
+    2895,
+    2806,
+    2955
+   ],
+   "text": "“closely involved with them”"
+  },
+  {
+   "box": [
+    1974,
+    2961,
+    2362,
+    3013
+   ],
+   "text": "Anthropic, 78:05"
+  },
+  {
+   "box": [
+    130,
+    2901,
+    635,
+    2950
+   ],
+   "text": "the show, 118 minutes"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    844,
+    460,
+    1094
+   ],
+   "name": "icon 1"
+  },
+  {
+   "box": [
+    710,
+    834,
+    1780,
+    1330
+   ],
+   "holds": [
+    "“Impossible Foods where",
+    "the foundation",
+    "has actually taken",
+    "an investment”",
+    ""
+   ],
+   "name": "told 1"
+  },
+  {
+   "box": [
+    1820,
+    834,
+    2870,
+    1330
+   ],
+   "holds": [],
+   "name": "untold 1"
+  },
+  {
+   "box": [
+    130,
+    1374,
+    460,
+    1624
+   ],
+   "name": "icon 2"
+  },
+  {
+   "box": [
+    710,
+    1364,
+    1780,
+    1820
+   ],
+   "holds": [
+    "“Adam D’Angelo, who’s a board",
+    "member of Asana, is also",
+    "on OpenAI board.”",
+    "Asana is his own company."
+   ],
+   "name": "told 2"
+  },
+  {
+   "box": [
+    1820,
+    1364,
+    2870,
+    1820
+   ],
+   "holds": [
+    "$30 million",
+    "from his foundation to OpenAI",
+    "in 2017, a gift and no share"
+   ],
+   "name": "untold 2"
+  },
+  {
+   "box": [
+    130,
+    1864,
+    460,
+    2114
+   ],
+   "name": "icon 3"
+  },
+  {
+   "box": [
+    710,
+    1854,
+    1780,
+    2440
+   ],
+   "holds": [
+    "“I know the Anthropic team",
+    "really well,",
+    "closely involved",
+    "with them.”",
+    ""
+   ],
+   "name": "told 3"
+  },
+  {
+   "box": [
+    1820,
+    1854,
+    2870,
+    2440
+   ],
+   "holds": [
+    "His own money",
+    "was in it",
+    "since May 2021. One of its four",
+    "board seats was for the investors",
+    "of that round."
+   ],
+   "name": "untold 3"
+  },
+  {
+   "box": [
+    130,
+    2808,
+    2870,
+    2872
+   ],
+   "name": "the show",
+   "under": true
+  },
+  {
+   "box": [
+    1561,
+    2682,
+    1575,
+    2872
+   ],
+   "name": "minute 61:51",
+   "under": true
+  },
+  {
+   "box": [
+    1896,
+    2682,
+    1910,
+    2872
+   ],
+   "name": "minute 76:16",
+   "under": true
+  },
+  {
+   "box": [
+    1939,
+    2808,
+    1953,
+    3012
+   ],
+   "name": "minute 78:05",
+   "under": true
+  }
+ ],
+ "size": 1
+}
