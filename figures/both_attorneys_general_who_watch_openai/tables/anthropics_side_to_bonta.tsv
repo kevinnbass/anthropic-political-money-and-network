@@ -1,0 +1,12 @@
+day	giver	employer_as_printed	occupation_as_printed	dollars	kind	form	number_of_the_report	line
+2025-11-06	Catherine Olsson	Anthropic	Software Engineer	250.00	money	Form 460	3114579	IDT26688
+2025-11-10	Michel Krieger	Anthropic	Chief Product Officer	803.02	services, "Fundraising Catering"	Form 460	3114579	NON2735
+2026-05-24	Steven Bills	Anthropic	AI Researcher	9800.00	money	Form 460	3180628	IDT36537
+2026-05-24	Steven Bills	Anthropic	AI Researcher	9800.00	money	Form 460	3180628	IDT36538
+2026-05-26	William Saunders	Anthropic	Artificial Intelligence Researcher	9800.00	money	Form 460	3180628	IDT36543
+2026-05-26	William Saunders	Anthropic	Artificial Intelligence Researcher	9800.00	money	Form 460	3180628	IDT36544
+2026-06-01	Jan Leike	Anthropic	Member of Technical Staff	9800.00	money	Form 460	3180628	IDT37236
+2026-06-01	Jan Leike	Anthropic	Member of Technical Staff	9800.00	money	Form 460	3180628	IDT37237
+2026-07-23	Anthropic, PBC			9800.00	money	Form 460	3199564	IDT39010
+2026-08-09	Anthropic, PBC			-9800.00	money	Form 460	3199564	IDT39675
+2026-10-21	Andrew Sutherland	Anthropic PBC	Technical Staff	2500.00	money	Form 497	3215616	IDT44278

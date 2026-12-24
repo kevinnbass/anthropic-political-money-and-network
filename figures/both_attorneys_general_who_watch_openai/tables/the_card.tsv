@@ -1,0 +1,5 @@
+id	words	dollars	where_it_stands_in_the_tables
+G1	gifts of Steven Bills, William Saunders and Jan Leike of Anthropic to Bonta's campaign, May 24 to June 1, 2026	58800	six lines of anthropics_side_to_bonta.tsv, together
+G2	gift of Public First Action to The Statehouse Fund, August 7, 2026	525000	the_fund_in_delaware.tsv
+P1	It’s the Golden State, not the Wild West: Attorney General Bonta Sues OpenAI Over Cybersecurity Incidents		the headline of S6 in sources.tsv
+P2	Delaware DOJ launches probe of OpenAI following Hugging Face hack		the headline of S8 in sources.tsv

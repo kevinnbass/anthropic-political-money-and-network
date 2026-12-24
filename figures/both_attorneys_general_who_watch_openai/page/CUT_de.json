@@ -1,0 +1,83 @@
+{
+ "sha256": "931a516f8d5909b90d32e0d6a9e007ce35e99cad9884678404b2d07d24485ff1",
+ "document": "Spotlight Delaware, November 2, 2026, its headline",
+ "box": null,
+ "words": "Delaware DOJ launches probe of OpenAI following Hugging Face hack",
+ "marked_words": "launches probe of OpenAI",
+ "marks": [
+  [
+   4,
+   295,
+   2109,
+   550
+  ],
+  [
+   4,
+   590,
+   873,
+   845
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1644,
+   255
+  ],
+  [
+   0,
+   295,
+   2117,
+   550
+  ],
+  [
+   0,
+   590,
+   2016,
+   845
+  ],
+  [
+   0,
+   885,
+   2206,
+   1140
+  ]
+ ],
+ "row_words": [
+  "Delaware DOJ",
+  "launches probe of",
+  "OpenAI following",
+  "Hugging Face hack"
+ ],
+ "places": [
+  [
+   66,
+   108,
+   1710,
+   306
+  ],
+  [
+   66,
+   422,
+   2183,
+   662
+  ],
+  [
+   66,
+   723,
+   2082,
+   978
+  ],
+  [
+   66,
+   1027,
+   2272,
+   1282
+  ]
+ ],
+ "address": "https://spotlightdelaware.org/2026/11/02/delaware-doj-launches-probe-of-openai-following-hugging-face-hack/",
+ "page_sha256": "79f73df3897b8ae48bc99bb38d18722a72ba7fd7f426272f927e12995968fd18",
+ "how": "whole lines as the page shows them in a narrow window, blank paper under a line without a g or y, nothing set anew",
+ "seen": "2026-12-24T09:54:59Z"
+}

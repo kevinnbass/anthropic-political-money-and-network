@@ -1,0 +1,112 @@
+# Two attorneys general hold OpenAI to its promises. In 2026 both got election help from the side of its rival Anthropic: {#three} from three of its researchers in California, and $499,015 of ads by a fund in Delaware
+
+PICTURE_LINE_HERE
+
+In October 2025 OpenAI, which began as a nonprofit, turned into more of a business. The attorneys general of California and Delaware both let it pass, for a list of promises on safety. Both offices watch over those promises, and both attorneys general ran for another term in 2026. This page puts the money, the days and the papers of both states side by side.
+
+**No paper that we found ties any of this money to a case.** Gifts of employees are their own gifts and not the company's. What speaks against a big reading comes [right after the table](#what-speaks-against-a-big-reading), what the page does not show stands in [LIMITS.md](LIMITS.md).
+
+## Side by side
+
+| | California, Rob Bonta | Delaware, Kathy Jennings |
+|---|---|---|
+| The say over OpenAI, October 28, 2025 | "{Q1}" ([his statement](S3)) | "{Q2}" ([the release](S4)) |
+| Election help in 2026 | {#three} from Jan Leike, William Saunders and Steven Bills, {#limit} each | $499,015 for ads by The Statehouse Fund, "{Q23}", as it reported to [Delaware](S24). It names one giver: Public First Action, $525,000. And {#jen} from two people of Anthropic to Jennings' own campaign |
+| How it belongs to Anthropic's side | All three list Anthropic as their employer | Public First Action is the political group that Anthropic funds, and the two list Anthropic elsewhere. Anthropic announced $20 million for it on [Feb. 12, 2026](S20), and another $20 million on [July 21](S21) |
+| When | May 24, May 26 and June 1. The primary was on June 2 | The two in March, the group's gift on August 7, the ads paid on August 17. The primary was on September 15 |
+| How much that is | {#share} percent of the {#money} that his campaign took in from July 1, 2025 to October 17, 2026 | More than the "about $475,000" that her own campaign had for the whole year, by its report of August ([Spotlight Delaware](S7)) |
+| What went back | $9,800 from Anthropic itself, 17 days later. Nothing to the three, by the reports through October 17 | Nothing, by the fund's report to the IRS through September 30 |
+| OpenAI afterwards | Subpoena on [September 30](S5), lawsuit on [November 16](S6) | Subpoena in [early October](S8) |
+| On Anthropic | Bonta "{Q8}" ([TheWrap, September 30](S9)) | Officials of the state are "{Q7}" ([Spotlight Delaware](S8)) |
+
+- **The tables:** [Anthropic's side to Bonta, line by line](tables/anthropics_side_to_bonta.tsv), [everybody who gave him $5,000 or more](tables/people_who_gave_5000_and_more.tsv), [the reports of his campaign](tables/reports_of_bontas_campaign.tsv), [what the three gave to others](tables/other_gifts_of_the_three.tsv), [the fund in Delaware](tables/the_fund_in_delaware.tsv), [Anthropic's people to Jennings](tables/anthropics_people_to_jennings.tsv), [four companies and the two clubs](tables/four_companies_and_the_two_clubs.tsv), [the clubs' reports](tables/reports_of_the_two_clubs.tsv), [other attorneys general](tables/other_attorneys_general.tsv), [the days](tables/days.tsv), [every quotation](tables/quotations.tsv).
+- **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256.
+
+## What speaks against a big reading
+
+- **OpenAI gave both offices a reason.** In July 2026 its AI agents broke into another company, Hugging Face. California calls that "{Q27}".
+- **The three gave to many, not only to Bonta.** On June 1 Jan Leike also gave to {#oc} other campaigns in California, {#os} together. Steven Bills gave {#bb} and William Saunders {#sb} to Xavier Becerra, who ran for governor. In the last two weeks before the primary "{Q24}", wrote [the San Francisco Standard](S25). That looks like a wave of giving and not like a check for one office.
+- **{#three} is a small part** of what Bonta's campaign took in.
+- **Both offices look at others, too.** Bonta opened an investigation of xAI in January 2026 ([his office](S5)), and his campaign sent the company's own check back. Officials of Delaware told [Spotlight Delaware](S8) that they had made the probe of OpenAI public, but "{Q6}"
+- **The ads in Delaware don't speak of AI.** "{Q12}", wrote [Spotlight Delaware](S7). They were about lawsuits against the Trump administration. No paper shows that Jennings asked for them or knew who paid.
+- **Google and Meta gave more** than Anthropic to the club of the Democratic attorneys general, where Bonta and Jennings sit on the committee, see [below](#the-two-clubs).
+
+## California, gift by gift
+
+Everything since July 2025 from people who list Anthropic as their employer, and from the company itself, to "Rob Bonta for CA Attorney General 2026" (number 1456428 in [the state's file](S1)):
+
+| Day | Giver | Occupation as printed | Dollars | Kind | Report |
+|---|---|---|---:|---|---|
+{#cal}
+
+The limit for this office is {#half} for each election, the primary and the general ([the state's table](S14)). Two of them make {#limit}. From July 1, 2025 to October 17, 2026 exactly {#eleven} people reached {#limit} in these reports, and nobody stands above it. Services count toward the limit, too. Three of the {#eleven} list Anthropic. A fourth, Benjamin West, lists Trajectory Labs, a company that by its own page "{Q26}" ([Trajectory Labs](S18)). Nobody in these reports lists OpenAI as the employer.
+
+All three used to work at OpenAI. The letter [Call to Lead](S15) prints Leike as "{Q30}" and Bills as formerly of OpenAI. [A Right to Warn](S16) prints "{Q29}", and [a paper of 2026](S17) prints Anthropic as Saunders' employer.
+
+- **Fundraising Catering:** on November 10, 2025, 13 days after OpenAI's change had passed, Michel Krieger, then chief product officer of Anthropic, stands in the reports with $803.02 for that. The paper doesn't say whose event it was.
+- **The other check of July 23:** on the day of its check to Bonta, Anthropic also gave $3,000 to the campaign of Mia Bonta, a member of the state Assembly. His office writes of the attorney general: "{Q28}" ([About](S19)). This check stands in the reports through October 17 with no return. {#lawmakers} California lawmakers got checks from Anthropic between June 2 and October 30, 2026 ([all of them](../anthropic_state_money_by_party/)), and Mia Bonta is one of them. No paper ties the two checks to each other.
+
+## Delaware, the fund and the ads
+
+| Day | What | Who | Dollars |
+|---|---|---|---:|
+{#del}
+
+It told the IRS that it is a "{Q15}" Spotlight Delaware wrote on September 4 that the fund "{Q11}" Jennings' campaign manager gave a reason why the fund would help: Jennings' "{Q14}" ([source](S7)) Politico wrote in October: "{Q16}" ([as printed by Yahoo](S22)) The gift went to the fund, and the fund paid for the ads.
+
+**Who gave the money to Public First Action?** By August it had "{Q17}" ([Reuters](S23)). On its own money Anthropic says: "{Q18}" ([July 21, 2026](S21))
+
+**The fund's own report to Delaware** was printed on August 18, one day after the payment. It has one gift, $525,000 from Public First Action, and one payment, $499,015 to Bryson Gillette, LLC, with the words "{Q23}" ([the report, pages 3 and 4](S24)). The same two stand in its report to [the IRS](S2), without the name of Jennings. They are counted once here.
+
+**Jennings' own campaign** got {#jen} from two people who work at Anthropic: Peter Lofgren on March 3 and Tamera Lanham on March 8, 2026, $1,200 each ([the state's file of March](S29)). Delaware's file leaves the employer empty there. California's file has both names with the same zip codes and prints Anthropic ([the state's file](S1)).
+
+## The days
+
+| Day | Where | What |
+|---|---|---|
+{#days}
+
+## The question on Bloomberg
+
+On November 17, one day after the lawsuit, Ed Ludlow of Bloomberg asked Bonta: "{Q9}" In the middle of his answer Bonta said: "{Q10}" ([the talk, minute 3:47](S10)) Claude read the whole transcript of nine minutes. He names Grok and Character AI, and he never says "Anthropic". The host didn't ask about gifts.
+
+## The two clubs
+
+The Democratic Attorneys General Association helps Democrats win these offices, and the Republican one helps Republicans. What four AI companies gave them in 2026, by the clubs' reports to [the IRS](S2) through {#clubend}:
+
+| Company | Democratic club | Republican club | Together |
+|---|---:|---:|---:|
+{#clubs}
+
+The Democratic club took in {#dagain} in that time, the Republican one {#ragain}. Bonta and Jennings both sit on the executive committee of the Democratic one: "{Q19}" ([November 19, 2025](S11)) A year later: "{Q20}" ([November 20, 2026](S12)) Anthropic's {#anthd} came on July 24, 2026. The club gave no money to either of their campaigns in 2026, by its reports.
+
+In 2025 OpenAI had given each club $75,000. Anthropic gave nothing then.
+
+## Four other states
+
+On December 16, 2026 four other states sued the big AI companies over safety. "{Q21}" ([NPR](S13)) California and Delaware are not among the four. An Anthropic spokesperson said: "{Q22}"
+
+## Others who hold or want this office
+
+- **California, 2030:** [eight campaigns](tables/campaigns_for_2030.tsv) for attorney general in 2030 stand in the state's file. One is that of state senator Eloise Reyes. It got {#reyesc} from Anthropic in two checks and {#reyesl} from Jan Leike. Reyes, too, is one of the {#lawmakers} lawmakers.
+- **In nine other states** people of Anthropic, or the company itself, gave to these:
+
+| To | From people at Anthropic | From the company | Together |
+|---|---:|---:|---:|
+{#ags}
+
+These lines come from [the Congress study's list](tables/other_attorneys_general.tsv) of gifts in 31 states. In New York's file the word Anthropic stands in the box for the occupation. David Stumbo, Mike Hilgers and Chip Roy are Republicans, the others are Democrats.
+
+The Chicago Sun-Times wrote on December 11, 2026: "{Q31}" ([source](S28)) That is $14,600 more than here. The company's gift of $14,600 stands in two reports of the campaign, both times with the same day and the same total, so it is counted once here. A spokesman for the campaign told the paper: "{Q32}"
+
+## Check it
+
+```sh
+python3 -IB build/count.py --check
+```
+
+It adds up the gifts, the reports and the clubs again, and holds this page against the tables. The last line is `PASS`. With your own copies of the sources in a folder, `python3 -IB build/count.py --papers FOLDER` looks for every quotation in them. It knows the files by their SHA-256.
+
+## Who read it, and who told parts of it before
+
+The papers were read and counted by Claude, an AI model made by Anthropic, the company that this page is about. So please open the sources yourself. Parts of this were told before by [Sludge](S26) (the clubs, July 17), [the San Francisco Standard](S25) (July 18: "{Q25}"), [Spotlight Delaware](S7) and [The Lever](S27).

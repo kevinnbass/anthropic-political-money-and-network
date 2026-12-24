@@ -1,0 +1,96 @@
+{
+ "sha256": "3980b36793747bceac38e025e9601a9499d5e99471bc54505ee32a87c6a95809",
+ "document": "Attorney General of California, release of November 16, 2026, its headline",
+ "box": null,
+ "words": "It’s the Golden State, not the Wild West: Attorney General Bonta Sues OpenAI Over Cybersecurity Incidents",
+ "marked_words": "Attorney General Bonta Sues OpenAI",
+ "marks": [
+  [
+   4,
+   708,
+   3614,
+   1022
+  ],
+  [
+   4,
+   1062,
+   1913,
+   1376
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3165,
+   314
+  ],
+  [
+   0,
+   354,
+   2798,
+   668
+  ],
+  [
+   0,
+   708,
+   3622,
+   1022
+  ],
+  [
+   0,
+   1062,
+   2728,
+   1376
+  ],
+  [
+   0,
+   1416,
+   3594,
+   1730
+  ]
+ ],
+ "row_words": [
+  "It’s the Golden State,",
+  "not the Wild West:",
+  "Attorney General Bonta",
+  "Sues OpenAI Over",
+  "Cybersecurity Incidents"
+ ],
+ "places": [
+  [
+   66,
+   141,
+   3231,
+   421
+  ],
+  [
+   66,
+   597,
+   2864,
+   842
+  ],
+  [
+   66,
+   1045,
+   3688,
+   1359
+  ],
+  [
+   66,
+   1511,
+   2794,
+   1815
+  ],
+  [
+   66,
+   1957,
+   3660,
+   2271
+  ]
+ ],
+ "address": "https://oag.ca.gov/news/press-releases/it%E2%80%99s-golden-state-not-wild-west-attorney-general-bonta-sues-openai-over",
+ "page_sha256": "b55ac47db3822eee6e89e37b49aa1dc95e661239efcf78762474ad6c2ffd2e36",
+ "how": "whole lines as the page shows them in a narrow window, blank paper under a line without a g or y, nothing set anew",
+ "seen": "2026-12-24T09:55:00Z"
+}

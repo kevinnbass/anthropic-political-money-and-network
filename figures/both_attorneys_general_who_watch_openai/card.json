@@ -1,0 +1,465 @@
+{
+ "card": {
+  "foot": [
+   "The Delaware DOJ is Jennings’ department. OpenAI’s AI agents broke into another",
+   "company, Hugging Face, in July. No record ties the money to the cases, and",
+   "Bonta’s office says that it looks at Anthropic, too. The group is Public First",
+   "Action. Anthropic announced $20 million for Public First Action on Feb. 12, 2026,",
+   "and another $20 million on July 21. The fund’s report to the IRS names one giver,",
+   "Public First Action, and Public First Action doesn’t name its own donors.",
+   "Sources: California Secretary of State, IRS, oag.ca.gov, Spotlight Delaware."
+  ],
+  "heads": [
+   "California, Rob Bonta",
+   "Delaware, Kathy Jennings"
+  ],
+  "high": 3440,
+  "kind": "offices",
+  "rows": [
+   {
+    "cells": [
+     {
+      "bar": {
+       "color": "#dd9474",
+       "number": "$58,800",
+       "value": 58800.0
+      },
+      "cut": null,
+      "lines": [
+       "Gifts of three employees of Anthropic,",
+       "in the last ten days before the primary"
+      ],
+      "over": []
+     },
+     {
+      "bar": {
+       "color": "#31736b",
+       "number": "$525,000",
+       "value": 525000.0
+      },
+      "cut": null,
+      "lines": [
+       "From the group that Anthropic funds, to",
+       "a fund that ran ads for Jennings, August"
+      ],
+      "over": []
+     }
+    ],
+    "label": "What came in 2026"
+   },
+   {
+    "cells": [
+     {
+      "bar": null,
+      "cut": null,
+      "lines": [
+       "$9,800 from Anthropic itself"
+      ],
+      "over": []
+     },
+     {
+      "bar": null,
+      "cut": null,
+      "lines": [
+       "No return in its report to Sept. 30"
+      ],
+      "over": []
+     }
+    ],
+    "label": "What went back"
+   },
+   {
+    "cells": [
+     {
+      "bar": null,
+      "cut": {
+       "cut": "CUT_ca",
+       "marks": [
+        [
+         4,
+         708,
+         3614,
+         1022
+        ],
+        [
+         4,
+         1062,
+         1913,
+         1376
+        ]
+       ],
+       "rows": [
+        [
+         0,
+         0,
+         3165,
+         314
+        ],
+        [
+         0,
+         354,
+         2798,
+         668
+        ],
+        [
+         0,
+         708,
+         3622,
+         1022
+        ],
+        [
+         0,
+         1062,
+         2728,
+         1376
+        ],
+        [
+         0,
+         1416,
+         3594,
+         1730
+        ]
+       ],
+       "size": 0.34,
+       "words": "It’s the Golden State, not the Wild West: Attorney General Bonta Sues OpenAI Over Cybersecurity Incidents"
+      },
+      "lines": [],
+      "over": [
+       "November 16, its own release:"
+      ]
+     },
+     {
+      "bar": null,
+      "cut": {
+       "cut": "CUT_de",
+       "marks": [
+        [
+         4,
+         295,
+         2109,
+         550
+        ],
+        [
+         4,
+         590,
+         873,
+         845
+        ]
+       ],
+       "rows": [
+        [
+         0,
+         0,
+         1644,
+         255
+        ],
+        [
+         0,
+         295,
+         2117,
+         550
+        ],
+        [
+         0,
+         590,
+         2016,
+         845
+        ],
+        [
+         0,
+         885,
+         2206,
+         1140
+        ]
+       ],
+       "size": 0.5,
+       "words": "Delaware DOJ launches probe of OpenAI following Hugging Face hack"
+      },
+      "lines": [],
+      "over": [
+       "November 2, Spotlight Delaware:"
+      ]
+     }
+    ],
+    "label": "What the office did later"
+   }
+  ],
+  "title": [
+   "Both attorneys general who watch",
+   "OpenAI had election help",
+   "from Anthropic’s side."
+  ],
+  "title_size": 150,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2492,
+    266
+   ],
+   "text": "Both attorneys general who watch"
+  },
+  {
+   "box": [
+    130,
+    300,
+    1861,
+    442
+   ],
+   "text": "OpenAI had election help"
+  },
+  {
+   "box": [
+    130,
+    476,
+    1639,
+    617
+   ],
+   "text": "from Anthropic’s side."
+  },
+  {
+   "box": [
+    130,
+    3257,
+    2448,
+    3325
+   ],
+   "text": "Sources: California Secretary of State, IRS, oag.ca.gov, Spotlight Delaware."
+  },
+  {
+   "box": [
+    130,
+    3169,
+    2351,
+    3231
+   ],
+   "text": "Public First Action, and Public First Action doesn’t name its own donors."
+  },
+  {
+   "box": [
+    130,
+    3068,
+    2629,
+    3143
+   ],
+   "text": "and another $20 million on July 21. The fund’s report to the IRS names one giver,"
+  },
+  {
+   "box": [
+    130,
+    2967,
+    2630,
+    3042
+   ],
+   "text": "Action. Anthropic announced $20 million for Public First Action on Feb. 12, 2026,"
+  },
+  {
+   "box": [
+    130,
+    2874,
+    2402,
+    2941
+   ],
+   "text": "Bonta’s office says that it looks at Anthropic, too. The group is Public First"
+  },
+  {
+   "box": [
+    130,
+    2781,
+    2489,
+    2848
+   ],
+   "text": "company, Hugging Face, in July. No record ties the money to the cases, and"
+  },
+  {
+   "box": [
+    130,
+    2687,
+    2699,
+    2755
+   ],
+   "text": "The Delaware DOJ is Jennings’ department. OpenAI’s AI agents broke into another"
+  },
+  {
+   "box": [
+    130,
+    715,
+    1096,
+    804
+   ],
+   "text": "California, Rob Bonta"
+  },
+  {
+   "box": [
+    1530,
+    715,
+    2726,
+    810
+   ],
+   "text": "Delaware, Kathy Jennings"
+  },
+  {
+   "box": [
+    130,
+    882,
+    661,
+    930
+   ],
+   "text": "What came in 2026"
+  },
+  {
+   "box": [
+    314,
+    999,
+    807,
+    1105
+   ],
+   "text": "$58,800"
+  },
+  {
+   "box": [
+    130,
+    1146,
+    1208,
+    1209
+   ],
+   "text": "Gifts of three employees of Anthropic,"
+  },
+  {
+   "box": [
+    130,
+    1227,
+    1207,
+    1289
+   ],
+   "text": "in the last ten days before the primary"
+  },
+  {
+   "box": [
+    1566,
+    999,
+    2136,
+    1105
+   ],
+   "text": "$525,000"
+  },
+  {
+   "box": [
+    1530,
+    1147,
+    2657,
+    1209
+   ],
+   "text": "From the group that Anthropic funds, to"
+  },
+  {
+   "box": [
+    1530,
+    1227,
+    2672,
+    1289
+   ],
+   "text": "a fund that ran ads for Jennings, August"
+  },
+  {
+   "box": [
+    130,
+    1385,
+    569,
+    1432
+   ],
+   "text": "What went back"
+  },
+  {
+   "box": [
+    130,
+    1465,
+    935,
+    1535
+   ],
+   "text": "$9,800 from Anthropic itself"
+  },
+  {
+   "box": [
+    1530,
+    1472,
+    2470,
+    1535
+   ],
+   "text": "No return in its report to Sept. 30"
+  },
+  {
+   "box": [
+    130,
+    1631,
+    771,
+    1678
+   ],
+   "text": "What the office did later"
+  },
+  {
+   "box": [
+    130,
+    1719,
+    1026,
+    1777
+   ],
+   "text": "November 16, its own release:"
+  },
+  {
+   "box": [
+    1530,
+    1719,
+    2526,
+    1781
+   ],
+   "text": "November 2, Spotlight Delaware:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    969,
+    280,
+    1119
+   ],
+   "holds": [],
+   "name": "the bar $58,800"
+  },
+  {
+   "box": [
+    1530,
+    969,
+    2870,
+    1119
+   ],
+   "holds": [
+    "$525,000"
+   ],
+   "name": "the bar $525,000"
+  },
+  {
+   "box": [
+    130,
+    1811,
+    1470,
+    2482
+   ],
+   "name": "the print CUT_ca"
+  },
+  {
+   "box": [
+    1530,
+    1811,
+    2870,
+    2482
+   ],
+   "name": "the print CUT_de"
+  }
+ ],
+ "size": 1
+}
