@@ -17,7 +17,7 @@ M='January February March April May June July August September October November 
 for r in T: need(f"| {d(r['day'])} | {r['what']} | [{r['source_id']}]({adr.get(r['source_id'])}) |")
 if [r['day'] for r in T]!='2026-02-12 2026-02-27 2026-03-04 2026-03-05 2026-03-09 2026-06-30 2026-07-21'.split(): bad('the days')
 if (date(2026,2,27)-date(2026,2,12)).days!=15 or (date(2026,3,9)-date(2026,2,27)).days!=10 or (date(2026,3,5)-date(2026,2,27)).days!=6 or date(2026,2,27).weekday()!=4: bad('the distances between the days')
-for w in ('**Both can be true, and nothing here says that the oath is false.**','15 days before the memo','Ten days later the company told a court under oath','The two court papers were read by Claude, which is made by Anthropic',"and the memo doesn't mention it.",'Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21.','signed under penalty of perjury','the memo is on pages 205 to 208','The words in square brackets are those of The Information','The sentence goes on, with one reason more on page 208',"yes, \"against their agenda\"",'no word that they are against its agenda','over $20 million for Public First Action |','apologized for the tone a day after the leak'): need(w)
+for w in ('**Both can be true, and nothing here says that the oath is false.**','15 days before the memo','Ten days later the company told a court under oath','The two court papers were read by Claude, which is made by Anthropic',"and the memo doesn't mention it.",'Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21.','signed under penalty of perjury','the memo is on pages 205 to 208','The words in square brackets are those of The Information','That is the whole sentence. It begins on page 207 of the file and ends on page 208.',"yes, \"against their agenda\"",'no word that they are against its agenda','over $20 million for Public First Action |','apologized for the tone a day after the leak'): need(w)
 for w in ('Nothing here says that anybody lied to the staff or to the court.',"**\"Twitter morons\" doesn't mean everybody on Twitter.**",'Claude hasn\'t seen the message itself.','Amodei confirmed that there was such a post',"The reasons are Amodei's.",'is meant for the four pages of the memo in the record','its money cannot be used to influence elections','above all the dispute over surveillance and weapons'): need(w,X)
 for s in S:
     if '('+s['address']+')' not in A: bad('source without a link: '+s['source_id'])
@@ -27,7 +27,7 @@ for u in re.findall(r'\]\(([^)]+)\)',A):
     if u.startswith('http'):
         if u not in adr.values(): bad('address '+u)
     elif u!='CARD.png' and not (O/u).exists(): bad('no file '+u)
-pool=[q['words'] for q in Q]+['Twitter morons','morons','some',"Doesn't mention it",'within a few hours']; body='\n'.join(l for l in A.split('\n') if not l.startswith('!['))
+pool=[q['words'] for q in Q]+[Q[0]['words']+' '+Q[10]['words'],'Twitter morons','morons','some',"Doesn't mention it",'within a few hours']; body='\n'.join(l for l in A.split('\n') if not l.startswith('!['))
 for x in re.findall(r'"([^"\n]+)"',body)+[l[2:] for l in body.split('\n') if l.startswith('> ') and not l.startswith('> **')]:
     if not any(x.strip('., ') in w for w in pool): bad('words that are in no table: '+x[:80])
 if '--papers' in sys.argv:

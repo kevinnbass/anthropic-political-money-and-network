@@ -16,9 +16,9 @@ On February 27, 2026 the Pentagon said that it would sever ties with Anthropic, 
 
 On why they are not liked:
 
-> The real reasons DoW and the Trump admin do not like us is that we haven't donated to Trump (while OpenAI/Greg [Brockman, OpenAI's president] have donated a lot), we haven't given dictator-style praise to Trump (while Sam has), we have supported AI regulation which is against their agenda, we've told the truth about a number of AI policy issues
+> The real reasons DoW and the Trump admin do not like us is that we haven't donated to Trump (while OpenAI/Greg [Brockman, OpenAI's president] have donated a lot), we haven't given dictator-style praise to Trump (while Sam has), we have supported AI regulation which is against their agenda, we've told the truth about a number of AI policy issues (like job displacement), and we've actually held our red lines with integrity rather than colluding with them to produce "safety theater" for the benefit of employees (which, I absolutely swear to you, is what literally everyone at DoW, Palantir, our political consultants, etc, assumed was the problem we were trying to solve).
 
-The sentence goes on, with one reason more on page 208: "we've actually held our red lines with integrity".
+That is the whole sentence. It begins on page 207 of the file and ends on page 208.
 
 On who believes OpenAI, page 208: "I think this attempted spin/gaslighting is not working very well on the general public or the media, where people mostly see OpenAI's deal with DoW as sketchy or suspicious, and see us as the heroes" And then:
 
@@ -78,3 +78,5 @@ python3 -IB build/draw_card.py
 ```
 
 It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. Three prints from two court papers, in the order of the days. The first two are the memo in [the government's record](https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.232.0.pdf), pages 208 and 207, the third is [the declaration](pages/dkt_6_2_declaration_of_sarah_heck_march_9_2026.pdf), page 2, lines 23 to 25. The words stand at their places in the line. In the second print the dashed line stands for the one more reason, on praise for Trump, and the sentence goes on after the last line, it stands above on this page. The square brackets stand on the paper, too. The yellow is ours, and the two large lines repeat words of the print under them. Address and hash are in the `.json` beside each cut.
+
+Corrected on Dec. 24, 2026: the memo's sentence on why the administration doesn't like the company now stands whole on the page. Until then "(like job displacement)" and its end, from "rather than colluding with them" on, were missing, though the card says that the page has all of it. The card is as it was.
