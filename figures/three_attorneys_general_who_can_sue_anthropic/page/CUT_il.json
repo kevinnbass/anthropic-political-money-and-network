@@ -1,0 +1,70 @@
+{
+ "sha256": "eb72b80a66e11a799511d368ce9dfc3e2dc6233609a6417df8671b5bc87545bd",
+ "box": null,
+ "document": "Illinois, Public Act 104-0538, Section 25(b), page 22",
+ "words": "(b) A civil penalty described in this Section shall be recovered in a civil action brought exclusively by the Attorney General.",
+ "marked_words": "brought exclusively by the Attorney General.",
+ "marks": [
+  [
+   4203,
+   227,
+   7937,
+   414
+  ],
+  [
+   3,
+   454,
+   2321,
+   641
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   7430,
+   187
+  ],
+  [
+   0,
+   227,
+   7940,
+   414
+  ],
+  [
+   0,
+   454,
+   2324,
+   641
+  ]
+ ],
+ "row_words": [
+  "(b) A civil penalty described in this Section shall be",
+  "recovered in a civil action brought exclusively by the",
+  "Attorney General."
+ ],
+ "places": [
+  [
+   2128,
+   9481,
+   9558,
+   9668
+  ],
+  [
+   1617,
+   9898,
+   9557,
+   10085
+  ],
+  [
+   1617,
+   10320,
+   3941,
+   10502
+  ]
+ ],
+ "address": "https://github.com/kevinnbass/nvidia-doj-letter-network/blob/main/figures/SL1-anthropics-five-elements-against-the-laws-and-the-bills/pages/illinois/public_act_104-0538.pdf",
+ "page_sha256": "f10cd7d854d5a6e1ab2c5e982e458d744abbfbdafde97f897ae03d1d8069f71f",
+ "how": "whole words of three lines of page 22 of the PDF, rendered at 1296 dots an inch, nothing set anew",
+ "page": 22
+}

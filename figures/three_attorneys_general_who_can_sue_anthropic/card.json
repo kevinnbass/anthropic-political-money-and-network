@@ -1,0 +1,493 @@
+{
+ "card": {
+  "bar_wide": 1560,
+  "foot": [
+   "Gifts of 2026. Those of employees are their own, not the company’s, and all of it",
+   "is a small part of what the three raised. No record ties them to a decision.",
+   "Raoul’s campaign says that it didn’t ask for the money and sees no conflict of",
+   "interest. One more employee gave Bonta $2,500, and Anthropic’s own check to Bonta",
+   "came back. The laws cover all big AI companies, in New York and Illinois from",
+   "January 1, 2027. Sources: the laws, the states’ campaign files, Chicago Sun-Times."
+  ],
+  "high": 3750,
+  "kind": "suits",
+  "rows": [
+   {
+    "answer": "another office, Emergency Services.",
+    "ask": "Accident reports go to",
+    "cut": {
+     "cut": "CUT_ca",
+     "marks": [
+      [
+       961,
+       186,
+       3365,
+       332
+      ]
+     ],
+     "more": "",
+     "rows": [
+      [
+       0,
+       0,
+       3629,
+       146
+      ],
+      [
+       0,
+       186,
+       3372,
+       332
+      ]
+     ],
+     "size": 0.7,
+     "words": "A civil penalty described in this section shall be recovered in a civil action brought only by the Attorney General."
+    },
+    "head": "Rob Bonta, California",
+    "number": "$58,800",
+    "parts": [
+     {
+      "color": "#dd9474",
+      "value": 58800.0
+     }
+    ],
+    "side": [
+     "from three researchers",
+     "at Anthropic"
+    ]
+   },
+   {
+    "answer": "another office, at Financial Services.",
+    "ask": "Accident reports go to",
+    "cut": {
+     "cut": "CUT_ny",
+     "marks": [
+      [
+       5,
+       0,
+       2820,
+       146
+      ]
+     ],
+     "more": " …",
+     "rows": [
+      [
+       0,
+       0,
+       3608,
+       146
+      ],
+      [
+       0,
+       186,
+       3735,
+       332
+      ]
+     ],
+     "size": 0.7,
+     "words": "The attorney general may bring a civil action to recover a civil penalty in an amount not to exceed one million dollars"
+    },
+    "head": "Letitia James, New York",
+    "number": "$32,000",
+    "parts": [
+     {
+      "color": "#dd9474",
+      "value": 32000.0
+     }
+    ],
+    "side": [
+     "from four people",
+     "at Anthropic"
+    ]
+   },
+   {
+    "answer": "the attorney general, too.",
+    "ask": "Accident reports go to",
+    "cut": {
+     "cut": "CUT_il",
+     "marks": [
+      [
+       4203,
+       227,
+       7937,
+       414
+      ],
+      [
+       3,
+       454,
+       2321,
+       641
+      ]
+     ],
+     "more": "",
+     "rows": [
+      [
+       0,
+       0,
+       7430,
+       187
+      ],
+      [
+       0,
+       227,
+       7940,
+       414
+      ],
+      [
+       0,
+       454,
+       2324,
+       641
+      ]
+     ],
+     "size": 0.326,
+     "words": "(b) A civil penalty described in this Section shall be recovered in a civil action brought exclusively by the Attorney General."
+    },
+    "head": "Kwame Raoul, Illinois",
+    "number": "$56,100",
+    "parts": [
+     {
+      "color": "#dd9474",
+      "value": 41500.0
+     },
+     {
+      "color": "#c96442",
+      "value": 14600.0
+     }
+    ],
+    "side": [
+     "$41,500 from three people,",
+     "$14,600 from Anthropic itself"
+    ]
+   }
+  ],
+  "title": [
+   "The new AI laws name three people",
+   "who can sue Anthropic. All three got",
+   "campaign money from its people."
+  ],
+  "title_size": 136,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2347,
+    253
+   ],
+   "text": "The new AI laws name three people"
+  },
+  {
+   "box": [
+    130,
+    287,
+    2394,
+    416
+   ],
+   "text": "who can sue Anthropic. All three got"
+  },
+  {
+   "box": [
+    130,
+    450,
+    2213,
+    579
+   ],
+   "text": "campaign money from its people."
+  },
+  {
+   "box": [
+    130,
+    3567,
+    2691,
+    3635
+   ],
+   "text": "January 1, 2027. Sources: the laws, the states’ campaign files, Chicago Sun-Times."
+  },
+  {
+   "box": [
+    130,
+    3474,
+    2531,
+    3541
+   ],
+   "text": "came back. The laws cover all big AI companies, in New York and Illinois from"
+  },
+  {
+   "box": [
+    130,
+    3373,
+    2802,
+    3448
+   ],
+   "text": "interest. One more employee gave Bonta $2,500, and Anthropic’s own check to Bonta"
+  },
+  {
+   "box": [
+    130,
+    3280,
+    2516,
+    3347
+   ],
+   "text": "Raoul’s campaign says that it didn’t ask for the money and sees no conflict of"
+  },
+  {
+   "box": [
+    130,
+    3187,
+    2390,
+    3254
+   ],
+   "text": "is a small part of what the three raised. No record ties them to a decision."
+  },
+  {
+   "box": [
+    130,
+    3093,
+    2603,
+    3161
+   ],
+   "text": "Gifts of 2026. Those of employees are their own, not the company’s, and all of it"
+  },
+  {
+   "box": [
+    130,
+    720,
+    1019,
+    803
+   ],
+   "text": "Rob Bonta, California"
+  },
+  {
+   "box": [
+    164,
+    861,
+    632,
+    961
+   ],
+   "text": "$58,800"
+  },
+  {
+   "box": [
+    1740,
+    843,
+    2350,
+    890
+   ],
+   "text": "from three researchers"
+  },
+  {
+   "box": [
+    1740,
+    919,
+    2068,
+    978
+   ],
+   "text": "at Anthropic"
+  },
+  {
+   "box": [
+    130,
+    1335,
+    766,
+    1397
+   ],
+   "text": "Accident reports go to"
+  },
+  {
+   "box": [
+    786,
+    1335,
+    1884,
+    1397
+   ],
+   "text": "another office, Emergency Services."
+  },
+  {
+   "box": [
+    130,
+    1488,
+    1144,
+    1571
+   ],
+   "text": "Letitia James, New York"
+  },
+  {
+   "box": [
+    164,
+    1629,
+    632,
+    1729
+   ],
+   "text": "$32,000"
+  },
+  {
+   "box": [
+    1740,
+    1611,
+    2185,
+    1670
+   ],
+   "text": "from four people"
+  },
+  {
+   "box": [
+    1740,
+    1687,
+    2068,
+    1746
+   ],
+   "text": "at Anthropic"
+  },
+  {
+   "box": [
+    130,
+    2103,
+    766,
+    2165
+   ],
+   "text": "Accident reports go to"
+  },
+  {
+   "box": [
+    786,
+    2103,
+    1886,
+    2161
+   ],
+   "text": "another office, at Financial Services."
+  },
+  {
+   "box": [
+    130,
+    2256,
+    1013,
+    2339
+   ],
+   "text": "Kwame Raoul, Illinois"
+  },
+  {
+   "box": [
+    164,
+    2397,
+    632,
+    2497
+   ],
+   "text": "$56,100"
+  },
+  {
+   "box": [
+    1740,
+    2372,
+    2468,
+    2438
+   ],
+   "text": "$41,500 from three people,"
+  },
+  {
+   "box": [
+    1740,
+    2448,
+    2520,
+    2514
+   ],
+   "text": "$14,600 from Anthropic itself"
+  },
+  {
+   "box": [
+    130,
+    2860,
+    766,
+    2922
+   ],
+   "text": "Accident reports go to"
+  },
+  {
+   "box": [
+    786,
+    2860,
+    1545,
+    2922
+   ],
+   "text": "the attorney general, too."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    833,
+    1690,
+    973
+   ],
+   "holds": [
+    "$58,800"
+   ],
+   "name": "a part of the bar $58,800"
+  },
+  {
+   "box": [
+    130,
+    1007,
+    2870,
+    1297
+   ],
+   "name": "the print CUT_ca"
+  },
+  {
+   "box": [
+    130,
+    1601,
+    979,
+    1741
+   ],
+   "holds": [
+    "$32,000"
+   ],
+   "name": "a part of the bar $32,000"
+  },
+  {
+   "box": [
+    130,
+    1775,
+    2870,
+    2065
+   ],
+   "name": "the print CUT_ny"
+  },
+  {
+   "box": [
+    130,
+    2369,
+    1231,
+    2509
+   ],
+   "holds": [
+    "$56,100"
+   ],
+   "name": "a part of the bar $41,500"
+  },
+  {
+   "box": [
+    1231,
+    2369,
+    1618,
+    2509
+   ],
+   "holds": [],
+   "name": "a part of the bar $14,600"
+  },
+  {
+   "box": [
+    130,
+    2543,
+    2870,
+    2822
+   ],
+   "name": "the print CUT_il"
+  }
+ ],
+ "size": 1
+}

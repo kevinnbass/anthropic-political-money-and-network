@@ -1,0 +1,56 @@
+{
+ "sha256": "13ccfa78e05b6a0b2d0b9a9422fbbc4857048049deaabe2a898bbf32dc4f9c59",
+ "box": null,
+ "document": "New York, General Business Law, section 1427(1), its first two lines",
+ "words": "The attorney general may bring a civil action to recover a civil penalty in an amount not to exceed one million dollars",
+ "marked_words": "The attorney general may bring a civil action",
+ "marks": [
+  [
+   5,
+   0,
+   2820,
+   146
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3608,
+   146
+  ],
+  [
+   0,
+   186,
+   3735,
+   332
+  ]
+ ],
+ "row_words": [
+  "The attorney general may bring a civil action to recover a",
+  "civil penalty in an amount not to exceed one million dollars"
+ ],
+ "places": [
+  [
+   65,
+   104,
+   3673,
+   250
+  ],
+  [
+   65,
+   344,
+   3800,
+   490
+  ]
+ ],
+ "address": "https://newyork.public.law/laws/n.y._general_business_law_section_1427",
+ "page_sha256": "99ee7ac8200b5924f73cea43f0067308da381cc44901c0788bfacafe42c14853",
+ "how": "whole lines as the page shows them in a narrow window, blank paper under a line without a g or y, nothing set anew",
+ "seen": "2026-12-24T10:46:19Z",
+ "paper": [
+  250,
+  250,
+  250
+ ]
+}

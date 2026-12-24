@@ -1,0 +1,21 @@
+day	giver	employer_as_printed	occupation_as_printed	to	state	dollars	line	source_id
+2025-11-06	Catherine Olsson	Anthropic	Software Engineer	Rob Bonta	California	250.00	IDT26688	S9
+2025-11-10	Michel Krieger	Anthropic	Chief Product Officer	Rob Bonta	California	803.02	NON2735, catering in kind	S9
+2026-05-24	Steven Bills	Anthropic	AI Researcher	Rob Bonta	California	9800.00	IDT36537	S9
+2026-05-24	Steven Bills	Anthropic	AI Researcher	Rob Bonta	California	9800.00	IDT36538	S9
+2026-05-26	William Saunders	Anthropic	Artificial Intelligence Researcher	Rob Bonta	California	9800.00	IDT36543	S9
+2026-05-26	William Saunders	Anthropic	Artificial Intelligence Researcher	Rob Bonta	California	9800.00	IDT36544	S9
+2026-06-01	Jan Leike	Anthropic	Member of Technical Staff	Rob Bonta	California	9800.00	IDT37236	S9
+2026-06-01	Jan Leike	Anthropic	Member of Technical Staff	Rob Bonta	California	9800.00	IDT37237	S9
+2026-07-22	Steven Bills	Anthropic	Sofware Engineer	Kwame Raoul	Illinois	2500.00	6704090 in report 1026772	S10
+2026-07-22	Daniel Ziegler	Anthropic	Software Engineer	Kwame Raoul	Illinois	2500.00	6704163 in report 1026772	S10
+2026-07-23	Anthropic, PBC	the company	-	Rob Bonta	California	9800.00	IDT39010	S9
+2026-08-09	Anthropic, PBC	the company	-	Rob Bonta	California	-9800.00	IDT39675, sent back	S9
+2026-10-10	Peter Lofgren	Anthropic	Member of Technical Staff	Letitia James	New York	9000.00	25845355Cont	S11
+2026-10-10	William Saunders	Anthropic	AI Researcher	Letitia James	New York	9000.00	25845349Cont	S11
+2026-10-12	Jan Leike	Anthropic	Member of Technical Staff	Letitia James	New York	5000.00	25894422Cont	S11
+2026-10-15	Todor Markov	Anthropic	Member of Technical Staff	Letitia James	New York	9000.00	25894102Cont	S11
+2026-10-15	William Saunders	Anthropic	AI Researcher	Kwame Raoul	Illinois	16500.00	6718161 in report 1027859	S10
+2026-10-19	Anthropic PBC	the company	-	Kwame Raoul	Illinois	14600.00	6718160 in report 1027859, again as 6719225 in report 1028213	S10
+2026-10-20	Daniel Ziegler	Anthropic PBC	Machine Learning Researcher	Kwame Raoul	Illinois	20000.00	6719226 in report 1028214	S10
+2026-10-21	Andrew Sutherland	Anthropic PBC	Technical Staff	Rob Bonta	California	2500.00	IDT44278	S9

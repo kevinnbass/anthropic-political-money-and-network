@@ -1,0 +1,56 @@
+{
+ "sha256": "feb191d6bdc24d568df026679c061c86478740dbec0e502c78517ade131e1272",
+ "box": null,
+ "document": "California, Business and Professions Code, section 22757.15(b)",
+ "words": "A civil penalty described in this section shall be recovered in a civil action brought only by the Attorney General.",
+ "marked_words": "brought only by the Attorney General.",
+ "marks": [
+  [
+   961,
+   186,
+   3365,
+   332
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3629,
+   146
+  ],
+  [
+   0,
+   186,
+   3372,
+   332
+  ]
+ ],
+ "row_words": [
+  "A civil penalty described in this section shall be recovered",
+  "in a civil action brought only by the Attorney General."
+ ],
+ "places": [
+  [
+   65,
+   100,
+   3694,
+   246
+  ],
+  [
+   65,
+   340,
+   3437,
+   486
+  ]
+ ],
+ "address": "https://california.public.law/codes/business_and_professions_code_section_22757.15",
+ "page_sha256": "aba66cf947f8d32867e06a9fdafee00964ae77d1e6832d97c8e15e6e5ff41630",
+ "how": "whole lines as the page shows them in a narrow window, blank paper under a line without a g or y, nothing set anew",
+ "seen": "2026-12-24T10:46:19Z",
+ "paper": [
+  250,
+  250,
+  250
+ ]
+}

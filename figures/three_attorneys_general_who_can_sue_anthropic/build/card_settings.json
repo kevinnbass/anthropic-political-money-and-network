@@ -1,0 +1,94 @@
+{
+ "card": {
+  "title": [
+   "The new AI laws name three people",
+   "who can sue Anthropic. All three got",
+   "campaign money from its people."
+  ],
+  "under": "",
+  "foot_size": 58,
+  "foot": [
+   "Gifts of 2026. Those of employees are their own, not the company's, and all of it",
+   "is a small part of what the three raised. No record ties them to a decision.",
+   "Raoul's campaign says that it didn't ask for the money and sees no conflict of",
+   "interest. One more employee gave Bonta $2,500, and Anthropic's own check to Bonta",
+   "came back. The laws cover all big AI companies, in New York and Illinois from",
+   "January 1, 2027. Sources: the laws, the states' campaign files, Chicago Sun-Times."
+  ]
+ },
+ "picture": {
+  "kind": "suits",
+  "table": "the_card",
+  "tables": [
+   "the_card"
+  ],
+  "high": 3750,
+  "title_size": 136,
+  "bar_wide": 1560,
+  "words": "words",
+  "dollars": "dollars",
+  "row_of": {
+   "CUT_ca": "P1",
+   "CUT_ny": "P2",
+   "CUT_il": "P3"
+  },
+  "rows": [
+   {
+    "head": "Rob Bonta, California",
+    "parts": [
+     {
+      "row": "G1",
+      "color": "#dd9474"
+     }
+    ],
+    "side": [
+     "from three researchers",
+     "at Anthropic"
+    ],
+    "cut": "CUT_ca",
+    "size": 0.7,
+    "ask": "Accident reports go to",
+    "answer": "another office, Emergency Services."
+   },
+   {
+    "head": "Letitia James, New York",
+    "parts": [
+     {
+      "row": "G2",
+      "color": "#dd9474"
+     }
+    ],
+    "side": [
+     "from four people",
+     "at Anthropic"
+    ],
+    "cut": "CUT_ny",
+    "size": 0.7,
+    "more": " …",
+    "ask": "Accident reports go to",
+    "answer": "another office, at Financial Services."
+   },
+   {
+    "head": "Kwame Raoul, Illinois",
+    "parts": [
+     {
+      "row": "G3",
+      "color": "#dd9474"
+     },
+     {
+      "row": "G4",
+      "color": "#c96442"
+     }
+    ],
+    "side": [
+     "$41,500 from three people,",
+     "$14,600 from Anthropic itself"
+    ],
+    "cut": "CUT_il",
+    "size": 0.326,
+    "ask": "Accident reports go to",
+    "answer": "the attorney general, too."
+   }
+  ]
+ }
+}

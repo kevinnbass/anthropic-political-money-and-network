@@ -1,0 +1,8 @@
+id	words	dollars	where_it_stands_in_the_tables
+G1	Steven Bills, William Saunders and Jan Leike of Anthropic to Rob Bonta, May 24 to June 1, 2026	58800	six lines of gifts.tsv, together
+G2	four people of Anthropic to Letitia James, October 10 to 15, 2026	32000	four lines of gifts.tsv, together
+G3	three people of Anthropic to Kwame Raoul, July 22 to October 20, 2026	41500	four lines of gifts.tsv, together
+G4	Anthropic itself to Kwame Raoul, October 19, 2026	14600	one line of gifts.tsv
+P1	A civil penalty described in this section shall be recovered in a civil action brought only by the Attorney General.		Q2 in quotations.tsv
+P2	The attorney general may bring a civil action to recover a civil penalty in an amount not to exceed one million dollars		Q3 in quotations.tsv, with the words behind it to the end of the line
+P3	(b) A civil penalty described in this Section shall be recovered in a civil action brought exclusively by the Attorney General.		Q5 in quotations.tsv

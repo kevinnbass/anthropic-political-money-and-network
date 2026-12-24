@@ -1,0 +1,23 @@
+id	source_id	who	words
+Q1	S8	Anthropic, 2026 Public Benefit Report, pages 8 and 9	In 2025 and 2026, we worked with lawmakers to strengthen and pass California's SB 53, New York's RAISE Act, and Illinois's SB 315.
+Q2	S1	California, section 22757.15(b)	A civil penalty described in this section shall be recovered in a civil action brought only by the Attorney General.
+Q3	S4	New York, section 1427(1)	The attorney general may bring a civil action to recover a civil penalty
+Q4	S4	New York, section 1427(2)	Nothing in this article shall be construed to establish, authorize or create a private right of action associated with violations of this article.
+Q5	S7	Illinois, Section 25(b)	A civil penalty described in this Section shall be recovered in a civil action brought exclusively by the Attorney General.
+Q6	S7	Illinois, Section 25(d)	Nothing in this Act shall be construed to establish a private right of action associated with violations of this Act.
+Q7	S3	California, section 22757.11, what has to be reported	Loss of control of a frontier model causing death or bodily injury.
+Q8	S3	California, section 22757.11, what has to be reported	A frontier model that uses deceptive techniques against the frontier developer to subvert the controls or monitoring of its frontier developer outside of the context of an evaluation designed to elicit this behavior and in a manner that demonstrates materially increased catastrophic risk.
+Q9	S2	California, section 22757.13(f)	are exempt from the California Public Records Act
+Q10	S5	New York, section 1422(6)	are exempt from disclosure under article six of the public officers law.
+Q11	S7	Illinois, Section 15(f)	The following records are exempt from disclosure under the Freedom of Information Act: (1) any report of a critical safety incident submitted to the Agency or the Attorney General;
+Q12	S3	California, SB 53, Section 6, the reason	Information in critical safety incident reports, assessments of risks from internal use, and reports from covered employees may contain information that could threaten public safety or compromise the response to an incident if disclosed to the public.
+Q13	S2	California, section 22757.13(g)	a report with anonymized and aggregated information about critical safety incidents
+Q14	S5	New York, section 1422(7)	anonymized and aggregated information about critical safety incidents that have been reviewed by the office since the preceding report
+Q15	S7	Illinois, Section 15(g)	anonymized and aggregated information about critical safety incidents that have been reviewed by the Agency or the Attorney General since the preceding report
+Q16	S12	a campaign spokesman for Kwame Raoul, December 11, 2026	Our campaign did not solicit those contributions and we do not believe they constitute a conflict of interest with the office
+Q17	S12	Chicago Sun-Times, December 11, 2026	Illinois Attorney General Kwame Raoul, who has received $70,700 since July
+Q18	S13	Office of the New York Attorney General, November 17, 2026	The ASSET Unit will lead OAG's enforcement of the RAISE Act and other AI safety laws
+Q19	S2	California, section 22757.13(e)	The Attorney General or the Office of Emergency Services may transmit reports of critical safety incidents
+Q20	S5	New York, section 1422(5)	The office shall consider transmitting such reports or summaries to the office of the attorney general, as appropriate.
+Q21	S7	Illinois, Section 15(c)	the Agency and the Attorney General within 72 hours of the frontier developer learning facts sufficient to establish a reasonable belief that a critical safety incident has occurred
+Q22	S2	California, section 22757.13(c)(2)	If a frontier developer discovers that a critical safety incident poses an imminent risk of death or serious physical injury, the frontier developer shall disclose that incident within 24 hours to an authority, including any law enforcement agency or public safety agency with jurisdiction, that is appropriate based on the nature of that incident and as required by law.
