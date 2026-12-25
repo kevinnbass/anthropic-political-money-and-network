@@ -1,0 +1,43 @@
+{
+ "sha256": "6220ff2d08e6750dccdc6180204b406e670be120643beaa6895bd5539a7cd351",
+ "box": null,
+ "document": "Commonwealth Together PAC, FEC Form 3X, July 1 to August 12, 2026, page 13, the giver",
+ "words": "Full Name of Individual (Last, First, Middle Initial) or Full Organization Name Public First Action Inc. C.",
+ "marked_words": "Public First Action Inc.",
+ "marks": [
+  [
+   154,
+   87,
+   975,
+   170
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2392,
+   173
+  ]
+ ],
+ "row_words": [
+  "Full Name of Individual (Last, First, Middle Initial) or Full Organization Name Public First Action Inc. C."
+ ],
+ "places": [
+  [
+   280,
+   4070,
+   2672,
+   4243
+  ]
+ ],
+ "address": "https://docquery.fec.gov/pdf/934/202608209903342934/202608209903342934.pdf",
+ "page_sha256": "b8fdd374cb5001581acb7c473e7d5a3f7f894ee18a41bb0bb3bfff95da813647",
+ "how": "a piece of the PDF page as pdftoppm draws it, with the form's own lines, nothing set anew",
+ "seen": "2026-12-25T12:23:43Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

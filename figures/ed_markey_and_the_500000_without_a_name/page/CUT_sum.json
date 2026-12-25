@@ -1,0 +1,43 @@
+{
+ "sha256": "567955e38729663cd39f79b4101830a93f914d4f959713402bc98ad51fa7db6e",
+ "box": null,
+ "document": "Commonwealth Together PAC, FEC Form 3X, July 1 to August 12, 2026, page 13, the sum",
+ "words": "Amount of Each Receipt this Period 500000.00 , , .",
+ "marked_words": "500000.00",
+ "marks": [
+  [
+   835,
+   164,
+   1158,
+   232
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1332,
+   294
+  ]
+ ],
+ "row_words": [
+  "Amount of Each Receipt this Period 500000.00 , , ."
+ ],
+ "places": [
+  [
+   3240,
+   4562,
+   4572,
+   4856
+  ]
+ ],
+ "address": "https://docquery.fec.gov/pdf/934/202608209903342934/202608209903342934.pdf",
+ "page_sha256": "b8fdd374cb5001581acb7c473e7d5a3f7f894ee18a41bb0bb3bfff95da813647",
+ "how": "a piece of the PDF page as pdftoppm draws it, with the form's own lines, nothing set anew",
+ "seen": "2026-12-25T12:23:43Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

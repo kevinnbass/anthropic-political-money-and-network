@@ -1,0 +1,43 @@
+{
+ "sha256": "a886e6f6479a355e4fd5e76c9f1e68dbdebae2d11fd1777b5c3b36f5e0572270",
+ "box": null,
+ "document": "Letter of eight Democratic senators, June 17, 2025, as printed by PoliticusUSA",
+ "words": "Super PAC money and dark money must be banned from Democratic primaries.",
+ "marked_words": "dark money must be banned from Democratic primaries.",
+ "marks": [
+  [
+   1354,
+   0,
+   4653,
+   153
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   4658,
+   153
+  ]
+ ],
+ "row_words": [
+  "Super PAC money and dark money must be banned from Democratic primaries."
+ ],
+ "places": [
+  [
+   975,
+   81,
+   5633,
+   234
+  ]
+ ],
+ "address": "https://www.politicususa.com/p/bernie-sanders-and-7-democratic-senators",
+ "page_sha256": "6f4004f3d7b5b2cbcda71b4cf8e42aabde0f8eb9c498be835f9c27c49483b699",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T12:23:53Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

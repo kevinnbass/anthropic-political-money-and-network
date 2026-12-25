@@ -1,0 +1,506 @@
+{
+ "card": {
+  "days": [
+   {
+    "date": "June 17, 2025",
+    "more": "In a letter to the leaders of their party:",
+    "prints": [
+     {
+      "cut": "CUT_letter",
+      "marks": [
+       [
+        1354,
+        0,
+        4653,
+        153
+       ]
+      ],
+      "paper": [
+       255,
+       255,
+       255
+      ],
+      "size": 0.56,
+      "words": "Super PAC money and dark money must be banned from Democratic primaries."
+     }
+    ],
+    "who": "Ed Markey and seven other senators"
+   },
+   {
+    "date": "July 22, 2026",
+    "more": "The headline of its press release on his opponent:",
+    "prints": [
+     {
+      "cut": "CUT_july",
+      "marks": [
+       [
+        5,
+        277,
+        2764,
+        528
+       ]
+      ],
+      "paper": [
+       255,
+       255,
+       255
+      ],
+      "size": 0.44,
+      "words": "Seth Moulton is quietly signaling the dark-money super PACs he claims to oppose"
+     }
+    ],
+    "who": "His campaign, in the middle of his own primary"
+   },
+   {
+    "date": "12 days later",
+    "more": "From its report to the election commission:",
+    "prints": [
+     {
+      "cut": "CUT_giver",
+      "marks": [
+       [
+        154,
+        87,
+        975,
+        170
+       ]
+      ],
+      "paper": [
+       255,
+       255,
+       255
+      ],
+      "size": 0.52,
+      "words": "Full Name of Individual (Last, First, Middle Initial) or Full Organization Name Public First Action Inc. C."
+     },
+     {
+      "cut": "CUT_day",
+      "marks": [],
+      "paper": [
+       255,
+       255,
+       255
+      ],
+      "size": 0.52,
+      "words": "Date of Receipt M M / D D / Y Y Y Y 08 03 2026"
+     },
+     {
+      "cut": "CUT_sum",
+      "marks": [
+       [
+        835,
+        164,
+        1158,
+        232
+       ]
+      ],
+      "paper": [
+       255,
+       255,
+       255
+      ],
+      "size": 0.52,
+      "words": "Amount of Each Receipt this Period 500000.00 , , ."
+     }
+    ],
+    "who": "Aug. 3, 2026. The biggest gift to the super PAC on his side"
+   }
+  ],
+  "foot": [
+   "Markey can’t take such money himself or steer the super PAC. Moulton’s side had more,",
+   "$5.6 million against $2.2 million, and dark money was there first, $580,000 of it from",
+   "one nonprofit in the end. In May both signed on to asking such groups for names.",
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another",
+   "$20 million on July 21. It says that its money can’t be used to influence elections."
+  ],
+  "gift": "$500,000",
+  "high": 2906,
+  "kind": "bannedthen",
+  "title": [
+   "Senator Ed Markey said that dark money “must be banned",
+   "from Democratic primaries.” Then $500,000 came in for his",
+   "side in his own primary. No filing says whose money it was."
+  ],
+  "title_size": 98,
+  "under": "",
+  "way": [
+   [
+    "?",
+    "Whose money was it?",
+    "No filing says."
+   ],
+   [
+    "Public First Action",
+    "a nonprofit that wants",
+    "rules for AI"
+   ],
+   [
+    "Super PAC",
+    "for Markey. It spent $2.2",
+    "million against Moulton."
+   ]
+  ]
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2747,
+    218
+   ],
+   "text": "Senator Ed Markey said that dark money “must be banned"
+  },
+  {
+   "box": [
+    130,
+    252,
+    2810,
+    355
+   ],
+   "text": "from Democratic primaries.” Then $500,000 came in for his"
+  },
+  {
+   "box": [
+    130,
+    389,
+    2761,
+    483
+   ],
+   "text": "side in his own primary. No filing says whose money it was."
+  },
+  {
+   "box": [
+    130,
+    2716,
+    2627,
+    2791
+   ],
+   "text": "$20 million on July 21. It says that its money can’t be used to influence elections."
+  },
+  {
+   "box": [
+    130,
+    2615,
+    2790,
+    2690
+   ],
+   "text": "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another"
+  },
+  {
+   "box": [
+    130,
+    2522,
+    2649,
+    2589
+   ],
+   "text": "one nonprofit in the end. In May both signed on to asking such groups for names."
+  },
+  {
+   "box": [
+    130,
+    2421,
+    2751,
+    2496
+   ],
+   "text": "$5.6 million against $2.2 million, and dark money was there first, $580,000 of it from"
+  },
+  {
+   "box": [
+    130,
+    2327,
+    2850,
+    2395
+   ],
+   "text": "Markey can’t take such money himself or steer the super PAC. Moulton’s side had more,"
+  },
+  {
+   "box": [
+    132,
+    587,
+    897,
+    693
+   ],
+   "text": "June 17, 2025"
+  },
+  {
+   "box": [
+    990,
+    579,
+    1994,
+    635
+   ],
+   "text": "Ed Markey and seven other senators"
+  },
+  {
+   "box": [
+    990,
+    652,
+    1895,
+    705
+   ],
+   "text": "In a letter to the leaders of their party:"
+  },
+  {
+   "box": [
+    132,
+    959,
+    864,
+    1069
+   ],
+   "text": "July 22, 2026"
+  },
+  {
+   "box": [
+    990,
+    949,
+    2272,
+    1005
+   ],
+   "text": "His campaign, in the middle of his own primary"
+  },
+  {
+   "box": [
+    990,
+    1022,
+    2189,
+    1075
+   ],
+   "text": "The headline of its press release on his opponent:"
+  },
+  {
+   "box": [
+    132,
+    1475,
+    824,
+    1585
+   ],
+   "text": "12 days later"
+  },
+  {
+   "box": [
+    990,
+    1465,
+    2578,
+    1521
+   ],
+   "text": "Aug. 3, 2026. The biggest gift to the super PAC on his side"
+  },
+  {
+   "box": [
+    990,
+    1538,
+    2022,
+    1591
+   ],
+   "text": "From its report to the election commission:"
+  },
+  {
+   "box": [
+    166,
+    1904,
+    257,
+    2038
+   ],
+   "text": "?"
+  },
+  {
+   "box": [
+    168,
+    2065,
+    673,
+    2112
+   ],
+   "text": "Whose money was it?"
+  },
+  {
+   "box": [
+    168,
+    2127,
+    466,
+    2174
+   ],
+   "text": "No filing says."
+  },
+  {
+   "box": [
+    1046,
+    1936,
+    1730,
+    1996
+   ],
+   "text": "Public First Action"
+  },
+  {
+   "box": [
+    1048,
+    2039,
+    1520,
+    2086
+   ],
+   "text": "a nonprofit that wants"
+  },
+  {
+   "box": [
+    1048,
+    2101,
+    1280,
+    2139
+   ],
+   "text": "rules for AI"
+  },
+  {
+   "box": [
+    2176,
+    1915,
+    2710,
+    2018
+   ],
+   "text": "Super PAC"
+  },
+  {
+   "box": [
+    2178,
+    2033,
+    2701,
+    2086
+   ],
+   "text": "for Markey. It spent $2.2"
+  },
+  {
+   "box": [
+    2178,
+    2101,
+    2687,
+    2148
+   ],
+   "text": "million against Moulton."
+  },
+  {
+   "box": [
+    1810,
+    1921,
+    2101,
+    1983
+   ],
+   "text": "$500,000"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    547,
+    2870,
+    553
+   ],
+   "name": "the row June 17, 2025"
+  },
+  {
+   "box": [
+    130,
+    723,
+    2870,
+    873
+   ],
+   "name": "the prints June 17, 2025"
+  },
+  {
+   "box": [
+    130,
+    917,
+    2870,
+    923
+   ],
+   "name": "the row July 22, 2026"
+  },
+  {
+   "box": [
+    130,
+    1093,
+    2870,
+    1389
+   ],
+   "name": "the prints July 22, 2026"
+  },
+  {
+   "box": [
+    130,
+    1433,
+    2870,
+    1439
+   ],
+   "name": "the row 12 days later"
+  },
+  {
+   "box": [
+    130,
+    1609,
+    2870,
+    1826
+   ],
+   "name": "the prints 12 days later"
+  },
+  {
+   "box": [
+    130,
+    1870,
+    870,
+    2210
+   ],
+   "holds": [
+    "?",
+    "Whose money was it?",
+    "No filing says."
+   ],
+   "name": "the station 0"
+  },
+  {
+   "box": [
+    1010,
+    1870,
+    1770,
+    2210
+   ],
+   "holds": [
+    "Public First Action",
+    "a nonprofit that wants",
+    "rules for AI"
+   ],
+   "name": "the station 1"
+  },
+  {
+   "box": [
+    2140,
+    1870,
+    2870,
+    2210
+   ],
+   "holds": [
+    "Super PAC",
+    "for Markey. It spent $2.2",
+    "million against Moulton."
+   ],
+   "name": "the station 2"
+  },
+  {
+   "box": [
+    892,
+    1996,
+    988,
+    2085
+   ],
+   "name": "the arrow 0"
+  },
+  {
+   "box": [
+    1792,
+    1996,
+    2118,
+    2085
+   ],
+   "name": "the arrow 1"
+  }
+ ],
+ "size": 1
+}

@@ -1,0 +1,88 @@
+{
+ "card": {
+  "title": [
+   "Senator Ed Markey said that dark money \"must be banned",
+   "from Democratic primaries.\" Then $500,000 came in for his",
+   "side in his own primary. No filing says whose money it was."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "Markey can't take such money himself or steer the super PAC. Moulton's side had more,",
+   "$5.6 million against $2.2 million, and dark money was there first, $580,000 of it from",
+   "one nonprofit in the end. In May both signed on to asking such groups for names.",
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another",
+   "$20 million on July 21. It says that its money can't be used to influence elections."
+  ]
+ },
+ "picture": {
+  "kind": "bannedthen",
+  "table": "the_gift",
+  "tables": [
+   "the_gift"
+  ],
+  "high": 2906,
+  "title_size": 98,
+  "gift": "$500,000",
+  "days": [
+   {
+    "date": "June 17, 2025",
+    "who": "Ed Markey and seven other senators",
+    "more": "In a letter to the leaders of their party:",
+    "prints": [
+     {
+      "cut": "CUT_letter",
+      "size": 0.56
+     }
+    ]
+   },
+   {
+    "date": "July 22, 2026",
+    "who": "His campaign, in the middle of his own primary",
+    "more": "The headline of its press release on his opponent:",
+    "prints": [
+     {
+      "cut": "CUT_july",
+      "size": 0.44
+     }
+    ]
+   },
+   {
+    "date": "12 days later",
+    "who": "Aug. 3, 2026. The biggest gift to the super PAC on his side",
+    "more": "From its report to the election commission:",
+    "prints": [
+     {
+      "cut": "CUT_giver",
+      "size": 0.52
+     },
+     {
+      "cut": "CUT_day",
+      "size": 0.52
+     },
+     {
+      "cut": "CUT_sum",
+      "size": 0.52
+     }
+    ]
+   }
+  ],
+  "way": [
+   [
+    "?",
+    "Whose money was it?",
+    "No filing says."
+   ],
+   [
+    "Public First Action",
+    "a nonprofit that wants",
+    "rules for AI"
+   ],
+   [
+    "Super PAC",
+    "for Markey. It spent $2.2",
+    "million against Moulton."
+   ]
+  ]
+ }
+}

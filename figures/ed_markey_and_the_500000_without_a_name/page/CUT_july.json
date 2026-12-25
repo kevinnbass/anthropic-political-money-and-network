@@ -1,0 +1,56 @@
+{
+ "sha256": "5adb9b038ddfb7ab931e36411c93a568a85d6620b0a983e221273d18d74f5f3b",
+ "box": null,
+ "document": "Ed Markey's campaign, press release of July 22, 2026",
+ "words": "Seth Moulton is quietly signaling the dark-money super PACs he claims to oppose",
+ "marked_words": "dark-money super PACs",
+ "marks": [
+  [
+   5,
+   277,
+   2764,
+   528
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   4186,
+   251
+  ],
+  [
+   0,
+   277,
+   5069,
+   528
+  ]
+ ],
+ "row_words": [
+  "Seth Moulton is quietly signaling the",
+  "dark-money super PACs he claims to oppose"
+ ],
+ "places": [
+  [
+   872,
+   88,
+   5058,
+   339
+  ],
+  [
+   66,
+   344,
+   5135,
+   595
+  ]
+ ],
+ "address": "https://www.edmarkey.com/seth-moulton-signals-dark-money-super-pacs/",
+ "page_sha256": "cba8a50959340653286644729d39eb48f14b10b11f5967d0eda67839b20f65a3",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T12:23:03Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
