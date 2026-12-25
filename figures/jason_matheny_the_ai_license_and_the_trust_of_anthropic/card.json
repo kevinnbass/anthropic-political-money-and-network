@@ -1,0 +1,404 @@
+{
+ "card": {
+  "foot": [
+   "We don’t know since when he was a trustee, and he got no shares. He’d asked the",
+   "Senate for a license in April already. “Mandatory disclosure” may mean to RAND."
+  ],
+  "high": 3409,
+  "kind": "printsandstrip",
+  "sheets": [
+   {
+    "color": "#a29c8e",
+    "cut": "CUT_question",
+    "line": true,
+    "marks": [
+     [
+      1142,
+      338,
+      3224,
+      463
+     ],
+     [
+      5,
+      507,
+      792,
+      632
+     ],
+     [
+      5,
+      841,
+      2331,
+      984
+     ]
+    ],
+    "more": "A hearing on AI. The question and Jason Matheny’s answer",
+    "over": "The House asks its witnesses, June 22, 2023",
+    "paper": [
+     241,
+     241,
+     242
+    ],
+    "size": 0.82,
+    "words": "Are you a fiduciary—including, but not limited to, a director, officer, advisor, or resident agent—of any organization or entity that has an interest in the subject matter of the hearing? If so, please list the name of the organization(s) or entities. President and CEO, RAND Corporation"
+   },
+   {
+    "color": "#3b4a5e",
+    "cut": "CUT_license",
+    "line": true,
+    "marks": [
+     [
+      5,
+      0,
+      2122,
+      137
+     ]
+    ],
+    "more": "Page 6, on AI that could be a danger to the country",
+    "over": "His nine pages of answers to Congress, August 1, 2023",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.76,
+    "words": "A deployment license would be granted after the model passes training and pre-deployment threat assessments."
+   },
+   {
+    "color": "#3b4a5e",
+    "cut": "CUT_mandatory",
+    "line": false,
+    "marks": [
+     [
+      668,
+      289,
+      2157,
+      406
+     ]
+    ],
+    "more": "Page 1, on how RAND avoids conflicts of interest",
+    "over": "",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.9,
+    "words": "avoids financial and other conflicts of interest through staff training, project screening, and a policy of mandatory disclosure;"
+   }
+  ],
+  "strip": {
+   "colors": [
+    "#3b4a5e",
+    "#c96442",
+    "#a29c8e",
+    "#d9d3c5"
+   ],
+   "known": [
+    0.13020833333333334,
+    0.9166666666666666
+   ],
+   "over": "His year 2023",
+   "steps": [
+    {
+     "above": false,
+     "at": 0.0,
+     "color": "#a29c8e",
+     "what": "The hearing",
+     "when": "June 22"
+    },
+    {
+     "above": true,
+     "at": 0.13020833333333334,
+     "color": "#c96442",
+     "what": "Vox names him as a trustee of Anthropic",
+     "when": "July 17"
+    },
+    {
+     "above": false,
+     "at": 0.20833333333333334,
+     "color": "#3b4a5e",
+     "what": "He asks for AI licenses",
+     "when": "August 1"
+    },
+    {
+     "above": false,
+     "at": 0.6770833333333334,
+     "color": "#a29c8e",
+     "what": "Biden’s order on AI",
+     "when": "October 30"
+    },
+    {
+     "above": true,
+     "at": 0.9166666666666666,
+     "color": "#c96442",
+     "what": "He leaves the trust",
+     "when": "December"
+    }
+   ]
+  },
+  "title": [
+   "The head of RAND asked Congress for AI licenses.",
+   "Two weeks before, Vox had named him as a trustee",
+   "of Anthropic. His answers don’t mention it."
+  ],
+  "title_size": 96,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2347,
+    217
+   ],
+   "text": "The head of RAND asked Congress for AI licenses."
+  },
+  {
+   "box": [
+    130,
+    251,
+    2379,
+    337
+   ],
+   "text": "Two weeks before, Vox had named him as a trustee"
+  },
+  {
+   "box": [
+    130,
+    371,
+    2000,
+    462
+   ],
+   "text": "of Anthropic. His answers don’t mention it."
+  },
+  {
+   "box": [
+    130,
+    3226,
+    2618,
+    3294
+   ],
+   "text": "Senate for a license in April already. “Mandatory disclosure” may mean to RAND."
+  },
+  {
+   "box": [
+    130,
+    3133,
+    2678,
+    3200
+   ],
+   "text": "We don’t know since when he was a trustee, and he got no shares. He’d asked the"
+  },
+  {
+   "box": [
+    130,
+    564,
+    1409,
+    619
+   ],
+   "text": "The House asks its witnesses, June 22, 2023"
+  },
+  {
+   "box": [
+    130,
+    637,
+    1410,
+    684
+   ],
+   "text": "A hearing on AI. The question and Jason Matheny’s answer"
+  },
+  {
+   "box": [
+    130,
+    1629,
+    1690,
+    1688
+   ],
+   "text": "His nine pages of answers to Congress, August 1, 2023"
+  },
+  {
+   "box": [
+    130,
+    1701,
+    1231,
+    1749
+   ],
+   "text": "Page 6, on AI that could be a danger to the country"
+  },
+  {
+   "box": [
+    130,
+    2096,
+    1175,
+    2143
+   ],
+   "text": "Page 1, on how RAND avoids conflicts of interest"
+  },
+  {
+   "box": [
+    130,
+    2646,
+    527,
+    2705
+   ],
+   "text": "His year 2023"
+  },
+  {
+   "box": [
+    130,
+    2911,
+    315,
+    2949
+   ],
+   "text": "June 22"
+  },
+  {
+   "box": [
+    130,
+    2969,
+    389,
+    3016
+   ],
+   "text": "The hearing"
+  },
+  {
+   "box": [
+    482,
+    2741,
+    637,
+    2788
+   ],
+   "text": "July 17"
+  },
+  {
+   "box": [
+    482,
+    2799,
+    1356,
+    2846
+   ],
+   "text": "Vox names him as a trustee of Anthropic"
+  },
+  {
+   "box": [
+    692,
+    2911,
+    892,
+    2958
+   ],
+   "text": "August 1"
+  },
+  {
+   "box": [
+    693,
+    2969,
+    1182,
+    3007
+   ],
+   "text": "He asks for AI licenses"
+  },
+  {
+   "box": [
+    1961,
+    2911,
+    2224,
+    2949
+   ],
+   "text": "October 30"
+  },
+  {
+   "box": [
+    1961,
+    2969,
+    2364,
+    3007
+   ],
+   "text": "Biden’s order on AI"
+  },
+  {
+   "box": [
+    2405,
+    2741,
+    2645,
+    2779
+   ],
+   "text": "December"
+  },
+  {
+   "box": [
+    2240,
+    2799,
+    2645,
+    2837
+   ],
+   "text": "He leaves the trust"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    526,
+    2870,
+    532
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    698,
+    2870,
+    1561
+   ],
+   "name": "the print CUT_question"
+  },
+  {
+   "box": [
+    130,
+    1591,
+    2870,
+    1597
+   ],
+   "name": "the line 2"
+  },
+  {
+   "box": [
+    130,
+    1763,
+    2870,
+    2047
+   ],
+   "name": "the print CUT_license"
+  },
+  {
+   "box": [
+    130,
+    2157,
+    2870,
+    2578
+   ],
+   "name": "the print CUT_mandatory"
+  },
+  {
+   "box": [
+    130,
+    2608,
+    2870,
+    2614
+   ],
+   "name": "the line of the year"
+  },
+  {
+   "box": [
+    130,
+    2858,
+    2870,
+    2895
+   ],
+   "name": "the year"
+  }
+ ],
+ "size": 1
+}

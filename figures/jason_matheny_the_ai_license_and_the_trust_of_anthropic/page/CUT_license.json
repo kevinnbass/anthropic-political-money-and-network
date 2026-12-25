@@ -1,0 +1,56 @@
+{
+ "sha256": "56e09469f80829efafbe306eeff1b57fe13f98764f768c854bc716b9f3d70abe",
+ "box": null,
+ "document": "Jason Matheny, addendum to his testimony, August 1, 2023, page 6",
+ "words": "A deployment license would be granted after the model passes training and pre-deployment threat assessments.",
+ "marked_words": "A deployment license would be granted",
+ "marks": [
+  [
+   5,
+   0,
+   2122,
+   137
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2402,
+   137
+  ],
+  [
+   0,
+   163,
+   3494,
+   300
+  ]
+ ],
+ "row_words": [
+  "A deployment license would be granted after",
+  "the model passes training and pre-deployment threat assessments."
+ ],
+ "places": [
+  [
+   2838,
+   72,
+   5240,
+   209
+  ],
+  [
+   96,
+   241,
+   3590,
+   378
+  ]
+ ],
+ "address": "https://www.rand.org/content/dam/rand/pubs/testimonies/CTA2800/CTA2824-2/RAND_CTA2824-2.pdf",
+ "page_sha256": "0f2c723e9e8d5596259ece6bb2b5a68f052d7309ce2f830a2b3102c4c0f3a80b",
+ "how": "the paper's own letters as its PDF draws them, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T17:35:31Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

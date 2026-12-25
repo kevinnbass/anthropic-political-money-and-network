@@ -1,0 +1,112 @@
+{
+ "card": {
+  "title": [
+   "The head of RAND asked Congress for AI licenses.",
+   "Two weeks before, Vox had named him as a trustee",
+   "of Anthropic. His answers don't mention it."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "We don't know since when he was a trustee, and he got no shares. He'd asked the",
+   "Senate for a license in April already. \"Mandatory disclosure\" may mean to RAND."
+  ]
+ },
+ "picture": {
+  "kind": "printsandstrip",
+  "table": "what_they_wrote",
+  "tables": [
+   "what_they_wrote"
+  ],
+  "high": 3409,
+  "title_size": 96,
+  "sheets": [
+   {
+    "day": "June 22, 2023",
+    "inside": "President and CEO, RAND Corporation",
+    "over": "The House asks its witnesses, June 22, 2023",
+    "more": "A hearing on AI. The question and Jason Matheny's answer",
+    "line": true,
+    "color": "#a29c8e",
+    "print": [
+     "CUT_question",
+     0.82
+    ]
+   },
+   {
+    "day": "August 1, 2023",
+    "over": "His nine pages of answers to Congress, August 1, 2023",
+    "more": "Page 6, on AI that could be a danger to the country",
+    "line": true,
+    "color": "#3b4a5e",
+    "print": [
+     "CUT_license",
+     0.76
+    ]
+   },
+   {
+    "day": "August 1, 2023",
+    "over": "",
+    "more": "Page 1, on how RAND avoids conflicts of interest",
+    "line": false,
+    "color": "#3b4a5e",
+    "print": [
+     "CUT_mandatory",
+     0.9
+    ]
+   }
+  ],
+  "strip": {
+   "over": "His year 2023",
+   "first": "2023-06-22",
+   "last": "2023-12-31",
+   "colors": [
+    "#3b4a5e",
+    "#c96442",
+    "#a29c8e",
+    "#d9d3c5"
+   ],
+   "known": [
+    "2023-07-17",
+    "2023-12-15"
+   ],
+   "steps": [
+    [
+     "2023-06-22",
+     "June 22",
+     "The hearing",
+     "below",
+     2
+    ],
+    [
+     "2023-07-17",
+     "July 17",
+     "Vox names him as a trustee of Anthropic",
+     "above",
+     1
+    ],
+    [
+     "2023-08-01",
+     "August 1",
+     "He asks for AI licenses",
+     "below",
+     0
+    ],
+    [
+     "2023-10-30",
+     "October 30",
+     "Biden's order on AI",
+     "below",
+     2
+    ],
+    [
+     "2023-12-15",
+     "December",
+     "He leaves the trust",
+     "above",
+     1
+    ]
+   ]
+  }
+ }
+}

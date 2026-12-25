@@ -1,0 +1,120 @@
+{
+ "sha256": "bffc91743204fc3e47ab28a3f04e0409ee85dc2480b6fdbf0a7de201e7c6f4d3",
+ "box": null,
+ "document": "House Science Committee, Truth in Testimony Disclosure Form of Jason Matheny, June 22, 2023, page 1",
+ "words": "Are you a fiduciary—including, but not limited to, a director, officer, advisor, or resident agent—of any organization or entity that has an interest in the subject matter of the hearing? If so, please list the name of the organization(s) or entities. President and CEO, RAND Corporation",
+ "marked_words": "that has an interest in the subject matter of the hearing? President and CEO, RAND Corporation",
+ "marks": [
+  [
+   1142,
+   338,
+   3224,
+   463
+  ],
+  [
+   5,
+   507,
+   792,
+   632
+  ],
+  [
+   5,
+   841,
+   2331,
+   984
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3144,
+   125
+  ],
+  [
+   0,
+   169,
+   2141,
+   294
+  ],
+  [
+   0,
+   338,
+   3229,
+   463
+  ],
+  [
+   0,
+   507,
+   2230,
+   632
+  ],
+  [
+   0,
+   675,
+   1551,
+   800
+  ],
+  [
+   0,
+   841,
+   2336,
+   984
+  ]
+ ],
+ "row_words": [
+  "Are you a fiduciary—including, but not limited to, a director,",
+  "officer, advisor, or resident agent—of any",
+  "organization or entity that has an interest in the subject matter",
+  "of the hearing? If so, please list the name of",
+  "the organization(s) or entities.",
+  "President and CEO, RAND Corporation"
+ ],
+ "places": [
+  [
+   96,
+   92,
+   3240,
+   217
+  ],
+  [
+   3243,
+   92,
+   5384,
+   217
+  ],
+  [
+   96,
+   246,
+   3325,
+   371
+  ],
+  [
+   3326,
+   246,
+   5556,
+   371
+  ],
+  [
+   96,
+   400,
+   1647,
+   525
+  ],
+  [
+   126,
+   672,
+   2462,
+   815
+  ]
+ ],
+ "address": "http://docs.house.gov/meetings/SY/SY00/20230622/116078/HHRG-118-SY00-TTF-MathenyJ-20230622.pdf",
+ "page_sha256": "c69c0da6b43394dca7fdd64888f220e52a4f27294bda1abed867cf79be21db81",
+ "how": "the paper's own letters as its PDF draws them, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T17:36:26Z",
+ "paper": [
+  241,
+  241,
+  242
+ ]
+}

@@ -1,0 +1,37 @@
+id	source_id	who	page	words
+Q1	S1	House Science Committee	1	Are you a fiduciary—including, but not limited to, a director, officer, advisor, or resident agent—of any organization or entity that has an interest in the subject matter of the hearing? If so, please list the name of the organization(s) or entities.
+Q2	S1	Jason Matheny	1	President and CEO, RAND Corporation
+Q3	S1	Jason Matheny	2	Japan-U.S. Economic and HA/DR Cooperation; $154,901; Government of Japan, project dates 5/29/2019-12/31/2020
+Q4	S4	Jason Matheny	4	Today, government involvement can build consumer trust in AI that strengthens the U.S. position as a market leader.
+Q5	S2	Jason Matheny	22	And this is one reason why many AI firms are calling for government oversight to ensure that AI systems are safe and secure: It's good for their business.
+Q6	S4	Jason Matheny	4	This is one reason why many AI firms are calling for government oversight to ensure that AI systems are safe and secure: It's good for business.
+Q7	S2	Chairman Frank Lucas	21	also like to congratulate him for being selected to serve on the Selection Committee for the Board of Trustees for the National Semiconductor Technology Center.
+Q8	S2	Zoe Lofgren	62	And the idea that we would have a licensing regime, I think, is very daunting, as opposed to a registration regime where we might have the capacity for third parties to do auditing and the like.
+Q9	S2	Dewey Murdick	51	If we are going to license AI software, which is a common proposal we hear, we're probably going to need to update existing authorities for existing agencies, and we may need to create a new one, a new agency or organization.
+Q10	S6	Vox	-	Jason Matheny, who leads the RAND Corporation and formerly served as a senior aide in the Biden White House
+Q11	S6	Vox	-	class T shareholders, and thus the Long-Term Benefit Trust, will ultimately have the right to elect, and remove, three of Anthropic's five corporate directors
+Q12	S6	Vox	-	Trustees will receive "modest" compensation, and no equity in Anthropic that might bias them toward wanting to maximize share prices first and foremost over safety.
+Q13	S3	Jason Matheny	3	avoids financial and other conflicts of interest through staff training, project screening, and a policy of mandatory disclosure
+Q14	S3	Jason Matheny	3	This testimony is not a research publication, but witnesses affiliated with RAND routinely draw on relevant research conducted in the organization.
+Q15	S3	Jason Matheny	8	Threat assessments for these sorts of national security threats should be conducted at various points during AI development.
+Q16	S3	Jason Matheny	8	A deployment license would be granted after the model passes training and pre-deployment threat assessments.
+Q17	S3	Jason Matheny	9	These requirements could be folded into licensing powerful AI models, or they could stand independently.
+Q18	S3	Jason Matheny	9	Therefore, the future of the AI industry hinges on whether powerful AI models are made safe and secure, which is why many firms are calling for government oversight to eliminate the temptation to compromise safety and security.
+Q19	S3	Jason Matheny	3	The opinions and conclusions expressed in this addendum are the author's alone and should not be interpreted as representing those of the RAND Corporation or any of the sponsors of its research.
+Q20	S5	Jason Matheny	21	I think we need a licensing regime, a governance system of guardrails around the models that are being built, the amount of compute that is being used for those models
+Q21	S5	Jason Matheny	9	Second, use Defense Production Act authorities to require that companies report the development or distribution of large computing clusters, training runs, and trained models above a certain size.
+Q22	S4	Jason Matheny	4	require that companies report the development or distribution of large AI computing clusters, training runs, and trained models (e.g., >1,000 AI chips, >10^26 operations, and >100 billion parameters, respectively)
+Q23	S10	President Biden	7	in accordance with the Defense Production Act, as amended
+Q24	S10	President Biden	7	any model that was trained using a quantity of computing power greater than 10^26 integer or floating-point operations
+Q25	S11	Jason Matheny	-	Many elements are consistent with recent recommendations in @RANDCorporation testimony.
+Q26	S8	Anthropic	-	The Anthropic board chose these initial Trustees after a year-long search and interview process to surface individuals who exhibit thoughtfulness, strong character, and a deep understanding of the risks, benefits, and trajectory of AI and its impacts on society.
+Q27	S8	Anthropic	-	In December 2023, Jason Matheny stepped down from the Trust to preempt any potential conflicts of interest that might arise with RAND Corporation's policy-related initiatives.
+Q28	S8	Anthropic	-	At the close of our Series C, we amended our corporate charter to create a new class of stock (Class T) held exclusively by the Trust.
+Q29	S9	Anthropic	-	Previous Trustees, with the dates they stepped down, are Jason Matheny (December 2023)
+Q30	S12	Senator Ted Cruz	3	RAND apparently had an outsized role in drafting the AI Executive Order—and Section 4, in particular.
+Q31	S12	Senator Ted Cruz	3	You openly admitted that RAND assisted the White House in drafting the AI Executive Order days before the President signed it.
+Q32	S12	Senator Ted Cruz	3	A RAND spokesperson subsequently tried to minimize RAND's work as providing initial recommendations for some provisions.
+Q33	S12	Senator Ted Cruz	3	For instance, you are one of five members on Anthropic's "Long-Term Benefit Trust," which oversees the AI company.
+Q34	S12	Senator Ted Cruz	5	Explain, in detail, RAND's role in drafting the AI Executive Order.
+Q35	S14	Dewey Murdick	1	I am not.
+Q36	S14	Dewey Murdick	2	In the interest of full disclosure, I serve as an unpaid advisor to the National Science Foundation Directorate of Technology, Innovation and Partnerships' National Network for Critical Technology Assessment.

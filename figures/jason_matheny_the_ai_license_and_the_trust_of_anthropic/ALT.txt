@@ -1,0 +1,7 @@
+The head of RAND asked Congress for AI licenses. Two weeks before, Vox had named him as a trustee of Anthropic. His answers don’t mention it.
+The House asks its witnesses, June 22, 2023. A hearing on AI. The question and Jason Matheny’s answer: Are you a fiduciary—including, but not limited to, a director, officer, advisor, or resident agent—of any organization or entity that has an interest in the subject matter of the hearing? If so, please list the name of the organization(s) or entities. President and CEO, RAND Corporation
+His nine pages of answers to Congress, August 1, 2023. Page 6, on AI that could be a danger to the country: A deployment license would be granted after the model passes training and pre-deployment threat assessments.
+Page 1, on how RAND avoids conflicts of interest: avoids financial and other conflicts of interest through staff training, project screening, and a policy of mandatory disclosure;
+His year 2023. June 22: The hearing. July 17: Vox names him as a trustee of Anthropic. August 1: He asks for AI licenses. October 30: Biden’s order on AI. December: He leaves the trust.
+We don’t know since when he was a trustee, and he got no shares. He’d asked the
+Senate for a license in April already. “Mandatory disclosure” may mean to RAND.

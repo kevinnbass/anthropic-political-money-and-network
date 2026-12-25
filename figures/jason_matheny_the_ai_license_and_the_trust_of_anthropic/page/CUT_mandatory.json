@@ -1,0 +1,69 @@
+{
+ "sha256": "4bc292073140e3defde01d22e949479262bae417710397a2808f45f4b0fb470d",
+ "box": null,
+ "document": "Jason Matheny, addendum to his testimony, August 1, 2023, page 1",
+ "words": "avoids financial and other conflicts of interest through staff training, project screening, and a policy of mandatory disclosure;",
+ "marked_words": "a policy of mandatory disclosure;",
+ "marks": [
+  [
+   668,
+   289,
+   2157,
+   406
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2412,
+   117
+  ],
+  [
+   0,
+   144,
+   951,
+   261
+  ],
+  [
+   0,
+   289,
+   2162,
+   406
+  ]
+ ],
+ "row_words": [
+  "avoids financial and other conflicts of interest through",
+  "staff training, project",
+  "screening, and a policy of mandatory disclosure;"
+ ],
+ "places": [
+  [
+   1868,
+   68,
+   4280,
+   185
+  ],
+  [
+   4281,
+   68,
+   5232,
+   185
+  ],
+  [
+   96,
+   195,
+   2258,
+   312
+  ]
+ ],
+ "address": "https://www.rand.org/content/dam/rand/pubs/testimonies/CTA2800/CTA2824-2/RAND_CTA2824-2.pdf",
+ "page_sha256": "0f2c723e9e8d5596259ece6bb2b5a68f052d7309ce2f830a2b3102c4c0f3a80b",
+ "how": "the paper's own letters as its PDF draws them, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T17:35:30Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
