@@ -1,0 +1,56 @@
+{
+ "sha256": "5d7f975d219a5f756ebb37212f78fd7b4c6c891328f12e412847147bc11d4831",
+ "box": null,
+ "document": "Dario Amodei, We Must Pace the Frontier, September 12, 2026",
+ "words": "Left unchecked, it could outrun our ability to understand and control these systems, and so must be pursued very carefully, if at all.",
+ "marked_words": "must be pursued very carefully, if at all.",
+ "marks": [
+  [
+   1132,
+   154,
+   3183,
+   282
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3534,
+   128
+  ],
+  [
+   0,
+   154,
+   3188,
+   282
+  ]
+ ],
+ "row_words": [
+  "Left unchecked, it could outrun our ability to understand and control",
+  "these systems, and so must be pursued very carefully, if at all."
+ ],
+ "places": [
+  [
+   50,
+   51,
+   3584,
+   179
+  ],
+  [
+   50,
+   195,
+   3238,
+   323
+  ]
+ ],
+ "address": "https://darioamodei.com/post/we-must-pace-the-frontier",
+ "page_sha256": "346a14ea12a7eedc79251aac8fdfb131f912fe3000607698ab2ca58cdcff48eb",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T14:44:27Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,773 @@
+{
+ "card": {
+  "foot": [
+   "He wants a law for every company at the front, his own, too. The call is about",
+   "companies and governments together, the prospectus says. Anthropic put off the",
+   "training of its next big model by at least six weeks and told the investors about a delay.",
+   "Right behind the sentence on page 192 the prospectus names the safety risk. That part",
+   "came in after the essay, too."
+  ],
+  "high": 3342,
+  "kind": "papersandversions",
+  "mark": {
+   "day": "September 12, 2026",
+   "words": "the essay"
+  },
+  "over": "The seven versions of the prospectus that we have",
+  "papers": [
+   {
+    "head": "For everybody",
+    "more": "Dario Amodei’s essay, September 12, 2026",
+    "prints": [
+     {
+      "cut": "CUT_slow",
+      "inside": false,
+      "marks": [
+       [
+        5,
+        0,
+        1258,
+        128
+       ]
+      ],
+      "paper": [
+       255,
+       255,
+       255
+      ],
+      "say": "",
+      "size": 0.86,
+      "words": "We must slow the pace at which we improve the capabilities of AI models."
+     },
+     {
+      "cut": "CUT_careful",
+      "inside": false,
+      "marks": [
+       [
+        1132,
+        154,
+        3183,
+        282
+       ]
+      ],
+      "paper": [
+       255,
+       255,
+       255
+      ],
+      "say": "On AI that helps to build the next AI",
+      "size": 0.66,
+      "words": "Left unchecked, it could outrun our ability to understand and control these systems, and so must be pursued very carefully, if at all."
+     }
+    ],
+    "tone": "#dd9474"
+   },
+   {
+    "head": "For the investors",
+    "more": "Anthropic’s prospectus, November 18, 2026",
+    "prints": [
+     {
+      "cut": "CUT_call",
+      "inside": true,
+      "marks": [
+       [
+        5,
+        0,
+        799,
+        103
+       ],
+       [
+        5,
+        129,
+        2255,
+        232
+       ]
+      ],
+      "paper": [
+       255,
+       255,
+       255
+      ],
+      "say": "Page 241, on that call to slow down",
+      "size": 0.86,
+      "words": "does not describe our own model development or release timelines,"
+     },
+     {
+      "cut": "CUT_faster",
+      "inside": true,
+      "marks": [
+       [
+        5,
+        0,
+        544,
+        106
+       ],
+       [
+        5,
+        132,
+        1694,
+        238
+       ]
+      ],
+      "paper": [
+       255,
+       255,
+       255
+      ],
+      "say": "Page 192, on Claude helping to build the next Claude",
+      "size": 0.64,
+      "words": "continuously accelerating our pace of development and further strengthening our leadership position."
+     }
+    ],
+    "tone": "#c96442"
+   }
+  ],
+  "rows": [
+   {
+    "has": [
+     [
+      "June 1",
+      "yes"
+     ],
+     [
+      "July 10",
+      "yes"
+     ],
+     [
+      "Aug. 10",
+      "yes"
+     ],
+     [
+      "Sept. 3",
+      "yes"
+     ],
+     [
+      "Sept. 12",
+      "-"
+     ],
+     [
+      "Oct. 26",
+      "yes"
+     ],
+     [
+      "Nov. 17",
+      "yes"
+     ],
+     [
+      "Nov. 18",
+      "yes"
+     ]
+    ],
+    "words": "“accelerating our pace of development” stands in all of them"
+   },
+   {
+    "has": [
+     [
+      "June 1",
+      "no"
+     ],
+     [
+      "July 10",
+      "no"
+     ],
+     [
+      "Aug. 10",
+      "no"
+     ],
+     [
+      "Sept. 3",
+      "no"
+     ],
+     [
+      "Sept. 12",
+      "-"
+     ],
+     [
+      "Oct. 26",
+      "yes"
+     ],
+     [
+      "Nov. 17",
+      "yes"
+     ],
+     [
+      "Nov. 18",
+      "yes"
+     ]
+    ],
+    "words": "“does not describe our own model development” stands only in the three after the essay"
+   }
+  ],
+  "title": [
+   "“We must slow the pace,” Anthropic’s CEO wrote in September.",
+   "Two months later Anthropic told its investors that this call",
+   "doesn’t describe its own timelines. So who is “we”?"
+  ],
+  "title_size": 92,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2793,
+    213
+   ],
+   "text": "“We must slow the pace,” Anthropic’s CEO wrote in September."
+  },
+  {
+   "box": [
+    130,
+    247,
+    2566,
+    335
+   ],
+   "text": "Two months later Anthropic told its investors that this call"
+  },
+  {
+   "box": [
+    130,
+    369,
+    2288,
+    439
+   ],
+   "text": "doesn’t describe its own timelines. So who is “we”?"
+  },
+  {
+   "box": [
+    130,
+    3160,
+    996,
+    3227
+   ],
+   "text": "came in after the essay, too."
+  },
+  {
+   "box": [
+    130,
+    3066,
+    2838,
+    3134
+   ],
+   "text": "Right behind the sentence on page 192 the prospectus names the safety risk. That part"
+  },
+  {
+   "box": [
+    130,
+    2973,
+    2805,
+    3040
+   ],
+   "text": "training of its next big model by at least six weeks and told the investors about a delay."
+  },
+  {
+   "box": [
+    130,
+    2880,
+    2649,
+    2947
+   ],
+   "text": "companies and governments together, the prospectus says. Anthropic put off the"
+  },
+  {
+   "box": [
+    130,
+    2787,
+    2513,
+    2854
+   ],
+   "text": "He wants a law for every company at the front, his own, too. The call is about"
+  },
+  {
+   "box": [
+    130,
+    542,
+    965,
+    661
+   ],
+   "text": "For everybody"
+  },
+  {
+   "box": [
+    1840,
+    585,
+    2870,
+    639
+   ],
+   "text": "Dario Amodei’s essay, September 12, 2026"
+  },
+  {
+   "box": [
+    130,
+    1002,
+    987,
+    1056
+   ],
+   "text": "On AI that helps to build the next AI"
+  },
+  {
+   "box": [
+    130,
+    1395,
+    1098,
+    1487
+   ],
+   "text": "For the investors"
+  },
+  {
+   "box": [
+    1814,
+    1437,
+    2870,
+    1492
+   ],
+   "text": "Anthropic’s prospectus, November 18, 2026"
+  },
+  {
+   "box": [
+    130,
+    1526,
+    976,
+    1580
+   ],
+   "text": "Page 241, on that call to slow down"
+  },
+  {
+   "box": [
+    186,
+    1689,
+    246,
+    1732
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    130,
+    1886,
+    1410,
+    1940
+   ],
+   "text": "Page 192, on Claude helping to build the next Claude"
+  },
+  {
+   "box": [
+    186,
+    2024,
+    246,
+    2067
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    130,
+    2246,
+    1577,
+    2305
+   ],
+   "text": "The seven versions of the prospectus that we have"
+  },
+  {
+   "box": [
+    130,
+    2328,
+    1535,
+    2379
+   ],
+   "text": "“accelerating our pace of development” stands in all of them"
+  },
+  {
+   "box": [
+    222,
+    2419,
+    367,
+    2457
+   ],
+   "text": "June 1"
+  },
+  {
+   "box": [
+    558,
+    2419,
+    718,
+    2466
+   ],
+   "text": "July 10"
+  },
+  {
+   "box": [
+    897,
+    2419,
+    1066,
+    2466
+   ],
+   "text": "Aug. 10"
+  },
+  {
+   "box": [
+    1245,
+    2419,
+    1406,
+    2466
+   ],
+   "text": "Sept. 3"
+  },
+  {
+   "box": [
+    1931,
+    2419,
+    2097,
+    2457
+   ],
+   "text": "Oct. 26"
+  },
+  {
+   "box": [
+    2280,
+    2419,
+    2437,
+    2457
+   ],
+   "text": "Nov. 17"
+  },
+  {
+   "box": [
+    2622,
+    2419,
+    2782,
+    2457
+   ],
+   "text": "Nov. 18"
+  },
+  {
+   "box": [
+    130,
+    2512,
+    2181,
+    2563
+   ],
+   "text": "“does not describe our own model development” stands only in the three after the essay"
+  },
+  {
+   "box": [
+    222,
+    2603,
+    367,
+    2641
+   ],
+   "text": "June 1"
+  },
+  {
+   "box": [
+    558,
+    2603,
+    718,
+    2650
+   ],
+   "text": "July 10"
+  },
+  {
+   "box": [
+    897,
+    2603,
+    1066,
+    2650
+   ],
+   "text": "Aug. 10"
+  },
+  {
+   "box": [
+    1245,
+    2603,
+    1406,
+    2650
+   ],
+   "text": "Sept. 3"
+  },
+  {
+   "box": [
+    1931,
+    2603,
+    2097,
+    2641
+   ],
+   "text": "Oct. 26"
+  },
+  {
+   "box": [
+    2280,
+    2603,
+    2437,
+    2641
+   ],
+   "text": "Nov. 17"
+  },
+  {
+   "box": [
+    2622,
+    2603,
+    2782,
+    2641
+   ],
+   "text": "Nov. 18"
+  },
+  {
+   "box": [
+    1560,
+    2419,
+    1781,
+    2466
+   ],
+   "text": "the essay"
+  },
+  {
+   "box": [
+    1560,
+    2603,
+    1781,
+    2650
+   ],
+   "text": "the essay"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    503,
+    2870,
+    509
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    667,
+    2870,
+    970
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_slow"
+  },
+  {
+   "box": [
+    130,
+    1070,
+    2870,
+    1316
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_careful"
+  },
+  {
+   "box": [
+    130,
+    1356,
+    2870,
+    1362
+   ],
+   "name": "the line 2"
+  },
+  {
+   "box": [
+    130,
+    1594,
+    2870,
+    1854
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_call"
+  },
+  {
+   "box": [
+    130,
+    1954,
+    2870,
+    2166
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_faster"
+  },
+  {
+   "box": [
+    130,
+    2206,
+    2870,
+    2212
+   ],
+   "name": "the line 3"
+  },
+  {
+   "box": [
+    130,
+    2390,
+    458,
+    2486
+   ],
+   "name": "the box 1 1",
+   "under": true
+  },
+  {
+   "box": [
+    474,
+    2390,
+    802,
+    2486
+   ],
+   "name": "the box 1 2",
+   "under": true
+  },
+  {
+   "box": [
+    818,
+    2390,
+    1146,
+    2486
+   ],
+   "name": "the box 1 3",
+   "under": true
+  },
+  {
+   "box": [
+    1162,
+    2390,
+    1490,
+    2486
+   ],
+   "name": "the box 1 4",
+   "under": true
+  },
+  {
+   "box": [
+    1850,
+    2390,
+    2178,
+    2486
+   ],
+   "name": "the box 1 6",
+   "under": true
+  },
+  {
+   "box": [
+    2194,
+    2390,
+    2522,
+    2486
+   ],
+   "name": "the box 1 7",
+   "under": true
+  },
+  {
+   "box": [
+    2538,
+    2390,
+    2866,
+    2486
+   ],
+   "name": "the box 1 8",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    2574,
+    458,
+    2670
+   ],
+   "name": "the box 2 1",
+   "under": true
+  },
+  {
+   "box": [
+    474,
+    2574,
+    802,
+    2670
+   ],
+   "name": "the box 2 2",
+   "under": true
+  },
+  {
+   "box": [
+    818,
+    2574,
+    1146,
+    2670
+   ],
+   "name": "the box 2 3",
+   "under": true
+  },
+  {
+   "box": [
+    1162,
+    2574,
+    1490,
+    2670
+   ],
+   "name": "the box 2 4",
+   "under": true
+  },
+  {
+   "box": [
+    1850,
+    2574,
+    2178,
+    2670
+   ],
+   "name": "the box 2 6",
+   "under": true
+  },
+  {
+   "box": [
+    2194,
+    2574,
+    2522,
+    2670
+   ],
+   "name": "the box 2 7",
+   "under": true
+  },
+  {
+   "box": [
+    2538,
+    2574,
+    2866,
+    2670
+   ],
+   "name": "the box 2 8",
+   "under": true
+  },
+  {
+   "box": [
+    1506,
+    2390,
+    1834,
+    2486
+   ],
+   "name": "the mark 1",
+   "under": true
+  },
+  {
+   "box": [
+    1506,
+    2574,
+    1834,
+    2670
+   ],
+   "name": "the mark 2",
+   "under": true
+  }
+ ],
+ "size": 1
+}

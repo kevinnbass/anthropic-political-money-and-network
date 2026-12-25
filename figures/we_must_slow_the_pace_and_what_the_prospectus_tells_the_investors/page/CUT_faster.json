@@ -1,0 +1,62 @@
+{
+ "sha256": "c0555209313b126b1e738478019351cbac02f5003db24d1dd8c124023859aa39",
+ "box": null,
+ "document": "Anthropic, prospectus of November 18, 2026 (Form 424B4), page 192",
+ "words": "continuously accelerating our pace of development and further strengthening our leadership position.",
+ "marked_words": "continuously accelerating our pace of development",
+ "marks": [
+  [
+   5,
+   0,
+   544,
+   106
+  ],
+  [
+   5,
+   132,
+   1694,
+   238
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   549,
+   106
+  ],
+  [
+   0,
+   132,
+   3958,
+   238
+  ]
+ ],
+ "row_words": [
+  "continuously",
+  "accelerating our pace of development and further strengthening our leadership position."
+ ],
+ "places": [
+  [
+   5294,
+   47,
+   5843,
+   153
+  ],
+  [
+   826,
+   169,
+   4784,
+   275
+  ]
+ ],
+ "address": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+ "page_sha256": "8cd51052bf45920689443d8fb7a4a4dfa63bec3c533d2066b8dc732a7f50f696",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T14:45:16Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

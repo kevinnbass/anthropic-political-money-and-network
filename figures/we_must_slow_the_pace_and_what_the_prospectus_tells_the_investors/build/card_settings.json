@@ -1,0 +1,83 @@
+{
+ "card": {
+  "title": [
+   "\"We must slow the pace,\" Anthropic's CEO wrote in September.",
+   "Two months later Anthropic told its investors that this call",
+   "doesn't describe its own timelines. So who is \"we\"?"
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "He wants a law for every company at the front, his own, too. The call is about",
+   "companies and governments together, the prospectus says. Anthropic put off the",
+   "training of its next big model by at least six weeks and told the investors about a delay.",
+   "Right behind the sentence on page 192 the prospectus names the safety risk. That part",
+   "came in after the essay, too."
+  ]
+ },
+ "picture": {
+  "kind": "papersandversions",
+  "table": "seven_versions",
+  "tables": [
+   "seven_versions"
+  ],
+  "high": 3342,
+  "title_size": 92,
+  "count": 7,
+  "papers": [
+   [
+    "For everybody",
+    "Dario Amodei's essay, September 12, 2026",
+    "#dd9474",
+    [
+     [
+      "",
+      "CUT_slow",
+      0.86,
+      false
+     ],
+     [
+      "On AI that helps to build the next AI",
+      "CUT_careful",
+      0.66,
+      false
+     ]
+    ]
+   ],
+   [
+    "For the investors",
+    "Anthropic's prospectus, November 18, 2026",
+    "#c96442",
+    [
+     [
+      "Page 241, on that call to slow down",
+      "CUT_call",
+      0.86,
+      true
+     ],
+     [
+      "Page 192, on Claude helping to build the next Claude",
+      "CUT_faster",
+      0.64,
+      true
+     ]
+    ]
+   ]
+  ],
+  "over": "The seven versions of the prospectus that we have",
+  "looked_for": [
+   [
+    "accelerating_our_pace_of_development",
+    "\"accelerating our pace of development\" stands in all of them"
+   ],
+   [
+    "does_not_describe_our_own_plans",
+    "\"does not describe our own model development\" stands only in the three after the essay"
+   ]
+  ],
+  "mark": {
+   "day": "September 12, 2026",
+   "words": "the essay"
+  }
+ }
+}

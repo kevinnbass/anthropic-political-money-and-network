@@ -1,0 +1,12 @@
+“We must slow the pace,” Anthropic’s CEO wrote in September. Two months later Anthropic told its investors that this call doesn’t describe its own timelines. So who is “we”?
+For everybody, Dario Amodei’s essay, September 12, 2026. We must slow the pace at which we improve the capabilities of AI models. On AI that helps to build the next AI: Left unchecked, it could outrun our ability to understand and control these systems, and so must be pursued very carefully, if at all.
+For the investors, Anthropic’s prospectus, November 18, 2026. Page 241, on that call to slow down: [...] does not describe our own model development or release timelines. Page 192, on Claude helping to build the next Claude: [...] continuously accelerating our pace of development and further strengthening our leadership position.
+The seven versions of the prospectus that we have.
+“accelerating our pace of development” stands in all of them: June 1, July 10, Aug. 10, Sept. 3, Oct. 26, Nov. 17, Nov. 18.
+“does not describe our own model development” stands only in the three after the essay: not in June 1, not in July 10, not in Aug. 10, not in Sept. 3, Oct. 26, Nov. 17, Nov. 18.
+September 12, 2026: the essay.
+He wants a law for every company at the front, his own, too. The call is about
+companies and governments together, the prospectus says. Anthropic put off the
+training of its next big model by at least six weeks and told the investors about a delay.
+Right behind the sentence on page 192 the prospectus names the safety risk. That part
+came in after the essay, too.

@@ -1,0 +1,62 @@
+{
+ "sha256": "d9f24c6272d760b9e1033886217fd8d97fb83b51cc5a6ce5058a68e9ddea2dde",
+ "box": null,
+ "document": "Anthropic, prospectus of November 18, 2026 (Form 424B4), page 241",
+ "words": "does not describe our own model development or release timelines,",
+ "marked_words": "does not describe our own model development or release timelines,",
+ "marks": [
+  [
+   5,
+   0,
+   799,
+   103
+  ],
+  [
+   5,
+   129,
+   2255,
+   232
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   804,
+   103
+  ],
+  [
+   0,
+   129,
+   2260,
+   232
+  ]
+ ],
+ "row_words": [
+  "does not describe",
+  "our own model development or release timelines,"
+ ],
+ "places": [
+  [
+   5039,
+   176,
+   5843,
+   279
+  ],
+  [
+   826,
+   297,
+   3086,
+   400
+  ]
+ ],
+ "address": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+ "page_sha256": "8cd51052bf45920689443d8fb7a4a4dfa63bec3c533d2066b8dc732a7f50f696",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T14:45:16Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
