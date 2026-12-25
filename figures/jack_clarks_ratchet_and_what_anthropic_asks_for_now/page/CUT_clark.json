@@ -1,0 +1,88 @@
+{
+ "sha256": "ec92dc7ed7a4fb2d4e6acc93ac7a3a351689ec1761acafab9593db0951b6efa5",
+ "box": null,
+ "document": "Jack Clark, Import AI 375, June 3, 2024",
+ "words": "That means whatever power we assign governments today represents the floor of their power in the future – so we should be extremely cautious in assigning them power because I guarantee we will not be able to take it back.",
+ "marked_words": "I guarantee we will not be able to take it back.",
+ "marks": [
+  [
+   3403,
+   298,
+   4021,
+   421
+  ],
+  [
+   5,
+   447,
+   1777,
+   570
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2061,
+   123
+  ],
+  [
+   0,
+   149,
+   4026,
+   272
+  ],
+  [
+   0,
+   298,
+   4026,
+   421
+  ],
+  [
+   0,
+   447,
+   1782,
+   570
+  ]
+ ],
+ "row_words": [
+  "That means whatever power we assign",
+  "governments today represents the floor of their power in the future – so we",
+  "should be extremely cautious in assigning them power because I guarantee",
+  "we will not be able to take it back."
+ ],
+ "places": [
+  [
+   2031,
+   72,
+   4092,
+   195
+  ],
+  [
+   66,
+   240,
+   4092,
+   363
+  ],
+  [
+   66,
+   408,
+   4092,
+   531
+  ],
+  [
+   66,
+   576,
+   1848,
+   699
+  ]
+ ],
+ "address": "https://jack-clark.net/2024/06/03/import-ai-375-gpt-2-five-years-later-decentralized-training-new-ways-of-thinking-about-consciousness-and-ai/",
+ "page_sha256": "0befe0f24223a800d818571cc0967bdc77a5373ae0a6ce0183e52985692280b3",
+ "how": "as a browser shows the saved page, one whole sentence, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T09:54:35Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "card": {
+  "title": [
+   "A co-founder of Anthropic on giving the government power",
+   "over AI: \"I guarantee we will not be able to take it back.\""
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "Clark wasn't against all rules. If AI keeps growing like this, Clark wrote in the same",
+   "newsletter, \"it may be necessary to take significant regulatory actions.\" We found",
+   "nothing where Clark asks for the power to block. Amodei wants limits on it, too, so that",
+   "it isn't misused. CAISSI is a government office that tests AI models."
+  ]
+ },
+ "picture": {
+  "kind": "thenandnow",
+  "table": "his_list_and_what_anthropic_asks_for_now",
+  "tables": [
+   "his_list_and_what_anthropic_asks_for_now"
+  ],
+  "high": 2580,
+  "title_size": 96,
+  "times": [
+   {
+    "head": "June 2024, Jack Clark, a co-founder of Anthropic",
+    "prints": [
+     {
+      "cut": "CUT_clark",
+      "size": 0.65,
+      "label": "In Clark's own newsletter, on giving governments power over AI:"
+     }
+    ]
+   },
+   {
+    "head": "November 2026, Dario Amodei, the CEO of Anthropic",
+    "prints": [
+     {
+      "cut": "CUT_amodei",
+      "size": 0.6,
+      "label": "In an essay, on two ways to pace AI by law, (a) and (b):"
+     }
+    ]
+   }
+  ]
+ }
+}

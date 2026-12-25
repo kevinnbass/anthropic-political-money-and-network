@@ -1,0 +1,201 @@
+{
+ "card": {
+  "foot": [
+   "Clark wasn’t against all rules. If AI keeps growing like this, Clark wrote in the same",
+   "newsletter, “it may be necessary to take significant regulatory actions.” We found",
+   "nothing where Clark asks for the power to block. Amodei wants limits on it, too, so that",
+   "it isn’t misused. CAISSI is a government office that tests AI models."
+  ],
+  "high": 2580,
+  "kind": "thenandnow",
+  "times": [
+   {
+    "head": "June 2024, Jack Clark, a co-founder of Anthropic",
+    "prints": [
+     {
+      "cut": "CUT_clark",
+      "label": "In Clark’s own newsletter, on giving governments power over AI:",
+      "marks": [
+       [
+        3403,
+        298,
+        4021,
+        421
+       ],
+       [
+        5,
+        447,
+        1777,
+        570
+       ]
+      ],
+      "size": 0.65,
+      "words": "That means whatever power we assign governments today represents the floor of their power in the future – so we should be extremely cautious in assigning them power because I guarantee we will not be able to take it back."
+     }
+    ]
+   },
+   {
+    "head": "November 2026, Dario Amodei, the CEO of Anthropic",
+    "prints": [
+     {
+      "cut": "CUT_amodei",
+      "label": "In an essay, on two ways to pace AI by law, (a) and (b):",
+      "marks": [
+       [
+        274,
+        561,
+        2372,
+        722
+       ]
+      ],
+      "size": 0.6,
+      "words": "To implement (b), legislation could direct a qualified agency (such as CAISSI ) to implement a set of capability thresholds and safety/security requirements, and block the training or deployment of models which don’t meet these requirements."
+     }
+    ]
+   }
+  ],
+  "title": [
+   "A co-founder of Anthropic on giving the government power",
+   "over AI: “I guarantee we will not be able to take it back.”"
+  ],
+  "title_size": 96,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2745,
+    216
+   ],
+   "text": "A co-founder of Anthropic on giving the government power"
+  },
+  {
+   "box": [
+    130,
+    250,
+    2552,
+    341
+   ],
+   "text": "over AI: “I guarantee we will not be able to take it back.”"
+  },
+  {
+   "box": [
+    130,
+    2397,
+    2202,
+    2465
+   ],
+   "text": "it isn’t misused. CAISSI is a government office that tests AI models."
+  },
+  {
+   "box": [
+    130,
+    2303,
+    2810,
+    2371
+   ],
+   "text": "nothing where Clark asks for the power to block. Amodei wants limits on it, too, so that"
+  },
+  {
+   "box": [
+    130,
+    2210,
+    2630,
+    2277
+   ],
+   "text": "newsletter, “it may be necessary to take significant regulatory actions.” We found"
+  },
+  {
+   "box": [
+    130,
+    2116,
+    2656,
+    2184
+   ],
+   "text": "Clark wasn’t against all rules. If AI keeps growing like this, Clark wrote in the same"
+  },
+  {
+   "box": [
+    166,
+    434,
+    1617,
+    494
+   ],
+   "text": "June 2024, Jack Clark, a co-founder of Anthropic"
+  },
+  {
+   "box": [
+    130,
+    561,
+    1882,
+    617
+   ],
+   "text": "In Clark’s own newsletter, on giving governments power over AI:"
+  },
+  {
+   "box": [
+    166,
+    1184,
+    1725,
+    1244
+   ],
+   "text": "November 2026, Dario Amodei, the CEO of Anthropic"
+  },
+  {
+   "box": [
+    130,
+    1309,
+    1598,
+    1367
+   ],
+   "text": "In an essay, on two ways to pace AI by law, (a) and (b):"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    405,
+    2870,
+    513
+   ],
+   "holds": [
+    "June 2024, Jack Clark, a co-founder of Anthropic"
+   ],
+   "name": "the head June 2024, Jack Clark, a co-founder of Anthropic"
+  },
+  {
+   "box": [
+    130,
+    635,
+    2870,
+    1085
+   ],
+   "name": "the print CUT_clark"
+  },
+  {
+   "box": [
+    130,
+    1155,
+    2870,
+    1263
+   ],
+   "holds": [
+    "November 2026, Dario Amodei, the CEO of Anthropic"
+   ],
+   "name": "the head November 2026, Dario Amodei, the CEO of Anthropic"
+  },
+  {
+   "box": [
+    130,
+    1385,
+    2870,
+    2010
+   ],
+   "name": "the print CUT_amodei"
+  }
+ ],
+ "size": 1
+}

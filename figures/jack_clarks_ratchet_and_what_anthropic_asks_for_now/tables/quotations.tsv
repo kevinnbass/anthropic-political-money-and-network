@@ -1,0 +1,44 @@
+id	source_id	who	page	words
+Q1	S1	Jack Clark	-	Does this change Jack's thinking about AI policy in 2024? Yes.
+Q2	S1	Jack Clark	-	I've spent a lot of 2024 going for extremely long walks and thinking about the implications of scaling laws, LLMs, technogeopolitics, and so on.
+Q3	S1	Jack Clark	-	Additionally, the more risk-oriented you make your policy proposal, the more you tend to assign a huge amount of power to some regulatory entity – and history shows that once we assign power to governments, they're loathe to subsequently give that power back to the people.
+Q4	S1	Jack Clark	-	Policy is a ratchet and things tend to accrete over time.
+Q5	S1	Jack Clark	-	That means whatever power we assign governments today represents the floor of their power in the future – so we should be extremely cautious in assigning them power because I guarantee we will not be able to take it back.
+Q6	S1	Jack Clark	-	For this reason, I've found myself increasingly at odds with some of the ideas being thrown around in AI policy circles, like those relating to needing a license to develop AI systems; ones that seek to make it harder and more expensive for people to deploy large-scale open source AI models; shutting down AI development worldwide for some period of time; the creation of net-new government or state-level bureaucracies to create compliance barriers to deployment (I take as a cautionary lesson, the Nuclear Regulatory Commission and its apparent chilling effect on reactor construction in the USA); the use of the term 'safety' as a catch-all term to enable oversight regimes which are not – yet – backed up by quantitative risks and well developed threatmodels, and so on.
+Q7	S1	Jack Clark	-	I'm not saying any of these ideas are without redeeming qualities, nor am I saying they don't nobly try to tackle some of the thornier problems of AI policy.
+Q8	S1	Jack Clark	-	I am saying that we should be afraid of the power structures encoded by these regulatory ideas and we should likely treat them as dangerous things in themselves.
+Q9	S1	Jack Clark	-	we also think governments should consider expanding or commencing initiatives to more systematically monitor the societal impact and diffusion of AI technologies, and to measure the progression in the capabilities of such systems.
+Q10	S1	Jack Clark	-	I remain confident this is a good idea!
+Q11	S1	Jack Clark	-	if the technology will continue to scale in the way we expect and if certain capabilities continue to naturally fall out of this scaling hypothesis – it may be necessary to take significant regulatory actions.
+Q12	S1	Jack Clark	-	But there will be a cost to this in both the present and the future.
+Q13	S1	Jack Clark	-	Have we truly calculated this cost, both in terms of liberty and freedom if we're right and in foregoing opportunity if we're wrong? I'm not so sure.
+Q14	S1	Jack Clark	-	needing a license to develop AI systems
+Q15	S1	Jack Clark	-	ones that seek to make it harder and more expensive for people to deploy large-scale open source AI models
+Q16	S1	Jack Clark	-	shutting down AI development worldwide for some period of time
+Q17	S1	Jack Clark	-	the creation of net-new government or state-level bureaucracies to create compliance barriers to deployment
+Q18	S1	Jack Clark	-	the use of the term 'safety' as a catch-all term to enable oversight regimes which are not – yet – backed up by quantitative risks and well developed threatmodels
+Q19	S2	Marina Favaro and Jack Clark	-	We believe it would be good for the world to have the option to slow or temporarily pause frontier AI development to enable societal structures and alignment research to keep up with the advance of the technology.
+Q20	S2	Marina Favaro and Jack Clark	-	If it were possible to effectively slow the development of this technology to give ourselves more time to deal with its immense implications, we think that would likely be a good thing. But if a slowdown simply lets the least cautious actors catch up technologically, it could leave everyone less safe.
+Q21	S2	Marina Favaro and Jack Clark	-	If such systems existed, we expect that we would slow down or temporarily pause, if other developers at or near the frontier also did so in a verifiable manner.
+Q22	S2	Marina Favaro and Jack Clark	-	A meaningful slowdown or pause would require multiple well-resourced labs at or near the frontier, in multiple countries, agreeing to stop under the same conditions. It would also require that each can verify that the others have actually stopped.
+Q23	S2	Marina Favaro and Jack Clark	-	A credible pause also has to specify what triggers it, what lifts it, and who adjudicates.
+Q24	S2	the article	-	Marina Favaro and Jack Clark co-authored this piece, with editorial support from Santi Ruiz.
+Q25	S3	Dario Amodei	-	I continue to think that stopping or pausing AI development is both infeasible and undesirable — we must not allow authoritarian states to build AI first, there are great benefits to AI, and I believe it is possible to build AI safely (if we ever came to believe differently, we would stop).
+Q26	S3	Dario Amodei	-	The government should have the ability to block both commercial model releases and internal frontier training/deployments if they present an unacceptable risk to the public, although such decisions should be subject to a well-defined administrative process to avoid arbitrary, secretive judgement calls.
+Q27	S3	Dario Amodei	-	I do not yet know what will ultimately turn out to be politically feasible, but I intend to make it one of my top priorities as Anthropic's CEO to advocate for passing as much of items 1-5 as possible, ideally at the federal level, with states largely free to adopt stronger protections.
+Q28	S3	Dario Amodei	-	The only way to ensure universal compliance is to mandate it in law.
+Q29	S3	Dario Amodei	-	To implement (b), legislation could direct a qualified agency (such as CAISSI) to implement a set of capability thresholds and safety/security requirements, and block the training or deployment of models which don't meet these requirements.
+Q30	S3	Dario Amodei	-	In addition to risk assessments by the company itself, frontier AI models should go through rigorous, mandatory testing by government agencies and/or third-party organizations they license.
+Q31	S4	Anthropic	10	Ultimately, there should also be a way to block or deter deployment of models that pose significant catastrophic risks.
+Q32	S4	Anthropic	10	There is much room for debate on how best to accomplish this, while avoiding overly broad or heavy-handed regulatory power.
+Q33	S4	Anthropic	11	Empower an Agency to review the information available in system cards, risk reports, and reports from independent evaluations, discussed above, and identify cases where one of the following violations has occurred:
+Q34	S4	Anthropic	12	Rather than having the authority to impose remedies directly, the Agency may pursue them only by initiating a lawsuit seeking the appropriate remedies.
+Q35	S4	Anthropic	4	The obligations in this framework prioritize catastrophic risks related to (a) biological weapons, (b) offensive cyber operations, (c) loss of control, and (d) automated research and development in key domains that could accelerate or amplify risks (a)-(c).
+Q36	S5	Fortune	-	Anthropic cofounder Jack Clark
+Q37	S6	the list	-	Jun 4, 2026
+Q38	S7	Zvi Mowshowitz	-	This is written in a way that comes across as a warning against regulation.
+Q39	S8	Shakeel Hashim	-	Clark is right that we should set a very high bar for granting governments new powers, especially when the risks are so uncertain and the proposed powers so far-reaching.
+Q40	S8	Shakeel Hashim	-	But I worry that Clark may have overcorrected.
+Q41	S9	Neil Chilson	-	It’s a familiar regulatory ratchet. First, the government seizes control in an emergency. Then industry incumbents ask it to formalize that control.
+Q42	S10	Jack Clark	-	a sufficiently motivated government can tend to come up with a far more forceful version of an authority than those who originally drafted the authority might have conceived
+Q43	S11	The Next Web on Jack Clark	-	Clark said AI risks that were once theoretical are now showing up in real systems.
