@@ -1,0 +1,88 @@
+{
+ "sha256": "68382f00a799604ce6605ad2832046d27cca9a7928567380c3c13fa9384b5c02",
+ "box": null,
+ "document": "Amendment of Maxine Waters to H.R. 4801, May 12, 2026, the scan as the committee has it",
+ "words": "including risks to consumers, investors, small businesses, cybersecurity, national security, and financial stability from large language models similar to or more advanced than Claude Mythos.",
+ "marked_words": "large language models similar to or more advanced than Claude Mythos.",
+ "marks": [
+  [
+   357,
+   412,
+   3573,
+   592
+  ],
+  [
+   5,
+   618,
+   1273,
+   798
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3574,
+   180
+  ],
+  [
+   0,
+   206,
+   3586,
+   386
+  ],
+  [
+   0,
+   412,
+   3578,
+   592
+  ],
+  [
+   0,
+   618,
+   1278,
+   798
+  ]
+ ],
+ "row_words": [
+  "including risks to consumers, investors, small businesses,",
+  "cybersecurity, national security, and financial stability",
+  "from large language models similar to or more advanced",
+  "than Claude Mythos."
+ ],
+ "places": [
+  [
+   38,
+   38,
+   3612,
+   218
+  ],
+  [
+   34,
+   314,
+   3620,
+   494
+  ],
+  [
+   38,
+   590,
+   3616,
+   770
+  ],
+  [
+   34,
+   846,
+   1312,
+   1026
+  ]
+ ],
+ "address": "https://docs.house.gov/meetings/BA/BA00/20260513/119278/BILLS-119-HR4801-W000187-Amdt-15.pdf",
+ "page_sha256": "83ac04aaae5cc3be879b0c898e216b63940219dd32e62decb3919a39ca56b546",
+ "how": "lines out of the scan, enlarged four times, nothing set anew, the words read by eye, the numbers of the lines are left out",
+ "seen": "2026-12-25T14:56:53Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

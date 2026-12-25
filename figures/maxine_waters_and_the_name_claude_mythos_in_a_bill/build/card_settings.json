@@ -1,0 +1,86 @@
+{
+ "card": {
+  "title": [
+   "Maxine Waters wanted the name of Anthropic's AI in a law.",
+   "23 members of Congress voted yes, five weeks after",
+   "Anthropic's page with the warning went up."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "The amendment failed. Under the bill a bank can ask to get out of a rule when it tries",
+   "out AI, and if the regulator doesn't answer in time, that counts as a yes. In April",
+   "Anthropic had said that it needed new safeguards before everybody gets such an AI.",
+   "The AI of June 9 came with new ones. From June 12 to July 1 it was off, after export",
+   "limits from the government. The amendment is a scan."
+  ]
+ },
+ "picture": {
+  "kind": "scanandchain",
+  "table": "the_vote",
+  "days": "the_days",
+  "said": "quotations",
+  "tables": [
+   "the_vote",
+   "the_days",
+   "quotations"
+  ],
+  "high": 3046,
+  "title_size": 96,
+  "before": [
+   "Under her amendment lighter rules for AI tests at banks would have had",
+   "to wait until the Treasury certified that they \"will not increase risks,\""
+  ],
+  "prints": [
+   [
+    "CUT_by",
+    0.62
+   ],
+   [
+    "CUT_words",
+    0.7
+   ]
+  ],
+  "chain": [
+   {
+    "day": "April 7, 2026",
+    "what": [
+     "Anthropic's warning",
+     "if AI like its new Claude Mythos",
+     "gets into the wrong hands"
+    ],
+    "words": [
+     "\"The fallout—for economies,",
+     "public safety, and national",
+     "security—could be severe.\""
+    ]
+   },
+   {
+    "day": "May 13, 2026",
+    "what": [
+     "The vote on her amendment,",
+     "in the House committee for banks",
+     ""
+    ],
+    "words": []
+   },
+   {
+    "day": "June 9, 2026",
+    "what": [
+     "The sale",
+     "of an AI of the same class",
+     ""
+    ],
+    "words": [
+     "\"a Mythos-class model",
+     "that we've made safe",
+     "for general use.\""
+    ]
+   }
+  ],
+  "vote": [
+   "23 yes, all of them Democrats",
+   "30 no, all of them Republicans"
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "sha256": "b9d277b5cbd242d1c1812182a83b0c7fd8d36b258c7f6b84f72a10483be3140f",
+ "box": null,
+ "document": "Amendment of Maxine Waters to H.R. 4801, May 12, 2026, the scan as the committee has it",
+ "words": "OFFERED BY MS. WATERS OF CALIFORNIA",
+ "marked_words": "MS. WATERS",
+ "marks": [
+  [
+   949,
+   0,
+   1857,
+   128
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3018,
+   128
+  ]
+ ],
+ "row_words": [
+  "OFFERED BY MS. WATERS OF CALIFORNIA"
+ ],
+ "places": [
+  [
+   34,
+   42,
+   3052,
+   170
+  ]
+ ],
+ "address": "https://docs.house.gov/meetings/BA/BA00/20260513/119278/BILLS-119-HR4801-W000187-Amdt-15.pdf",
+ "page_sha256": "83ac04aaae5cc3be879b0c898e216b63940219dd32e62decb3919a39ca56b546",
+ "how": "lines out of the scan, enlarged four times, nothing set anew, the words read by eye, the numbers of the lines are left out",
+ "seen": "2026-12-25T14:56:53Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

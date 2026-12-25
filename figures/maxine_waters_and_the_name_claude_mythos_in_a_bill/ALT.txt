@@ -1,0 +1,10 @@
+Maxine Waters wanted the name of Anthropic’s AI in a law. 23 members of Congress voted yes, five weeks after Anthropic’s page with the warning went up.
+Under her amendment lighter rules for AI tests at banks would have had to wait until the Treasury certified that they “will not increase risks,” OFFERED BY MS. WATERS OF CALIFORNIA. [...] including risks to consumers, investors, small businesses, cybersecurity, national security, and financial stability from large language models similar to or more advanced than Claude Mythos.
+April 7, 2026. Anthropic’s warning if AI like its new Claude Mythos gets into the wrong hands. “The fallout—for economies, public safety, and national security—could be severe.”
+May 13, 2026. The vote on her amendment, in the House committee for banks. 23 yes, all of them Democrats. 30 no, all of them Republicans.
+June 9, 2026. The sale of an AI of the same class. “a Mythos-class model that we’ve made safe for general use.”
+The amendment failed. Under the bill a bank can ask to get out of a rule when it tries
+out AI, and if the regulator doesn’t answer in time, that counts as a yes. In April
+Anthropic had said that it needed new safeguards before everybody gets such an AI.
+The AI of June 9 came with new ones. From June 12 to July 1 it was off, after export
+limits from the government. The amendment is a scan.

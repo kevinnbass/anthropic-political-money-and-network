@@ -1,0 +1,904 @@
+{
+ "card": {
+  "before": [
+   "Under her amendment lighter rules for AI tests at banks would have had",
+   "to wait until the Treasury certified that they “will not increase risks,”"
+  ],
+  "chain": [
+   {
+    "day": "April 7, 2026",
+    "what": [
+     "Anthropic’s warning",
+     "if AI like its new Claude Mythos",
+     "gets into the wrong hands"
+    ],
+    "words": [
+     "“The fallout—for economies,",
+     "public safety, and national",
+     "security—could be severe.”"
+    ]
+   },
+   {
+    "day": "May 13, 2026",
+    "what": [
+     "The vote on her amendment,",
+     "in the House committee for banks",
+     ""
+    ],
+    "words": []
+   },
+   {
+    "day": "June 9, 2026",
+    "what": [
+     "The sale",
+     "of an AI of the same class",
+     ""
+    ],
+    "words": [
+     "“a Mythos-class model",
+     "that we’ve made safe",
+     "for general use.”"
+    ]
+   }
+  ],
+  "foot": [
+   "The amendment failed. Under the bill a bank can ask to get out of a rule when it tries",
+   "out AI, and if the regulator doesn’t answer in time, that counts as a yes. In April",
+   "Anthropic had said that it needed new safeguards before everybody gets such an AI.",
+   "The AI of June 9 came with new ones. From June 12 to July 1 it was off, after export",
+   "limits from the government. The amendment is a scan."
+  ],
+  "high": 3046,
+  "kind": "scanandchain",
+  "prints": [
+   {
+    "cut": "CUT_by",
+    "marks": [
+     [
+      949,
+      0,
+      1857,
+      128
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.62,
+    "words": "OFFERED BY MS. WATERS OF CALIFORNIA"
+   },
+   {
+    "cut": "CUT_words",
+    "marks": [
+     [
+      357,
+      412,
+      3573,
+      592
+     ],
+     [
+      5,
+      618,
+      1273,
+      798
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.7,
+    "words": "including risks to consumers, investors, small businesses, cybersecurity, national security, and financial stability from large language models similar to or more advanced than Claude Mythos."
+   }
+  ],
+  "title": [
+   "Maxine Waters wanted the name of Anthropic’s AI in a law.",
+   "23 members of Congress voted yes, five weeks after",
+   "Anthropic’s page with the warning went up."
+  ],
+  "title_size": 96,
+  "under": "",
+  "vote": [
+   "23 yes, all of them Democrats",
+   "30 no, all of them Republicans"
+  ],
+  "votes": [
+   23,
+   30
+  ]
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2698,
+    216
+   ],
+   "text": "Maxine Waters wanted the name of Anthropic’s AI in a law."
+  },
+  {
+   "box": [
+    130,
+    250,
+    2442,
+    342
+   ],
+   "text": "23 members of Congress voted yes, five weeks after"
+  },
+  {
+   "box": [
+    130,
+    376,
+    2041,
+    467
+   ],
+   "text": "Anthropic’s page with the warning went up."
+  },
+  {
+   "box": [
+    130,
+    2864,
+    1822,
+    2931
+   ],
+   "text": "limits from the government. The amendment is a scan."
+  },
+  {
+   "box": [
+    130,
+    2770,
+    2719,
+    2838
+   ],
+   "text": "The AI of June 9 came with new ones. From June 12 to July 1 it was off, after export"
+  },
+  {
+   "box": [
+    130,
+    2677,
+    2759,
+    2744
+   ],
+   "text": "Anthropic had said that it needed new safeguards before everybody gets such an AI."
+  },
+  {
+   "box": [
+    130,
+    2584,
+    2552,
+    2651
+   ],
+   "text": "out AI, and if the regulator doesn’t answer in time, that counts as a yes. In April"
+  },
+  {
+   "box": [
+    130,
+    2491,
+    2750,
+    2558
+   ],
+   "text": "The amendment failed. Under the bill a bank can ask to get out of a rule when it tries"
+  },
+  {
+   "box": [
+    130,
+    572,
+    2037,
+    627
+   ],
+   "text": "Under her amendment lighter rules for AI tests at banks would have had"
+  },
+  {
+   "box": [
+    130,
+    648,
+    1929,
+    703
+   ],
+   "text": "to wait until the Treasury certified that they “will not increase risks,”"
+  },
+  {
+   "box": [
+    1470,
+    880,
+    1530,
+    923
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    129,
+    1648,
+    535,
+    1765
+   ],
+   "text": "April 7"
+  },
+  {
+   "box": [
+    129,
+    1782,
+    647,
+    1835
+   ],
+   "text": "Anthropic’s warning"
+  },
+  {
+   "box": [
+    130,
+    1853,
+    805,
+    1901
+   ],
+   "text": "if AI like its new Claude Mythos"
+  },
+  {
+   "box": [
+    130,
+    1916,
+    693,
+    1963
+   ],
+   "text": "gets into the wrong hands"
+  },
+  {
+   "box": [
+    130,
+    2003,
+    795,
+    2051
+   ],
+   "text": "“The fallout—for economies,"
+  },
+  {
+   "box": [
+    130,
+    2073,
+    736,
+    2124
+   ],
+   "text": "public safety, and national"
+  },
+  {
+   "box": [
+    130,
+    2143,
+    769,
+    2194
+   ],
+   "text": "security—could be severe.”"
+  },
+  {
+   "box": [
+    1070,
+    1651,
+    1511,
+    1767
+   ],
+   "text": "May 13"
+  },
+  {
+   "box": [
+    1070,
+    1782,
+    1809,
+    1832
+   ],
+   "text": "The vote on her amendment,"
+  },
+  {
+   "box": [
+    1070,
+    1854,
+    1801,
+    1892
+   ],
+   "text": "in the House committee for banks"
+  },
+  {
+   "box": [
+    1070,
+    2251,
+    1714,
+    2299
+   ],
+   "text": "23 yes, all of them Democrats"
+  },
+  {
+   "box": [
+    1070,
+    2313,
+    1725,
+    2361
+   ],
+   "text": "30 no, all of them Republicans"
+  },
+  {
+   "box": [
+    2010,
+    1651,
+    2383,
+    1742
+   ],
+   "text": "June 9"
+  },
+  {
+   "box": [
+    2010,
+    1782,
+    2228,
+    1824
+   ],
+   "text": "The sale"
+  },
+  {
+   "box": [
+    2010,
+    1854,
+    2566,
+    1892
+   ],
+   "text": "of an AI of the same class"
+  },
+  {
+   "box": [
+    2010,
+    1941,
+    2547,
+    1992
+   ],
+   "text": "“a Mythos-class model"
+  },
+  {
+   "box": [
+    2010,
+    2011,
+    2507,
+    2052
+   ],
+   "text": "that we’ve made safe"
+  },
+  {
+   "box": [
+    2010,
+    2081,
+    2385,
+    2132
+   ],
+   "text": "for general use.”"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    531,
+    2870,
+    537
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    721,
+    2870,
+    1559
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the scan"
+  },
+  {
+   "box": [
+    130,
+    1609,
+    990,
+    1615
+   ],
+   "name": "the day 1"
+  },
+  {
+   "box": [
+    1070,
+    1609,
+    1930,
+    1615
+   ],
+   "name": "the day 2"
+  },
+  {
+   "box": [
+    1070,
+    1929,
+    1136,
+    1979
+   ],
+   "name": "the vote 1"
+  },
+  {
+   "box": [
+    1148,
+    1929,
+    1214,
+    1979
+   ],
+   "name": "the vote 2"
+  },
+  {
+   "box": [
+    1226,
+    1929,
+    1292,
+    1979
+   ],
+   "name": "the vote 3"
+  },
+  {
+   "box": [
+    1304,
+    1929,
+    1370,
+    1979
+   ],
+   "name": "the vote 4"
+  },
+  {
+   "box": [
+    1382,
+    1929,
+    1448,
+    1979
+   ],
+   "name": "the vote 5"
+  },
+  {
+   "box": [
+    1460,
+    1929,
+    1526,
+    1979
+   ],
+   "name": "the vote 6"
+  },
+  {
+   "box": [
+    1538,
+    1929,
+    1604,
+    1979
+   ],
+   "name": "the vote 7"
+  },
+  {
+   "box": [
+    1616,
+    1929,
+    1682,
+    1979
+   ],
+   "name": "the vote 8"
+  },
+  {
+   "box": [
+    1694,
+    1929,
+    1760,
+    1979
+   ],
+   "name": "the vote 9"
+  },
+  {
+   "box": [
+    1772,
+    1929,
+    1838,
+    1979
+   ],
+   "name": "the vote 10"
+  },
+  {
+   "box": [
+    1850,
+    1929,
+    1916,
+    1979
+   ],
+   "name": "the vote 11"
+  },
+  {
+   "box": [
+    1070,
+    1991,
+    1136,
+    2041
+   ],
+   "name": "the vote 12"
+  },
+  {
+   "box": [
+    1148,
+    1991,
+    1214,
+    2041
+   ],
+   "name": "the vote 13"
+  },
+  {
+   "box": [
+    1226,
+    1991,
+    1292,
+    2041
+   ],
+   "name": "the vote 14"
+  },
+  {
+   "box": [
+    1304,
+    1991,
+    1370,
+    2041
+   ],
+   "name": "the vote 15"
+  },
+  {
+   "box": [
+    1382,
+    1991,
+    1448,
+    2041
+   ],
+   "name": "the vote 16"
+  },
+  {
+   "box": [
+    1460,
+    1991,
+    1526,
+    2041
+   ],
+   "name": "the vote 17"
+  },
+  {
+   "box": [
+    1538,
+    1991,
+    1604,
+    2041
+   ],
+   "name": "the vote 18"
+  },
+  {
+   "box": [
+    1616,
+    1991,
+    1682,
+    2041
+   ],
+   "name": "the vote 19"
+  },
+  {
+   "box": [
+    1694,
+    1991,
+    1760,
+    2041
+   ],
+   "name": "the vote 20"
+  },
+  {
+   "box": [
+    1772,
+    1991,
+    1838,
+    2041
+   ],
+   "name": "the vote 21"
+  },
+  {
+   "box": [
+    1850,
+    1991,
+    1916,
+    2041
+   ],
+   "name": "the vote 22"
+  },
+  {
+   "box": [
+    1070,
+    2053,
+    1136,
+    2103
+   ],
+   "name": "the vote 23"
+  },
+  {
+   "box": [
+    1148,
+    2053,
+    1214,
+    2103
+   ],
+   "name": "the vote 24"
+  },
+  {
+   "box": [
+    1226,
+    2053,
+    1292,
+    2103
+   ],
+   "name": "the vote 25"
+  },
+  {
+   "box": [
+    1304,
+    2053,
+    1370,
+    2103
+   ],
+   "name": "the vote 26"
+  },
+  {
+   "box": [
+    1382,
+    2053,
+    1448,
+    2103
+   ],
+   "name": "the vote 27"
+  },
+  {
+   "box": [
+    1460,
+    2053,
+    1526,
+    2103
+   ],
+   "name": "the vote 28"
+  },
+  {
+   "box": [
+    1538,
+    2053,
+    1604,
+    2103
+   ],
+   "name": "the vote 29"
+  },
+  {
+   "box": [
+    1616,
+    2053,
+    1682,
+    2103
+   ],
+   "name": "the vote 30"
+  },
+  {
+   "box": [
+    1694,
+    2053,
+    1760,
+    2103
+   ],
+   "name": "the vote 31"
+  },
+  {
+   "box": [
+    1772,
+    2053,
+    1838,
+    2103
+   ],
+   "name": "the vote 32"
+  },
+  {
+   "box": [
+    1850,
+    2053,
+    1916,
+    2103
+   ],
+   "name": "the vote 33"
+  },
+  {
+   "box": [
+    1070,
+    2115,
+    1136,
+    2165
+   ],
+   "name": "the vote 34"
+  },
+  {
+   "box": [
+    1148,
+    2115,
+    1214,
+    2165
+   ],
+   "name": "the vote 35"
+  },
+  {
+   "box": [
+    1226,
+    2115,
+    1292,
+    2165
+   ],
+   "name": "the vote 36"
+  },
+  {
+   "box": [
+    1304,
+    2115,
+    1370,
+    2165
+   ],
+   "name": "the vote 37"
+  },
+  {
+   "box": [
+    1382,
+    2115,
+    1448,
+    2165
+   ],
+   "name": "the vote 38"
+  },
+  {
+   "box": [
+    1460,
+    2115,
+    1526,
+    2165
+   ],
+   "name": "the vote 39"
+  },
+  {
+   "box": [
+    1538,
+    2115,
+    1604,
+    2165
+   ],
+   "name": "the vote 40"
+  },
+  {
+   "box": [
+    1616,
+    2115,
+    1682,
+    2165
+   ],
+   "name": "the vote 41"
+  },
+  {
+   "box": [
+    1694,
+    2115,
+    1760,
+    2165
+   ],
+   "name": "the vote 42"
+  },
+  {
+   "box": [
+    1772,
+    2115,
+    1838,
+    2165
+   ],
+   "name": "the vote 43"
+  },
+  {
+   "box": [
+    1850,
+    2115,
+    1916,
+    2165
+   ],
+   "name": "the vote 44"
+  },
+  {
+   "box": [
+    1070,
+    2177,
+    1136,
+    2227
+   ],
+   "name": "the vote 45"
+  },
+  {
+   "box": [
+    1148,
+    2177,
+    1214,
+    2227
+   ],
+   "name": "the vote 46"
+  },
+  {
+   "box": [
+    1226,
+    2177,
+    1292,
+    2227
+   ],
+   "name": "the vote 47"
+  },
+  {
+   "box": [
+    1304,
+    2177,
+    1370,
+    2227
+   ],
+   "name": "the vote 48"
+  },
+  {
+   "box": [
+    1382,
+    2177,
+    1448,
+    2227
+   ],
+   "name": "the vote 49"
+  },
+  {
+   "box": [
+    1460,
+    2177,
+    1526,
+    2227
+   ],
+   "name": "the vote 50"
+  },
+  {
+   "box": [
+    1538,
+    2177,
+    1604,
+    2227
+   ],
+   "name": "the vote 51"
+  },
+  {
+   "box": [
+    1616,
+    2177,
+    1682,
+    2227
+   ],
+   "name": "the vote 52"
+  },
+  {
+   "box": [
+    1694,
+    2177,
+    1760,
+    2227
+   ],
+   "name": "the vote 53"
+  },
+  {
+   "box": [
+    2010,
+    1609,
+    2870,
+    1615
+   ],
+   "name": "the day 3"
+  }
+ ],
+ "size": 1
+}
