@@ -1,0 +1,389 @@
+{
+ "card": {
+  "days": [
+   {
+    "date": "May 17, 2021",
+    "more": "He tells a senator, at an online event of a think tank:",
+    "print": {
+     "cut": "CUT_senator",
+     "marks": [
+      [
+       5,
+       0,
+       2503,
+       86
+      ]
+     ],
+     "over": "The transcript of the Brookings Institution, page 4:",
+     "paper": [
+      255,
+      255,
+      255
+     ],
+     "size": 1.0,
+     "tail": 62,
+     "words": "We took the liberty, senator, to write the legislation you might consider [...]"
+    },
+    "who": "Eric Schmidt, head of the government’s AI commission"
+   },
+   {
+    "date": "11 days later",
+    "more": "$124 million came in, and he’s on the list.",
+    "print": {
+     "cut": "CUT_round",
+     "marks": [
+      [
+       2412,
+       169,
+       3246,
+       312
+      ]
+     ],
+     "over": "Anthropic’s own announcement:",
+     "paper": [
+      250,
+      249,
+      245
+     ],
+     "size": 0.59,
+     "tail": 0,
+     "words": "The round included participation from James McClave, Dustin Moskovitz, the Center for Emerging Risk Research, Eric Schmidt, and others."
+    },
+    "who": "May 28, 2021. Anthropic names its new investors"
+   }
+  ],
+  "foot": [
+   "The papers don’t say on which day he put his money in, and none that we found says",
+   "that he broke a rule. His commission had finished its report in March 2021. The form is",
+   "from 2018, Anthropic didn’t exist yet, and the law keeps everybody’s form secret.",
+   "Whether he has sold any shares isn’t known."
+  ],
+  "high": 2934,
+  "kind": "twodays",
+  "numbers": [
+   [
+    "Over $20 billion",
+    "is what 1 percent of Anthropic was worth on",
+    "Christmas Eve. He owns about 1 percent,",
+    "Bloomberg reported in October."
+   ],
+   [
+    "38 pages",
+    "is how long the form on his own money is.",
+    "In a court case the government’s list says",
+    "next to it “Withheld in Full.”"
+   ]
+  ],
+  "quote": [
+   "“We took the liberty, senator, to write",
+   "the legislation you might consider”"
+  ],
+  "title": [
+   "The head of the government’s AI commission told a",
+   "senator that it had written laws for Congress to consider.",
+   "11 days later Anthropic named him as an investor."
+  ],
+  "title_size": 98,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2433,
+    219
+   ],
+   "text": "The head of the government’s AI commission told a"
+  },
+  {
+   "box": [
+    130,
+    253,
+    2682,
+    347
+   ],
+   "text": "senator that it had written laws for Congress to consider."
+  },
+  {
+   "box": [
+    130,
+    381,
+    2327,
+    474
+   ],
+   "text": "11 days later Anthropic named him as an investor."
+  },
+  {
+   "box": [
+    130,
+    2752,
+    1508,
+    2819
+   ],
+   "text": "Whether he has sold any shares isn’t known."
+  },
+  {
+   "box": [
+    130,
+    2658,
+    2629,
+    2726
+   ],
+   "text": "from 2018, Anthropic didn’t exist yet, and the law keeps everybody’s form secret."
+  },
+  {
+   "box": [
+    130,
+    2564,
+    2794,
+    2632
+   ],
+   "text": "that he broke a rule. His commission had finished its report in March 2021. The form is"
+  },
+  {
+   "box": [
+    130,
+    2471,
+    2770,
+    2538
+   ],
+   "text": "The papers don’t say on which day he put his money in, and none that we found says"
+  },
+  {
+   "box": [
+    132,
+    576,
+    915,
+    691
+   ],
+   "text": "May 17, 2021"
+  },
+  {
+   "box": [
+    990,
+    568,
+    2544,
+    627
+   ],
+   "text": "Eric Schmidt, head of the government’s AI commission"
+  },
+  {
+   "box": [
+    990,
+    643,
+    2230,
+    692
+   ],
+   "text": "He tells a senator, at an online event of a think tank:"
+  },
+  {
+   "box": [
+    174,
+    763,
+    2727,
+    903
+   ],
+   "text": "“We took the liberty, senator, to write"
+  },
+  {
+   "box": [
+    174,
+    921,
+    2537,
+    1061
+   ],
+   "text": "the legislation you might consider”"
+  },
+  {
+   "box": [
+    130,
+    1122,
+    1298,
+    1173
+   ],
+   "text": "The transcript of the Brookings Institution, page 4:"
+  },
+  {
+   "box": [
+    2688,
+    1238,
+    2751,
+    1285
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    132,
+    1419,
+    849,
+    1533
+   ],
+   "text": "11 days later"
+  },
+  {
+   "box": [
+    990,
+    1410,
+    2379,
+    1469
+   ],
+   "text": "May 28, 2021. Anthropic names its new investors"
+  },
+  {
+   "box": [
+    990,
+    1478,
+    1970,
+    1534
+   ],
+   "text": "$124 million came in, and he’s on the list."
+  },
+  {
+   "box": [
+    130,
+    1562,
+    879,
+    1613
+   ],
+   "text": "Anthropic’s own announcement:"
+  },
+  {
+   "box": [
+    132,
+    1960,
+    1513,
+    2122
+   ],
+   "text": "Over $20 billion"
+  },
+  {
+   "box": [
+    134,
+    2161,
+    1192,
+    2214
+   ],
+   "text": "is what 1 percent of Anthropic was worth on"
+  },
+  {
+   "box": [
+    134,
+    2230,
+    1125,
+    2284
+   ],
+   "text": "Christmas Eve. He owns about 1 percent,"
+  },
+  {
+   "box": [
+    134,
+    2300,
+    900,
+    2354
+   ],
+   "text": "Bloomberg reported in October."
+  },
+  {
+   "box": [
+    1612,
+    1976,
+    2353,
+    2145
+   ],
+   "text": "38 pages"
+  },
+  {
+   "box": [
+    1614,
+    2161,
+    2625,
+    2214
+   ],
+   "text": "is how long the form on his own money is."
+  },
+  {
+   "box": [
+    1614,
+    2230,
+    2609,
+    2284
+   ],
+   "text": "In a court case the government’s list says"
+  },
+  {
+   "box": [
+    1614,
+    2300,
+    2256,
+    2343
+   ],
+   "text": "next to it “Withheld in Full.”"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    538,
+    2870,
+    544
+   ],
+   "name": "the row May 17, 2021"
+  },
+  {
+   "box": [
+    130,
+    714,
+    2870,
+    1094
+   ],
+   "holds": [
+    "“We took the liberty, senator, to write",
+    "the legislation you might consider”"
+   ],
+   "name": "the band"
+  },
+  {
+   "box": [
+    130,
+    1186,
+    2870,
+    1332
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_senator"
+  },
+  {
+   "box": [
+    130,
+    1380,
+    2870,
+    1386
+   ],
+   "name": "the row 11 days later"
+  },
+  {
+   "box": [
+    130,
+    1626,
+    2870,
+    1870
+   ],
+   "name": "the print CUT_round"
+  },
+  {
+   "box": [
+    130,
+    1918,
+    2870,
+    1924
+   ],
+   "name": "the last line"
+  }
+ ],
+ "size": 1
+}

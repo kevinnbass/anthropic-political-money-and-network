@@ -1,0 +1,68 @@
+{
+ "card": {
+  "title": [
+   "The head of the government's AI commission told a",
+   "senator that it had written laws for Congress to consider.",
+   "11 days later Anthropic named him as an investor."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "The papers don't say on which day he put his money in, and none that we found says",
+   "that he broke a rule. His commission had finished its report in March 2021. The form is",
+   "from 2018, Anthropic didn't exist yet, and the law keeps everybody's form secret.",
+   "Whether he has sold any shares isn't known."
+  ]
+ },
+ "picture": {
+  "kind": "twodays",
+  "table": "one_percent",
+  "tables": [
+   "one_percent"
+  ],
+  "high": 2934,
+  "title_size": 98,
+  "quote": [
+   "\"We took the liberty, senator, to write",
+   "the legislation you might consider\""
+  ],
+  "days": [
+   {
+    "date": "May 17, 2021",
+    "who": "Eric Schmidt, head of the government's AI commission",
+    "more": "He tells a senator, at an online event of a think tank:",
+    "print": {
+     "over": "The transcript of the Brookings Institution, page 4:",
+     "cut": "CUT_senator",
+     "size": 1.0,
+     "tail": 62
+    }
+   },
+   {
+    "date": "11 days later",
+    "who": "May 28, 2021. Anthropic names its new investors",
+    "more": "$124 million came in, and he's on the list.",
+    "print": {
+     "over": "Anthropic's own announcement:",
+     "cut": "CUT_round",
+     "size": 0.59,
+     "tail": 0
+    }
+   }
+  ],
+  "numbers": [
+   [
+    "Over $20 billion",
+    "is what 1 percent of Anthropic was worth on",
+    "Christmas Eve. He owns about 1 percent,",
+    "Bloomberg reported in October."
+   ],
+   [
+    "38 pages",
+    "is how long the form on his own money is.",
+    "In a court case the government's list says",
+    "next to it \"Withheld in Full.\""
+   ]
+  ]
+ }
+}

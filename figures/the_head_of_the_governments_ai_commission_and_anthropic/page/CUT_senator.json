@@ -1,0 +1,43 @@
+{
+ "sha256": "c8526c374a2eda7b685efea5fcca8b371d731d462ed4a5dc55a7c8d2a91604ff",
+ "box": null,
+ "document": "The Brookings Institution, A National Strategy for AI Innovation, transcript of May 17, 2021, page 4",
+ "words": "We took the liberty, senator, to write the legislation you might consider",
+ "marked_words": "We took the liberty, senator, to write the legislation you might consider",
+ "marks": [
+  [
+   5,
+   0,
+   2503,
+   86
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2508,
+   86
+  ]
+ ],
+ "row_words": [
+  "We took the liberty, senator, to write the legislation you might consider"
+ ],
+ "places": [
+  [
+   528,
+   34,
+   3036,
+   120
+  ]
+ ],
+ "address": "https://www.brookings.edu/wp-content/uploads/2021/05/aiet_20210517_ai_innovation_transcript.pdf",
+ "page_sha256": "41ac3d3e90207103b87edc60bce7cb015242ae73f2dbab6bcc045f053e78e859",
+ "how": "a line of the PDF page as pdftoppm draws it, nothing set anew, what stands beside it in its line is left out",
+ "seen": "2026-12-25T12:13:21Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

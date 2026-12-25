@@ -1,0 +1,56 @@
+{
+ "sha256": "59e06a54c74febadec906b910970106da8f3a1947f1d0fb29f74598d492e7eb7",
+ "box": null,
+ "document": "Anthropic raises $124 million to build more reliable, general AI systems, May 28, 2021",
+ "words": "The round included participation from James McClave, Dustin Moskovitz, the Center for Emerging Risk Research, Eric Schmidt, and others.",
+ "marked_words": "Eric Schmidt,",
+ "marks": [
+  [
+   2412,
+   169,
+   3246,
+   312
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   4489,
+   143
+  ],
+  [
+   0,
+   169,
+   3949,
+   312
+  ]
+ ],
+ "row_words": [
+  "The round included participation from James McClave, Dustin Moskovitz,",
+  "the Center for Emerging Risk Research, Eric Schmidt, and others."
+ ],
+ "places": [
+  [
+   498,
+   63,
+   4987,
+   206
+  ],
+  [
+   66,
+   261,
+   4015,
+   404
+  ]
+ ],
+ "address": "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems",
+ "page_sha256": "46194fa76cfc60e6ca24dff2f936f3da7b0a933940a42e58f32c79aca607bccd",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T12:14:00Z",
+ "paper": [
+  250,
+  249,
+  245
+ ]
+}
