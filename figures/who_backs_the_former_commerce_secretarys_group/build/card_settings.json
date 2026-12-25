@@ -1,0 +1,56 @@
+{
+ "card": {
+  "title": [
+   "Biden's Commerce Secretary went on TV to go after Howard",
+   "Lutnick over chips for China. The show didn't tell you who's",
+   "backing the group that she runs now."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "She made rules like these when she had Lutnick's job, long before her group. Its money",
+   "is for training workers. The group lists 38 other backers, too. Google holds shares in",
+   "Anthropic, and so does Nvidia, which isn't on her list."
+  ]
+ },
+ "picture": {
+  "kind": "samefour",
+  "table": "the_four_demands",
+  "tables": [
+   "the_four_demands"
+  ],
+  "high": 2664,
+  "title_size": 98,
+  "heads": [
+   "Anthropic's CEO, Sept. 12, 2026",
+   "Gina Raimondo, Dec. 13 and 15, 2026"
+  ],
+  "print": {
+   "cut": "CUT_host",
+   "size": 0.5,
+   "hole": 45
+  },
+  "over": [
+   "All that PBS said about the group she runs now:",
+   "The four \"anchor partners\" of that group:"
+  ],
+  "partners": [
+   [
+    "Anthropic",
+    "makes the AI Claude"
+   ],
+   [
+    "OpenAI",
+    "through its foundation"
+   ],
+   [
+    "Amazon",
+    "owns shares in Anthropic"
+   ],
+   [
+    "Microsoft",
+    "owns shares in Anthropic"
+   ]
+  ]
+ }
+}

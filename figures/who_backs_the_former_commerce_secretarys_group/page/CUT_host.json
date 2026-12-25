@@ -1,0 +1,43 @@
+{
+ "sha256": "8f74d7eb9d5455f32a76f193b8bd4382abd0811fe1c9969351ce772e5969876d",
+ "box": null,
+ "document": "PBS NewsHour, interview with Gina Raimondo, December 15, 2026, transcript",
+ "words": "chair and chief executive of RAISE US, a nonprofit focused on AI and the work force,",
+ "marked_words": "a nonprofit focused on AI and the work force,",
+ "marks": [
+  [
+   2258,
+   0,
+   4616,
+   128
+  ]
+ ],
+ "rows": [
+  [
+   170,
+   0,
+   4621,
+   128
+  ]
+ ],
+ "row_words": [
+  "chair and chief executive of RAISE US, a nonprofit focused on AI and the work force,"
+ ],
+ "places": [
+  [
+   2584,
+   46,
+   7035,
+   174
+  ]
+ ],
+ "address": "https://www.pbs.org/newshour/show/gina-raimondo-says-lutnick-unwound-safeguards-against-ai-chip-exports-to-china",
+ "page_sha256": "89530af4e82d4fc5f834ae2c2e896557f0517dd381764d23247dc7b563e4bfe7",
+ "how": "as a browser shows the saved page without the site's own styles, nothing set anew, what stands beside it in its line is left out",
+ "seen": "2026-12-25T12:29:44Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

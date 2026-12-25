@@ -1,0 +1,569 @@
+{
+ "card": {
+  "foot": [
+   "She made rules like these when she had Lutnick’s job, long before her group. Its money",
+   "is for training workers. The group lists 38 other backers, too. Google holds shares in",
+   "Anthropic, and so does Nvidia, which isn’t on her list."
+  ],
+  "heads": [
+   "Anthropic’s CEO, Sept. 12, 2026",
+   "Gina Raimondo, Dec. 13 and 15, 2026"
+  ],
+  "high": 2664,
+  "kind": "samefour",
+  "over": [
+   "All that PBS said about the group she runs now:",
+   "The four “anchor partners” of that group:"
+  ],
+  "partners": [
+   [
+    "Anthropic",
+    "makes the AI Claude"
+   ],
+   [
+    "OpenAI",
+    "through its foundation"
+   ],
+   [
+    "Amazon",
+    "owns shares in Anthropic"
+   ],
+   [
+    "Microsoft",
+    "owns shares in Anthropic"
+   ]
+  ],
+  "print": {
+   "cut": "CUT_host",
+   "hole": 45,
+   "marks": [
+    [
+     2258,
+     0,
+     4616,
+     128
+    ]
+   ],
+   "paper": [
+    255,
+    255,
+    255
+   ],
+   "size": 0.5,
+   "words": "[...] chair and chief executive of RAISE US, a nonprofit focused on AI and the work force,"
+  },
+  "rows": [
+   [
+    "1. No powerful AI chips for China",
+    "“Do not sell powerful AI chips or semiconductor manufacturing equipment to China”",
+    "“So we said to China, no, at no price.”",
+    "NPR"
+   ],
+   [
+    "2. Crack down on the smuggling",
+    "“crack down on chip smuggling operations”",
+    "“Why hasn’t he done anything to stop that?”",
+    "NPR"
+   ],
+   [
+    "3. Crack down on data centers abroad",
+    "“remote access to data centers outside China”",
+    "“China’s ability to access compute in data centers in other parts of the world”",
+    "PBS"
+   ],
+   [
+    "4. Rules for AI",
+    "“Anthropic has long supported sensible and targeted AI regulation”",
+    "“Congress must take action to put in place serious AI safety safeguards”",
+    "PBS"
+   ]
+  ],
+  "title": [
+   "Biden’s Commerce Secretary went on TV to go after Howard",
+   "Lutnick over chips for China. The show didn’t tell you who’s",
+   "backing the group that she runs now."
+  ],
+  "title_size": 98,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2839,
+    219
+   ],
+   "text": "Biden’s Commerce Secretary went on TV to go after Howard"
+  },
+  {
+   "box": [
+    130,
+    253,
+    2775,
+    346
+   ],
+   "text": "Lutnick over chips for China. The show didn’t tell you who’s"
+  },
+  {
+   "box": [
+    130,
+    380,
+    1793,
+    474
+   ],
+   "text": "backing the group that she runs now."
+  },
+  {
+   "box": [
+    130,
+    2482,
+    1758,
+    2549
+   ],
+   "text": "Anthropic, and so does Nvidia, which isn’t on her list."
+  },
+  {
+   "box": [
+    130,
+    2388,
+    2715,
+    2456
+   ],
+   "text": "is for training workers. The group lists 38 other backers, too. Google holds shares in"
+  },
+  {
+   "box": [
+    130,
+    2294,
+    2831,
+    2362
+   ],
+   "text": "She made rules like these when she had Lutnick’s job, long before her group. Its money"
+  },
+  {
+   "box": [
+    166,
+    581,
+    945,
+    632
+   ],
+   "text": "Anthropic’s CEO, Sept. 12, 2026"
+  },
+  {
+   "box": [
+    1566,
+    581,
+    2468,
+    629
+   ],
+   "text": "Gina Raimondo, Dec. 13 and 15, 2026"
+  },
+  {
+   "box": [
+    130,
+    699,
+    959,
+    752
+   ],
+   "text": "1. No powerful AI chips for China"
+  },
+  {
+   "box": [
+    2780,
+    707,
+    2870,
+    740
+   ],
+   "text": "NPR"
+  },
+  {
+   "box": [
+    130,
+    778,
+    1359,
+    834
+   ],
+   "text": "“Do not sell powerful AI chips or semiconductor"
+  },
+  {
+   "box": [
+    130,
+    855,
+    1052,
+    912
+   ],
+   "text": "manufacturing equipment to China”"
+  },
+  {
+   "box": [
+    1530,
+    777,
+    2493,
+    834
+   ],
+   "text": "“So we said to China, no, at no price.”"
+  },
+  {
+   "box": [
+    130,
+    963,
+    956,
+    1016
+   ],
+   "text": "2. Crack down on the smuggling"
+  },
+  {
+   "box": [
+    2780,
+    971,
+    2870,
+    1004
+   ],
+   "text": "NPR"
+  },
+  {
+   "box": [
+    130,
+    1042,
+    1250,
+    1098
+   ],
+   "text": "“crack down on chip smuggling operations”"
+  },
+  {
+   "box": [
+    1530,
+    1041,
+    2668,
+    1098
+   ],
+   "text": "“Why hasn’t he done anything to stop that?”"
+  },
+  {
+   "box": [
+    130,
+    1149,
+    1107,
+    1191
+   ],
+   "text": "3. Crack down on data centers abroad"
+  },
+  {
+   "box": [
+    2784,
+    1157,
+    2870,
+    1191
+   ],
+   "text": "PBS"
+  },
+  {
+   "box": [
+    130,
+    1227,
+    1330,
+    1273
+   ],
+   "text": "“remote access to data centers outside China”"
+  },
+  {
+   "box": [
+    1530,
+    1227,
+    2815,
+    1284
+   ],
+   "text": "“China’s ability to access compute in data centers"
+  },
+  {
+   "box": [
+    1530,
+    1306,
+    2216,
+    1362
+   ],
+   "text": "in other parts of the world”"
+  },
+  {
+   "box": [
+    130,
+    1413,
+    484,
+    1455
+   ],
+   "text": "4. Rules for AI"
+  },
+  {
+   "box": [
+    2784,
+    1421,
+    2870,
+    1455
+   ],
+   "text": "PBS"
+  },
+  {
+   "box": [
+    130,
+    1492,
+    1254,
+    1548
+   ],
+   "text": "“Anthropic has long supported sensible and"
+  },
+  {
+   "box": [
+    130,
+    1570,
+    709,
+    1626
+   ],
+   "text": "targeted AI regulation”"
+  },
+  {
+   "box": [
+    1530,
+    1491,
+    2832,
+    1548
+   ],
+   "text": "“Congress must take action to put in place serious"
+  },
+  {
+   "box": [
+    1530,
+    1570,
+    2083,
+    1626
+   ],
+   "text": "AI safety safeguards”"
+  },
+  {
+   "box": [
+    130,
+    1692,
+    1434,
+    1748
+   ],
+   "text": "All that PBS said about the group she runs now:"
+  },
+  {
+   "box": [
+    168,
+    1795,
+    231,
+    1842
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    130,
+    1924,
+    1259,
+    1980
+   ],
+   "text": "The four “anchor partners” of that group:"
+  },
+  {
+   "box": [
+    157,
+    2023,
+    546,
+    2099
+   ],
+   "text": "Anthropic"
+  },
+  {
+   "box": [
+    160,
+    2112,
+    537,
+    2142
+   ],
+   "text": "makes the AI Claude"
+  },
+  {
+   "box": [
+    849,
+    2025,
+    1145,
+    2099
+   ],
+   "text": "OpenAI"
+  },
+  {
+   "box": [
+    851,
+    2112,
+    1250,
+    2151
+   ],
+   "text": "through its foundation"
+  },
+  {
+   "box": [
+    1539,
+    2026,
+    1853,
+    2083
+   ],
+   "text": "Amazon"
+  },
+  {
+   "box": [
+    1542,
+    2112,
+    1999,
+    2151
+   ],
+   "text": "owns shares in Anthropic"
+  },
+  {
+   "box": [
+    2231,
+    2024,
+    2609,
+    2083
+   ],
+   "text": "Microsoft"
+  },
+  {
+   "box": [
+    2233,
+    2112,
+    2690,
+    2151
+   ],
+   "text": "owns shares in Anthropic"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    542,
+    1470,
+    662
+   ],
+   "holds": [
+    "Anthropic’s CEO, Sept. 12, 2026"
+   ],
+   "name": "the head Anthropic’s CEO, Sept. 12, 2026"
+  },
+  {
+   "box": [
+    1530,
+    542,
+    2870,
+    662
+   ],
+   "holds": [
+    "Gina Raimondo, Dec. 13 and 15, 2026"
+   ],
+   "name": "the head Gina Raimondo, Dec. 13 and 15, 2026"
+  },
+  {
+   "box": [
+    130,
+    932,
+    2870,
+    936
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    1118,
+    2870,
+    1122
+   ],
+   "name": "the line 2"
+  },
+  {
+   "box": [
+    130,
+    1382,
+    2870,
+    1386
+   ],
+   "name": "the line 3"
+  },
+  {
+   "box": [
+    130,
+    1646,
+    2870,
+    1650
+   ],
+   "name": "the line 4"
+  },
+  {
+   "box": [
+    130,
+    1760,
+    2870,
+    1884
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_host"
+  },
+  {
+   "box": [
+    130,
+    1992,
+    797,
+    2182
+   ],
+   "holds": [
+    "Anthropic",
+    "makes the AI Claude"
+   ],
+   "name": "the box Anthropic"
+  },
+  {
+   "box": [
+    821,
+    1992,
+    1488,
+    2182
+   ],
+   "holds": [
+    "OpenAI",
+    "through its foundation"
+   ],
+   "name": "the box OpenAI"
+  },
+  {
+   "box": [
+    1512,
+    1992,
+    2179,
+    2182
+   ],
+   "holds": [
+    "Amazon",
+    "owns shares in Anthropic"
+   ],
+   "name": "the box Amazon"
+  },
+  {
+   "box": [
+    2203,
+    1992,
+    2870,
+    2182
+   ],
+   "holds": [
+    "Microsoft",
+    "owns shares in Anthropic"
+   ],
+   "name": "the box Microsoft"
+  }
+ ],
+ "size": 1
+}
