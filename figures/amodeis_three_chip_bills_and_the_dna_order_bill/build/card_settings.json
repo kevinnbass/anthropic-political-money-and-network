@@ -1,0 +1,142 @@
+{
+ "card": {
+  "title": [
+   "Anthropic's CEO urged Congress to pass three bills",
+   "by name. All three are about chips. The one against",
+   "bioweapons wasn't one of them."
+  ],
+  "under": "",
+  "foot_size": 54,
+  "foot": [
+   "Anthropic is for the DNA bill, and so are OpenAI, Microsoft and Google DeepMind. The",
+   "letter of June 4 asks for such a law and doesn't name the bill. The chip bill, S. 6088, has",
+   "a version of all three bills that he named, and those are older than December. The DNA",
+   "bill, S. 3741, is what the one report names. Reports by Anthropic and its lobbying firms,",
+   "chips with chip rules and export controls. Sources: darioamodei.com, thefai.org,",
+   "cotton.senate.gov, govinfo.gov, lda.gov."
+  ]
+ },
+ "picture": {
+  "kind": "twobills",
+  "table": "the_days",
+  "tables": [
+   "the_days",
+   "the_reports"
+  ],
+  "high": 3000,
+  "title_size": 92,
+  "columns": {
+   "day": "day",
+   "what": "what_happened"
+  },
+  "hero": {
+   "cut": "CUT_urge",
+   "over": "Dario Amodei of Anthropic in his essay on AI laws, November 30, 2026:",
+   "size": 0.475
+  },
+  "lanes": {
+   "over": "On one scale, from January 1, 2026, to January 3, 2027, the end of this Congress:",
+   "since": "2026-01-01",
+   "until": "2027-01-03",
+   "bills": [
+    {
+     "name": "The DNA bill.",
+     "says": "Sellers would have to check who orders.",
+     "end": "No vote since",
+     "color": "#3b4a5e",
+     "bar": [
+      "2026-01-29",
+      "2026-11-18"
+     ],
+     "rest": [
+      "2026-11-18",
+      "2027-01-03"
+     ],
+     "days": [
+      {
+       "at": "2026-01-29",
+       "day": "January 29, 2026",
+       "has": "A bill for that is introduced in the Senate, S. 3741",
+       "says": [
+        "Jan. 29",
+        "Introduced"
+       ],
+       "side": "right"
+      },
+      {
+       "at": "2026-06-04",
+       "day": "June 4, 2026",
+       "has": "sign a letter to lawmakers for such a law",
+       "says": [
+        "June 4",
+        "Amodei signs a",
+        "letter for such a law"
+       ],
+       "side": "right"
+      },
+      {
+       "at": "2026-11-18",
+       "day": "November 18, 2026",
+       "has": "The Senate Commerce Committee passes S. 3741",
+       "says": [
+        "Nov. 18",
+        "Through its",
+        "committee"
+       ],
+       "side": "left"
+      }
+     ]
+    },
+    {
+     "name": "The chip bill.",
+     "says": "License rules for the best chips.",
+     "color": "#141413",
+     "bar": [
+      "2026-12-20",
+      "2026-12-22"
+     ],
+     "days": [
+      {
+       "at": "2026-12-20",
+       "day": "December 20, 2026",
+       "has": "A chip bill is introduced in the Senate and passes it on the same day, S. 6088",
+       "says": [
+        "Dec. 20 and 21",
+        "Introduced, through the Senate and through the House, 331 to 0"
+       ],
+       "side": "left"
+      }
+     ]
+    }
+   ]
+  },
+  "named": {
+   "over": "Named in Anthropic's lobbying reports, quarter by quarter:",
+   "table": "the_reports",
+   "quarter": "quarter",
+   "quarters": [
+    "2025 Q1",
+    "2025 Q2",
+    "2025 Q3",
+    "2025 Q4",
+    "2026 Q1",
+    "2026 Q2",
+    "2026 Q3"
+   ],
+   "rows": [
+    {
+     "says": "Chips",
+     "column": "chips",
+     "count": 7,
+     "color": "#141413"
+    },
+    {
+     "says": "DNA or biology",
+     "column": "dna_genes_or_biology",
+     "count": 1,
+     "color": "#3b4a5e"
+    }
+   ]
+  }
+ }
+}

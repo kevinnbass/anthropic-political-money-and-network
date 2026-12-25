@@ -1,0 +1,604 @@
+{
+ "card": {
+  "foot": [
+   "Anthropic is for the DNA bill, and so are OpenAI, Microsoft and Google DeepMind. The",
+   "letter of June 4 asks for such a law and doesn’t name the bill. The chip bill, S. 6088, has",
+   "a version of all three bills that he named, and those are older than December. The DNA",
+   "bill, S. 3741, is what the one report names. Reports by Anthropic and its lobbying firms,",
+   "chips with chip rules and export controls. Sources: darioamodei.com, thefai.org,",
+   "cotton.senate.gov, govinfo.gov, lda.gov."
+  ],
+  "hero": {
+   "cut": "CUT_urge",
+   "marks": [
+    [
+     2547,
+     0,
+     3166,
+     163
+    ],
+    [
+     3180,
+     0,
+     3360,
+     163
+    ],
+    [
+     5,
+     189,
+     1031,
+     352
+    ],
+    [
+     1329,
+     189,
+     2572,
+     352
+    ]
+   ],
+   "over": "Dario Amodei of Anthropic in his essay on AI laws, November 30, 2026:",
+   "size": 0.475,
+   "words": "I urge Congress to pass the bipartisan MATCH, AI OVERWATCH, and Chip Security acts as part of the National Defense Authorization Act, which would strengthen chip and semiconductor equipment controls."
+  },
+  "high": 3000,
+  "kind": "twobills",
+  "lanes": {
+   "bills": [
+    {
+     "bar": [
+      "2026-01-29",
+      "2026-11-18"
+     ],
+     "color": "#3b4a5e",
+     "days": [
+      {
+       "at": "2026-01-29",
+       "says": [
+        "Jan. 29",
+        "Introduced"
+       ],
+       "side": "right"
+      },
+      {
+       "at": "2026-06-04",
+       "says": [
+        "June 4",
+        "Amodei signs a",
+        "letter for such a law"
+       ],
+       "side": "right"
+      },
+      {
+       "at": "2026-11-18",
+       "says": [
+        "Nov. 18",
+        "Through its",
+        "committee"
+       ],
+       "side": "left"
+      }
+     ],
+     "end": "No vote since",
+     "name": "The DNA bill.",
+     "rest": [
+      "2026-11-18",
+      "2027-01-03"
+     ],
+     "says": "Sellers would have to check who orders."
+    },
+    {
+     "bar": [
+      "2026-12-20",
+      "2026-12-22"
+     ],
+     "color": "#141413",
+     "days": [
+      {
+       "at": "2026-12-20",
+       "says": [
+        "Dec. 20 and 21",
+        "Introduced, through the Senate and through the House, 331 to 0"
+       ],
+       "side": "left"
+      }
+     ],
+     "end": "",
+     "name": "The chip bill.",
+     "rest": null,
+     "says": "License rules for the best chips."
+    }
+   ],
+   "over": "On one scale, from January 1, 2026, to January 3, 2027, the end of this Congress:",
+   "since": "2026-01-01",
+   "until": "2027-01-03"
+  },
+  "named": {
+   "over": "Named in Anthropic’s lobbying reports, quarter by quarter:",
+   "quarters": [
+    "Q1 2025",
+    "Q2 2025",
+    "Q3 2025",
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026"
+   ],
+   "rows": [
+    {
+     "color": "#141413",
+     "says": "Chips",
+     "yes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "color": "#3b4a5e",
+     "says": "DNA or biology",
+     "yes": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true
+     ]
+    }
+   ]
+  },
+  "title": [
+   "Anthropic’s CEO urged Congress to pass three bills",
+   "by name. All three are about chips. The one against",
+   "bioweapons wasn’t one of them."
+  ],
+  "title_size": 92,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2288,
+    214
+   ],
+   "text": "Anthropic’s CEO urged Congress to pass three bills"
+  },
+  {
+   "box": [
+    130,
+    248,
+    2277,
+    337
+   ],
+   "text": "by name. All three are about chips. The one against"
+  },
+  {
+   "box": [
+    130,
+    371,
+    1496,
+    459
+   ],
+   "text": "bioweapons wasn’t one of them."
+  },
+  {
+   "box": [
+    130,
+    2818,
+    1341,
+    2885
+   ],
+   "text": "cotton.senate.gov, govinfo.gov, lda.gov."
+  },
+  {
+   "box": [
+    130,
+    2724,
+    2592,
+    2792
+   ],
+   "text": "chips with chip rules and export controls. Sources: darioamodei.com, thefai.org,"
+  },
+  {
+   "box": [
+    130,
+    2630,
+    2803,
+    2698
+   ],
+   "text": "bill, S. 3741, is what the one report names. Reports by Anthropic and its lobbying firms,"
+  },
+  {
+   "box": [
+    130,
+    2542,
+    2815,
+    2604
+   ],
+   "text": "a version of all three bills that he named, and those are older than December. The DNA"
+  },
+  {
+   "box": [
+    130,
+    2448,
+    2843,
+    2516
+   ],
+   "text": "letter of June 4 asks for such a law and doesn’t name the bill. The chip bill, S. 6088, has"
+  },
+  {
+   "box": [
+    130,
+    2354,
+    2807,
+    2422
+   ],
+   "text": "Anthropic is for the DNA bill, and so are OpenAI, Microsoft and Google DeepMind. The"
+  },
+  {
+   "box": [
+    130,
+    539,
+    2274,
+    601
+   ],
+   "text": "Dario Amodei of Anthropic in his essay on AI laws, November 30, 2026:"
+  },
+  {
+   "box": [
+    130,
+    993,
+    2306,
+    1053
+   ],
+   "text": "On one scale, from January 1, 2026, to January 3, 2027, the end of this Congress:"
+  },
+  {
+   "box": [
+    130,
+    1082,
+    569,
+    1137
+   ],
+   "text": "The DNA bill."
+  },
+  {
+   "box": [
+    595,
+    1087,
+    1742,
+    1137
+   ],
+   "text": "Sellers would have to check who orders."
+  },
+  {
+   "box": [
+    357,
+    1268,
+    564,
+    1315
+   ],
+   "text": "Jan. 29"
+  },
+  {
+   "box": [
+    357,
+    1338,
+    648,
+    1385
+   ],
+   "text": "Introduced"
+  },
+  {
+   "box": [
+    1298,
+    1268,
+    1494,
+    1315
+   ],
+   "text": "June 4"
+  },
+  {
+   "box": [
+    1298,
+    1338,
+    1709,
+    1397
+   ],
+   "text": "Amodei signs a"
+  },
+  {
+   "box": [
+    1298,
+    1408,
+    1821,
+    1455
+   ],
+   "text": "letter for such a law"
+  },
+  {
+   "box": [
+    2310,
+    1268,
+    2509,
+    1315
+   ],
+   "text": "Nov. 18"
+  },
+  {
+   "box": [
+    2204,
+    1338,
+    2509,
+    1397
+   ],
+   "text": "Through its"
+  },
+  {
+   "box": [
+    2223,
+    1408,
+    2509,
+    1455
+   ],
+   "text": "committee"
+  },
+  {
+   "box": [
+    2483,
+    1090,
+    2870,
+    1137
+   ],
+   "text": "No vote since"
+  },
+  {
+   "box": [
+    130,
+    1534,
+    557,
+    1603
+   ],
+   "text": "The chip bill."
+  },
+  {
+   "box": [
+    583,
+    1540,
+    1486,
+    1602
+   ],
+   "text": "License rules for the best chips."
+  },
+  {
+   "box": [
+    2335,
+    1720,
+    2747,
+    1767
+   ],
+   "text": "Dec. 20 and 21"
+  },
+  {
+   "box": [
+    1030,
+    1789,
+    2747,
+    1849
+   ],
+   "text": "Introduced, through the Senate and through the House, 331 to 0"
+  },
+  {
+   "box": [
+    130,
+    1924,
+    1894,
+    1986
+   ],
+   "text": "Named in Anthropic’s lobbying reports, quarter by quarter:"
+  },
+  {
+   "box": [
+    130,
+    2027,
+    296,
+    2090
+   ],
+   "text": "Chips"
+  },
+  {
+   "box": [
+    950,
+    2033,
+    1163,
+    2078
+   ],
+   "text": "Q1 2025"
+  },
+  {
+   "box": [
+    1224,
+    2033,
+    1448,
+    2078
+   ],
+   "text": "Q2 2025"
+  },
+  {
+   "box": [
+    1503,
+    2033,
+    1729,
+    2078
+   ],
+   "text": "Q3 2025"
+  },
+  {
+   "box": [
+    1782,
+    2033,
+    2010,
+    2078
+   ],
+   "text": "Q4 2025"
+  },
+  {
+   "box": [
+    2069,
+    2033,
+    2283,
+    2078
+   ],
+   "text": "Q1 2026"
+  },
+  {
+   "box": [
+    2343,
+    2033,
+    2568,
+    2078
+   ],
+   "text": "Q2 2026"
+  },
+  {
+   "box": [
+    2623,
+    2033,
+    2850,
+    2078
+   ],
+   "text": "Q3 2026"
+  },
+  {
+   "box": [
+    130,
+    2146,
+    564,
+    2208
+   ],
+   "text": "DNA or biology"
+  },
+  {
+   "box": [
+    953,
+    2150,
+    1159,
+    2196
+   ],
+   "text": "Q1 2025"
+  },
+  {
+   "box": [
+    1228,
+    2150,
+    1445,
+    2196
+   ],
+   "text": "Q2 2025"
+  },
+  {
+   "box": [
+    1507,
+    2149,
+    1726,
+    2196
+   ],
+   "text": "Q3 2025"
+  },
+  {
+   "box": [
+    1786,
+    2150,
+    2006,
+    2196
+   ],
+   "text": "Q4 2025"
+  },
+  {
+   "box": [
+    2073,
+    2150,
+    2279,
+    2196
+   ],
+   "text": "Q1 2026"
+  },
+  {
+   "box": [
+    2347,
+    2150,
+    2564,
+    2196
+   ],
+   "text": "Q2 2026"
+  },
+  {
+   "box": [
+    2623,
+    2151,
+    2850,
+    2196
+   ],
+   "text": "Q3 2026"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    617,
+    2870,
+    934
+   ],
+   "name": "the print CUT_urge"
+  },
+  {
+   "box": [
+    130,
+    1162,
+    2870,
+    1252
+   ],
+   "name": "the lane 0",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    1614,
+    2870,
+    1704
+   ],
+   "name": "the lane 1",
+   "under": true
+  },
+  {
+   "box": [
+    922,
+    2002,
+    2870,
+    2106
+   ],
+   "name": "the quarters 0",
+   "under": true
+  },
+  {
+   "box": [
+    922,
+    2120,
+    2870,
+    2224
+   ],
+   "name": "the quarters 1",
+   "under": true
+  }
+ ],
+ "size": 1
+}

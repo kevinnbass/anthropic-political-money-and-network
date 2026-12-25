@@ -1,0 +1,88 @@
+{
+ "sha256": "3f99a0caf5cea085d08e8fe3db3676a17f6ea9575c92d9f9b59ee35601009dba",
+ "box": null,
+ "document": "Dario Amodei, We Must Pace the Frontier, Part 2, November 30, 2026",
+ "words": "I urge Congress to pass the bipartisan MATCH, AI OVERWATCH, and Chip Security acts as part of the National Defense Authorization Act, which would strengthen chip and semiconductor equipment controls.",
+ "marked_words": "MATCH , AI OVERWATCH , Chip Security acts",
+ "marks": [
+  [
+   2547,
+   0,
+   3166,
+   163
+  ],
+  [
+   3180,
+   0,
+   3360,
+   163
+  ],
+  [
+   5,
+   189,
+   1031,
+   352
+  ],
+  [
+   1329,
+   189,
+   2572,
+   352
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3369,
+   163
+  ],
+  [
+   0,
+   189,
+   5642,
+   352
+  ],
+  [
+   0,
+   378,
+   4985,
+   541
+  ]
+ ],
+ "row_words": [
+  "I urge Congress to pass the bipartisan MATCH, AI",
+  "OVERWATCH, and Chip Security acts as part of the National Defense Authorization",
+  "Act, which would strengthen chip and semiconductor equipment controls."
+ ],
+ "places": [
+  [
+   2314,
+   67,
+   5683,
+   230
+  ],
+  [
+   64,
+   326,
+   5706,
+   489
+  ],
+  [
+   64,
+   585,
+   5049,
+   748
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+ "page_sha256": "41ff1e01dd2b3c4f0c81d36dded831d07a250047ae2e84a685bf0bb203b29088",
+ "how": "a whole sentence of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-25T03:48:24Z",
+ "paper": [
+  245,
+  244,
+  238
+ ]
+}

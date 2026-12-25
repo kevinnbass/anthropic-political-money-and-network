@@ -1,0 +1,12 @@
+Anthropic’s CEO urged Congress to pass three bills by name. All three are about chips. The one against bioweapons wasn’t one of them.
+Dario Amodei of Anthropic in his essay on AI laws, November 30, 2026: I urge Congress to pass the bipartisan MATCH, AI OVERWATCH, and Chip Security acts as part of the National Defense Authorization Act, which would strengthen chip and semiconductor equipment controls.
+On one scale, from January 1, 2026, to January 3, 2027, the end of this Congress:
+The DNA bill. Sellers would have to check who orders. Jan. 29 Introduced; June 4 Amodei signs a letter for such a law; Nov. 18 Through its committee. No vote since
+The chip bill. License rules for the best chips. Dec. 20 and 21 Introduced, through the Senate and through the House, 331 to 0.
+Named in Anthropic’s lobbying reports, quarter by quarter: Chips: Q1 2025, Q2 2025, Q3 2025, Q4 2025, Q1 2026, Q2 2026, Q3 2026; DNA or biology: Q3 2026.
+Anthropic is for the DNA bill, and so are OpenAI, Microsoft and Google DeepMind. The
+letter of June 4 asks for such a law and doesn’t name the bill. The chip bill, S. 6088, has
+a version of all three bills that he named, and those are older than December. The DNA
+bill, S. 3741, is what the one report names. Reports by Anthropic and its lobbying firms,
+chips with chip rules and export controls. Sources: darioamodei.com, thefai.org,
+cotton.senate.gov, govinfo.gov, lda.gov.
