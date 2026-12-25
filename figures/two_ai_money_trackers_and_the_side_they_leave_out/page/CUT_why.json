@@ -1,0 +1,102 @@
+{
+ "sha256": "c7a77072d41a0bb0daa2665163b42d04a57c2b5d3312d755e35d5588254f3d42",
+ "box": null,
+ "document": "Ryan Cooper in The American Prospect, June 10, 2026",
+ "words": "The other big one, Jobs and Democracy PAC, is associated with Anthropic, and since that company appears to be at least somewhat less evil, Demand Progress has decided to focus their limited resources on LTF.",
+ "marked_words": "Jobs and Democracy PAC at least somewhat less evil",
+ "marks": [
+  [
+   1283,
+   0,
+   2996,
+   162
+  ],
+  [
+   965,
+   376,
+   2791,
+   538
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3206,
+   162
+  ],
+  [
+   0,
+   188,
+   3537,
+   350
+  ],
+  [
+   0,
+   376,
+   3469,
+   538
+  ],
+  [
+   0,
+   564,
+   3654,
+   726
+  ],
+  [
+   0,
+   752,
+   529,
+   914
+  ]
+ ],
+ "row_words": [
+  "The other big one, Jobs and Democracy PAC, is",
+  "associated with Anthropic, and since that company",
+  "appears to be at least somewhat less evil, Demand",
+  "Progress has decided to focus their limited resources",
+  "on LTF."
+ ],
+ "places": [
+  [
+   63,
+   74,
+   3269,
+   236
+  ],
+  [
+   63,
+   304,
+   3600,
+   466
+  ],
+  [
+   63,
+   535,
+   3532,
+   697
+  ],
+  [
+   63,
+   765,
+   3717,
+   927
+  ],
+  [
+   63,
+   996,
+   592,
+   1158
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://prospect.org/2026/06/10/tracking-flood-ai-political-spending-demand-progress/",
+ "page_sha256": "05e9e1802368de53021af1a9345322105f55c5050d7e39a2b8a0847c37fce6a5",
+ "how": "a whole sentence of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-25T01:12:17Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

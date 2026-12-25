@@ -1,0 +1,97 @@
+{
+ "card": {
+  "title": [
+   "This website tracks AI money in our elections.",
+   "It shows $0 for Alex Bores. The FEC filings say $15,034,048."
+  ],
+  "under": "",
+  "foot_size": 54,
+  "foot": [
+   "AI Money Watch is by the group Demand Progress. Its front page says that it's about",
+   "Leading the Future (LTF), which spent more in all. $2.5 million of ads on LTF's side are",
+   "missing, too. The words \"less evil\" are the writer's. Jobs and Democracy PAC is one of",
+   "three super PACs on Public First Action's side. Anthropic announced $20 million for",
+   "Public First Action on Feb. 12, 2026, and another $20 million on July 21. It says that its",
+   "money can't be used to influence elections. No filing says whose money paid for the",
+   "ads. Sources: aimoneywatch.org, The American Prospect, FEC."
+  ]
+ },
+ "picture": {
+  "kind": "zerobar",
+  "table": "ads_on_bores",
+  "tables": [
+   "ads_on_bores",
+   "the_races"
+  ],
+  "high": 3750,
+  "title_size": 94,
+  "columns": {
+   "side": "for_or_against",
+   "dollars": "dollars",
+   "name": "super_pac"
+  },
+  "site": {
+   "over": "AI Money Watch on the race for Congress in New York's 12th district:",
+   "size": 0.695,
+   "cuts": [
+    "CUT_headline",
+    "CUT_row"
+   ]
+  },
+  "scale": "Ads by AI super PACs in that race, on one scale:",
+  "groups": [
+   {
+    "side": "for",
+    "head": "For Alex Bores",
+    "bars": [
+     {
+      "label": "The website",
+      "dollars": 0,
+      "big": "$0",
+      "who": ""
+     },
+     {
+      "label": "FEC filings",
+      "dollars": 15034048,
+      "big": "$15,034,048",
+      "who": "Jobs and Democracy PAC"
+     }
+    ]
+   },
+   {
+    "side": "against",
+    "head": "Against Alex Bores",
+    "bars": [
+     {
+      "label": "The website",
+      "dollars": 8166098,
+      "big": "$8,166,098",
+      "who": ""
+     },
+     {
+      "label": "FEC filings",
+      "dollars": 8155898,
+      "big": "$8,155,898",
+      "who": "Think Big"
+     }
+    ]
+   }
+  ],
+  "why": {
+   "cut": "CUT_why",
+   "size": 0.6,
+   "over": "The American Prospect on why one side is missing, June 10, 2026:"
+  },
+  "squares": {
+   "table": "the_races",
+   "race": "race",
+   "listed": "on_the_websites_list",
+   "all": 14,
+   "missing": 11,
+   "words": [
+    "It isn't only Bores: 11 of 14 races aren't on the website's list.",
+    "Races where Public First Action's side paid for ads. Black: on the list."
+   ]
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "sha256": "8133abf0190591dc87d3bd89c22633e24bc620f3486cbe1edff8d0b142fc569c",
+ "box": null,
+ "document": "AI Money Watch, the page on the race in New York's 12th district, saved December 24, 2026",
+ "words": "Big AI super PAC spending in this race",
+ "marked_words": "",
+ "marks": [],
+ "rows": [
+  [
+   0,
+   0,
+   3840,
+   224
+  ]
+ ],
+ "row_words": [
+  "Big AI super PAC spending in this race"
+ ],
+ "places": [
+  [
+   0,
+   0,
+   3840,
+   224
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://aimoneywatch.org/races/ny-12",
+ "page_sha256": "61fe0ee3e9f9756ba6ad74834d49220c35b1e6874ab908dca4e0fb2a86b49887",
+ "how": "one whole element of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-25T01:14:55Z",
+ "paper": [
+  11,
+  11,
+  11
+ ]
+}

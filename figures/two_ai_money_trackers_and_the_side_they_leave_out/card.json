@@ -1,0 +1,425 @@
+{
+ "card": {
+  "foot": [
+   "AI Money Watch is by the group Demand Progress. Its front page says that it’s about",
+   "Leading the Future (LTF), which spent more in all. $2.5 million of ads on LTF’s side are",
+   "missing, too. The words “less evil” are the writer’s. Jobs and Democracy PAC is one of",
+   "three super PACs on Public First Action’s side. Anthropic announced $20 million for",
+   "Public First Action on Feb. 12, 2026, and another $20 million on July 21. It says that its",
+   "money can’t be used to influence elections. No filing says whose money paid for the",
+   "ads. Sources: aimoneywatch.org, The American Prospect, FEC."
+  ],
+  "groups": [
+   {
+    "bars": [
+     {
+      "big": "$0",
+      "dollars": 0,
+      "label": "The website",
+      "who": ""
+     },
+     {
+      "big": "$15,034,048",
+      "dollars": 15034048,
+      "label": "FEC filings",
+      "who": "Jobs and Democracy PAC"
+     }
+    ],
+    "head": "For Alex Bores"
+   },
+   {
+    "bars": [
+     {
+      "big": "$8,166,098",
+      "dollars": 8166098,
+      "label": "The website",
+      "who": ""
+     },
+     {
+      "big": "$8,155,898",
+      "dollars": 8155898,
+      "label": "FEC filings",
+      "who": "Think Big"
+     }
+    ],
+    "head": "Against Alex Bores"
+   }
+  ],
+  "high": 3750,
+  "kind": "zerobar",
+  "scale": "Ads by AI super PACs in that race, on one scale:",
+  "site": {
+   "over": "AI Money Watch on the race for Congress in New York’s 12th district:",
+   "parts": [
+    {
+     "cut": "CUT_headline",
+     "marks": [],
+     "words": "Big AI super PAC spending in this race"
+    },
+    {
+     "cut": "CUT_row",
+     "marks": [
+      [
+       2695,
+       72,
+       2952,
+       224
+      ]
+     ],
+     "words": "Alex Bores + $0 / − $8,166,098"
+    }
+   ],
+   "size": 0.695
+  },
+  "squares": {
+   "all": 14,
+   "missing": 11,
+   "words": [
+    "It isn’t only Bores: 11 of 14 races aren’t on the website’s list.",
+    "Races where Public First Action’s side paid for ads. Black: on the list."
+   ]
+  },
+  "title": [
+   "This website tracks AI money in our elections.",
+   "It shows $0 for Alex Bores. The FEC filings say $15,034,048."
+  ],
+  "title_size": 94,
+  "under": "",
+  "why": {
+   "cut": "CUT_why",
+   "marks": [
+    [
+     1283,
+     0,
+     2996,
+     162
+    ],
+    [
+     965,
+     376,
+     2791,
+     538
+    ]
+   ],
+   "over": "The American Prospect on why one side is missing, June 10, 2026:",
+   "size": 0.6,
+   "words": "The other big one, Jobs and Democracy PAC, is associated with Anthropic, and since that company appears to be at least somewhat less evil, Demand Progress has decided to focus their limited resources on LTF."
+  }
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2106,
+    214
+   ],
+   "text": "This website tracks AI money in our elections."
+  },
+  {
+   "box": [
+    130,
+    248,
+    2718,
+    348
+   ],
+   "text": "It shows $0 for Alex Bores. The FEC filings say $15,034,048."
+  },
+  {
+   "box": [
+    130,
+    3567,
+    2092,
+    3635
+   ],
+   "text": "ads. Sources: aimoneywatch.org, The American Prospect, FEC."
+  },
+  {
+   "box": [
+    130,
+    3474,
+    2733,
+    3541
+   ],
+   "text": "money can’t be used to influence elections. No filing says whose money paid for the"
+  },
+  {
+   "box": [
+    130,
+    3373,
+    2787,
+    3448
+   ],
+   "text": "Public First Action on Feb. 12, 2026, and another $20 million on July 21. It says that its"
+  },
+  {
+   "box": [
+    130,
+    3272,
+    2708,
+    3347
+   ],
+   "text": "three super PACs on Public First Action’s side. Anthropic announced $20 million for"
+  },
+  {
+   "box": [
+    130,
+    3178,
+    2784,
+    3246
+   ],
+   "text": "missing, too. The words “less evil” are the writer’s. Jobs and Democracy PAC is one of"
+  },
+  {
+   "box": [
+    130,
+    3077,
+    2778,
+    3152
+   ],
+   "text": "Leading the Future (LTF), which spent more in all. $2.5 million of ads on LTF’s side are"
+  },
+  {
+   "box": [
+    130,
+    2984,
+    2744,
+    3051
+   ],
+   "text": "AI Money Watch is by the group Demand Progress. Its front page says that it’s about"
+  },
+  {
+   "box": [
+    130,
+    412,
+    2198,
+    474
+   ],
+   "text": "AI Money Watch on the race for Congress in New York’s 12th district:"
+  },
+  {
+   "box": [
+    130,
+    1005,
+    1736,
+    1074
+   ],
+   "text": "Ads by AI super PACs in that race, on one scale:"
+  },
+  {
+   "box": [
+    130,
+    1105,
+    570,
+    1154
+   ],
+   "text": "For Alex Bores"
+  },
+  {
+   "box": [
+    130,
+    1220,
+    459,
+    1267
+   ],
+   "text": "The website"
+  },
+  {
+   "box": [
+    720,
+    1198,
+    840,
+    1286
+   ],
+   "text": "$0"
+  },
+  {
+   "box": [
+    130,
+    1352,
+    416,
+    1411
+   ],
+   "text": "FEC filings"
+  },
+  {
+   "box": [
+    720,
+    1330,
+    1260,
+    1422
+   ],
+   "text": "$15,034,048"
+  },
+  {
+   "box": [
+    1294,
+    1356,
+    1999,
+    1415
+   ],
+   "text": "Jobs and Democracy PAC"
+  },
+  {
+   "box": [
+    130,
+    1483,
+    705,
+    1545
+   ],
+   "text": "Against Alex Bores"
+  },
+  {
+   "box": [
+    130,
+    1598,
+    459,
+    1645
+   ],
+   "text": "The website"
+  },
+  {
+   "box": [
+    720,
+    1576,
+    1188,
+    1668
+   ],
+   "text": "$8,166,098"
+  },
+  {
+   "box": [
+    130,
+    1730,
+    416,
+    1789
+   ],
+   "text": "FEC filings"
+  },
+  {
+   "box": [
+    720,
+    1708,
+    1183,
+    1800
+   ],
+   "text": "$8,155,898"
+  },
+  {
+   "box": [
+    1217,
+    1734,
+    1470,
+    1793
+   ],
+   "text": "Think Big"
+  },
+  {
+   "box": [
+    130,
+    1885,
+    2134,
+    1947
+   ],
+   "text": "The American Prospect on why one side is missing, June 10, 2026:"
+  },
+  {
+   "box": [
+    130,
+    2647,
+    1889,
+    2709
+   ],
+   "text": "It isn’t only Bores: 11 of 14 races aren’t on the website’s list."
+  },
+  {
+   "box": [
+    130,
+    2745,
+    1949,
+    2804
+   ],
+   "text": "Races where Public First Action’s side paid for ads. Black: on the list."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    492,
+    2870,
+    688
+   ],
+   "name": "the print CUT_headline"
+  },
+  {
+   "box": [
+    130,
+    702,
+    2870,
+    935
+   ],
+   "name": "the print CUT_row"
+  },
+  {
+   "box": [
+    690,
+    1183,
+    696,
+    1303
+   ],
+   "name": "the bar The website $0",
+   "under": true
+  },
+  {
+   "box": [
+    690,
+    1315,
+    2870,
+    1435
+   ],
+   "name": "the bar FEC filings $15,034,048",
+   "under": true
+  },
+  {
+   "box": [
+    690,
+    1561,
+    1874,
+    1681
+   ],
+   "name": "the bar The website $8,166,098",
+   "under": true
+  },
+  {
+   "box": [
+    690,
+    1693,
+    1873,
+    1813
+   ],
+   "name": "the bar FEC filings $8,155,898",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    1965,
+    2870,
+    2573
+   ],
+   "name": "the print CUT_why"
+  },
+  {
+   "box": [
+    2118,
+    2623,
+    2870,
+    2825
+   ],
+   "name": "the races",
+   "under": true
+  }
+ ],
+ "size": 1
+}

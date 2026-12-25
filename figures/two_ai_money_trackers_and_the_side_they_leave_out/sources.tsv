@@ -1,0 +1,17 @@
+source_id	what	address	file	saved	sha256_of_the_saved_file
+S1	AI Money Watch, the page on the race in New York's 12th district	https://aimoneywatch.org/races/ny-12	amw_ny12.html	2026-12-24	61fe0ee3e9f9756ba6ad74834d49220c35b1e6874ab908dca4e0fb2a86b49887
+S2	AI Money Watch, Funders	https://aimoneywatch.org/funders	amw_funders.html	2026-12-24	34819f7789f849fd3848412404530519943ced19c67f893e166fb6629883ef0b
+S3	AI Money Watch, front page	https://aimoneywatch.org/	aimoneywatch.html	2026-12-24	9f067e10e36683391985f7f2cbe2aefee0c8d53eaa275457b00c44eabc800615
+S4	AI Money Watch, Methodology	https://aimoneywatch.org/methodology	amw_methodology.html	2026-12-24	6608aa24fc6af8a50bdcd41e853eb91c0879016a7216601a3662fe0050070bbf
+S5	AI Money Watch, About	https://aimoneywatch.org/about	amw_about.html	2026-12-24	2452378aff0bd06483a02d2ad0c9ab08804b19ccb83141559f34167618eec34f
+S6	AI Money Watch, the page on Alex Bores	https://aimoneywatch.org/people/alex-bores-ny-12	amw_bores.html	2026-12-24	d338ecf00ab71e745f523f8a681bead0a08d86f99e8efa9771e288f30ac4ea8f
+S7	AI Money Watch, Races	https://aimoneywatch.org/races	amw_races.html	2026-12-24	71ff69e4fafb959c0e5f32a170cfaff40f8c7d8f4348239992aad744eb83a480
+S8	Demand Progress, release of June 10, 2026	https://www.demandprogress.org/new-website-tracks-ai-dark-money-campaign-spending	dp_release.html	2026-12-24	d2e2021e352c44b5abe5947862f753b00d374b208f85770be4e63dde8fa5c637
+S9	The American Prospect, Ryan Cooper, June 10, 2026	https://prospect.org/2026/06/10/tracking-flood-ai-political-spending-demand-progress/	prospect.html	2026-12-24	05e9e1802368de53021af1a9345322105f55c5050d7e39a2b8a0847c37fce6a5
+S10	Bleeding the Future, AI Money Tracker	https://bleedingthefuture.org/tracker	tracker.html	2026-12-24	13dce700e367549b84ac20397d89b97f6007eeed932a18c2ca05d5711c977ddd
+S11	Firewall Action, front page	https://firewallaction.org/	firewallaction.html	2026-12-24	34bdfb6b589333b32ec089f81f98c460ec2253d96267dbf8988948c232c6a165
+S12	ABC News, April 2, 2026, on the page of Good Morning America	https://www.goodmorningamerica.com/news/story/ai-industry-2026-midterms-government-regulations-looming-131610305	abc_0402.html	2026-12-23	e385df2caccd65efecdb55dae58a1e5d537ec065e4c112b3587b6f636d9d2923
+S13	Anthropic, February 12, 2026	https://www.anthropic.com/news/donate-public-first-action	anthropic_0212.html	2026-12-24	5621cb02ca5325e936b18f4780db7313e0760b5f2f90b853f94e5ccc467f3a2e
+S14	Anthropic, July 21, 2026	https://www.anthropic.com/news/donation-public-first-action	anthropic_0721.html	2026-12-24	81642db84aec9f17367488dd59f2b1b4f7b62a795950719405f1240c92f1254f
+S15	Our own table of the ads of both sides, out of their reports to the FEC up to November 23, 2026	https://raw.githubusercontent.com/kevinnbass/ai-safety-nonprofits-funding-record/main/figures/who_won_43_of_50_for_leading_the_future_and_8_of_13_for_public_first_action/tables/ads.tsv	ads.tsv	2026-12-24	74d6d50e7b20253c644d38368da94096de8dfa61fb752118500f50436e5afcae
+S16	Our own table of who gave to both sides, out of their reports to the FEC up to November 23, 2026	https://raw.githubusercontent.com/kevinnbass/ai-safety-nonprofits-funding-record/main/figures/who_gave_to_the_two_ai_super_pac_networks_95_cents_and_15_cents/tables/the_lines.tsv	the_lines.tsv	2026-12-24	503f2c99c03bf4b64cf530a0c897d611c44ab91f6b417b3868a04a96a6d1f775

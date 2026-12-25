@@ -1,0 +1,44 @@
+{
+ "sha256": "6d8d3df334e3b2e191fbdb852c8598f5a54e287505905e2dbf87adf7fdbf7f2f",
+ "box": null,
+ "document": "AI Money Watch, the page on the race in New York's 12th district, saved December 24, 2026",
+ "words": "Alex Bores + $0 / − $8,166,098",
+ "marked_words": "+ $0",
+ "marks": [
+  [
+   2695,
+   72,
+   2952,
+   224
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3824,
+   278
+  ]
+ ],
+ "row_words": [
+  "Alex Bores + $0 / − $8,166,098"
+ ],
+ "places": [
+  [
+   0,
+   40,
+   3824,
+   318
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://aimoneywatch.org/races/ny-12",
+ "page_sha256": "61fe0ee3e9f9756ba6ad74834d49220c35b1e6874ab908dca4e0fb2a86b49887",
+ "how": "one whole element of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-25T01:14:55Z",
+ "paper": [
+  11,
+  11,
+  11
+ ]
+}
