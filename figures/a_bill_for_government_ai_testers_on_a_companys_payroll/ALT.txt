@@ -1,0 +1,16 @@
+A Senate bill would let AI companies lend the government AI testers and keep paying them. An old ban on seeing a rival’s trade secrets isn’t in it.
+Section 3 of the bill, on the testers whom a company sends: may continue to receive pay and benefits from the private sector entity, institution of higher education, or nonprofit from which such employee is assigned;
+May the people on loan see a rival’s trade secrets?
+2002 Computer experts at all agencies: may not have access to any trade secrets [...]
+2016 The Pentagon: shall not have access to any trade secrets [...]
+2019 The spy agencies: nothing on it
+2024 The spy agencies Now Congress puts it in. Mark Warner runs the Senate’s intelligence committee.: shall not have access to any trade secrets [...]
+2026 The AI testers The new bill by Mark Warner and Mike Rounds: It isn’t in it.
+Gifts to the two since January 2025, from people who list Anthropic as their employer:
+Sen. Mike Rounds $161,600, $61,600 direct, $100,000 joint
+Sen. Mark Warner $96,000, $61,000 direct, $35,000 joint
+The ban in the older laws is on secrets that are worth money to the company that sent
+the person. The new bill says that the testers may not use what they learn and have to
+avoid conflicts of interest. Universities and nonprofits could lend people, too. The gifts
+are from people, not from the company, and we found no paper that ties them to the bill.
+“Joint” is a share of joint funds.

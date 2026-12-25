@@ -1,0 +1,99 @@
+{
+ "card": {
+  "title": [
+   "A Senate bill would let AI companies lend the government",
+   "AI testers and keep paying them. An old ban on seeing",
+   "a rival's trade secrets isn't in it."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "The ban in the older laws is on secrets that are worth money to the company that sent",
+   "the person. The new bill says that the testers may not use what they learn and have to",
+   "avoid conflicts of interest. Universities and nonprofits could lend people, too. The gifts",
+   "are from people, not from the company, and we found no paper that ties them to the bill.",
+   "\"Joint\" is a share of joint funds."
+  ]
+ },
+ "picture": {
+  "kind": "lawyears",
+  "table": "the_laws",
+  "tables": [
+   "the_laws",
+   "the_money"
+  ],
+  "money": "the_money",
+  "high": 3376,
+  "title_size": 98,
+  "top": {
+   "cut": "CUT_pay",
+   "size": 0.66,
+   "over": "Section 3 of the bill, on the testers whom a company sends:"
+  },
+  "ask": "May the people on loan see a rival's trade secrets?",
+  "laws": [
+   {
+    "year": "2002",
+    "who": "Computer experts",
+    "more": [
+     "at all agencies"
+    ],
+    "tall": 222,
+    "cut": "CUT_2002",
+    "size": 0.63,
+    "end": [
+     1329,
+     58
+    ]
+   },
+   {
+    "year": "2016",
+    "who": "The Pentagon",
+    "more": [],
+    "tall": 222,
+    "cut": "CUT_2016",
+    "size": 0.63,
+    "end": [
+     1343,
+     58
+    ]
+   },
+   {
+    "year": "2019",
+    "who": "The spy agencies",
+    "more": [],
+    "tall": 222,
+    "gap": "nothing on it",
+    "dark": 0
+   },
+   {
+    "year": "2024",
+    "who": "The spy agencies",
+    "more": [
+     "Now Congress puts it in.",
+     "Mark Warner runs the Senate's",
+     "intelligence committee."
+    ],
+    "tall": 300,
+    "cut": "CUT_2024",
+    "size": 0.505,
+    "end": [
+     1353,
+     44
+    ]
+   },
+   {
+    "year": "2026",
+    "who": "The AI testers",
+    "more": [
+     "The new bill by Mark Warner",
+     "and Mike Rounds"
+    ],
+    "tall": 262,
+    "gap": "It isn't in it.",
+    "dark": 1
+   }
+  ],
+  "bars": "Gifts to the two since January 2025, from people who list Anthropic as their employer:"
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "sha256": "4cda08a675290e0a4bfd3f29c9d42e6967c2f5f2bac9336694d345d350559ed8",
+ "box": null,
+ "document": "S. 5932, December 11, 2026, section 3(b)(1)",
+ "words": "may continue to receive pay and benefits from the private sector entity, institution of higher education, or nonprofit from which such employee is assigned;",
+ "marked_words": "may continue to receive pay and benefits from the private sector entity,",
+ "marks": [
+  [
+   5,
+   0,
+   3089,
+   113
+  ],
+  [
+   5,
+   139,
+   1398,
+   252
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3094,
+   113
+  ],
+  [
+   0,
+   139,
+   3657,
+   252
+  ],
+  [
+   0,
+   278,
+   2969,
+   391
+  ]
+ ],
+ "row_words": [
+  "may continue to receive pay and benefits from the",
+  "private sector entity, institution of higher education, or",
+  "nonprofit from which such employee is assigned;"
+ ],
+ "places": [
+  [
+   1052,
+   43,
+   4146,
+   156
+  ],
+  [
+   551,
+   163,
+   4208,
+   276
+  ],
+  [
+   551,
+   283,
+   3520,
+   396
+  ]
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119s5932is/html/BILLS-119s5932is.htm",
+ "page_sha256": "cd563f5874af4f89f4686546f398e9695a5d8f74aeef6a78a64cc24fc5fabf2f",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T11:42:11Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,692 @@
+{
+ "card": {
+  "ask": "May the people on loan see a rival’s trade secrets?",
+  "bars": "Gifts to the two since January 2025, from people who list Anthropic as their employer:",
+  "foot": [
+   "The ban in the older laws is on secrets that are worth money to the company that sent",
+   "the person. The new bill says that the testers may not use what they learn and have to",
+   "avoid conflicts of interest. Universities and nonprofits could lend people, too. The gifts",
+   "are from people, not from the company, and we found no paper that ties them to the bill.",
+   "“Joint” is a share of joint funds."
+  ],
+  "high": 3376,
+  "kind": "lawyears",
+  "laws": [
+   {
+    "more": [
+     "at all agencies"
+    ],
+    "show": {
+     "cut": "CUT_2002",
+     "end": [
+      1329,
+      58
+     ],
+     "marks": [
+      [
+       5,
+       0,
+       2086,
+       127
+      ]
+     ],
+     "paper": [
+      255,
+      255,
+      255
+     ],
+     "size": 0.63,
+     "words": "may not have access to any trade secrets [...]"
+    },
+    "tall": 222,
+    "who": "Computer experts",
+    "year": "2002"
+   },
+   {
+    "more": [],
+    "show": {
+     "cut": "CUT_2016",
+     "end": [
+      1343,
+      58
+     ],
+     "marks": [
+      [
+       5,
+       0,
+       2108,
+       127
+      ]
+     ],
+     "paper": [
+      255,
+      255,
+      255
+     ],
+     "size": 0.63,
+     "words": "shall not have access to any trade secrets [...]"
+    },
+    "tall": 222,
+    "who": "The Pentagon",
+    "year": "2016"
+   },
+   {
+    "dark": 0,
+    "gap": "nothing on it",
+    "more": [],
+    "tall": 222,
+    "who": "The spy agencies",
+    "year": "2019"
+   },
+   {
+    "more": [
+     "Now Congress puts it in.",
+     "Mark Warner runs the Senate’s",
+     "intelligence committee."
+    ],
+    "show": {
+     "cut": "CUT_2024",
+     "end": [
+      1353,
+      44
+     ],
+     "marks": [
+      [
+       5,
+       0,
+       2651,
+       112
+      ]
+     ],
+     "paper": [
+      255,
+      255,
+      255
+     ],
+     "size": 0.505,
+     "words": "shall not have access to any trade secrets [...]"
+    },
+    "tall": 300,
+    "who": "The spy agencies",
+    "year": "2024"
+   },
+   {
+    "dark": 1,
+    "gap": "It isn’t in it.",
+    "more": [
+     "The new bill by Mark Warner",
+     "and Mike Rounds"
+    ],
+    "tall": 262,
+    "who": "The AI testers",
+    "year": "2026"
+   }
+  ],
+  "money": [
+   [
+    "Sen. Mike Rounds",
+    61600,
+    100000,
+    "$61,600 direct",
+    "$100,000 joint",
+    "$161,600"
+   ],
+   [
+    "Sen. Mark Warner",
+    61000,
+    35000,
+    "$61,000 direct",
+    "$35,000 joint",
+    "$96,000"
+   ]
+  ],
+  "title": [
+   "A Senate bill would let AI companies lend the government",
+   "AI testers and keep paying them. An old ban on seeing",
+   "a rival’s trade secrets isn’t in it."
+  ],
+  "title_size": 98,
+  "top": {
+   "cut": "CUT_pay",
+   "end": null,
+   "marks": [
+    [
+     5,
+     0,
+     3089,
+     113
+    ],
+    [
+     5,
+     139,
+     1398,
+     252
+    ]
+   ],
+   "over": "Section 3 of the bill, on the testers whom a company sends:",
+   "paper": [
+    255,
+    255,
+    255
+   ],
+   "size": 0.66,
+   "words": "may continue to receive pay and benefits from the private sector entity, institution of higher education, or nonprofit from which such employee is assigned;"
+  },
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2720,
+    219
+   ],
+   "text": "A Senate bill would let AI companies lend the government"
+  },
+  {
+   "box": [
+    130,
+    253,
+    2561,
+    347
+   ],
+   "text": "AI testers and keep paying them. An old ban on seeing"
+  },
+  {
+   "box": [
+    130,
+    381,
+    1502,
+    455
+   ],
+   "text": "a rival’s trade secrets isn’t in it."
+  },
+  {
+   "box": [
+    130,
+    3194,
+    1075,
+    3261
+   ],
+   "text": "“Joint” is a share of joint funds."
+  },
+  {
+   "box": [
+    130,
+    3101,
+    2859,
+    3168
+   ],
+   "text": "are from people, not from the company, and we found no paper that ties them to the bill."
+  },
+  {
+   "box": [
+    130,
+    3008,
+    2782,
+    3075
+   ],
+   "text": "avoid conflicts of interest. Universities and nonprofits could lend people, too. The gifts"
+  },
+  {
+   "box": [
+    130,
+    2915,
+    2797,
+    2982
+   ],
+   "text": "the person. The new bill says that the testers may not use what they learn and have to"
+  },
+  {
+   "box": [
+    130,
+    2822,
+    2802,
+    2889
+   ],
+   "text": "The ban in the older laws is on secrets that are worth money to the company that sent"
+  },
+  {
+   "box": [
+    130,
+    530,
+    1710,
+    585
+   ],
+   "text": "Section 3 of the bill, on the testers whom a company sends:"
+  },
+  {
+   "box": [
+    130,
+    985,
+    1648,
+    1047
+   ],
+   "text": "May the people on loan see a rival’s trade secrets?"
+  },
+  {
+   "box": [
+    130,
+    1121,
+    517,
+    1233
+   ],
+   "text": "2002"
+  },
+  {
+   "box": [
+    580,
+    1123,
+    1134,
+    1185
+   ],
+   "text": "Computer experts"
+  },
+  {
+   "box": [
+    580,
+    1196,
+    888,
+    1243
+   ],
+   "text": "at all agencies"
+  },
+  {
+   "box": [
+    2691,
+    1158,
+    2756,
+    1206
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    130,
+    1345,
+    517,
+    1459
+   ],
+   "text": "2016"
+  },
+  {
+   "box": [
+    580,
+    1380,
+    1005,
+    1442
+   ],
+   "text": "The Pentagon"
+  },
+  {
+   "box": [
+    2705,
+    1384,
+    2770,
+    1432
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    130,
+    1573,
+    517,
+    1687
+   ],
+   "text": "2019"
+  },
+  {
+   "box": [
+    580,
+    1606,
+    1111,
+    1668
+   ],
+   "text": "The spy agencies"
+  },
+  {
+   "box": [
+    1366,
+    1585,
+    2060,
+    1696
+   ],
+   "text": "nothing on it"
+  },
+  {
+   "box": [
+    130,
+    1838,
+    517,
+    1950
+   ],
+   "text": "2024"
+  },
+  {
+   "box": [
+    580,
+    1778,
+    1111,
+    1840
+   ],
+   "text": "The spy agencies"
+  },
+  {
+   "box": [
+    580,
+    1850,
+    1108,
+    1898
+   ],
+   "text": "Now Congress puts it in."
+  },
+  {
+   "box": [
+    580,
+    1912,
+    1242,
+    1951
+   ],
+   "text": "Mark Warner runs the Senate’s"
+  },
+  {
+   "box": [
+    580,
+    1975,
+    1080,
+    2022
+   ],
+   "text": "intelligence committee."
+  },
+  {
+   "box": [
+    2715,
+    1872,
+    2780,
+    1920
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    130,
+    2121,
+    517,
+    2235
+   ],
+   "text": "2026"
+  },
+  {
+   "box": [
+    580,
+    2094,
+    1006,
+    2143
+   ],
+   "text": "The AI testers"
+  },
+  {
+   "box": [
+    580,
+    2167,
+    1197,
+    2214
+   ],
+   "text": "The new bill by Mark Warner"
+  },
+  {
+   "box": [
+    580,
+    2229,
+    955,
+    2267
+   ],
+   "text": "and Mike Rounds"
+  },
+  {
+   "box": [
+    1366,
+    2136,
+    1979,
+    2222
+   ],
+   "text": "It isn’t in it."
+  },
+  {
+   "box": [
+    130,
+    2362,
+    2416,
+    2417
+   ],
+   "text": "Gifts to the two since January 2025, from people who list Anthropic as their employer:"
+  },
+  {
+   "box": [
+    130,
+    2477,
+    613,
+    2522
+   ],
+   "text": "Sen. Mike Rounds"
+  },
+  {
+   "box": [
+    784,
+    2476,
+    1097,
+    2526
+   ],
+   "text": "$61,600 direct"
+  },
+  {
+   "box": [
+    1379,
+    2476,
+    1693,
+    2529
+   ],
+   "text": "$100,000 joint"
+  },
+  {
+   "box": [
+    2346,
+    2455,
+    2731,
+    2547
+   ],
+   "text": "$161,600"
+  },
+  {
+   "box": [
+    130,
+    2621,
+    613,
+    2666
+   ],
+   "text": "Sen. Mark Warner"
+  },
+  {
+   "box": [
+    784,
+    2620,
+    1099,
+    2670
+   ],
+   "text": "$61,000 direct"
+  },
+  {
+   "box": [
+    1373,
+    2620,
+    1666,
+    2673
+   ],
+   "text": "$35,000 joint"
+  },
+  {
+   "box": [
+    1713,
+    2599,
+    2084,
+    2691
+   ],
+   "text": "$96,000"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    599,
+    2870,
+    917
+   ],
+   "holds": [],
+   "name": "the print CUT_pay"
+  },
+  {
+   "box": [
+    130,
+    1065,
+    2870,
+    1069
+   ],
+   "name": "the row 2002"
+  },
+  {
+   "box": [
+    1330,
+    1098,
+    2870,
+    1262
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_2002"
+  },
+  {
+   "box": [
+    130,
+    1291,
+    2870,
+    1295
+   ],
+   "name": "the row 2016"
+  },
+  {
+   "box": [
+    1330,
+    1324,
+    2870,
+    1488
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_2016"
+  },
+  {
+   "box": [
+    130,
+    1517,
+    2870,
+    1521
+   ],
+   "name": "the row 2019"
+  },
+  {
+   "box": [
+    1330,
+    1550,
+    2870,
+    1714
+   ],
+   "holds": [
+    "nothing on it"
+   ],
+   "name": "the gap 2019"
+  },
+  {
+   "box": [
+    130,
+    1743,
+    2870,
+    1747
+   ],
+   "name": "the row 2024"
+  },
+  {
+   "box": [
+    1330,
+    1815,
+    2870,
+    1979
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_2024"
+  },
+  {
+   "box": [
+    130,
+    2047,
+    2870,
+    2051
+   ],
+   "name": "the row 2026"
+  },
+  {
+   "box": [
+    1330,
+    2100,
+    2870,
+    2264
+   ],
+   "holds": [
+    "It isn’t in it."
+   ],
+   "name": "the gap 2026"
+  },
+  {
+   "box": [
+    130,
+    2313,
+    2870,
+    2317
+   ],
+   "name": "the last line"
+  },
+  {
+   "box": [
+    760,
+    2441,
+    2320,
+    2561
+   ],
+   "holds": [
+    "$61,600 direct",
+    "$100,000 joint"
+   ],
+   "name": "the bar Sen. Mike Rounds"
+  },
+  {
+   "box": [
+    760,
+    2585,
+    1687,
+    2705
+   ],
+   "holds": [
+    "$61,000 direct",
+    "$35,000 joint"
+   ],
+   "name": "the bar Sen. Mark Warner"
+  }
+ ],
+ "size": 1
+}

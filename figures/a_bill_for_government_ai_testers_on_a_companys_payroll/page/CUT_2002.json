@@ -1,0 +1,43 @@
+{
+ "sha256": "9266aaf99c4cbadf4b85f4da529069f727309a2e7552c04c3605ce8811b0ec99",
+ "box": null,
+ "document": "5 U.S.C. 3704(b)(3), from 2002, in the Code of 2024",
+ "words": "may not have access to any trade secrets",
+ "marked_words": "may not have access to any trade secrets",
+ "marks": [
+  [
+   5,
+   0,
+   2086,
+   127
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2091,
+   127
+  ]
+ ],
+ "row_words": [
+  "may not have access to any trade secrets"
+ ],
+ "places": [
+  [
+   231,
+   46,
+   2322,
+   173
+  ]
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/USCODE-2024-title5/html/USCODE-2024-title5-partIII-subpartB-chap37-sec3704.htm",
+ "page_sha256": "b65a908251bc8fdbf64a66da7ee54d8a0e1e87159f586e69805bed60bdb8ffdf",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T11:42:16Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "sha256": "6ecd7bf037f4791d72a5e54d2604fd79ec01dc2749eff87cec1f5f4a9f29370b",
+ "box": null,
+ "document": "10 U.S.C. 1599g(f)(3), from 2016, in the Code of 2024",
+ "words": "shall not have access to any trade secrets",
+ "marked_words": "shall not have access to any trade secrets",
+ "marks": [
+  [
+   5,
+   0,
+   2108,
+   127
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2113,
+   127
+  ]
+ ],
+ "row_words": [
+  "shall not have access to any trade secrets"
+ ],
+ "places": [
+  [
+   375,
+   49,
+   2488,
+   176
+  ]
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partII-chap81-sec1599g.htm",
+ "page_sha256": "05e1f16e09a59c85488065cadebe31d8161246f13bebcb8c6de29c36ba414006",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T11:42:16Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
