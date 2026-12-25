@@ -1,0 +1,43 @@
+{
+ "sha256": "288dc6f6ce93f76b5f5862b960fb5580507ec3b9dc75c5635319e4f6089bec23",
+ "box": null,
+ "document": "U.S. Department of Commerce, release of April 16, 2024",
+ "words": "Paul Christiano, Head of AI Safety , will design and conduct tests of frontier AI models,",
+ "marked_words": "will design and conduct tests of frontier AI models,",
+ "marks": [
+  [
+   1723,
+   0,
+   4037,
+   114
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   4042,
+   114
+  ]
+ ],
+ "row_words": [
+  "Paul Christiano, Head of AI Safety , will design and conduct tests of frontier AI models,"
+ ],
+ "places": [
+  [
+   66,
+   47,
+   4108,
+   161
+  ]
+ ],
+ "address": "https://content.govdelivery.com/accounts/USDOC/bulletins/396a2b0",
+ "page_sha256": "d64252f05c91113db93cfae37fba657b2f95b3353994932591b85aac840ae287",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T12:47:51Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

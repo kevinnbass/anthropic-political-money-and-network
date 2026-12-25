@@ -1,0 +1,82 @@
+"""Holds this page against its tables.  python3 -IB build/count.py --check
+With copies of the sources in a folder: python3 -IB build/count.py --papers FOLDER  (needs pdftotext)"""
+import hashlib,html,json,re,subprocess,sys
+from pathlib import Path
+O=Path(__file__).resolve().parent.parent; F=[]; bad=F.append
+def rows(n):
+    L=[l.split('\t') for l in (O/n).read_text(encoding='utf-8').rstrip('\n').split('\n')]
+    if any(len(r)!=len(L[0]) for r in L): bad(n+': a line with too few or too many cells'); return []
+    return [dict(zip(L[0],r)) for r in L[1:]]
+# the sentences of the page and of its limits, in their order
+README=["# The man whom Biden's government hired to test the newest AI models had been a trustee of Anthropic until that month. The announcement didn't say so, and Anthropic's own sentence about it is gone from its page", "It's Paul Christiano. The trust of Anthropic helps to choose the company's board, and he was one of its first five trustees. In April 2024 he became head of AI safety at a new office of the government, the U.S. AI Safety Institute. It belongs to the Commerce Department and tests AI models.", '| Day | What | In the words of the paper |', '| September 19, 2023 | Anthropic names its first five trustees, he is one of them | ["', '| March 7, 2024 | He stands in the calendar of the Secretary of Commerce | ["Interview: Paul Christiano, Candidate for AISI"', '| April 16, 2024 | The Commerce Department announces him | ["will design and conduct tests of frontier AI models"', '| August 7, 2024 | The Secretary of Commerce speaks about him on a podcast | ["a guy named Paul Christiano who was at OpenAI"', '| November 19, 2024 | His office publishes its test of Claude | ["a joint pre-deployment evaluation of Anthropic\'s latest model"', '| September 16, 2026 | Anthropic\'s page says where he went | ["to take a new role as the Head of AI Safety at the U.S. AI Safety Institute"', '| December 25, 2026 | Anthropic\'s page has only the month | ["Paul Christiano (April 2024)"', "## The two versions of Anthropic's page", "It's [the page on the trust", ', from September 19, 2023. Anthropic keeps a note at the end of it on who came and who left. On September 16, 2026 [the note said', 'On December 25, 2026 it says:', 'So the month is still there, and where Christiano went isn\'t. The same happened to the reasons of three others, Jason Matheny, Kanika Bahl and Zach Robinson. The note now begins with "', '". One reason does stand there, for Tino Cuéllar, who went to work for Anthropic itself. The page doesn\'t say why it was changed. By its own data it was last changed on November 5, 2026. Christiano\'s name still stands there among the first trustees:', 'What the trust can do, from the same page: it has "', '## The interview', 'Gina Raimondo was Secretary of Commerce. Her department has put [her calendar', 'on its website. On March 7, 2024, at 11:30 AM:', 'AISI is the U.S. AI Safety Institute. Four other entries of that day are marked "Cancelled", this one isn\'t. A calendar shows what was planned, and not what happened. The file is a picture without text, so these words were copied by eye.', '## The announcement', 'Forty days later, April 16, 2024, [the release of the Commerce Department', ', the part on him whole:', '| Paper | "Christiano" | "OpenAI" | "Anthropic" |', '| The release of April 16, 2024 | 4 | 1 | 0 |', '| The notice of the agency, same day | 1 | 0 | 0 |', '| The podcast of August 7, 2024 | 1 | 2 | 0 |', '| VentureBeat, March 7, 2024 | 6 | 0 | 1 |', '[The notice', 'of the agency that the office belonged to has his name and his new job, and nothing on his past.', '## What the Secretary said', 'On [Possible', ', a podcast by Reid Hoffman, August 7, 2024:', 'That was right, he had been at OpenAI. In April 2021 [he wrote', "He'd left Anthropic's trust in April, about four months before the podcast. We found no paper that says if she knew about that seat.", '## London and Sacramento', "In September 2023, when he was a trustee, the British government put him on the advisory board of its AI taskforce, and in California his research center was consulted on a first bill on AI safety. The papers of that month from London and Sacramento don't say that he was a trustee of Anthropic. They're all on [our page on that month", '## The tests', 'Seven months after he started the office published [its test of Claude', ", Anthropic's AI:", "One month later it published [its test of OpenAI's model o1", "His name is in neither report. Elizabeth Kelly, the first director of the office, went to Anthropic in March 2025. That's on [our page on who tests the AI companies", '## The scientists', 'On March 7, 2024, the day of the interview, [VentureBeat', 'reported on the agency:', "It was about his ties to a movement, effective altruism, and not about Anthropic's trust. The story has the name Anthropic once, for the company. It also has this:", '## Who else is in the calendar', "We've read 396 days of her calendar, in fifteen months between September 2022 and August 2024. Fourteen of the months were copied by eye by two readers, both of them Claude, each alone. October 2023 was read once, by Gemini, a program from Google. Many entries are blacked out.", '| Month | Days that can be read | Days with Sam Altman of OpenAI | Entries with "Anthropic" |', '| September 2022 | 22 | - | 0 |', '| October 2022 | 19 | - | 0 |', '| March 2023 | 31 | - | 0 |', '| May 2023 | 21 | - | 0 |', '| June 2023 | 20 | - | 0 |', '| July 2023 | 31 | July 12 | 0 |', '| August 2023 | 31 | - | 0 |', '| September 2023 | 30 | September 14 | 0 |', '| October 2023 | 31 | - | 0 |', '| November 2023 | 30 | November 1, November 14, November 16 | 0 |', '| February 2024 | 23 | February 21 | 0 |', '| March 2024 | 23 | March 8 | 0 |', '| April 2024 | 30 | April 11 | 0 |', '| July 2024 | 29 | July 11 | 0 |', '| August 2024 | 25 | August 28 | 0 |', '| Together | 396 | 10 | 0 |', "So the CEO of OpenAI stands in it on ten days, and the name Anthropic on none. The entry on Christiano doesn't say what he was at Anthropic either, so a table like this can't show everything.", '## What speaks for him and for the others', "- **He's good at it.** The release has his work, and the expert in VentureBeat says it, too.", '- **He gave up the seat** when he took the job.', '- **Anthropic had put it on its website,** the seat in September 2023 and later his new job.', "- **The change on the page wasn't only about him.** The reasons of three others went, too.", "- **The office tested OpenAI's model, too.**", "- **The trustees got no shares.** Vox wrote that in July 2023, it's on [our page on that month", "- **Since September 2026 he sits on the board of OpenAI's foundation.** OpenAI wrote that he stays out of all model evaluations at the office, that's on [our page on who tests the AI companies", '## What is in this folder', '- **The tables:** [the days', ', [the names counted', ', [the calendar', ', [every quotation', '- **The sources:** [sources.tsv', ', with addresses and SHA-256.', '- **What this page does not show:** [LIMITS.md', "> **Who wrote this.** Claude, which is made by Anthropic, read these papers and wrote this. Please open the release and Anthropic's page yourself.", '## Check it', 'python3 -IB build/count.py --check', 'python3 -I data/recount.py FOLDER', "The first program holds this page against its tables. Its last line is `count: PASS`. `--papers FOLDER` looks up every quotation in your own copies of the sources. The second one takes the same folder, counts the names again and compares the two versions of Anthropic's page. Its last line is `recount: PASS`."]
+LIMITS=['# What this page does not show', '- **That Gina Raimondo or her department knew of the seat and left it out.** We found no paper on that.', "- **That he hid it.** What he told the department isn't public.", '- **That the interview took place.** It stood in the calendar.', '- **Why Anthropic changed its page,** or that it was because of him.', "- **On which day the sentence went.** It was there on September 16, 2026, and the page's data has November 5, 2026 as the day of its last change.", '- **That he tested Claude himself,** or that he had a hand in the report. It has no names.', '- **That a test was softened,** or that a rule was broken.', '- **That nobody wrote about the seat at the time.** We read these papers, and not all papers of that spring.', '- **What stands under the black bars** in the calendar.']
+# who says each quotation, in which source, on which page, and the first 12 signs of the SHA-256 of its words
+PLACES=[('S5', 'Anthropic', '-', 'd09e8cf5b37a'), ('S5', 'Anthropic', '-', '763e286c2f5e'), ('S5', 'Anthropic', '-', 'e2fab0349759'), ('S6', 'Anthropic', '-', '3cffdaa3f9d6'), ('S6', 'Anthropic', '-', 'e49b7e5fb8a7'), ('S6', 'Anthropic', '-', 'b37c42fda738'), ('S6', 'Anthropic', '-', '283233bea754'), ('S7', 'the calendar of Gina Raimondo', '-', 'da159e896d83'), ('S1', 'U.S. Department of Commerce', '-', 'e9c11bf5d419'), ('S1', 'U.S. Department of Commerce', '-', 'dac282420a70'), ('S1', 'U.S. Department of Commerce', '-', 'f32e3bf3dde7'), ('S1', 'U.S. Department of Commerce', '-', '2345abc56880'), ('S1', 'U.S. Department of Commerce', '-', '7ee04349d362'), ('S1', 'U.S. Department of Commerce', '-', '254975669728'), ('S3', 'Gina Raimondo', '-', '7d290c6c1778'), ('S3', 'Gina Raimondo', '-', '0dd59c496a9a'), ('S8', 'Paul Christiano', '-', '31590dbf9950'), ('S9', 'National Institute of Standards and Technology', '-', 'ef5b9123c02d'), ('S10', 'National Institute of Standards and Technology', '-', '1d8e92a0920a'), ('S4', 'VentureBeat', '-', 'f4cdbd6d1d58'), ('S4', 'VentureBeat', '-', '4e7910bec41c'), ('S4', 'Divyansh Kaushik, in VentureBeat', '-', '2ad0e39ef4ba')]
+# the other tables, cell by cell, and the columns that stand on the page
+TABLES={'the_calendar.tsv': [('September 2022', '22', '-', '0'), ('October 2022', '19', '-', '0'), ('March 2023', '31', '-', '0'), ('May 2023', '21', '-', '0'), ('June 2023', '20', '-', '0'), ('July 2023', '31', 'July 12', '0'), ('August 2023', '31', '-', '0'), ('September 2023', '30', 'September 14', '0'), ('October 2023', '31', '-', '0'), ('November 2023', '30', 'November 1, November 14, November 16', '0'), ('February 2024', '23', 'February 21', '0'), ('March 2024', '23', 'March 8', '0'), ('April 2024', '30', 'April 11', '0'), ('July 2024', '29', 'July 11', '0'), ('August 2024', '25', 'August 28', '0'), ('Together', '396', '10', '0')], 'the_days.tsv': [('September 19, 2023', 'Anthropic names its first five trustees, he is one of them', 'Paul Christiano: Founder of the Alignment Research Center', 'S6'), ('March 7, 2024', 'He stands in the calendar of the Secretary of Commerce', 'Interview: Paul Christiano, Candidate for AISI', 'S7'), ('April 16, 2024', 'The Commerce Department announces him', 'will design and conduct tests of frontier AI models', 'S1'), ('August 7, 2024', 'The Secretary of Commerce speaks about him on a podcast', 'a guy named Paul Christiano who was at OpenAI', 'S3'), ('November 19, 2024', 'His office publishes its test of Claude', "a joint pre-deployment evaluation of Anthropic's latest model", 'S9'), ('September 16, 2026', "Anthropic's page says where he went", 'to take a new role as the Head of AI Safety at the U.S. AI Safety Institute', 'S5'), ('December 25, 2026', "Anthropic's page has only the month", 'Paul Christiano (April 2024)', 'S6')], 'the_search.tsv': [('The release of April 16, 2024', '4', '1', '0'), ('The notice of the agency, same day', '1', '0', '0'), ('The podcast of August 7, 2024', '1', '2', '0'), ('VentureBeat, March 7, 2024', '6', '0', '1')]}
+SHOWN={'the_calendar.tsv': ['month', 'days_that_can_be_read', 'times_anthropic'], 'the_days.tsv': ['day', 'what', 'words'], 'the_search.tsv': ['paper', 'christiano', 'openai', 'anthropic']}
+# files with their hashes
+DATA={'data/recount.py': 'a808f87aff0b76c7d1677f0a391aa62dd22959a9d5e2acb2fcf9e291c574ee11'}
+S=rows('sources.tsv'); Q=rows('tables/quotations.tsv'); T,LI=((O/n).read_text(encoding='utf-8') for n in('README.md','LIMITS.md')); Y=T+LI; AD={z['source_id']:z['address'] for z in S}
+fix=str.maketrans({'\u2019':"'",'\u2018':"'",'\u201c':'"','\u201d':'"'}); norm=lambda t:re.sub(r'[\W_]+','',t.translate(fix)).lower()
+for name,t,W in(('README.md',T,README),('LIMITS.md',LI,LIMITS)):
+    p=0
+    for w in W:
+        q=t.find(w,p)
+        if q<0: bad(name+': missing or out of order: '+w[:90])
+        else: p=q+len(w)
+try:
+    if [z['source_id'] for z in S]!=[f'S{i+1}' for i in range(10)] or [z['id'] for z in Q]!=[f'Q{i+1}' for i in range(22)] or any(z['source_id'] not in AD for z in Q): bad('ids')
+    if [(z['source_id'],z['who'],z['page'],hashlib.sha256(z['words'].encode()).hexdigest()[:12]) for z in Q]!=PLACES: bad('who, the page, or the words of a quotation')
+    for n,W in TABLES.items():
+        G=rows('tables/'+n)
+        if [tuple(r.values()) for r in G]!=W: bad('tables/'+n)
+        for r in G:
+            for c in SHOWN[n]:
+                if norm(r[c]) not in norm(Y): bad('tables/'+n+': not on the page: '+r[c][:60])
+    if sorted(p.name for p in (O/'tables').iterdir())!=sorted(list(TABLES)+['quotations.tsv']): bad('the list of tables')
+    for n,x in DATA.items():
+        if hashlib.sha256((O/n).read_bytes()).hexdigest()!=x: bad('changed: '+n)
+    pass
+except (KeyError,ValueError,IndexError,TypeError,StopIteration,OSError) as x: bad('a cell: '+repr(x)[:90])
+for z in Q:
+    if z['words'] not in Y: bad(z['id']+' does not stand on the page')
+for z in S:
+    if z['address']!='-' and '('+z['address']+')' not in Y: bad('source without a link: '+z['source_id'])
+    if not re.fullmatch('[0-9a-f]{64}',z['sha256_of_the_saved_file']): bad('hash of '+z['source_id'])
+for a in re.findall(r'\]\(([^)\s]+)\)',Y):
+    if a.startswith('http'):
+        if a not in AD.values() and a not in ['https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/one_expert_in_three_papers_september_2023', 'https://github.com/kevinnbass/ai-evaluator-ties/tree/main/figures/who_tests_the_ai_companies']: bad('address '+a)
+    elif a!='CARD.png' and not (O/a).exists(): bad('no file '+a)
+if '--papers' in sys.argv:
+    have={hashlib.sha256(p.read_bytes()).hexdigest():p for p in Path(sys.argv[sys.argv.index('--papers')+1]).rglob('*') if p.is_file()}; G={z['source_id']:have.get(z['sha256_of_the_saved_file']) for z in S}
+    for i,p in G.items():
+        if not p: bad('no copy of '+i)
+    if all(G.values()):
+     try:
+        def read(i):  # {page: text}; '-' is the whole paper
+            b=G[i].read_bytes()
+            if b[:4]==b'%PDF':
+                r=subprocess.run(['pdftotext','-raw',str(G[i]),'-'],capture_output=True,check=True).stdout.decode('utf-8','replace').split('\f')
+                d={str(k+1):norm(x) for k,x in enumerate(r)}; d['-']=norm(''.join(r)); return d
+            t=b.decode('utf-8','replace')
+            if b[:1]==b'{':
+                out=[]
+                def walk(o):
+                    if isinstance(o,dict): [out.append(v) if k=='text' and isinstance(v,str) else walk(v) for k,v in o.items()]
+                    elif isinstance(o,list): [walk(v) for v in o]
+                walk(json.loads(t)); return {'-':norm(' '.join(out))}
+            s=re.sub(r'\s+',' ',html.unescape(re.sub(r'<[^>]+>',' ',re.sub(r'(?is)<(script|style)\b.*?</\1>',' ',t)))); d={'-':norm(s)}
+            m=[(x.start(),x[1]) for x in re.finditer(r'(\d{1,3}) Table of Contents',s)]
+            if len(m)>200:  # the prospectus: a page's number stands before the page
+                for k,(a,q) in enumerate(m): d[q]=d.get(q,'')+norm(s[a:m[k+1][0] if k+1<len(m) else None])
+            return d
+        R={i:read(i) for i in G}
+        for z in Q:
+            d=R[z['source_id']]; a=z['page'].split('-') if z['page']!='-' else ['-']; where=''.join(d.get(str(k),'') for k in range(int(a[0]),int(a[-1])+1)) if a[0].isdigit() else d['-']
+            if norm(z['words']) not in where: bad(z['id']+' is not in the copy of '+z['source_id']+' as the table says')
+        print(len(Q),'quotations looked up in',len(S),'papers')
+     except (KeyError,ValueError,TypeError,IndexError,AttributeError,OSError,subprocess.SubprocessError) as x: bad('a paper: '+repr(x)[:120])
+print(len(Q),'quotations,',len(TABLES),'other tables,',len(S),'sources')
+for x in F[:30]: print('FAULT',x)
+print('count: FAIL' if F else 'count: PASS'); sys.exit(1 if F else 0)

@@ -1,0 +1,56 @@
+{
+ "sha256": "5d7d76224e440b46da9c20e61a0a16e0df063f500c915e0671d370acef419f52",
+ "box": null,
+ "document": "Anthropic, The Long-Term Benefit Trust, as saved on December 25, 2026",
+ "words": "Previous Trustees, with the dates they stepped down, are Jason Matheny (December 2023), Paul Christiano (April 2024),",
+ "marked_words": "Paul Christiano (April 2024),",
+ "marks": [
+  [
+   5,
+   147,
+   1417,
+   268
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   4582,
+   121
+  ],
+  [
+   0,
+   147,
+   1422,
+   268
+  ]
+ ],
+ "row_words": [
+  "Previous Trustees, with the dates they stepped down, are Jason Matheny (December 2023),",
+  "Paul Christiano (April 2024),"
+ ],
+ "places": [
+  [
+   66,
+   51,
+   4648,
+   172
+  ],
+  [
+   66,
+   211,
+   1488,
+   332
+  ]
+ ],
+ "address": "https://www.anthropic.com/news/the-long-term-benefit-trust",
+ "page_sha256": "5bc870c70e761e63c9bc70ba5fed22c998e5e7a87a3934d375d08e17db97df50",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside it in its lines is left out, the list is at the end of the page and the page shows it once its own scripts have run",
+ "seen": "2026-12-25T12:50:42Z",
+ "paper": [
+  250,
+  249,
+  245
+ ]
+}

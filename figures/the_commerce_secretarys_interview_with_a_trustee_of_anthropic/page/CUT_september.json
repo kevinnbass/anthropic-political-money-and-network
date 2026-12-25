@@ -1,0 +1,62 @@
+{
+ "sha256": "ca2405b397d375cb69401570c373fd1740b0d3613c69803cf8b66db37f21002f",
+ "box": null,
+ "document": "Anthropic, The Long-Term Benefit Trust, as saved on September 16, 2026",
+ "words": "Paul Christiano stepped down in April 2024 to take a new role as the Head of AI Safety at the U.S. AI Safety Institute .",
+ "marked_words": "to take a new role as the Head of AI Safety at the U.S. AI Safety Institute .",
+ "marks": [
+  [
+   2303,
+   0,
+   3231,
+   128
+  ],
+  [
+   5,
+   154,
+   2811,
+   282
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3236,
+   128
+  ],
+  [
+   0,
+   154,
+   2816,
+   282
+  ]
+ ],
+ "row_words": [
+  "Paul Christiano stepped down in April 2024 to take a new role",
+  "as the Head of AI Safety at the U.S. AI Safety Institute ."
+ ],
+ "places": [
+  [
+   1009,
+   48,
+   4245,
+   176
+  ],
+  [
+   50,
+   192,
+   2866,
+   320
+  ]
+ ],
+ "address": "https://www.anthropic.com/news/the-long-term-benefit-trust",
+ "page_sha256": "818f0569c7f948aa6574a0b6ef13421ea16fa6672dc0f2b978740ddbd8d048db",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside it in its lines is left out, the page's old styles are gone from the network, so the letters are the browser's own",
+ "seen": "2026-12-25T12:48:20Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

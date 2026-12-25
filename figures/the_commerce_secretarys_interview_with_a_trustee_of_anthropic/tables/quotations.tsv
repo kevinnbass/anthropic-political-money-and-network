@@ -1,0 +1,23 @@
+id	source_id	who	page	words
+Q1	S5	Anthropic	-	In December 2023, Jason Matheny stepped down from the Trust to preempt any potential conflicts of interest that might arise with RAND Corporation's policy-related initiatives.
+Q2	S5	Anthropic	-	Paul Christiano stepped down in April 2024 to take a new role as the Head of AI Safety at the U.S. AI Safety Institute.
+Q3	S5	Anthropic	-	In January 2026, Kanika Bahl stepped down to begin a new nonprofit, the AI Access Initiative, and Zach Robinson stepped down to focus on non-profit and philanthropic work.
+Q4	S6	Anthropic	-	Previous Trustees, with the dates they stepped down, are Jason Matheny (December 2023), Paul Christiano (April 2024), Kanika Bahl (January 2026), Zach Robinson (January 2026) and Tino Cuéllar, who stepped down in August 2026 to join Anthropic as Chief Global Affairs Officer.
+Q5	S6	Anthropic	-	Paul Christiano: Founder of the Alignment Research Center
+Q6	S6	Anthropic	-	an authority to select and remove a portion of our Board that will grow over time (ultimately, a majority of our Board).
+Q7	S6	Anthropic	-	As of October 2026, the current Trustees are
+Q8	S7	the calendar of Gina Raimondo	-	Interview: Paul Christiano, Candidate for AISI; OSEC; Scheduling
+Q9	S1	U.S. Department of Commerce	-	Paul Christiano, Head of AI Safety, will design and conduct tests of frontier AI models, focusing on model evaluations for capabilities of national security concern.
+Q10	S1	U.S. Department of Commerce	-	Christiano will also contribute guidance on conducting these evaluations, as well as on the implementation of risk mitigations to enhance frontier model safety and security.
+Q11	S1	U.S. Department of Commerce	-	Christiano founded the Alignment Research Center, a non-profit research organization that seeks to align future machine learning systems with human interests by furthering theoretical research.
+Q12	S1	U.S. Department of Commerce	-	He also launched a leading initiative to conduct third-party evaluations of frontier models, now housed at Model Evaluation and Threat Research (METR).
+Q13	S1	U.S. Department of Commerce	-	He previously ran the language model alignment team at OpenAI, where he pioneered work on reinforcement learning from human feedback (RLHF), a foundational technical AI safety technique.
+Q14	S1	U.S. Department of Commerce	-	He holds a PhD in computer science from the University of California, Berkeley, and a B.S. in mathematics from the Massachusetts Institute of Technology.
+Q15	S3	Gina Raimondo	-	So, for example, in building our AI Safety Institute here at the Commerce Department, we've recruited a guy named Paul Christiano who was at OpenAI.
+Q16	S3	Gina Raimondo	-	We added a guy named Adam Russell, who's at USC. Robert Reich from Stanford.
+Q17	S8	Paul Christiano	-	I left OpenAI at the end of January and I've spent the last few months planning, doing some theoretical research, doing some logistical set-up, and taking time off.
+Q18	S9	National Institute of Standards and Technology	-	Testing was conducted by expert engineers, scientists, and subject matter specialists from staff at both Institutes, and the findings were shared with Anthropic before the model was publicly released.
+Q19	S10	National Institute of Standards and Technology	-	The U.S. Artificial Intelligence Safety Institute (US AISI) and the UK Artificial Intelligence Safety Institute (UK AISI) conducted a joint pre-deployment evaluation of OpenAI's latest model, o1 (released December 5, 2024).
+Q20	S4	VentureBeat	-	The National Institute of Standards and Technology (NIST) is facing an internal crisis as staff members and scientists have threatened to resign over the anticipated appointment of Paul Christiano to a crucial, though non-political, position at the agency's newly-formed US AI Safety Institute (AISI), according to at least two sources with direct knowledge of the situation, who asked to remain anonymous.
+Q21	S4	VentureBeat	-	However, Divyansh Kaushik, associate director for emerging technologies and national security at the Federation of American Scientists, told VentureBeat that President Biden's AI Executive Order, introduced in November 2023, specifically asks NIST and the AISI to focus on certain tasks — including CBRN (chemical, biological, radiological and nuclear materials) — for which Paul Christiano is "extremely qualified."
+Q22	S4	Divyansh Kaushik, in VentureBeat	-	I totally understand the apprehension NIST scientists would be having and it's on Commerce leadership to ensure that any appointments stay true to science and true to NIST's mission and methodology.

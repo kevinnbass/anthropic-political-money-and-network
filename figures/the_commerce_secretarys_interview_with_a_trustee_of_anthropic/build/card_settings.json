@@ -1,0 +1,86 @@
+{
+ "card": {
+  "title": [
+   "Biden's government hired a trustee of Anthropic to test AI.",
+   "The announcement didn't say so. Anthropic's website did,",
+   "and now that sentence is gone."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "The trust helps to choose Anthropic's board. Christiano gave up the seat when he took",
+   "the job. We found no paper on whether the government knew of it, and none on why",
+   "the sentence is gone. Three others' reasons went, too. One is still there, for a trustee",
+   "who left to join Anthropic itself. Christiano's office tested Claude and OpenAI's o1."
+  ]
+ },
+ "picture": {
+  "kind": "gonefrom",
+  "table": "the_days",
+  "tables": [
+   "the_days"
+  ],
+  "high": 2680,
+  "note": "where he went: gone",
+  "title_size": 98,
+  "over": "What the announcement says he did before:",
+  "boxes": [
+   [
+    "ARC",
+    "his research center"
+   ],
+   [
+    "METR",
+    "a testing group"
+   ],
+   [
+    "OpenAI",
+    "ran a team there"
+   ],
+   [
+    "Berkeley",
+    "his PhD"
+   ],
+   [
+    "MIT",
+    "his degree"
+   ],
+   [
+    "Anthropic",
+    "not on the list"
+   ]
+  ],
+  "dated": [
+   {
+    "date": "April 16, 2024",
+    "who": "The government announces its new AI tester",
+    "more": "The release of the Commerce Department",
+    "print": {
+     "cut": "CUT_release",
+     "size": 0.62,
+     "tail": 48
+    }
+   },
+   {
+    "date": "Sept. 16, 2026",
+    "who": "Anthropic's website says where he went",
+    "more": "On the page about its trust",
+    "print": {
+     "cut": "CUT_september",
+     "size": 0.8,
+     "tail": 0
+    }
+   },
+   {
+    "date": "Dec. 25, 2026",
+    "who": "The same page, without that sentence",
+    "more": "Only his name and the month are left",
+    "print": {
+     "cut": "CUT_december",
+     "size": 0.58,
+     "tail": 138
+    }
+   }
+  ]
+ }
+}

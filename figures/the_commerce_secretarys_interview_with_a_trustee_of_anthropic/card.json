@@ -1,0 +1,592 @@
+{
+ "card": {
+  "boxes": [
+   [
+    "ARC",
+    "his research center"
+   ],
+   [
+    "METR",
+    "a testing group"
+   ],
+   [
+    "OpenAI",
+    "ran a team there"
+   ],
+   [
+    "Berkeley",
+    "his PhD"
+   ],
+   [
+    "MIT",
+    "his degree"
+   ],
+   [
+    "Anthropic",
+    "not on the list"
+   ]
+  ],
+  "dated": [
+   {
+    "date": "April 16, 2024",
+    "more": "The release of the Commerce Department",
+    "print": {
+     "cut": "CUT_release",
+     "last": [
+      0,
+      0,
+      4042,
+      114
+     ],
+     "marks": [
+      [
+       1723,
+       0,
+       4037,
+       114
+      ]
+     ],
+     "paper": [
+      255,
+      255,
+      255
+     ],
+     "size": 0.62,
+     "tail": 48,
+     "words": "Paul Christiano, Head of AI Safety, will design and conduct tests of frontier AI models, [...]"
+    },
+    "who": "The government announces its new AI tester"
+   },
+   {
+    "date": "Sept. 16, 2026",
+    "more": "On the page about its trust",
+    "print": {
+     "cut": "CUT_september",
+     "last": [
+      0,
+      154,
+      2816,
+      282
+     ],
+     "marks": [
+      [
+       2303,
+       0,
+       3231,
+       128
+      ],
+      [
+       5,
+       154,
+       2811,
+       282
+      ]
+     ],
+     "paper": [
+      255,
+      255,
+      255
+     ],
+     "size": 0.8,
+     "tail": 0,
+     "words": "Paul Christiano stepped down in April 2024 to take a new role as the Head of AI Safety at the U.S. AI Safety Institute."
+    },
+    "who": "Anthropic’s website says where he went"
+   },
+   {
+    "date": "Dec. 25, 2026",
+    "more": "Only his name and the month are left",
+    "print": {
+     "cut": "CUT_december",
+     "last": [
+      0,
+      147,
+      1422,
+      268
+     ],
+     "marks": [
+      [
+       5,
+       147,
+       1417,
+       268
+      ]
+     ],
+     "paper": [
+      250,
+      249,
+      245
+     ],
+     "size": 0.58,
+     "tail": 138,
+     "words": "Previous Trustees, with the dates they stepped down, are Jason Matheny (December 2023), Paul Christiano (April 2024), [...]"
+    },
+    "who": "The same page, without that sentence"
+   }
+  ],
+  "foot": [
+   "The trust helps to choose Anthropic’s board. Christiano gave up the seat when he took",
+   "the job. We found no paper on whether the government knew of it, and none on why",
+   "the sentence is gone. Three others’ reasons went, too. One is still there, for a trustee",
+   "who left to join Anthropic itself. Christiano’s office tested Claude and OpenAI’s o1."
+  ],
+  "high": 2680,
+  "kind": "gonefrom",
+  "note": "where he went: gone",
+  "over": "What the announcement says he did before:",
+  "title": [
+   "Biden’s government hired a trustee of Anthropic to test AI.",
+   "The announcement didn’t say so. Anthropic’s website did,",
+   "and now that sentence is gone."
+  ],
+  "title_size": 98,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2739,
+    219
+   ],
+   "text": "Biden’s government hired a trustee of Anthropic to test AI."
+  },
+  {
+   "box": [
+    130,
+    253,
+    2718,
+    346
+   ],
+   "text": "The announcement didn’t say so. Anthropic’s website did,"
+  },
+  {
+   "box": [
+    130,
+    380,
+    1530,
+    474
+   ],
+   "text": "and now that sentence is gone."
+  },
+  {
+   "box": [
+    130,
+    2497,
+    2632,
+    2565
+   ],
+   "text": "who left to join Anthropic itself. Christiano’s office tested Claude and OpenAI’s o1."
+  },
+  {
+   "box": [
+    130,
+    2403,
+    2737,
+    2471
+   ],
+   "text": "the sentence is gone. Three others’ reasons went, too. One is still there, for a trustee"
+  },
+  {
+   "box": [
+    130,
+    2310,
+    2748,
+    2377
+   ],
+   "text": "the job. We found no paper on whether the government knew of it, and none on why"
+  },
+  {
+   "box": [
+    130,
+    2216,
+    2814,
+    2284
+   ],
+   "text": "The trust helps to choose Anthropic’s board. Christiano gave up the seat when he took"
+  },
+  {
+   "box": [
+    131,
+    581,
+    899,
+    687
+   ],
+   "text": "April 16, 2024"
+  },
+  {
+   "box": [
+    990,
+    568,
+    2268,
+    627
+   ],
+   "text": "The government announces its new AI tester"
+  },
+  {
+   "box": [
+    990,
+    642,
+    2019,
+    696
+   ],
+   "text": "The release of the Commerce Department"
+  },
+  {
+   "box": [
+    2696,
+    758,
+    2759,
+    805
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    130,
+    902,
+    1202,
+    955
+   ],
+   "text": "What the announcement says he did before:"
+  },
+  {
+   "box": [
+    155,
+    1004,
+    331,
+    1064
+   ],
+   "text": "ARC"
+  },
+  {
+   "box": [
+    158,
+    1092,
+    538,
+    1126
+   ],
+   "text": "his research center"
+  },
+  {
+   "box": [
+    616,
+    1004,
+    878,
+    1066
+   ],
+   "text": "METR"
+  },
+  {
+   "box": [
+    618,
+    1092,
+    917,
+    1134
+   ],
+   "text": "a testing group"
+  },
+  {
+   "box": [
+    1076,
+    1006,
+    1372,
+    1080
+   ],
+   "text": "OpenAI"
+  },
+  {
+   "box": [
+    1078,
+    1092,
+    1404,
+    1126
+   ],
+   "text": "ran a team there"
+  },
+  {
+   "box": [
+    1536,
+    1003,
+    1866,
+    1080
+   ],
+   "text": "Berkeley"
+  },
+  {
+   "box": [
+    1538,
+    1092,
+    1691,
+    1126
+   ],
+   "text": "his PhD"
+  },
+  {
+   "box": [
+    1996,
+    1004,
+    2171,
+    1063
+   ],
+   "text": "MIT"
+  },
+  {
+   "box": [
+    1998,
+    1092,
+    2206,
+    1134
+   ],
+   "text": "his degree"
+  },
+  {
+   "box": [
+    2455,
+    1004,
+    2844,
+    1080
+   ],
+   "text": "Anthropic"
+  },
+  {
+   "box": [
+    2458,
+    1092,
+    2727,
+    1126
+   ],
+   "text": "not on the list"
+  },
+  {
+   "box": [
+    132,
+    1249,
+    890,
+    1356
+   ],
+   "text": "Sept. 16, 2026"
+  },
+  {
+   "box": [
+    989,
+    1237,
+    2135,
+    1296
+   ],
+   "text": "Anthropic’s website says where he went"
+  },
+  {
+   "box": [
+    990,
+    1311,
+    1639,
+    1365
+   ],
+   "text": "On the page about its trust"
+  },
+  {
+   "box": [
+    132,
+    1764,
+    851,
+    1863
+   ],
+   "text": "Dec. 25, 2026"
+  },
+  {
+   "box": [
+    990,
+    1751,
+    2083,
+    1810
+   ],
+   "text": "The same page, without that sentence"
+  },
+  {
+   "box": [
+    990,
+    1825,
+    1883,
+    1879
+   ],
+   "text": "Only his name and the month are left"
+  },
+  {
+   "box": [
+    1049,
+    2037,
+    1484,
+    2081
+   ],
+   "text": "where he went: gone"
+  },
+  {
+   "box": [
+    2744,
+    2031,
+    2807,
+    2078
+   ],
+   "text": "[...]"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    538,
+    2870,
+    544
+   ],
+   "name": "the row April 16, 2024"
+  },
+  {
+   "box": [
+    130,
+    714,
+    2870,
+    857
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_release"
+  },
+  {
+   "box": [
+    130,
+    971,
+    566,
+    1161
+   ],
+   "holds": [
+    "ARC",
+    "his research center"
+   ],
+   "name": "the box ARC"
+  },
+  {
+   "box": [
+    590,
+    971,
+    1026,
+    1161
+   ],
+   "holds": [
+    "METR",
+    "a testing group"
+   ],
+   "name": "the box METR"
+  },
+  {
+   "box": [
+    1050,
+    971,
+    1486,
+    1161
+   ],
+   "holds": [
+    "OpenAI",
+    "ran a team there"
+   ],
+   "name": "the box OpenAI"
+  },
+  {
+   "box": [
+    1510,
+    971,
+    1946,
+    1161
+   ],
+   "holds": [
+    "Berkeley",
+    "his PhD"
+   ],
+   "name": "the box Berkeley"
+  },
+  {
+   "box": [
+    1970,
+    971,
+    2406,
+    1161
+   ],
+   "holds": [
+    "MIT",
+    "his degree"
+   ],
+   "name": "the box MIT"
+  },
+  {
+   "box": [
+    2430,
+    971,
+    2870,
+    1161
+   ],
+   "holds": [
+    "Anthropic",
+    "not on the list"
+   ],
+   "name": "the box Anthropic",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    1207,
+    2870,
+    1213
+   ],
+   "name": "the row Sept. 16, 2026"
+  },
+  {
+   "box": [
+    130,
+    1383,
+    2870,
+    1681
+   ],
+   "holds": [],
+   "name": "the print CUT_september"
+  },
+  {
+   "box": [
+    130,
+    1721,
+    2870,
+    1727
+   ],
+   "name": "the row Dec. 25, 2026"
+  },
+  {
+   "box": [
+    130,
+    1897,
+    2870,
+    2124
+   ],
+   "holds": [
+    "[...]",
+    "where he went: gone"
+   ],
+   "name": "the print CUT_december"
+  },
+  {
+   "box": [
+    1015,
+    2008,
+    2720,
+    2100
+   ],
+   "holds": [
+    "where he went: gone"
+   ],
+   "name": "the empty place",
+   "under": true
+  }
+ ],
+ "size": 1
+}
