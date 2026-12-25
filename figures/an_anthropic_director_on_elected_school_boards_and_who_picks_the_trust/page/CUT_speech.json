@@ -1,0 +1,69 @@
+{
+ "sha256": "85ee4bdf4a1167705c3cd5383be860b44abe51b1f0b5d4017a98f4258ed36fcf",
+ "box": null,
+ "document": "Reed Hastings, speech of March 4, 2014, transcript in Education Week, March 27, 2014",
+ "words": "The most important thing is that they constantly get better every year they're getting better because they have stable governance -- they don't have an elected school board.",
+ "marked_words": "they don't have an elected school board.",
+ "marks": [
+  [
+   1684,
+   364,
+   4257,
+   520
+  ]
+ ],
+ "rows": [
+  [
+   14,
+   0,
+   1804,
+   156
+  ],
+  [
+   0,
+   182,
+   4848,
+   338
+  ],
+  [
+   0,
+   364,
+   4262,
+   520
+  ]
+ ],
+ "row_words": [
+  "The most important thing is",
+  "that they constantly get better every year they're getting better because they",
+  "have stable governance -- they don't have an elected school board."
+ ],
+ "places": [
+  [
+   3134,
+   60,
+   4924,
+   216
+  ],
+  [
+   66,
+   300,
+   4914,
+   456
+  ],
+  [
+   66,
+   540,
+   4328,
+   696
+  ]
+ ],
+ "address": "https://www.edweek.org/policy-politics/opinion-why-do-corporate-reformers-hate-democracy/2014/03",
+ "page_sha256": "a73dfeda825cc9ba7190159a80662bae76dbc45455cdea6fd903f82d0e1a1046",
+ "how": "as a browser shows the saved page, one whole sentence, what stands beside it in its first line is left out",
+ "seen": "2026-12-25T10:43:05Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

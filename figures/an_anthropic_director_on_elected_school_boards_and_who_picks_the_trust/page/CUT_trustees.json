@@ -1,0 +1,62 @@
+{
+ "sha256": "a51ad6ad7c22254ce31fcddb6f7c4ec87959cc4d8e1eafea65e666ae174f55bb",
+ "box": null,
+ "document": "Anthropic, on Ben Bernanke and its Long-Term Benefit Trust, July 9, 2026",
+ "words": "New Trustees are selected by the existing ones, in consultation with the company.",
+ "marked_words": "selected by the existing ones,",
+ "marks": [
+  [
+   1076,
+   0,
+   2496,
+   145
+  ],
+  [
+   5,
+   171,
+   332,
+   316
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2501,
+   145
+  ],
+  [
+   0,
+   171,
+   2389,
+   316
+  ]
+ ],
+ "row_words": [
+  "New Trustees are selected by the existing",
+  "ones, in consultation with the company."
+ ],
+ "places": [
+  [
+   550,
+   63,
+   3051,
+   208
+  ],
+  [
+   66,
+   259,
+   2455,
+   404
+  ]
+ ],
+ "address": "https://www.anthropic.com/news/ben-bernanke",
+ "page_sha256": "41b57cf4c4513cb6e4e44e59f0070d9ed0ce72cbfd898e3450de85f65ff27e07",
+ "how": "as a browser shows the saved page, one whole sentence, what stands beside it in its first line is left out",
+ "seen": "2026-12-25T10:42:59Z",
+ "paper": [
+  250,
+  249,
+  245
+ ]
+}

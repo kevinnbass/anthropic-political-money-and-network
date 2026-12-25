@@ -1,0 +1,426 @@
+{
+ "card": {
+  "foot": [
+   "His reason: big cities keep changing their school boards, and then everything starts",
+   "over. The unions paid millions in that election, too. Since the speech he has given $37",
+   "million to the charter schools’ committees in California. The trust gets to fill four of the",
+   "seven seats on Anthropic’s board, stockholders vote on the other three. Lots of charities",
+   "pick their boards like that."
+  ],
+  "high": 3069,
+  "kind": "datedsteps",
+  "steps": [
+   {
+    "date": "March 2014",
+    "more": "To charter school people, on the schools of New Orleans",
+    "numbers": [],
+    "prints": [
+     {
+      "cut": "CUT_speech",
+      "marks": [
+       [
+        1684,
+        364,
+        4257,
+        520
+       ]
+      ],
+      "size": 0.55,
+      "words": "The most important thing is that they constantly get better every year they’re getting better because they have stable governance -- they don’t have an elected school board."
+     }
+    ],
+    "who": "Reed Hastings, co-founder of Netflix, on schools"
+   },
+   {
+    "date": "May 2017",
+    "more": "A week before the vote he gives to one side",
+    "numbers": [
+     {
+      "big": "$1 million",
+      "lines": [
+       "from him to a committee",
+       "of the charter schools"
+      ]
+     },
+     {
+      "big": "$3 million",
+      "lines": [
+       "is about what it spent",
+       "on one of the two seats"
+      ]
+     },
+     {
+      "big": "965 votes",
+      "lines": [
+       "is what its candidate",
+       "won by"
+      ]
+     }
+    ],
+    "prints": [],
+    "who": "Los Angeles elects its school board"
+   },
+   {
+    "date": "May 2025",
+    "more": "You don’t get a vote on who sits in that trust",
+    "numbers": [],
+    "prints": [],
+    "who": "A trust picks him for the board of Anthropic"
+   },
+   {
+    "date": "July 2026",
+    "more": "Its own release",
+    "numbers": [],
+    "prints": [
+     {
+      "cut": "CUT_trustees",
+      "marks": [
+       [
+        1076,
+        0,
+        2496,
+        145
+       ],
+       [
+        5,
+        171,
+        332,
+        316
+       ]
+      ],
+      "size": 0.72,
+      "words": "New Trustees are selected by the existing ones, in consultation with the company."
+     }
+    ],
+    "who": "Anthropic on who picks the people in the trust"
+   }
+  ],
+  "title": [
+   "A co-founder of Netflix praised schools without an elected",
+   "school board. Now he’s on the board of Anthropic, picked",
+   "by a trust that picks its own next members."
+  ],
+  "title_size": 90,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2541,
+    211
+   ],
+   "text": "A co-founder of Netflix praised schools without an elected"
+  },
+  {
+   "box": [
+    130,
+    245,
+    2476,
+    331
+   ],
+   "text": "school board. Now he’s on the board of Anthropic, picked"
+  },
+  {
+   "box": [
+    130,
+    365,
+    1907,
+    451
+   ],
+   "text": "by a trust that picks its own next members."
+  },
+  {
+   "box": [
+    130,
+    2887,
+    926,
+    2954
+   ],
+   "text": "pick their boards like that."
+  },
+  {
+   "box": [
+    130,
+    2794,
+    2849,
+    2861
+   ],
+   "text": "seven seats on Anthropic’s board, stockholders vote on the other three. Lots of charities"
+  },
+  {
+   "box": [
+    130,
+    2700,
+    2779,
+    2768
+   ],
+   "text": "million to the charter schools’ committees in California. The trust gets to fill four of the"
+  },
+  {
+   "box": [
+    130,
+    2599,
+    2782,
+    2674
+   ],
+   "text": "over. The unions paid millions in that election, too. Since the speech he has given $37"
+  },
+  {
+   "box": [
+    130,
+    2506,
+    2713,
+    2573
+   ],
+   "text": "His reason: big cities keep changing their school boards, and then everything starts"
+  },
+  {
+   "box": [
+    132,
+    558,
+    786,
+    641
+   ],
+   "text": "March 2014"
+  },
+  {
+   "box": [
+    910,
+    545,
+    2282,
+    604
+   ],
+   "text": "Reed Hastings, co-founder of Netflix, on schools"
+  },
+  {
+   "box": [
+    910,
+    619,
+    2276,
+    673
+   ],
+   "text": "To charter school people, on the schools of New Orleans"
+  },
+  {
+   "box": [
+    132,
+    1154,
+    670,
+    1262
+   ],
+   "text": "May 2017"
+  },
+  {
+   "box": [
+    910,
+    1143,
+    1916,
+    1202
+   ],
+   "text": "Los Angeles elects its school board"
+  },
+  {
+   "box": [
+    910,
+    1218,
+    1969,
+    1271
+   ],
+   "text": "A week before the vote he gives to one side"
+  },
+  {
+   "box": [
+    130,
+    1308,
+    920,
+    1456
+   ],
+   "text": "$1 million"
+  },
+  {
+   "box": [
+    130,
+    1480,
+    723,
+    1522
+   ],
+   "text": "from him to a committee"
+  },
+  {
+   "box": [
+    130,
+    1548,
+    657,
+    1590
+   ],
+   "text": "of the charter schools"
+  },
+  {
+   "box": [
+    1060,
+    1308,
+    1850,
+    1456
+   ],
+   "text": "$3 million"
+  },
+  {
+   "box": [
+    1060,
+    1480,
+    1579,
+    1533
+   ],
+   "text": "is about what it spent"
+  },
+  {
+   "box": [
+    1060,
+    1548,
+    1629,
+    1590
+   ],
+   "text": "on one of the two seats"
+  },
+  {
+   "box": [
+    1990,
+    1320,
+    2741,
+    1444
+   ],
+   "text": "965 votes"
+  },
+  {
+   "box": [
+    1990,
+    1480,
+    2485,
+    1522
+   ],
+   "text": "is what its candidate"
+  },
+  {
+   "box": [
+    1990,
+    1548,
+    2166,
+    1601
+   ],
+   "text": "won by"
+  },
+  {
+   "box": [
+    132,
+    1716,
+    670,
+    1822
+   ],
+   "text": "May 2025"
+  },
+  {
+   "box": [
+    909,
+    1703,
+    2145,
+    1762
+   ],
+   "text": "A trust picks him for the board of Anthropic"
+  },
+  {
+   "box": [
+    910,
+    1777,
+    1969,
+    1831
+   ],
+   "text": "You don’t get a vote on who sits in that trust"
+  },
+  {
+   "box": [
+    132,
+    1956,
+    648,
+    2062
+   ],
+   "text": "July 2026"
+  },
+  {
+   "box": [
+    909,
+    1943,
+    2222,
+    2002
+   ],
+   "text": "Anthropic on who picks the people in the trust"
+  },
+  {
+   "box": [
+    910,
+    2018,
+    1272,
+    2060
+   ],
+   "text": "Its own release"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    515,
+    2870,
+    521
+   ],
+   "name": "the row March 2014"
+  },
+  {
+   "box": [
+    130,
+    691,
+    2870,
+    1049
+   ],
+   "name": "the print CUT_speech"
+  },
+  {
+   "box": [
+    130,
+    1113,
+    2870,
+    1119
+   ],
+   "name": "the row May 2017"
+  },
+  {
+   "box": [
+    130,
+    1673,
+    2870,
+    1679
+   ],
+   "name": "the row May 2025"
+  },
+  {
+   "box": [
+    130,
+    1913,
+    2870,
+    1919
+   ],
+   "name": "the row July 2026"
+  },
+  {
+   "box": [
+    130,
+    2089,
+    2870,
+    2389
+   ],
+   "name": "the print CUT_trustees"
+  }
+ ],
+ "size": 1
+}

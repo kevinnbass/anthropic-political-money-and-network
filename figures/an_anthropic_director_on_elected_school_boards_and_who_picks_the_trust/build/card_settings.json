@@ -1,0 +1,97 @@
+{
+ "card": {
+  "title": [
+   "A co-founder of Netflix praised schools without an elected",
+   "school board. Now he's on the board of Anthropic, picked",
+   "by a trust that picks its own next members."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "His reason: big cities keep changing their school boards, and then everything starts",
+   "over. The unions paid millions in that election, too. Since the speech he has given $37",
+   "million to the charter schools' committees in California. The trust gets to fill four of the",
+   "seven seats on Anthropic's board, stockholders vote on the other three. Lots of charities",
+   "pick their boards like that."
+  ]
+ },
+ "picture": {
+  "kind": "datedsteps",
+  "table": "the_chain",
+  "tables": [
+   "the_chain"
+  ],
+  "drawn_keys": [
+   "his_gift",
+   "spent_on_one_seat",
+   "won_by"
+  ],
+  "high": 3069,
+  "title_size": 90,
+  "steps": [
+   {
+    "date": "March 2014",
+    "who": "Reed Hastings, co-founder of Netflix, on schools",
+    "more": "To charter school people, on the schools of New Orleans",
+    "prints": [
+     {
+      "cut": "CUT_speech",
+      "size": 0.55
+     }
+    ],
+    "numbers": []
+   },
+   {
+    "date": "May 2017",
+    "who": "Los Angeles elects its school board",
+    "more": "A week before the vote he gives to one side",
+    "prints": [],
+    "numbers": [
+     [
+      "his_gift",
+      "${1} million",
+      [
+       "from him to a committee",
+       "of the charter schools"
+      ]
+     ],
+     [
+      "spent_on_one_seat",
+      "${1} million",
+      [
+       "is about what it spent",
+       "on one of the two seats"
+      ]
+     ],
+     [
+      "won_by",
+      "{:,} votes",
+      [
+       "is what its candidate",
+       "won by"
+      ]
+     ]
+    ]
+   },
+   {
+    "date": "May 2025",
+    "who": "A trust picks him for the board of Anthropic",
+    "more": "You don't get a vote on who sits in that trust",
+    "prints": [],
+    "numbers": []
+   },
+   {
+    "date": "July 2026",
+    "who": "Anthropic on who picks the people in the trust",
+    "more": "Its own release",
+    "prints": [
+     {
+      "cut": "CUT_trustees",
+      "size": 0.72
+     }
+    ],
+    "numbers": []
+   }
+  ]
+ }
+}

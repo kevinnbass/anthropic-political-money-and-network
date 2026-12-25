@@ -1,0 +1,1140 @@
+filing_id	amend_id	line_item	tran_id	form_type	payee_naml	expn_date	amount	expn_code	expn_dscr	cand_naml	cand_namf	offic_dscr	juris_dscr	dist_no	sup_opp_cd	memo_code	cum_ytd	office_cd	bakref_tid
+2173230	0	1	EDT817	D	Parent Teacher Alliance	1/6/2017 12:00:00 AM	6539.73	IKD	In-kind contribution for legal and accounting services and expenses.	Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	0	10	EXP2745	D	Olivia Navarro for School Board 2016	1/24/2017 12:00:00 AM	1685.46	MON	Debt Retirement	Olivia Navarro			Santa Clara County	01	S		1685.46	BED	
+2173230	0	100	PDT1012	D	Kelly Gonez 2017	4/11/2017 12:00:00 AM	37753.39	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	101	PDT1013	D	Imelda Padilla 2017	4/12/2017 12:00:00 AM	24369.56	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	0	102	EXP2974	D	Parent Teacher Alliance	4/12/2017 12:00:00 AM	100000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	0	103	PDT1014	D	Kelly Gonez 2017	4/13/2017 12:00:00 AM	6835.81	IND	CMP	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	104	PDT1015	D	Kelly Gonez 2017	4/13/2017 12:00:00 AM	29621.38	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	105	PDT1017	D	Imelda Padilla 2017	4/14/2017 12:00:00 AM	24369.56	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	0	106	PDT1016	D	Kelly Gonez 2017	4/14/2017 12:00:00 AM	3983.55	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	107	EXP2981	D	Parent Teacher Alliance	4/14/2017 12:00:00 AM	100000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	0	108	EXP2988	D	Parent Teacher Alliance	4/14/2017 12:00:00 AM	150000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	0	109	PDT1018	D	Kelly Gonez 2017	4/17/2017 12:00:00 AM	25272.30	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	11	PDT906	D	Kelly Gonez 2017	1/25/2017 12:00:00 AM	27952.74	IND	CMP, LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	110	EDT874	D	Imelda Padilla 2017	4/18/2017 12:00:00 AM	47000	IND	WEB	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	0	111	PDT1020	D	Imelda Padilla 2017	4/18/2017 12:00:00 AM	24369.56	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	0	112	PDT1019	D	Kelly Gonez 2017	4/18/2017 12:00:00 AM	3935.70	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	113	PDT1022	D	Imelda Padilla 2017	4/20/2017 12:00:00 AM	12810.15	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	0	114	EXP3005	D	Parent Teacher Alliance	4/20/2017 12:00:00 AM	200000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	0	115	EDT882	D	Kelly Gonez 2017	4/21/2017 12:00:00 AM	3935.70	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	116	EDT883	D	Kelly Gonez 2017	4/21/2017 12:00:00 AM	29621.38	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	117	PDT1021	D	Kelly Gonez 2017	4/22/2017 12:00:00 AM	3935.70	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	118	PDT1024	D	Kelly Gonez 2017	4/23/2017 12:00:00 AM	7130	IND	PRT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	119	PDT1023	D	Kelly Gonez 2017	4/24/2017 12:00:00 AM	24810.44	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	12	NON2752	D	Service Employees International Union Local 99 IE PAC (SEIU Local 99 IE PAC)	1/26/2017 12:00:00 AM	6225	IKD		Service Employees International Union Local 99 IE PAC (SEIU Local 99 IE PAC)		County GP IE PAC			S		31225	OTH	
+2173230	0	120	EXP3029	D	Parent Teacher Alliance	4/27/2017 12:00:00 AM	200000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	0	121	PDT1027	D	Imelda Padilla 2017	4/28/2017 12:00:00 AM	18394.74	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	0	122	PDT1049	D	Imelda Padilla 2017	4/29/2017 12:00:00 AM	22610.37	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	0	123	EDT887	D	Kelly Gonez 2017	4/30/2017 12:00:00 AM	11075.78	IND	PRT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	124	PDT1025	D	Kelly Gonez 2017	4/30/2017 12:00:00 AM	6930	IND	PRT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	125	PDT1029	D	Kelly Gonez 2017	5/1/2017 12:00:00 AM	10000	IND	CNS	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	126	PDT1030	D	Kelly Gonez 2017	5/1/2017 12:00:00 AM	27581.63	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	127	EDT886	D	Imelda Padilla 2017	5/2/2017 12:00:00 AM	22987.92	IND	WEB	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	0	128	EDT888	D	Imelda Padilla 2017	5/2/2017 12:00:00 AM	90200	IND	RAD	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	0	129	PDT1032	D	Imelda Padilla 2017	5/2/2017 12:00:00 AM	28041.71	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	0	13	EDT818	D	Kelly Gonez 2017	1/27/2017 12:00:00 AM	10000	IND	CNS	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	130	PDT1031	D	Kelly Gonez 2017	5/2/2017 12:00:00 AM	24508.71	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	131	PDT1034	D	Imelda Padilla 2017	5/3/2017 12:00:00 AM	23482.79	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	0	132	PDT1033	D	Kelly Gonez 2017	5/3/2017 12:00:00 AM	31996.34	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	133	PDT1037	D	Imelda Padilla 2017	5/4/2017 12:00:00 AM	30267.35	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	0	134	PDT1036	D	Kelly Gonez 2017	5/4/2017 12:00:00 AM	28158.67	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	135	EXP3045	D	Parent Teacher Alliance	5/4/2017 12:00:00 AM	200000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	0	136	EDT899	D	Imelda Padilla 2017	5/5/2017 12:00:00 AM	35000	IND	RAD	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	0	137	PDT1039	D	Imelda Padilla 2017	5/5/2017 12:00:00 AM	10274.90	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	0	138	PDT1038	D	Kelly Gonez 2017	5/5/2017 12:00:00 AM	24668.43	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	139	PDT1035	D	Imelda Padilla 2017	5/6/2017 12:00:00 AM	31029.92	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	0	14	EDT819	D	Kelly Gonez 2017	1/27/2017 12:00:00 AM	22530.20	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	140	PDT1040	D	Kelly Gonez 2017	5/6/2017 12:00:00 AM	18159.29	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	141	PDT1042	D	Kelly Gonez 2017	5/7/2017 12:00:00 AM	18067.09	IND	PRT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	142	PDT1066	D	Imelda Padilla 2017	5/8/2017 12:00:00 AM	25038.70	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	0	143	PDT1045	D	Kelly Gonez 2017	5/8/2017 12:00:00 AM	4000	IND	POL	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	144	PDT1046	D	Kelly Gonez 2017	5/8/2017 12:00:00 AM	30775.20	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	145	PDT1052	D	Imelda Padilla 2017	5/9/2017 12:00:00 AM	32257.55	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	0	146	EDT900	D	Kelly Gonez 2017	5/9/2017 12:00:00 AM	100000	IND	TEL	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	147	EDT901	D	Kelly Gonez 2017	5/9/2017 12:00:00 AM	200000	IND	TEL	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	148	EDT902	D	Kelly Gonez 2017	5/9/2017 12:00:00 AM	58000	IND	RAD	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	149	PDT1050	D	Kelly Gonez 2017	5/9/2017 12:00:00 AM	34231.72	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	15	EXP2750	D	Service Employees International Union Local 99 IE PAC (SEIU Local 99 IE PAC)	1/27/2017 12:00:00 AM	25000	MON		Service Employees International Union Local 99 IE PAC (SEIU Local 99 IE PAC)		County GP IE PAC			S		31225	OTH	
+2173230	0	150	PDT1048	D	Kelly Gonez 2017	5/9/2017 12:00:00 AM	17222.26	IND	RAD	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	151	PDT1051	D	Kelly Gonez 2017	5/9/2017 12:00:00 AM	11229.48	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	152	EXP3068	D	Parent Teacher Alliance	5/9/2017 12:00:00 AM	300000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	0	153	EXP3069	D	Parent Teacher Alliance	5/9/2017 12:00:00 AM	700000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	0	154	EDT903	D	Kelly Gonez 2017	5/10/2017 12:00:00 AM	385000	IND	TEL	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	155	PDT1053	D	Kelly Gonez 2017	5/10/2017 12:00:00 AM	21086.79	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	156	PDT1054	D	Kelly Gonez 2017	5/10/2017 12:00:00 AM	22235.32	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	157	PDT1060	D	Imelda Padilla 2017	5/11/2017 12:00:00 AM	21146.67	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	0	158	PDT1057	D	Kelly Gonez 2017	5/11/2017 12:00:00 AM	21352.92	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	159	EDT904	D	Kelly Gonez 2017	5/12/2017 12:00:00 AM	10000	IND	RAD	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	16	PDT907	D	Kelly Gonez 2017	2/1/2017 12:00:00 AM	19587.09	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	160	PDT1055	D	Kelly Gonez 2017	5/12/2017 12:00:00 AM	20000	IND	RAD	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	161	PDT1058	D	Kelly Gonez 2017	5/12/2017 12:00:00 AM	11662.61	IND	CMP	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	162	PDT1059	D	Kelly Gonez 2017	5/12/2017 12:00:00 AM	10102.49	IND	RAD, WEB	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	163	EXP3123	D	Parent Teacher Alliance	5/12/2017 12:00:00 AM	400000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	0	164	EXP3126	D	Parent Teacher Alliance	5/12/2017 12:00:00 AM	400000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	0	165	PDT1061	D	Kelly Gonez 2017	5/14/2017 12:00:00 AM	11155	IND	PRT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	166	PDT1062	D	Kelly Gonez 2017	5/14/2017 12:00:00 AM	20102.09	IND	PRT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	167	PDT1063	D	Kelly Gonez 2017	5/14/2017 12:00:00 AM	19250	IND	POL	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	168	EXP3137	D	Parent Teacher Alliance	5/16/2017 12:00:00 AM	300000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	0	169	EDT905	D	Parent Teacher Alliance	5/16/2017 12:00:00 AM	25367.40	IKD	In-kind contribution for legal and accounting services and expenses.	Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	0	17	EXP2757	D	Parent Teacher Alliance	2/1/2017 12:00:00 AM	200000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	0	170	EXP3189	D	Parent Teacher Alliance	5/23/2017 12:00:00 AM	200000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	0	171	EXP3196	D	Speak UP - Supporting Nick Melvoin for School Board 2017 (Nonprofit 501(c)(4))	5/24/2017 12:00:00 AM	74000	MON		Speak UP - Supporting Nick Melvoin for School Board 2017 (Nonprofit 501(c)(4))			City of Los Angeles		S		74000		
+2173230	0	172	EXP3197	D	Parent Teacher Alliance	5/25/2017 12:00:00 AM	200000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	0	173	EXP3199	D	African American Voter Registration, Education and Participation (AAVREP)	6/5/2017 12:00:00 AM	25000	MON		African American Voter Registration, Education and Participation (AAVREP)		State General Purpose Issues Committee			S		25000	OTH	
+2173230	0	174	EXP3200	D	Parent Teacher Alliance	6/8/2017 12:00:00 AM	100000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	0	175	EDT933	D	Parent Teacher Alliance	6/15/2017 12:00:00 AM	10628.40	IKD	In-kind contribution for legal and accounting services and expenses.	Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	0	176	EXP3259	D	Parent Teacher Alliance	6/29/2017 12:00:00 AM	25000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	0	177	EXP2723	E	Bell, McAndrews and Hiltachk, LLP	1/6/2017 12:00:00 AM	6539.73	CTB									49451.77		
+2173230	0	178	EXP2732	E	California Democratic Party	1/12/2017 12:00:00 AM	75000	CTB	Non-Candidate Support								150000		
+2173230	0	179	EXP2735	E	LA Students for Change, Opposing Steve Zimmer for School Board 2017	1/18/2017 12:00:00 AM	1000000	CTB									1000000		
+2173230	0	18	PDT910	D	Kelly Gonez 2017	2/2/2017 12:00:00 AM	13803.42	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	180	EXP2745	E	Olivia Navarro for School Board 2016	1/24/2017 12:00:00 AM	1685.46	CTB	Debt Retirement								1685.46		
+2173230	0	181	EXP2743	E	Three Point Media, LLC	1/24/2017 12:00:00 AM	12500	IND	WEB; Oppose; Patty Lopez; LAUSD D6								410522.31		
+2173230	0	182	EXP2748	E	JPM+M, Inc.	1/26/2017 12:00:00 AM	27952.74	IND	CMP, LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	183	EXP2755	E	JPM+M, Inc.	1/27/2017 12:00:00 AM	10000	IND	CNS; Support; Kelly Fitzpatrick-Gonez; LAUSD D06								1989589.48		
+2173230	0	184	EXP2756	E	JPM+M, Inc.	1/27/2017 12:00:00 AM	22530.20	IND	LIT; Support; Kelly Fitzpatrick-Gonez; LAUSD D06								1989589.48		
+2173230	0	185	EXP2753	E	JPM+M, Inc.	1/27/2017 12:00:00 AM	11287.40	IND	LIT; Oppose; Patty Lopez; LAUSD D6								1989589.48		
+2173230	0	186	EXP2750	E	Service Employees International Union Local 99 IE PAC (SEIU Local 99 IE PAC)	1/27/2017 12:00:00 AM	25000	CTB									31225		
+2173230	0	187	EXP2757	E	Parent Teacher Alliance	2/1/2017 12:00:00 AM	200000	CTB									5075884.58		
+2173230	0	188	EXP2758	E	Three Point Media, LLC	2/2/2017 12:00:00 AM	58978	IND	WEB; Support; Kelly Gonez; LAUSD D06								410522.31		
+2173230	0	189	EXP2764	E	California Democratic Party	2/3/2017 12:00:00 AM	75000	CTB	Non-Candidate Support								150000		
+2173230	0	19	PDT908	D	Patty Lopez 2017	2/2/2017 12:00:00 AM	40500	IND	POL	Patty Lopez		School Board	Los Angeles USD	06	O		139634.99	OTH	
+2173230	0	190	EXP2769	E	Fairbank, Maslin, Maullin, Metz & Associates, Inc.	2/8/2017 12:00:00 AM	40500	IND	POL; Oppose; Patty Lopez; LAUSD D6								322200		
+2173230	0	191	EXP2771	E	JPM+M, Inc.	2/8/2017 12:00:00 AM	29690.68	IND	LIT; Support; Kelly Fitzpatrick-Gonez; LAUSD D06								1989589.48		
+2173230	0	192	EXP2773	E	JPM+M, Inc.	2/8/2017 12:00:00 AM	24205.50	IND	LIT; Support; Kelly Fitzpatrick-Gonez; LAUSD D06								1989589.48		
+2173230	0	193	EXP2775	E	JPM+M, Inc.	2/8/2017 12:00:00 AM	13803.42	IND	LIT; Support; Kelly Fitzpatrick-Gonez; LAUSD D06								1989589.48		
+2173230	0	194	EXP2777	E	JPM+M, Inc.	2/8/2017 12:00:00 AM	28422.80	IND	LIT; Support; Kelly Fitzpatrick-Gonez; LAUSD D06								1989589.48		
+2173230	0	195	EXP2779	E	JPM+M, Inc.	2/8/2017 12:00:00 AM	19587.09	IND	LIT; Support; Kelly Fitzpatrick-Gonez; LAUSD D06								1989589.48		
+2173230	0	196	EXP2781	E	JPM+M, Inc.	2/8/2017 12:00:00 AM	12910.82	IND	LIT; Oppose; Patty Lopez; LAUSD D6								1989589.48		
+2173230	0	197	EXP2785	E	JPM+M, Inc.	2/10/2017 12:00:00 AM	23904.69	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	198	EXP2786	E	Mercury Public Affairs LLC	2/10/2017 12:00:00 AM	8300	IND	Slate Mailers; Support; Kelly Gonez; LAUSD D06								132250.32		
+2173230	0	199	EXP2805	E	JPM+M, Inc.	2/15/2017 12:00:00 AM	25219.14	IND	LIT; Support; Kelly Fitzpatrick-Gonez; LAUSD D06								1989589.48		
+2173230	0	2	EXP2732	D	California Democratic Party	1/12/2017 12:00:00 AM	75000	MON	Non-Candidate Support	California Democratic Party		State Political Party			S		150000	OTH	
+2173230	0	20	PDT909	D	Patty Lopez 2017	2/2/2017 12:00:00 AM	12910.82	IND	LIT	Patty Lopez		School Board	Los Angeles USD	06	O		139634.99	OTH	
+2173230	0	200	EXP2807	E	JPM+M, Inc.	2/15/2017 12:00:00 AM	10000	IND	CNS; Support; Kelly Fitzpatrick-Gonez; LAUSD D06								1989589.48		
+2173230	0	201	EXP2799	E	Parent Teacher Alliance	2/15/2017 12:00:00 AM	100000	CTB									5075884.58		
+2173230	0	202	EXP2801	E	West Coast Public Affairs	2/15/2017 12:00:00 AM	13424.95	IND	LIT; Support; Monica Garcia, LAUSD D02								239528.43		
+2173230	0	203	EXP2803	E	West Coast Public Affairs	2/15/2017 12:00:00 AM	22347.63	IND	LIT; Support; Monica Garcia, LAUSD D02								239528.43		
+2173230	0	204	EXP2811	E	Casey J. Warren Photography	2/17/2017 12:00:00 AM	250	IND	LIT; Support; Kelly Gonez; LAUSD D06								250		
+2173230	0	205	EXP2822	E	JPM+M, Inc.	2/22/2017 12:00:00 AM	24110.38	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	206	EXP2824	E	JPM+M, Inc.	2/22/2017 12:00:00 AM	32237.75	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	207	EXP2821	E	Parent Teacher Alliance	2/22/2017 12:00:00 AM	300000	CTB									5075884.58		
+2173230	0	208	EXP2829	E	Three Point Media, LLC	2/22/2017 12:00:00 AM	7661.76	IND	WEB; Support; Kelly Gonez; LAUSD D06								410522.31		
+2173230	0	209	EXP2827	E	West Coast Public Affairs	2/22/2017 12:00:00 AM	10563.61	IND	LIT; Support; Monica Garcia, LAUSD D02								239528.43		
+2173230	0	21	EXP2764	D	California Democratic Party	2/3/2017 12:00:00 AM	75000	MON	Non-Candidate Support	California Democratic Party		State Political Party			S		150000	OTH	
+2173230	0	210	EXP2836	E	Fairbank, Maslin, Maullin, Metz & Associates, Inc.	2/24/2017 12:00:00 AM	35850	IND	POL; Support; Kelly Gonez; LAUSD D06								322200		
+2173230	0	211	EXP2842	E	Goodwin Simon Strategic Research, Inc.	2/24/2017 12:00:00 AM	16000	IND	POL; Support; Monica Garcia; LAUSD D02								16000		
+2173230	0	212	EXP2838	E	JPM+M, Inc.	2/24/2017 12:00:00 AM	18544.82	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	213	EXP2840	E	JPM+M, Inc.	2/24/2017 12:00:00 AM	18544.82	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	214	EXP2843	E	Three Point Media, LLC	2/24/2017 12:00:00 AM	54245.13	IND	WEB; Oppose; Imelda Padilla; LAUSD D06								410522.31		
+2173230	0	215	EXP2856	E	Aaron, Thomas & Associates, Inc.	2/28/2017 12:00:00 AM	14406.73	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								114219.48		
+2173230	0	216	EXP2857	E	Aaron, Thomas & Associates, Inc.	2/28/2017 12:00:00 AM	14406.73	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								114219.48		
+2173230	0	217	EXP2852	E	Aaron, Thomas & Associates, Inc.	2/28/2017 12:00:00 AM	14406.73	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								114219.48		
+2173230	0	218	EXP2854	E	Aaron, Thomas & Associates, Inc.	2/28/2017 12:00:00 AM	14406.73	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								114219.48		
+2173230	0	219	EXP2858	E	JPM+M, Inc.	2/28/2017 12:00:00 AM	19205.91	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	22	PDT911	D	Kelly Gonez 2017	2/3/2017 12:00:00 AM	28422.80	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	220	EXP2851	E	Parent Teacher Alliance	2/28/2017 12:00:00 AM	300000	CTB									5075884.58		
+2173230	0	221	EXP2913	E	Revolvis Consulting, Inc.	2/28/2017 12:00:00 AM	4182.04	CTB	In-kind contribution for mailer expense; Valentin Amezquita; Huntington Park, City Council								379745.06		
+2173230	0	222	EXP2915	E	Revolvis Consulting, Inc.	2/28/2017 12:00:00 AM	17.25	CTB	In-kind contribution for mailer expense; Laura Herrera; Huntington Park, City Council								379745.06		
+2173230	0	223	EXP2917	E	Revolvis Consulting, Inc.	2/28/2017 12:00:00 AM	4164.79	CTB	In-kind contribution for mailer expense; Laura Herrera; Huntington Park, City Council								379745.06		
+2173230	0	224	EXP2884	E	West Coast Public Affairs	3/1/2017 12:00:00 AM	22347.63	IND	LIT; Support; Monica Garcia, LAUSD D02								239528.43		
+2173230	0	225	EXP2886	E	West Coast Public Affairs	3/1/2017 12:00:00 AM	22347.63	IND	LIT; Support; Monica Garcia, LAUSD D02								239528.43		
+2173230	0	226	EXP2888	E	West Coast Public Affairs	3/1/2017 12:00:00 AM	13424.95	IND	LIT; Support; Monica Garcia, LAUSD D02								239528.43		
+2173230	0	227	EXP2894	E	GOCO Consulting, LLC	3/2/2017 12:00:00 AM	7500	IND	SAL; Support; Al Rios; South Gate City Council								56633.26		
+2173230	0	228	EXP2896	E	GOCO Consulting, LLC	3/2/2017 12:00:00 AM	7500	IND	SAL; Support; Carmen Avalos; South Gate City Clerk								56633.26		
+2173230	0	229	EXP2898	E	Parent Teacher Alliance	3/2/2017 12:00:00 AM	300000	CTB									5075884.58		
+2173230	0	23	PDT912	D	Kelly Gonez 2017	2/7/2017 12:00:00 AM	24205.50	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	230	EXP2900	E	Bell, McAndrews and Hiltachk, LLP	3/3/2017 12:00:00 AM	5522	CTB									49451.77		
+2173230	0	231	EXP2905	E	Mercury Public Affairs LLC	3/3/2017 12:00:00 AM	3075.01	CTB	In-kind contribution for mailer expense; Laura Herrera; Huntington Park, City Council								132250.32		
+2173230	0	232	EXP2907	E	Mercury Public Affairs LLC	3/3/2017 12:00:00 AM	3075.02	CTB	In-kind contribution for mailer expense; Valentin Amezquita; Huntington Park, City Council								132250.32		
+2173230	0	233	EXP2909	E	Mercury Public Affairs LLC	3/3/2017 12:00:00 AM	3551.88	CTB	In-kind contribution for mailer expenses; Laura Herrera; Huntington Park City Council								132250.32		
+2173230	0	234	EXP2911	E	Mercury Public Affairs LLC	3/3/2017 12:00:00 AM	3551.87	CTB	In-kind contribution for mailer expenses; Valentin Amezquita; Huntington Park City Council								132250.32		
+2173230	0	235	EXP2901	E	Revolvis Consulting, Inc.	3/3/2017 12:00:00 AM	2500	CTB	In-kind contribution for social media and mailer expenses; Laura Herrara; Huntington Park City Council								379745.06		
+2173230	0	236	EXP2903	E	Revolvis Consulting, Inc.	3/3/2017 12:00:00 AM	2500	CTB	In-kind contribution for social media and mailer expenses; Valentin Amezquita; Huntington Park City Council								379745.06		
+2173230	0	237	EXP2930	E	Aaron, Thomas & Associates, Inc.	3/6/2017 12:00:00 AM	13889.55	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								114219.48		
+2173230	0	238	EXP2924	E	JPM+M, Inc.	3/6/2017 12:00:00 AM	10000	IND	CNS; Support; Gonez; LAUSD D06								1989589.48		
+2173230	0	239	EXP2926	E	JPM+M, Inc.	3/6/2017 12:00:00 AM	16059.58	IND	LIT; Oppose; Patty Lopez; LAUSD D6								1989589.48		
+2173230	0	24	EDT820	D	Kelly Gonez 2017	2/8/2017 12:00:00 AM	58978	IND	WEB	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	240	EXP2928	E	JPM+M, Inc.	3/6/2017 12:00:00 AM	8497.77	IND	LIT; Oppose; Patty Lopez; LAUSD D6								1989589.48		
+2173230	0	241	EXP2932	E	Revolvis Consulting, Inc.	3/6/2017 12:00:00 AM	4199.29	CTB	In-kind contribution for social media and mailer expenses; Laura Herrara; Huntington Park City Council								379745.06		
+2173230	0	242	EXP2934	E	Revolvis Consulting, Inc.	3/6/2017 12:00:00 AM	4199.29	CTB	In-kind contribution for social media and mailer expenses; Valentin Amezquita; Huntington Park City Council								379745.06		
+2173230	0	243	EXP2942	E	JPM+M, Inc.	3/7/2017 12:00:00 AM	8333.06	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	244	EXP2944	E	JPM+M, Inc.	3/7/2017 12:00:00 AM	12931.17	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	245	EXP2946	E	JPM+M, Inc.	3/7/2017 12:00:00 AM	6610	IND	CMP; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	246	EXP2940	E	West Coast Public Affairs	3/7/2017 12:00:00 AM	4134	IND	CMP; Support; Monica Garcia; LAUSD D02								239528.43		
+2173230	0	247	EXP2949	E	GOCO Consulting, LLC	3/14/2017 12:00:00 AM	6658.31	IND	SAL; Support; Al Rios; South Gate City Council								56633.26		
+2173230	0	248	EXP2951	E	GOCO Consulting, LLC	3/14/2017 12:00:00 AM	6658.32	IND	SAL; Support; Carmen Avalos; South Gate City Clerk								56633.26		
+2173230	0	249	EXP2958	E	Three Point Media, LLC	3/24/2017 12:00:00 AM	140000	IND	WEB; Support; Kelly Gonez; LAUSD D06								410522.31		
+2173230	0	25	PDT913	D	Kelly Gonez 2017	2/8/2017 12:00:00 AM	29690.68	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	250	EXP2964	E	Fairbank, Maslin, Maullin, Metz & Associates, Inc.	3/31/2017 12:00:00 AM	39000	IND	POL; Support; Kelly Gonez; LAUSD D06								322200		
+2173230	0	251	EXP2961	E	Parent Teacher Alliance	3/31/2017 12:00:00 AM	200000	CTB									5075884.58		
+2173230	0	252	EXP2962	E	Revolvis Consulting, Inc.	3/31/2017 12:00:00 AM	24505.82	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								379745.06		
+2173230	0	253	EXP2966	E	JPM+M, Inc.	4/6/2017 12:00:00 AM	10260.72	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	254	EXP2970	E	JPM+M, Inc.	4/7/2017 12:00:00 AM	36505.08	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	255	EXP2974	E	Parent Teacher Alliance	4/12/2017 12:00:00 AM	100000	CTB									5075884.58		
+2173230	0	256	EXP2975	E	Political Data, Inc.	4/12/2017 12:00:00 AM	11200	IND	OFC; Support; Kelly Gonez; LAUSD D06								39344.76		
+2173230	0	257	EXP2982	E	JPM+M, Inc.	4/14/2017 12:00:00 AM	37753.39	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	258	EXP2984	E	JPM+M, Inc.	4/14/2017 12:00:00 AM	10000	IND	CNS; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	259	EXP2981	E	Parent Teacher Alliance	4/14/2017 12:00:00 AM	100000	CTB									5075884.58		
+2173230	0	26	PDT959	D	Committee to Re-Elect Valentin P. Amezquita for City Council 2017	2/9/2017 12:00:00 AM	7413.25	IKD		Valentin P. Amezquita			Huntington Park		S		36493.80	CCM	
+2173230	0	260	EXP2988	E	Parent Teacher Alliance	4/14/2017 12:00:00 AM	150000	CTB									5075884.58		
+2173230	0	261	EXP2986	E	Three Point Media, LLC	4/14/2017 12:00:00 AM	47000	IND	WEB; Oppose; Imelda Padilla; LAUSD D06								410522.31		
+2173230	0	262	EXP3010	E	JPM+M, Inc.	4/20/2017 12:00:00 AM	29621.38	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	263	EXP3012	E	JPM+M, Inc.	4/20/2017 12:00:00 AM	25272.30	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	264	EXP3005	E	Parent Teacher Alliance	4/20/2017 12:00:00 AM	200000	CTB									5075884.58		
+2173230	0	265	EXP3006	E	Revolvis Consulting, Inc.	4/20/2017 12:00:00 AM	16380.40	IND	LIT; Oppose; Imelda Padilla; LAUSD D06 (estimate)								379745.06		
+2173230	0	266	EXP3008	E	Revolvis Consulting, Inc.	4/20/2017 12:00:00 AM	24369.56	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								379745.06		
+2173230	0	267	EXP3020	E	JPM+M, Inc.	4/21/2017 12:00:00 AM	3935.70	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	268	EXP3021	E	JPM+M, Inc.	4/21/2017 12:00:00 AM	29621.38	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	269	EXP3022	E	JPM+M, Inc.	4/21/2017 12:00:00 AM	11075.78	IND	PRT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	27	PDT958	D	Laura Herrera for City Council 2017	2/9/2017 12:00:00 AM	7413.25	IKD		Laura Herrera			Huntington Park		S		36493.80	CCM	
+2173230	0	270	EXP3018	E	JPM+M, Inc.	4/21/2017 12:00:00 AM	3935.70	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	271	EXP3014	E	Revolvis Consulting, Inc.	4/21/2017 12:00:00 AM	24369.56	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								379745.06		
+2173230	0	272	EXP3016	E	Revolvis Consulting, Inc.	4/21/2017 12:00:00 AM	24369.56	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								379745.06		
+2173230	0	273	EXP3029	E	Parent Teacher Alliance	4/27/2017 12:00:00 AM	200000	CTB									5075884.58		
+2173230	0	274	EXP3031	E	Three Point Media, LLC	4/28/2017 12:00:00 AM	22987.92	IND	WEB; Oppose; Imelda Padilla; LAUSD D06								410522.31		
+2173230	0	275	EXP3035	E	Sadler Strategic Media, Inc.	5/1/2017 12:00:00 AM	90200	IND	RAD; Oppose; Imelda Padilla; LAUSD D06								898200		
+2173230	0	276	EXP3045	E	Parent Teacher Alliance	5/4/2017 12:00:00 AM	200000	CTB									5075884.58		
+2173230	0	277	EXP3049	E	Sadler Strategic Media, Inc.	5/5/2017 12:00:00 AM	35000	IND	RAD; Oppose; Imelda Padilla; LAUSD D06								898200		
+2173230	0	278	EXP3056	E	Sadler Strategic Media, Inc.	5/5/2017 12:00:00 AM	58000	IND	RAD; Support; Kelly Gonez; LAUSD D06								898200		
+2173230	0	279	EXP3065	E	Sadler Strategic Media, Inc.	5/8/2017 12:00:00 AM	100000	IND	TEL; Support; Kelly Gonez; LAUSD D06								898200		
+2173230	0	28	PDT916	D	Monica Garcia 2017	2/9/2017 12:00:00 AM	22347.63	IND	LIT	Monica Garcia		School Board	Los Angeles USD	02	S		152038.03	OTH	
+2173230	0	280	EXP3068	E	Parent Teacher Alliance	5/9/2017 12:00:00 AM	300000	CTB									5075884.58		
+2173230	0	281	EXP3069	E	Parent Teacher Alliance	5/9/2017 12:00:00 AM	700000	CTB									5075884.58		
+2173230	0	282	EXP3070	E	Sadler Strategic Media, Inc.	5/9/2017 12:00:00 AM	200000	IND	TEL; Support; Kelly Gonez; LAUSD D06								898200		
+2173230	0	283	EXP3076	E	JPM+M, Inc.	5/10/2017 12:00:00 AM	6835.81	IND	CMP; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	284	EXP3078	E	JPM+M, Inc.	5/10/2017 12:00:00 AM	27581.63	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	285	EXP3080	E	JPM+M, Inc.	5/10/2017 12:00:00 AM	10000	IND	CNS; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	286	EXP3088	E	JPM+M, Inc.	5/10/2017 12:00:00 AM	18067.09	IND	PRT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	287	EXP3084	E	JPM+M, Inc.	5/10/2017 12:00:00 AM	28158.67	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	288	EXP3086	E	JPM+M, Inc.	5/10/2017 12:00:00 AM	24668.43	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	289	EXP3090	E	JPM+M, Inc.	5/10/2017 12:00:00 AM	24508.71	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	29	EDT826	D	Kelly Gonez 2017	2/10/2017 12:00:00 AM	23904.69	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	290	EXP3092	E	JPM+M, Inc.	5/10/2017 12:00:00 AM	31996.34	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	291	EXP3094	E	JPM+M, Inc.	5/10/2017 12:00:00 AM	3935.70	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	292	EXP3096	E	JPM+M, Inc.	5/10/2017 12:00:00 AM	24810.44	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	293	EXP3098	E	JPM+M, Inc.	5/10/2017 12:00:00 AM	7130	IND	PRT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	294	EXP3100	E	JPM+M, Inc.	5/10/2017 12:00:00 AM	18394.74	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								1989589.48		
+2173230	0	295	EXP3102	E	JPM+M, Inc.	5/10/2017 12:00:00 AM	6930	IND	PRT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	296	EXP3075	E	Sadler Strategic Media, Inc.	5/10/2017 12:00:00 AM	385000	IND	TEL; Support; Kelly Gonez; LAUSD D06								898200		
+2173230	0	297	EXP3112	E	Meshnet Inc.	5/11/2017 12:00:00 AM	22610.37	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								388149.24		
+2173230	0	298	EXP3114	E	Meshnet Inc.	5/11/2017 12:00:00 AM	28041.71	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								388149.24		
+2173230	0	299	EXP3116	E	Meshnet Inc.	5/11/2017 12:00:00 AM	23482.79	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								388149.24		
+2173230	0	3	EXP2735	D	LA Students for Change, Opposing Steve Zimmer for School Board 2017	1/18/2017 12:00:00 AM	1000000	MON		LA Students for Change		Local PF to Oppose Steve Zimmer	LAUSD School Board	04	S		1000000	OTH	
+2173230	0	30	PDT919	D	Committee to Re-Elect Valentin P. Amezquita for City Council 2017	2/11/2017 12:00:00 AM	2301.87	IKD		Valentin P. Amezquita			Huntington Park		S		36493.80	CCM	
+2173230	0	300	EXP3118	E	Meshnet Inc.	5/11/2017 12:00:00 AM	30267.35	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								388149.24		
+2173230	0	301	EXP3110	E	Revolvis Consulting, Inc.	5/11/2017 12:00:00 AM	12810.15	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								379745.06		
+2173230	0	302	EXP3123	E	Parent Teacher Alliance	5/12/2017 12:00:00 AM	400000	CTB									5075884.58		
+2173230	0	303	EXP3126	E	Parent Teacher Alliance	5/12/2017 12:00:00 AM	400000	CTB									5075884.58		
+2173230	0	304	EXP3127	E	Sadler Strategic Media, Inc.	5/12/2017 12:00:00 AM	10000	IND	RAD; Support; Kelly Gonez; LAUSD D06								898200		
+2173230	0	305	EXP3138	E	Bell, McAndrews and Hiltachk, LLP	5/16/2017 12:00:00 AM	25367.40	CTB									49451.77		
+2173230	0	306	EXP3137	E	Parent Teacher Alliance	5/16/2017 12:00:00 AM	300000	CTB									5075884.58		
+2173230	0	307	EXP3165	E	Fairbank, Maslin, Maullin, Metz & Associates, Inc.	5/17/2017 12:00:00 AM	6800	IND	POL; Support; Kelly Gonez; LAUSD D06								322200		
+2173230	0	308	EXP3167	E	Fairbank, Maslin, Maullin, Metz & Associates, Inc.	5/17/2017 12:00:00 AM	19500	IND	POL; Support; Kelly Gonez; LAUSD D06								322200		
+2173230	0	309	EXP3169	E	Fairbank, Maslin, Maullin, Metz & Associates, Inc.	5/17/2017 12:00:00 AM	25250	IND	POL; Support; Kelly Gonez; LAUSD D06								322200		
+2173230	0	31	PDT918	D	Laura Herrera for City Council 2017	2/11/2017 12:00:00 AM	2301.88	IKD		Laura Herrera			Huntington Park		S		36493.80	CCM	
+2173230	0	310	EXP3141	E	JPM+M, Inc.	5/17/2017 12:00:00 AM	22235.32	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	311	EXP3143	E	JPM+M, Inc.	5/17/2017 12:00:00 AM	34231.72	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	312	EXP3145	E	JPM+M, Inc.	5/17/2017 12:00:00 AM	11155	IND	PRT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	313	EXP3147	E	JPM+M, Inc.	5/17/2017 12:00:00 AM	20102.09	IND	PRT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	314	EXP3149	E	JPM+M, Inc.	5/17/2017 12:00:00 AM	21086.79	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	315	EXP3151	E	JPM+M, Inc.	5/17/2017 12:00:00 AM	21352.92	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	316	EXP3153	E	JPM+M, Inc.	5/17/2017 12:00:00 AM	18159.29	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	317	EXP3155	E	JPM+M, Inc.	5/17/2017 12:00:00 AM	30775.20	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	318	EXP3171	E	Meshnet Inc.	5/17/2017 12:00:00 AM	25038.70	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								388149.24		
+2173230	0	319	EXP3173	E	Meshnet Inc.	5/17/2017 12:00:00 AM	32257.55	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								388149.24		
+2173230	0	32	PDT920	D	Monica Garcia 2017	2/13/2017 12:00:00 AM	22347.63	IND	LIT	Monica Garcia		School Board	Los Angeles USD	02	S		152038.03	OTH	
+2173230	0	320	EXP3175	E	Meshnet Inc.	5/17/2017 12:00:00 AM	11229.48	IND	LIT; Support; Kelly Gonez; LAUSD D06								388149.24		
+2173230	0	321	EXP3177	E	Meshnet Inc.	5/17/2017 12:00:00 AM	21146.67	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								388149.24		
+2173230	0	322	EXP3157	E	Revolvis Consulting, Inc.	5/17/2017 12:00:00 AM	10274.90	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								379745.06		
+2173230	0	323	EXP3159	E	Three Point Media, LLC	5/17/2017 12:00:00 AM	17222.26	IND	RAD; Support; Kelly Gonez; LAUSD D06								410522.31		
+2173230	0	324	EXP3161	E	Three Point Media, LLC	5/17/2017 12:00:00 AM	1500	IND	RAD, WEB; Support; Kelly Gonez; LAUSD D06								410522.31		
+2173230	0	325	EXP3163	E	Three Point Media, LLC	5/17/2017 12:00:00 AM	8602.49	IND	RAD, WEB; Support; Kelly Gonez; LAUSD D06								410522.31		
+2173230	0	326	EXP3190	E	JPM+M, Inc.	5/23/2017 12:00:00 AM	11662.61	IND	CMP; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	0	327	EXP3189	E	Parent Teacher Alliance	5/23/2017 12:00:00 AM	200000	CTB									5075884.58		
+2173230	0	328	EXP3192	E	Revolvis Consulting, Inc.	5/23/2017 12:00:00 AM	31029.92	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								379745.06		
+2173230	0	329	EXP3194	E	Sextant Strategies & Research	5/23/2017 12:00:00 AM	19250	IND	POL; Support; Kelly Gonez; LAUSD D06								38500		
+2173230	0	33	PDT929	D	Committee to Re-Elect Valentin P. Amezquita for City Council 2017	2/14/2017 12:00:00 AM	2301.88	IKD		Valentin P. Amezquita			Huntington Park		S		36493.80	CCM	
+2173230	0	330	EXP3196	E	Speak UP - Supporting Nick Melvoin for School Board 2017 (Nonprofit 501(c)(4))	5/24/2017 12:00:00 AM	74000	CTB									74000		
+2173230	0	331	EXP3197	E	Parent Teacher Alliance	5/25/2017 12:00:00 AM	200000	CTB									5075884.58		
+2173230	0	332	EXP3199	E	African American Voter Registration, Education and Participation (AAVREP)	6/5/2017 12:00:00 AM	25000	CTB									25000		
+2173230	0	333	EXP3201	E	Mercury Public Affairs LLC	6/8/2017 12:00:00 AM	2301.87	CTB	In-kind contribution for mailer expenses; Valentin Amezquita; Huntington Park City Council								132250.32		
+2173230	0	334	EXP3203	E	Mercury Public Affairs LLC	6/8/2017 12:00:00 AM	2301.88	CTB	In-kind contribution for mailer expenses; Laura Herrera; Huntington Park City Council								132250.32		
+2173230	0	335	EXP3205	E	Mercury Public Affairs LLC	6/8/2017 12:00:00 AM	2301.88	CTB	In-kind contribution for mailer expenses; Valentin Amezquita; Huntington Park City Council.								132250.32		
+2173230	0	336	EXP3207	E	Mercury Public Affairs LLC	6/8/2017 12:00:00 AM	2301.87	CTB	In-kind contribution for mailer expenses; Laura Herrera; Huntington Park City Council.								132250.32		
+2173230	0	337	EXP3209	E	Mercury Public Affairs LLC	6/8/2017 12:00:00 AM	4468.58	CTB	In-kind contribution for mailer expense; Laura Herrera; Huntington Park, City Council								132250.32		
+2173230	0	338	EXP3211	E	Mercury Public Affairs LLC	6/8/2017 12:00:00 AM	4468.58	CTB	In-kind contribution for mailer expense; Valentin Amezquita; Huntington Park, City Council								132250.32		
+2173230	0	339	EXP3213	E	Mercury Public Affairs LLC	6/8/2017 12:00:00 AM	7413.25	CTB	In-kind contribution for mailer expense; Laura Herrera; Huntington Park, City Council								132250.32		
+2173230	0	34	PDT922	D	Kelly Gonez 2017	2/14/2017 12:00:00 AM	10000	IND	CNS	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	340	EXP3215	E	Mercury Public Affairs LLC	6/8/2017 12:00:00 AM	7413.25	CTB	In-kind contribution for mailer expenses; Valentin Amezquita; Huntington Park City Council								132250.32		
+2173230	0	341	EXP3217	E	Mercury Public Affairs LLC	6/8/2017 12:00:00 AM	7738.35	IND	LIT; Support; Al Rios; South Gate City Council								132250.32		
+2173230	0	342	EXP3219	E	Mercury Public Affairs LLC	6/8/2017 12:00:00 AM	7738.36	IND	LIT; Support; Carmen Avalos; South Gate City Clerk								132250.32		
+2173230	0	343	EXP3221	E	Mercury Public Affairs LLC	6/8/2017 12:00:00 AM	136.76	IND	LIT; Support; Al Rios; South Gate City Council								132250.32		
+2173230	0	344	EXP3223	E	Mercury Public Affairs LLC	6/8/2017 12:00:00 AM	136.75	IND	LIT; Support; Carmen Avalos; South Gate City Clerk								132250.32		
+2173230	0	345	EXP3200	E	Parent Teacher Alliance	6/8/2017 12:00:00 AM	100000	CTB									5075884.58		
+2173230	0	346	EXP3226	E	Bell, McAndrews and Hiltachk, LLP	6/15/2017 12:00:00 AM	10628.40	CTB									49451.77		
+2173230	0	347	EXP3225	E	John Waddell & Co., CPAs	6/15/2017 12:00:00 AM	2190	PRO									2190		
+2173230	0	348	EXP3227	E	California Charter Schools Association Advocates	6/27/2017 12:00:00 AM	55.42	IND	WEB; Support; Mark Wyland; SD Co BOE D7								21425.69		
+2173230	0	349	EXP3229	E	California Charter Schools Association Advocates	6/27/2017 12:00:00 AM	54.07	IND	WEB; Support; Paulette Donnellon; SD Co BOE D4								21425.69		
+2173230	0	35	PDT923	D	Kelly Gonez 2017	2/14/2017 12:00:00 AM	25219.14	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	350	EXP3231	E	California Charter Schools Association Advocates	6/27/2017 12:00:00 AM	54.07	IND	WEB; Support; Jerry Rindone; SD Co BOE D2								21425.69		
+2173230	0	351	EXP3233	E	California Charter Schools Association Advocates	6/27/2017 12:00:00 AM	56.73	IND	WEB; Support; Mark Powell; SD Co BOE D1								21425.69		
+2173230	0	352	EXP3235	E	California Charter Schools Association Advocates	6/27/2017 12:00:00 AM	54.07	IND	WEB; Support; Jerry Rindone; SD Co BOE D2								21425.69		
+2173230	0	353	EXP3237	E	California Charter Schools Association Advocates	6/27/2017 12:00:00 AM	56.73	IND	WEB; Support; Mark Powell; SD Co BOE D1								21425.69		
+2173230	0	354	EXP3239	E	California Charter Schools Association Advocates	6/27/2017 12:00:00 AM	54.07	IND	WEB; Support; Paulette Donnellon; SD Co BOE D4								21425.69		
+2173230	0	355	EXP3241	E	California Charter Schools Association Advocates	6/27/2017 12:00:00 AM	55.42	IND	WEB; Support; Mark Wyland; SD Co BOE D7								21425.69		
+2173230	0	356	EXP3243	E	California Charter Schools Association Advocates	6/27/2017 12:00:00 AM	50	IND	WEB; Support; Mark Wyland; SD Co BOE D5								21425.69		
+2173230	0	357	EXP3245	E	California Charter Schools Association Advocates	6/27/2017 12:00:00 AM	56.73	IND	WEB; Support; Mark Powell; SD Co BOE D1								21425.69		
+2173230	0	358	EXP3247	E	California Charter Schools Association Advocates	6/27/2017 12:00:00 AM	54.06	IND	WEB; Support; Jerry Rindone; SD Co BOE D2								21425.69		
+2173230	0	359	EXP3249	E	California Charter Schools Association Advocates	6/27/2017 12:00:00 AM	54.06	IND	WEB; Support; Paulette Donnellon; SD Co BOE D4								21425.69		
+2173230	0	36	PDT928	D	Laura Herrera for City Council 2017	2/14/2017 12:00:00 AM	2301.87	IKD		Laura Herrera			Huntington Park		S		36493.80	CCM	
+2173230	0	360	EXP3251	E	California Charter Schools Association Advocates	6/27/2017 12:00:00 AM	56.73	IND	WEB; Support; Mark Powell; SD Co BOE D1								21425.69		
+2173230	0	361	EXP3253	E	California Charter Schools Association Advocates	6/27/2017 12:00:00 AM	55.41	IND	WEB; Support; Mark Wyland; SD Co BOE D7								21425.69		
+2173230	0	362	EXP3255	E	California Charter Schools Association Advocates	6/27/2017 12:00:00 AM	54.06	IND	WEB; Support; Paulette Donnellon; SD Co BOE D4								21425.69		
+2173230	0	363	EXP3257	E	California Charter Schools Association Advocates	6/27/2017 12:00:00 AM	54.06	IND	WEB; Support; Jerry Rindone; SD Co BOE D2								21425.69		
+2173230	0	364	EXP3259	E	Parent Teacher Alliance	6/29/2017 12:00:00 AM	25000	CTB									5075884.58		
+2173230	0	365	PDT941	G	United States Postal Service	2/24/2017 12:00:00 AM	6624.73	POS									26498.92		
+2173230	0	366	PDT942	G	United States Postal Service	2/25/2017 12:00:00 AM	6624.73	POS									26498.92		
+2173230	0	367	EDT851	G	United States Postal Service	2/28/2017 12:00:00 AM	6624.73	POS									26498.92		
+2173230	0	368	EDT852	G	United States Postal Service	2/28/2017 12:00:00 AM	6624.73	POS									26498.92		
+2173230	0	369	PDT899	G	Political Data, Inc.	1/19/2017 12:00:00 AM	2000	OFC									39344.76		
+2173230	0	37	PDT921	D	Monica Garcia 2017	2/14/2017 12:00:00 AM	13424.95	IND	LIT	Monica Garcia		School Board	Los Angeles USD	02	S		152038.03	OTH	
+2173230	0	370	PDT979	G	Political Data, Inc.	2/27/2017 12:00:00 AM	8450	OFC									39344.76		
+2173230	0	371	PDT974	G	Political Data, Inc.	2/28/2017 12:00:00 AM	500	OFC									39344.76		
+2173230	0	372	PDT975	G	Political Data, Inc.	2/28/2017 12:00:00 AM	500	OFC									39344.76		
+2173230	0	373	PDT980	G	Political Data, Inc.	2/28/2017 12:00:00 AM	5100	OFC									39344.76		
+2173230	0	374	PDT1003	G	Hotels.com LP	2/28/2017 12:00:00 AM	4364.13	TRS									4364.13		
+2173230	0	375	PDT1005	G	Office Depot	2/28/2017 12:00:00 AM	410.40	OFC									410.40		
+2173230	0	376	PDT1004	G	Political Data, Inc.	2/28/2017 12:00:00 AM	394.76	SAL									39344.76		
+2173230	0	377	NON2954	G	Quality Inn & Suites	2/28/2017 12:00:00 AM	214.18	TRS									0		
+2173230	0	378	NON2955	G	Rodeway Inn South Gate	2/28/2017 12:00:00 AM	385.96	TRS									0		
+2173230	0	379	NON2953	G	Sea Rock Inn - Los Angeles	2/28/2017 12:00:00 AM	3763.99	TRS									0		
+2173230	0	38	EXP2799	D	Parent Teacher Alliance	2/15/2017 12:00:00 AM	100000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	0	380	PDT1107	G	Continental Colorcraft	2/14/2017 12:00:00 AM	67581.76	LIT									135163.52		
+2173230	0	381	PDT1108	G	Insource Print & Design	2/14/2017 12:00:00 AM	18246.90	LIT									68834.87		
+2173230	0	382	PDT1109	G	SpanishOne	2/14/2017 12:00:00 AM	2000	LIT									17892		
+2173230	0	383	PDT1110	G	United States Postal Service	2/14/2017 12:00:00 AM	121681.21	POS									204475.89		
+2173230	0	384	PDT1106	G	Continental Colorcraft	3/3/2017 12:00:00 AM	67581.76	LIT									135163.52		
+2173230	0	385	PDT1105	G	Insource Print & Design	3/3/2017 12:00:00 AM	18246.90	LIT									68834.87		
+2173230	0	386	PDT1104	G	SpanishOne	3/3/2017 12:00:00 AM	1500	LIT									17892		
+2173230	0	387	PDT1103	G	United States Postal Service	3/3/2017 12:00:00 AM	82794.68	POS									204475.89		
+2173230	0	388	EDT885	G	Los Angeles Times	4/21/2017 12:00:00 AM	11075.78	PRT									42114.96		
+2173230	0	389	PDT1026	G	Los Angeles Daily News	4/30/2017 12:00:00 AM	6930	PRT									25215		
+2173230	0	39	PDT957	D	Committee to Re-Elect Valentin P. Amezquita for City Council 2017	2/16/2017 12:00:00 AM	4468.58	IKD		Valentin P. Amezquita			Huntington Park		S		36493.80	CCM	
+2173230	0	390	PDT1044	G	Los Angeles Daily News	5/7/2017 12:00:00 AM	7130	PRT									25215		
+2173230	0	391	PDT1043	G	Los Angeles Times	5/7/2017 12:00:00 AM	10937.09	PRT									42114.96		
+2173230	0	392	PDT1064	G	Los Angeles Daily News	5/14/2017 12:00:00 AM	11155	PRT									25215		
+2173230	0	393	PDT1065	G	Los Angeles Times	5/14/2017 12:00:00 AM	20102.09	PRT									42114.96		
+2173230	0	394	EDT846	G	Our California Latino Voters Guide	2/10/2017 12:00:00 AM	2200		Slate Mailer								2200		
+2173230	0	395	EDT827	G	Voter Guide Slate Cards	2/10/2017 12:00:00 AM	6100		Slate Mailer								6100		
+2173230	0	396	PDT1100	G	Cobalt Creative	5/4/2017 12:00:00 AM	21729.48	LIT									77181.02		
+2173230	0	397	PDT1101	G	Insource Print & Design	5/4/2017 12:00:00 AM	9782.81	LIT									68834.87		
+2173230	0	398	PDT1102	G	SpanishOne	5/4/2017 12:00:00 AM	1000	LIT									17892		
+2173230	0	399	PDT1099	G	United States Postal Service	5/4/2017 12:00:00 AM	43601.31	POS									78102.87		
+2173230	0	4	PDT898	D	Committee to Re-Elect Valentin P. Amezquita for City Council 2017	1/19/2017 12:00:00 AM	2000	IKD		Valentin P. Amezquita			Huntington Park		S		36493.80	CCM	
+2173230	0	40	PDT930	D	Kelly Gonez 2017	2/16/2017 12:00:00 AM	24110.38	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	400	PDT1096	G	Cobalt Creative	5/11/2017 12:00:00 AM	17578.91	LIT									77181.02		
+2173230	0	401	PDT1098	G	Insource Print & Design	5/11/2017 12:00:00 AM	8213.11	LIT									68834.87		
+2173230	0	402	PDT1097	G	SpanishOne	5/11/2017 12:00:00 AM	950	LIT									17892		
+2173230	0	403	PDT1095	G	United States Postal Service	5/11/2017 12:00:00 AM	34501.56	POS									78102.87		
+2173230	0	404	PDT915	G	JPM+M, Inc.	1/20/2017 12:00:00 AM	10479.42		CNS, TRS								1989589.48		
+2173230	0	405	PDT917	G	West Coast Public Affairs	2/10/2017 12:00:00 AM	22347.63	LIT									239528.43		
+2173230	0	406	PDT1056	G	Sadler Strategic Media, Inc.	5/11/2017 12:00:00 AM	20000	RAD									898200		
+2173230	0	407	PDT948	G	Dawn Dais Designs	2/24/2017 12:00:00 AM	780	LIT									3090		
+2173230	0	408	PDT952	G	Dawn Dais Designs	2/24/2017 12:00:00 AM	750	LIT									3090		
+2173230	0	409	PDT949	G	Siciliani	2/24/2017 12:00:00 AM	2092	LIT									8368		
+2173230	0	41	PDT954	D	Laura Herrera for City Council 2017	2/16/2017 12:00:00 AM	4468.58	IKD		Laura Herrera			Huntington Park		S		36493.80	CCM	
+2173230	0	410	PDT953	G	Siciliani	2/24/2017 12:00:00 AM	2092	LIT									8368		
+2173230	0	411	PDT950	G	United States Postal Service	2/24/2017 12:00:00 AM	699.56	POS									2798.24		
+2173230	0	412	PDT951	G	United States Postal Service	2/24/2017 12:00:00 AM	699.56	POS									2798.24		
+2173230	0	413	PDT992	G	Dawn Dais Designs	2/28/2017 12:00:00 AM	780	LIT									3090		
+2173230	0	414	PDT996	G	Dawn Dais Designs	2/28/2017 12:00:00 AM	780	LIT									3090		
+2173230	0	415	PDT993	G	Siciliani	2/28/2017 12:00:00 AM	2092	LIT									8368		
+2173230	0	416	PDT997	G	Siciliani	2/28/2017 12:00:00 AM	2092	LIT									8368		
+2173230	0	417	PDT994	G	United States Postal Service	2/28/2017 12:00:00 AM	699.56	POS									2798.24		
+2173230	0	418	PDT995	G	United States Postal Service	2/28/2017 12:00:00 AM	699.56	POS									2798.24		
+2173230	0	419	PDT1088	G	Cobalt Creative	4/12/2017 12:00:00 AM	15253.88	LIT									77181.02		
+2173230	0	42	PDT956	D	Committee to Re-Elect Valentin P. Amezquita for City Council 2017	2/17/2017 12:00:00 AM	3551.87	IKD		Valentin P. Amezquita			Huntington Park		S		36493.80	CCM	
+2173230	0	420	PDT1089	G	Insource Print & Design	4/12/2017 12:00:00 AM	5147.14	LIT									68834.87		
+2173230	0	421	PDT1090	G	SpanishOne	4/12/2017 12:00:00 AM	1500	LIT									17892		
+2173230	0	422	PDT1087	G	United States Postal Service	4/12/2017 12:00:00 AM	35455.21	POS									83807.61		
+2173230	0	423	PDT1083	G	Cobalt Creative	4/18/2017 12:00:00 AM	9937.37	LIT									77181.02		
+2173230	0	424	PDT1085	G	Insource Print & Design	4/18/2017 12:00:00 AM	3795.27	LIT									68834.87		
+2173230	0	425	PDT1086	G	SpanishOne	4/18/2017 12:00:00 AM	1000	LIT									17892		
+2173230	0	426	PDT1084	G	United States Postal Service	4/18/2017 12:00:00 AM	19652.54	POS									83807.61		
+2173230	0	427	PDT1093	G	Cobalt Creative	5/5/2017 12:00:00 AM	12681.38	LIT									77181.02		
+2173230	0	428	PDT1092	G	Insource Print & Design	5/5/2017 12:00:00 AM	5402.74	LIT									68834.87		
+2173230	0	429	PDT1091	G	SpanishOne	5/5/2017 12:00:00 AM	500	LIT									17892		
+2173230	0	43	EDT836	D	Kelly Gonez 2017	2/17/2017 12:00:00 AM	250	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	430	PDT1094	G	United States Postal Service	5/5/2017 12:00:00 AM	28699.86	POS									83807.61		
+2173230	0	431	EDT916	G	CBS-Radio	5/1/2017 12:00:00 AM	9520	RAD									14620		
+2173230	0	432	EDT896	G	KLVE-FM	5/1/2017 12:00:00 AM	22057.50	RAD									43477.50		
+2173230	0	433	EDT915	G	KOST-FM	5/1/2017 12:00:00 AM	7480	RAD									12580		
+2173230	0	434	EDT897	G	KRCD-FM	5/1/2017 12:00:00 AM	20400	RAD									20400		
+2173230	0	435	EDT912	G	KSCA-FM	5/1/2017 12:00:00 AM	18700	RAD									18700		
+2173230	0	436	EDT898	G	KXOS-FM	5/1/2017 12:00:00 AM	8330	RAD									16660		
+2173230	0	437	EDT909	G	KBUE-FM	5/5/2017 12:00:00 AM	10200	RAD									10200		
+2173230	0	438	EDT907	G	KEIB-AM	5/5/2017 12:00:00 AM	6800	RAD									6800		
+2173230	0	439	EDT906	G	KFI-AM	5/5/2017 12:00:00 AM	42500	RAD									42500		
+2173230	0	44	PDT955	D	Laura Herrera for City Council 2017	2/17/2017 12:00:00 AM	3551.88	IKD		Laura Herrera			Huntington Park		S		36493.80	CCM	
+2173230	0	440	EDT910	G	KLVE-FM	5/5/2017 12:00:00 AM	21420	RAD									43477.50		
+2173230	0	441	EDT908	G	KXOS-FM	5/5/2017 12:00:00 AM	8330	RAD									16660		
+2173230	0	442	EDT926	G	KCBS-TV	5/8/2017 12:00:00 AM	54136.50	TEL									87907		
+2173230	0	443	EDT925	G	Time Warner Cable Media	5/8/2017 12:00:00 AM	43462.20	TEL									43462.20		
+2173230	0	444	EDT917	G	KABC-TV	5/9/2017 12:00:00 AM	54030.25	TEL									152770.50		
+2173230	0	445	EDT918	G	KCAL-TV	5/9/2017 12:00:00 AM	17021.25	TEL									41548		
+2173230	0	446	EDT919	G	KCBS-TV	5/9/2017 12:00:00 AM	33770.50	TEL									87907		
+2173230	0	447	EDT920	G	KDOC-TV	5/9/2017 12:00:00 AM	2550	TEL									6162.50		
+2173230	0	448	EDT921	G	KNBC-TV	5/9/2017 12:00:00 AM	37803.75	TEL									123607		
+2173230	0	449	EDT924	G	KNBC-TV	5/9/2017 12:00:00 AM	11050	TEL									123607		
+2173230	0	45	PDT931	D	Kelly Gonez 2017	2/18/2017 12:00:00 AM	32237.75	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	450	EDT922	G	KTLA-TV	5/9/2017 12:00:00 AM	13808.25	TEL									39168		
+2173230	0	451	EDT923	G	KTTV-TV	5/9/2017 12:00:00 AM	14790	TEL									18572.50		
+2173230	0	452	EDT927	G	KABC-TV	5/10/2017 12:00:00 AM	98740.25	TEL									152770.50		
+2173230	0	453	EDT928	G	KCAL-TV	5/10/2017 12:00:00 AM	24526.75	TEL									41548		
+2173230	0	454	EDT929	G	KDOC-TV	5/10/2017 12:00:00 AM	3612.50	TEL									6162.50		
+2173230	0	455	EDT930	G	KNBC-TV	5/10/2017 12:00:00 AM	74753.25	TEL									123607		
+2173230	0	456	EDT931	G	KTLA-TV	5/10/2017 12:00:00 AM	25359.75	TEL									39168		
+2173230	0	457	EDT932	G	KTTV-TV	5/10/2017 12:00:00 AM	3782.50	TEL									18572.50		
+2173230	0	458	EDT914	G	CBS-Radio	5/12/2017 12:00:00 AM	5100	RAD									14620		
+2173230	0	459	EDT913	G	KOST-FM	5/12/2017 12:00:00 AM	5100	RAD									12580		
+2173230	0	46	PDT932	D	Monica Garcia 2017	2/18/2017 12:00:00 AM	10563.61	IND	LIT	Monica Garcia		School Board	Los Angeles USD	02	S		152038.03	OTH	
+2173230	0	460	NON2783	G	Grace	2/2/2017 12:00:00 AM	1262.60	WEB									0		
+2173230	0	461	NON2784	G	Hoyle	2/2/2017 12:00:00 AM	1388.86	WEB									0		
+2173230	0	462	NON2830	G	Grace	2/22/2017 12:00:00 AM	1325.73	WEB									0		
+2173230	0	463	NON2831	G	Hoyle	2/22/2017 12:00:00 AM	1325.73	WEB									0		
+2173230	0	464	NON2979	G	Gonglewski	3/24/2017 12:00:00 AM	1515.12	WEB									0		
+2173230	0	465	NON2980	G	Hoyle	3/24/2017 12:00:00 AM	833.32	WEB									0		
+2173230	0	466	NON2997	G	Galindo	4/14/2017 12:00:00 AM	833.32	WEB									0		
+2173230	0	467	NON2996	G	Hoyle	4/14/2017 12:00:00 AM	1666.64	WEB									0		
+2173230	0	468	NON3038	G	Galindo	4/28/2017 12:00:00 AM	1176.06	WEB									0		
+2173230	0	469	NON3039	G	Hoyle	4/28/2017 12:00:00 AM	522.50	WEB									0		
+2173230	0	47	EDT838	D	Kelly Gonez 2017	2/22/2017 12:00:00 AM	7661.76	IND	WEB	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	470	NON3182	G	Galindo	5/8/2017 12:00:00 AM	356.28	RAD									0		
+2173230	0	471	NON3186	G	Grace	5/8/2017 12:00:00 AM	3301.06	RAD									0		
+2173230	0	472	NON3183	G	Hoyle	5/8/2017 12:00:00 AM	522.50	RAD									0		
+2173230	0	473	NON3184	G	Stevens	5/8/2017 12:00:00 AM	323.89	RAD									0		
+2173230	0	474	NON3181	G	Galindo	5/12/2017 12:00:00 AM	356.28	RAD									0		
+2173230	0	475	NON3179	G	Grace	5/12/2017 12:00:00 AM	323.89	RAD									0		
+2173230	0	476	NON3180	G	Hoyle	5/12/2017 12:00:00 AM	522.50	RAD									0		
+2173230	0	477	NON3185	G	Stevens	5/12/2017 12:00:00 AM	323.89	RAD									0		
+2173230	0	478	EDT821	G	DSPolitical LLC	2/2/2017 12:00:00 AM	52659.02	WEB									204085.60		
+2173230	0	479	EDT823	G	Moira Studio	2/2/2017 12:00:00 AM	2312.50	WEB									11312.50		
+2173230	0	48	EDT845	D	Kelly Gonez 2017	2/22/2017 12:00:00 AM	8300	IND	Slate Mailers	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	480	EDT822	G	Shine Creative	2/2/2017 12:00:00 AM	2935	WEB									22330		
+2173230	0	481	EDT825	G	SpanishOne	2/2/2017 12:00:00 AM	598	WEB									17892		
+2173230	0	482	EDT824	G	Talent Paymaster	2/2/2017 12:00:00 AM	3966.46	WEB									28621.31		
+2173230	0	483	EDT841	G	Baker Sound Studios, Inc.	2/22/2017 12:00:00 AM	384.80	WEB									2308.80		
+2173230	0	484	EDT842	G	Farias Productions	2/22/2017 12:00:00 AM	350	WEB									1400		
+2173230	0	485	EDT840	G	Moira Studio	2/22/2017 12:00:00 AM	2562.50	WEB									11312.50		
+2173230	0	486	EDT839	G	Shine Creative	2/22/2017 12:00:00 AM	7300	WEB									22330		
+2173230	0	487	EDT844	G	SpanishOne	2/22/2017 12:00:00 AM	598	WEB									17892		
+2173230	0	488	EDT843	G	Talent Paymaster	2/22/2017 12:00:00 AM	3966.46	WEB									28621.31		
+2173230	0	489	EDT858	G	Baker Sound Studios, Inc.	2/24/2017 12:00:00 AM	384.80	WEB									2308.80		
+2173230	0	49	PDT936	D	Kelly Gonez 2017	2/22/2017 12:00:00 AM	35850	IND	POL	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	490	EDT859	G	Capricorn Studios	2/24/2017 12:00:00 AM	125	WEB									125		
+2173230	0	491	EDT853	G	DSPolitical LLC	2/24/2017 12:00:00 AM	33029.10	WEB									204085.60		
+2173230	0	492	EDT860	G	Loyal LLC	2/24/2017 12:00:00 AM	400	WEB									800		
+2173230	0	493	EDT855	G	Moira Studio	2/24/2017 12:00:00 AM	2187.50	WEB									11312.50		
+2173230	0	494	EDT854	G	Shine Creative	2/24/2017 12:00:00 AM	1000	WEB									22330		
+2173230	0	495	EDT857	G	SpanishOne	2/24/2017 12:00:00 AM	822.50	WEB									17892		
+2173230	0	496	EDT856	G	Talent Paymaster	2/24/2017 12:00:00 AM	1340.18	WEB									28621.31		
+2173230	0	497	EDT871	G	Baker Sound Studios, Inc.	3/24/2017 12:00:00 AM	384.80	WEB									2308.80		
+2173230	0	498	EDT866	G	DSPolitical LLC	3/24/2017 12:00:00 AM	97313.84	WEB									204085.60		
+2173230	0	499	EDT872	G	Farias Productions	3/24/2017 12:00:00 AM	350	WEB									1400		
+2173230	0	5	PDT897	D	Laura Herrera for City Council 2017	1/19/2017 12:00:00 AM	2000	IKD		Laura Herrera			Huntington Park		S		36493.80	CCM	
+2173230	0	50	PDT937	D	Kelly Gonez 2017	2/22/2017 12:00:00 AM	18544.82	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	500	EDT873	G	Getty Images	3/24/2017 12:00:00 AM	396.56	WEB									793.12		
+2173230	0	501	EDT868	G	Moira Studio	3/24/2017 12:00:00 AM	1187.50	WEB									11312.50		
+2173230	0	502	EDT867	G	Shine Creative	3/24/2017 12:00:00 AM	6620	WEB									22330		
+2173230	0	503	EDT870	G	SpanishOne	3/24/2017 12:00:00 AM	1285.50	WEB									17892		
+2173230	0	504	EDT869	G	Talent Paymaster	3/24/2017 12:00:00 AM	3504.86	WEB									28621.31		
+2173230	0	505	EDT880	G	Dissolve	4/14/2017 12:00:00 AM	796	WEB									796		
+2173230	0	506	EDT878	G	Farias Productions	4/14/2017 12:00:00 AM	350	WEB									1400		
+2173230	0	507	EDT881	G	Georgetown Post	4/14/2017 12:00:00 AM	2006.13	WEB									12021.27		
+2173230	0	508	EDT879	G	Getty Images	4/14/2017 12:00:00 AM	396.56	WEB									793.12		
+2173230	0	509	EDT875	G	Moira Studio	4/14/2017 12:00:00 AM	3062.50	WEB									11312.50		
+2173230	0	51	EXP2821	D	Parent Teacher Alliance	2/22/2017 12:00:00 AM	300000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	0	510	EDT877	G	SpanishOne	4/14/2017 12:00:00 AM	1285.50	WEB									17892		
+2173230	0	511	EDT876	G	Talent Paymaster	4/14/2017 12:00:00 AM	3764.70	WEB									28621.31		
+2173230	0	512	EDT894	G	Dave & Dave	4/28/2017 12:00:00 AM	250	WEB									375		
+2173230	0	513	EDT889	G	DSPolitical LLC	4/28/2017 12:00:00 AM	20083.64	WEB									204085.60		
+2173230	0	514	EDT892	G	Loyal LLC	4/28/2017 12:00:00 AM	400	WEB									800		
+2173230	0	515	EDT891	G	Shine Creative	4/28/2017 12:00:00 AM	2075	WEB									22330		
+2173230	0	516	EDT893	G	SpanishOne	4/28/2017 12:00:00 AM	1285.50	WEB									17892		
+2173230	0	517	EDT890	G	Talent Paymaster	4/28/2017 12:00:00 AM	2557.85	WEB									28621.31		
+2173230	0	518	EDT895	G	Tono Studios	4/28/2017 12:00:00 AM	425	WEB									850		
+2173230	0	519	PDT1078	G	Baker Sound Studios, Inc.	5/8/2017 12:00:00 AM	769.60	RAD									2308.80		
+2173230	0	52	PDT945	D	Committee to Re-Elect Valentin P. Amezquita for City Council 2017	2/24/2017 12:00:00 AM	3075.02	IKD		Valentin P. Amezquita			Huntington Park		S		36493.80	CCM	
+2173230	0	520	PDT1076	G	Dave & Dave	5/8/2017 12:00:00 AM	125	RAD									375		
+2173230	0	521	PDT1081	G	Extreme Reach	5/8/2017 12:00:00 AM	2700	POS									2830		
+2173230	0	522	PDT1075	G	Georgetown Post	5/8/2017 12:00:00 AM	8721.26	RAD									12021.27		
+2173230	0	523	PDT1074	G	Shine Creative	5/8/2017 12:00:00 AM	1200	RAD									22330		
+2173230	0	524	PDT1080	G	SpanishOne	5/8/2017 12:00:00 AM	1783.50	RAD									17892		
+2173230	0	525	PDT1079	G	Talent Paymaster	5/8/2017 12:00:00 AM	7235.49	RAD									28621.31		
+2173230	0	526	PDT1077	G	Tono Studios	5/8/2017 12:00:00 AM	425	RAD									850		
+2173230	0	527	PDT1069	G	Baker Sound Studios, Inc.	5/12/2017 12:00:00 AM	384.80	RAD									2308.80		
+2173230	0	528	PDT1073	G	DSPolitical LLC	5/12/2017 12:00:00 AM	1000	RAD									204085.60		
+2173230	0	529	PDT1082	G	Extreme Reach	5/12/2017 12:00:00 AM	130	POS									2830		
+2173230	0	53	PDT946	D	Committee to Re-Elect Valentin P. Amezquita for City Council 2017	2/24/2017 12:00:00 AM	4182.04	IKD		Valentin P. Amezquita			Huntington Park		S		36493.80	CCM	
+2173230	0	530	PDT1070	G	Farias Productions	5/12/2017 12:00:00 AM	350	RAD									1400		
+2173230	0	531	PDT1067	G	Georgetown Post	5/12/2017 12:00:00 AM	1293.88	RAD									12021.27		
+2173230	0	532	PDT1068	G	Shine Creative	5/12/2017 12:00:00 AM	1200	RAD									22330		
+2173230	0	533	PDT1072	G	SpanishOne	5/12/2017 12:00:00 AM	1783.50	RAD									17892		
+2173230	0	534	PDT1071	G	Talent Paymaster	5/12/2017 12:00:00 AM	2285.31	RAD									28621.31		
+2173230	0	535	NON2789	G	Red Printing & Mail	2/10/2017 12:00:00 AM	9768.19	LIT									50185.10		
+2173230	0	536	NON2790	G	United States Postal Service	2/10/2017 12:00:00 AM	10547.84	POS									48909.30		
+2173230	0	537	PDT927	G	Red Printing & Mail	2/13/2017 12:00:00 AM	9768.19	LIT									50185.10		
+2173230	0	538	PDT926	G	United States Postal Service	2/13/2017 12:00:00 AM	10547.84	POS									48909.30		
+2173230	0	539	PDT924	G	Red Printing & Mail	2/14/2017 12:00:00 AM	5969.55	LIT									50185.10		
+2173230	0	54	PDT939	D	Imelda Padilla 2017	2/24/2017 12:00:00 AM	14406.73	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	0	540	PDT925	G	United States Postal Service	2/14/2017 12:00:00 AM	6234.95	POS									48909.30		
+2173230	0	541	PDT933	G	Red Printing & Mail	2/18/2017 12:00:00 AM	4807.43	LIT									50185.10		
+2173230	0	542	PDT934	G	United States Postal Service	2/18/2017 12:00:00 AM	4795.88	POS									48909.30		
+2173230	0	543	PDT963	G	Red Printing & Mail	2/28/2017 12:00:00 AM	5969.55	LIT									50185.10		
+2173230	0	544	PDT966	G	Red Printing & Mail	2/28/2017 12:00:00 AM	9768.19	LIT									50185.10		
+2173230	0	545	PDT967	G	Red Printing & Mail	2/28/2017 12:00:00 AM	9768.19	LIT									50185.10		
+2173230	0	546	PDT964	G	United States Postal Service	2/28/2017 12:00:00 AM	6234.95	POS									48909.30		
+2173230	0	547	PDT965	G	United States Postal Service	2/28/2017 12:00:00 AM	10547.84	POS									48909.30		
+2173230	0	548	PDT968	G	United States Postal Service	2/28/2017 12:00:00 AM	10547.84	POS									48909.30		
+2173230	0	549	PDT1002	G	Red Printing & Mail	3/6/2017 12:00:00 AM	4134	CMP									50185.10		
+2173230	0	55	PDT938	D	Kelly Gonez 2017	2/24/2017 12:00:00 AM	18544.82	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	56	PDT944	D	Laura Herrera for City Council 2017	2/24/2017 12:00:00 AM	3075.01	IKD		Laura Herrera			Huntington Park		S		36493.80	CCM	
+2173230	0	57	PDT947	D	Laura Herrera for City Council 2017	2/24/2017 12:00:00 AM	4182.04	IKD		Laura Herrera			Huntington Park		S		36493.80	CCM	
+2173230	0	58	PDT940	D	Imelda Padilla 2017	2/25/2017 12:00:00 AM	14406.73	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	0	59	PDT943	D	Kelly Gonez 2017	2/25/2017 12:00:00 AM	19205.91	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	6	PDT900	D	Patty Lopez 2017	1/20/2017 12:00:00 AM	27400	IND	POL	Patty Lopez		School Board	Los Angeles USD	06	O		139634.99	OTH	
+2173230	0	60	EDT848	D	Imelda Padilla 2017	2/27/2017 12:00:00 AM	54245.13	IND	WEB	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	0	61	EDT849	D	Imelda Padilla 2017	2/27/2017 12:00:00 AM	14406.73	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	0	62	PDT978	D	Imelda Padilla 2017	2/27/2017 12:00:00 AM	8450	IND	OFC	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	0	63	PDT977	D	Kelly Gonez 2017	2/27/2017 12:00:00 AM	8333.06	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	64	PDT981	D	Al Rios 2017	2/28/2017 12:00:00 AM	14158.31	IND	SAL	Al Rios			South Gate		S		22033.42	CCM	
+2173230	0	65	PDT982	D	Carmen Avalos 2017	2/28/2017 12:00:00 AM	14158.32	IND	SAL	Carmen Avalos		City Clerk	South Gate		S		22033.43	OTH	
+2173230	0	66	PDT969	D	Committee to Re-Elect Valentin P. Amezquita for City Council 2017	2/28/2017 12:00:00 AM	500	IKD		Valentin P. Amezquita			Huntington Park		S		36493.80	CCM	
+2173230	0	67	PDT973	D	Committee to Re-Elect Valentin P. Amezquita for City Council 2017	2/28/2017 12:00:00 AM	6699.29	IKD		Valentin P. Amezquita			Huntington Park		S		36493.80	CCM	
+2173230	0	68	EDT850	D	Imelda Padilla 2017	2/28/2017 12:00:00 AM	14406.73	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	0	69	PDT970	D	Laura Herrera for City Council 2017	2/28/2017 12:00:00 AM	500	IKD		Laura Herrera			Huntington Park		S		36493.80	CCM	
+2173230	0	7	PDT901	D	Patty Lopez 2017	1/20/2017 12:00:00 AM	11287.40	IND	LIT	Patty Lopez		School Board	Los Angeles USD	06	O		139634.99	OTH	
+2173230	0	70	PDT971	D	Laura Herrera for City Council 2017	2/28/2017 12:00:00 AM	6699.29	IKD		Laura Herrera			Huntington Park		S		36493.80	CCM	
+2173230	0	71	EDT847	D	Monica Garcia 2017	2/28/2017 12:00:00 AM	16000	IND	POL	Monica Garcia		School Board	Los Angeles USD	02	S		152038.03	OTH	
+2173230	0	72	PDT960	D	Monica Garcia 2017	2/28/2017 12:00:00 AM	13424.95	IND	LIT	Monica Garcia		School Board	Los Angeles USD	02	S		152038.03	OTH	
+2173230	0	73	PDT961	D	Monica Garcia 2017	2/28/2017 12:00:00 AM	22347.63	IND	LIT	Monica Garcia		School Board	Los Angeles USD	02	S		152038.03	OTH	
+2173230	0	74	PDT976	D	Monica Garcia 2017	2/28/2017 12:00:00 AM	5100	IND	OFC	Monica Garcia		School Board	Los Angeles USD	02	S		152038.03	OTH	
+2173230	0	75	EXP2851	D	Parent Teacher Alliance	2/28/2017 12:00:00 AM	300000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	0	76	PDT984	D	Al Rios 2017	3/1/2017 12:00:00 AM	7875.11	IND	LIT	Al Rios			South Gate		S		22033.42	CCM	
+2173230	0	77	PDT983	D	Carmen Avalos 2017	3/1/2017 12:00:00 AM	7875.11	IND	LIT	Carmen Avalos		City Clerk	South Gate		S		22033.43	OTH	
+2173230	0	78	PDT985	D	Kelly Gonez 2017	3/1/2017 12:00:00 AM	12931.17	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	79	PDT962	D	Monica Garcia 2017	3/1/2017 12:00:00 AM	22347.63	IND	LIT	Monica Garcia		School Board	Los Angeles USD	02	S		152038.03	OTH	
+2173230	0	8	PDT903	D	Patty Lopez 2017	1/20/2017 12:00:00 AM	12500	IND	WEB	Patty Lopez		School Board	Los Angeles USD	06	O		139634.99	OTH	
+2173230	0	80	PDT986	D	Imelda Padilla 2017	3/2/2017 12:00:00 AM	13889.55	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	0	81	EXP2898	D	Parent Teacher Alliance	3/2/2017 12:00:00 AM	300000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	0	82	PDT987	D	Patty Lopez 2017	3/2/2017 12:00:00 AM	8497.77	IND	LIT	Patty Lopez		School Board	Los Angeles USD	06	O		139634.99	OTH	
+2173230	0	83	PDT988	D	Patty Lopez 2017	3/2/2017 12:00:00 AM	16059.58	IND	LIT	Patty Lopez		School Board	Los Angeles USD	06	O		139634.99	OTH	
+2173230	0	84	PDT990	D	Kelly Gonez 2017	3/3/2017 12:00:00 AM	10000	IND	CNS	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	85	PDT991	D	Kelly Gonez 2017	3/3/2017 12:00:00 AM	6610	IND	CMP	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	86	EDT861	D	Parent Teacher Alliance	3/3/2017 12:00:00 AM	5522	IKD	In-kind contribution for legal and accounting services and expenses.	Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	0	87	PDT998	D	Monica Garcia 2017	3/6/2017 12:00:00 AM	4134	IND	CMP	Monica Garcia		School Board	Los Angeles USD	02	S		152038.03	OTH	
+2173230	0	88	PDT999	D	Kelly Gonez 2017	3/7/2017 12:00:00 AM	6800	IND	POL	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	89	PDT1000	D	Kelly Gonez 2017	3/7/2017 12:00:00 AM	19500	IND	POL	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	9	PDT914	D	Patty Lopez 2017	1/20/2017 12:00:00 AM	10479.42	IND	CNS, TRS	Patty Lopez		School Board	Los Angeles USD	06	O		139634.99	OTH	
+2173230	0	90	PDT1001	D	Kelly Gonez 2017	3/7/2017 12:00:00 AM	25250	IND	POL	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	91	PDT1006	D	Imelda Padilla 2017	3/25/2017 12:00:00 AM	24505.82	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	0	92	EDT863	D	Kelly Gonez 2017	3/25/2017 12:00:00 AM	140000	IND	WEB	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	93	EDT864	D	Kelly Gonez 2017	3/31/2017 12:00:00 AM	39000	IND	POL	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	94	PDT1007	D	Kelly Gonez 2017	3/31/2017 12:00:00 AM	10260.72	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	95	EXP2961	D	Parent Teacher Alliance	3/31/2017 12:00:00 AM	200000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	0	96	EDT865	D	Kelly Gonez 2017	4/6/2017 12:00:00 AM	36505.08	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	97	PDT1010	D	Kelly Gonez 2017	4/7/2017 12:00:00 AM	11200	IND	OFC	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	0	98	PDT1009	D	Imelda Padilla 2017	4/8/2017 12:00:00 AM	16380.40	IND	LIT (estimate)	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	0	99	PDT1011	D	Kelly Gonez 2017	4/11/2017 12:00:00 AM	10000	IND	CNS	Kelly Gonez		School Board	Los Angeles USD	06	S		2180776.90	OTH	
+2173230	1	1	EDT817	D	Parent Teacher Alliance	1/6/2017 12:00:00 AM	6539.73	IKD	In-kind contribution for legal and accounting services and expenses.	Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	1	10	NON2752	D	Service Employees International Union Local 99 IE PAC (SEIU Local 99 IE PAC)	1/26/2017 12:00:00 AM	6225	IKD		Service Employees International Union Local 99 IE PAC (SEIU Local 99 IE PAC)		County GP IE PAC			S		31225	OTH	
+2173230	1	100	EXP2974	D	Parent Teacher Alliance	4/12/2017 12:00:00 AM	100000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	1	101	PDT1014	D	Kelly Gonez 2017	4/13/2017 12:00:00 AM	6835.81	IND	CMP	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	102	PDT1015	D	Kelly Gonez 2017	4/13/2017 12:00:00 AM	29621.38	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	103	PDT1017	D	Imelda Padilla 2017	4/14/2017 12:00:00 AM	24369.56	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	1	104	EXP2981	D	Parent Teacher Alliance	4/14/2017 12:00:00 AM	100000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	1	105	EXP2988	D	Parent Teacher Alliance	4/14/2017 12:00:00 AM	150000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	1	106	PDT1018	D	Kelly Gonez 2017	4/17/2017 12:00:00 AM	25272.30	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	107	EDT874	D	Imelda Padilla 2017	4/18/2017 12:00:00 AM	47000	IND	WEB	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	1	108	PDT1020	D	Imelda Padilla 2017	4/18/2017 12:00:00 AM	24369.56	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	1	109	PDT1019	D	Kelly Gonez 2017	4/18/2017 12:00:00 AM	3935.70	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	11	EDT818	D	Kelly Gonez 2017	1/27/2017 12:00:00 AM	10000	IND	CNS	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	110	PDT1022	D	Imelda Padilla 2017	4/20/2017 12:00:00 AM	12810.15	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	1	111	EXP3005	D	Parent Teacher Alliance	4/20/2017 12:00:00 AM	200000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	1	112	EDT882	D	Kelly Gonez 2017	4/21/2017 12:00:00 AM	3935.70	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	113	EDT883	D	Kelly Gonez 2017	4/21/2017 12:00:00 AM	29621.38	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	114	PDT1021	D	Kelly Gonez 2017	4/22/2017 12:00:00 AM	3935.70	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	115	PDT1024	D	Kelly Gonez 2017	4/23/2017 12:00:00 AM	7130	IND	PRT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	116	PDT1023	D	Kelly Gonez 2017	4/24/2017 12:00:00 AM	24810.44	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	117	EXP3029	D	Parent Teacher Alliance	4/27/2017 12:00:00 AM	200000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	1	118	PDT1027	D	Imelda Padilla 2017	4/28/2017 12:00:00 AM	18394.74	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	1	119	PDT1049	D	Imelda Padilla 2017	4/29/2017 12:00:00 AM	22610.37	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	1	12	EDT819	D	Kelly Gonez 2017	1/27/2017 12:00:00 AM	22530.20	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	120	EDT887	D	Kelly Gonez 2017	4/30/2017 12:00:00 AM	11075.78	IND	PRT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	121	PDT1025	D	Kelly Gonez 2017	4/30/2017 12:00:00 AM	6930	IND	PRT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	122	PDT1029	D	Kelly Gonez 2017	5/1/2017 12:00:00 AM	10000	IND	CNS	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	123	PDT1030	D	Kelly Gonez 2017	5/1/2017 12:00:00 AM	27581.63	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	124	EDT886	D	Imelda Padilla 2017	5/2/2017 12:00:00 AM	22987.92	IND	WEB	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	1	125	EDT888	D	Imelda Padilla 2017	5/2/2017 12:00:00 AM	90200	IND	RAD	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	1	126	PDT1032	D	Imelda Padilla 2017	5/2/2017 12:00:00 AM	28041.71	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	1	127	PDT1031	D	Kelly Gonez 2017	5/2/2017 12:00:00 AM	24508.71	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	128	PDT1034	D	Imelda Padilla 2017	5/3/2017 12:00:00 AM	23482.79	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	1	129	PDT1033	D	Kelly Gonez 2017	5/3/2017 12:00:00 AM	31996.34	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	13	EXP2750	D	Service Employees International Union Local 99 IE PAC (SEIU Local 99 IE PAC)	1/27/2017 12:00:00 AM	25000	MON		Service Employees International Union Local 99 IE PAC (SEIU Local 99 IE PAC)		County GP IE PAC			S		31225	OTH	
+2173230	1	130	PDT1037	D	Imelda Padilla 2017	5/4/2017 12:00:00 AM	30267.35	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	1	131	PDT1036	D	Kelly Gonez 2017	5/4/2017 12:00:00 AM	28158.67	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	132	EXP3045	D	Parent Teacher Alliance	5/4/2017 12:00:00 AM	200000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	1	133	EDT899	D	Imelda Padilla 2017	5/5/2017 12:00:00 AM	35000	IND	RAD	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	1	134	PDT1039	D	Imelda Padilla 2017	5/5/2017 12:00:00 AM	10274.90	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	1	135	PDT1038	D	Kelly Gonez 2017	5/5/2017 12:00:00 AM	24668.43	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	136	PDT1035	D	Imelda Padilla 2017	5/6/2017 12:00:00 AM	31029.92	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	1	137	PDT1040	D	Kelly Gonez 2017	5/6/2017 12:00:00 AM	18159.29	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	138	PDT1042	D	Kelly Gonez 2017	5/7/2017 12:00:00 AM	18067.09	IND	PRT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	139	PDT1066	D	Imelda Padilla 2017	5/8/2017 12:00:00 AM	25038.70	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	1	14	PDT907	D	Kelly Gonez 2017	2/1/2017 12:00:00 AM	19587.09	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	140	PDT1045	D	Kelly Gonez 2017	5/8/2017 12:00:00 AM	4000	IND	POL	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	141	PDT1046	D	Kelly Gonez 2017	5/8/2017 12:00:00 AM	30775.20	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	142	PDT1052	D	Imelda Padilla 2017	5/9/2017 12:00:00 AM	32257.55	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	1	143	EDT900	D	Kelly Gonez 2017	5/9/2017 12:00:00 AM	100000	IND	TEL	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	144	EDT901	D	Kelly Gonez 2017	5/9/2017 12:00:00 AM	200000	IND	TEL	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	145	EDT902	D	Kelly Gonez 2017	5/9/2017 12:00:00 AM	58000	IND	RAD	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	146	PDT1050	D	Kelly Gonez 2017	5/9/2017 12:00:00 AM	34231.72	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	147	PDT1048	D	Kelly Gonez 2017	5/9/2017 12:00:00 AM	17222.26	IND	RAD	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	148	PDT1051	D	Kelly Gonez 2017	5/9/2017 12:00:00 AM	11229.48	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	149	EXP3068	D	Parent Teacher Alliance	5/9/2017 12:00:00 AM	300000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	1	15	EXP2757	D	Parent Teacher Alliance	2/1/2017 12:00:00 AM	200000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	1	150	EXP3069	D	Parent Teacher Alliance	5/9/2017 12:00:00 AM	700000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	1	151	EDT903	D	Kelly Gonez 2017	5/10/2017 12:00:00 AM	385000	IND	TEL	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	152	PDT1053	D	Kelly Gonez 2017	5/10/2017 12:00:00 AM	21086.79	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	153	PDT1054	D	Kelly Gonez 2017	5/10/2017 12:00:00 AM	22235.32	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	154	PDT1060	D	Imelda Padilla 2017	5/11/2017 12:00:00 AM	21146.67	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	1	155	PDT1057	D	Kelly Gonez 2017	5/11/2017 12:00:00 AM	21352.92	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	156	EDT904	D	Kelly Gonez 2017	5/12/2017 12:00:00 AM	10000	IND	RAD	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	157	PDT1055	D	Kelly Gonez 2017	5/12/2017 12:00:00 AM	20000	IND	RAD	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	158	PDT1058	D	Kelly Gonez 2017	5/12/2017 12:00:00 AM	11662.61	IND	CMP	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	159	PDT1059	D	Kelly Gonez 2017	5/12/2017 12:00:00 AM	10102.49	IND	RAD, WEB	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	16	PDT910	D	Kelly Gonez 2017	2/2/2017 12:00:00 AM	13803.42	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	160	EXP3123	D	Parent Teacher Alliance	5/12/2017 12:00:00 AM	400000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	1	161	EXP3126	D	Parent Teacher Alliance	5/12/2017 12:00:00 AM	400000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	1	162	PDT1061	D	Kelly Gonez 2017	5/14/2017 12:00:00 AM	11155	IND	PRT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	163	PDT1062	D	Kelly Gonez 2017	5/14/2017 12:00:00 AM	20102.09	IND	PRT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	164	PDT1063	D	Kelly Gonez 2017	5/14/2017 12:00:00 AM	19250	IND	POL	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	165	EXP3137	D	Parent Teacher Alliance	5/16/2017 12:00:00 AM	300000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	1	166	EDT905	D	Parent Teacher Alliance	5/16/2017 12:00:00 AM	25367.40	IKD	In-kind contribution for legal and accounting services and expenses.	Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	1	167	EXP3189	D	Parent Teacher Alliance	5/23/2017 12:00:00 AM	200000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	1	168	EXP3196	D	Speak UP - Supporting Nick Melvoin for School Board 2017 (Nonprofit 501(c)(4))	5/24/2017 12:00:00 AM	74000	MON		Speak UP - Supporting Nick Melvoin for School Board 2017 (Nonprofit 501(c)(4))			City of Los Angeles		S		74000		
+2173230	1	169	EXP3197	D	Parent Teacher Alliance	5/25/2017 12:00:00 AM	200000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	1	17	PDT908	D	Patty Lopez 2017	2/2/2017 12:00:00 AM	40500	IND	POL	Patty Lopez		School Board	Los Angeles USD	06	O		139634.99	OTH	
+2173230	1	170	EXP3199	D	African American Voter Registration, Education and Participation (AAVREP)	6/5/2017 12:00:00 AM	25000	MON		African American Voter Registration, Education and Participation (AAVREP)		State General Purpose Issues Committee			S		25000	OTH	
+2173230	1	171	EXP3200	D	Parent Teacher Alliance	6/8/2017 12:00:00 AM	100000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	1	172	EDT933	D	Parent Teacher Alliance	6/15/2017 12:00:00 AM	10628.40	IKD	In-kind contribution for legal and accounting services and expenses.	Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	1	173	EXP3259	D	Parent Teacher Alliance	6/29/2017 12:00:00 AM	25000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	1	174	EXP2723	E	Bell, McAndrews and Hiltachk, LLP	1/6/2017 12:00:00 AM	6539.73	CTB									49451.77		
+2173230	1	175	EXP2732	E	California Democratic Party	1/12/2017 12:00:00 AM	75000	CTB	Non-Candidate Support								150000		
+2173230	1	176	EXP2735	E	LA Students for Change, Opposing Steve Zimmer for School Board 2017	1/18/2017 12:00:00 AM	1000000	CTB									1000000		
+2173230	1	177	EXP2745	E	Olivia Navarro for School Board 2016	1/24/2017 12:00:00 AM	1685.46	CTB	Debt Retirement								1685.46		
+2173230	1	178	EXP2743	E	Three Point Media, LLC	1/24/2017 12:00:00 AM	12500	IND	WEB; Oppose; Patty Lopez; LAUSD D6								410522.31		
+2173230	1	179	EXP2748	E	JPM+M, Inc.	1/26/2017 12:00:00 AM	27952.74	IND	CMP, LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	18	PDT909	D	Patty Lopez 2017	2/2/2017 12:00:00 AM	12910.82	IND	LIT	Patty Lopez		School Board	Los Angeles USD	06	O		139634.99	OTH	
+2173230	1	180	EXP2755	E	JPM+M, Inc.	1/27/2017 12:00:00 AM	10000	IND	CNS; Support; Kelly Fitzpatrick-Gonez; LAUSD D06								1989589.48		
+2173230	1	181	EXP2756	E	JPM+M, Inc.	1/27/2017 12:00:00 AM	22530.20	IND	LIT; Support; Kelly Fitzpatrick-Gonez; LAUSD D06								1989589.48		
+2173230	1	182	EXP2753	E	JPM+M, Inc.	1/27/2017 12:00:00 AM	11287.40	IND	LIT; Oppose; Patty Lopez; LAUSD D6								1989589.48		
+2173230	1	183	EXP2750	E	Service Employees International Union Local 99 IE PAC (SEIU Local 99 IE PAC)	1/27/2017 12:00:00 AM	25000	CTB									31225		
+2173230	1	184	EXP2757	E	Parent Teacher Alliance	2/1/2017 12:00:00 AM	200000	CTB									5075884.58		
+2173230	1	185	EXP2758	E	Three Point Media, LLC	2/2/2017 12:00:00 AM	58978	IND	WEB; Support; Kelly Gonez; LAUSD D06								410522.31		
+2173230	1	186	EXP2764	E	California Democratic Party	2/3/2017 12:00:00 AM	75000	CTB	Non-Candidate Support								150000		
+2173230	1	187	EXP2769	E	Fairbank, Maslin, Maullin, Metz & Associates, Inc.	2/8/2017 12:00:00 AM	40500	IND	POL; Oppose; Patty Lopez; LAUSD D6								322200		
+2173230	1	188	EXP2771	E	JPM+M, Inc.	2/8/2017 12:00:00 AM	29690.68	IND	LIT; Support; Kelly Fitzpatrick-Gonez; LAUSD D06								1989589.48		
+2173230	1	189	EXP2773	E	JPM+M, Inc.	2/8/2017 12:00:00 AM	24205.50	IND	LIT; Support; Kelly Fitzpatrick-Gonez; LAUSD D06								1989589.48		
+2173230	1	19	EXP2764	D	California Democratic Party	2/3/2017 12:00:00 AM	75000	MON	Non-Candidate Support	California Democratic Party		State Political Party			S		150000	OTH	
+2173230	1	190	EXP2775	E	JPM+M, Inc.	2/8/2017 12:00:00 AM	13803.42	IND	LIT; Support; Kelly Fitzpatrick-Gonez; LAUSD D06								1989589.48		
+2173230	1	191	EXP2777	E	JPM+M, Inc.	2/8/2017 12:00:00 AM	28422.80	IND	LIT; Support; Kelly Fitzpatrick-Gonez; LAUSD D06								1989589.48		
+2173230	1	192	EXP2779	E	JPM+M, Inc.	2/8/2017 12:00:00 AM	19587.09	IND	LIT; Support; Kelly Fitzpatrick-Gonez; LAUSD D06								1989589.48		
+2173230	1	193	EXP2781	E	JPM+M, Inc.	2/8/2017 12:00:00 AM	12910.82	IND	LIT; Oppose; Patty Lopez; LAUSD D6								1989589.48		
+2173230	1	194	EXP2785	E	JPM+M, Inc.	2/10/2017 12:00:00 AM	23904.69	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	195	EXP2786	E	Mercury Public Affairs LLC	2/10/2017 12:00:00 AM	8300	IND	Slate Mailers; Support; Kelly Gonez; LAUSD D06								132250.32		
+2173230	1	196	EXP2805	E	JPM+M, Inc.	2/15/2017 12:00:00 AM	25219.14	IND	LIT; Support; Kelly Fitzpatrick-Gonez; LAUSD D06								1989589.48		
+2173230	1	197	EXP2807	E	JPM+M, Inc.	2/15/2017 12:00:00 AM	10000	IND	CNS; Support; Kelly Fitzpatrick-Gonez; LAUSD D06								1989589.48		
+2173230	1	198	EXP2799	E	Parent Teacher Alliance	2/15/2017 12:00:00 AM	100000	CTB									5075884.58		
+2173230	1	199	EXP2801	E	West Coast Public Affairs	2/15/2017 12:00:00 AM	13424.95	IND	LIT; Support; Monica Garcia, LAUSD D02								239528.43		
+2173230	1	2	EXP2732	D	California Democratic Party	1/12/2017 12:00:00 AM	75000	MON	Non-Candidate Support	California Democratic Party		State Political Party			S		150000	OTH	
+2173230	1	20	PDT911	D	Kelly Gonez 2017	2/3/2017 12:00:00 AM	28422.80	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	200	EXP2803	E	West Coast Public Affairs	2/15/2017 12:00:00 AM	22347.63	IND	LIT; Support; Monica Garcia, LAUSD D02								239528.43		
+2173230	1	201	EXP2811	E	Casey J. Warren Photography	2/17/2017 12:00:00 AM	250	IND	LIT; Support; Kelly Gonez; LAUSD D06								250		
+2173230	1	202	EXP2822	E	JPM+M, Inc.	2/22/2017 12:00:00 AM	24110.38	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	203	EXP2824	E	JPM+M, Inc.	2/22/2017 12:00:00 AM	32237.75	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	204	EXP2821	E	Parent Teacher Alliance	2/22/2017 12:00:00 AM	300000	CTB									5075884.58		
+2173230	1	205	EXP2829	E	Three Point Media, LLC	2/22/2017 12:00:00 AM	7661.76	IND	WEB; Support; Kelly Gonez; LAUSD D06								410522.31		
+2173230	1	206	EXP2827	E	West Coast Public Affairs	2/22/2017 12:00:00 AM	10563.61	IND	LIT; Support; Monica Garcia, LAUSD D02								239528.43		
+2173230	1	207	EXP2836	E	Fairbank, Maslin, Maullin, Metz & Associates, Inc.	2/24/2017 12:00:00 AM	35850	IND	POL; Support; Kelly Gonez; LAUSD D06								322200		
+2173230	1	208	EXP2842	E	Goodwin Simon Strategic Research, Inc.	2/24/2017 12:00:00 AM	16000	IND	POL; Support; Monica Garcia; LAUSD D02								16000		
+2173230	1	209	EXP2838	E	JPM+M, Inc.	2/24/2017 12:00:00 AM	18544.82	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	21	PDT912	D	Kelly Gonez 2017	2/7/2017 12:00:00 AM	24205.50	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	210	EXP2840	E	JPM+M, Inc.	2/24/2017 12:00:00 AM	18544.82	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	211	EXP2843	E	Three Point Media, LLC	2/24/2017 12:00:00 AM	54245.13	IND	WEB; Oppose; Imelda Padilla; LAUSD D06								410522.31		
+2173230	1	212	EXP2856	E	Aaron, Thomas & Associates, Inc.	2/28/2017 12:00:00 AM	14406.73	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								114219.48		
+2173230	1	213	EXP2857	E	Aaron, Thomas & Associates, Inc.	2/28/2017 12:00:00 AM	14406.73	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								114219.48		
+2173230	1	214	EXP2852	E	Aaron, Thomas & Associates, Inc.	2/28/2017 12:00:00 AM	14406.73	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								114219.48		
+2173230	1	215	EXP2854	E	Aaron, Thomas & Associates, Inc.	2/28/2017 12:00:00 AM	14406.73	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								114219.48		
+2173230	1	216	EXP2858	E	JPM+M, Inc.	2/28/2017 12:00:00 AM	19205.91	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	217	EXP2851	E	Parent Teacher Alliance	2/28/2017 12:00:00 AM	300000	CTB									5075884.58		
+2173230	1	218	EXP2913	E	Revolvis Consulting, Inc.	2/28/2017 12:00:00 AM	4182.04	CTB	In-kind contribution for mailer expense; Valentin Amezquita; Huntington Park, City Council								379745.06		
+2173230	1	219	EXP2915	E	Revolvis Consulting, Inc.	2/28/2017 12:00:00 AM	17.25	CTB	In-kind contribution for mailer expense; Laura Herrera; Huntington Park, City Council								379745.06		
+2173230	1	22	EDT820	D	Kelly Gonez 2017	2/8/2017 12:00:00 AM	58978	IND	WEB	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	220	EXP2917	E	Revolvis Consulting, Inc.	2/28/2017 12:00:00 AM	4164.79	CTB	In-kind contribution for mailer expense; Laura Herrera; Huntington Park, City Council								379745.06		
+2173230	1	221	EXP2884	E	West Coast Public Affairs	3/1/2017 12:00:00 AM	22347.63	IND	LIT; Support; Monica Garcia, LAUSD D02								239528.43		
+2173230	1	222	EXP2886	E	West Coast Public Affairs	3/1/2017 12:00:00 AM	22347.63	IND	LIT; Support; Monica Garcia, LAUSD D02								239528.43		
+2173230	1	223	EXP2888	E	West Coast Public Affairs	3/1/2017 12:00:00 AM	13424.95	IND	LIT; Support; Monica Garcia, LAUSD D02								239528.43		
+2173230	1	224	EXP2894	E	GOCO Consulting, LLC	3/2/2017 12:00:00 AM	7500	IND	SAL; Support; Al Rios; South Gate City Council								56633.26		
+2173230	1	225	EXP2896	E	GOCO Consulting, LLC	3/2/2017 12:00:00 AM	7500	IND	SAL; Support; Carmen Avalos; South Gate City Clerk								56633.26		
+2173230	1	226	EXP2898	E	Parent Teacher Alliance	3/2/2017 12:00:00 AM	300000	CTB									5075884.58		
+2173230	1	227	EXP2900	E	Bell, McAndrews and Hiltachk, LLP	3/3/2017 12:00:00 AM	5522	CTB									49451.77		
+2173230	1	228	EXP2905	E	Mercury Public Affairs LLC	3/3/2017 12:00:00 AM	3075.01	CTB	In-kind contribution for mailer expense; Laura Herrera; Huntington Park, City Council								132250.32		
+2173230	1	229	EXP2907	E	Mercury Public Affairs LLC	3/3/2017 12:00:00 AM	3075.02	CTB	In-kind contribution for mailer expense; Valentin Amezquita; Huntington Park, City Council								132250.32		
+2173230	1	23	PDT913	D	Kelly Gonez 2017	2/8/2017 12:00:00 AM	29690.68	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	230	EXP2909	E	Mercury Public Affairs LLC	3/3/2017 12:00:00 AM	3551.88	CTB	In-kind contribution for mailer expenses; Laura Herrera; Huntington Park City Council								132250.32		
+2173230	1	231	EXP2911	E	Mercury Public Affairs LLC	3/3/2017 12:00:00 AM	3551.87	CTB	In-kind contribution for mailer expenses; Valentin Amezquita; Huntington Park City Council								132250.32		
+2173230	1	232	EXP2901	E	Revolvis Consulting, Inc.	3/3/2017 12:00:00 AM	2500	CTB	In-kind contribution for social media and mailer expenses; Laura Herrara; Huntington Park City Council								379745.06		
+2173230	1	233	EXP2903	E	Revolvis Consulting, Inc.	3/3/2017 12:00:00 AM	2500	CTB	In-kind contribution for social media and mailer expenses; Valentin Amezquita; Huntington Park City Council								379745.06		
+2173230	1	234	EXP2930	E	Aaron, Thomas & Associates, Inc.	3/6/2017 12:00:00 AM	13889.55	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								114219.48		
+2173230	1	235	EXP2924	E	JPM+M, Inc.	3/6/2017 12:00:00 AM	10000	IND	CNS; Support; Gonez; LAUSD D06								1989589.48		
+2173230	1	236	EXP2926	E	JPM+M, Inc.	3/6/2017 12:00:00 AM	16059.58	IND	LIT; Oppose; Patty Lopez; LAUSD D6								1989589.48		
+2173230	1	237	EXP2928	E	JPM+M, Inc.	3/6/2017 12:00:00 AM	8497.77	IND	LIT; Oppose; Patty Lopez; LAUSD D6								1989589.48		
+2173230	1	238	EXP2932	E	Revolvis Consulting, Inc.	3/6/2017 12:00:00 AM	4199.29	CTB	In-kind contribution for social media and mailer expenses; Laura Herrara; Huntington Park City Council								379745.06		
+2173230	1	239	EXP2934	E	Revolvis Consulting, Inc.	3/6/2017 12:00:00 AM	4199.29	CTB	In-kind contribution for social media and mailer expenses; Valentin Amezquita; Huntington Park City Council								379745.06		
+2173230	1	24	PDT959	D	Committee to Re-Elect Valentin P. Amezquita for City Council 2017	2/9/2017 12:00:00 AM	7413.25	IKD		Valentin P. Amezquita			Huntington Park		S		34493.80	CCM	
+2173230	1	240	EXP2942	E	JPM+M, Inc.	3/7/2017 12:00:00 AM	8333.06	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	241	EXP2944	E	JPM+M, Inc.	3/7/2017 12:00:00 AM	12931.17	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	242	EXP2946	E	JPM+M, Inc.	3/7/2017 12:00:00 AM	6610	IND	CMP; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	243	EXP2940	E	West Coast Public Affairs	3/7/2017 12:00:00 AM	4134	IND	CMP; Support; Monica Garcia; LAUSD D02								239528.43		
+2173230	1	244	EXP2949	E	GOCO Consulting, LLC	3/14/2017 12:00:00 AM	6658.31	IND	SAL; Support; Al Rios; South Gate City Council								56633.26		
+2173230	1	245	EXP2951	E	GOCO Consulting, LLC	3/14/2017 12:00:00 AM	6658.32	IND	SAL; Support; Carmen Avalos; South Gate City Clerk								56633.26		
+2173230	1	246	EXP2958	E	Three Point Media, LLC	3/24/2017 12:00:00 AM	140000	IND	WEB; Support; Kelly Gonez; LAUSD D06								410522.31		
+2173230	1	247	EXP2964	E	Fairbank, Maslin, Maullin, Metz & Associates, Inc.	3/31/2017 12:00:00 AM	39000	IND	POL; Support; Kelly Gonez; LAUSD D06								322200		
+2173230	1	248	EXP2961	E	Parent Teacher Alliance	3/31/2017 12:00:00 AM	200000	CTB									5075884.58		
+2173230	1	249	EXP2962	E	Revolvis Consulting, Inc.	3/31/2017 12:00:00 AM	24505.82	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								379745.06		
+2173230	1	25	PDT958	D	Laura Herrera for City Council 2017	2/9/2017 12:00:00 AM	7413.25	IKD		Laura Herrera			Huntington Park		S		34493.80	CCM	
+2173230	1	250	EXP2966	E	JPM+M, Inc.	4/6/2017 12:00:00 AM	10260.72	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	251	EXP2970	E	JPM+M, Inc.	4/7/2017 12:00:00 AM	36505.08	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	252	EXP2974	E	Parent Teacher Alliance	4/12/2017 12:00:00 AM	100000	CTB									5075884.58		
+2173230	1	253	EXP2975	E	Political Data, Inc.	4/12/2017 12:00:00 AM	11200	IND	OFC; Support; Kelly Gonez; LAUSD D06								39511.18		
+2173230	1	254	EXP2982	E	JPM+M, Inc.	4/14/2017 12:00:00 AM	37753.39	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	255	EXP2984	E	JPM+M, Inc.	4/14/2017 12:00:00 AM	10000	IND	CNS; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	256	EXP2981	E	Parent Teacher Alliance	4/14/2017 12:00:00 AM	100000	CTB									5075884.58		
+2173230	1	257	EXP2988	E	Parent Teacher Alliance	4/14/2017 12:00:00 AM	150000	CTB									5075884.58		
+2173230	1	258	EXP2986	E	Three Point Media, LLC	4/14/2017 12:00:00 AM	47000	IND	WEB; Oppose; Imelda Padilla; LAUSD D06								410522.31		
+2173230	1	259	EXP3010	E	JPM+M, Inc.	4/20/2017 12:00:00 AM	29621.38	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	26	PDT916	D	Monica Garcia 2017	2/9/2017 12:00:00 AM	22347.63	IND	LIT	Monica Garcia		School Board	Los Angeles USD	02	S		152038.03	OTH	
+2173230	1	260	EXP3012	E	JPM+M, Inc.	4/20/2017 12:00:00 AM	25272.30	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	261	EXP3005	E	Parent Teacher Alliance	4/20/2017 12:00:00 AM	200000	CTB									5075884.58		
+2173230	1	262	EXP3006	E	Revolvis Consulting, Inc.	4/20/2017 12:00:00 AM	16380.40	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								379745.06		
+2173230	1	263	EXP3008	E	Revolvis Consulting, Inc.	4/20/2017 12:00:00 AM	24369.56	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								379745.06		
+2173230	1	264	EXP3020	E	JPM+M, Inc.	4/21/2017 12:00:00 AM	3935.70	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	265	EXP3021	E	JPM+M, Inc.	4/21/2017 12:00:00 AM	29621.38	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	266	EXP3022	E	JPM+M, Inc.	4/21/2017 12:00:00 AM	11075.78	IND	PRT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	267	EXP3018	E	JPM+M, Inc.	4/21/2017 12:00:00 AM	3935.70	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	268	EXP3014	E	Revolvis Consulting, Inc.	4/21/2017 12:00:00 AM	24369.56	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								379745.06		
+2173230	1	269	EXP3016	E	Revolvis Consulting, Inc.	4/21/2017 12:00:00 AM	24369.56	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								379745.06		
+2173230	1	27	EDT826	D	Kelly Gonez 2017	2/10/2017 12:00:00 AM	23904.69	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	270	EXP3029	E	Parent Teacher Alliance	4/27/2017 12:00:00 AM	200000	CTB									5075884.58		
+2173230	1	271	EXP3031	E	Three Point Media, LLC	4/28/2017 12:00:00 AM	22987.92	IND	WEB; Oppose; Imelda Padilla; LAUSD D06								410522.31		
+2173230	1	272	EXP3035	E	Sadler Strategic Media, Inc.	5/1/2017 12:00:00 AM	90200	IND	RAD; Oppose; Imelda Padilla; LAUSD D06								898200		
+2173230	1	273	EXP3045	E	Parent Teacher Alliance	5/4/2017 12:00:00 AM	200000	CTB									5075884.58		
+2173230	1	274	EXP3049	E	Sadler Strategic Media, Inc.	5/5/2017 12:00:00 AM	35000	IND	RAD; Oppose; Imelda Padilla; LAUSD D06								898200		
+2173230	1	275	EXP3056	E	Sadler Strategic Media, Inc.	5/5/2017 12:00:00 AM	58000	IND	RAD; Support; Kelly Gonez; LAUSD D06								898200		
+2173230	1	276	EXP3065	E	Sadler Strategic Media, Inc.	5/8/2017 12:00:00 AM	100000	IND	TEL; Support; Kelly Gonez; LAUSD D06								898200		
+2173230	1	277	EXP3068	E	Parent Teacher Alliance	5/9/2017 12:00:00 AM	300000	CTB									5075884.58		
+2173230	1	278	EXP3069	E	Parent Teacher Alliance	5/9/2017 12:00:00 AM	700000	CTB									5075884.58		
+2173230	1	279	EXP3070	E	Sadler Strategic Media, Inc.	5/9/2017 12:00:00 AM	200000	IND	TEL; Support; Kelly Gonez; LAUSD D06								898200		
+2173230	1	28	PDT919	D	Committee to Re-Elect Valentin P. Amezquita for City Council 2017	2/11/2017 12:00:00 AM	2301.87	IKD		Valentin P. Amezquita			Huntington Park		S		34493.80	CCM	
+2173230	1	280	EXP3076	E	JPM+M, Inc.	5/10/2017 12:00:00 AM	6835.81	IND	CMP; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	281	EXP3078	E	JPM+M, Inc.	5/10/2017 12:00:00 AM	27581.63	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	282	EXP3080	E	JPM+M, Inc.	5/10/2017 12:00:00 AM	10000	IND	CNS; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	283	EXP3088	E	JPM+M, Inc.	5/10/2017 12:00:00 AM	18067.09	IND	PRT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	284	EXP3084	E	JPM+M, Inc.	5/10/2017 12:00:00 AM	28158.67	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	285	EXP3086	E	JPM+M, Inc.	5/10/2017 12:00:00 AM	24668.43	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	286	EXP3090	E	JPM+M, Inc.	5/10/2017 12:00:00 AM	24508.71	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	287	EXP3092	E	JPM+M, Inc.	5/10/2017 12:00:00 AM	31996.34	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	288	EXP3094	E	JPM+M, Inc.	5/10/2017 12:00:00 AM	3935.70	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	289	EXP3096	E	JPM+M, Inc.	5/10/2017 12:00:00 AM	24810.44	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	29	PDT918	D	Laura Herrera for City Council 2017	2/11/2017 12:00:00 AM	2301.88	IKD		Laura Herrera			Huntington Park		S		34493.80	CCM	
+2173230	1	290	EXP3098	E	JPM+M, Inc.	5/10/2017 12:00:00 AM	7130	IND	PRT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	291	EXP3100	E	JPM+M, Inc.	5/10/2017 12:00:00 AM	18394.74	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								1989589.48		
+2173230	1	292	EXP3102	E	JPM+M, Inc.	5/10/2017 12:00:00 AM	6930	IND	PRT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	293	EXP3075	E	Sadler Strategic Media, Inc.	5/10/2017 12:00:00 AM	385000	IND	TEL; Support; Kelly Gonez; LAUSD D06								898200		
+2173230	1	294	EXP3112	E	Meshnet Inc.	5/11/2017 12:00:00 AM	22610.37	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								388149.24		
+2173230	1	295	EXP3114	E	Meshnet Inc.	5/11/2017 12:00:00 AM	28041.71	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								388149.24		
+2173230	1	296	EXP3116	E	Meshnet Inc.	5/11/2017 12:00:00 AM	23482.79	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								388149.24		
+2173230	1	297	EXP3118	E	Meshnet Inc.	5/11/2017 12:00:00 AM	30267.35	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								388149.24		
+2173230	1	298	EXP3110	E	Revolvis Consulting, Inc.	5/11/2017 12:00:00 AM	12810.15	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								379745.06		
+2173230	1	299	EXP3123	E	Parent Teacher Alliance	5/12/2017 12:00:00 AM	400000	CTB									5075884.58		
+2173230	1	3	EXP2735	D	LA Students for Change, Opposing Steve Zimmer for School Board 2017	1/18/2017 12:00:00 AM	1000000	MON		LA Students for Change		Local PF to Oppose Steve Zimmer	LAUSD School Board	04	S		1000000	OTH	
+2173230	1	30	PDT920	D	Monica Garcia 2017	2/13/2017 12:00:00 AM	22347.63	IND	LIT	Monica Garcia		School Board	Los Angeles USD	02	S		152038.03	OTH	
+2173230	1	300	EXP3126	E	Parent Teacher Alliance	5/12/2017 12:00:00 AM	400000	CTB									5075884.58		
+2173230	1	301	EXP3127	E	Sadler Strategic Media, Inc.	5/12/2017 12:00:00 AM	10000	IND	RAD; Support; Kelly Gonez; LAUSD D06								898200		
+2173230	1	302	EXP3138	E	Bell, McAndrews and Hiltachk, LLP	5/16/2017 12:00:00 AM	25367.40	CTB									49451.77		
+2173230	1	303	EXP3137	E	Parent Teacher Alliance	5/16/2017 12:00:00 AM	300000	CTB									5075884.58		
+2173230	1	304	EXP3165	E	Fairbank, Maslin, Maullin, Metz & Associates, Inc.	5/17/2017 12:00:00 AM	6800	IND	POL; Support; Kelly Gonez; LAUSD D06								322200		
+2173230	1	305	EXP3167	E	Fairbank, Maslin, Maullin, Metz & Associates, Inc.	5/17/2017 12:00:00 AM	19500	IND	POL; Support; Kelly Gonez; LAUSD D06								322200		
+2173230	1	306	EXP3169	E	Fairbank, Maslin, Maullin, Metz & Associates, Inc.	5/17/2017 12:00:00 AM	25250	IND	POL; Support; Kelly Gonez; LAUSD D06								322200		
+2173230	1	307	EXP3141	E	JPM+M, Inc.	5/17/2017 12:00:00 AM	22235.32	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	308	EXP3143	E	JPM+M, Inc.	5/17/2017 12:00:00 AM	34231.72	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	309	EXP3145	E	JPM+M, Inc.	5/17/2017 12:00:00 AM	11155	IND	PRT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	31	PDT929	D	Committee to Re-Elect Valentin P. Amezquita for City Council 2017	2/14/2017 12:00:00 AM	2301.88	IKD		Valentin P. Amezquita			Huntington Park		S		34493.80	CCM	
+2173230	1	310	EXP3147	E	JPM+M, Inc.	5/17/2017 12:00:00 AM	20102.09	IND	PRT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	311	EXP3149	E	JPM+M, Inc.	5/17/2017 12:00:00 AM	21086.79	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	312	EXP3151	E	JPM+M, Inc.	5/17/2017 12:00:00 AM	21352.92	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	313	EXP3153	E	JPM+M, Inc.	5/17/2017 12:00:00 AM	18159.29	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	314	EXP3155	E	JPM+M, Inc.	5/17/2017 12:00:00 AM	30775.20	IND	LIT; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	315	EXP3171	E	Meshnet Inc.	5/17/2017 12:00:00 AM	25038.70	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								388149.24		
+2173230	1	316	EXP3173	E	Meshnet Inc.	5/17/2017 12:00:00 AM	32257.55	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								388149.24		
+2173230	1	317	EXP3175	E	Meshnet Inc.	5/17/2017 12:00:00 AM	11229.48	IND	LIT; Support; Kelly Gonez; LAUSD D06								388149.24		
+2173230	1	318	EXP3177	E	Meshnet Inc.	5/17/2017 12:00:00 AM	21146.67	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								388149.24		
+2173230	1	319	EXP3157	E	Revolvis Consulting, Inc.	5/17/2017 12:00:00 AM	10274.90	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								379745.06		
+2173230	1	32	PDT922	D	Kelly Gonez 2017	2/14/2017 12:00:00 AM	10000	IND	CNS	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	320	EXP3159	E	Three Point Media, LLC	5/17/2017 12:00:00 AM	17222.26	IND	RAD; Support; Kelly Gonez; LAUSD D06								410522.31		
+2173230	1	321	EXP3161	E	Three Point Media, LLC	5/17/2017 12:00:00 AM	1500	IND	RAD, WEB; Support; Kelly Gonez; LAUSD D06								410522.31		
+2173230	1	322	EXP3163	E	Three Point Media, LLC	5/17/2017 12:00:00 AM	8602.49	IND	RAD, WEB; Support; Kelly Gonez; LAUSD D06								410522.31		
+2173230	1	323	EXP3190	E	JPM+M, Inc.	5/23/2017 12:00:00 AM	11662.61	IND	CMP; Support; Kelly Gonez; LAUSD D06								1989589.48		
+2173230	1	324	EXP3189	E	Parent Teacher Alliance	5/23/2017 12:00:00 AM	200000	CTB									5075884.58		
+2173230	1	325	EXP3192	E	Revolvis Consulting, Inc.	5/23/2017 12:00:00 AM	31029.92	IND	LIT; Oppose; Imelda Padilla; LAUSD D06								379745.06		
+2173230	1	326	EXP3194	E	Sextant Strategies & Research	5/23/2017 12:00:00 AM	19250	IND	POL; Support; Kelly Gonez; LAUSD D06								38500		
+2173230	1	327	EXP3196	E	Speak UP - Supporting Nick Melvoin for School Board 2017 (Nonprofit 501(c)(4))	5/24/2017 12:00:00 AM	74000	CTB									74000		
+2173230	1	328	EXP3197	E	Parent Teacher Alliance	5/25/2017 12:00:00 AM	200000	CTB									5075884.58		
+2173230	1	329	EXP3199	E	African American Voter Registration, Education and Participation (AAVREP)	6/5/2017 12:00:00 AM	25000	CTB									25000		
+2173230	1	33	PDT923	D	Kelly Gonez 2017	2/14/2017 12:00:00 AM	25219.14	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	330	EXP3201	E	Mercury Public Affairs LLC	6/8/2017 12:00:00 AM	2301.87	CTB	In-kind contribution for mailer expenses; Valentin Amezquita; Huntington Park City Council								132250.32		
+2173230	1	331	EXP3203	E	Mercury Public Affairs LLC	6/8/2017 12:00:00 AM	2301.88	CTB	In-kind contribution for mailer expenses; Laura Herrera; Huntington Park City Council								132250.32		
+2173230	1	332	EXP3205	E	Mercury Public Affairs LLC	6/8/2017 12:00:00 AM	2301.88	CTB	In-kind contribution for mailer expenses; Valentin Amezquita; Huntington Park City Council.								132250.32		
+2173230	1	333	EXP3207	E	Mercury Public Affairs LLC	6/8/2017 12:00:00 AM	2301.87	CTB	In-kind contribution for mailer expenses; Laura Herrera; Huntington Park City Council.								132250.32		
+2173230	1	334	EXP3209	E	Mercury Public Affairs LLC	6/8/2017 12:00:00 AM	4468.58	CTB	In-kind contribution for mailer expense; Laura Herrera; Huntington Park, City Council								132250.32		
+2173230	1	335	EXP3211	E	Mercury Public Affairs LLC	6/8/2017 12:00:00 AM	4468.58	CTB	In-kind contribution for mailer expense; Valentin Amezquita; Huntington Park, City Council								132250.32		
+2173230	1	336	EXP3213	E	Mercury Public Affairs LLC	6/8/2017 12:00:00 AM	7413.25	CTB	In-kind contribution for mailer expense; Laura Herrera; Huntington Park, City Council								132250.32		
+2173230	1	337	EXP3215	E	Mercury Public Affairs LLC	6/8/2017 12:00:00 AM	7413.25	CTB	In-kind contribution for mailer expenses; Valentin Amezquita; Huntington Park City Council								132250.32		
+2173230	1	338	EXP3217	E	Mercury Public Affairs LLC	6/8/2017 12:00:00 AM	7738.35	IND	LIT; Support; Al Rios; South Gate City Council								132250.32		
+2173230	1	339	EXP3219	E	Mercury Public Affairs LLC	6/8/2017 12:00:00 AM	7738.36	IND	LIT; Support; Carmen Avalos; South Gate City Clerk								132250.32		
+2173230	1	34	PDT928	D	Laura Herrera for City Council 2017	2/14/2017 12:00:00 AM	2301.87	IKD		Laura Herrera			Huntington Park		S		34493.80	CCM	
+2173230	1	340	EXP3221	E	Mercury Public Affairs LLC	6/8/2017 12:00:00 AM	136.76	IND	LIT; Support; Al Rios; South Gate City Council								132250.32		
+2173230	1	341	EXP3223	E	Mercury Public Affairs LLC	6/8/2017 12:00:00 AM	136.75	IND	LIT; Support; Carmen Avalos; South Gate City Clerk								132250.32		
+2173230	1	342	EXP3200	E	Parent Teacher Alliance	6/8/2017 12:00:00 AM	100000	CTB									5075884.58		
+2173230	1	343	EXP3226	E	Bell, McAndrews and Hiltachk, LLP	6/15/2017 12:00:00 AM	10628.40	CTB									49451.77		
+2173230	1	344	EXP3225	E	John Waddell & Co., CPAs	6/15/2017 12:00:00 AM	2190	PRO									2190		
+2173230	1	345	EXP3227	E	California Charter Schools Association Advocates	6/27/2017 12:00:00 AM	55.42	IND	WEB; Support; Mark Wyland; SD Co BOE D7								48992.11		
+2173230	1	346	EXP3229	E	California Charter Schools Association Advocates	6/27/2017 12:00:00 AM	54.07	IND	WEB; Support; Paulette Donnellon; SD Co BOE D4								48992.11		
+2173230	1	347	EXP3231	E	California Charter Schools Association Advocates	6/27/2017 12:00:00 AM	54.07	IND	WEB; Support; Jerry Rindone; SD Co BOE D2								48992.11		
+2173230	1	348	EXP3233	E	California Charter Schools Association Advocates	6/27/2017 12:00:00 AM	56.73	IND	WEB; Support; Mark Powell; SD Co BOE D1								48992.11		
+2173230	1	349	EXP3235	E	California Charter Schools Association Advocates	6/27/2017 12:00:00 AM	54.07	IND	WEB; Support; Jerry Rindone; SD Co BOE D2								48992.11		
+2173230	1	35	PDT921	D	Monica Garcia 2017	2/14/2017 12:00:00 AM	13424.95	IND	LIT	Monica Garcia		School Board	Los Angeles USD	02	S		152038.03	OTH	
+2173230	1	350	EXP3237	E	California Charter Schools Association Advocates	6/27/2017 12:00:00 AM	56.73	IND	WEB; Support; Mark Powell; SD Co BOE D1								48992.11		
+2173230	1	351	EXP3239	E	California Charter Schools Association Advocates	6/27/2017 12:00:00 AM	54.07	IND	WEB; Support; Paulette Donnellon; SD Co BOE D4								48992.11		
+2173230	1	352	EXP3241	E	California Charter Schools Association Advocates	6/27/2017 12:00:00 AM	55.42	IND	WEB; Support; Mark Wyland; SD Co BOE D7								48992.11		
+2173230	1	353	EXP3243	E	California Charter Schools Association Advocates	6/27/2017 12:00:00 AM	50	IND	WEB; Support; Mark Wyland; SD Co BOE D5								48992.11		
+2173230	1	354	EXP3245	E	California Charter Schools Association Advocates	6/27/2017 12:00:00 AM	56.73	IND	WEB; Support; Mark Powell; SD Co BOE D1								48992.11		
+2173230	1	355	EXP3247	E	California Charter Schools Association Advocates	6/27/2017 12:00:00 AM	54.06	IND	WEB; Support; Jerry Rindone; SD Co BOE D2								48992.11		
+2173230	1	356	EXP3249	E	California Charter Schools Association Advocates	6/27/2017 12:00:00 AM	54.06	IND	WEB; Support; Paulette Donnellon; SD Co BOE D4								48992.11		
+2173230	1	357	EXP3251	E	California Charter Schools Association Advocates	6/27/2017 12:00:00 AM	56.73	IND	WEB; Support; Mark Powell; SD Co BOE D1								48992.11		
+2173230	1	358	EXP3253	E	California Charter Schools Association Advocates	6/27/2017 12:00:00 AM	55.41	IND	WEB; Support; Mark Wyland; SD Co BOE D7								48992.11		
+2173230	1	359	EXP3255	E	California Charter Schools Association Advocates	6/27/2017 12:00:00 AM	54.06	IND	WEB; Support; Paulette Donnellon; SD Co BOE D4								48992.11		
+2173230	1	36	EXP2799	D	Parent Teacher Alliance	2/15/2017 12:00:00 AM	100000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	1	360	EXP3257	E	California Charter Schools Association Advocates	6/27/2017 12:00:00 AM	54.06	IND	WEB; Support; Jerry Rindone; SD Co BOE D2								48992.11		
+2173230	1	361	EXP3259	E	Parent Teacher Alliance	6/29/2017 12:00:00 AM	25000	CTB									5075884.58		
+2173230	1	362	PDT941	G	United States Postal Service	2/24/2017 12:00:00 AM	6624.73	POS									33307.42		
+2173230	1	363	PDT942	G	United States Postal Service	2/25/2017 12:00:00 AM	6624.73	POS									33307.42		
+2173230	1	364	EDT851	G	United States Postal Service	2/28/2017 12:00:00 AM	6624.73	POS									33307.42		
+2173230	1	365	EDT852	G	United States Postal Service	2/28/2017 12:00:00 AM	6624.73	POS									33307.42		
+2173230	1	366	PDT1151	G	United States Postal Service	3/3/2017 12:00:00 AM	6808.50	POS									33307.42		
+2173230	1	367	PDT899	G	Political Data, Inc.	1/19/2017 12:00:00 AM	2000	OFC									39511.18		
+2173230	1	368	PDT1147	G	Fairbank, Maslin, Maullin, Metz & Associates, Inc.	1/20/2017 12:00:00 AM	27400	POL									322200		
+2173230	1	369	PDT979	G	Political Data, Inc.	2/27/2017 12:00:00 AM	8450	OFC									39511.18		
+2173230	1	37	PDT957	D	Committee to Re-Elect Valentin P. Amezquita for City Council 2017	2/16/2017 12:00:00 AM	4468.58	IKD		Valentin P. Amezquita			Huntington Park		S		34493.80	CCM	
+2173230	1	370	PDT974	G	Political Data, Inc.	2/28/2017 12:00:00 AM	500	OFC									39511.18		
+2173230	1	371	PDT975	G	Political Data, Inc.	2/28/2017 12:00:00 AM	500	OFC									39511.18		
+2173230	1	372	PDT980	G	Political Data, Inc.	2/28/2017 12:00:00 AM	5100	OFC									39511.18		
+2173230	1	373	PDT1148	G	Political Data, Inc.	3/1/2017 12:00:00 AM	83.21	OFC									39511.18		
+2173230	1	374	PDT1149	G	Political Data, Inc.	3/1/2017 12:00:00 AM	83.21	OFC									39511.18		
+2173230	1	375	PDT1150	G	Rimylan Enterprises LLC	5/8/2017 12:00:00 AM	4000	POL									4000		
+2173230	1	376	PDT1003	G	Hotels.com LP	2/28/2017 12:00:00 AM	4364.13	TRS									4364.13		
+2173230	1	377	PDT1005	G	Office Depot	2/28/2017 12:00:00 AM	410.40	OFC									410.40		
+2173230	1	378	PDT1004	G	Political Data, Inc.	2/28/2017 12:00:00 AM	394.76	SAL									39511.18		
+2173230	1	379	NON2954	G	Quality Inn & Suites	2/28/2017 12:00:00 AM	214.18	TRS									0		
+2173230	1	38	PDT930	D	Kelly Gonez 2017	2/16/2017 12:00:00 AM	24110.38	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	380	NON2955	G	Rodeway Inn South Gate	2/28/2017 12:00:00 AM	385.96	TRS									0		
+2173230	1	381	NON2953	G	Sea Rock Inn - Los Angeles	2/28/2017 12:00:00 AM	3763.99	TRS									0		
+2173230	1	382	PDT1107	G	Continental Colorcraft Printing	2/14/2017 12:00:00 AM	67581.76	LIT									280081.51		
+2173230	1	383	PDT1108	G	Insource Print & Design	2/14/2017 12:00:00 AM	18246.90	LIT									127827.11		
+2173230	1	384	PDT1109	G	SpanishOne Translation	2/14/2017 12:00:00 AM	2000	LIT									20912		
+2173230	1	385	PDT1110	G	United States Postal Service	2/14/2017 12:00:00 AM	121681.21	POS									436363.68		
+2173230	1	386	PDT1154	G	Cenveo	3/3/2017 12:00:00 AM	1816.49	CMP									1816.49		
+2173230	1	387	PDT1152	G	Continental Colorcraft Printing	3/3/2017 12:00:00 AM	3279.38	CMP									280081.51		
+2173230	1	388	PDT1106	G	Continental Colorcraft Printing	3/3/2017 12:00:00 AM	67581.76	LIT									280081.51		
+2173230	1	389	PDT1153	G	Insource Print & Design	3/3/2017 12:00:00 AM	500	CMP									127827.11		
+2173230	1	39	PDT954	D	Laura Herrera for City Council 2017	2/16/2017 12:00:00 AM	4468.58	IKD		Laura Herrera			Huntington Park		S		34493.80	CCM	
+2173230	1	390	PDT1105	G	Insource Print & Design	3/3/2017 12:00:00 AM	18246.90	LIT									127827.11		
+2173230	1	391	PDT1104	G	SpanishOne Translation	3/3/2017 12:00:00 AM	1500	LIT									20912		
+2173230	1	392	PDT1103	G	United States Postal Service	3/3/2017 12:00:00 AM	82794.68	POS									436363.68		
+2173230	1	393	PDT1114	G	Continental Colorcraft Printing	3/31/2017 12:00:00 AM	61348.95	LIT									280081.51		
+2173230	1	394	PDT1117	G	Getty Images	3/31/2017 12:00:00 AM	3240	LIT									8533.12		
+2173230	1	395	PDT1118	G	Image Point Design	3/31/2017 12:00:00 AM	4500	LIT									13000		
+2173230	1	396	PDT1113	G	Insource Print & Design	3/31/2017 12:00:00 AM	27152.06	LIT									127827.11		
+2173230	1	397	PDT1116	G	Los Angeles Daily News	3/31/2017 12:00:00 AM	10000	PRT									43715		
+2173230	1	398	PDT1115	G	Los Angeles Times	3/31/2017 12:00:00 AM	9000	PRT									75306.46		
+2173230	1	399	PDT1112	G	SpanishOne Translation	3/31/2017 12:00:00 AM	1520	LIT									20912		
+2173230	1	4	PDT1146	D	Patty Lopez 2017	1/20/2017 12:00:00 AM	27400	IND	POL	Patty Lopez		School Board	Los Angeles USD	06	O		139634.99	OTH	
+2173230	1	40	PDT956	D	Committee to Re-Elect Valentin P. Amezquita for City Council 2017	2/17/2017 12:00:00 AM	3551.87	IKD		Valentin P. Amezquita			Huntington Park		S		34493.80	CCM	
+2173230	1	400	PDT1111	G	United States Postal Service	3/31/2017 12:00:00 AM	92153.06	POS									436363.68		
+2173230	1	401	EDT885	G	Los Angeles Times	4/21/2017 12:00:00 AM	11075.78	PRT									75306.46		
+2173230	1	402	PDT1026	G	Los Angeles Daily News	4/30/2017 12:00:00 AM	6930	PRT									43715		
+2173230	1	403	PDT1127	G	COGS South Signs	5/1/2017 12:00:00 AM	5682	CMP									5682		
+2173230	1	404	PDT1122	G	Continental Colorcraft Printing	5/1/2017 12:00:00 AM	80289.66	LIT									280081.51		
+2173230	1	405	PDT1126	G	Getty Images	5/1/2017 12:00:00 AM	4500	LIT									8533.12		
+2173230	1	406	PDT1125	G	Image Point Design	5/1/2017 12:00:00 AM	8500	LIT									13000		
+2173230	1	407	PDT1121	G	Insource Print & Design	5/1/2017 12:00:00 AM	31340.18	LIT									127827.11		
+2173230	1	408	PDT1124	G	Los Angeles Daily News	5/1/2017 12:00:00 AM	8500	PRT									43715		
+2173230	1	409	PDT1123	G	Los Angeles Times	5/1/2017 12:00:00 AM	24191.50	PRT									75306.46		
+2173230	1	41	EDT836	D	Kelly Gonez 2017	2/17/2017 12:00:00 AM	250	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	410	PDT1120	G	SpanishOne Translation	5/1/2017 12:00:00 AM	1500	LIT									20912		
+2173230	1	411	PDT1119	G	United States Postal Service	5/1/2017 12:00:00 AM	127915.35	POS									436363.68		
+2173230	1	412	PDT1044	G	Los Angeles Daily News	5/7/2017 12:00:00 AM	7130	PRT									43715		
+2173230	1	413	PDT1043	G	Los Angeles Times	5/7/2017 12:00:00 AM	10937.09	PRT									75306.46		
+2173230	1	414	PDT1064	G	Los Angeles Daily News	5/14/2017 12:00:00 AM	11155	PRT									43715		
+2173230	1	415	PDT1065	G	Los Angeles Times	5/14/2017 12:00:00 AM	20102.09	PRT									75306.46		
+2173230	1	416	PDT1170	G	Mystery Machine Creative	2/9/2017 12:00:00 AM	1725	LIT									5950		
+2173230	1	417	PDT1171	G	Print Logistics	2/9/2017 12:00:00 AM	6369.90	LIT									12594.56		
+2173230	1	418	PDT1169	G	Think, Inc.	2/9/2017 12:00:00 AM	15611.36	LIT									15611.36		
+2173230	1	419	PDT1172	G	United States Postal Service	2/9/2017 12:00:00 AM	4661.15	POS									436363.68		
+2173230	1	42	PDT955	D	Laura Herrera for City Council 2017	2/17/2017 12:00:00 AM	3551.88	IKD		Laura Herrera			Huntington Park		S		34493.80	CCM	
+2173230	1	420	EDT846	G	Our California Latino Voters Guide	2/10/2017 12:00:00 AM	2200		Slate Mailer								2200		
+2173230	1	421	EDT827	G	Voter Guide Slate Cards	2/10/2017 12:00:00 AM	6100		Slate Mailer								6100		
+2173230	1	422	PDT1175	G	Metro Mailing Service	2/13/2017 12:00:00 AM	1553	LIT									7397		
+2173230	1	423	PDT1174	G	Mystery Machine Creative	2/13/2017 12:00:00 AM	700	LIT									5950		
+2173230	1	424	PDT1173	G	United States Postal Service	2/13/2017 12:00:00 AM	1243.09	POS									436363.68		
+2173230	1	425	PDT1156	G	Metro Mailing Service	2/17/2017 12:00:00 AM	3581	LIT									7397		
+2173230	1	426	PDT1155	G	Mystery Machine Creative	2/17/2017 12:00:00 AM	1650	LIT									5950		
+2173230	1	427	PDT1158	G	Print Logistics	2/17/2017 12:00:00 AM	2044.66	LIT									12594.56		
+2173230	1	428	PDT1160	G	Print PSP	2/17/2017 12:00:00 AM	2981.93	LIT									6701.69		
+2173230	1	429	PDT1157	G	Reynoso & Associates	2/17/2017 12:00:00 AM	520	LIT									520		
+2173230	1	43	PDT931	D	Kelly Gonez 2017	2/18/2017 12:00:00 AM	32237.75	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	430	PDT1159	G	United States Postal Service	2/17/2017 12:00:00 AM	2476.19	POS									436363.68		
+2173230	1	431	PDT1163	G	Delta Airlines	3/1/2017 12:00:00 AM	239.20	TRS									239.20		
+2173230	1	432	PDT1165	G	Metro Mailing Service	3/1/2017 12:00:00 AM	2263	LIT									7397		
+2173230	1	433	PDT1164	G	Mystery Machine Creative	3/1/2017 12:00:00 AM	1875	LIT									5950		
+2173230	1	434	PDT1168	G	Print Logistics	3/1/2017 12:00:00 AM	4180	LIT									12594.56		
+2173230	1	435	PDT1166	G	Print PSP	3/1/2017 12:00:00 AM	3719.76	LIT									6701.69		
+2173230	1	436	PDT1167	G	United States Postal Service	3/1/2017 12:00:00 AM	3438.95	POS									436363.68		
+2173230	1	437	PDT1100	G	Cobalt Creative	5/4/2017 12:00:00 AM	21729.48	LIT									77181.02		
+2173230	1	438	PDT1101	G	Insource Print & Design	5/4/2017 12:00:00 AM	9782.81	LIT									127827.11		
+2173230	1	439	PDT1102	G	SpanishOne Translation	5/4/2017 12:00:00 AM	1000	LIT									20912		
+2173230	1	44	PDT932	D	Monica Garcia 2017	2/18/2017 12:00:00 AM	10563.61	IND	LIT	Monica Garcia		School Board	Los Angeles USD	02	S		152038.03	OTH	
+2173230	1	440	PDT1099	G	United States Postal Service	5/4/2017 12:00:00 AM	43601.31	POS									78102.87		
+2173230	1	441	PDT1096	G	Cobalt Creative	5/11/2017 12:00:00 AM	17578.91	LIT									77181.02		
+2173230	1	442	PDT1098	G	Insource Print & Design	5/11/2017 12:00:00 AM	8213.11	LIT									127827.11		
+2173230	1	443	PDT1097	G	SpanishOne Translation	5/11/2017 12:00:00 AM	950	LIT									20912		
+2173230	1	444	PDT1095	G	United States Postal Service	5/11/2017 12:00:00 AM	34501.56	POS									78102.87		
+2173230	1	445	PDT915	G	JPM+M, Inc.	1/20/2017 12:00:00 AM	10479.42		CNS, TRS								1989589.48		
+2173230	1	446	PDT917	G	West Coast Public Affairs	2/10/2017 12:00:00 AM	22347.63	LIT									239528.43		
+2173230	1	447	PDT1056	G	Sadler Strategic Media, Inc.	5/11/2017 12:00:00 AM	20000	RAD									898200		
+2173230	1	448	PDT948	G	Dawn Dais Designs	2/24/2017 12:00:00 AM	780	LIT									3090		
+2173230	1	449	PDT952	G	Dawn Dais Designs	2/24/2017 12:00:00 AM	750	LIT									3090		
+2173230	1	45	EDT838	D	Kelly Gonez 2017	2/22/2017 12:00:00 AM	7661.76	IND	WEB	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	450	PDT949	G	Siciliani	2/24/2017 12:00:00 AM	2092	LIT									8368		
+2173230	1	451	PDT953	G	Siciliani	2/24/2017 12:00:00 AM	2092	LIT									8368		
+2173230	1	452	PDT950	G	United States Postal Service	2/24/2017 12:00:00 AM	699.56	POS									2798.24		
+2173230	1	453	PDT951	G	United States Postal Service	2/24/2017 12:00:00 AM	699.56	POS									2798.24		
+2173230	1	454	PDT992	G	Dawn Dais Designs	2/28/2017 12:00:00 AM	780	LIT									3090		
+2173230	1	455	PDT996	G	Dawn Dais Designs	2/28/2017 12:00:00 AM	780	LIT									3090		
+2173230	1	456	PDT993	G	Siciliani	2/28/2017 12:00:00 AM	2092	LIT									8368		
+2173230	1	457	PDT997	G	Siciliani	2/28/2017 12:00:00 AM	2092	LIT									8368		
+2173230	1	458	PDT994	G	United States Postal Service	2/28/2017 12:00:00 AM	699.56	POS									2798.24		
+2173230	1	459	PDT995	G	United States Postal Service	2/28/2017 12:00:00 AM	699.56	POS									2798.24		
+2173230	1	46	EDT845	D	Kelly Gonez 2017	2/22/2017 12:00:00 AM	8300	IND	Slate Mailers	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	460	PDT1088	G	Cobalt Creative	4/12/2017 12:00:00 AM	15253.88	LIT									77181.02		
+2173230	1	461	PDT1089	G	Insource Print & Design	4/12/2017 12:00:00 AM	5147.14	LIT									127827.11		
+2173230	1	462	PDT1090	G	SpanishOne Translation	4/12/2017 12:00:00 AM	1500	LIT									20912		
+2173230	1	463	PDT1087	G	United States Postal Service	4/12/2017 12:00:00 AM	35455.21	POS									83807.61		
+2173230	1	464	PDT1083	G	Cobalt Creative	4/18/2017 12:00:00 AM	9937.37	LIT									77181.02		
+2173230	1	465	PDT1085	G	Insource Print & Design	4/18/2017 12:00:00 AM	3795.27	LIT									127827.11		
+2173230	1	466	PDT1086	G	SpanishOne Translation	4/18/2017 12:00:00 AM	1000	LIT									20912		
+2173230	1	467	PDT1084	G	United States Postal Service	4/18/2017 12:00:00 AM	19652.54	POS									83807.61		
+2173230	1	468	PDT1093	G	Cobalt Creative	5/5/2017 12:00:00 AM	12681.38	LIT									77181.02		
+2173230	1	469	PDT1092	G	Insource Print & Design	5/5/2017 12:00:00 AM	5402.74	LIT									127827.11		
+2173230	1	47	PDT936	D	Kelly Gonez 2017	2/22/2017 12:00:00 AM	35850	IND	POL	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	470	PDT1091	G	SpanishOne Translation	5/5/2017 12:00:00 AM	500	LIT									20912		
+2173230	1	471	PDT1094	G	United States Postal Service	5/5/2017 12:00:00 AM	28699.86	POS									83807.61		
+2173230	1	472	EDT916	G	CBS-Radio	5/1/2017 12:00:00 AM	9520	RAD									14620		
+2173230	1	473	EDT896	G	KLVE-FM	5/1/2017 12:00:00 AM	22057.50	RAD									43477.50		
+2173230	1	474	EDT915	G	KOST-FM	5/1/2017 12:00:00 AM	7480	RAD									12580		
+2173230	1	475	EDT897	G	KRCD-FM	5/1/2017 12:00:00 AM	20400	RAD									20400		
+2173230	1	476	EDT912	G	KSCA-FM	5/1/2017 12:00:00 AM	18700	RAD									18700		
+2173230	1	477	EDT898	G	KXOS-FM	5/1/2017 12:00:00 AM	8330	RAD									16660		
+2173230	1	478	EDT909	G	KBUE-FM	5/5/2017 12:00:00 AM	10200	RAD									10200		
+2173230	1	479	EDT907	G	KEIB-AM	5/5/2017 12:00:00 AM	6800	RAD									6800		
+2173230	1	48	PDT937	D	Kelly Gonez 2017	2/22/2017 12:00:00 AM	18544.82	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	480	EDT906	G	KFI-AM	5/5/2017 12:00:00 AM	42500	RAD									42500		
+2173230	1	481	EDT910	G	KLVE-FM	5/5/2017 12:00:00 AM	21420	RAD									43477.50		
+2173230	1	482	EDT908	G	KXOS-FM	5/5/2017 12:00:00 AM	8330	RAD									16660		
+2173230	1	483	EDT926	G	KCBS-TV	5/8/2017 12:00:00 AM	54136.50	TEL									87907		
+2173230	1	484	EDT925	G	Time Warner Cable Media	5/8/2017 12:00:00 AM	43462.20	TEL									43462.20		
+2173230	1	485	EDT917	G	KABC-TV	5/9/2017 12:00:00 AM	54030.25	TEL									152770.50		
+2173230	1	486	EDT918	G	KCAL-TV	5/9/2017 12:00:00 AM	17021.25	TEL									41548		
+2173230	1	487	EDT919	G	KCBS-TV	5/9/2017 12:00:00 AM	33770.50	TEL									87907		
+2173230	1	488	EDT920	G	KDOC-TV	5/9/2017 12:00:00 AM	2550	TEL									6162.50		
+2173230	1	489	EDT921	G	KNBC-TV	5/9/2017 12:00:00 AM	37803.75	TEL									123607		
+2173230	1	49	EXP2821	D	Parent Teacher Alliance	2/22/2017 12:00:00 AM	300000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	1	490	EDT924	G	KNBC-TV	5/9/2017 12:00:00 AM	11050	TEL									123607		
+2173230	1	491	EDT922	G	KTLA-TV	5/9/2017 12:00:00 AM	13808.25	TEL									39168		
+2173230	1	492	EDT923	G	KTTV-TV	5/9/2017 12:00:00 AM	14790	TEL									18572.50		
+2173230	1	493	EDT927	G	KABC-TV	5/10/2017 12:00:00 AM	98740.25	TEL									152770.50		
+2173230	1	494	EDT928	G	KCAL-TV	5/10/2017 12:00:00 AM	24526.75	TEL									41548		
+2173230	1	495	EDT929	G	KDOC-TV	5/10/2017 12:00:00 AM	3612.50	TEL									6162.50		
+2173230	1	496	EDT930	G	KNBC-TV	5/10/2017 12:00:00 AM	74753.25	TEL									123607		
+2173230	1	497	EDT931	G	KTLA-TV	5/10/2017 12:00:00 AM	25359.75	TEL									39168		
+2173230	1	498	EDT932	G	KTTV-TV	5/10/2017 12:00:00 AM	3782.50	TEL									18572.50		
+2173230	1	499	EDT914	G	CBS-Radio	5/12/2017 12:00:00 AM	5100	RAD									14620		
+2173230	1	5	PDT901	D	Patty Lopez 2017	1/20/2017 12:00:00 AM	11287.40	IND	LIT	Patty Lopez		School Board	Los Angeles USD	06	O		139634.99	OTH	
+2173230	1	50	PDT945	D	Committee to Re-Elect Valentin P. Amezquita for City Council 2017	2/24/2017 12:00:00 AM	3075.02	IKD		Valentin P. Amezquita			Huntington Park		S		34493.80	CCM	
+2173230	1	500	EDT913	G	KOST-FM	5/12/2017 12:00:00 AM	5100	RAD									12580		
+2173230	1	501	NON2783	G	Grace	2/2/2017 12:00:00 AM	1262.60	WEB									0		
+2173230	1	502	NON2784	G	Hoyle	2/2/2017 12:00:00 AM	1388.86	WEB									0		
+2173230	1	503	NON2830	G	Grace	2/22/2017 12:00:00 AM	1325.73	WEB									0		
+2173230	1	504	NON2831	G	Hoyle	2/22/2017 12:00:00 AM	1325.73	WEB									0		
+2173230	1	505	NON2979	G	Gonglewski	3/24/2017 12:00:00 AM	1515.12	WEB									0		
+2173230	1	506	NON2980	G	Hoyle	3/24/2017 12:00:00 AM	833.32	WEB									0		
+2173230	1	507	NON2997	G	Galindo	4/14/2017 12:00:00 AM	833.32	WEB									0		
+2173230	1	508	NON2996	G	Hoyle	4/14/2017 12:00:00 AM	1666.64	WEB									0		
+2173230	1	509	NON3038	G	Galindo	4/28/2017 12:00:00 AM	1176.06	WEB									0		
+2173230	1	51	PDT946	D	Committee to Re-Elect Valentin P. Amezquita for City Council 2017	2/24/2017 12:00:00 AM	4182.04	IKD		Valentin P. Amezquita			Huntington Park		S		34493.80	CCM	
+2173230	1	510	NON3039	G	Hoyle	4/28/2017 12:00:00 AM	522.50	WEB									0		
+2173230	1	511	NON3182	G	Galindo	5/8/2017 12:00:00 AM	356.28	RAD									0		
+2173230	1	512	NON3186	G	Grace	5/8/2017 12:00:00 AM	3301.06	RAD									0		
+2173230	1	513	NON3183	G	Hoyle	5/8/2017 12:00:00 AM	522.50	RAD									0		
+2173230	1	514	NON3184	G	Stevens	5/8/2017 12:00:00 AM	323.89	RAD									0		
+2173230	1	515	NON3181	G	Galindo	5/12/2017 12:00:00 AM	356.28	RAD									0		
+2173230	1	516	NON3179	G	Grace	5/12/2017 12:00:00 AM	323.89	RAD									0		
+2173230	1	517	NON3180	G	Hoyle	5/12/2017 12:00:00 AM	522.50	RAD									0		
+2173230	1	518	NON3185	G	Stevens	5/12/2017 12:00:00 AM	323.89	RAD									0		
+2173230	1	519	EDT821	G	DSPolitical LLC	2/2/2017 12:00:00 AM	52659.02	WEB									204085.60		
+2173230	1	52	PDT939	D	Imelda Padilla 2017	2/24/2017 12:00:00 AM	14406.73	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	1	520	EDT823	G	Moira Studio	2/2/2017 12:00:00 AM	2312.50	WEB									11312.50		
+2173230	1	521	EDT822	G	Shine Creative	2/2/2017 12:00:00 AM	2935	WEB									22330		
+2173230	1	522	EDT825	G	SpanishOne Translation	2/2/2017 12:00:00 AM	598	WEB									20912		
+2173230	1	523	EDT824	G	Talent Paymaster	2/2/2017 12:00:00 AM	3966.46	WEB									28621.31		
+2173230	1	524	EDT841	G	Baker Sound Studios, Inc.	2/22/2017 12:00:00 AM	384.80	WEB									2308.80		
+2173230	1	525	EDT842	G	Farias Productions	2/22/2017 12:00:00 AM	350	WEB									1400		
+2173230	1	526	EDT840	G	Moira Studio	2/22/2017 12:00:00 AM	2562.50	WEB									11312.50		
+2173230	1	527	EDT839	G	Shine Creative	2/22/2017 12:00:00 AM	7300	WEB									22330		
+2173230	1	528	EDT844	G	SpanishOne Translation	2/22/2017 12:00:00 AM	598	WEB									20912		
+2173230	1	529	EDT843	G	Talent Paymaster	2/22/2017 12:00:00 AM	3966.46	WEB									28621.31		
+2173230	1	53	PDT938	D	Kelly Gonez 2017	2/24/2017 12:00:00 AM	18544.82	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	530	EDT858	G	Baker Sound Studios, Inc.	2/24/2017 12:00:00 AM	384.80	WEB									2308.80		
+2173230	1	531	EDT859	G	Capricorn Studios	2/24/2017 12:00:00 AM	125	WEB									125		
+2173230	1	532	EDT853	G	DSPolitical LLC	2/24/2017 12:00:00 AM	33029.10	WEB									204085.60		
+2173230	1	533	EDT860	G	Loyal LLC	2/24/2017 12:00:00 AM	400	WEB									800		
+2173230	1	534	EDT855	G	Moira Studio	2/24/2017 12:00:00 AM	2187.50	WEB									11312.50		
+2173230	1	535	EDT854	G	Shine Creative	2/24/2017 12:00:00 AM	1000	WEB									22330		
+2173230	1	536	EDT857	G	SpanishOne Translation	2/24/2017 12:00:00 AM	822.50	WEB									20912		
+2173230	1	537	EDT856	G	Talent Paymaster	2/24/2017 12:00:00 AM	1340.18	WEB									28621.31		
+2173230	1	538	EDT871	G	Baker Sound Studios, Inc.	3/24/2017 12:00:00 AM	384.80	WEB									2308.80		
+2173230	1	539	EDT866	G	DSPolitical LLC	3/24/2017 12:00:00 AM	97313.84	WEB									204085.60		
+2173230	1	54	PDT944	D	Laura Herrera for City Council 2017	2/24/2017 12:00:00 AM	3075.01	IKD		Laura Herrera			Huntington Park		S		34493.80	CCM	
+2173230	1	540	EDT872	G	Farias Productions	3/24/2017 12:00:00 AM	350	WEB									1400		
+2173230	1	541	EDT873	G	Getty Images	3/24/2017 12:00:00 AM	396.56	WEB									8533.12		
+2173230	1	542	EDT868	G	Moira Studio	3/24/2017 12:00:00 AM	1187.50	WEB									11312.50		
+2173230	1	543	EDT867	G	Shine Creative	3/24/2017 12:00:00 AM	6620	WEB									22330		
+2173230	1	544	EDT870	G	SpanishOne Translation	3/24/2017 12:00:00 AM	1285.50	WEB									20912		
+2173230	1	545	EDT869	G	Talent Paymaster	3/24/2017 12:00:00 AM	3504.86	WEB									28621.31		
+2173230	1	546	EDT880	G	Dissolve	4/14/2017 12:00:00 AM	796	WEB									796		
+2173230	1	547	EDT878	G	Farias Productions	4/14/2017 12:00:00 AM	350	WEB									1400		
+2173230	1	548	EDT881	G	Georgetown Post	4/14/2017 12:00:00 AM	2006.13	WEB									12021.27		
+2173230	1	549	EDT879	G	Getty Images	4/14/2017 12:00:00 AM	396.56	WEB									8533.12		
+2173230	1	55	PDT947	D	Laura Herrera for City Council 2017	2/24/2017 12:00:00 AM	4182.04	IKD		Laura Herrera			Huntington Park		S		34493.80	CCM	
+2173230	1	550	EDT875	G	Moira Studio	4/14/2017 12:00:00 AM	3062.50	WEB									11312.50		
+2173230	1	551	EDT877	G	SpanishOne Translation	4/14/2017 12:00:00 AM	1285.50	WEB									20912		
+2173230	1	552	EDT876	G	Talent Paymaster	4/14/2017 12:00:00 AM	3764.70	WEB									28621.31		
+2173230	1	553	EDT894	G	Dave & Dave	4/28/2017 12:00:00 AM	250	WEB									375		
+2173230	1	554	EDT889	G	DSPolitical LLC	4/28/2017 12:00:00 AM	20083.64	WEB									204085.60		
+2173230	1	555	EDT892	G	Loyal LLC	4/28/2017 12:00:00 AM	400	WEB									800		
+2173230	1	556	EDT891	G	Shine Creative	4/28/2017 12:00:00 AM	2075	WEB									22330		
+2173230	1	557	EDT893	G	SpanishOne Translation	4/28/2017 12:00:00 AM	1285.50	WEB									20912		
+2173230	1	558	EDT890	G	Talent Paymaster	4/28/2017 12:00:00 AM	2557.85	WEB									28621.31		
+2173230	1	559	EDT895	G	Tono Studios	4/28/2017 12:00:00 AM	425	WEB									850		
+2173230	1	56	PDT940	D	Imelda Padilla 2017	2/25/2017 12:00:00 AM	14406.73	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	1	560	PDT1078	G	Baker Sound Studios, Inc.	5/8/2017 12:00:00 AM	769.60	RAD									2308.80		
+2173230	1	561	PDT1076	G	Dave & Dave	5/8/2017 12:00:00 AM	125	RAD									375		
+2173230	1	562	PDT1081	G	Extreme Reach	5/8/2017 12:00:00 AM	2700	POS									2830		
+2173230	1	563	PDT1075	G	Georgetown Post	5/8/2017 12:00:00 AM	8721.26	RAD									12021.27		
+2173230	1	564	PDT1074	G	Shine Creative	5/8/2017 12:00:00 AM	1200	RAD									22330		
+2173230	1	565	PDT1080	G	SpanishOne Translation	5/8/2017 12:00:00 AM	1783.50	RAD									20912		
+2173230	1	566	PDT1079	G	Talent Paymaster	5/8/2017 12:00:00 AM	7235.49	RAD									28621.31		
+2173230	1	567	PDT1077	G	Tono Studios	5/8/2017 12:00:00 AM	425	RAD									850		
+2173230	1	568	PDT1069	G	Baker Sound Studios, Inc.	5/12/2017 12:00:00 AM	384.80	RAD									2308.80		
+2173230	1	569	PDT1073	G	DSPolitical LLC	5/12/2017 12:00:00 AM	1000	RAD									204085.60		
+2173230	1	57	PDT943	D	Kelly Gonez 2017	2/25/2017 12:00:00 AM	19205.91	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	570	PDT1082	G	Extreme Reach	5/12/2017 12:00:00 AM	130	POS									2830		
+2173230	1	571	PDT1070	G	Farias Productions	5/12/2017 12:00:00 AM	350	RAD									1400		
+2173230	1	572	PDT1067	G	Georgetown Post	5/12/2017 12:00:00 AM	1293.88	RAD									12021.27		
+2173230	1	573	PDT1068	G	Shine Creative	5/12/2017 12:00:00 AM	1200	RAD									22330		
+2173230	1	574	PDT1072	G	SpanishOne Translation	5/12/2017 12:00:00 AM	1783.50	RAD									20912		
+2173230	1	575	PDT1071	G	Talent Paymaster	5/12/2017 12:00:00 AM	2285.31	RAD									28621.31		
+2173230	1	576	NON2789	G	Red Printing & Mail	2/10/2017 12:00:00 AM	9768.19	LIT									50185.10		
+2173230	1	577	NON2790	G	United States Postal Service	2/10/2017 12:00:00 AM	10547.84	POS									48909.30		
+2173230	1	578	PDT927	G	Red Printing & Mail	2/13/2017 12:00:00 AM	9768.19	LIT									50185.10		
+2173230	1	579	PDT926	G	United States Postal Service	2/13/2017 12:00:00 AM	10547.84	POS									48909.30		
+2173230	1	58	EDT848	D	Imelda Padilla 2017	2/27/2017 12:00:00 AM	54245.13	IND	WEB	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	1	580	PDT924	G	Red Printing & Mail	2/14/2017 12:00:00 AM	5969.55	LIT									50185.10		
+2173230	1	581	PDT925	G	United States Postal Service	2/14/2017 12:00:00 AM	6234.95	POS									48909.30		
+2173230	1	582	PDT933	G	Red Printing & Mail	2/18/2017 12:00:00 AM	4807.43	LIT									50185.10		
+2173230	1	583	PDT934	G	United States Postal Service	2/18/2017 12:00:00 AM	4795.88	POS									48909.30		
+2173230	1	584	PDT963	G	Red Printing & Mail	2/28/2017 12:00:00 AM	5969.55	LIT									50185.10		
+2173230	1	585	PDT966	G	Red Printing & Mail	2/28/2017 12:00:00 AM	9768.19	LIT									50185.10		
+2173230	1	586	PDT967	G	Red Printing & Mail	2/28/2017 12:00:00 AM	9768.19	LIT									50185.10		
+2173230	1	587	PDT964	G	United States Postal Service	2/28/2017 12:00:00 AM	6234.95	POS									48909.30		
+2173230	1	588	PDT965	G	United States Postal Service	2/28/2017 12:00:00 AM	10547.84	POS									48909.30		
+2173230	1	589	PDT968	G	United States Postal Service	2/28/2017 12:00:00 AM	10547.84	POS									48909.30		
+2173230	1	59	EDT849	D	Imelda Padilla 2017	2/27/2017 12:00:00 AM	14406.73	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	1	590	PDT1002	G	Red Printing & Mail	3/6/2017 12:00:00 AM	4134	CMP									50185.10		
+2173230	1	6	PDT903	D	Patty Lopez 2017	1/20/2017 12:00:00 AM	12500	IND	WEB	Patty Lopez		School Board	Los Angeles USD	06	O		139634.99	OTH	
+2173230	1	60	PDT978	D	Imelda Padilla 2017	2/27/2017 12:00:00 AM	8450	IND	OFC	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	1	61	PDT977	D	Kelly Gonez 2017	2/27/2017 12:00:00 AM	8333.06	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	62	PDT981	D	Al Rios 2017	2/28/2017 12:00:00 AM	14158.31	IND	SAL	Al Rios			South Gate		S		22116.63	CCM	
+2173230	1	63	PDT982	D	Carmen Avalos 2017	2/28/2017 12:00:00 AM	14158.32	IND	SAL	Carmen Avalos		City Clerk	South Gate		S		22116.64	OTH	
+2173230	1	64	PDT969	D	Committee to Re-Elect Valentin P. Amezquita for City Council 2017	2/28/2017 12:00:00 AM	500	IKD		Valentin P. Amezquita			Huntington Park		S		34493.80	CCM	
+2173230	1	65	PDT973	D	Committee to Re-Elect Valentin P. Amezquita for City Council 2017	2/28/2017 12:00:00 AM	6699.29	IKD		Valentin P. Amezquita			Huntington Park		S		34493.80	CCM	
+2173230	1	66	EDT850	D	Imelda Padilla 2017	2/28/2017 12:00:00 AM	14406.73	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	1	67	PDT970	D	Laura Herrera for City Council 2017	2/28/2017 12:00:00 AM	500	IKD		Laura Herrera			Huntington Park		S		34493.80	CCM	
+2173230	1	68	PDT971	D	Laura Herrera for City Council 2017	2/28/2017 12:00:00 AM	6699.29	IKD		Laura Herrera			Huntington Park		S		34493.80	CCM	
+2173230	1	69	EDT847	D	Monica Garcia 2017	2/28/2017 12:00:00 AM	16000	IND	POL	Monica Garcia		School Board	Los Angeles USD	02	S		152038.03	OTH	
+2173230	1	7	PDT914	D	Patty Lopez 2017	1/20/2017 12:00:00 AM	10479.42	IND	CNS, TRS	Patty Lopez		School Board	Los Angeles USD	06	O		139634.99	OTH	
+2173230	1	70	PDT960	D	Monica Garcia 2017	2/28/2017 12:00:00 AM	13424.95	IND	LIT	Monica Garcia		School Board	Los Angeles USD	02	S		152038.03	OTH	
+2173230	1	71	PDT961	D	Monica Garcia 2017	2/28/2017 12:00:00 AM	22347.63	IND	LIT	Monica Garcia		School Board	Los Angeles USD	02	S		152038.03	OTH	
+2173230	1	72	PDT976	D	Monica Garcia 2017	2/28/2017 12:00:00 AM	5100	IND	OFC	Monica Garcia		School Board	Los Angeles USD	02	S		152038.03	OTH	
+2173230	1	73	EXP2851	D	Parent Teacher Alliance	2/28/2017 12:00:00 AM	300000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	1	74	PDT984	D	Al Rios 2017	3/1/2017 12:00:00 AM	7958.32	IND	LIT	Al Rios			South Gate		S		22116.63	CCM	
+2173230	1	75	PDT983	D	Carmen Avalos 2017	3/1/2017 12:00:00 AM	7958.32	IND	LIT	Carmen Avalos		City Clerk	South Gate		S		22116.64	OTH	
+2173230	1	76	PDT985	D	Kelly Gonez 2017	3/1/2017 12:00:00 AM	12931.17	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	77	PDT962	D	Monica Garcia 2017	3/1/2017 12:00:00 AM	22347.63	IND	LIT	Monica Garcia		School Board	Los Angeles USD	02	S		152038.03	OTH	
+2173230	1	78	PDT986	D	Imelda Padilla 2017	3/2/2017 12:00:00 AM	13889.55	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	1	79	EXP2898	D	Parent Teacher Alliance	3/2/2017 12:00:00 AM	300000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	1	8	EXP2745	D	Olivia Navarro for School Board 2016	1/24/2017 12:00:00 AM	1685.46	MON	Debt Retirement	Olivia Navarro			Santa Clara County	01	S		1685.46	BED	
+2173230	1	80	PDT987	D	Patty Lopez 2017	3/2/2017 12:00:00 AM	8497.77	IND	LIT	Patty Lopez		School Board	Los Angeles USD	06	O		139634.99	OTH	
+2173230	1	81	PDT988	D	Patty Lopez 2017	3/2/2017 12:00:00 AM	16059.58	IND	LIT	Patty Lopez		School Board	Los Angeles USD	06	O		139634.99	OTH	
+2173230	1	82	PDT990	D	Kelly Gonez 2017	3/3/2017 12:00:00 AM	10000	IND	CNS	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	83	PDT991	D	Kelly Gonez 2017	3/3/2017 12:00:00 AM	6610	IND	CMP	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	84	EDT861	D	Parent Teacher Alliance	3/3/2017 12:00:00 AM	5522	IKD	In-kind contribution for legal and accounting services and expenses.	Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	1	85	PDT998	D	Monica Garcia 2017	3/6/2017 12:00:00 AM	4134	IND	CMP	Monica Garcia		School Board	Los Angeles USD	02	S		152038.03	OTH	
+2173230	1	86	PDT999	D	Kelly Gonez 2017	3/7/2017 12:00:00 AM	6800	IND	POL	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	87	PDT1000	D	Kelly Gonez 2017	3/7/2017 12:00:00 AM	19500	IND	POL	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	88	PDT1001	D	Kelly Gonez 2017	3/7/2017 12:00:00 AM	25250	IND	POL	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	89	PDT1006	D	Imelda Padilla 2017	3/25/2017 12:00:00 AM	24505.82	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	1	9	PDT906	D	Kelly Gonez 2017	1/25/2017 12:00:00 AM	27952.74	IND	CMP, LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	90	EDT863	D	Kelly Gonez 2017	3/25/2017 12:00:00 AM	140000	IND	WEB	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	91	EDT864	D	Kelly Gonez 2017	3/31/2017 12:00:00 AM	39000	IND	POL	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	92	PDT1007	D	Kelly Gonez 2017	3/31/2017 12:00:00 AM	10260.72	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	93	EXP2961	D	Parent Teacher Alliance	3/31/2017 12:00:00 AM	200000	MON		Parent Teacher Alliance		State GP IE Committee			S		5023057.53	OTH	
+2173230	1	94	EDT865	D	Kelly Gonez 2017	4/6/2017 12:00:00 AM	36505.08	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	95	PDT1010	D	Kelly Gonez 2017	4/6/2017 12:00:00 AM	11200	IND	OFC	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	96	PDT1009	D	Imelda Padilla 2017	4/8/2017 12:00:00 AM	16380.40	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
+2173230	1	97	PDT1011	D	Kelly Gonez 2017	4/11/2017 12:00:00 AM	10000	IND	CNS	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	98	PDT1012	D	Kelly Gonez 2017	4/11/2017 12:00:00 AM	37753.39	IND	LIT	Kelly Gonez		School Board	Los Angeles USD	06	S		2176793.35	OTH	
+2173230	1	99	PDT1013	D	Imelda Padilla 2017	4/12/2017 12:00:00 AM	24369.56	IND	LIT	Imelda Padilla		School Board	Los Angeles USD	06	O		698749.27	OTH	
