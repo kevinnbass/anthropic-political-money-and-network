@@ -1,0 +1,709 @@
+{
+ "card": {
+  "color": "#c96442",
+  "essay": {
+   "before": 2,
+   "cut": "CUT_pace",
+   "over": "Anthropic’s CEO Dario Amodei, September 12, 2026:",
+   "size": 0.95,
+   "words": "We must slow the pace at which we improve the capabilities of AI models."
+  },
+  "foot": [
+   "Counted in Anthropic’s own release notes, which go back to May 2024. Fable and",
+   "Mythos are the same model, Mythos with fewer safeguards for customers who were",
+   "checked, and count as one. By name it’s 3, 6 and 7. Amodei never said that he’d stop.",
+   "His next sentence begins “Progress will still seem fast”. And not every new model is a",
+   "leap. Anthropic did put things off, the training of its next big model by at least six weeks",
+   "and the general release of Opus 5.6. Sources: Anthropic, darioamodei.com."
+  ],
+  "high": 3270,
+  "kind": "stretches",
+  "rows": [
+   {
+    "count": 3,
+    "days": "Sept. 13 to Dec. 21, 2025",
+    "over": "new models in the same hundred days a year earlier",
+    "tiles": [
+     {
+      "day": "Sept. 29",
+      "name": [
+       "Sonnet 4.5"
+      ]
+     },
+     {
+      "day": "Oct. 15",
+      "name": [
+       "Haiku 4.5"
+      ]
+     },
+     {
+      "day": "Nov. 24",
+      "name": [
+       "Opus 4.5"
+      ]
+     }
+    ]
+   },
+   {
+    "count": 4,
+    "days": "June 5 to Sept. 12, 2026",
+    "over": "new models in the hundred days before the essay",
+    "tiles": [
+     {
+      "day": "June 9",
+      "name": [
+       "Fable 5",
+       "Mythos 5"
+      ]
+     },
+     {
+      "day": "June 30",
+      "name": [
+       "Sonnet 5"
+      ]
+     },
+     {
+      "day": "July 24",
+      "name": [
+       "Opus 5"
+      ]
+     },
+     {
+      "day": "Sept. 1",
+      "name": [
+       "Fable 5.1",
+       "Mythos 5.1"
+      ]
+     }
+    ]
+   },
+   {
+    "count": 6,
+    "days": "Sept. 13 to Dec. 21, 2026",
+    "over": "new models in the hundred days after it",
+    "tiles": [
+     {
+      "day": "Sept. 22",
+      "name": [
+       "Opus 5.5"
+      ]
+     },
+     {
+      "day": "Sept. 28",
+      "name": [
+       "Sonnet 5.5"
+      ]
+     },
+     {
+      "day": "Oct. 7",
+      "name": [
+       "Haiku 5.5"
+      ]
+     },
+     {
+      "day": "Nov. 9",
+      "name": [
+       "Fable 5.2",
+       "Mythos 5.2"
+      ]
+     },
+     {
+      "day": "Dec. 21",
+      "name": [
+       "Opus 5.6"
+      ]
+     },
+     {
+      "day": "Dec. 21",
+      "name": [
+       "Sonnet 5.6"
+      ]
+     }
+    ]
+   }
+  ],
+  "title": [
+   "In September Anthropic’s CEO called for a slower pace.",
+   "In the hundred days after that his company put out six",
+   "new AI models. Its release notes show no busier hundred days."
+  ],
+  "title_size": 92,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2455,
+    213
+   ],
+   "text": "In September Anthropic’s CEO called for a slower pace."
+  },
+  {
+   "box": [
+    130,
+    247,
+    2400,
+    335
+   ],
+   "text": "In the hundred days after that his company put out six"
+  },
+  {
+   "box": [
+    130,
+    369,
+    2767,
+    457
+   ],
+   "text": "new AI models. Its release notes show no busier hundred days."
+  },
+  {
+   "box": [
+    130,
+    3087,
+    2453,
+    3155
+   ],
+   "text": "and the general release of Opus 5.6. Sources: Anthropic, darioamodei.com."
+  },
+  {
+   "box": [
+    130,
+    2994,
+    2831,
+    3061
+   ],
+   "text": "leap. Anthropic did put things off, the training of its next big model by at least six weeks"
+  },
+  {
+   "box": [
+    130,
+    2901,
+    2767,
+    2968
+   ],
+   "text": "His next sentence begins “Progress will still seem fast”. And not every new model is a"
+  },
+  {
+   "box": [
+    130,
+    2807,
+    2764,
+    2875
+   ],
+   "text": "checked, and count as one. By name it’s 3, 6 and 7. Amodei never said that he’d stop."
+  },
+  {
+   "box": [
+    130,
+    2714,
+    2747,
+    2781
+   ],
+   "text": "Mythos are the same model, Mythos with fewer safeguards for customers who were"
+  },
+  {
+   "box": [
+    130,
+    2620,
+    2663,
+    2688
+   ],
+   "text": "Counted in Anthropic’s own release notes, which go back to May 2024. Fable and"
+  },
+  {
+   "box": [
+    130,
+    535,
+    261,
+    683
+   ],
+   "text": "3"
+  },
+  {
+   "box": [
+    301,
+    553,
+    2056,
+    622
+   ],
+   "text": "new models in the same hundred days a year earlier"
+  },
+  {
+   "box": [
+    301,
+    632,
+    1009,
+    695
+   ],
+   "text": "Sept. 13 to Dec. 21, 2025"
+  },
+  {
+   "box": [
+    158,
+    757,
+    489,
+    806
+   ],
+   "text": "Sonnet 4.5"
+  },
+  {
+   "box": [
+    158,
+    892,
+    384,
+    952
+   ],
+   "text": "Sept. 29"
+  },
+  {
+   "box": [
+    617,
+    757,
+    903,
+    806
+   ],
+   "text": "Haiku 4.5"
+  },
+  {
+   "box": [
+    617,
+    893,
+    802,
+    940
+   ],
+   "text": "Oct. 15"
+  },
+  {
+   "box": [
+    1076,
+    757,
+    1348,
+    819
+   ],
+   "text": "Opus 4.5"
+  },
+  {
+   "box": [
+    1076,
+    893,
+    1282,
+    940
+   ],
+   "text": "Nov. 24"
+  },
+  {
+   "box": [
+    130,
+    1029,
+    261,
+    1173
+   ],
+   "text": "4"
+  },
+  {
+   "box": [
+    301,
+    1045,
+    1982,
+    1114
+   ],
+   "text": "new models in the hundred days before the essay"
+  },
+  {
+   "box": [
+    301,
+    1124,
+    997,
+    1187
+   ],
+   "text": "June 5 to Sept. 12, 2026"
+  },
+  {
+   "box": [
+    158,
+    1241,
+    378,
+    1290
+   ],
+   "text": "Fable 5"
+  },
+  {
+   "box": [
+    158,
+    1309,
+    445,
+    1371
+   ],
+   "text": "Mythos 5"
+  },
+  {
+   "box": [
+    158,
+    1384,
+    344,
+    1432
+   ],
+   "text": "June 9"
+  },
+  {
+   "box": [
+    617,
+    1249,
+    891,
+    1298
+   ],
+   "text": "Sonnet 5"
+  },
+  {
+   "box": [
+    617,
+    1384,
+    842,
+    1432
+   ],
+   "text": "June 30"
+  },
+  {
+   "box": [
+    1076,
+    1249,
+    1292,
+    1311
+   ],
+   "text": "Opus 5"
+  },
+  {
+   "box": [
+    1076,
+    1385,
+    1275,
+    1444
+   ],
+   "text": "July 24"
+  },
+  {
+   "box": [
+    1535,
+    1241,
+    1789,
+    1290
+   ],
+   "text": "Fable 5.1"
+  },
+  {
+   "box": [
+    1535,
+    1309,
+    1855,
+    1371
+   ],
+   "text": "Mythos 5.1"
+  },
+  {
+   "box": [
+    1535,
+    1385,
+    1712,
+    1444
+   ],
+   "text": "Sept. 1"
+  },
+  {
+   "box": [
+    130,
+    1531,
+    1710,
+    1593
+   ],
+   "text": "Anthropic’s CEO Dario Amodei, September 12, 2026:"
+  },
+  {
+   "box": [
+    130,
+    2052,
+    261,
+    2204
+   ],
+   "text": "6"
+  },
+  {
+   "box": [
+    301,
+    2074,
+    1638,
+    2143
+   ],
+   "text": "new models in the hundred days after it"
+  },
+  {
+   "box": [
+    301,
+    2153,
+    1010,
+    2216
+   ],
+   "text": "Sept. 13 to Dec. 21, 2026"
+  },
+  {
+   "box": [
+    158,
+    2278,
+    428,
+    2340
+   ],
+   "text": "Opus 5.5"
+  },
+  {
+   "box": [
+    158,
+    2414,
+    382,
+    2473
+   ],
+   "text": "Sept. 22"
+  },
+  {
+   "box": [
+    617,
+    2278,
+    945,
+    2327
+   ],
+   "text": "Sonnet 5.5"
+  },
+  {
+   "box": [
+    617,
+    2413,
+    843,
+    2473
+   ],
+   "text": "Sept. 28"
+  },
+  {
+   "box": [
+    1076,
+    2278,
+    1359,
+    2327
+   ],
+   "text": "Haiku 5.5"
+  },
+  {
+   "box": [
+    1076,
+    2414,
+    1235,
+    2461
+   ],
+   "text": "Oct. 7"
+  },
+  {
+   "box": [
+    1535,
+    2270,
+    1810,
+    2319
+   ],
+   "text": "Fable 5.2"
+  },
+  {
+   "box": [
+    1535,
+    2338,
+    1876,
+    2400
+   ],
+   "text": "Mythos 5.2"
+  },
+  {
+   "box": [
+    1535,
+    2413,
+    1705,
+    2461
+   ],
+   "text": "Nov. 9"
+  },
+  {
+   "box": [
+    1994,
+    2278,
+    2263,
+    2340
+   ],
+   "text": "Opus 5.6"
+  },
+  {
+   "box": [
+    1994,
+    2414,
+    2189,
+    2461
+   ],
+   "text": "Dec. 21"
+  },
+  {
+   "box": [
+    2453,
+    2278,
+    2780,
+    2328
+   ],
+   "text": "Sonnet 5.6"
+  },
+  {
+   "box": [
+    2453,
+    2414,
+    2648,
+    2461
+   ],
+   "text": "Dec. 21"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    717,
+    575,
+    973
+   ],
+   "name": "the tile 0 0",
+   "under": true
+  },
+  {
+   "box": [
+    589,
+    717,
+    1034,
+    973
+   ],
+   "name": "the tile 0 1",
+   "under": true
+  },
+  {
+   "box": [
+    1048,
+    717,
+    1493,
+    973
+   ],
+   "name": "the tile 0 2",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    1209,
+    575,
+    1465
+   ],
+   "name": "the tile 1 0",
+   "under": true
+  },
+  {
+   "box": [
+    589,
+    1209,
+    1034,
+    1465
+   ],
+   "name": "the tile 1 1",
+   "under": true
+  },
+  {
+   "box": [
+    1048,
+    1209,
+    1493,
+    1465
+   ],
+   "name": "the tile 1 2",
+   "under": true
+  },
+  {
+   "box": [
+    1507,
+    1209,
+    1952,
+    1465
+   ],
+   "name": "the tile 1 3",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    1609,
+    2870,
+    2002
+   ],
+   "name": "the print CUT_pace"
+  },
+  {
+   "box": [
+    130,
+    2238,
+    575,
+    2494
+   ],
+   "name": "the tile 2 0",
+   "under": true
+  },
+  {
+   "box": [
+    589,
+    2238,
+    1034,
+    2494
+   ],
+   "name": "the tile 2 1",
+   "under": true
+  },
+  {
+   "box": [
+    1048,
+    2238,
+    1493,
+    2494
+   ],
+   "name": "the tile 2 2",
+   "under": true
+  },
+  {
+   "box": [
+    1507,
+    2238,
+    1952,
+    2494
+   ],
+   "name": "the tile 2 3",
+   "under": true
+  },
+  {
+   "box": [
+    1966,
+    2238,
+    2411,
+    2494
+   ],
+   "name": "the tile 2 4",
+   "under": true
+  },
+  {
+   "box": [
+    2425,
+    2238,
+    2870,
+    2494
+   ],
+   "name": "the tile 2 5",
+   "under": true
+  }
+ ],
+ "size": 1
+}

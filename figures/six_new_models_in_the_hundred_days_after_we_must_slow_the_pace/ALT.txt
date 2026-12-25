@@ -1,0 +1,11 @@
+In September Anthropic’s CEO called for a slower pace. In the hundred days after that his company put out six new AI models. Its release notes show no busier hundred days.
+3 new models in the same hundred days a year earlier Sept. 13 to Dec. 21, 2025: Sonnet 4.5 Sept. 29, Haiku 4.5 Oct. 15, Opus 4.5 Nov. 24.
+4 new models in the hundred days before the essay June 5 to Sept. 12, 2026: Fable 5 / Mythos 5 June 9, Sonnet 5 June 30, Opus 5 July 24, Fable 5.1 / Mythos 5.1 Sept. 1.
+Anthropic’s CEO Dario Amodei, September 12, 2026: We must slow the pace at which we improve the capabilities of AI models.
+6 new models in the hundred days after it Sept. 13 to Dec. 21, 2026: Opus 5.5 Sept. 22, Sonnet 5.5 Sept. 28, Haiku 5.5 Oct. 7, Fable 5.2 / Mythos 5.2 Nov. 9, Opus 5.6 Dec. 21, Sonnet 5.6 Dec. 21.
+Counted in Anthropic’s own release notes, which go back to May 2024. Fable and
+Mythos are the same model, Mythos with fewer safeguards for customers who were
+checked, and count as one. By name it’s 3, 6 and 7. Amodei never said that he’d stop.
+His next sentence begins “Progress will still seem fast”. And not every new model is a
+leap. Anthropic did put things off, the training of its next big model by at least six weeks
+and the general release of Opus 5.6. Sources: Anthropic, darioamodei.com.

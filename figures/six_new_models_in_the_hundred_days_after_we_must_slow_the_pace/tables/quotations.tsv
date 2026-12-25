@@ -1,0 +1,28 @@
+id	source_id	who	words
+Q1	S2	Dario Amodei	We must slow the pace at which we improve the capabilities of AI models. Progress will still seem fast, and we must make wise use of the time we gain.
+Q2	S2	Dario Amodei	To be clear, pacing does not mean halting model training or technical progress, but ensuring companies take adequate time to align and safeguard their models, and for third party evaluators to confirm this.
+Q3	S4	Anthropic on Mythos 5	It's the same underlying model as Fable 5, but with the safeguards lifted in some areas.
+Q4	S5	Anthropic	Claude Fable 5.1 and Claude Mythos 5.1 are the same underlying model
+Q5	S6	Anthropic	Claude Fable and Claude Mythos are the same underlying model.
+Q6	S9	Dario Amodei, asked if Anthropic is going to stop releasing more advanced models	It doesn't mean that. What it means is that we need to make sure that every generation of models that we release is properly tested.
+Q7	S10	Anthropic on Opus 5.5	Claude Opus 5.5 is our first release since we called for pacing the frontier.
+Q8	S11	Anthropic on Sonnet 5.5	Sonnet 5.5 doesn't advance the frontier of our models' capabilities
+Q9	S3	Dario Amodei	We therefore delayed the pretraining of our next model by at least six weeks, from November to January, primarily in order to give us time to improve the security guarding its model weights and the quality of its alignment.
+Q10	S3	Dario Amodei, in a footnote to it	We have not paused smaller-scale internal R&D, which will allow us to make up some (but far from all) of the delay.
+Q11	S3	Dario Amodei	we recently paused the general release of new frontier models (pushing back some model launches) until we can improve our misuse classifiers
+Q12	S7	Anthropic on Opus 5.6	we held back the general release of Opus 5.6 to strengthen some of these protections in light of its capabilities
+Q13	S7	Anthropic	We're launching Opus 5.6 with a new classifier that blocks research on pretraining large language models.
+Q14	S8	Sam McCandlish, co-founder of Anthropic	Any blocks will be visible to the user, and when they're applied, users can continue blocked work on an earlier Claude model.
+Q15	S8	Sam McCandlish, co-founder of Anthropic	Our internal research models do not have these limits
+Q16	S8	Anthropic	we support laws that would apply to every frontier developer, including us, with waiting periods of perhaps 60–90 days and government power to block training runs or model releases.
+Q17	S3	Dario Amodei on the waiting period	during which a frontier AI model with significantly greater capabilities cannot be used to enhance the capabilities of future frontier AI models
+Q18	S12	Anthropic on its own first wait	This was a small first test, covering one model for 14 days under rules we wrote and interpreted ourselves.
+Q19	S19	Sam Altman	I agree with Dario that we need to pace the frontier.
+Q20	S8	Sam McCandlish, co-founder of Anthropic	But our research models don't have the limits described above, so people might reasonably object that we're keeping a capability for ourselves.
+Q21	S8	Sam McCandlish, co-founder of Anthropic	The difference between released and internal models is what we can do about the risks. When our models help us find a compute multiplier, we can guard it, test the models we build with it, and slow down if we need to. When a released model helps someone else find one, we can't do any of that.
+Q22	S8	Sam McCandlish, co-founder of Anthropic	Blocked work will fall back to an earlier Claude model automatically in our apps, and API developers can opt in.
+Q23	S2	Dario Amodei	If we slow down by more than this amount, then (unpaced) CCP-associated projects will pull ahead, creating significant national security risk.
+Q24	S2	Dario Amodei	Do not sell powerful AI chips or semiconductor manufacturing equipment to China
+Q25	S12	Anthropic on its own first wait	Our preliminary results suggest that 0.3% of the new model's usage went directly to the types of capabilities research we set out to pause, compared with roughly 12% for our previous frontier model in the first 14 days of its use.
+Q26	S1	Anthropic on Mythos 5.2	Claude Mythos 5.2 is available only to organizations verified through Anthropic's verification programs
+Q27	S19	Elon Musk	Dario is right

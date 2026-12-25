@@ -1,0 +1,50 @@
+{
+ "sha256": "ddd432802c37680cef04e1c17f096b1d07a2d3012b4e5044f552e82fb7946a31",
+ "box": null,
+ "document": "Dario Amodei, We Must Pace the Frontier, September 12, 2026",
+ "words": "We must slow the pace at which we improve the capabilities of AI models.",
+ "marked_words": "",
+ "marks": [],
+ "rows": [
+  [
+   0,
+   0,
+   2315,
+   154
+  ],
+  [
+   0,
+   180,
+   2495,
+   334
+  ]
+ ],
+ "row_words": [
+  "We must slow the pace at which we",
+  "improve the capabilities of AI models."
+ ],
+ "places": [
+  [
+   622,
+   63,
+   2937,
+   217
+  ],
+  [
+   65,
+   308,
+   2560,
+   462
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://darioamodei.com/post/we-must-pace-the-frontier",
+ "page_sha256": "346a14ea12a7eedc79251aac8fdfb131f912fe3000607698ab2ca58cdcff48eb",
+ "how": "a whole sentence of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-25T03:40:49Z",
+ "paper": [
+  245,
+  244,
+  238
+ ]
+}

@@ -1,0 +1,20 @@
+source_id	what	address	file	saved	sha256_of_the_saved_file
+S1	Anthropic, release notes for the Claude API	https://platform.claude.com/docs/en/release-notes/overview	release_notes.html	2026-12-24	10d738ab75dab129fa11e56af4396b00697e36f9224faadf631f1685ded8b622
+S2	Dario Amodei, We Must Pace the Frontier, September 2026	https://darioamodei.com/post/we-must-pace-the-frontier	essay1.html	2026-12-24	346a14ea12a7eedc79251aac8fdfb131f912fe3000607698ab2ca58cdcff48eb
+S3	Dario Amodei, We Must Pace the Frontier, Part 2, November 30, 2026	https://darioamodei.com/post/we-must-pace-the-frontier-part-2	essay2.html	2026-12-24	41ff1e01dd2b3c4f0c81d36dded831d07a250047ae2e84a685bf0bb203b29088
+S4	Anthropic, launch of Claude Fable 5 and Claude Mythos 5, June 9, 2026	https://www.anthropic.com/news/claude-fable-5-mythos-5	fable5.html	2026-12-24	e80d97aa9993ad4758f0a39d47199abce4b4ed662632e389a13aac57828dfdff
+S5	Anthropic, launch of Claude Fable 5.1 and Claude Mythos 5.1, September 1, 2026	https://www.anthropic.com/claude-fable-and-mythos-5-1	fable51.html	2026-12-24	1fcb2cc11c8399bbbc83066615292043460d7deae1a829e0cb94d51e88f4ead8
+S6	Anthropic, launch of Claude Fable 5.2 and Claude Mythos 5.2, November 9, 2026	https://www.anthropic.com/claude-fable-and-mythos-5-2	fable52.html	2026-12-24	c9924d2664c9962597aa7d1d6a09cd6c3a9dd8e8020cb32314841787da2603ac
+S7	Anthropic, launch of Claude Opus 5.6 and Claude Sonnet 5.6, December 21, 2026	https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6	opus56.html	2026-12-24	7c54e79e269c15950f66fdc0003fdcf311063d0c83b05e82ca1e0ac3e9322618
+S8	Anthropic, Expanding our safeguards on AI research, December 18, 2026	https://www.anthropic.com/news/expanding-safeguards-ai-research	safeguards.html	2026-12-24	482e16ce6f25a8292db52ebd0a7068169c34ff6d9e55ce8e828fd86da628b1e1
+S9	CBS News on Dario Amodei, September 13, 2026	https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-ai-risks/	cbs_0913.html	2026-12-24	9588b55ab2817d26db7c0245ba4a6f0d0573b1fc27c43aba4194b6dbc137a910
+S10	Anthropic, launch of Claude Opus 5.5, September 22, 2026	https://www.anthropic.com/claude-opus-5-5	opus55.html	2026-12-24	46309d1a810e22fb9a00d0cb52447d62d3cd7b52cb437b08cc6325ac12cee9d1
+S11	Anthropic, launch of Claude Sonnet 5.5, September 28, 2026	https://www.anthropic.com/claude-sonnet-5-5	sonnet55.html	2026-12-24	6c8798d3b3a8b701a9a4352bce6c944554e5870a8db2d359381838c76283981c
+S12	Anthropic, Piloting a speed limit on AI self-improvement, December 21, 2026	https://www.anthropic.com/news/piloting-a-speed-limit	speedlimit.html	2026-12-24	071da4d571e5e680c51a5a72d5c0be1fe1acf3949405d2a81635f626e7a517f0
+S13	Wikipedia, GPT-5.6	https://en.wikipedia.org/wiki/GPT-5.6	wiki_gpt56.html	2026-12-24	b6c3675603d5ed32567c8b4159b154db1bb89dc8640a0378451b2695f645b905
+S14	Wikipedia, GPT-6	https://en.wikipedia.org/wiki/GPT-6	wiki_gpt6.html	2026-12-24	0fe072f63d6edd3de4aaedb60be044764aa6789883b55d0da4cc4bfd193dc52f
+S15	Wikipedia, GPT-6.1	https://en.wikipedia.org/wiki/GPT-6.1	wiki_gpt61.html	2026-12-24	8822b5b68c3e0ba82f716de5919c22697038baa23131151ccab9ea92146c1fb2
+S16	Wikipedia, GPT-6.2	https://en.wikipedia.org/wiki/GPT-6.2	wiki_gpt62.html	2026-12-24	6cccf7cee0cba69e961ae8aaf4e615691bec253642bf5e41eb9cba5341b3e1e7
+S17	Wikipedia, GPT-6.3	https://en.wikipedia.org/wiki/GPT-6.3	wiki_gpt63.html	2026-12-24	e9767fbef4dda601287c7b7e805a5140b576e9d365c82949c2c9e858e26b97e5
+S18	GitHub on GPT-Ada, December 21, 2026	https://github.blog/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/	gh_ada.html	2026-12-24	75efeac5ac171ed9dd28d6501f70215adfed06b6738fc7c6be95ff8609b29907
+S19	Digit on what Sam Altman wrote on September 12, 2026	https://www.digit.in/news/general/dario-amodei-urges-ai-industry-to-slow-down-musk-and-altman-agree.html	digit.html	2026-12-24	18686bfdfb525efa1aa4f10d292f524edb5148670de145e817ecf2dea85e946f

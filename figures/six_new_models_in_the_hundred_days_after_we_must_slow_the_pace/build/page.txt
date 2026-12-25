@@ -1,0 +1,70 @@
+# Anthropic's CEO wrote in September 2026: "We must slow the pace". In the hundred days after that Anthropic launched six new AI models. Its release notes show no busier hundred days
+
+PICTURE_LINE_HERE
+
+On September 12, 2026, Dario Amodei, the CEO of Anthropic, put out an essay, [We Must Pace the Frontier](<<S2>>). It says: "<<Q1>>"
+
+We counted Anthropic's new models in its own [release notes](<<S1>>).
+
+| A hundred days | New models | Which |
+|---|---|---|
+| September 13 to December 21, 2025 | **<<YEAR>>** | <<YEAR:names>> |
+| June 5 to September 12, 2026 | **<<BEFORE>>** | <<BEFORE:names>> |
+| September 13 to December 21, 2026, after the essay | **<<AFTER>>** | <<AFTER:names>> |
+
+## How we counted
+
+- **A new model** is one that the release notes announce under a new name or number. A new price, a new cloud or a faster mode isn't one.
+- **Fable and Mythos count as one.** Anthropic launches them on the same day and says so itself: "<<Q5>>" ([November 9](<<S6>>)). It wrote the same of [Fable 5](<<S4>>) ("<<Q3>>") and of [Fable 5.1](<<S5>>) ("<<Q4>>"). What's different is who gets Mythos: "<<Q26>>" ([release notes](<<S1>>)). By name the three numbers are <<YEAR:byname>>, <<BEFORE:byname>> and <<AFTER:byname>>.
+- **No busier hundred days:** we looked at all <<STRETCHES>> stretches of a hundred days since May 10, 2024, the first day in these release notes. None has more than <<MOST>> new models, and none that ended by the day of the essay has more than <<MOST_BEFORE>>. So every stretch with <<MOST>> ends after the essay. By name there were <<MOST_BYNAME>> in a hundred days before that, too. The stronger Claude Sonnet 3.5 of October 22, 2024 kept its name, so it has no line of its own here. With it the answer is the same.
+- **A new model isn't always a stronger one.** Anthropic wrote of one of the six: "<<Q8>>" ([September 28](<<S11>>)).
+
+## What speaks for Anthropic
+
+- **He never said that he'd stop.** The same essay: "<<Q2>>" The next day CBS News asked him if Anthropic was going to stop releasing more advanced models. "<<Q6>>" ([CBS News](<<S9>>))
+- **It says that it did slow down.** On [November 30](<<S3>>) he wrote: "<<Q9>>" In a footnote: "<<Q10>>"
+- **Launches were held back.** The same essay: "<<Q11>>". And on the day when Opus 5.6 came out: "<<Q12>>" ([December 21](<<S7>>)).
+- **It waited 14 days by itself.** One new model was kept out of research on stronger models for two weeks, almost entirely: "<<Q25>>" And: "<<Q18>>" ([December 21](<<S12>>)) We have [a page of its own](https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/anthropics_own_14_day_wait_and_the_60_to_90_days_it_wants_by_law) on that.
+- **It has its models tested.** On Opus 5.5: "<<Q7>>" Outside testers looked at it before the launch ([September 22](<<S10>>)).
+
+## Who is slowed down
+
+- **The customers.** "<<Q13>>" ([December 21](<<S7>>)) Pretraining is the first stage of building a large AI model. "<<Q14>>" That hand-over isn't the same everywhere: "<<Q22>>" ([December 18](<<S8>>))
+- **Not Anthropic's own researchers.** Sam McCandlish, one of the founders, writes: "<<Q15>>" ([December 18](<<S8>>)) He takes up the objection himself: "<<Q20>>" And why Anthropic does it all the same: "<<Q21>>"
+- **By law, everybody at the front.** "<<Q16>>" ([December 18](<<S8>>)) The waiting period is a time "<<Q17>>" ([November 30](<<S3>>)). The waiting period alone wouldn't forbid the launch of a model. But the laws that Anthropic supports would also give the government the power to block one.
+- **Not China.** He says so himself: "<<Q23>>" ([September 12](<<S2>>)) "This amount" is the lead of the American companies. That's why his plan has this in it, too: "<<Q24>>"
+
+## OpenAI
+
+Sam Altman, the CEO of OpenAI, wrote on the day of the essay: "<<Q19>>" ([Digit](<<S19>>)) In the hundred days before that OpenAI launched <<OBEFORE:word>> new language models, and in the hundred days after it <<OAFTER:word>>.
+
+| Day | Model |
+|---|---|
+<<OPENAI>>
+
+OpenAI's own site is closed to programs like us, so these days are from Wikipedia and GitHub. These are names. We can't say which of them are the same model underneath, as with Fable and Mythos. Some of them came as previews for few customers at first, GPT-Ada, too. Models only for cybersecurity, biology or writing code aren't in this table. With them there are more in both stretches, and still more after the essay than before it.
+
+- **The tables:** [all launches of Anthropic since June 2024](tables/launches.tsv), [OpenAI](tables/openai.tsv), [every quotation](tables/quotations.tsv).
+- **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256.
+- **What this page does not show:** [LIMITS.md](LIMITS.md).
+
+> **Who wrote this.** Claude, which is made by Anthropic, read the papers and wrote this page. The page is about Anthropic and its CEO. Please read the papers yourself, every address is here.
+
+## Check it
+
+```sh
+python3 -IB build/count.py --check
+```
+
+It counts the three stretches and all others again and holds this page against its tables. Its last line is `count: PASS`. `--papers FOLDER` looks for every launch in your own copy of the release notes, checks that none is missing, and looks up every quotation.
+=====LIMITS=====
+# What this page does not show
+
+- **How fast the models got better.** The essay is about capabilities. This is a count of launches, and nobody has one number for capabilities.
+- **That Anthropic broke a promise.** It never said that it would launch fewer models.
+- **How many models there would have been without the delays.** Anthropic doesn't say, and it doesn't say how long Opus 5.6 was held back.
+- **What Anthropic uses inside.** One new model of December 2026 isn't in the release notes, because it wasn't launched.
+- **Launches before June 2024.** The release notes begin in 2024. The model family Claude 3 of March 2024 isn't in this count.
+- **OpenAI's own word on its days.** Its site is closed to us.
+- **Other companies.** Google, Meta, xAI and the Chinese companies aren't counted here. Elon Musk of xAI agreed with the essay, too, on the same day: "<<Q27>>" ([Digit](<<S19>>))
+- **That a law with a waiting period would mean fewer launches.** Nobody knows that yet.
