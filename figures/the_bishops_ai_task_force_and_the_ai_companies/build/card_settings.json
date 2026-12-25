@@ -1,0 +1,58 @@
+{
+ "card": {
+  "title": [
+   "Tech companies wanted rules for AI, and the Trump",
+   "administration was resisting. So they asked the",
+   "Catholic bishops for support."
+  ],
+  "under": "",
+  "foot_size": 54,
+  "foot": [
+   "Some of the eleven met with Google, Meta, Microsoft and OpenAI, too. The chairman",
+   "says: \"We do not endorse companies or their products.\" Religion News Service doesn't",
+   "name the four companies, and we found no page that says that a visit put anybody on",
+   "the list. Sources: Religion News Service, National Catholic Reporter, OSV News, SIR, the",
+   "bishops' conference, National Catholic Register, Archbishop Etienne's blog."
+  ]
+ },
+ "picture": {
+  "kind": "roster",
+  "table": "the_eleven",
+  "tables": [
+   "the_eleven",
+   "the_days"
+  ],
+  "high": 3090,
+  "title_size": 100,
+  "columns": {
+   "short": "name_on_the_card",
+   "met": "visited_anthropic"
+  },
+  "prints": [
+   {
+    "cut": "CUT_rns",
+    "over": "Religion News Service on a meeting of September 16, 2026:",
+    "size": 0.645
+   },
+   {
+    "cut": "CUT_brakes",
+    "over": "Bishop Oscar Cantú, who runs the bishops' AI task force, on that day:",
+    "size": 0.595
+   }
+  ],
+  "then": {
+   "table": "the_days",
+   "column": "words_on_the_card"
+  },
+  "members": {
+   "over": [
+    "A month later the bishops named eleven people for their AI task force.",
+    "Five of them had visited Anthropic:"
+   ],
+   "rest": "For the other six we found no visit:",
+   "color": "#3b4a5e",
+   "count": 11,
+   "marked": 5
+  }
+ }
+}

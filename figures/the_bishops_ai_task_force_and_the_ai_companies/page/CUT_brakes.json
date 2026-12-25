@@ -1,0 +1,44 @@
+{
+ "sha256": "f56c0e61b50fa576584c5404f3780b54ae2f0ad09dde7f4aa406c34d19a71979",
+ "box": null,
+ "document": "Bishop Oscar Cantú to OSV News, September 16, 2026",
+ "words": "Technology people are telling us we need to pump the brakes on this.",
+ "marked_words": "we need to pump the brakes",
+ "marks": [
+  [
+   2103,
+   0,
+   3946,
+   149
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   4462,
+   149
+  ]
+ ],
+ "row_words": [
+  "Technology people are telling us we need to pump the brakes on this."
+ ],
+ "places": [
+  [
+   1998,
+   76,
+   6460,
+   225
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://www.osvnews.com/we-all-have-a-voice-on-ai-says-head-of-us-bishops-new-task-force/",
+ "page_sha256": "a701b170409959d52f922c1b7a3b7ca07721ddc2dd091294825202db13162d15",
+ "how": "a whole sentence of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-25T04:29:39Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

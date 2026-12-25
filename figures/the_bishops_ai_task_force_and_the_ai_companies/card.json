@@ -1,0 +1,630 @@
+{
+ "card": {
+  "foot": [
+   "Some of the eleven met with Google, Meta, Microsoft and OpenAI, too. The chairman",
+   "says: “We do not endorse companies or their products.” Religion News Service doesn’t",
+   "name the four companies, and we found no page that says that a visit put anybody on",
+   "the list. Sources: Religion News Service, National Catholic Reporter, OSV News, SIR, the",
+   "bishops’ conference, National Catholic Register, Archbishop Etienne’s blog."
+  ],
+  "high": 3090,
+  "kind": "roster",
+  "members": {
+   "color": "#3b4a5e",
+   "met": [
+    {
+     "name": [
+      "Meghan",
+      "Sullivan"
+     ],
+     "when": "March 2026"
+    },
+    {
+     "name": [
+      "Charles",
+      "Camosy"
+     ],
+     "when": "by May 2026"
+    },
+    {
+     "name": [
+      "Bishop",
+      "Cantú"
+     ],
+     "when": "August 2026"
+    },
+    {
+     "name": [
+      "Cardinal",
+      "Cupich"
+     ],
+     "when": "August 2026"
+    },
+    {
+     "name": [
+      "Archbishop",
+      "Etienne"
+     ],
+     "when": "August 2026"
+    }
+   ],
+   "others": [
+    [
+     "Archbishop",
+     "Fabre"
+    ],
+    [
+     "Bishop",
+     "Knestout"
+    ],
+    [
+     "Bishop",
+     "Massa"
+    ],
+    [
+     "Bishop",
+     "Olson"
+    ],
+    [
+     "Bishop",
+     "Szkredka"
+    ],
+    [
+     "Kim",
+     "Daniels"
+    ]
+   ],
+   "over": [
+    "A month later the bishops named eleven people for their AI task force.",
+    "Five of them had visited Anthropic:"
+   ],
+   "rest": "For the other six we found no visit:"
+  },
+  "prints": [
+   {
+    "cut": "CUT_rns",
+    "marks": [
+     [
+      1767,
+      270,
+      4104,
+      379
+     ],
+     [
+      5,
+      405,
+      2060,
+      514
+     ]
+    ],
+    "over": "Religion News Service on a meeting of September 16, 2026:",
+    "size": 0.645,
+    "words": "Bishop Oscar Cantú of San Jose, who was recently appointed to lead the U.S. bishops’ AI task force, said the tech leaders raised concerns ranging from job losses to uncontrollable models and sought the Church’s support for regulation amid resistance from the Trump administration."
+   },
+   {
+    "cut": "CUT_brakes",
+    "marks": [
+     [
+      2103,
+      0,
+      3946,
+      149
+     ]
+    ],
+    "over": "Bishop Oscar Cantú, who runs the bishops’ AI task force, on that day:",
+    "size": 0.595,
+    "words": "Technology people are telling us we need to pump the brakes on this."
+   }
+  ],
+  "then": "The same day more than a dozen bishops went to Capitol Hill and asked for AI rules.",
+  "title": [
+   "Tech companies wanted rules for AI, and the Trump",
+   "administration was resisting. So they asked the",
+   "Catholic bishops for support."
+  ],
+  "title_size": 100,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2483,
+    220
+   ],
+   "text": "Tech companies wanted rules for AI, and the Trump"
+  },
+  {
+   "box": [
+    130,
+    254,
+    2297,
+    349
+   ],
+   "text": "administration was resisting. So they asked the"
+  },
+  {
+   "box": [
+    130,
+    383,
+    1465,
+    478
+   ],
+   "text": "Catholic bishops for support."
+  },
+  {
+   "box": [
+    130,
+    2907,
+    2448,
+    2975
+   ],
+   "text": "bishops’ conference, National Catholic Register, Archbishop Etienne’s blog."
+  },
+  {
+   "box": [
+    130,
+    2813,
+    2852,
+    2881
+   ],
+   "text": "the list. Sources: Religion News Service, National Catholic Reporter, OSV News, SIR, the"
+  },
+  {
+   "box": [
+    130,
+    2720,
+    2797,
+    2787
+   ],
+   "text": "name the four companies, and we found no page that says that a visit put anybody on"
+  },
+  {
+   "box": [
+    130,
+    2626,
+    2807,
+    2694
+   ],
+   "text": "says: “We do not endorse companies or their products.” Religion News Service doesn’t"
+  },
+  {
+   "box": [
+    130,
+    2532,
+    2774,
+    2600
+   ],
+   "text": "Some of the eleven met with Google, Meta, Microsoft and OpenAI, too. The chairman"
+  },
+  {
+   "box": [
+    130,
+    558,
+    2067,
+    625
+   ],
+   "text": "Religion News Service on a meeting of September 16, 2026:"
+  },
+  {
+   "box": [
+    130,
+    1107,
+    2370,
+    1175
+   ],
+   "text": "Bishop Oscar Cantú, who runs the bishops’ AI task force, on that day:"
+  },
+  {
+   "box": [
+    130,
+    1415,
+    2846,
+    1482
+   ],
+   "text": "The same day more than a dozen bishops went to Capitol Hill and asked for AI rules."
+  },
+  {
+   "box": [
+    130,
+    1575,
+    2402,
+    1642
+   ],
+   "text": "A month later the bishops named eleven people for their AI task force."
+  },
+  {
+   "box": [
+    130,
+    1665,
+    1267,
+    1732
+   ],
+   "text": "Five of them had visited Anthropic:"
+  },
+  {
+   "box": [
+    162,
+    1796,
+    449,
+    1867
+   ],
+   "text": "Meghan"
+  },
+  {
+   "box": [
+    162,
+    1880,
+    439,
+    1936
+   ],
+   "text": "Sullivan"
+  },
+  {
+   "box": [
+    162,
+    1976,
+    546,
+    2030
+   ],
+   "text": "March 2026"
+  },
+  {
+   "box": [
+    712,
+    1796,
+    983,
+    1853
+   ],
+   "text": "Charles"
+  },
+  {
+   "box": [
+    712,
+    1880,
+    1001,
+    1950
+   ],
+   "text": "Camosy"
+  },
+  {
+   "box": [
+    712,
+    1976,
+    1125,
+    2044
+   ],
+   "text": "by May 2026"
+  },
+  {
+   "box": [
+    1262,
+    1796,
+    1503,
+    1866
+   ],
+   "text": "Bishop"
+  },
+  {
+   "box": [
+    1262,
+    1880,
+    1476,
+    1937
+   ],
+   "text": "Cantú"
+  },
+  {
+   "box": [
+    1262,
+    1976,
+    1671,
+    2044
+   ],
+   "text": "August 2026"
+  },
+  {
+   "box": [
+    1812,
+    1796,
+    2107,
+    1853
+   ],
+   "text": "Cardinal"
+  },
+  {
+   "box": [
+    1812,
+    1880,
+    2062,
+    1950
+   ],
+   "text": "Cupich"
+  },
+  {
+   "box": [
+    1812,
+    1976,
+    2221,
+    2044
+   ],
+   "text": "August 2026"
+  },
+  {
+   "box": [
+    2362,
+    1796,
+    2769,
+    1866
+   ],
+   "text": "Archbishop"
+  },
+  {
+   "box": [
+    2362,
+    1880,
+    2629,
+    1936
+   ],
+   "text": "Etienne"
+  },
+  {
+   "box": [
+    2362,
+    1976,
+    2771,
+    2044
+   ],
+   "text": "August 2026"
+  },
+  {
+   "box": [
+    130,
+    2105,
+    1182,
+    2158
+   ],
+   "text": "For the other six we found no visit:"
+  },
+  {
+   "box": [
+    162,
+    2234,
+    508,
+    2299
+   ],
+   "text": "Archbishop"
+  },
+  {
+   "box": [
+    162,
+    2314,
+    335,
+    2366
+   ],
+   "text": "Fabre"
+  },
+  {
+   "box": [
+    621,
+    2234,
+    830,
+    2299
+   ],
+   "text": "Bishop"
+  },
+  {
+   "box": [
+    621,
+    2314,
+    895,
+    2366
+   ],
+   "text": "Knestout"
+  },
+  {
+   "box": [
+    1080,
+    2234,
+    1289,
+    2299
+   ],
+   "text": "Bishop"
+  },
+  {
+   "box": [
+    1080,
+    2314,
+    1279,
+    2366
+   ],
+   "text": "Massa"
+  },
+  {
+   "box": [
+    1539,
+    2234,
+    1748,
+    2299
+   ],
+   "text": "Bishop"
+  },
+  {
+   "box": [
+    1539,
+    2313,
+    1716,
+    2366
+   ],
+   "text": "Olson"
+  },
+  {
+   "box": [
+    1998,
+    2234,
+    2207,
+    2299
+   ],
+   "text": "Bishop"
+  },
+  {
+   "box": [
+    1998,
+    2313,
+    2281,
+    2366
+   ],
+   "text": "Szkredka"
+  },
+  {
+   "box": [
+    2457,
+    2234,
+    2575,
+    2285
+   ],
+   "text": "Kim"
+  },
+  {
+   "box": [
+    2457,
+    2314,
+    2679,
+    2366
+   ],
+   "text": "Daniels"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    642,
+    2870,
+    1046
+   ],
+   "name": "the print CUT_rns"
+  },
+  {
+   "box": [
+    130,
+    1192,
+    2870,
+    1353
+   ],
+   "name": "the print CUT_brakes"
+  },
+  {
+   "box": [
+    130,
+    1757,
+    666,
+    2073
+   ],
+   "name": "met 0",
+   "under": true
+  },
+  {
+   "box": [
+    680,
+    1757,
+    1216,
+    2073
+   ],
+   "name": "met 1",
+   "under": true
+  },
+  {
+   "box": [
+    1230,
+    1757,
+    1766,
+    2073
+   ],
+   "name": "met 2",
+   "under": true
+  },
+  {
+   "box": [
+    1780,
+    1757,
+    2316,
+    2073
+   ],
+   "name": "met 3",
+   "under": true
+  },
+  {
+   "box": [
+    2330,
+    1757,
+    2866,
+    2073
+   ],
+   "name": "met 4",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    2193,
+    575,
+    2411
+   ],
+   "name": "other 0",
+   "under": true
+  },
+  {
+   "box": [
+    589,
+    2193,
+    1034,
+    2411
+   ],
+   "name": "other 1",
+   "under": true
+  },
+  {
+   "box": [
+    1048,
+    2193,
+    1493,
+    2411
+   ],
+   "name": "other 2",
+   "under": true
+  },
+  {
+   "box": [
+    1507,
+    2193,
+    1952,
+    2411
+   ],
+   "name": "other 3",
+   "under": true
+  },
+  {
+   "box": [
+    1966,
+    2193,
+    2411,
+    2411
+   ],
+   "name": "other 4",
+   "under": true
+  },
+  {
+   "box": [
+    2425,
+    2193,
+    2870,
+    2411
+   ],
+   "name": "other 5",
+   "under": true
+  }
+ ],
+ "size": 1
+}

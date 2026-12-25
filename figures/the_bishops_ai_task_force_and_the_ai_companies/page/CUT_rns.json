@@ -1,0 +1,89 @@
+{
+ "sha256": "39d63fd1074399f5331fb836e9169e6d58b3643f85f7f25bee1bbd4c4deb5e98",
+ "box": null,
+ "document": "Religion News Service in the National Catholic Reporter, September 23, 2026",
+ "words": "Bishop Oscar Cantú of San Jose, who was recently appointed to lead the U.S. bishops’ AI task force, said the tech leaders raised concerns ranging from job losses to uncontrollable models and sought the Church’s support for regulation amid resistance from the Trump administration.",
+ "marked_words": "sought the Church’s support for regulation amid resistance from the Trump administration.",
+ "marks": [
+  [
+   1767,
+   270,
+   4104,
+   379
+  ],
+  [
+   5,
+   405,
+   2060,
+   514
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3501,
+   109
+  ],
+  [
+   0,
+   135,
+   3975,
+   244
+  ],
+  [
+   0,
+   270,
+   4113,
+   379
+  ],
+  [
+   0,
+   405,
+   2069,
+   514
+  ]
+ ],
+ "row_words": [
+  "Bishop Oscar Cantú of San Jose, who was recently appointed to lead the",
+  "U.S. bishops’ AI task force, said the tech leaders raised concerns ranging from job",
+  "losses to uncontrollable models and sought the Church’s support for regulation amid",
+  "resistance from the Trump administration."
+ ],
+ "places": [
+  [
+   649,
+   46,
+   4150,
+   155
+  ],
+  [
+   66,
+   193,
+   4041,
+   302
+  ],
+  [
+   66,
+   341,
+   4179,
+   450
+  ],
+  [
+   66,
+   488,
+   2135,
+   597
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://www.ncronline.org/print/pdf/node/340166",
+ "page_sha256": "fc3f0d55f6ce4a5ec57aca1d109d958021cf252b1f56bb70ffd9857bde469938",
+ "how": "a whole sentence of the saved PDF, page 4, as pdftoppm draws it, nothing set anew",
+ "seen": "2026-12-25T04:27:54Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
