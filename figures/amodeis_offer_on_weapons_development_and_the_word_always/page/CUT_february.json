@@ -1,0 +1,43 @@
+{
+ "sha256": "b99042c68f56ad8951d11d0b1b6cdd3221b040bdd41b60b846751d2dc8af3b59",
+ "box": null,
+ "document": "Anthropic v. Department of War, Northern District of California, document 232, page 2, e-mail of Dario Amodei to the Pentagon, February 15, 2026",
+ "words": "Second, our proposal would authorize weapons development.",
+ "marked_words": "would authorize weapons development.",
+ "marks": [
+  [
+   866,
+   0,
+   2425,
+   93
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2430,
+   93
+  ]
+ ],
+ "row_words": [
+  "Second, our proposal would authorize weapons development."
+ ],
+ "places": [
+  [
+   66,
+   49,
+   2496,
+   142
+  ]
+ ],
+ "address": "https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.232.0.pdf",
+ "page_sha256": "9b806b4e005bc969a325d3344faf547ef96d6955774fa64ad773ec5d97bb3030",
+ "how": "a line of the PDF page, nothing set anew, what stands beside it in its line is left out",
+ "seen": "2026-12-25T13:26:02Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

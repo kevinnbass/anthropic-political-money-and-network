@@ -1,0 +1,9 @@
+In February Anthropic’s CEO offered the Pentagon his AI for developing weapons. In October his company wrote that its rules have “always” prohibited that.
+Feb. 15, 2026. Dario Amodei, Anthropic’s CEO, to the Pentagon. An e-mail, now in the file of a court in San Francisco. Second, our proposal would authorize weapons development.
+It’s in four of his e-mails to the Pentagon: Jan. 29: “including combat operations, weapons development, and offensive cyber operations - that was previously not supported by our usage policy.” Feb. 9: “We would enable support for weapons development [...]” Feb. 15: “Our request is that a human supervise any weapons development [...]” Feb. 20: “We are not trying to prohibit the use of our model for weapons development.” Feb. 26: No deal. He’d said no to two things, spying on Americans in bulk and weapons that fire without a human.
+Oct. 8, 2026. Anthropic, on its new Usage Policy. The post doesn’t mention the Pentagon or an exception. Our Usage Policy has always prohibited using Claude to develop weapons.
+It was an offer, for the Pentagon only, and no paper here says that Claude developed a
+weapon. The sentence of October may be right as it stands: the policy says that a
+government can get its own terms, and one of Anthropic’s founders told the court,
+“we have never allowed regular users” to do it. There’s nothing wrong with helping our
+own military.

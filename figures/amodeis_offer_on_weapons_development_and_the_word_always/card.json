@@ -1,0 +1,536 @@
+{
+ "card": {
+  "both": "weapons development",
+  "end": [
+   "Feb. 26",
+   "No deal.",
+   "He’d said no to two things, spying on Americans in bulk",
+   "and weapons that fire without a human."
+  ],
+  "foot": [
+   "It was an offer, for the Pentagon only, and no paper here says that Claude developed a",
+   "weapon. The sentence of October may be right as it stands: the policy says that a",
+   "government can get its own terms, and one of Anthropic’s founders told the court,",
+   "“we have never allowed regular users” to do it. There’s nothing wrong with helping our",
+   "own military."
+  ],
+  "high": 3280,
+  "kind": "offerthenrule",
+  "mails": [
+   [
+    "Jan. 29",
+    [
+     "“including combat operations, weapons development, and offensive cyber",
+     "operations - that was previously not supported by our usage policy.”"
+    ]
+   ],
+   [
+    "Feb. 9",
+    [
+     "“We would enable support for weapons development [...]”"
+    ]
+   ],
+   [
+    "Feb. 15",
+    [
+     "“Our request is that a human supervise any weapons development [...]”"
+    ]
+   ],
+   [
+    "Feb. 20",
+    [
+     "“We are not trying to prohibit the use of our model for weapons development.”"
+    ]
+   ]
+  ],
+  "offer": [
+   "Feb. 15, 2026",
+   "Dario Amodei, Anthropic’s CEO, to the Pentagon",
+   "An e-mail, now in the file of a court in San Francisco"
+  ],
+  "over": "It’s in four of his e-mails to the Pentagon:",
+  "prints": [
+   {
+    "cut": "CUT_february",
+    "marks": [
+     [
+      866,
+      0,
+      2425,
+      93
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 1.0,
+    "tone": "#dd9474",
+    "words": "Second, our proposal would authorize weapons development."
+   },
+   {
+    "cut": "CUT_october",
+    "marks": [
+     [
+      1290,
+      0,
+      2368,
+      144
+     ],
+     [
+      5,
+      170,
+      2047,
+      314
+     ]
+    ],
+    "paper": [
+     250,
+     249,
+     245
+    ],
+    "size": 0.92,
+    "tone": "#c96442",
+    "words": "Our Usage Policy has always prohibited using Claude to develop weapons."
+   }
+  ],
+  "rule": [
+   "Oct. 8, 2026",
+   "Anthropic, on its new Usage Policy",
+   "The post doesn’t mention the Pentagon or an exception"
+  ],
+  "title": [
+   "In February Anthropic’s CEO offered the Pentagon his AI for",
+   "developing weapons. In October his company wrote that its",
+   "rules have “always” prohibited that."
+  ],
+  "title_size": 100,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2855,
+    220
+   ],
+   "text": "In February Anthropic’s CEO offered the Pentagon his AI for"
+  },
+  {
+   "box": [
+    130,
+    254,
+    2850,
+    349
+   ],
+   "text": "developing weapons. In October his company wrote that its"
+  },
+  {
+   "box": [
+    130,
+    383,
+    1759,
+    478
+   ],
+   "text": "rules have “always” prohibited that."
+  },
+  {
+   "box": [
+    130,
+    3098,
+    518,
+    3165
+   ],
+   "text": "own military."
+  },
+  {
+   "box": [
+    130,
+    3005,
+    2782,
+    3072
+   ],
+   "text": "“we have never allowed regular users” to do it. There’s nothing wrong with helping our"
+  },
+  {
+   "box": [
+    130,
+    2912,
+    2667,
+    2979
+   ],
+   "text": "government can get its own terms, and one of Anthropic’s founders told the court,"
+  },
+  {
+   "box": [
+    130,
+    2818,
+    2661,
+    2886
+   ],
+   "text": "weapon. The sentence of October may be right as it stands: the policy says that a"
+  },
+  {
+   "box": [
+    130,
+    2724,
+    2804,
+    2792
+   ],
+   "text": "It was an offer, for the Pentagon only, and no paper here says that Claude developed a"
+  },
+  {
+   "box": [
+    132,
+    584,
+    841,
+    684
+   ],
+   "text": "Feb. 15, 2026"
+  },
+  {
+   "box": [
+    990,
+    572,
+    2351,
+    631
+   ],
+   "text": "Dario Amodei, Anthropic’s CEO, to the Pentagon"
+  },
+  {
+   "box": [
+    990,
+    646,
+    2244,
+    696
+   ],
+   "text": "An e-mail, now in the file of a court in San Francisco"
+  },
+  {
+   "box": [
+    130,
+    953,
+    1289,
+    1012
+   ],
+   "text": "It’s in four of his e-mails to the Pentagon:"
+  },
+  {
+   "box": [
+    196,
+    1072,
+    507,
+    1142
+   ],
+   "text": "Jan. 29"
+  },
+  {
+   "box": [
+    560,
+    1087,
+    1408,
+    1149
+   ],
+   "text": "“including combat operations,"
+  },
+  {
+   "box": [
+    1424.046875,
+    1087,
+    2116.046875,
+    1149
+   ],
+   "text": "weapons development"
+  },
+  {
+   "box": [
+    2116.203125,
+    1087,
+    2707.203125,
+    1149
+   ],
+   "text": ", and offensive cyber"
+  },
+  {
+   "box": [
+    560,
+    1171,
+    2492,
+    1233
+   ],
+   "text": "operations - that was previously not supported by our usage policy.”"
+  },
+  {
+   "box": [
+    196,
+    1294,
+    458,
+    1366
+   ],
+   "text": "Feb. 9"
+  },
+  {
+   "box": [
+    560,
+    1311,
+    1405,
+    1373
+   ],
+   "text": "“We would enable support for"
+  },
+  {
+   "box": [
+    1421.296875,
+    1311,
+    2113.296875,
+    1373
+   ],
+   "text": "weapons development"
+  },
+  {
+   "box": [
+    2129.953125,
+    1309,
+    2234.953125,
+    1369
+   ],
+   "text": "[...]”"
+  },
+  {
+   "box": [
+    196,
+    1434,
+    518,
+    1506
+   ],
+   "text": "Feb. 15"
+  },
+  {
+   "box": [
+    560,
+    1450,
+    1789,
+    1513
+   ],
+   "text": "“Our request is that a human supervise any"
+  },
+  {
+   "box": [
+    1805.109375,
+    1451,
+    2497.109375,
+    1513
+   ],
+   "text": "weapons development"
+  },
+  {
+   "box": [
+    2513.765625,
+    1449,
+    2618.765625,
+    1509
+   ],
+   "text": "[...]”"
+  },
+  {
+   "box": [
+    196,
+    1574,
+    518,
+    1646
+   ],
+   "text": "Feb. 20"
+  },
+  {
+   "box": [
+    560,
+    1591,
+    2076,
+    1653
+   ],
+   "text": "“We are not trying to prohibit the use of our model for"
+  },
+  {
+   "box": [
+    2092.984375,
+    1591,
+    2784.984375,
+    1653
+   ],
+   "text": "weapons development"
+  },
+  {
+   "box": [
+    2785.140625,
+    1591,
+    2818.140625,
+    1640
+   ],
+   "text": ".”"
+  },
+  {
+   "box": [
+    196,
+    1714,
+    518,
+    1786
+   ],
+   "text": "Feb. 26"
+  },
+  {
+   "box": [
+    560,
+    1731,
+    806,
+    1780
+   ],
+   "text": "No deal."
+  },
+  {
+   "box": [
+    560,
+    1815,
+    2129,
+    1877
+   ],
+   "text": "He’d said no to two things, spying on Americans in bulk"
+  },
+  {
+   "box": [
+    560,
+    1899,
+    1687,
+    1961
+   ],
+   "text": "and weapons that fire without a human."
+  },
+  {
+   "box": [
+    132,
+    2094,
+    773,
+    2193
+   ],
+   "text": "Oct. 8, 2026"
+  },
+  {
+   "box": [
+    989,
+    2081,
+    1973,
+    2140
+   ],
+   "text": "Anthropic, on its new Usage Policy"
+  },
+  {
+   "box": [
+    990,
+    2155,
+    2335,
+    2209
+   ],
+   "text": "The post doesn’t mention the Pentagon or an exception"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    542,
+    2870,
+    548
+   ],
+   "name": "the row Feb. 15, 2026"
+  },
+  {
+   "box": [
+    130,
+    722,
+    2870,
+    895
+   ],
+   "name": "the print CUT_february"
+  },
+  {
+   "box": [
+    147,
+    1109,
+    153,
+    1754
+   ],
+   "name": "the line of days",
+   "under": true
+  },
+  {
+   "box": [
+    132,
+    1091,
+    169,
+    1128
+   ],
+   "name": "the dot 1",
+   "under": true
+  },
+  {
+   "box": [
+    132,
+    1315,
+    169,
+    1352
+   ],
+   "name": "the dot 2",
+   "under": true
+  },
+  {
+   "box": [
+    132,
+    1455,
+    169,
+    1492
+   ],
+   "name": "the dot 3",
+   "under": true
+  },
+  {
+   "box": [
+    132,
+    1595,
+    169,
+    1632
+   ],
+   "name": "the dot 4",
+   "under": true
+  },
+  {
+   "box": [
+    132,
+    1735,
+    169,
+    1772
+   ],
+   "name": "the dot 5",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    2051,
+    2870,
+    2057
+   ],
+   "name": "the row Oct. 8, 2026"
+  },
+  {
+   "box": [
+    130,
+    2231,
+    2870,
+    2600
+   ],
+   "name": "the print CUT_october"
+  }
+ ],
+ "size": 1
+}

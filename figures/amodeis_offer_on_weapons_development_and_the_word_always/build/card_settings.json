@@ -1,0 +1,80 @@
+{
+ "card": {
+  "title": [
+   "In February Anthropic's CEO offered the Pentagon his AI for",
+   "developing weapons. In October his company wrote that its",
+   "rules have \"always\" prohibited that."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "It was an offer, for the Pentagon only, and no paper here says that Claude developed a",
+   "weapon. The sentence of October may be right as it stands: the policy says that a",
+   "government can get its own terms, and one of Anthropic's founders told the court,",
+   "\"we have never allowed regular users\" to do it. There's nothing wrong with helping our",
+   "own military."
+  ]
+ },
+ "picture": {
+  "kind": "offerthenrule",
+  "table": "the_four_emails",
+  "quoted": "quotations",
+  "ids": [
+   "Q1",
+   "Q3",
+   "Q5",
+   "Q6"
+  ],
+  "tables": [
+   "the_four_emails",
+   "quotations"
+  ],
+  "high": 3280,
+  "title_size": 100,
+  "offer": [
+   "Feb. 15, 2026",
+   "Dario Amodei, Anthropic's CEO, to the Pentagon",
+   "An e-mail, now in the file of a court in San Francisco"
+  ],
+  "over": "It's in four of his e-mails to the Pentagon:",
+  "both": "weapons development",
+  "mails": [
+   [
+    "\"including combat operations, weapons development, and offensive cyber",
+    "operations - that was previously not supported by our usage policy.\""
+   ],
+   [
+    "\"We would enable support for weapons development [...]\""
+   ],
+   [
+    "\"Our request is that a human supervise any weapons development [...]\""
+   ],
+   [
+    "\"We are not trying to prohibit the use of our model for weapons development.\""
+   ]
+  ],
+  "end": [
+   "Feb. 26",
+   "No deal.",
+   "He'd said no to two things, spying on Americans in bulk",
+   "and weapons that fire without a human."
+  ],
+  "rule": [
+   "Oct. 8, 2026",
+   "Anthropic, on its new Usage Policy",
+   "The post doesn't mention the Pentagon or an exception"
+  ],
+  "prints": [
+   [
+    "CUT_february",
+    1.0,
+    "#dd9474"
+   ],
+   [
+    "CUT_october",
+    0.92,
+    "#c96442"
+   ]
+  ]
+ }
+}

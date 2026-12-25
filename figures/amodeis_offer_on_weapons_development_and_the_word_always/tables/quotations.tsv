@@ -1,0 +1,28 @@
+id	source_id	who	page	words
+Q1	S1	Dario Amodei	9	Our proposal would newly enable Anthropic's support to a broad range of mission activity - including combat operations, weapons development, and offensive cyber operations - that was previously not supported by our usage policy.
+Q2	S1	Dario Amodei	5	Under these terms, Anthropic would provide our models to the DoW with fewer restrictions than for any other customer.
+Q3	S1	Dario Amodei	5	We would enable support for weapons development, offensive cyber operations, and many other applications.
+Q4	S1	Dario Amodei	2	Second, our proposal would authorize weapons development.
+Q5	S1	Dario Amodei	2	Our request is that a human supervise any weapons development (in other words, weapons development cannot itself be completely autonomous) - a non-issue today, but potentially an issue in the future.
+Q6	S1	Dario Amodei	23	We are not trying to prohibit the use of our model for weapons development.
+Q7	S1	Dario Amodei	9	the two exceptions we discussed
+Q8	S1	Dario Amodei	29	I unfortunately don't see a way forward given these categorical statements.
+Q9	S1	Dario Amodei	7	Our offer to partner on R&D for autonomous systems – to build capability and reliability for future systems – remains open
+Q10	S9	Dario Amodei	-	Even fully autonomous weapons (those that take humans out of the loop entirely and automate selecting and engaging targets) may prove critical for our national defense.
+Q11	S9	Dario Amodei	-	But today, frontier AI systems are simply not reliable enough to power fully autonomous weapons.
+Q12	S9	Dario Amodei	-	We have offered to work directly with the Department of War on R&D to improve the reliability of these systems, but they have not accepted this offer.
+Q13	S10	Anthropic	-	that we support all lawful uses of AI for national security aside from the two narrow exceptions above.
+Q14	S2	Anthropic	-	Our Usage Policy has always prohibited using Claude to develop weapons.
+Q15	S2	Anthropic	-	Recently, we've seen people attempt to use our models to build guidance and control software for weapons.
+Q16	S2	Anthropic	-	The updated section makes clear that our prohibitions include the software and components that make weapons work, as well as actions like arming drones and other autonomous vehicles.
+Q17	S8	Anthropic	-	Anthropic may enter into contracts with certain governmental customers that tailor use restrictions to that customer's public mission and legal authorities if, in Anthropic's judgment, the contractual use restrictions and applicable safeguards are adequate to mitigate the potential harms addressed by this Usage Policy.
+Q18	S11	Jared Kaplan	8	In our recent negotiations discussed below, for example, we made clear that we were prepared to authorize use of our models for additional purposes for the DoW—such as developing more effective weapons—but we have never allowed regular users to use Claude to assist with weapons development.
+Q19	S11	Jared Kaplan	8	prepared to authorize
+Q20	S12	Thiyagu Ramasamy	9	to allow analysis of foreign intelligence
+Q21	S12	Thiyagu Ramasamy	9	a subsequent January 2026 addendum further expanded permissible government uses to include offensive cyber operations and certain intelligence collection.
+Q22	S13	D.C. Circuit	9	Over time, Anthropic came to permit the Department to use Claude to design more effective weapon systems, to analyze foreign intelligence, and to conduct offensive cyber operations.
+Q23	S13	D.C. Circuit	9	However, Anthropic retained contractual prohibitions on the use of Claude for "lethal autonomous warfare" and for "mass surveillance of Americans."
+Q24	S15	Anthropic, help page	-	Anthropic may enter into contracts with government customers that tailor use restrictions to that customer's public mission and legal authorities
+Q25	S15	Anthropic, help page	-	For example, with carefully selected government entities, we may allow foreign intelligence analysis in accordance with applicable law.
+Q26	S15	Anthropic, help page	-	All other use restrictions in our Usage Policy, including those prohibiting use for disinformation campaigns, the design or use of weapons, censorship, domestic surveillance, and malicious cyber operations, remain.
+Q27	S15	Anthropic, help page	-	At this time, this policy only applies to models that are at AI Safety Level 2 (ASL-2) under our Responsible Scaling Policy (RSP).
