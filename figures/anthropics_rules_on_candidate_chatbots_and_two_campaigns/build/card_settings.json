@@ -1,0 +1,88 @@
+{
+ "card": {
+  "title": [
+   "The man who wrote California's AI safety law apologized",
+   "for his own campaign's AI. It was a chatbot that played",
+   "his opponent, on Anthropic's Claude."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "Anthropic had dropped the ban on campaigns before this bot went up, so nothing here",
+   "says that it broke a rule. Wiener's side says that users pushed it to say bad things. We",
+   "found nothing that ties the new sentence to the bot. Fooling voters is still banned."
+  ]
+ },
+ "picture": {
+  "kind": "rulesandbots",
+  "table": "the_days",
+  "tables": [
+   "the_days"
+  ],
+  "high": 3060,
+  "title_size": 96,
+  "days": [
+   [
+    "Feb. 2024",
+    "Anthropic, on that year's elections",
+    "It dropped the ban on campaigns in September 2025"
+   ],
+   [
+    "April 2026",
+    "Colin Allred's campaign in Dallas has a chatbot on Claude",
+    "\"in the form of Allred's 6-month-old puppy\""
+   ],
+   [
+    "Aug. 2026",
+    "Scott Wiener's campaign puts up a chatbot on Claude",
+    "It plays his opponent Connie Chan, labeled as a parody"
+   ],
+   [
+    "Nov. 2026",
+    "A new sentence in Anthropic's rules",
+    "It stands right behind the ban on posing as somebody else"
+   ]
+  ],
+  "week": [
+   [
+    "Mon., Aug. 3",
+    "goes up"
+   ],
+   [
+    "Tue."
+   ],
+   [
+    "Wed."
+   ],
+   [
+    "Thu."
+   ],
+   [
+    "Fri., Aug. 7",
+    "taken down"
+   ]
+  ],
+  "site": [
+   "\"say no to anything you ask.\"",
+   "what the site said"
+  ],
+  "sorry": [
+   "He told her at a debate on October 1:",
+   "\"It was a terrible mistake [...]\""
+  ],
+  "prints": [
+   [
+    "CUT_2024",
+    0.78,
+    1,
+    100
+   ],
+   [
+    "CUT_2026",
+    1.2,
+    0,
+    0
+   ]
+  ]
+ }
+}

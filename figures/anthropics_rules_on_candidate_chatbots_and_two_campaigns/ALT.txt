@@ -1,0 +1,8 @@
+The man who wrote California’s AI safety law apologized for his own campaign’s AI. It was a chatbot that played his opponent, on Anthropic’s Claude.
+Feb. 2024. Anthropic, on that year’s elections. It dropped the ban on campaigns in September 2025. This means that we don’t allow candidates to use Claude to build chatbots that can pretend to be them, [...]
+April 2026. Colin Allred’s campaign in Dallas has a chatbot on Claude. “in the form of Allred’s 6-month-old puppy”.
+Aug. 2026. Scott Wiener’s campaign puts up a chatbot on Claude. It plays his opponent Connie Chan, labeled as a parody. what the site said: “say no to anything you ask.” Mon., Aug. 3 goes up, Tue., Wed., Thu., Fri., Aug. 7 taken down. He told her at a debate on October 1: “It was a terrible mistake [...]”
+Nov. 2026. A new sentence in Anthropic’s rules. It stands right behind the ban on posing as somebody else. This does not prohibit clearly disclosed parody, satire, or fiction.
+Anthropic had dropped the ban on campaigns before this bot went up, so nothing here
+says that it broke a rule. Wiener’s side says that users pushed it to say bad things. We
+found nothing that ties the new sentence to the bot. Fooling voters is still banned.

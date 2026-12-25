@@ -1,0 +1,62 @@
+{
+ "sha256": "cff19c72bfdc0678ace08448aa000805fdec70d733af2e43cf1a1578954f8fb9",
+ "box": null,
+ "document": "Anthropic on the elections of 2024, February 16, 2024",
+ "words": "This means that we don’t allow candidates to use Claude to build chatbots that can pretend to be them,",
+ "marked_words": "don’t allow candidates chatbots that can pretend to be them,",
+ "marks": [
+  [
+   1194,
+   0,
+   2547,
+   139
+  ],
+  [
+   947,
+   165,
+   3196,
+   304
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2932,
+   139
+  ],
+  [
+   0,
+   165,
+   3201,
+   304
+  ]
+ ],
+ "row_words": [
+  "This means that we don’t allow candidates to use",
+  "Claude to build chatbots that can pretend to be them,"
+ ],
+ "places": [
+  [
+   655,
+   63,
+   3587,
+   202
+  ],
+  [
+   66,
+   260,
+   3267,
+   399
+  ]
+ ],
+ "address": "https://www.anthropic.com/news/preparing-for-global-elections-in-2024",
+ "page_sha256": "eb1646a138dec19200d1c4a3fc2745d1e9bd75da1fb2234707125bec8fba1a2e",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T13:43:00Z",
+ "paper": [
+  250,
+  249,
+  245
+ ]
+}

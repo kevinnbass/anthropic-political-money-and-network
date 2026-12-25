@@ -1,0 +1,56 @@
+{
+ "sha256": "2dc5d61ba1c87e8924f6bf86b94670e8ffa6c73b47f71249bd18c448b541b534",
+ "box": null,
+ "document": "Anthropic, Usage Policy, in force since November 12, 2026, page 7",
+ "words": "This does not prohibit clearly disclosed parody, satire, or fiction.",
+ "marked_words": "clearly disclosed parody,",
+ "marks": [
+  [
+   355,
+   125,
+   1377,
+   224
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   576,
+   99
+  ],
+  [
+   0,
+   125,
+   2056,
+   224
+  ]
+ ],
+ "row_words": [
+  "This does not",
+  "prohibit clearly disclosed parody, satire, or fiction."
+ ],
+ "places": [
+  [
+   2546,
+   55,
+   3122,
+   154
+  ],
+  [
+   66,
+   199,
+   2122,
+   298
+  ]
+ ],
+ "address": "https://assets.claude.com/88cf16e8b7d203be16d2c726bcd28a6ec7c7f5c8.pdf",
+ "page_sha256": "1cc40f9d4a56262fe973869ea5fd35242a923f6fb8c3f2464609ca05545aeaa5",
+ "how": "two lines of the PDF page, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T13:42:57Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

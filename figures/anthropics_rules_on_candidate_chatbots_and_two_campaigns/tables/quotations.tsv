@@ -1,0 +1,28 @@
+id	source_id	who	page	words
+Q1	S8	Anthropic	-	Senator Scott Wiener's SB 53 implements this principle through disclosure requirements
+Q2	S9	Mission Local	-	The chatbot launched on Monday, Aug. 3, with a splash.
+Q3	S9	Mission Local	-	The bot was designed as a parody to answer questions on Chan's legislative record — or, as the site read, "say no to anything you ask."
+Q4	S10	SFist	-	interactive, parody AI chatbot that poses as rival candidate Connie Chan, and mocks her stances and votes on various issues.
+Q5	S12	Gazetteer SF	-	employs Anthropic's tech for a novel interactive attack ad
+Q6	S11	SFist	-	Chan's campaign prompted it about her accent and citizenship and received responses that invoked racial and sexist stereotypes
+Q7	S13	GrowSF	-	Wiener's campaign points out that a couple users rapidly submitted 109 questions about Chan's accent, race, gender, appearance, or citizenship to provoke the desired response.
+Q8	S11	SFist	-	that the site was clearly labeled as parody and that "no reasonable person" would mistake it for an official Chan campaign platform.
+Q9	S14	Scott Wiener	-	Supervisor, I want to directly apologize to you for that chatbot
+Q10	S14	Scott Wiener	-	It was a terrible mistake, which is why we took it down and why I apologize.
+Q11	S16	The Texas Tribune	-	in the form of Allred's 6-month-old puppy allows users to ask questions about his run for Congress.
+Q12	S1	Anthropic	-	We have an Acceptable Use Policy (AUP) which prohibits the use of our tools in political campaigning and lobbying.
+Q13	S1	Anthropic	-	This means that we don't allow candidates to use Claude to build chatbots that can pretend to be them, and we don't allow anyone to use Claude for targeted political campaigns.
+Q14	S6	Anthropic	-	Our Usage Policy has historically contained broad prohibitions on all types of lobbying or campaign content.
+Q15	S6	Anthropic	-	We've heard from users that this blanket approach also limited legitimate use of Claude for policy research, civic education, and political writing.
+Q16	S3	Anthropic	-	Impersonate real entities or create fake personas to falsely attribute content or mislead others about its origin without consent or legal right
+Q17	S4	Anthropic	7	Impersonate real individuals or entities, or create fake personas or accounts, to falsely attribute content or mislead audiences about its origin, or to convince people they are interacting with a human when they are not.
+Q18	S4	Anthropic	7	This does not prohibit clearly disclosed parody, satire, or fiction.
+Q19	S3	Anthropic	-	Create political content designed to deceive or mislead voters, including synthetic media of political figures
+Q20	S4	Anthropic	8	Create content, or operate accounts or systems, that falsely appear to come from or on behalf of a real candidate, official, election authority, campaign, or news outlet, including fabricated statements, endorsements, or synthetic media not disclosed as synthetic
+Q21	S18	PPC Land	-	its impersonation rule gains a carve-out
+Q22	S16	Julie Johnson	-	Unfortunately, my opponent's AI chatbot has been spreading misinformation about his own record, his endorsements, and his campaign in an effort to mislead voters ahead of the May 26th election
+Q23	S11	SFist	-	By the end of the week, the chatbot was reportedly no longer producing the responses that sparked the controversy.
+Q24	S11	SFist	-	Wiener's campaign reportedly received backing from a Super PAC funded by Anthropic, whose Claude chatbot powered the website.
+Q25	S19	Scott Wiener	-	There's no Anthropic money in the race
+Q26	S19	Public First Action	-	none of the $3.5 million we contributed to the [pro-Wiener] super PAC came from Anthropic
+Q27	S7	Anthropic	-	Most of the updates in the latest version are intended to clarify existing rules.

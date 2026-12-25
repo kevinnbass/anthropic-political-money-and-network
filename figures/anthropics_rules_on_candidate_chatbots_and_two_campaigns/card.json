@@ -1,0 +1,545 @@
+{
+ "card": {
+  "days": [
+   [
+    "Feb. 2024",
+    "Anthropic, on that year’s elections",
+    "It dropped the ban on campaigns in September 2025"
+   ],
+   [
+    "April 2026",
+    "Colin Allred’s campaign in Dallas has a chatbot on Claude",
+    "“in the form of Allred’s 6-month-old puppy”"
+   ],
+   [
+    "Aug. 2026",
+    "Scott Wiener’s campaign puts up a chatbot on Claude",
+    "It plays his opponent Connie Chan, labeled as a parody"
+   ],
+   [
+    "Nov. 2026",
+    "A new sentence in Anthropic’s rules",
+    "It stands right behind the ban on posing as somebody else"
+   ]
+  ],
+  "foot": [
+   "Anthropic had dropped the ban on campaigns before this bot went up, so nothing here",
+   "says that it broke a rule. Wiener’s side says that users pushed it to say bad things. We",
+   "found nothing that ties the new sentence to the bot. Fooling voters is still banned."
+  ],
+  "high": 3060,
+  "kind": "rulesandbots",
+  "prints": [
+   {
+    "base": 100,
+    "cut": "CUT_2024",
+    "last": [
+     0,
+     165,
+     3201,
+     304
+    ],
+    "marks": [
+     [
+      1194,
+      0,
+      2547,
+      139
+     ],
+     [
+      947,
+      165,
+      3196,
+      304
+     ]
+    ],
+    "paper": [
+     250,
+     249,
+     245
+    ],
+    "size": 0.78,
+    "tail": 1,
+    "words": "This means that we don’t allow candidates to use Claude to build chatbots that can pretend to be them,"
+   },
+   {
+    "base": 0,
+    "cut": "CUT_2026",
+    "last": [
+     0,
+     125,
+     2056,
+     224
+    ],
+    "marks": [
+     [
+      355,
+      125,
+      1377,
+      224
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 1.2,
+    "tail": 0,
+    "words": "This does not prohibit clearly disclosed parody, satire, or fiction."
+   }
+  ],
+  "site": [
+   "“say no to anything you ask.”",
+   "what the site said"
+  ],
+  "sorry": [
+   "He told her at a debate on October 1:",
+   "“It was a terrible mistake [...]”"
+  ],
+  "title": [
+   "The man who wrote California’s AI safety law apologized",
+   "for his own campaign’s AI. It was a chatbot that played",
+   "his opponent, on Anthropic’s Claude."
+  ],
+  "title_size": 96,
+  "under": "",
+  "week": [
+   [
+    "Mon., Aug. 3",
+    "goes up"
+   ],
+   [
+    "Tue."
+   ],
+   [
+    "Wed."
+   ],
+   [
+    "Thu."
+   ],
+   [
+    "Fri., Aug. 7",
+    "taken down"
+   ]
+  ]
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2617,
+    217
+   ],
+   "text": "The man who wrote California’s AI safety law apologized"
+  },
+  {
+   "box": [
+    130,
+    251,
+    2513,
+    342
+   ],
+   "text": "for his own campaign’s AI. It was a chatbot that played"
+  },
+  {
+   "box": [
+    130,
+    376,
+    1745,
+    468
+   ],
+   "text": "his opponent, on Anthropic’s Claude."
+  },
+  {
+   "box": [
+    130,
+    2878,
+    2652,
+    2945
+   ],
+   "text": "found nothing that ties the new sentence to the bot. Fooling voters is still banned."
+  },
+  {
+   "box": [
+    130,
+    2785,
+    2774,
+    2852
+   ],
+   "text": "says that it broke a rule. Wiener’s side says that users pushed it to say bad things. We"
+  },
+  {
+   "box": [
+    130,
+    2692,
+    2819,
+    2759
+   ],
+   "text": "Anthropic had dropped the ban on campaigns before this bot went up, so nothing here"
+  },
+  {
+   "box": [
+    132,
+    574,
+    651,
+    659
+   ],
+   "text": "Feb. 2024"
+  },
+  {
+   "box": [
+    769,
+    562,
+    1741,
+    621
+   ],
+   "text": "Anthropic, on that year’s elections"
+  },
+  {
+   "box": [
+    770,
+    636,
+    2057,
+    690
+   ],
+   "text": "It dropped the ban on campaigns in September 2025"
+  },
+  {
+   "box": [
+    2731,
+    923,
+    2796,
+    971
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    131,
+    1124,
+    708,
+    1230
+   ],
+   "text": "April 2026"
+  },
+  {
+   "box": [
+    770,
+    1111,
+    2395,
+    1170
+   ],
+   "text": "Colin Allred’s campaign in Dallas has a chatbot on Claude"
+  },
+  {
+   "box": [
+    770,
+    1185,
+    1811,
+    1239
+   ],
+   "text": "“in the form of Allred’s 6-month-old puppy”"
+  },
+  {
+   "box": [
+    131,
+    1322,
+    671,
+    1429
+   ],
+   "text": "Aug. 2026"
+  },
+  {
+   "box": [
+    770,
+    1309,
+    2298,
+    1368
+   ],
+   "text": "Scott Wiener’s campaign puts up a chatbot on Claude"
+  },
+  {
+   "box": [
+    770,
+    1383,
+    2102,
+    1437
+   ],
+   "text": "It plays his opponent Connie Chan, labeled as a parody"
+  },
+  {
+   "box": [
+    820,
+    1509,
+    2072,
+    1599
+   ],
+   "text": "“say no to anything you ask.”"
+  },
+  {
+   "box": [
+    286,
+    1526,
+    710,
+    1568
+   ],
+   "text": "what the site said"
+  },
+  {
+   "box": [
+    160,
+    1706,
+    478,
+    1759
+   ],
+   "text": "Mon., Aug. 3"
+  },
+  {
+   "box": [
+    160,
+    1787,
+    355,
+    1829
+   ],
+   "text": "goes up"
+  },
+  {
+   "box": [
+    711,
+    1706,
+    819,
+    1748
+   ],
+   "text": "Tue."
+  },
+  {
+   "box": [
+    1262,
+    1706,
+    1393,
+    1748
+   ],
+   "text": "Wed."
+  },
+  {
+   "box": [
+    1812,
+    1706,
+    1927,
+    1748
+   ],
+   "text": "Thu."
+  },
+  {
+   "box": [
+    2363,
+    1706,
+    2629,
+    1759
+   ],
+   "text": "Fri., Aug. 7"
+  },
+  {
+   "box": [
+    2363,
+    1776,
+    2646,
+    1818
+   ],
+   "text": "taken down"
+  },
+  {
+   "box": [
+    130,
+    1915,
+    1019,
+    1958
+   ],
+   "text": "He told her at a debate on October 1:"
+  },
+  {
+   "box": [
+    1059,
+    1892,
+    2349,
+    1971
+   ],
+   "text": "“It was a terrible mistake [...]”"
+  },
+  {
+   "box": [
+    132,
+    2060,
+    664,
+    2143
+   ],
+   "text": "Nov. 2026"
+  },
+  {
+   "box": [
+    769,
+    2047,
+    1787,
+    2106
+   ],
+   "text": "A new sentence in Anthropic’s rules"
+  },
+  {
+   "box": [
+    770,
+    2122,
+    2184,
+    2175
+   ],
+   "text": "It stands right behind the ban on posing as somebody else"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    532,
+    2870,
+    538
+   ],
+   "name": "the row Feb. 2024"
+  },
+  {
+   "box": [
+    130,
+    716,
+    2870,
+    1033
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_2024"
+  },
+  {
+   "box": [
+    130,
+    1081,
+    2870,
+    1087
+   ],
+   "name": "the row April 2026"
+  },
+  {
+   "box": [
+    2714,
+    1113,
+    2847,
+    1232
+   ],
+   "name": "the paw"
+  },
+  {
+   "box": [
+    130,
+    1279,
+    2870,
+    1285
+   ],
+   "name": "the row Aug. 2026"
+  },
+  {
+   "box": [
+    730,
+    1473,
+    2123,
+    1623
+   ],
+   "holds": [
+    "“say no to anything you ask.”"
+   ],
+   "name": "the bubble"
+  },
+  {
+   "box": [
+    130,
+    1663,
+    667,
+    1853
+   ],
+   "holds": [
+    "Mon., Aug. 3",
+    "goes up"
+   ],
+   "name": "the day Mon., Aug. 3"
+  },
+  {
+   "box": [
+    681,
+    1663,
+    1218,
+    1853
+   ],
+   "holds": [
+    "Tue."
+   ],
+   "name": "the day Tue."
+  },
+  {
+   "box": [
+    1232,
+    1663,
+    1768,
+    1853
+   ],
+   "holds": [
+    "Wed."
+   ],
+   "name": "the day Wed."
+  },
+  {
+   "box": [
+    1782,
+    1663,
+    2319,
+    1853
+   ],
+   "holds": [
+    "Thu."
+   ],
+   "name": "the day Thu."
+  },
+  {
+   "box": [
+    2333,
+    1663,
+    2870,
+    1853
+   ],
+   "holds": [
+    "Fri., Aug. 7",
+    "taken down"
+   ],
+   "name": "the day Fri., Aug. 7"
+  },
+  {
+   "box": [
+    130,
+    2017,
+    2870,
+    2023
+   ],
+   "name": "the row Nov. 2026"
+  },
+  {
+   "box": [
+    130,
+    2201,
+    2870,
+    2550
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_2026"
+  }
+ ],
+ "size": 1
+}
