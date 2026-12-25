@@ -1,0 +1,146 @@
+{
+ "card": {
+  "beside": [
+   "out of every $100",
+   "January to September 2026"
+  ],
+  "color": "#c96442",
+  "foot": [
+   "It counts all the revenue from these customers, not only what was against the rules.",
+   "Anthropic found out afterward. It calls this common in its industry and expects the share",
+   "to go down. Source: Anthropic’s prospectus of November 18, 2026, page 150."
+  ],
+  "from_to": [
+   5,
+   7
+  ],
+  "high": 2396,
+  "kind": "hundred",
+  "large": "$5 to $7",
+  "over": "To its investors, on customers “in violation of our usage policy or commercial terms”:",
+  "print": {
+   "cut": "CUT_estimate",
+   "marks": [
+    [
+     1968,
+     142,
+     3766,
+     258
+    ]
+   ],
+   "words": "Based on our detection and review process, we estimate that revenue from such customers represented approximately 5% to 7% of our revenue for the nine months ended September 30, 2026."
+  },
+  "title": [
+   "This is how much of Anthropic’s revenue came from",
+   "customers who broke its rules, by its own estimate."
+  ],
+  "title_size": 100,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2506,
+    220
+   ],
+   "text": "This is how much of Anthropic’s revenue came from"
+  },
+  {
+   "box": [
+    130,
+    254,
+    2477,
+    349
+   ],
+   "text": "customers who broke its rules, by its own estimate."
+  },
+  {
+   "box": [
+    130,
+    2213,
+    2524,
+    2281
+   ],
+   "text": "to go down. Source: Anthropic’s prospectus of November 18, 2026, page 150."
+  },
+  {
+   "box": [
+    130,
+    2120,
+    2858,
+    2187
+   ],
+   "text": "Anthropic found out afterward. It calls this common in its industry and expects the share"
+  },
+  {
+   "box": [
+    130,
+    2027,
+    2718,
+    2094
+   ],
+   "text": "It counts all the revenue from these customers, not only what was against the rules."
+  },
+  {
+   "box": [
+    126,
+    435,
+    1401,
+    748
+   ],
+   "text": "$5 to $7"
+  },
+  {
+   "box": [
+    1471,
+    538,
+    2115,
+    621
+   ],
+   "text": "out of every $100"
+  },
+  {
+   "box": [
+    1471,
+    650,
+    2450,
+    725
+   ],
+   "text": "January to September 2026"
+  },
+  {
+   "box": [
+    130,
+    1545,
+    2678,
+    1607
+   ],
+   "text": "To its investors, on customers “in violation of our usage policy or commercial terms”:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    801,
+    2870,
+    1471
+   ],
+   "full": 5,
+   "hatched": 2,
+   "name": "the fields"
+  },
+  {
+   "box": [
+    130,
+    1625,
+    2870,
+    1910
+   ],
+   "name": "the print"
+  }
+ ],
+ "size": 1
+}

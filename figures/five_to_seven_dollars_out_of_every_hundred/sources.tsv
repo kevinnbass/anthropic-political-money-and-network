@@ -1,0 +1,8 @@
+source_id	what	address	file	saved	sha256_of_the_saved_file
+S1	Anthropic's prospectus of November 18, 2026	https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm	prospectus.html	2026-12-24	8cd51052bf45920689443d8fb7a4a4dfa63bec3c533d2066b8dc732a7f50f696
+S2	Anthropic's Transparency Hub, System Trust and Reporting, last updated on July 23, 2026	https://www.anthropic.com/transparency/system-trust-reporting	transparency.html	2026-12-24	290674c34c1161895a9b83f69a7c918f58821b73d9a1097e1153504d8bec039b
+S3	Anthropic's Commercial Terms of Service, in force since June 17, 2025	https://www.anthropic.com/legal/commercial-terms	commercial_terms.html	2026-12-24	59aec33660b4825570e5c9bf69217f183e8f18f50fac3eaaffb9d4f5d92228b0
+S4	Anthropic's Usage Policy, in force since December 8, 2026	https://www.anthropic.com/legal/aup	usage_policy.html	2026-12-24	6d430d3ae1fedf5a466abed930ce86199b16e23e6614f091fa173660f2371401
+S5	Dario Amodei, We Must Pace the Frontier, Part 2, November 30, 2026	https://darioamodei.com/post/we-must-pace-the-frontier-part-2	essay2.html	2026-12-24	41ff1e01dd2b3c4f0c81d36dded831d07a250047ae2e84a685bf0bb203b29088
+S6	S. 6088, the chip bill as Congress passed it in December 2026	https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm	BILLS-119s6088enr.htm	2026-12-24	730f9237e04d41411303a73fc331c3a4c6adda027e11cc9444d0f2fc602e2232
+S7	Fortune, October 26, 2026, on the first version of the filing	https://fortune.com/2026/10/26/anthropics-s-1/	fortune_20261026.html	2026-12-24	2dcd2b102c3a54e2cae5eea8b07d3de178e754be95022339e9301ad5ce808464

@@ -1,0 +1,6 @@
+This is how much of Anthropic’s revenue came from customers who broke its rules, by its own estimate.
+$5 to $7 out of every $100 January to September 2026. Of a hundred fields 5 are full and 2 more are hatched.
+To its investors, on customers “in violation of our usage policy or commercial terms”: Based on our detection and review process, we estimate that revenue from such customers represented approximately 5% to 7% of our revenue for the nine months ended September 30, 2026.
+It counts all the revenue from these customers, not only what was against the rules.
+Anthropic found out afterward. It calls this common in its industry and expects the share
+to go down. Source: Anthropic’s prospectus of November 18, 2026, page 150.

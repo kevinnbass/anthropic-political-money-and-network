@@ -1,0 +1,69 @@
+{
+ "sha256": "9fadff314510519802207109de3c42dd67fd909b8898f893d659a086e8b1e764",
+ "box": null,
+ "document": "Anthropic's prospectus (424B4), November 18, 2026, page 150",
+ "words": "Based on our detection and review process, we estimate that revenue from such customers represented approximately 5% to 7% of our revenue for the nine months ended September 30, 2026.",
+ "marked_words": "approximately 5% to 7% of our revenue",
+ "marks": [
+  [
+   1968,
+   142,
+   3766,
+   258
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2870,
+   116
+  ],
+  [
+   0,
+   142,
+   5016,
+   258
+  ],
+  [
+   0,
+   284,
+   976,
+   400
+  ]
+ ],
+ "row_words": [
+  "Based on our detection and review process, we estimate that",
+  "revenue from such customers represented approximately 5% to 7% of our revenue for the nine months ended",
+  "September 30, 2026 ."
+ ],
+ "places": [
+  [
+   2212,
+   51,
+   5082,
+   167
+  ],
+  [
+   66,
+   173,
+   5082,
+   289
+  ],
+  [
+   66,
+   294,
+   1042,
+   410
+  ]
+ ],
+ "address": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+ "page_sha256": "8cd51052bf45920689443d8fb7a4a4dfa63bec3c533d2066b8dc732a7f50f696",
+ "how": "as a browser shows the saved filing, three lines, without the network; the filing asks for Georgia, which this computer doesn't have, so it's set in Gelasio, which has the same widths",
+ "seen": "2026-12-25T05:39:54Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

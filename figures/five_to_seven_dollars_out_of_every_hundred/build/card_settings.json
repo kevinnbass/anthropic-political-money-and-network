@@ -1,0 +1,33 @@
+{
+ "card": {
+  "title": [
+   "This is how much of Anthropic's revenue came from",
+   "customers who broke its rules, by its own estimate."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "It counts all the revenue from these customers, not only what was against the rules.",
+   "Anthropic found out afterward. It calls this common in its industry and expects the share",
+   "to go down. Source: Anthropic's prospectus of November 18, 2026, page 150."
+  ]
+ },
+ "picture": {
+  "kind": "hundred",
+  "table": "the_share",
+  "tables": [
+   "the_share"
+  ],
+  "high": 2396,
+  "title_size": 100,
+  "color": "#c96442",
+  "beside": [
+   "out of every $100",
+   "January to September 2026"
+  ],
+  "over": "To its investors, on customers \"in violation of our usage policy or commercial terms\":",
+  "print": {
+   "cut": "CUT_estimate"
+  }
+ }
+}

@@ -1,0 +1,14 @@
+id	source_id	who	page	words
+Q1	S1	the prospectus	150	our revenue has included, and we expect will continue to include, amounts from customers that we subsequently determine are using our models, platform, and applications in violation of our usage policy or commercial terms.
+Q2	S1	the prospectus	150	Based on our detection and review process, we estimate that revenue from such customers represented approximately 5% to 7% of our revenue for the nine months ended September 30, 2026.
+Q3	S1	the prospectus	150	Because detection, investigation, and enforcement take time, we recognize revenue from such customers when the related services are provided, before restricting or terminating their access.
+Q4	S1	the prospectus	150	This estimate requires judgment and may change as our detection methodologies evolve and we identify previously undetected usage.
+Q5	S1	the prospectus	69	we cannot assure you that we will identify such usage, or restrict or terminate a customer’s access, on a timely basis or at all. Customers may evade our controls, and customers whose access is restricted or terminated may re-register under new accounts.
+Q6	S1	the prospectus	150	We believe this dynamic is common in our industry.
+Q7	S1	the prospectus	150	to decline in future periods as we have enhanced our detection and enforcement efforts, in particular in August and September 2026
+Q8	S3	the Commercial Terms, section D.4	-	access the Services to build a competing product or service, including to train competing AI models or resell the Services except as expressly approved by Anthropic
+Q9	S2	the Transparency Hub	-	11.4 million Banned Accounts January - June 2026
+Q10	S2	the Transparency Hub	-	42k Appeal Overturns January - June 2026
+Q11	S5	Dario Amodei	-	I urge Congress to pass the bipartisan MATCH, AI OVERWATCH, and Chip Security acts as part of the National Defense Authorization Act
+Q12	S6	the chip bill, section 4	-	a chip security mechanism that enables reliable verification of whether the product has been illegally diverted to destinations of concern
+Q13	S7	Fortune	-	it estimated 5% to 7% of its revenue this year came from customers it later found were violating its usage policies
