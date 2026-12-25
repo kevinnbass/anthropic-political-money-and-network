@@ -1,0 +1,61 @@
+{
+ "card": {
+  "title": [
+   "One person who works at Anthropic gave $770,623 to",
+   "committees tied to 93 members of Congress."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "One square is one member of Congress. The reports list these as personal gifts, the",
+   "company isn't the donor. They're from March 2025 to November 2026, in reports that",
+   "came in by December 9, 2026. Seven of the 93 are in it only through a share of a joint",
+   "fund. No report says why somebody gives."
+  ]
+ },
+ "picture": {
+  "kind": "membersquares",
+  "table": "the_93_members",
+  "tables": [
+   "the_93_members",
+   "where_the_money_went"
+  ],
+  "money": "where_the_money_went",
+  "high": 2595,
+  "title_size": 92,
+  "seats": 533,
+  "across": 41,
+  "key": [
+   "59 Republicans",
+   "34 Democrats",
+   "440 other members"
+  ],
+  "over": "Where the $770,623 went",
+  "parts": [
+   {
+    "row": "campaigns",
+    "says": "$232,000",
+    "what": [
+     "to their campaigns"
+    ]
+   },
+   {
+    "row": "PACs on the side",
+    "says": "$82,500",
+    "what": [
+     "to PACs",
+     "they run",
+     "on the side"
+    ]
+   },
+   {
+    "row": "joint funds",
+    "says": "$456,123",
+    "what": [
+     "to joint funds of members, which can",
+     "share a gift with the party, too"
+    ]
+   }
+  ]
+ }
+}
