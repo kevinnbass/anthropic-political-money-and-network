@@ -1,0 +1,215 @@
+{
+ "sha256": "562791bf03ec83a62ad1b8716996a13afa12cc734284a468e09d434ed2ab2dc6",
+ "box": null,
+ "document": "S. 5105, as introduced on July 23, 2026, page 6",
+ "words": "SEC. 3. ANTITRUST EXEMPTION. (a) IN GENERAL.—It shall not be considered a viola- tion of any provision of the antitrust laws for— [...] (2) Two or more non-Federal entities to coordi- nate or enter into agreements for the exclusive pur- pose of reducing covered artificial intelligence secu- rity risks via delaying or otherwise limiting the re- lease, deployment, use, development, training, test- ing, or evaluation of artificial intelligence, provided that the non-Federal entities submit to the Assistant Attorney General, before undertaking the proposed coordinated delay or limitation, written notice [...]",
+ "marked_words": "ANTITRUST EXEMPTION. delaying or otherwise limiting the re- lease, deployment, use, development, training, written notice",
+ "marks": [
+  [
+   325,
+   0,
+   1456,
+   111
+  ],
+  [
+   900,
+   959,
+   2710,
+   1070
+  ],
+  [
+   229,
+   1096,
+   2447,
+   1207
+  ],
+  [
+   1726,
+   1644,
+   2381,
+   1755
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1463,
+   111
+  ],
+  [
+   224,
+   137,
+   2717,
+   248
+  ],
+  [
+   0,
+   274,
+   2194,
+   385
+  ],
+  [
+   448,
+   548,
+   2717,
+   659
+  ],
+  [
+   224,
+   685,
+   2716,
+   796
+  ],
+  [
+   224,
+   822,
+   2717,
+   933
+  ],
+  [
+   224,
+   959,
+   2717,
+   1070
+  ],
+  [
+   224,
+   1096,
+   2716,
+   1207
+  ],
+  [
+   224,
+   1233,
+   2716,
+   1344
+  ],
+  [
+   224,
+   1370,
+   2716,
+   1481
+  ],
+  [
+   224,
+   1507,
+   2716,
+   1618
+  ],
+  [
+   224,
+   1644,
+   2388,
+   1755
+  ]
+ ],
+ "row_words": [
+  "SEC. 3. ANTITRUST EXEMPTION.",
+  "(a) IN GENERAL.—It shall not be considered a viola-",
+  "tion of any provision of the antitrust laws for—",
+  "(2) Two or more non-Federal entities to coordi-",
+  "nate or enter into agreements for the exclusive pur-",
+  "pose of reducing covered artificial intelligence secu-",
+  "rity risks via delaying or otherwise limiting the re-",
+  "lease, deployment, use, development, training, test-",
+  "ing, or evaluation of artificial intelligence, provided",
+  "that the non-Federal entities submit to the Assistant",
+  "Attorney General, before undertaking the proposed",
+  "coordinated delay or limitation, written notice"
+ ],
+ "places": [
+  [
+   66,
+   9,
+   1529,
+   120
+  ],
+  [
+   290,
+   224,
+   2783,
+   335
+  ],
+  [
+   66,
+   432,
+   2260,
+   543
+  ],
+  [
+   514,
+   1680,
+   2783,
+   1791
+  ],
+  [
+   290,
+   1888,
+   2782,
+   1999
+  ],
+  [
+   290,
+   2096,
+   2783,
+   2207
+  ],
+  [
+   290,
+   2304,
+   2783,
+   2415
+  ],
+  [
+   290,
+   2512,
+   2782,
+   2623
+  ],
+  [
+   290,
+   2720,
+   2782,
+   2831
+  ],
+  [
+   290,
+   2928,
+   2782,
+   3039
+  ],
+  [
+   290,
+   3136,
+   2782,
+   3247
+  ],
+  [
+   290,
+   3344,
+   2454,
+   3455
+  ]
+ ],
+ "holes": [
+  [
+   14,
+   522
+  ],
+  [
+   2408,
+   1755
+  ]
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119s5105is/pdf/BILLS-119s5105is.pdf",
+ "page_sha256": "f56e6deebb7685f99a1d90c0ed0fa90a26e9405dff8b02d728645dcf43183335",
+ "page": 6,
+ "how": "out of the saved PDF, page 6, as pdftoppm draws it, every line at its own place, nothing set anew",
+ "seen": "2026-12-25T04:53:14Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

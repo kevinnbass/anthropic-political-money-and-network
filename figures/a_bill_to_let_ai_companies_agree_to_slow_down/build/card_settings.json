@@ -1,0 +1,48 @@
+{
+ "card": {
+  "title": [
+   "Anthropic's CEO asked for an exemption from the antitrust",
+   "laws. The Senate has a bill like that. AI companies could",
+   "agree to slow AI down, and nobody would have to tell you."
+  ],
+  "under": "",
+  "foot_size": 54,
+  "foot": [
+   "The deal would have to be only about certain dangers, like a weapon or an AI that",
+   "nobody controls. The companies would have to prove that, and a court could stop",
+   "them. Amodei speaks of \"a narrow waiver for certain kinds of safety conversations\" and",
+   "doesn't name this bill. Four customers sued Anthropic and other AI companies over a",
+   "deal to slow down, and Anthropic says that there is none. Sources: Buist v. Anthropic,",
+   "5:26-cv-10693, document 58; S. 5105 at govinfo.gov; darioamodei.com."
+  ]
+ },
+ "picture": {
+  "kind": "beside",
+  "table": "the_steps",
+  "tables": [
+   "the_steps"
+  ],
+  "high": 3712,
+  "title_size": 92,
+  "column": "words_on_the_card",
+  "color": "#3b4a5e",
+  "left": 1620,
+  "prints": [
+   {
+    "cut": "CUT_court",
+    "over": "Anthropic's lawyers to a judge, December 11, 2026:",
+    "size": 0.736
+   },
+   {
+    "cut": "CUT_deal",
+    "over": "The bill, S. 5105, in the Senate since July 23, 2026:",
+    "size": 0.57
+   },
+   {
+    "cut": "CUT_public",
+    "over": "",
+    "size": 0.57
+   }
+  ]
+ }
+}

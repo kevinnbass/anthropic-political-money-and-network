@@ -1,0 +1,157 @@
+{
+ "sha256": "02236fec3de4d8b17e939f893c12d142b9718c7a7806d4a16ced6c858591fdd4",
+ "box": null,
+ "document": "S. 5105, as introduced on July 23, 2026, page 8",
+ "words": "(e) EXEMPTION FROM DISCLOSURE.—Any informa- tion submitted to the Assistant Attorney General pursuant to subsection (a)(2), including any written notice sub- mitted under that subsection [...] shall be— [...] (3) withheld, without discretion, from the public under section 552(b)(3) of title 5, United States Code.",
+ "marked_words": "any written notice sub- mitted withheld, without discretion, from the public",
+ "marks": [
+  [
+   1546,
+   274,
+   2710,
+   385
+  ],
+  [
+   5,
+   411,
+   318,
+   522
+  ],
+  [
+   630,
+   822,
+   2710,
+   933
+  ]
+ ],
+ "rows": [
+  [
+   224,
+   0,
+   2716,
+   111
+  ],
+  [
+   0,
+   137,
+   2717,
+   248
+  ],
+  [
+   0,
+   274,
+   2717,
+   385
+  ],
+  [
+   0,
+   411,
+   1366,
+   522
+  ],
+  [
+   800,
+   548,
+   1285,
+   659
+  ],
+  [
+   448,
+   822,
+   2717,
+   933
+  ],
+  [
+   224,
+   959,
+   2717,
+   1070
+  ],
+  [
+   224,
+   1096,
+   507,
+   1207
+  ]
+ ],
+ "row_words": [
+  "(e) EXEMPTION FROM DISCLOSURE.—Any informa-",
+  "tion submitted to the Assistant Attorney General pursuant",
+  "to subsection (a)(2), including any written notice sub-",
+  "mitted under that subsection",
+  "shall be—",
+  "(3) withheld, without discretion, from the public",
+  "under section 552(b)(3) of title 5, United States",
+  "Code."
+ ],
+ "places": [
+  [
+   290,
+   31,
+   2782,
+   142
+  ],
+  [
+   66,
+   239,
+   2783,
+   350
+  ],
+  [
+   66,
+   447,
+   2783,
+   558
+  ],
+  [
+   66,
+   655,
+   1432,
+   766
+  ],
+  [
+   866,
+   1071,
+   1351,
+   1182
+  ],
+  [
+   514,
+   2111,
+   2783,
+   2222
+  ],
+  [
+   290,
+   2319,
+   2783,
+   2430
+  ],
+  [
+   290,
+   2527,
+   573,
+   2638
+  ]
+ ],
+ "holes": [
+  [
+   610,
+   659
+  ],
+  [
+   14,
+   796
+  ]
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119s5105is/pdf/BILLS-119s5105is.pdf",
+ "page_sha256": "f56e6deebb7685f99a1d90c0ed0fa90a26e9405dff8b02d728645dcf43183335",
+ "page": 8,
+ "how": "out of the saved PDF, page 8, as pdftoppm draws it, every line at its own place, nothing set anew",
+ "seen": "2026-12-25T04:53:18Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "sha256": "6f2447edcb54ecc94462e411379000ba57c33c87c4580f8947ff075a8047d26d",
+ "box": null,
+ "document": "Anthropic's motion to dismiss, Buist v. Anthropic, N.D. Cal., 5:26-cv-10693, document 58, December 11, 2026, page 14",
+ "words": "Further, the portions of Amodei’s essay asking the government for an antitrust exemption cannot be used to infer an agreement.",
+ "marked_words": "Amodei’s essay asking the government for an antitrust exemption",
+ "marks": [
+  [
+   101,
+   123,
+   2623,
+   220
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   810,
+   97
+  ],
+  [
+   0,
+   123,
+   3629,
+   220
+  ],
+  [
+   0,
+   246,
+   451,
+   343
+  ]
+ ],
+ "row_words": [
+  "Further, the portions",
+  "of Amodei’s essay asking the government for an antitrust exemption cannot be used to infer an",
+  "agreement."
+ ],
+ "places": [
+  [
+   2884,
+   34,
+   3694,
+   131
+  ],
+  [
+   66,
+   226,
+   3695,
+   323
+  ],
+  [
+   66,
+   418,
+   517,
+   515
+  ]
+ ],
+ "holes": [],
+ "address": "https://pacethefrontierlawsuit.com/docket/dkt-058.pdf",
+ "page_sha256": "556814759b3a92eda8f4cbf8c364669514a53af26761c3e9cd74a1df3d4468e5",
+ "page": 19,
+ "how": "out of the saved PDF, page 19, as pdftoppm draws it, every line at its own place, nothing set anew",
+ "seen": "2026-12-25T04:50:00Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

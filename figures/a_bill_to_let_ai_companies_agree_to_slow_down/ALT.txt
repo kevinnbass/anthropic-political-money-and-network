@@ -1,0 +1,11 @@
+Anthropic’s CEO asked for an exemption from the antitrust laws. The Senate has a bill like that. AI companies could agree to slow AI down, and nobody would have to tell you.
+Anthropic’s lawyers to a judge, December 11, 2026: Further, the portions of Amodei’s essay asking the government for an antitrust exemption cannot be used to infer an agreement.
+The bill, S. 5105, in the Senate since July 23, 2026: SEC. 3. ANTITRUST EXEMPTION. (a) IN GENERAL.—It shall not be considered a violation of any provision of the antitrust laws for— [...] (2) Two or more non-Federal entities to coordinate or enter into agreements for the exclusive purpose of reducing covered artificial intelligence security risks via delaying or otherwise limiting the release, deployment, use, development, training, testing, or evaluation of artificial intelligence, provided that the non-Federal entities submit to the Assistant Attorney General, before undertaking the proposed coordinated delay or limitation, written notice [...]
+(e) EXEMPTION FROM DISCLOSURE.—Any information submitted to the Assistant Attorney General pursuant to subsection (a)(2), including any written notice submitted under that subsection [...] shall be— [...] (3) withheld, without discretion, from the public under section 552(b)(3) of title 5, United States Code.
+In three steps: AI companies could agree to slow AI down. They’d tell the Justice Department. It would be kept from the public.
+The deal would have to be only about certain dangers, like a weapon or an AI that
+nobody controls. The companies would have to prove that, and a court could stop
+them. Amodei speaks of “a narrow waiver for certain kinds of safety conversations” and
+doesn’t name this bill. Four customers sued Anthropic and other AI companies over a
+deal to slow down, and Anthropic says that there is none. Sources: Buist v. Anthropic,
+5:26-cv-10693, document 58; S. 5105 at govinfo.gov; darioamodei.com.

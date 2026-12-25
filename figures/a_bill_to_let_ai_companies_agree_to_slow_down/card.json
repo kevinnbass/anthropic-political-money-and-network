@@ -1,0 +1,416 @@
+{
+ "card": {
+  "color": "#3b4a5e",
+  "foot": [
+   "The deal would have to be only about certain dangers, like a weapon or an AI that",
+   "nobody controls. The companies would have to prove that, and a court could stop",
+   "them. Amodei speaks of “a narrow waiver for certain kinds of safety conversations” and",
+   "doesn’t name this bill. Four customers sued Anthropic and other AI companies over a",
+   "deal to slow down, and Anthropic says that there is none. Sources: Buist v. Anthropic,",
+   "5:26-cv-10693, document 58; S. 5105 at govinfo.gov; darioamodei.com."
+  ],
+  "high": 3712,
+  "kind": "beside",
+  "left": 1620,
+  "prints": [
+   {
+    "cut": "CUT_court",
+    "holes": [],
+    "marks": [
+     [
+      101,
+      123,
+      2623,
+      220
+     ]
+    ],
+    "over": "Anthropic’s lawyers to a judge, December 11, 2026:",
+    "size": 0.736,
+    "words": "Further, the portions of Amodei’s essay asking the government for an antitrust exemption cannot be used to infer an agreement."
+   },
+   {
+    "cut": "CUT_deal",
+    "holes": [
+     [
+      14,
+      522
+     ],
+     [
+      2408,
+      1755
+     ]
+    ],
+    "marks": [
+     [
+      325,
+      0,
+      1456,
+      111
+     ],
+     [
+      900,
+      959,
+      2710,
+      1070
+     ],
+     [
+      229,
+      1096,
+      2447,
+      1207
+     ],
+     [
+      1726,
+      1644,
+      2381,
+      1755
+     ]
+    ],
+    "over": "The bill, S. 5105, in the Senate since July 23, 2026:",
+    "size": 0.57,
+    "words": "SEC. 3. ANTITRUST EXEMPTION. (a) IN GENERAL.—It shall not be considered a violation of any provision of the antitrust laws for— [...] (2) Two or more non-Federal entities to coordinate or enter into agreements for the exclusive purpose of reducing covered artificial intelligence security risks via delaying or otherwise limiting the release, deployment, use, development, training, testing, or evaluation of artificial intelligence, provided that the non-Federal entities submit to the Assistant Attorney General, before undertaking the proposed coordinated delay or limitation, written notice [...]"
+   },
+   {
+    "cut": "CUT_public",
+    "holes": [
+     [
+      610,
+      659
+     ],
+     [
+      14,
+      796
+     ]
+    ],
+    "marks": [
+     [
+      1546,
+      274,
+      2710,
+      385
+     ],
+     [
+      5,
+      411,
+      318,
+      522
+     ],
+     [
+      630,
+      822,
+      2710,
+      933
+     ]
+    ],
+    "over": "",
+    "size": 0.57,
+    "words": "(e) EXEMPTION FROM DISCLOSURE.—Any information submitted to the Assistant Attorney General pursuant to subsection (a)(2), including any written notice submitted under that subsection [...] shall be— [...] (3) withheld, without discretion, from the public under section 552(b)(3) of title 5, United States Code."
+   }
+  ],
+  "steps": [
+   [
+    "AI companies could",
+    "agree to slow",
+    "AI down"
+   ],
+   [
+    "They’d tell the",
+    "Justice Department"
+   ],
+   [
+    "It would be kept",
+    "from the public"
+   ]
+  ],
+  "title": [
+   "Anthropic’s CEO asked for an exemption from the antitrust",
+   "laws. The Senate has a bill like that. AI companies could",
+   "agree to slow AI down, and nobody would have to tell you."
+  ],
+  "title_size": 92,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2599,
+    213
+   ],
+   "text": "Anthropic’s CEO asked for an exemption from the antitrust"
+  },
+  {
+   "box": [
+    130,
+    247,
+    2466,
+    335
+   ],
+   "text": "laws. The Senate has a bill like that. AI companies could"
+  },
+  {
+   "box": [
+    130,
+    369,
+    2560,
+    457
+   ],
+   "text": "agree to slow AI down, and nobody would have to tell you."
+  },
+  {
+   "box": [
+    130,
+    3529,
+    2365,
+    3597
+   ],
+   "text": "5:26-cv-10693, document 58; S. 5105 at govinfo.gov; darioamodei.com."
+  },
+  {
+   "box": [
+    130,
+    3435,
+    2767,
+    3503
+   ],
+   "text": "deal to slow down, and Anthropic says that there is none. Sources: Buist v. Anthropic,"
+  },
+  {
+   "box": [
+    130,
+    3342,
+    2765,
+    3409
+   ],
+   "text": "doesn’t name this bill. Four customers sued Anthropic and other AI companies over a"
+  },
+  {
+   "box": [
+    130,
+    3249,
+    2840,
+    3316
+   ],
+   "text": "them. Amodei speaks of “a narrow waiver for certain kinds of safety conversations” and"
+  },
+  {
+   "box": [
+    130,
+    3156,
+    2669,
+    3223
+   ],
+   "text": "nobody controls. The companies would have to prove that, and a court could stop"
+  },
+  {
+   "box": [
+    130,
+    3063,
+    2658,
+    3130
+   ],
+   "text": "The deal would have to be only about certain dangers, like a weapon or an AI that"
+  },
+  {
+   "box": [
+    130,
+    536,
+    1775,
+    604
+   ],
+   "text": "Anthropic’s lawyers to a judge, December 11, 2026:"
+  },
+  {
+   "box": [
+    130,
+    1003,
+    1758,
+    1070
+   ],
+   "text": "The bill, S. 5105, in the Senate since July 23, 2026:"
+  },
+  {
+   "box": [
+    170,
+    1363,
+    235,
+    1411
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    1535,
+    2065,
+    1600,
+    2113
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    510,
+    2549,
+    575,
+    2597
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    170,
+    2627,
+    235,
+    2675
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    1834,
+    1133,
+    2504,
+    1202
+   ],
+   "text": "AI companies could"
+  },
+  {
+   "box": [
+    1834,
+    1221,
+    2291,
+    1291
+   ],
+   "text": "agree to slow"
+  },
+  {
+   "box": [
+    1834,
+    1309,
+    2112,
+    1364
+   ],
+   "text": "AI down"
+  },
+  {
+   "box": [
+    1834,
+    2241,
+    2313,
+    2310
+   ],
+   "text": "They’d tell the"
+  },
+  {
+   "box": [
+    1834,
+    2329,
+    2515,
+    2398
+   ],
+   "text": "Justice Department"
+  },
+  {
+   "box": [
+    1834,
+    2751,
+    2375,
+    2820
+   ],
+   "text": "It would be kept"
+  },
+  {
+   "box": [
+    1834,
+    2839,
+    2350,
+    2908
+   ],
+   "text": "from the public"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    621,
+    2870,
+    941
+   ],
+   "name": "the print CUT_court",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    1087,
+    1750,
+    2155
+   ],
+   "name": "the print CUT_deal",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    2195,
+    1750,
+    2951
+   ],
+   "name": "the print CUT_public",
+   "under": true
+  },
+  {
+   "box": [
+    1794,
+    1087,
+    2870,
+    1421
+   ],
+   "name": "the step 0",
+   "under": true
+  },
+  {
+   "box": [
+    2325,
+    1421,
+    2339,
+    2195
+   ],
+   "name": "the way 0",
+   "under": true
+  },
+  {
+   "box": [
+    1794,
+    2195,
+    2870,
+    2441
+   ],
+   "name": "the step 1",
+   "under": true
+  },
+  {
+   "box": [
+    2325,
+    2441,
+    2339,
+    2643
+   ],
+   "name": "the way 1",
+   "under": true
+  },
+  {
+   "box": [
+    1794,
+    2705,
+    2870,
+    2951
+   ],
+   "name": "the step 2",
+   "under": true
+  }
+ ],
+ "size": 1
+}

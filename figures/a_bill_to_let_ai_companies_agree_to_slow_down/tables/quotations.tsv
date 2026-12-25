@@ -1,0 +1,40 @@
+id	source_id	who	words	note
+Q1	S1	Anthropic's lawyers, page 14	Further, the portions of Amodei’s essay asking the government for an antitrust exemption cannot be used to infer an agreement.	-
+Q2	S1	Anthropic's lawyers, pages 3 and 4	petitioned the government for both regulation and an antitrust exemption so AI labs can coordinate on safety.	a new page begins before: exemption so AI labs
+Q3	S1	Anthropic's lawyers, page 20	Amodei’s essay was thus not only a petitioning exercise, but a successful one.	-
+Q4	S1	Anthropic's lawyers, page 2	They identify no model that any Defendant delayed, let alone parallel delays by all of them.	-
+Q5	S16	OpenAI's lawyers, page 2	government action, including a “narrow waiver” from the government for certain safety conversations.	-
+Q6	S17	Google's lawyers, page 13	Amodei’s essay is, itself, petitioning activity. It requests government intervention and policymaking on embedded evaluators, safety standards, and cross-country collaboration.	-
+Q7	S18	SpaceXAI's lawyers, page 9	A public call for government-authorized coordination is not evidence of a scheme to engage in unauthorized coordination.	-
+Q8	S18	SpaceXAI's lawyers, page 4, with the essay's words	need to issue a narrow waiver for certain kinds of safety conversations.	-
+Q9	S13	Dario Amodei	Frontier AI companies within democratic countries coordinate to establish common safety standards as well as limits on the rate of unchecked AI progress. Some forms of coordination that would be impactful for pacing are legally challenging, and will require government support.	-
+Q10	S13	Dario Amodei, footnote 1	With government mediation or waivers of antitrust restrictions.	-
+Q11	S13	Dario Amodei, on the government	they don’t need to participate, but do need to issue a narrow waiver for certain kinds of safety conversations.	-
+Q12	S13	Dario Amodei	A coordinated pacing strategy would give frontier AI developers the time to do this vital work without sacrificing commercial advantage or the United States’ lead in AI.	-
+Q13	S13	Dario Amodei	To be clear, pacing does not mean halting model training or technical progress, but ensuring companies take adequate time to align and safeguard their models, and for third party evaluators to confirm this.	-
+Q14	S20	Anthropic's prospectus, page 102	Our advocacy for such an exemption, and any safety commitments we pursue with other developers of frontier models in its absence, could subject us to additional regulatory, litigation, and other risks.	-
+Q15	S20	Anthropic's prospectus, page 102	There is no assurance that any such exemption or safe harbor will be adopted.	-
+Q16	S21	Anthropic in 2023	Regulators should issue guidance on permissible AI industry safety coordination given current antitrust laws.	-
+Q17	S22	Anthropic's lobbying report	S.5105 - Collaboration on Adversarial Threats and Security Risks Act; provisions related to Artificial Intelligence	-
+Q18	S22	Anthropic's lobbying report	S.Amdt.6561 to S.4784	-
+Q19	S25	OpenAI's lobbying report	AI-security collaboration and information-sharing, including proposed antitrust protections	-
+Q20	S26	Google's lobbying report	H.R. 9941, Collaboration on Adversarial and AI Security Act	-
+Q21	S27	SpaceX's lobbying report	Artificial Intelligence and social media frameworks and regulatory matters.	-
+Q22	S12	the sponsors' release	Coordinate with the exclusive purpose of reducing AI security risks by delaying or limiting the deployment of high-risk AI models, with required written notice prior to taking such actions.	-
+Q23	S12	Senator Schiff	We cannot allow China, or any foreign adversary, to steal American technological advancements in AI, and then weaponize those advances to undermine our own national security	-
+Q24	S12	Senator Banks	American AI companies must be able to collaboratively defend against our adversaries.	-
+Q25	S14	the customers, paragraph 75	A public offer followed by public acceptances forms an agreement no less than more traditional cartel behavior of private, secretive communications.	-
+Q26	S14	the customers, paragraph 13	Congress has granted no exemption for that agreement.	-
+Q27	S31	Sam Altman of OpenAI	we do not believe we need to wait for an antitrust exemption or legislation to begin the work of providing this confidence.	-
+Q28	S33	Vinson & Elkins	Filings made to the Antitrust Division under the bill would be shielded from FOIA, without a corresponding requirement for a public notice identifying the participants and the general scope of their collaboration.	-
+Q29	S34	The CLEI	by its terms it does not reach the bill’s separate permission to agree on delaying or limiting AI development.	-
+Q30	S29	Congress' researchers	Such an agreement would raise the highest level of antitrust risk of the possible measures reviewed in this Sidebar	-
+Q31	S29	Congress' researchers	One of the primary arguments for a coordinated pause—that competition will lead to unacceptable safety risks—appears to be foreclosed as an antitrust justification by National Society of Professional Engineers.	-
+Q32	S29	Congress' researchers on what others say	Some have suggested that the leading AI companies may be seeking permission for a developmental pause to lower their massive capital expenditures, boost profits, and justify their valuations before going public, using safety as a pretext.	-
+Q33	S29	Congress' researchers on the opponents	AI firms have considerable scope to engage in safety collaboration under existing law, making such exemptions unnecessary and likely to facilitate anticompetitive collusion.	-
+Q34	S30	the Supreme Court, page 695	nothing less than a frontal assault on the basic policy of the Sherman Act.	-
+Q35	S30	the Supreme Court, page 695	Exceptions to the Sherman Act for potentially dangerous goods and services would be tantamount to a repeal of the statute.	-
+Q36	S30	the Supreme Court, pages 689 and 690	That kind of argument is properly addressed to Congress and may justify an exemption from the statute for specific industries	a new page begins before: specific industries
+Q37	S30	the Supreme Court, footnote 22	Courts have, for instance, upheld marketing restraints related to the safety of a product, provided that they have no anticompetitive effect	-
+Q38	S19	the accord	every company is responsible for developing its own technology safely	the paper is a picture, read by eye
+Q39	S19	the accord	The participating companies will meet regularly to establish standards and best practices to improve the safety of their systems.	the paper is a picture, read by eye
