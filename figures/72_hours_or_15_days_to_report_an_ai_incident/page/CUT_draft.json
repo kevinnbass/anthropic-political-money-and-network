@@ -1,0 +1,82 @@
+{
+ "sha256": "c5e391341f2df2278b88574f4fef626b13860e466d539d87acce64355b33ebf8",
+ "box": null,
+ "document": "Draft bill, 37 pages, \"Last edited 9/29/26\", page 11, section 7(c)",
+ "words": "(c) Deadline for Reporting.—A frontier developer shall submit a report of a critical safety incident no later than 15 days after the frontier developer determines, following a reasonable and good faith inquiry and without unreasonable delay, that a critical safety incident has occurred.",
+ "marked_words": "no later than 15 days",
+ "marks": [
+  [
+   338,
+   124,
+   1154,
+   222
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3475,
+   98
+  ],
+  [
+   0,
+   124,
+   3148,
+   222
+  ],
+  [
+   0,
+   248,
+   3355,
+   346
+  ],
+  [
+   0,
+   372,
+   871,
+   470
+  ]
+ ],
+ "row_words": [
+  "(c) Deadline for Reporting.—A frontier developer shall submit a report of a critical safety",
+  "incident no later than 15 days after the frontier developer determines, following a",
+  "reasonable and good faith inquiry and without unreasonable delay, that a critical safety",
+  "incident has occurred."
+ ],
+ "places": [
+  [
+   66,
+   53,
+   3541,
+   151
+  ],
+  [
+   66,
+   180,
+   3214,
+   278
+  ],
+  [
+   66,
+   307,
+   3421,
+   405
+  ],
+  [
+   66,
+   434,
+   937,
+   532
+  ]
+ ],
+ "address": "https://drive.google.com/file/d/1lJLyXL_2T6yc4rlKPqi6niMpfGucZ-oR/view",
+ "page_sha256": "9bc98f8db7e848fdd2d0cd3d6ca117f7dfc7937b62ba333943eda8bb688305a2",
+ "how": "as pdftoppm draws page 11 of the saved PDF, four lines, the rest of the last line left out",
+ "seen": "2026-12-25T05:59:55Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

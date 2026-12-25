@@ -1,0 +1,55 @@
+{
+ "card": {
+  "title": [
+   "An AI gets out of control and hurts somebody.",
+   "How fast does the company have to tell the government?"
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "The two state laws start on January 1, 2027. Anthropic's draft would end such state",
+   "rules. California has 15 days, too. While lives are still in danger, it's 24 hours in all of",
+   "these laws and bills. The House bill is H.R. 9925."
+  ]
+ },
+ "picture": {
+  "kind": "deadline",
+  "table": "the_deadlines",
+  "tables": [
+   "the_deadlines"
+  ],
+  "high": 2703,
+  "title_size": 100,
+  "rows": [
+   {
+    "laws": [
+     "New York",
+     "Illinois"
+    ],
+    "large": "72 hours",
+    "name": "New York and Illinois",
+    "color": "#3b4a5e"
+   },
+   {
+    "laws": [
+     "H.R. 9925"
+    ],
+    "large": "72 hours",
+    "name": "A House bill of July 2026, from both parties",
+    "color": "#3b4a5e"
+   },
+   {
+    "laws": [
+     "the draft"
+    ],
+    "large": "15 days",
+    "name": "Anthropic's own draft of a bill",
+    "color": "#c96442"
+   }
+  ],
+  "over": "Page 11 of Anthropic's draft, September 29, 2026:",
+  "print": {
+   "cut": "CUT_draft"
+  }
+ }
+}

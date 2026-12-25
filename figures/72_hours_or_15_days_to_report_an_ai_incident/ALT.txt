@@ -1,0 +1,8 @@
+An AI gets out of control and hurts somebody. How fast does the company have to tell the government?
+New York and Illinois: 72 hours, drawn as 3 squares, one for each day.
+A House bill of July 2026, from both parties: 72 hours, drawn as 3 squares, one for each day.
+Anthropic’s own draft of a bill: 15 days, drawn as 15 squares, one for each day.
+Page 11 of Anthropic’s draft, September 29, 2026: (c) Deadline for Reporting.—A frontier developer shall submit a report of a critical safety incident no later than 15 days after the frontier developer determines, following a reasonable and good faith inquiry and without unreasonable delay, that a critical safety incident has occurred.
+The two state laws start on January 1, 2027. Anthropic’s draft would end such state
+rules. California has 15 days, too. While lives are still in danger, it’s 24 hours in all of
+these laws and bills. The House bill is H.R. 9925.

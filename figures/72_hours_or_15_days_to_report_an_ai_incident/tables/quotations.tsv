@@ -1,0 +1,32 @@
+id	source_id	who	page	words
+Q1	S1	New York, 1422, 3(a)	6	a frontier developer shall report any critical safety incident pertaining to one or more of its frontier models to the office within seventy-two hours from a determination that a critical safety incident has occurred or within seventy-two hours of the frontier developer learning facts sufficient to establish a reasonable belief that a critical safety incident has occurred.
+Q2	S1	New York, 1422, 3(b)	6	If a frontier developer discovers that a critical safety incident poses an imminent risk of death or serious physical injury, the frontier developer shall disclose that incident within twenty-four hours to an authority, including any law enforcement agency or public safety agency with jurisdiction
+Q3	S1	New York, 1420, 4(c)	3	loss of control of a frontier model causing death or bodily injury
+Q4	S1	New York, 1422, 8(a)(i)	7	substantially equivalent to, or stricter than, those required by subdivision three of this section
+Q5	S2	Illinois, section 15(c)	12-13	A frontier developer shall report any critical safety incident pertaining to one or more of its frontier models to the Agency and the Attorney General within 72 hours of the frontier developer learning facts sufficient to establish a reasonable belief that a critical safety incident has occurred.
+Q6	S2	Illinois, section 17(a)(1)	15	substantially equivalent to, or stricter than, those required by this Act
+Q7	S3	California, 22757.13(c)(1)	-	a frontier developer shall report any critical safety incident pertaining to one or more of its frontier models to the Office of Emergency Services within 15 days of discovering the critical safety incident.
+Q8	S4	H.R. 9925, section 4(h)(1)	-	not later than 72 hours after a frontier developer learns facts sufficient to establish a reasonable belief that a critical safety incident has occurred with respect to a frontier model of such developer, such developer shall submit through the mechanism established under subsection (g)(1) a report on such incident.
+Q9	S4	H.R. 9925, section 4(i)	-	State Attorneys General may opt in to receive reports submitted to the Under Secretary
+Q10	S4	H.R. 9925, section 9(b)	-	no State or political subdivision of a State may adopt or enforce any law, regulation, order, or other requirement that imposes new substantive obligations on artificial intelligence developers with respect to any Covered Subject Area.
+Q11	S5	the draft, section 7(c)	11	A frontier developer shall submit a report of a critical safety incident no later than 15 days after the frontier developer determines, following a reasonable and good faith inquiry and without unreasonable delay, that a critical safety incident has occurred.
+Q12	S5	the draft, section 7(d)	11	not later than 24 hours after the discovery, report the incident to the Agency and to any law enforcement or public safety agency with jurisdiction over the incident
+Q13	S5	the draft, section 14(b)(1)	35	no State or political subdivision of a State may adopt, maintain, or enforce a law, regulation, order, or other requirement that imposes an obligation on an artificial intelligence developer with respect to a covered function
+Q14	S5	the draft, section 14(a)(3)	34	INCIDENT REPORTING.—The reporting by an artificial intelligence developer to a State, agency, regulator, or other governmental entity, of an incident of the kind required to be reported by section 7.
+Q15	S5	the draft, section 7(h)	11	The Agency may share a report submitted by a frontier developer with another Federal agency or a federally funded research and development center
+Q16	S5	the draft, section 7(j)	12	a report containing anonymized and aggregated information concerning the critical safety incidents
+Q17	S5	the draft, section 3(6)(A)	3	The unauthorized exfiltration of the model weights of a frontier model
+Q18	S5	the draft, section 7(c)	11	only if it is reasonably expected to result in more than $250,000 in damage or loss incurred by a person other than the frontier developer, or in death or serious physical injury.
+Q19	S6	the House draft of June 2, 2026, section 111(g)(1)	36	not later than 15 days after a frontier developer discovers a critical safety incident
+Q20	S7	Jack Clark	-	Definition of ‘safety incident’ is extremely broad/unclear and the turnaround time is v short (72 hours!). This could make for lots of unnecessary over-reporting that distracts you from actual big issues
+Q21	S7	Jack Clark	-	We @anthropicai haven’t taken a position on this bill.
+Q22	S8	Anthropic's report	9	worked with lawmakers to strengthen and pass California’s SB 53, New York’s RAISE Act, and Illinois’s SB 315.
+Q23	S9	Anthropic	-	Report critical safety incidents to the state within 15 days
+Q24	S10	Anthony Cimino	-	This is why we believe common federal standards make sense in areas like public disclosure of testing and incident reporting.
+Q25	S10	Anthony Cimino	-	We plan to update our discussion language on preemption to better match the intentions of our AAIF framework.
+Q26	S11	Dario Amodei	-	the text was too broad on preemption. I didn’t actually read it myself, precisely because this wasn’t a major effort to pass an actual bill.
+Q27	S11	Dario Amodei	-	preemption primarily a floor rather than a ceiling
+Q28	S12	Zvi Mowshowitz	-	We also get traditional Anthropic objections like ‘we don’t want to have to respond to safety incidents within 72 hours unless it is a true emergency.’
+Q29	S13	Future of Privacy Forum	-	This mirrors California’s SB 53, while New York and Illinois require a shorter 72-hour reporting window.
+Q30	S14	PPC Land	-	The draft's split of 24 hours for imminent danger and 15 days for everything else is a third model.
+Q31	S15	Dan Parshall	-	they've sped up the incident-reporting clock, from 15 days under GAAIA to 72 hours under FRONTIER

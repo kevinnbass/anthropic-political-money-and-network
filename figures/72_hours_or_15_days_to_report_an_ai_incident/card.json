@@ -1,0 +1,202 @@
+{
+ "card": {
+  "foot": [
+   "The two state laws start on January 1, 2027. Anthropic’s draft would end such state",
+   "rules. California has 15 days, too. While lives are still in danger, it’s 24 hours in all of",
+   "these laws and bills. The House bill is H.R. 9925."
+  ],
+  "high": 2703,
+  "kind": "deadline",
+  "over": "Page 11 of Anthropic’s draft, September 29, 2026:",
+  "print": {
+   "cut": "CUT_draft",
+   "marks": [
+    [
+     338,
+     124,
+     1154,
+     222
+    ]
+   ],
+   "words": "(c) Deadline for Reporting.—A frontier developer shall submit a report of a critical safety incident no later than 15 days after the frontier developer determines, following a reasonable and good faith inquiry and without unreasonable delay, that a critical safety incident has occurred."
+  },
+  "rows": [
+   {
+    "color": "#3b4a5e",
+    "days": 3,
+    "large": "72 hours",
+    "name": "New York and Illinois"
+   },
+   {
+    "color": "#3b4a5e",
+    "days": 3,
+    "large": "72 hours",
+    "name": "A House bill of July 2026, from both parties"
+   },
+   {
+    "color": "#c96442",
+    "days": 15,
+    "large": "15 days",
+    "name": "Anthropic’s own draft of a bill"
+   }
+  ],
+  "title": [
+   "An AI gets out of control and hurts somebody.",
+   "How fast does the company have to tell the government?"
+  ],
+  "title_size": 100,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2233,
+    219
+   ],
+   "text": "An AI gets out of control and hurts somebody."
+  },
+  {
+   "box": [
+    130,
+    253,
+    2748,
+    348
+   ],
+   "text": "How fast does the company have to tell the government?"
+  },
+  {
+   "box": [
+    130,
+    2534,
+    1625,
+    2588
+   ],
+   "text": "these laws and bills. The House bill is H.R. 9925."
+  },
+  {
+   "box": [
+    130,
+    2440,
+    2678,
+    2508
+   ],
+   "text": "rules. California has 15 days, too. While lives are still in danger, it’s 24 hours in all of"
+  },
+  {
+   "box": [
+    130,
+    2346,
+    2700,
+    2414
+   ],
+   "text": "The two state laws start on January 1, 2027. Anthropic’s draft would end such state"
+  },
+  {
+   "box": [
+    126,
+    426,
+    917,
+    574
+   ],
+   "text": "72 hours"
+  },
+  {
+   "box": [
+    963,
+    512,
+    1664,
+    567
+   ],
+   "text": "New York and Illinois"
+  },
+  {
+   "box": [
+    126,
+    846,
+    917,
+    994
+   ],
+   "text": "72 hours"
+  },
+  {
+   "box": [
+    963,
+    932,
+    2433,
+    1001
+   ],
+   "text": "A House bill of July 2026, from both parties"
+  },
+  {
+   "box": [
+    126,
+    1268,
+    775,
+    1454
+   ],
+   "text": "15 days"
+  },
+  {
+   "box": [
+    821,
+    1352,
+    1809,
+    1421
+   ],
+   "text": "Anthropic’s own draft of a bill"
+  },
+  {
+   "box": [
+    130,
+    1702,
+    1615,
+    1764
+   ],
+   "text": "Page 11 of Anthropic’s draft, September 29, 2026:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    630,
+    662,
+    794
+   ],
+   "days": 3,
+   "name": "the days, New York and Illinois"
+  },
+  {
+   "box": [
+    130,
+    1050,
+    662,
+    1214
+   ],
+   "days": 3,
+   "name": "the days, A House bill of July 2026, from both parties"
+  },
+  {
+   "box": [
+    130,
+    1470,
+    2870,
+    1634
+   ],
+   "days": 15,
+   "name": "the days, Anthropic’s own draft of a bill"
+  },
+  {
+   "box": [
+    130,
+    1782,
+    2870,
+    2215
+   ],
+   "name": "the print"
+  }
+ ],
+ "size": 1
+}
