@@ -4,16 +4,16 @@
    "He wants a law for every company at the front, his own, too. The call is about",
    "companies and governments together, the prospectus says. Anthropic put off the",
    "training of its next big model by at least six weeks and told the investors about a delay.",
-   "Right behind the sentence on page 192 the prospectus names the safety risk. That part",
-   "came in after the essay, too."
+   "Behind the sentence on page 192 the prospectus names the safety risk. Customers are",
+   "suing Anthropic and say that there’s a deal to slow down. That stands on page 101."
   ],
   "high": 3342,
   "kind": "papersandversions",
   "mark": {
    "day": "September 12, 2026",
-   "words": "the essay"
+   "words": "essay"
   },
-  "over": "The seven versions of the prospectus that we have",
+  "over": "All eleven versions of the prospectus",
   "papers": [
    {
     "head": "For everybody",
@@ -146,7 +146,23 @@
       "-"
      ],
      [
+      "Sept. 30",
+      "yes"
+     ],
+     [
+      "Oct. 9",
+      "yes"
+     ],
+     [
       "Oct. 26",
+      "yes"
+     ],
+     [
+      "Nov. 2",
+      "yes"
+     ],
+     [
+      "Nov. 10",
       "yes"
      ],
      [
@@ -183,7 +199,23 @@
       "-"
      ],
      [
+      "Sept. 30",
+      "yes"
+     ],
+     [
+      "Oct. 9",
+      "yes"
+     ],
+     [
       "Oct. 26",
+      "yes"
+     ],
+     [
+      "Nov. 2",
+      "yes"
+     ],
+     [
+      "Nov. 10",
       "yes"
      ],
      [
@@ -195,7 +227,7 @@
       "yes"
      ]
     ],
-    "words": "“does not describe our own model development” stands only in the three after the essay"
+    "words": "“does not describe our own model development” stands only in the seven after the essay"
    }
   ],
   "title": [
@@ -237,45 +269,45 @@
   {
    "box": [
     130,
-    3160,
-    996,
+    3159,
+    2681,
     3227
    ],
-   "text": "came in after the essay, too."
+   "text": "suing Anthropic and say that there’s a deal to slow down. That stands on page 101."
   },
   {
    "box": [
     130,
-    3066,
-    2838,
-    3134
+    3065,
+    2836,
+    3133
    ],
-   "text": "Right behind the sentence on page 192 the prospectus names the safety risk. That part"
+   "text": "Behind the sentence on page 192 the prospectus names the safety risk. Customers are"
   },
   {
    "box": [
     130,
-    2973,
+    2972,
     2805,
-    3040
+    3039
    ],
    "text": "training of its next big model by at least six weeks and told the investors about a delay."
   },
   {
    "box": [
     130,
-    2880,
+    2879,
     2649,
-    2947
+    2946
    ],
    "text": "companies and governments together, the prospectus says. Anthropic put off the"
   },
   {
    "box": [
     130,
-    2787,
+    2786,
     2513,
-    2854
+    2853
    ],
    "text": "He wants a law for every company at the front, his own, too. The call is about"
   },
@@ -362,12 +394,12 @@
   },
   {
    "box": [
-    130,
+    129,
     2246,
-    1577,
+    1181,
     2305
    ],
-   "text": "The seven versions of the prospectus that we have"
+   "text": "All eleven versions of the prospectus"
   },
   {
    "box": [
@@ -380,63 +412,99 @@
   },
   {
    "box": [
-    222,
+    164,
     2419,
-    367,
+    309,
     2457
    ],
    "text": "June 1"
   },
   {
    "box": [
-    558,
+    385,
     2419,
-    718,
+    545,
     2466
    ],
    "text": "July 10"
   },
   {
    "box": [
-    897,
+    609,
     2419,
-    1066,
+    778,
     2466
    ],
    "text": "Aug. 10"
   },
   {
    "box": [
-    1245,
+    842,
     2419,
-    1406,
+    1003,
     2466
    ],
    "text": "Sept. 3"
   },
   {
    "box": [
-    1931,
+    1284,
     2419,
-    2097,
+    1478,
+    2466
+   ],
+   "text": "Sept. 30"
+  },
+  {
+   "box": [
+    1542,
+    2419,
+    1678,
+    2457
+   ],
+   "text": "Oct. 9"
+  },
+  {
+   "box": [
+    1756,
+    2419,
+    1922,
     2457
    ],
    "text": "Oct. 26"
   },
   {
    "box": [
-    2280,
+    1998,
     2419,
-    2437,
+    2138,
+    2457
+   ],
+   "text": "Nov. 2"
+  },
+  {
+   "box": [
+    2216,
+    2419,
+    2378,
+    2457
+   ],
+   "text": "Nov. 10"
+  },
+  {
+   "box": [
+    2448,
+    2419,
+    2605,
     2457
    ],
    "text": "Nov. 17"
   },
   {
    "box": [
-    2622,
+    2675,
     2419,
-    2782,
+    2835,
     2457
    ],
    "text": "Nov. 18"
@@ -445,91 +513,127 @@
    "box": [
     130,
     2512,
-    2181,
+    2199,
     2563
    ],
-   "text": "“does not describe our own model development” stands only in the three after the essay"
+   "text": "“does not describe our own model development” stands only in the seven after the essay"
   },
   {
    "box": [
-    222,
+    164,
     2603,
-    367,
+    309,
     2641
    ],
    "text": "June 1"
   },
   {
    "box": [
-    558,
+    385,
     2603,
-    718,
+    545,
     2650
    ],
    "text": "July 10"
   },
   {
    "box": [
-    897,
+    609,
     2603,
-    1066,
+    778,
     2650
    ],
    "text": "Aug. 10"
   },
   {
    "box": [
-    1245,
+    842,
     2603,
-    1406,
+    1003,
     2650
    ],
    "text": "Sept. 3"
   },
   {
    "box": [
-    1931,
+    1284,
     2603,
-    2097,
+    1478,
+    2650
+   ],
+   "text": "Sept. 30"
+  },
+  {
+   "box": [
+    1542,
+    2603,
+    1678,
+    2641
+   ],
+   "text": "Oct. 9"
+  },
+  {
+   "box": [
+    1756,
+    2603,
+    1922,
     2641
    ],
    "text": "Oct. 26"
   },
   {
    "box": [
-    2280,
+    1998,
     2603,
-    2437,
+    2138,
+    2641
+   ],
+   "text": "Nov. 2"
+  },
+  {
+   "box": [
+    2216,
+    2603,
+    2378,
+    2641
+   ],
+   "text": "Nov. 10"
+  },
+  {
+   "box": [
+    2448,
+    2603,
+    2605,
     2641
    ],
    "text": "Nov. 17"
   },
   {
    "box": [
-    2622,
+    2675,
     2603,
-    2782,
+    2835,
     2641
    ],
    "text": "Nov. 18"
   },
   {
    "box": [
-    1560,
-    2419,
-    1781,
+    1085,
+    2429,
+    1220,
     2466
    ],
-   "text": "the essay"
+   "text": "essay"
   },
   {
    "box": [
-    1560,
-    2603,
-    1781,
+    1085,
+    2613,
+    1220,
     2650
    ],
-   "text": "the essay"
+   "text": "essay"
   }
  ],
  "marks": [
@@ -612,7 +716,7 @@
    "box": [
     130,
     2390,
-    458,
+    343,
     2486
    ],
    "name": "the box 1 1",
@@ -620,9 +724,9 @@
   },
   {
    "box": [
-    474,
+    359,
     2390,
-    802,
+    572,
     2486
    ],
    "name": "the box 1 2",
@@ -630,9 +734,9 @@
   },
   {
    "box": [
-    818,
+    588,
     2390,
-    1146,
+    801,
     2486
    ],
    "name": "the box 1 3",
@@ -640,9 +744,9 @@
   },
   {
    "box": [
-    1162,
+    817,
     2390,
-    1490,
+    1030,
     2486
    ],
    "name": "the box 1 4",
@@ -650,9 +754,9 @@
   },
   {
    "box": [
-    1850,
+    1275,
     2390,
-    2178,
+    1488,
     2486
    ],
    "name": "the box 1 6",
@@ -660,9 +764,9 @@
   },
   {
    "box": [
-    2194,
+    1504,
     2390,
-    2522,
+    1717,
     2486
    ],
    "name": "the box 1 7",
@@ -670,9 +774,9 @@
   },
   {
    "box": [
-    2538,
+    1733,
     2390,
-    2866,
+    1946,
     2486
    ],
    "name": "the box 1 8",
@@ -680,9 +784,49 @@
   },
   {
    "box": [
+    1962,
+    2390,
+    2175,
+    2486
+   ],
+   "name": "the box 1 9",
+   "under": true
+  },
+  {
+   "box": [
+    2191,
+    2390,
+    2404,
+    2486
+   ],
+   "name": "the box 1 10",
+   "under": true
+  },
+  {
+   "box": [
+    2420,
+    2390,
+    2633,
+    2486
+   ],
+   "name": "the box 1 11",
+   "under": true
+  },
+  {
+   "box": [
+    2649,
+    2390,
+    2862,
+    2486
+   ],
+   "name": "the box 1 12",
+   "under": true
+  },
+  {
+   "box": [
     130,
     2574,
-    458,
+    343,
     2670
    ],
    "name": "the box 2 1",
@@ -690,9 +834,9 @@
   },
   {
    "box": [
-    474,
+    359,
     2574,
-    802,
+    572,
     2670
    ],
    "name": "the box 2 2",
@@ -700,9 +844,9 @@
   },
   {
    "box": [
-    818,
+    588,
     2574,
-    1146,
+    801,
     2670
    ],
    "name": "the box 2 3",
@@ -710,9 +854,9 @@
   },
   {
    "box": [
-    1162,
+    817,
     2574,
-    1490,
+    1030,
     2670
    ],
    "name": "the box 2 4",
@@ -720,9 +864,9 @@
   },
   {
    "box": [
-    1850,
+    1275,
     2574,
-    2178,
+    1488,
     2670
    ],
    "name": "the box 2 6",
@@ -730,9 +874,9 @@
   },
   {
    "box": [
-    2194,
+    1504,
     2574,
-    2522,
+    1717,
     2670
    ],
    "name": "the box 2 7",
@@ -740,9 +884,9 @@
   },
   {
    "box": [
-    2538,
+    1733,
     2574,
-    2866,
+    1946,
     2670
    ],
    "name": "the box 2 8",
@@ -750,9 +894,49 @@
   },
   {
    "box": [
-    1506,
+    1962,
+    2574,
+    2175,
+    2670
+   ],
+   "name": "the box 2 9",
+   "under": true
+  },
+  {
+   "box": [
+    2191,
+    2574,
+    2404,
+    2670
+   ],
+   "name": "the box 2 10",
+   "under": true
+  },
+  {
+   "box": [
+    2420,
+    2574,
+    2633,
+    2670
+   ],
+   "name": "the box 2 11",
+   "under": true
+  },
+  {
+   "box": [
+    2649,
+    2574,
+    2862,
+    2670
+   ],
+   "name": "the box 2 12",
+   "under": true
+  },
+  {
+   "box": [
+    1046,
     2390,
-    1834,
+    1259,
     2486
    ],
    "name": "the mark 1",
@@ -760,9 +944,9 @@
   },
   {
    "box": [
-    1506,
+    1046,
     2574,
-    1834,
+    1259,
     2670
    ],
    "name": "the mark 2",

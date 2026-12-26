@@ -11,8 +11,8 @@
    "He wants a law for every company at the front, his own, too. The call is about",
    "companies and governments together, the prospectus says. Anthropic put off the",
    "training of its next big model by at least six weeks and told the investors about a delay.",
-   "Right behind the sentence on page 192 the prospectus names the safety risk. That part",
-   "came in after the essay, too."
+   "Behind the sentence on page 192 the prospectus names the safety risk. Customers are",
+   "suing Anthropic and say that there's a deal to slow down. That stands on page 101."
   ]
  },
  "picture": {
@@ -23,7 +23,7 @@
   ],
   "high": 3342,
   "title_size": 92,
-  "count": 7,
+  "count": 11,
   "papers": [
    [
     "For everybody",
@@ -64,7 +64,7 @@
     ]
    ]
   ],
-  "over": "The seven versions of the prospectus that we have",
+  "over": "All eleven versions of the prospectus",
   "looked_for": [
    [
     "accelerating_our_pace_of_development",
@@ -72,12 +72,12 @@
    ],
    [
     "does_not_describe_our_own_plans",
-    "\"does not describe our own model development\" stands only in the three after the essay"
+    "\"does not describe our own model development\" stands only in the seven after the essay"
    ]
   ],
   "mark": {
    "day": "September 12, 2026",
-   "words": "the essay"
+   "words": "essay"
   }
  }
 }
