@@ -1,0 +1,74 @@
+{
+ "card": {
+  "title": [
+   "A few reasons to be angry",
+   "at Anthropic, in its own words"
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "For the Pentagon's weapons he had a condition, a human had to supervise the work,",
+   "and no deal came of it. The training of Anthropic's next big model was put off. He later",
+   "apologized for the tone of the memo. Twelve reasons stand on the page."
+  ]
+ },
+ "picture": {
+  "kind": "reasonprints",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "high": 2620,
+  "title_size": 128,
+  "sheets": [
+   {
+    "over": "Its CEO to the Pentagon, February 15, 2026",
+    "more": "",
+    "line": true,
+    "color": "#c96442",
+    "print": [
+     "CUT_february",
+     1.09
+    ],
+    "inside": false,
+    "after": false
+   },
+   {
+    "over": "Anthropic on its rules, October 8, 2026",
+    "more": "",
+    "line": false,
+    "color": "#c96442",
+    "print": [
+     "CUT_october",
+     1.1
+    ],
+    "inside": false,
+    "after": false
+   },
+   {
+    "over": "To its investors, on its CEO's call to slow the pace, November 18, 2026",
+    "more": "",
+    "line": true,
+    "color": "#c96442",
+    "print": [
+     "CUT_call",
+     1.0
+    ],
+    "inside": true,
+    "after": true
+   },
+   {
+    "over": "Its CEO to the staff, on who believes OpenAI, February 27, 2026",
+    "more": "",
+    "line": true,
+    "color": "#c96442",
+    "print": [
+     "CUT_memo",
+     1.2
+    ],
+    "inside": false,
+    "after": true
+   }
+  ]
+ }
+}

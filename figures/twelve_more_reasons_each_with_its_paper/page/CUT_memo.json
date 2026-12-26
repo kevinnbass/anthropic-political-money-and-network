@@ -1,0 +1,62 @@
+{
+ "sha256": "db4394ad60cd5c1b5f857ea35d439b5d1022b38567a0b3b2712be254feecb612",
+ "box": null,
+ "document": "Anthropic v. Department of War, Northern District of California, document 232, page 208, memo of Dario Amodei to the staff, February 27, 2026",
+ "words": "It is working on some Twitter morons, which doesn’t matter,",
+ "marked_words": "some Twitter morons,",
+ "marks": [
+  [
+   637,
+   0,
+   1183,
+   93
+  ],
+  [
+   5,
+   119,
+   364,
+   212
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1188,
+   93
+  ],
+  [
+   0,
+   119,
+   1283,
+   212
+  ]
+ ],
+ "row_words": [
+  "It is working on some Twitter",
+  "morons, which doesn’t matter,"
+ ],
+ "places": [
+  [
+   2590,
+   60,
+   3778,
+   153
+  ],
+  [
+   66,
+   196,
+   1349,
+   289
+  ]
+ ],
+ "address": "https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.232.0.pdf",
+ "page_sha256": "9b806b4e005bc969a325d3344faf547ef96d6955774fa64ad773ec5d97bb3030",
+ "how": "lines of the PDF page, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-26T00:23:06Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

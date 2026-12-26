@@ -1,0 +1,365 @@
+{
+ "card": {
+  "foot": [
+   "For the Pentagon’s weapons he had a condition, a human had to supervise the work,",
+   "and no deal came of it. The training of Anthropic’s next big model was put off. He later",
+   "apologized for the tone of the memo. Twelve reasons stand on the page."
+  ],
+  "high": 2620,
+  "kind": "reasonprints",
+  "sheets": [
+   {
+    "after": false,
+    "color": "#c96442",
+    "cut": "CUT_february",
+    "inside": false,
+    "line": true,
+    "marks": [
+     [
+      866,
+      0,
+      2425,
+      93
+     ]
+    ],
+    "more": "",
+    "over": "Its CEO to the Pentagon, February 15, 2026",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      2430,
+      93
+     ]
+    ],
+    "size": 1.09,
+    "words": "Second, our proposal would authorize weapons development."
+   },
+   {
+    "after": false,
+    "color": "#c96442",
+    "cut": "CUT_october",
+    "inside": false,
+    "line": false,
+    "marks": [
+     [
+      1290,
+      0,
+      2368,
+      144
+     ],
+     [
+      5,
+      170,
+      2047,
+      314
+     ]
+    ],
+    "more": "",
+    "over": "Anthropic on its rules, October 8, 2026",
+    "paper": [
+     250,
+     249,
+     245
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      2373,
+      144
+     ],
+     [
+      0,
+      170,
+      2052,
+      314
+     ]
+    ],
+    "size": 1.1,
+    "words": "Our Usage Policy has always prohibited using Claude to develop weapons."
+   },
+   {
+    "after": true,
+    "color": "#c96442",
+    "cut": "CUT_call",
+    "inside": true,
+    "line": true,
+    "marks": [
+     [
+      5,
+      0,
+      799,
+      103
+     ],
+     [
+      5,
+      129,
+      2255,
+      232
+     ]
+    ],
+    "more": "",
+    "over": "To its investors, on its CEO’s call to slow the pace, November 18, 2026",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      804,
+      103
+     ],
+     [
+      0,
+      129,
+      2260,
+      232
+     ]
+    ],
+    "size": 1.0,
+    "words": "does not describe our own model development or release timelines,"
+   },
+   {
+    "after": true,
+    "color": "#c96442",
+    "cut": "CUT_memo",
+    "inside": false,
+    "line": true,
+    "marks": [
+     [
+      637,
+      0,
+      1183,
+      93
+     ],
+     [
+      5,
+      119,
+      364,
+      212
+     ]
+    ],
+    "more": "",
+    "over": "Its CEO to the staff, on who believes OpenAI, February 27, 2026",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      1188,
+      93
+     ],
+     [
+      0,
+      119,
+      1283,
+      212
+     ]
+    ],
+    "size": 1.2,
+    "words": "It is working on some Twitter morons, which doesn’t matter,"
+   }
+  ],
+  "title": [
+   "A few reasons to be angry",
+   "at Anthropic, in its own words"
+  ],
+  "title_size": 128,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1664,
+    247
+   ],
+   "text": "A few reasons to be angry"
+  },
+  {
+   "box": [
+    130,
+    281,
+    1873,
+    402
+   ],
+   "text": "at Anthropic, in its own words"
+  },
+  {
+   "box": [
+    130,
+    2438,
+    2378,
+    2505
+   ],
+   "text": "apologized for the tone of the memo. Twelve reasons stand on the page."
+  },
+  {
+   "box": [
+    130,
+    2345,
+    2785,
+    2412
+   ],
+   "text": "and no deal came of it. The training of Anthropic’s next big model was put off. He later"
+  },
+  {
+   "box": [
+    130,
+    2252,
+    2745,
+    2319
+   ],
+   "text": "For the Pentagon’s weapons he had a condition, a human had to supervise the work,"
+  },
+  {
+   "box": [
+    130,
+    504,
+    1350,
+    563
+   ],
+   "text": "Its CEO to the Pentagon, February 15, 2026"
+  },
+  {
+   "box": [
+    129,
+    783,
+    1230,
+    842
+   ],
+   "text": "Anthropic on its rules, October 8, 2026"
+  },
+  {
+   "box": [
+    130,
+    1324,
+    2097,
+    1383
+   ],
+   "text": "To its investors, on its CEO’s call to slow the pace, November 18, 2026"
+  },
+  {
+   "box": [
+    186,
+    1506,
+    246,
+    1549
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    2582,
+    1590,
+    2642,
+    1633
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    130,
+    1752,
+    1920,
+    1811
+   ],
+   "text": "Its CEO to the staff, on who believes OpenAI, February 27, 2026"
+  },
+  {
+   "box": [
+    1748,
+    2034,
+    1808,
+    2077
+   ],
+   "text": "[...]"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    466,
+    2870,
+    472
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    576,
+    2870,
+    733
+   ],
+   "name": "the print CUT_february"
+  },
+  {
+   "box": [
+    130,
+    855,
+    2870,
+    1256
+   ],
+   "name": "the print CUT_october"
+  },
+  {
+   "box": [
+    130,
+    1286,
+    2870,
+    1292
+   ],
+   "name": "the line 3"
+  },
+  {
+   "box": [
+    130,
+    1396,
+    2870,
+    1684
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_call"
+  },
+  {
+   "box": [
+    130,
+    1714,
+    2870,
+    1720
+   ],
+   "name": "the line 4"
+  },
+  {
+   "box": [
+    130,
+    1824,
+    2870,
+    2134
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_memo"
+  }
+ ],
+ "size": 1
+}

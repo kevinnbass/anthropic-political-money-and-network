@@ -1,0 +1,29 @@
+id	source_id	who	page	words
+Q1	S1	Dario Amodei	2	Second, our proposal would authorize weapons development.
+Q2	S1	Dario Amodei	2	Our request is that a human supervise any weapons development
+Q3	S2	Anthropic	-	Our Usage Policy has always prohibited using Claude to develop weapons.
+Q4	S3	Anthropic	-	The Trust is an independent body whose members have no financial stake in Anthropic
+Q5	S3	Anthropic	-	With Narasimhan's appointment, Trust-appointed directors now make up a majority of the Board.
+Q6	S4	Fried and Reiter, note 291	76	The four Trustee-appointed directors are, as of April 2026, co-founder Daniela Amodei, Reed Hastings, Jay Kreps, and Vas Narasimhan.
+Q7	S5	the prospectus	264	Ms. Amodei, Mr. Hastings, and Dr. Narasimhan were elected as the designees nominated by the LTBT as the holder of our Class T common stock.
+Q8	S5	the prospectus	14	we will issue a single share of Class F common stock, a special class of our common stock, to a limited liability company of which our seven co-founders will initially be the sole members
+Q9	S5	the prospectus	298	Our Class F common stock is entitled to a fixed 50.1% of the voting power of our outstanding capital stock as of the applicable record date on matters submitted to stockholders generally.
+Q10	S6	Dario Amodei	-	The government should have the ability to block both commercial model releases and internal frontier training/deployments if they present an unacceptable risk to the public, although such decisions should be subject to a well-defined administrative process to avoid arbitrary, secretive judgement calls.
+Q11	S6	Dario Amodei	-	legislation could direct a qualified agency (such as CAISSI) to implement a set of capability thresholds and safety/security requirements, and block the training or deployment of models which don't meet these requirements.
+Q12	S7	Concordia	-	She was the founding Director of the U.S. Artificial Intelligence Safety Institute (AISI) at the U.S. Department of Commerce.
+Q13	S7	Concordia	-	Elizabeth Kelly is Head of Beneficial Deployments at Anthropic
+Q14	S8	Anthropic	-	Artificial Intelligence National Security Safeguards Act; provisions related to Artificial Intelligence
+Q15	S9	Sarah Heck, Head of Policy at Anthropic	3	Anthropic has also actively engaged with bipartisan legislative efforts on Capitol Hill, including advocacy in support of the CREATE AI Act of 2025 and the GAIN Act of 2025—both bipartisan safety bills that align with the company's policy priorities.
+Q16	S11	Anthropic	-	Given the importance and urgency of this work, Anthropic will fund Accenture's work directly.
+Q17	S12	Anthropic	-	Accenture and Anthropic are forming the Accenture Anthropic Business Group
+Q18	S13	Anthropic	-	Claude tries to have calibrated uncertainty in claims based on evidence and sound reasoning, even if this is in tension with the positions of official scientific or government bodies.
+Q19	S14	Anthropic	-	disagreeing with experts
+Q20	S15	Dario Amodei	-	We must slow the pace at which we improve the capabilities of AI models.
+Q21	S5	the prospectus	241	This call to pace the frontier contemplates frontier model developers collaborating with governments and does not describe our own model development or release timelines, which continue to be informed by our risk assessments.
+Q22	S16	Anthropic	1	Given the sensitivity of this information, we are not able to provide the Committee with the unredacted report or with the omitted information.
+Q23	S17	Anthropic	1	We have carefully considered your request for the unredacted report on a confidential basis. Unfortunately, we are not able to provide it.
+Q24	S18	GSA	-	for a nominal fee of $1
+Q25	S19	the Health Department	-	THIS IS NOT A REQUEST FOR COMPETITIVE PROPOSALS.
+Q26	S20	OrangeSlices	-	three contracts totaling $9 million
+Q27	S1	Dario Amodei	208	It is working on some Twitter morons, which doesn't matter, but my main worry is how to make sure it doesn't work on OpenAI employees.
+Q28	S21	Dario Amodei	-	I apologize for the tone of the post. It does not reflect my careful or considered views.
