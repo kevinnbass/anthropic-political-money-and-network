@@ -2,8 +2,8 @@
  "card": {
   "title": [
    "Anthropic's CEO asked for an exemption from the antitrust",
-   "laws. The Senate has a bill like that. AI companies could",
-   "agree to slow AI down, and nobody would have to tell you."
+   "laws. The Senate had a bill like that in 2026. AI companies",
+   "could agree to slow AI down, and nobody would have to tell you."
   ],
   "under": "",
   "foot_size": 54,
@@ -35,7 +35,7 @@
    },
    {
     "cut": "CUT_deal",
-    "over": "The bill, S. 5105, in the Senate since July 23, 2026:",
+    "over": "The bill, S. 5105, in the Senate from July 23, 2026:",
     "size": 0.57
    },
    {

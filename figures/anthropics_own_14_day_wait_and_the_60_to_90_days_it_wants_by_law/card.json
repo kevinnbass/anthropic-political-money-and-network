@@ -7,7 +7,7 @@
     "light": null,
     "low": 14.0,
     "number": "14 days",
-    "words": "Its own wait, this December"
+    "words": "Its own wait, December 2026"
    },
    {
     "color": "#3b4a5e",
@@ -199,10 +199,10 @@
    "box": [
     130,
     554,
-    967,
+    1016,
     612
    ],
-   "text": "Its own wait, this December"
+   "text": "Its own wait, December 2026"
   },
   {
    "box": [
@@ -268,7 +268,7 @@
     802
    ],
    "holds": [],
-   "name": "the bar Its own wait, this December"
+   "name": "the bar Its own wait, December 2026"
   },
   {
    "box": [

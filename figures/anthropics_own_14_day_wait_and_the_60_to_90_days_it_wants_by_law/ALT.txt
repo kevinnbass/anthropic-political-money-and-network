@@ -1,5 +1,5 @@
 Anthropic asks for 60 to 90 days. It took 14.
-Its own wait, this December: 14 days.
+Its own wait, December 2026: 14 days.
 The law it wants: 60 to 90 days.
 Page 6 of its rules, for its AI agents, when an employee asks for work that isn’t allowed: “They have the final say. If they still want Model 8 to do it, go ahead.”
 Anthropic on the law, December 18: “These steps are voluntary. We would prefer them not to be: we support laws that would apply to every frontier developer, including us, with waiting periods of perhaps 60–90 days and government power to block training runs or model releases.”
