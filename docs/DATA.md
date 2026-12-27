@@ -396,7 +396,7 @@ columns: person_key, name_as_filed, member_key, bioguide, set_name, chamber, is_
 
 ### data/inputs/congress/research/money-trace-20261126/donor_other_federal.tsv
 
-the same people's other federal gifts (parties, joint committees, PACs, super PACs, candidates not in Congress), deduplicated by scripts/donor_full.py. From `congress/research/money-trace-20261126/donor_other_federal.tsv` (congress project, money trace (research/money-trace-20261126)); same bytes as v5 read.
+the same people's other federal gifts (parties, joint committees, PACs, super PACs, candidates not in Congress), deduplicated by scripts/donor_full.py. From `congress/research/money-trace-20261126/donor_other_federal.tsv` (congress project, money trace (research/money-trace-20261126)); replaced for v13: gifts that two campaigns paid back by their own reports (FEC filings 2024825 and 2036815) are taken out, because the FEC's bulk file of Nov. 22, 2026, from which refunds were read until v12, lacks those refund lines. against the file v5 to v12 held: 29 gift lines out ($101,500), 1 refund line in ($3,500); where a refund names the general election, the gift for that election is the one out
 
 columns: period, person_key, name, name_as_filed, date, gross_usd, other_usd, recipient_id, recipient_name, fec_type, fec_designation, category, via_conduit, transaction_tp, election, employer_as_filed, occupation_as_filed, city_as_filed, state_as_filed, identity_class, identity_basis, employer_differs, source, file_num, tran_id, sub_id, image_num, memo_text, note, network_link
 
@@ -432,7 +432,7 @@ columns: state, rule, first_date_on_disk, latest_date_on_disk, whole_period_jan2
 
 ### data/inputs/congress/research/money-trace-20261126/donor_superpac.tsv
 
-their gifts to super PACs. From `congress/research/money-trace-20261126/donor_superpac.tsv` (congress project, money trace (research/money-trace-20261126)); same bytes as v5 read.
+their gifts to super PACs. From `congress/research/money-trace-20261126/donor_superpac.tsv` (congress project, money trace (research/money-trace-20261126)); replaced for v13: of two equal gifts to one committee, one refunded, the gift for the election that the refund names is the one out. against the file v5 to v12 held: 5 lines exchanged for the equal gift of the same day; no sum changes
 
 columns: period, person_key, name, name_as_filed, date, gross_usd, other_usd, recipient_id, recipient_name, fec_type, fec_designation, category, via_conduit, transaction_tp, election, employer_as_filed, occupation_as_filed, city_as_filed, state_as_filed, identity_class, identity_basis, employer_differs, source, file_num, tran_id, sub_id, image_num, memo_text, note, network_link, committee_type_name
 
@@ -501,6 +501,12 @@ columns: key, bioguide, name, chamber, is_candidate, counted, card_total_file, o
 gifts reattributed by the filer. From `congress/research/money-trace-20261126/reattributions_applied.tsv` (congress project, money trace (research/money-trace-20261126)); same bytes as v5 read.
 
 columns: member, committee_id, committee, giver_as_filed, employer_as_filed, occupation_as_filed, date, amount, file, tran, back_ref, kind, paired_by, counterpart, election, memo_text, source
+
+### data/inputs/congress/research/money-trace-20261126/refunds_own_reports.tsv
+
+the refunds to people that two campaigns list in their own reports (schedule SB20A): Alex Bores for NY (filing 2024825, all 313 lines) and Elijah Manley for Congress (filing 2036815, the one line to a person of the giver table); a check compares the giver table with it, nothing is summed from it. From `FEC filings 2024825 and 2036815` (FEC: the two reports as filed; gifts_usd from the same committees' reports named in gifts_file_nums); new in v13; extract. 314 lines; gifts_usd is what the person gave that committee before the refund, by its own itemized receipt lines, repeated on each line of a person with several refunds; the reports' street addresses and ZIP codes are left out
+
+columns: committee_id, committee, file_num, line, tran_id, last_name, first_name, city, state, election, refund_date, refund_usd, gifts_usd, gifts_file_nums
 
 ### data/inputs/congress/research/primary/C10-anthropic-leadership-and-board/issuer/company.txt
 

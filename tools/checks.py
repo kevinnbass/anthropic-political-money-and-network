@@ -731,6 +731,45 @@ def x18(plant):
     return len(shown) == 3 and in_part and len(paired) == 1, f"Georgia lines under the company's name: paired with a PAC payment {len(paired)} ({'; '.join(r['recipient_as_filed'] + ' ' + r['usd'] + ' = ' + r['pac_payment'] for r in paired)}); not counted {len(open_)}, {usd_open:,.2f}, said on {len(shown)} of 3 files"
 check('X18 the Georgia lines filed under the company\u2019s name: one paired with its PAC\u2019s payment, the rest not counted and said so on every file', x18, plant=True)
 
+# ---- v13 (X19): what a committee paid back, by its own report, is taken off the gifts it came from
+def x19(plant):
+    RF = rd(M / 'refunds_own_reports.tsv'); O = rd(M / 'donor_other_federal.tsv'); cm = {r['committee_id'] for r in RF}
+    if plant:   # a paid-back gift put back as v12 counted it
+        O = O + [dict(next(r for r in O if r['recipient_id'] == 'C00923706' and r['person_key'] == 'ALSHEIKH,SAMI'), tran_id='planted')]
+    paid = collections.defaultdict(float); gave = {}
+    for r in RF: k = (r['committee_id'], XC.key(r['last_name'] + ', ' + r['first_name'])); paid[k] += f(r['refund_usd']); gave[k] = f(r['gifts_usd'])
+    left = collections.defaultdict(float); n = 0
+    for r in O:
+        if r['recipient_id'] not in cm: continue
+        sur, first = XC.key(r['name_as_filed']).split(',', 1)   # the same name, or a spelling variant of it (first_variant)
+        for k in paid:
+            s_, f_ = k[1].split(',', 1)
+            if k[0] == r['recipient_id'] and s_ == sur and (f_ == first or DR.first_variant(f_, first)): left[k] += f(r['other_usd']); n += 1
+    bad = [(k[1], k[0], f'left {v:,.2f}, gave {gave[k]:,.2f} less {paid[k]:,.2f} paid back') for k, v in left.items() if abs(v - (gave[k] - paid[k])) > 0.01]
+    ok = not bad and {k[0] for k in left} == cm
+    return ok, (f"refund lines of {len(cm)} committees' own reports: {len(RF)}, {sum(paid.values()):,.2f}, {len(paid)} people; of them in the giver table {len(left)} people, {n} lines: "
+                f"left there {sum(left.values()):,.2f} = gave {sum(gave[k] for k in left):,.2f} less {sum(paid[k] for k in left):,.2f} paid back; not netted: {bad[:3] or 'none'}")
+check("X19 no gift that a committee's own report lists as paid back stands unnetted", x19, plant=True)
+
+# ---- v13 (X20): of two equal gifts the one that went back is out, not the one that stayed
+def x20(plant):
+    RF = rd(M / 'refunds_own_reports.tsv'); O = rd(M / 'donor_other_federal.tsv')
+    if plant:   # a kept gift that bears the election of its own refund
+        O = O + [dict(next(r for r in O if r['recipient_id'] == 'C00923706' and r['person_key'] == 'ALSHEIKH,SAMI'), election='G2026')]
+    back = collections.defaultdict(set)
+    for r in RF: back[(r['committee_id'], XC.key(r['last_name'] + ', ' + r['first_name']))].add(r['election'])
+    seen, bad = 0, []
+    for r in O:
+        if f(r['other_usd']) <= 0: continue
+        sur, first = XC.key(r['name_as_filed']).split(',', 1)
+        for (c, k), e in back.items():
+            s_, f_ = k.split(',', 1)
+            if c == r['recipient_id'] and s_ == sur and (f_ == first or DR.first_variant(f_, first)):
+                seen += 1
+                if r['election'] in e: bad.append((r['person_key'], c, r['election'], r['tran_id']))
+    return seen > 0 and not bad, f'{seen} kept gifts of people with a refund at the two committees; bearing the election of their own refund: {len(bad)} {bad[:4]}'
+check('X20 no kept gift bears the election of its own refund', x20, plant=True)
+
 n_ok = sum(1 for r in RESULTS if r[1]); n_bad = len(RESULTS) - n_ok; ctl = [r[3] for r in RESULTS if r[3] is not None]
 line = f'checks: PASS {n_ok} FAIL {n_bad} (controls caught {sum(ctl)} of {len(ctl)})'
 print(line)

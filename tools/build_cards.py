@@ -9,7 +9,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from paths import ROOT, T, B as OUT, PUBLIC  # noqa: E402
 OUT.mkdir(parents=True, exist_ok=True)
 CSS = (ROOT / 'tools' / 'card_style.css').read_text()
-BUILT = 'Dec. 8, 2026'   # v12, the money card (v8 to v11 printed Dec. 1, 2026; v5-v7 Nov. 30, 2026)
+BUILT = 'Dec. 26, 2026'   # v13, the money card (v12 printed Dec. 8, 2026; v8 to v11 Dec. 1, 2026; v5-v7 Nov. 30, 2026)
 BUILT2 = 'Dec. 8, 2026'   # the network card, v11 (v5 to v10 printed Nov. 30, 2026)
 REPO = ''   # v2: these cards are not in the public repository (checked 2026-11-30), so the footer names no repository
 INK, MUT, MUT2, RULE, ACC, ACCD, NAVY, OLIVE, OCHRE = '#141413', '#4A4843', '#77736A', '#E1DCD0', '#C96442', '#9A3E20', '#3D4F6B', '#6F7B62', '#A8842C'

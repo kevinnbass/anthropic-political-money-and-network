@@ -15,7 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 STEPS = ['build_tables.py', 'crosscheck_527.py', 'build_tables2.py', 'build_tables2_v3.py', 'build_cards.py', 'RENDER', 'number_sources.py', 'checks.py']
 COMPARED = ['tables', 'build']
-EXPECT_CHECKS = 79
+EXPECT_CHECKS = 81
 
 
 def run(out, log):
@@ -80,7 +80,9 @@ def main(argv):
                     bad.append(f'{d}/{p}: bytes differ')
                 else:
                     n_same += 1
-        a = sorted(p.relative_to(ROOT) for p in (ROOT / 'figures').rglob('*.png') if not {'v5', 'v6', 'v10'} & set(p.relative_to(ROOT / 'figures').parts))   # figures/v5, v6, v10: kept, not built
+        # the pictures of the two cards: figures/ itself and figures/variants/. Not built here: figures/v5, v6, v10, v12 (kept) and the folders of the
+        # single findings, each with its own build and its own MANIFEST.sha256
+        a = sorted(p.relative_to(ROOT) for p in [*(ROOT / 'figures').glob('*.png'), *(ROOT / 'figures/variants').glob('*.png')])
         b = sorted(p.relative_to(out) for p in (out / 'figures').rglob('*.png'))
         for p in sorted(set(a) ^ set(b)):
             bad.append(f'{p}: only in {"the repository" if p in a else "the rebuild"}')
