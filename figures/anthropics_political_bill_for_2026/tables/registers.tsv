@@ -1,0 +1,18 @@
+register	lines	first_day	last_day	parties_candidates_party_groups	ballot_measures	other_groups	address_of_the_register_or_of_its_first_report_here
+Arizona	1	2026-09-10	2026-09-10	0.00	0.00	100000.00	https://seethemoney.az.gov/Reporting/AdvancedSearch/?CategoryType=Income&CategorySelected=Income&JurisdictionId=0&CycleId=44~1%2F1%2F2025+12%3A00%3A00+AM~12%2F31%2F2026+11%3A59%3A59+PM&StartDate=2025-01-01&EndDate=2026-12-12&CycleBeginDate=2025-01-01&CycleEndDate=2026-12-31&ContributorName=Anthropic
+Arkansas	6	2026-09-18	2026-09-28	52500.00	0.00	0.00	https://api-ethics-disclosures.sos.arkansas.gov/api/ExportData/GetExportPublicDownloadData
+California	89	2026-03-23	2026-11-02	1963200.00	1250000.00	162500.00	https://campaignfinance.cdn.sos.ca.gov/dbwebexport.zip
+Delaware	3	2026-10-20	2026-10-22	1800.00	0.00	0.00	https://cfrs.elections.delaware.gov/Public/ExportCSVNew
+Florida	11	2026-08-14	2026-09-22	415000.00	0.00	0.00	https://dos.elections.myflorida.com/cgi-bin/contrib.exe
+Georgia	21	2026-10-06	2026-10-19	82000.00	0.00	0.00	https://api-peachfile.ethics.ga.gov/api/ExportPublicData/GetExportPublicDownloadData
+Illinois	55	2026-10-14	2026-12-09	272900.00	0.00	0.00	https://www.elections.il.gov/campaigndisclosuredatafiles/Receipts.txt
+Indiana	5	2026-09-15	2026-09-28	8500.00	0.00	0.00	https://campaignfinance.in.gov/PublicSite/Docs/BulkDataDownloads/2026_ContributionData.csv.zip
+Internal Revenue Service	15	2026-03-30	2026-10-21	2850000.00	0.00	0.00	https://forms.irs.gov/app/pod/dataDownload/fullData
+Maryland	20	2026-10-20	2026-11-10	35962.77	0.00	0.00	https://api-campaignfinance.maryland.gov/api/PublicGrid/GetContributionList
+Missouri	3	2026-11-25	2026-12-07	10000.00	0.00	15000.00	https://www.mec.mo.gov/MEC/Campaign_Finance/CF12_ContrExpendResults.aspx
+Nebraska	1	2026-07-15	2026-07-15	10000.00	0.00	0.00	https://nadc-e.nebraska.gov/PublicSite/Docs/BulkDataDownloads/2026_ContributionLoanExtract.csv.zip
+Nevada	1	2026-09-30	2026-09-30	10000.00	0.00	0.00	https://www.nvsos.gov/SOSCandidateServices/AnonymousAccess/ViewCCEReport.aspx?syn=o109BnKYG95spuGuzUVePg%3D%3D
+New York	1	2026-10-13	2026-10-13	24012.50	0.00	0.00	https://data.ny.gov/resource/e9ss-239a.csv?%24where=%28upper%28flng_ent_name%29+like+%27%25ANTHROPIC%25%27+OR+upper%28flng_ent_name%29+like+%27%25ANTHROPHIC%25%27+OR+upper%28flng_ent_name%29+like+%27%25ANTROPIC%25%27+OR+upper%28flng_ent_name%29+like+%27%25ANTRHOPIC%25%27+OR+upper%28flng_ent_name%29+like+%27%25ANTHOPIC%25%27+OR+upper%28flng_ent_name%29+like+%27%25ANTHRPIC%25%27+OR+upper%28flng_ent_name%29+like+%27%25ANTHROPIX%25%27+OR+upper%28flng_ent_name%29+like+%27%25ANTHRO+PAC%25%27+OR+upper%28flng_ent_name%29+like+%27%25ANTHROPAC%25%27+OR+upper%28flng_ent_name%29+like+%27%25ANTHROPIC+PBC%25%27+OR+upper%28flng_ent_name%29+like+%27%25ANTHROPIC%2C+PBC%25%27%29&%24limit=50000
+South Carolina	5	2026-08-25	2026-10-13	7500.00	0.00	0.00	https://ethicsfiling.sc.gov/api/Candidate/Contribution/Search/
+Tennessee	12	2026-07-23	2026-10-23	530000.00	0.00	0.00	https://apps.tn.gov/tncamp/public/ceresults.htm?d-1341904-e=1&6578706f7274=1
+Washington State	55	2026-10-20	2026-12-04	211600.00	0.00	10000.00	https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110398803
