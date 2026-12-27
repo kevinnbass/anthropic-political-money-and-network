@@ -1,0 +1,17 @@
+id	source_id	who	page	words
+Q1	S2	the letter	1	three separate incidents where Anthropic models hacked unsuspecting companies without Anthropic's knowledge
+Q2	S2	the letter	1	We also strongly believe Congress must hold oversight hearings, conduct a full investigation into these incidents and into Anthropic's culpability, and put federal guardrails into place to prevent incidents like this one from happening in the future.
+Q3	S2	the letter	2	We ask that you publicly release the logs regarding the incident and answer the following questions by August 24, 2026
+Q4	S4	Greg Casar	1	Your response was insufficient.
+Q5	S9	LessWrong	-	LessWrong team member / moderator
+Q6	S10	Scientific Panel	10	Independent Assessment of AI R&D Acceleration at Anthropic in October 2026
+Q7	S6	Bernie Sanders	-	The Ban Artificial Superintelligence Act would permanently ban the development and deployment of superintelligent AI and temporarily pause advanced AI development until a federal regulator has established safety rules.
+Q8	S7	ControlAI	-	have announced a US bill to ban superintelligence, which ControlAI consulted on.
+Q9	S7	ControlAI	-	the first US bill to ban superintelligence
+Q10	S7	ControlAI	-	prohibit the development of superintelligence specifically
+Q11	S8	Raemon	-	In the past year, I've been aware of some waves of effort to coordinate ~hundreds of people to donate to political candidates, that successfully raised a lot of money, generally through a mix of circulating google docs making arguments, and manually DMing thousands of people through existing social networks.
+Q12	S8	Raemon	-	It was all pretty lowkey, for the reasons stated in this post.
+Q13	S11	Eric Neyman	-	This kind of support signaling sends a message to the whole political ecosystem: "if you go out on a limb and support strong guardrails to mitigate AI x-risk, we will have your back."
+Q14	S11	Eric Neyman	-	This is an important message to send when there are well-funded super PACs that aim to defeat candidates who support AI regulation.
+Q15	S13	FEC	-	$3,500* per election
+Q16	S14	FEC	-	Campaigns may not accept contributions from the treasury funds of corporations, labor organizations or national banks
