@@ -173,7 +173,7 @@ if __name__ == '__main__':
     F = sys.argv[1]
     M = members(F)
     print(sum(map(len, M.values())), 'lawmakers in', len(M), 'States')
-    for f in ('ncsl_task_force_20240808.html', 'ncsl_task_force_20260922.html', 'ncsl_task_force.html'):
+    for f in ('ncsl_task_force_20240808.html', 'ncsl_task_force_20260103.html', 'ncsl_task_force.html'):
         s = sponsors(F, f)
         print(f, len(s), 'sponsors, Anthropic', 'Anthropic' in s, [c for c in ('Google', 'Amazon', 'Meta', 'OpenAI') if c in s])
     B = by_member(F)
