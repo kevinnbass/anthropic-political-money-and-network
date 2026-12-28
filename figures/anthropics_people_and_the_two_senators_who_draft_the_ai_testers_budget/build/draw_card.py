@@ -12,7 +12,7 @@ HEAD = ("Two senators draft the tester's budget.", "Anthropic's people gave them
 SUB = 'Jerry Moran and Chris Van Hollen are the two heads of the Senate panel that drafts the budget for the testing office. Gifts of people to the two, by the employer that the reports print, January 2025 to September 2026.'
 BARS = ('Anthropic', 'Southwest Airlines', 'Oracle', 'AMD', 'Apple', 'Amazon', 'Meta', 'Microsoft', 'Google', 'OpenAI', 'Nvidia')
 NOTE = {'Anthropic': 'number one of all companies', 'Southwest Airlines': 'number two of all companies'}
-FOOT = ("It's their own money, and it's legal. Nothing shows that a gift had to do with the budget. The White House asked for $27 million, more than the panel's draft, and OpenAI wants more for the office, too. The firm's reports don't say which office the lobbying was about, and none of Anthropic's own three reports of 2026 names it. "
+FOOT = ("It's their own money, and it's legal. Nothing shows that a gift had to do with the budget. The White House asked for $27 million, more than the panel's draft, and OpenAI wants more for the office, too. The firm's reports don't say which office the lobbying was about, and none of Anthropic's own three reports of 2026 names it. The letter of May 2025 went to two more senators, too. "
         "The draft isn't a law yet. Neither senator was up for election in 2026, and 35 others who weren't up got money from Anthropic's people, too. PACs of Amazon, Microsoft and Google gave the two $21,500.")
 SOURCES = "Sources: 63 reports to the Federal Election Commission; lobbying reports of 2026; the panel's statement of November 2026; Nextgov, December 17, 2026."
 
@@ -145,7 +145,7 @@ def draw():
         g = sans(40, 500)
         D.text(((x1 + w1 + x2) / 2 - D.textlength(t, font=g) / 2, m - 92 + k * 170), t, font=g, fill=SEC)
     t1, hc = t0 + hb + 190, 400
-    box(x1, t1, x1 + w1, t1 + hc, 'Anthropic, the company', 'Pays a lobbying firm $60,000 a quarter in 2026. July 2025: "We encourage the Administration to continue to invest in CAISI."', '#ffffff', INK, GREY)
+    box(x1, t1, x1 + w1, t1 + hc, 'Anthropic, the company', 'May 2025: signs a letter to the two, with 23 others, for more money for the office\'s agency. 2026: pays a lobbying firm $60,000 a quarter.', '#ffffff', INK, GREY)
     box(x2, t1, x2 + w2, t1 + hc, "The panel's draft, November 2026", 'The office would get "no less than $25,000,000" for 2027, more than twice what it has.', '#ffffff', INK, GREY)
     m1 = t1 + 165
     lab = 'lobbies the Senate on "artificial intelligence" in the budget for 2027, no senator named'

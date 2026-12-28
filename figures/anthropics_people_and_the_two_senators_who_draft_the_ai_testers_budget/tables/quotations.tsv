@@ -1,9 +1,10 @@
 id	source_id	who	page	words
 Q1	S1	the lobbying firm	-	Issues related to artificial intelligence in the Fiscal Year 2027 Appropriations bills.
-Q2	S9	Anthropic	-	We encourage the Administration to continue to invest in CAISI.
-Q3	S8	Anthropic	-	we already submit our systems for pre-deployment evaluation with the US Center for AI Standards and Innovation (CAISI) and the UK AI Security Institute
-Q4	S11	the panel	32	no less than $25,000,000
-Q5	S12	FedScoop	-	is likely to chair the panel in the coming Congress
-Q6	S12	Jerry Moran	-	until we get an appropriation bill, what we're talking about is money that isn't there
-Q7	S12	Chris Van Hollen	-	still is being completely outgunned by the richest corporations on the planet
-Q8	S15	Chris Van Hollen	-	mandatory and independent third-party evaluation of these companies
+Q2	S9	24 groups	1	fully funding NIST’s request of $47.7 million in additional funding
+Q3	S10	Anthropic	-	We encourage the Administration to continue to invest in CAISI.
+Q4	S8	Anthropic	-	we already submit our systems for pre-deployment evaluation with the US Center for AI Standards and Innovation (CAISI) and the UK AI Security Institute
+Q5	S12	the panel	32	no less than $25,000,000
+Q6	S13	FedScoop	-	is likely to chair the panel in the coming Congress
+Q7	S13	Jerry Moran	-	until we get an appropriation bill, what we're talking about is money that isn't there
+Q8	S13	Chris Van Hollen	-	still is being completely outgunned by the richest corporations on the planet
+Q9	S16	Chris Van Hollen	-	mandatory and independent third-party evaluation of these companies
