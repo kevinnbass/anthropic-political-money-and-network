@@ -10,7 +10,7 @@ mx = 110
 KICK = "WHO SITS ON THE TASK FORCE ON AI OF THE NATIONAL CONFERENCE OF STATE LEGISLATURES"
 HEAD = ('Anthropic and its people gave', 'to 13 of these 81 lawmakers.')
 FOOT = ("It's legal. Counted: gifts to a lawmaker's own campaign from Anthropic or from people who list Anthropic as their employer. Bores ran for Congress, the sum is after refunds. The other 12 have $77,082, all since June 2026. Google, Amazon, Meta and Microsoft are sponsors, too. "
-        "The list doesn't say since when Anthropic is one: not on Aug. 8, 2024, on it by Sept. 22, 2026. The conference says that a sponsorship doesn't dictate what the task force discusses. Twelve States have no line in our table, so a gift there can be missing.")
+        "The list doesn't say since when Anthropic is one: not on Aug. 8, 2024, on it by Sept. 22, 2026. In November 2025 somebody from its policy team was on the program of a task force meeting as a speaker. The conference says that a sponsorship doesn't dictate what the task force discusses. Twelve States have no line in our table, so a gift there can be missing.")
 SOURCES = "Sources: page of the task force, saved Nov. 25, 2026; registers of California, Georgia, Illinois, Massachusetts, South Carolina, Utah and Washington; reports of Alex Bores for NY to the Federal Election Commission."
 
 
