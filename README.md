@@ -6,7 +6,7 @@ This is v13. Its money card replaces v12's. v12 still counted $91,000 in gifts t
 
 ## The map
 
-**[One AI company. 180 names. 477 links.](https://kevinnbass.github.io/anthropic-political-money-and-network/)** · Who pays, who works where, who shares a firm and who writes the bills around Anthropic. Click a name and see every link, with its paper and what weakens it. [The links as a table](docs/data/links.tsv), [the names](docs/data/names.tsv).
+**[One AI company. 181 names. 484 links.](https://kevinnbass.github.io/anthropic-political-money-and-network/)** · Who pays, who works where, who shares a firm and who writes the bills around Anthropic. Click a name and see every link, with its paper and what weakens it. [The links as a table](docs/data/links.tsv), [the names](docs/data/names.tsv).
 
 ## Start here: the company's own money
 
