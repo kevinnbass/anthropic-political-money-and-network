@@ -2,9 +2,9 @@
 
 ![A time line with 19 rows, one for each name that got money. One dot is one gift. On August 12 a solid column runs through eleven rows, and the later gifts step down the page.](CARD.png)
 
-![A time line with a letter in every dot. Red boxes hold the eleven lawmakers and the governor who had a part in the AI rules, the rest is pale.](CARD_2.png)
+![One row for each politician and party fund, with the total at the left. Every gift is a dot with a letter for the person and the dollars beside it, by day of deposit. The names with a leading part in the AI rules are red.](CARD_2.png)
 
-![19 names in four blocks, 17 people in columns. Every person fills whole blocks, and one ring marks the only gift that is missing.](CARD_3.png)
+![An order sheet with one column for each of the 17 people, A to Q, one row for each of the 19 names and the dollars in every cell. Whole blocks are filled, and one cell says none.](CARD_3.png)
 
 [The cards in words](ALT.txt) · [What this page does not show](LIMITS.md) · Card 1 at [390 px](preview390.png) and [1000 px](preview1000.png) · Card 2 at [390 px](preview390_2.png) and [1000 px](preview1000_2.png) · Card 3 at [390 px](preview390_3.png) and [1000 px](preview1000_3.png)
 
@@ -40,7 +40,7 @@ By then it was open if the state gets AI safety rules at all. They had been in t
 | --- | --- | --- |
 | June 22 | A House bill has the rules, with a yearly outside audit and an outside test of the models at least every 180 days ([H.5527](https://malegislature.gov/Bills/194/H5527)) | none |
 | July 6 | The House's committee on Ways and Means puts another text in its place, without the rules ([H.5562](https://malegislature.gov/Bills/194/H5562)) | none |
-| July 8 | The House passes the bill without them, 148 to 2 ([H.5576](https://malegislature.gov/Bills/194/H5576.pdf), the word "frontier" doesn't occur on its 225 pages) | none |
+| July 8 | An amendment to put them back goes nowhere, and the House passes the bill without them, 148 to 2 ([H.5576](https://malegislature.gov/Bills/194/H5576.pdf), the word "frontier" doesn't occur on its 225 pages) | none |
 | July 24 | The Senate passes its version with the rules, a yearly outside audit and an outside test at least every 120 days ([S.3228](https://malegislature.gov/Bills/194/S3228.pdf)) | none |
 | July 30 | The House says no to the Senate's version, and six negotiators are named | none |
 | August 7 | The first deposits, three gifts to the governor | 3 |
@@ -55,16 +55,18 @@ The dates stand side by side. No paper found says that one led to the other. The
 
 ## Who handled the AI rules?
 
-We followed the rules through the bills and wrote down every Democrat with one of these leading parts: negotiates the final law, leads a chamber, moved the audit amendment, or chairs a committee that recommended a bill with the rules or took them out.
+We followed the rules through the bills. A Democrat counts who negotiates the final law, leads a chamber, chairs a committee that recommended the rules or took them out, or **filed or signed any amendment on the AI chapter (93M, the rules for frontier models), for it or against it, adopted or not.** A program searched the texts of all 693 amendments in the House and all 599 in the Senate, and we read every hit.
 
 | | Democrats | Got money from people at Anthropic |
 | --- | ---: | ---: |
-| With a leading part in the rules | 16 | **11** |
-| Everybody else in the legislature | 150 | 4 |
+| With a leading part in the rules | 20 | **12** |
+| Everybody else in the legislature | 146 | 3 |
 
-The eleven are Michlewitz, Finegold, Rodrigues, Fiola, Spilka, Mariano, Rush, Collins, Moore, Farley-Bouvier and Finn, with $107,410.74 together. **Five of the 16 got nothing: Jason Lewis, Paul Mark, Mark Montigny and Lydia Edwards, who moved the audits, too, and John Cronin, who chairs a committee with Finn.** The four others with money are Brownsberger, Cusack, Lawn and O'Day, all leaders or committee chairs. The two Republican negotiators, Soter and Durant, got nothing. [Every name with its part](tables/who_handled_the_ai_rules.tsv).
+The twelve are Michlewitz, Finegold, Rodrigues, Fiola, Spilka, Mariano, Rush, Collins, Moore, Farley-Bouvier, Finn and Cusack, with $116,651.79 together. **Eight of the 20 got nothing:** Lewis, Mark, Montigny and Edwards, who moved the audits, too, Cronin, who chairs a committee with Finn, Paulino, who signed Cusack's amendment, and Keenan and Eldridge, whose amendments would have made the rules a little stricter. The three others with money are Brownsberger, Lawn and O'Day, all leaders or committee chairs. Four Republicans had a part, too, and got nothing: Soter and Durant negotiate, Tarr and O'Connor asked for seats on a study commission. [Every name with its part](tables/who_handled_the_ai_rules.tsv).
 
-**We set these parts after seeing the gifts,** so the two shares describe what happened and prove no plan. Michlewitz signed the report of July 6 that left the rules out, so a part in the rules doesn't mean support for them. [Who else could be counted](LIMITS.md).
+**Mark Cusack's [amendment 166](https://malegislature.gov/Bills/GetAmendmentContent/194/H5562/166/House/Preview)** would have put the whole chapter of June back into the House's bill, with the yearly outside audit. The House put it into consolidated amendment D on July 8, and that text has no word of the chapter.
+
+**We set these parts after seeing the gifts,** and they changed when we found more papers. The two shares describe what happened and prove no plan. Michlewitz signed the report of July 6 that left the rules out, so a part in the rules doesn't mean support for them. [Who else could be counted](LIMITS.md).
 
 ## After August
 
@@ -112,7 +114,9 @@ We went through every workplace printed in the state's 446,950 gifts from indivi
 
 **Four blocks and 17 people make 68 choices. In 67 of them the person took the whole block or nothing of it.** Once, one name of five is missing. The blocks are read off the same gifts, so this number describes the pattern and is no odds against chance.
 
-[The list, person by person](tables/the_list.tsv) has a code for each person and no names. The order of the blocks is ours, read off the gifts. Nobody's printed list was found.
+**The last block is an ordinary package.** Since July 1, 46 people in the state's file gave the state party $4,000 or more and the governor and the lieutenant governor $1,000 each. Eight of the 46 are among our 17. In all of 2026 it was 127 people. That counts a person by last name and the first three letters of the first name. If the ZIP code has to agree, too, it is 40 and 104. So the last block says little by itself, and two of the 17, L and P, gave nothing else on the list. Without it, 15 people and three blocks make 45 choices, and 44 of them are the whole block or nothing. For the first 16 names we found no such package: nobody else reached more than five.
+
+[The list, person by person](tables/the_list.tsv) has a code for each person and no names. The order of the blocks is ours, read off the gifts. On card 3 the party money stands on top, so the first block and the last block are in two pieces there. Nobody's printed list was found.
 
 **The arithmetic.** $5,000 over 16 names is $312.50 each. $10,000 over 16 names would be $625 each, but [chapter 55, section 7A](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVIII/Chapter55/Section7A) allows a person only $500 a year to a committee such as the two funds. With $500 for each fund, $9,000 is left for 14 lawmakers. In whole cents that is ten times $642.86 and four times $642.85, and that is what the two people gave.
 
@@ -124,7 +128,7 @@ We went through every workplace printed in the state's 446,950 gifts from indivi
 
 **Forms can do this.** Some donation forms list several recipients and divide one amount equally among them, as the [Federal Election Commission described in 2014](https://www.fec.gov/updates/ao-2014-13-contributions-earmarked-for-multiple-committees). No paper here shows that such a form was used, or which one.
 
-**Outside the list: six gifts, $6,000.** Four gifts of $1,000 went to Carole Fiola in November, one of them from the 18th person. One went to Burhan Azeem on August 3. One was a second gift to Spilka on December 16.
+**Outside the list: six gifts, $6,000.** Four gifts of $1,000 went to Carole Fiola in November, one of them from the 18th person. One went to Burhan Azeem on August 3. One was a second gift to Spilka on December 16. Card 3 ends on November 14 and leaves these six out, card 2 has all but the one to Azeem.
 
 ## 2. Nobody else gave this way in those months
 

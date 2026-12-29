@@ -116,6 +116,7 @@ def check(args):
     equal((sum(D(r['dollars']) for r in listed), sum(D(r['dollars']) for r in listed if r['receiver'] in four), sum(D(r['dollars']) for r in listed if r['day_of_deposit'] > '2026-09-01')), (D('206357.14'), D('32964.23'), D('64928.58')), 'the primary')
     equal([sum(int(r['gifts_from_people_at_anthropic']) for r in q if r['day_of_deposit'] == d) for d in ('2026-08-07', '2026-08-10', '2026-08-12')], [3, 12, 93], 'first days')
     equal(sum(all(D(r[n]) > 0 for n in names[u:w]) or not any(D(r[n]) > 0 for n in names[u:w]) for r in a for u, w in ((0, 6), (6, 11), (11, 16), (16, 19))), 67, '67 of 68')
+    equal((sum(any(D(r[n]) > 0 for n in names[:16]) for r in a), sum(all(D(r[n]) > 0 for n in names[u:w]) or not any(D(r[n]) > 0 for n in names[u:w]) for r in a if any(D(r[n]) > 0 for n in names[:16]) for u, w in ((0, 6), (6, 11), (11, 16)))), (15, 44), '44 of 45')
     # the letters, the newcomers, who handled the rules
     lt, hand, steps = table('the_letters'), table('who_handled_the_ai_rules'), table('the_ai_rules_step_by_step')
     equal([r['letter'] for r in lt], list('ABCDEFGHIJKLMNOPQR'), 'letters')
@@ -131,10 +132,14 @@ def check(args):
     for r in hand:
         v = [q for q in g if q['receiver'] == r['lawmaker']]
         equal((len(v), sum((D(q['dollars']) for q in v), D(0))), (int(r['gifts_from_people_at_anthropic']), D(r['dollars'])), r['lawmaker'])
+    sheet = {(r['giver'], n): D(r[n]) for r in a for n in names if D(r[n])}
+    drawn = {(q['giver'], q['receiver']): D(q['dollars']) for q in g if q['receiver'] in names and q['day_of_deposit'] <= '2026-11-14'}
+    equal((len(sheet), sum(sheet.values()), drawn), (213, D('205357.14'), sheet), 'every cell of the order sheet')
+    equal(len([q for q in g if q['receiver'] != 'Burhan Azeem']), 218, 'every dot of card 2')
     dem = [r for r in hand if r['party'] == 'Democrat']
     paid = {r['lawmaker'] for r in dem if D(r['dollars'])}
-    equal((len(dem), len(paid), sum(D(r['dollars']) for r in dem), len(hand)), (16, 11, D('107410.74'), 18), 'who handled the rules')
-    equal({last(n) for n in lawmakers + ['Carole Fiola']} - {last(n) for n in paid}, {'brownsberger', 'cusack', 'lawn', 'oday'}, 'the four others')
+    equal((len(dem), len(paid), sum(D(r['dollars']) for r in dem), len(hand)), (20, 12, D('116651.79'), 24), 'who handled the rules')
+    equal({last(n) for n in lawmakers + ['Carole Fiola']} - {last(n) for n in paid}, {'brownsberger', 'lawn', 'oday'}, 'the three others')
     for r in rows(ROOT/'sources.tsv'):
         if r['file'].endswith('.tsv'):
             equal(digest(T/r['file']), r['sha256'], r['file'])
@@ -160,10 +165,15 @@ def check(args):
                             ('S.3178', 's3178_text.txt', ['Michael J. Rodrigues', 'There shall be a special commission to review and assess emerging']), ('S.3224', 'rush_amendment_471_s3224.txt', []), ('S.3228', 's3228_text.txt', [])):
             text = flat(f)
             for r in steps:
-                if r['bill'] == n and r['the_word_frontier']:
+                if r['bill'] == n and r['the_word_frontier'] and not r['signed_or_recorded'].startswith('amendments 166'):
                     equal((text.lower().count('frontier'), text.lower().count('catastrophic')), (int(r['the_word_frontier']), int(r['the_word_catastrophic'])), n)
             for w in words:
                 require(w in text, n + ': ' + w)
+        for n, w in (('52', 'Messrs. Keenan and Montigny move'), ('53', 'Messrs. Keenan, Eldridge and Montigny move'), ('353', "Messrs. Tarr and O'Connor move")):
+            require(w in read(f'senate_amendment_{n}_s3178.html'), 'amendment ' + n)
+        one = read('house_amendment_166_h5562.html')
+        require('Mr. Cusack of Braintree moves to amend' in one and 'Representative: Francisco E. Paulino' in one and one.lower().count('frontier') == 197 and 'annually retain a third party' in one, 'amendment 166')
+        require('166' in read('house_amendment_D_h5562.html') and 'frontier' not in read('house_amendment_D_h5562.html').lower(), 'consolidated amendment D')
         require('7/2/2026' in read('h5527_history.html') and 'referred to the committee on Bonding, Capital Expenditures and State Assets' in read('h5527_history.html'), 'the history of H.5527')
         require('Rodrigues' not in read('globe_20260828.html'), 'the Globe without Rodrigues')
         people = {}
@@ -173,7 +183,7 @@ def check(args):
                 if i:
                     people[i[1].upper()] = 'Democrat' in re.sub('<[^>]+>', ' ', tr)
         ring = {x.upper() for n in ('J33', 'J12', 'J32', 'H34', 'S30') for x in re.findall(r'/Legislators/Profile/(\w+)', (args.papers/f'committee_{n}.html').read_text(encoding='utf-8', errors='replace'))}
-        equal((sum(people.values()), sum(people.values())-len(dem), len({x for x in ring if people.get(x)})), (166, 150, 68), 'Democrats in the legislature')
+        equal((sum(people.values()), sum(people.values())-len(dem), len({x for x in ring if people.get(x)})), (166, 146, 68), 'Democrats in the legislature')
         print('Papers match.')
     if args.archive:
         recount(args.archive, g, set(sixteen), x, require)
@@ -185,7 +195,7 @@ def check(args):
     equal(page.splitlines()[0], '# ' + ' '.join(draw_card.title), 'headline')
     require('It looks coordinated' in page and 'No record found says who made a list' in page, 'the conclusion and its limit')
     require(len((ROOT/'ALT.txt').read_text(encoding='utf-8')) < 1800 and limits.startswith('# What this page does not show\n'), 'ALT or limits')
-    require('leading part in the rules | 16 | **11** |' in page and '| 150 | 4 |' in page and '55 gifts, $49,000' in page, 'the two shares and the newcomers on the page')
+    require('leading part in the rules | 20 | **12** |' in page and '| 146 | 3 |' in page and '55 gifts, $49,000' in page, 'the two shares and the newcomers on the page')
     for link in re.findall(r'\]\((?!https:)([^)#]+)[^)]*\)', page + limits):
         require((ROOT/link).is_file(), 'local link ' + link)
     for name, im in {**draw_card.render(), **draw_boxes.render(), **draw_list.render()}.items():

@@ -6,6 +6,8 @@ No paper found names a list, an author of it, a form, an adviser or a request. W
 
 The order of the names and the four blocks are ours. They follow from who gave to whom, and nobody printed them. A person who gives the legal maximum to a group of leaders may come to the same round sum as another person without knowing about it. What this can't explain easily is three sums split evenly over the same 16 names.
 
+**The state party, Healey and Driscoll together prove no list.** Many people give all three the maximum or nearly so, 46 since July 1 and 127 in 2026. Of the five who came in September, P gave only this block and Q only the first six names.
+
 The Federal Election Commission's text of 2014 describes one donation service. The card gifts here can have come through that service, another one or the campaigns' own pages. The state's file doesn't say.
 
 ## What "it looks coordinated" means
@@ -19,13 +21,15 @@ It means that the people who gave seem to have acted together, from one list. It
 We set the parts after seeing the gifts. Another choice gives another share:
 
 - **All members of the committees.** 68 Democrats sit on the five committees that recommended a bill with the rules or took them out, by the rosters of December 29. Nine of them got money.
-- **The scheduling committee.** The House's committee on Steering, Policy and Scheduling had H.5527 for two days and put it on the calendar. Its chair, Kevin Honan, isn't in our 16 and got nothing.
+- **The scheduling committee.** The House's committee on Steering, Policy and Scheduling had H.5527 for two days and put it on the calendar. Its chair, Kevin Honan, isn't among our 20 and got nothing.
+- **Small amendments.** Keenan, Eldridge and Montigny moved to add a few words to the meaning of "catastrophic risk" (amendments 52 and 53), and the Senate rejected both. Without these two amendments it is 12 of 18.
+- **The chatbots.** Amendment 526 of Montigny, Tarr and Pavel Payano puts a chapter 93N on chatbots behind the AI chapter, 93M, and the Senate adopted it. It doesn't touch the rules for frontier models, so it doesn't make a part here. Payano, a Democrat, got nothing.
 - **Other AI proposals.** Senator Dylan Fernandes moved amendment 183, which the Senate rejected. It is about computer monitoring of workers and automated decisions and has no word on frontier models. Fernandes got nothing. H.77 of Farley-Bouvier is about AI at work, too, and 26 others signed it, Collins among them.
 - **Votes.** The House passed its bill 148 to 2. The Senate adopted the audits after remarks, and no roll call on them is in the journal. So everybody else had a vote, too.
 
 The chairs are those of the rosters of December 29, 2026. Moore, Fiola, Michlewitz and Rodrigues signed the reports. For the committee of Finn and Cronin the bill's history has the recommendation and no name.
 
-A box on the card says what a lawmaker did. It doesn't say that a gift was for it. The boxed gifts came in the same waves as the pale ones.
+A red name on the cards says that this person had a part, and the small words say which. They don't say that a gift was for it. The gifts to the red names came in the same waves as the gifts to the gray ones. The governor is red and doesn't count among the 20 lawmakers. The gray words under the other names are their posts.
 
 ## What the September gifts show
 

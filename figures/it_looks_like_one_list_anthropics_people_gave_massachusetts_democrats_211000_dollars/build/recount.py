@@ -82,6 +82,16 @@ def recount(archive, gifts, sixteen, reach, check):
             check(c[int(r['how_many_of_the_16_a_person_gave_to'])] == int(r[column]), column)
 
 
+    party = ('Democratic State Committee', 'Maura T. Healey', 'Kimberley Driscoll')
+    for first, people in (('2026-07-01', 46), ('2026-01-01', 127)):
+        gave = defaultdict(Counter)
+        for x in items:
+            if receiver(x) in party and first <= day(x['Date']) <= '2026-12-28':
+                gave[letters(x['Name']), letters(x['First_Name'])[:3]][receiver(x)] += money(x)
+        block = {k for k, c in gave.items() if c[party[0]] >= 4000 and c[party[1]] >= 1000 and c[party[2]] >= 1000}
+        check((len(block), len(block & mine)) == (people, 8), f'the ordinary package {len(block)} {len(block & mine)}')
+
+
 LEAVE = re.compile(r'^(retired|selfemploy|self$|none|na$|notemploy|homemaker|unemploy|informationreq|requested|student|disabled|attorney$|commonwealthma|statema|city|town)')
 
 
