@@ -23,8 +23,11 @@ def check(papers,archive):
     need("another $20 million on July 21. It says that its money can't be used to influence elections. No filing says whose money paid for the ads." in page,'the two announcements')
     older=table('older_reports_2023_2024')
     need(len(older)==21 and sum(int(r['entries of people']) for r in older)==635 and all(r['of the eight companies']=='0' for r in older) and not {r['report'] for r in older}&{r['report'] for r in reports},'older reports')
+    left=table('openai_entries_left_out')
+    need(len(left)==19 and total(left)==38209 and sum(r['another_version_of_the_same_entry_names_another_employer']=='yes' for r in left)==15 and all(r['another_report_names_another_employer_for_the_same_giver']=='yes' for r in left),'entries left out')
+    need(page.splitlines()[0]=="# Anthropic's people gave Pete Ricketts $0. After the chip bill: $234,500.",'headline')
     need(total(gifts)==234500,'gift total differs')
-    need(len(all_rows)==54 and len(gifts)==20 and len(companies)==8,'row count')
+    need(len(all_rows)==35 and len(gifts)==20 and len(companies)==7,'row count')
     need(len(reports)==57 and len({r['id'] for r in reports})==6,'report count')
     ids={r['report'] for r in reports}
     need(sum(D(r['receipts_line_16'] or 0) for r in reports if r['start']>='20250101')==D('15591169.87'),'campaign total')
@@ -76,7 +79,7 @@ def check(papers,archive):
         filename=r['file']
         if filename.endswith('.tsv'):
             need(digest(T/filename)==r['sha256'],'changed '+filename)
-        if papers and filename not in ('reports.tsv','senate_and_dates.tsv','broader_receipts.tsv','older_reports_2023_2024.tsv'):
+        if papers and filename not in ('reports.tsv','senate_and_dates.tsv','broader_receipts.tsv','older_reports_2023_2024.tsv','openai_entries_left_out.tsv','all_companies_by_day.tsv','other_companies.tsv'):
             need(digest(papers/filename)==r['sha256'],'paper '+filename)
     if papers:
         need(extract(papers)==(T/'senate_and_dates.tsv').read_text(),'source extraction')
@@ -87,7 +90,7 @@ def check(papers,archive):
     for file,expected in pictures():
         with Image.open(ROOT/file) as actual:
             need(actual.size==expected.size and actual.mode==expected.mode and not ImageChops.difference(actual,expected).getbbox(),file)
-    print('54 entries, 13 people listing Anthropic, 200500 + 34000 = 234500, received 101500')
+    print('35 entries, 13 people listing Anthropic, 200500 + 34000 = 234500, received 101500')
     print('count: PASS')
 
 if __name__=='__main__':

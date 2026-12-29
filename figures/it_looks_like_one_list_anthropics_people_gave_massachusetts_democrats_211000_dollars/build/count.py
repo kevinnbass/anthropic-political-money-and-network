@@ -1,0 +1,146 @@
+"""Check the list, the split, every table, the page and all image pixels."""
+import argparse
+import hashlib
+import math
+import re
+import sys
+from collections import Counter, defaultdict
+from decimal import Decimal as D
+from pathlib import Path
+from PIL import Image, ImageChops
+
+sys.dont_write_bytecode = True
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from evidence import ROOT, T, rows, table, digest, require
+from recount import recount
+
+FUNDS = ('Committee for a Democratic Senate Pol Action Comm.', 'House Victory Fund Political Action Committee')
+PARTY = 'Democratic State Committee'
+
+
+def equal(a, b, what):
+    require(a == b, what + ' differs: ' + str(a)[:80] + ' / ' + str(b)[:80])
+
+
+def check(args):
+    g, a, b, s, x, m, k, e = [table(n) for n in ('every_gift_since_july_31', 'the_list', 'who_got_it', 'the_negotiators', 'the_sixteen_and_everybody_else',
+                                                'the_legal_maximum', 'leaders_and_chairs', 'before_july_31')]
+    page, limits = [(ROOT/n).read_text(encoding='utf-8') for n in ('README.md', 'LIMITS.md')]
+    names = list(a[0])[1:20]
+    sixteen, lawmakers = names[:16], [n for n in names[:16] if n not in FUNDS]
+    equal((len(g), len({r['giver'] for r in g}), len({r['receiver'] for r in g}), sum(D(r['dollars']) for r in g)), (219, 18, 21, D('211357.14')), 'the count')
+    require(all('2026-07-31' <= r['day_of_deposit'] <= '2026-12-28' for r in g), 'days')
+    why = Counter(r['why_it_counts'] for r in g)
+    equal((sorted(why.values()), sum(D(r['dollars']) for r in g if r['why_it_counts'].startswith('same name'))), ([2, 8, 209], D('6598.22')), 'why it counts')
+    require({r['receiver'] for r in g if r['why_it_counts'].startswith('same name')} == {"James O'Day"}, 'inferred gifts only at one campaign')
+    # the legal maximum
+    limit = {r['receiver']: D(r['most_that_one_person_may_give_in_a_year']) for r in m}
+    equal(limit, {n: D(5000) if n == PARTY else D(500) if n in FUNDS else D(1000) for n in names}, 'maximum')
+    equal([sum(limit[n] for n in names[p:q]) for p, q in ((0, 6), (6, 11), (11, 16), (16, 19), (0, 19))], [5000, 5000, 5000, 7000, 22000], 'maximum of the blocks')
+    # the list, built again from the gifts
+    per = defaultdict(list)
+    for r in g:
+        per[r['giver']].append(r)
+    equal({r['giver'] for r in a}, {c for c in per if any(r['receiver'] in names for r in per[c])}, 'people on the list')
+    kinds = Counter()
+    left = []
+    for r in a:
+        first, rest = {}, []
+        for q in sorted(per[r['giver']], key=lambda q: q['day_of_deposit']):
+            if q['receiver'] in names and q['receiver'] not in first:
+                first[q['receiver']] = D(q['dollars'])
+            else:
+                rest.append(q)
+        left += rest
+        for n in names:
+            equal(D(r[n]), first.get(n, D(0)), 'cell')
+        equal((int(r['names']), D(r['dollars_to_these'])), (len(first), sum(first.values())), 'row')
+        blocks = tuple(any(n in first for n in names[p:q]) for p, q in ((0, 6), (6, 11), (11, 16), (16, 19)))
+        gaps = [n for p, q in ((0, 6), (6, 11), (11, 16), (16, 19)) if any(n in first for n in names[p:q]) for n in names[p:q] if n not in first]
+        kinds[blocks, int(r['names']), str(sum(first.values())), len(gaps), all(v == limit[n] for n, v in first.items())] += 1
+    equal(kinds, Counter({((True,)*4, 19, '22000.00', 0, True): 5, ((True, True, True, False), 16, '10000.00', 0, False): 2,
+                          ((True, True, True, False), 16, '5000.00', 0, False): 1, ((True, True, True, False), 15, '9357.14', 1, False): 1,
+                          ((True, True, False, False), 11, '10000.00', 0, True): 2, ((True, False, False, True), 9, '12000.00', 0, True): 1,
+                          ((True, False, False, False), 6, '5000.00', 0, True): 3, ((False, False, False, True), 3, '7000.00', 0, True): 2}), 'whole blocks')
+    left += [q for c in per if c not in {r['giver'] for r in a} for q in per[c]]
+    equal(Counter((q['receiver'], q['dollars']) for q in left), Counter({('Carole Fiola', '1000.00'): 4, ('Burhan Azeem', '1000.00'): 1, ('Karen Spilka', '1000.00'): 1}), 'outside the list')
+    # the split, done again
+    equal(D(5000)/16, D('312.5'), 'split of 5,000')
+    low, extra = divmod((10000-2*500)*100, 14)
+    parts = Counter({f'{(low+1)/100:.2f}': extra, f'{low/100:.2f}': 14-extra, '500.00': 2})
+    equal(parts, Counter({'642.86': 10, '642.85': 4, '500.00': 2}), 'split of 10,000')
+    equal(sum(Counter(r[n] for n in sixteen) == parts for r in a), 2, 'two people with that split')
+    less = [tuple(n for n in sixteen if r[n] == '642.85') for r in a if '642.85' in r.values()]
+    equal((len(less), set(less)), (3, {('Michael Rush', 'William N. Brownsberger', 'Mark James Cusack', 'Nicholas P. Collins')}), 'the same four names with a cent less')
+    equal(math.comb(14, 4), 1001, 'ways to draw four of 14')
+    equal(sum(all(r[n] == '312.50' for n in sixteen) for r in a), 1, 'one person with the other')
+    # receivers, negotiators, reach, posts
+    for r in b:
+        v = [q for q in g if q['receiver'] == r['receiver']]
+        equal((len(v), len({q['giver'] for q in v}), sum(D(q['dollars']) for q in v), min(q['day_of_deposit'] for q in v), max(q['day_of_deposit'] for q in v)),
+              (int(r['gifts']), int(r['givers']), D(r['dollars']), r['first_day'], r['last_day']), r['receiver'])
+    equal({r['receiver'] for r in b}, {q['receiver'] for q in g}, 'receivers')
+    company = [c for c in s[0] if c.startswith('people_at_')]
+    for r in s:
+        equal(D(r[company[0]]), sum((D(q['dollars']) for q in g if q['receiver'] == r['negotiator']), D(0)), r['negotiator'])
+        require(all(D(r[c]) == 0 for c in company[1:]) and len(company) == 6, 'five other companies')
+    equal(sum(D(r[company[0]]) for r in s), D('39723.24'), 'the six')
+    require(not {r['receiver'] for r in e} & {r['negotiator'] for r in s} and max(r['day'] for r in e) < '2026-07-31', 'before July 31')
+    own = Counter(sum(D(r[n]) > 0 for n in sixteen) for r in a)
+    col = list(x[0])
+    for r in x:
+        equal(int(r[col[1]]), own[int(r[col[0]])], 'reach')
+    equal((sum(int(r[col[2]]) for r in x), max(int(r[col[0]]) for r in x if int(r[col[2]]))), (2294, 5), 'everybody else')
+    equal([(int(r[col[0]]), int(r[col[3]])) for r in x if int(r[col[3]])][:2], [(12, 1), (11, 7)], 'earlier in the year')
+    equal((len(k), Counter((r['party'], r['on_the_list']) for r in k)), (96, Counter({('Democrat', 'yes'): 14, ('Democrat', 'no'): 72, ('Republican', 'no'): 10})), 'posts')
+    equal([r['lawmaker'] for r in k if r['on_the_list'] == 'no' and r['money_from_people_at_anthropic_since_july_31'] == 'yes'], ['Carole Fiola'], 'one other')
+    require(all(r['in_the_leadership'] == 'yes' or r['chair_of_a_committee'] == 'yes' for r in k), 'a post')
+    last = lambda n: re.sub('[^a-z]', '', n.split()[-1].lower())
+    equal({last(n) for n in lawmakers}, {last(r['lawmaker']) for r in k if r['on_the_list'] == 'yes'}, 'the 14')
+    v = [q for q in g if q['day_of_deposit'] == '2026-08-12']
+    equal((len(v), len({q['giver'] for q in v}), sum(D(q['dollars']) for q in v)), (93, 10, D('73357.10')), 'August 12')
+    print('219 gifts, 18 people, 21 receivers, $211,357.14. 17 people in whole blocks of one list, one gift missing.')
+    for r in rows(ROOT/'sources.tsv'):
+        if r['file'].endswith('.tsv'):
+            equal(digest(T/r['file']), r['sha256'], r['file'])
+        elif args.papers and r['file'] and not r['file'].endswith('.zip'):
+            equal(digest(args.papers/r['file']), r['sha256'], r['file'])
+        elif args.archive and r['file'].endswith('.zip'):
+            equal(digest(args.archive), r['sha256'], r['file'])
+    equal({r['file'] for r in rows(ROOT/'sources.tsv') if r['file'].endswith('.tsv')}, {p.name for p in T.glob('*.tsv')}, 'table list')
+    if args.papers:
+        read = lambda n: ' '.join(re.sub('<[^>]*>', ' ', (args.papers/n).read_text(encoding='utf-8', errors='replace')).split())
+        for n, words in {'mgl55_7A.html': ['shall not exceed the sum of $1,000 in a calendar year', 'the sum of five thousand dollars', 'the sum of five hundred dollars'],
+                         'fec_ao.html': ['divided equally among all of the committees listed on the form'], 'ocpf_970cmr1.txt': ['deemed to take place on the day the funds are received'],
+                         'globe_20260828.html': ['the same amounts on the same days to the same candidates', 'are personal and not company-directed'],
+                         'senate_journal_july_23.txt': ['Messrs. Rush, Moore, Lewis, Mark, Montigny and Collins and Ms. Edwards moved 471']}.items():
+            for w in words:
+                require(w in read(n), n + ': ' + w)
+        print('Papers match.')
+    if args.archive:
+        recount(args.archive, g, set(sixteen), x, require)
+        print("The state's file gives the same people, gifts, days of deposit and everybody else.")
+    import draw_card
+    equal(page.splitlines()[0], '# ' + ' '.join(draw_card.title), 'headline')
+    require(len((ROOT/'ALT.txt').read_text(encoding='utf-8')) < 1000 and limits.startswith('# What this page does not show\n'), 'ALT or limits')
+    for link in re.findall(r'\]\((?!https:)([^)#]+)[^)]*\)', page + limits):
+        require((ROOT/link).is_file(), 'local link ' + link)
+    for name, im in draw_card.render().items():
+        with Image.open(ROOT/name) as saved:
+            require(saved.size == im.size and ImageChops.difference(saved.convert('RGB'), im).getbbox() is None, 'Image differs: ' + name)
+    for line in (ROOT/'MANIFEST.sha256').read_text().splitlines():
+        h, n = line.split('  ', 1)
+        equal(hashlib.sha256((ROOT/n).read_bytes()).hexdigest(), h, n)
+    print('Card, previews and manifest match.')
+    print('count: PASS')
+
+
+if __name__ == '__main__':
+    p = argparse.ArgumentParser()
+    p.add_argument('--check', action='store_true')
+    p.add_argument('--papers', type=Path)
+    p.add_argument('--archive', type=Path)
+    try:
+        check(p.parse_args())
+    except (ValueError, KeyError, ArithmeticError) as exc:
+        sys.exit('count: FAIL — ' + str(exc))

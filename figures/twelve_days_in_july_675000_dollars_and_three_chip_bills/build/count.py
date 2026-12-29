@@ -248,16 +248,19 @@ def copy_check(page,limits,alt,words):
     require(record[9]['day']=='2026-06-24' and record[-1]['day']=='2026-11-04','Digest and release dates')
     required=[
         "July 13 to 24, 2026. In those weeks senators were trying to put three chip control bills into the Senate's defense bill.",
-        'June 24: all three chip bills filed as amendments. July 13: two of them filed again, the first $156,500 comes in. July 14: Wicker files one amendment with all three.',
-        'July 14: Wicker files an amendment with the three chip bills',
-        "Scott also chaired the NRSC · The party's Senate campaign fund got $210,393 through joint funds.",
-        'their own committees, January 2025 to July 12, 2026',
-        "Wicker isn't on the ballot until 2030.",
-        '11 gifts from six people, four of them list Anthropic.',
-        'Nine times the usual',
-        'The usual is the middle one of the 172 twelve-day spans from April to September 2026.',
-        "Joint funds took in $630,893 of it.",
-        "The trail for $59,500 ends at Tim Scott's joint fund.",
+        'The 12 days, gift by gift', '$674,893 from 20 people',
+        'One rust dot per gift from a person at Anthropic. Area shows dollars.',
+        'July 13 Two chip bills filed again as amendments July 14 Wicker files one amendment with all three',
+        'Joint funds took in $630,893 The first $156,500 came in on July 13.',
+        'Cotton Majority Committee Tom Cotton’s joint fund $50,000',
+        'The biggest 12 days since January 2025', 'One bar is 12 days, 57 bars in a row',
+        'Where the gifts of July 13 to 24 landed',
+        'Before · January 2025 to July 12, 2026',
+        "Tim Scott's fund Banking chairman $0 before $59,500",
+        'Roger Wicker Armed Services chairman $0 before $37,000',
+        "Wicker's came all on July 23. Not on the ballot until 2030.",
+        'Nine times the usual', 'Median of 172 spans of 12 days, April to September 2026',
+        'Congressional Record · July 14, 2026 · S3961, S3994',
         "Jan 13, 2025 – Jul 12, 2026",
         "These are gifts of people who list Anthropic as their employer, their own money, and legal.",
         "The 12 days were picked after the gifts had been counted.",
@@ -267,23 +270,26 @@ def copy_check(page,limits,alt,words):
     require(all(x in limits for x in ('January 13, 2025','October 29','$5,000 July 15','$7,000 on October','entries totaling $8,500')),'limits evidence')
     require('$670,700' in limits and '$64,300' in limits,'date definitions')
     for line in required:require(line in words,'card wording '+line[:30])
-    require('All of the 18 months before: $735,000' in words and 'July 13 to 24, 2026 · 20 people' in words,'period and group')
+    require('All of the 18 months before: $735,000' in words and 'Jul 13–24 $674,893' in words,'period and group')
     require('Public First Action' not in words and not any(t in words for t in
             ['July 13 in '+'the table','Un'+'traced','$463,623','1.6 times','marked for the election']),'card exclusions')
     copy=' '.join([page,limits,alt,words])
     for v in [666_393,121_000,292_500,77_000,468_000,666_000,198_393,656_893]:
         require(not re.search(r'(?<![0-9])'+str(v)+r'(?![0-9])',copy.replace(',','')),'retired amount '+str(v))
-    for old in ('nothing '+'unusual','a new '+'text for the','Anthropic '+'gave','$50'+',000','unpublished','draft',
+    for old in ('nothing '+'unusual','a new '+'text for the','Anthropic '+'gave','unpublished','draft',
                 '8.'+'9 times','un'+'traced','gross receipts differ','not found |'):
         require(old.lower() not in copy.lower(),'retired wording')
-    for v in (675000,674893,735000,59500,37000,22000,15000,36000,15250,156500,147900,210393,
-              31000,630893,44000,25500,89000,74500,64350,172000,14000):
+    require(words.count('$50,000')==1 and alt.count('$50,000')==1 and "Cotton’s $50,000" in alt and
+            '$50,000' not in page+limits,'Cotton joint fund only')
+    require(not re.search(r'\b[GW]\d{2,3}\b',words+alt),'giver code')
+    for v in (675000,674893,735000,59500,37000,22000,15000,156500,210393,
+              31000,630893,44000,25500,89000,74500,64350,172000,361000,226432):
         require(f'${v:,}' in words and f'${v:,}' in page,'missing amount '+str(v))
-    for v in (93712,194893,304500,470393,71100,463623,9500,12000,361000,226432,10500,665393,75000):
+    for v in (36000,15250,147900,14000,93712,194893,304500,470393,71100,463623,9500,12000,10500,665393,75000):
         require(f'${v:,}' in page,'page amount '+str(v))
     for v in (674893,630893,44000,156500,210393,31000):
         require(f'${v:,}' in alt,'alt amount '+str(v))
-    require('9.1×' in words and '2.7×' in words and '9.1 times' in alt and '2.7 for Democrats' in alt,'comparisons')
+    require('9.1×' in words and '2.7×' in words and '1.6×' in words and '9.1 times' in alt and '2.7 for Democrats' in alt,'comparisons')
     require(page.index('$156,500')<page.index('July 14'),'date sequence')
     for text in ('$674,892.55','$156,500','$114,000','$42,500','Where the money landed','by where it landed','by the fund that took the gift in',
         '5 percent','all other people gave it $15,250 directly','Two traders accounted for $14,000 on July 16',
@@ -315,27 +321,49 @@ def pictures(page,limits,alt):
     words=' '.join(' '.join(art.labels).split())
     require(words.startswith(art.headline+' '+art.subtitle) and page.startswith('# '+art.headline+'\n') and art.subtitle in page,'headings')
     copy_check(page,limits,alt,words)
-    require(len(art.bars)==57 and len(art.dots)==18 and len(art.pairs)==4,'marks')
+    require(len(art.bars)==57 and len(art.dots)==49 and len(words.split())<528,'mark or word count')
+    require(min(s for box,t,s in art.boxes)>=42,'type size')
     rgb=ImageColor.getrgb
-    require(len({art.PARTY,art.BAR,art.GRAY})==3,'party color')
+    require(art.RUST!=art.GRAY,'peak color')
     for i,(x,y,c) in enumerate(art.bars):
         r=art.blocks[i]
-        h=round(int(r[art.total])/550)
-        hot=r['first_day']==START
-        require(c==(art.BAR if hot else art.GRAY) and x==282+i*46 and y==1950-h,'scale')
-        split=y+(round(210393/550) if hot else 0)
-        require(all(im.getpixel((x,k))==rgb(art.PARTY if k<split else c) for k in range(y,1950))
-                and im.getpixel((x,y-1)) not in (rgb(c),rgb(art.PARTY)),'bar pixels')
-    for (x,y,h,c),r in zip(art.dots,art.people,strict=True):
-        offset=(date.fromisoformat(r['day'])-date(2026,7,1)).days
-        require(x==113+round(1514*offset/91) and h==round(17*(float(r['dollars'])/3500)**0.5)
-                and c==(art.BAR if r['day']==DAY else art.GRAY) and im.getpixel((x,y+h//2))==rgb(c),'quarter dot')
-    for i,((x,y,w,c),v) in enumerate(zip(art.pairs,[74500,674893,64350,172000],strict=True)):
-        split=w-(round(w*210393/v) if i==1 else 0)
-        require(x==2050 and w==round(440*v/674893) and c==(art.BAR if i%2 else art.GRAY) and
-                all(im.getpixel((x+j,y+12))==rgb(c if j<split else art.PARTY) for j in range(w)),'shared scale')
+        v=int(r[art.total])
+        h=max(1,round(280*v/674893)) if v else 0
+        require(c==(art.RUST if r['first_day']==START else art.GRAY)
+                and x==114+i*42 and y==2620-h,'block scale')
+        require(all(im.getpixel((x,k))==rgb(c) for k in range(y,2620))
+                and im.getpixel((x,y-1))!=rgb(c),'bar pixels')
+    for v in sorted((int(r[art.total]) for r in art.blocks),reverse=True)[:5]:
+        require(f'${v:,}' in words,'top five amounts')
+    # Reconcile by filing line, not unique public fields. Some receipts have identical fields.
+    g=table('the_12')
+    require(sorted(i for i,*_ in art.dots)==list(range(len(g))),'missing or doubled dot')
+    committees=['C00897918','C00776526','C00774703','C00609255','C00443218','C00492785']
+    row_totals=[Decimal(0)]*len(committees)
+    for i,row,x,y,r in art.dots:
+        gift=g[i]
+        cid=gift['committee_id']
+        expected=4 if cid=='C00368696' else committees.index(cid)
+        day=(date.fromisoformat(gift['day'])-date.fromisoformat(START)).days
+        left=870+138*day
+        top=904+sum(art.HEIGHTS[:expected])
+        require(row==expected and left<x-r<x+r<left+138 and top<y-r<y+r<top+art.HEIGHTS[row],
+                'date or fund on receipt '+str(i+1))
+        value=Decimal(gift['dollars'])
+        row_totals[row]+=value
+        require(abs(r*r-49*float(value)/1000)<1e-8,'dot area')
+        for dx,dy in ((0,1),(1,0),(0,-1),(-1,0)):
+            inner,outer=int(r)-4,round(r)+3
+            require(im.getpixel((x+inner*dx,y+inner*dy))==rgb(art.RUST)
+                    and im.getpixel((x+outer*dx,y+outer*dy))!=rgb(art.RUST),'dot pixels')
+    require(row_totals==art.totals and sum(row_totals)==Decimal('674892.55'),'six exact totals')
+    for value in row_totals:
+        require(f'${round(value):,}' in art.labels,'missing row label')
+    for r in table('the_usual'):
+        _,normal,observed,ratio=r.values()
+        require(f'${int(normal):,} ${int(observed):,} {ratio}×' in words,'comparison line')
     art.compare(im)
-    print('Checked page wording, chart scales, party shares, 18 dots, layout and all three images.')
+    print('Checked 49 dated dots, six sums, 57 bars, three comparisons, wording, layout and all three images.')
 
 def check(args):
     camp,expected=receipts()
@@ -375,7 +403,7 @@ def check(args):
 
 INDEX='6883e87491ced44cbef4b5c9af59bb7811a0a4f8a9616c2d3133b2a539db36d0'
 POST='f00ddcc4aa30e536b0ddf7adac816ffee3e8dd5e99cbd01bfe1aeb473c291141'
-REVIEW={'README.md': '1c1508d3460f24eeecbc9dea5a0b36757d616efda2078a0698984fb9953545ee', 'LIMITS.md': '6d43ada502d96faddac890a33e03ddba041aad996d1a7371c60349e0421b207e', 'ALT.txt': '4e39d4b93ad01d28d3dfd0b7b040821a12f1b29b182f8270f7807450a139f504', 'tables/record.tsv': '88c14674c876630c3e10155a9f2cda0080291732af18799d1c3007dff40d759b'}
+REVIEW={'README.md': '8f8c6696129a3205c3e3a8300b5c29d7e77764ee22ab767cf02471c339a56fb5', 'LIMITS.md': '6d43ada502d96faddac890a33e03ddba041aad996d1a7371c60349e0421b207e', 'ALT.txt': 'd4772fe78a5d42fbe89fa4ff21b08c7362d3e681e4caa636bad0cbb315ed8ba2', 'tables/record.tsv': '88c14674c876630c3e10155a9f2cda0080291732af18799d1c3007dff40d759b'}
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser()

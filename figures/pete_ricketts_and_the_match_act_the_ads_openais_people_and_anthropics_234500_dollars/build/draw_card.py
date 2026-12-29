@@ -9,7 +9,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from evidence import ROOT,BUILD,table,need
-W,H,L,R=3000,3680,86,2914
+W,H,L,R=3000,3392,86,2914
 paper,ink,sec,muted,rule='#faf9f5','#141413','#4a4843','#77736a','#e1dcd0'
 rust,clay,green,yellow='#9a3e20','#c8603f','#2f6b4a','#ffeb89'
 fonts=('inter.woff2','newsreader.woff2')
@@ -58,12 +58,12 @@ def draw():
     own,=table('anthropics_own_pac')
     name,bill=v['senator'],v['bill']
     last=name.split()[-1]
-    a,o,b,m,f,*zeros=[r['people_listing'] for r in other]
+    a,b,m,f,*zeros=[r['people_listing'] for r in other]
     start,end,cut=map(date.fromisoformat,(v['start'],v['end'],v['introduction']))
     sums={r['people_listing']:list(map(D,list(r.values())[2:])) for r in other}
     money=cash(total(anth))
-    text(L,108,f"{o}'s people stopped giving to {last}.",158,650,ink,True,limit=R-L)
-    text(L,269,f"{a}'s people gave {money}.",162,650,rust,True,limit=R-L)
+    text(L,108,f"{a}'s people gave {name} {cash(sums[a][0])}.",150,650,ink,True,limit=R-L)
+    text(L,272,f"After the chip bill: {money}.",156,650,rust,True,limit=R-L)
     sub="Gifts of people who list these companies as their employer, to the senator's campaign, PAC and joint funds, "
     sub+=start.strftime('%B %Y')+' to '+end.strftime('%B %-d, %Y')+'.'
     text(L,374,sub,49,490,sec,limit=R-L)
@@ -107,7 +107,7 @@ def draw():
     text(L,962,"It says that its money can't be used to influence elections. No filing says whose money paid for the ads.",44,500,sec,limit=ax-r-30-L)
     line(1006)
     text(cutx-30,1062,cut.strftime('%B %-d, %Y')+f': {last} introduces the {bill}',62,720,align='r')
-    bottoms={a:1640,o:1846,b:2116,m:2246,f:2376}
+    bottoms={a:1640,b:1900,m:2030,f:2160}
     g.line((cutx,1024,cutx,bottoms[f]),fill=ink,width=5)
     done=0
     def band(company,bottom,color,top):
@@ -131,14 +131,14 @@ def draw():
     px,py,pr=max(marks,key=lambda q:q[2])
     text(px,py-24,fmt(peak['day'],'%b. %-d'),44,620,paper,align='m')
     text(px,py+28,f"${D(peak['dollars'])/1000:.0f}K",56,700,paper,align='m')
-    for co in (o,b,m,f):
+    for co in (b,m,f):
         prev=[bottoms[k] for k in bottoms if bottoms[k]<bottoms[co]][-1]
         done+=len(band(co,bottoms[co],sec,prev))
         y=prev+48
-        w=text(L,y,('People at ' if co==o else '')+co,56,700)[2]
+        w=text(L,y,('People at ' if co==b else '')+co,56,700)[2]
         w=text(w+34,y,cash(sums[co][0])+' before the bill',56,560,sec)[2]
         if co==f:text(w+60,y,'('+', '.join(zeros)+f': {cash(sum(sum(sums[n]) for n in zeros))})',48,520,sec)
-        text(R,y,cash(sums[co][1])+(' after it' if co==o else ''),56,700,align='r')
+        text(R,y,cash(sums[co][1])+(' after it' if co==b else ''),56,700,align='r')
     need(done==len(gifts),'missing gift')
     y=bottoms[f]
     for year in range(start.year,end.year+1):
@@ -190,22 +190,17 @@ def draw():
     text(R,y1+140+2*56,cash(D(own['dollars'])),52,680,sec,align='r')
     y2=y1+140+4*56-14
     line(y2,c=ink)
-    heading(4,y2+62,'Both companies are for the bill')
+    heading(4,y2+62,f"{a}'s CEO is for the bill")
     p,q=v['quote'].split(' as part')
     lead='\u201c'+p.split('MATCH')[0]
     n=60; one='\u201c'+p+'\u2026\u201d'
     text(L,y2+140,a+"'s CEO, "+fmt(v['essay'],'%b. %-d, %Y'),46,640,rust)
     x=790
-    other_quote='\u201cWe\u2019ve also told Congress we support the Chip Security Act, the AI OVERWATCH Act, and the MATCH Act.\u201d'
-    while max(g.textlength(s,font=font(n,540,True)) for s in (one,other_quote))>R-x:n-=1
+    while g.textlength(one,font=font(n,540,True))>R-x:n-=1
     face=font(n,540,True); lo=x+g.textlength(lead,font=face)
     g.rectangle((lo-4,y2+110,lo+g.textlength('MATCH',font=face)+4,y2+168),fill=yellow)
     text(x,y2+140,one,n,540,ink,True)
-    text(L,y2+212,o+', Nov. 2026',46,640,sec)
-    lead2=other_quote.split('MATCH')[0]; lo=x+g.textlength(lead2,font=face)
-    g.rectangle((lo-4,y2+182,lo+g.textlength('MATCH',font=face)+4,y2+240),fill=yellow)
-    text(x,y2+212,other_quote,n,540,ink,True)
-    y3=y2+262
+    y3=y2+190
     line(y3,c=ink)
     text(L,y3+38,'Personal gifts, legal. No paper ties a gift to the bill. '+a+"'s people gave far more in all after April 2026.",46,640,limit=R-L)
     text(L,y3+90,last+' led another chip control bill, the '+v['earlier']+', in '+fmt(v['earlier_day'],'%B %Y')+'.',44,520,sec)

@@ -1,12 +1,12 @@
-# OpenAI's people stopped giving to Ricketts. Anthropic's people gave $234,500.
+# Anthropic's people gave Pete Ricketts $0. After the chip bill: $234,500.
 
-![A time line with one dot for each gift to Pete Ricketts and one ring for the TV ads, before and after the MATCH Act, then where the money went and what both companies say about the bill.](CARD.png)
+![A time line with one dot for each gift to Pete Ricketts and one ring for the TV ads, before and after the MATCH Act, then where the money went and what Anthropic's CEO says about the bill.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
 Gifts of people who list these companies as their employer, to the senator's campaign, PAC and joint funds, January 2023 to November 23, 2026.
 
-**People at OpenAI gave $38,209 before the bill and nothing after it. People at Anthropic gave nothing before it and $234,500 after it.** The last gift from OpenAI came on December 18, 2025, four months before the bill. No paper says why it stopped. The first two gifts from Anthropic came on May 1, 2026, $7,000 each. Eighteen days earlier, Nebraska Senator Pete Ricketts introduced the [MATCH Act](https://www.govinfo.gov/content/pkg/BILLS-119s4281is/xml/BILLS-119s4281is.xml). Section 3 would restrict exports of certain chipmaking equipment and seek matching restrictions from allied suppliers. The [Senate announcement](https://www.democrats.senate.gov/newsroom/press-releases/leader-schumer-and-senators-kim-ricketts-risch-introduce-match-act-to-level-the-global-playing-field-for-us-tech) describes the aim of keeping advanced equipment out of China.
+**People at Anthropic gave nothing before the bill and $234,500 after it.** The first two gifts from Anthropic came on May 1, 2026, $7,000 each. Eighteen days earlier, Nebraska Senator Pete Ricketts introduced the [MATCH Act](https://www.govinfo.gov/content/pkg/BILLS-119s4281is/xml/BILLS-119s4281is.xml). Section 3 would restrict exports of certain chipmaking equipment and seek matching restrictions from allied suppliers. The [Senate announcement](https://www.democrats.senate.gov/newsroom/press-releases/leader-schumer-and-senators-kim-ricketts-risch-introduce-match-act-to-level-the-global-playing-field-for-us-tech) describes the aim of keeping advanced equipment out of China.
 
 **The campaign and American Excellence PAC received $101,500 of the $234,500.** The larger figure includes money given to joint funds. No paper ties a gift to the bill.
 
@@ -18,12 +18,11 @@ Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and an
 
 ## Before the bill and after it
 
-The line marks [April 13, 2026](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4281.xml), the Senate introduction date. Each of the [54 dots](tables/all_companies_by_day.tsv) is one reported gift or share. It stands on its day, and its area is the dollars, on one scale everywhere. Dots of neighboring days are stacked. The ring for the ads has the same scale.
+The line marks [April 13, 2026](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4281.xml), the Senate introduction date. Each of the [35 dots](tables/all_companies_by_day.tsv) is one reported gift or share. It stands on its day, and its area is the dollars, on one scale everywhere. Dots of neighboring days are stacked. The ring for the ads has the same scale.
 
 | Employer group | People across both periods | Through April 12 | From April 13 |
 | --- | ---: | ---: | ---: |
 | Anthropic | 13 | $0 | $234,500 |
-| OpenAI | 11 | $38,209 | $0 |
 | Google | 7 | $23,300 | $0 |
 | Microsoft | 1 | $13,600 | $0 |
 | Meta | 2 | $5,000 | $1,000 |
@@ -31,9 +30,15 @@ The line marks [April 13, 2026](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/
 | Nvidia | 0 | $0 | $0 |
 | Apple | 0 | $0 | $0 |
 
-The only other [employer match](tables/other_companies.tsv) after April 13 was a $1,000 gift on September 23 from a person listing Meta. The last OpenAI entries were on December 18, 2025. The last Google entries were on February 18, 2026. The reports give no explanation for the gaps.
+The only other [employer match](tables/other_companies.tsv) after April 13 was a $1,000 gift on September 23 from a person listing Meta. The last Google entries were on February 18, 2026. The reports give no explanation for the gaps.
 
-The [57 FEC reports](tables/reports.tsv) for Ricketts reach November 23, 2026. The campaign series begins on January 1, 2023. For the PAC and the two joint funds that existed before 2025 we also read the [21 older reports of 2023 and 2024](tables/older_reports_2023_2024.tsv). They hold 635 entries of people, and not one lists any of the eight companies. The [limits](LIMITS.md) give the dates for each fund and the employer rules.
+The [57 FEC reports](tables/reports.tsv) for Ricketts reach November 23, 2026. The campaign series begins on January 1, 2023. For the PAC and the two joint funds that existed before 2025 we also read the [21 older reports of 2023 and 2024](tables/older_reports_2023_2024.tsv). They hold 635 entries of people, and not one lists any of these companies. The [limits](LIMITS.md) give the dates for each fund and the employer rules.
+
+## Why OpenAI isn't on this page any more
+
+An older version of this page said that people at OpenAI had given Ricketts $38,209 and then stopped. **That was wrong.** Nineteen entries in corrected reports do print "OPEN AI" as the employer. But for every one of them another report names another employer for the same giver, and in 15 of the 19 it's another version of the very same entry. The jobs next to "OPEN AI" are ones like senator, chairman and "not employed." It looks like an error in the corrected reports, and we took the entries out. [The 19 entries, by report and line](tables/openai_entries_left_out.tsv).
+
+We ran the same test on the others. In no version of any report does an entry of the 13 people at Anthropic name another employer. The entries of people at Google, Microsoft and Meta keep theirs, too.
 
 ## They were giving, just not to Ricketts
 
@@ -70,7 +75,7 @@ The [receiving accounts](tables/what_reached_the_campaign_and_the_pac.tsv) give 
 
 **An earlier route to the campaign.** From March 2 through March 6, five people made [personal gifts totaling $30,000 through the AI Policy Network's PAC](tables/through_the_ai_policy_networks_pac.tsv). The campaign called the gifts “earmarked (non-directed)” in [report 1997470](https://docquery.fec.gov/dcdev/posted/1997470.fec). On April 23 a further $5,000 went through the same PAC to American Excellence PAC. None of the six entries lists Anthropic. On [June 11](https://theaipn.org/wp-content/uploads/2026/06/AIPN-Coalition-Letter-on-MATCH-.pdf), the network joined a letter to Senators Ricketts and Kim in support of S. 4281.
 
-## Both companies are for the bill
+## Anthropic's CEO is for the bill
 
 [We Must Pace the Frontier, Part 2](https://darioamodei.com/post/we-must-pace-the-frontier-part-2) displays November 2026. The article’s date tag gives November 30. The card marks “MATCH” in yellow. The whole sentence reads
 
@@ -82,7 +87,7 @@ In December, a separate measure, [S. 6088, the Export Controls Modernization Act
 
 ## The tables and the sources
 
-- [Every gift and share by day](tables/all_companies_by_day.tsv) · [Eight employer groups](tables/other_companies.tsv) · [Earlier recipients](tables/where_their_money_went_before_the_bill.tsv)
+- [Every gift and share by day](tables/all_companies_by_day.tsv) · [Seven employer groups](tables/other_companies.tsv) · [Earlier recipients](tables/where_their_money_went_before_the_bill.tsv)
 - [People listing Anthropic](tables/gifts_of_people_at_anthropic.tsv) · [Amounts received](tables/what_reached_the_campaign_and_the_pac.tsv) · [AI Policy Network route](tables/through_the_ai_policy_networks_pac.tsv)
 - [FEC reports, periods and addresses](tables/reports.tsv) · [Older reports of 2023 and 2024](tables/older_reports_2023_2024.tsv) · [Wider comparison by report](tables/broader_receipts.tsv) · [Senate dates and quotation](tables/senate_and_dates.tsv)
 - [The ads for Ricketts](tables/the_ads_for_ricketts.tsv) · [The super PAC's money](tables/the_super_pacs_money.tsv) · [Anthropic's own PAC](tables/anthropics_own_pac.tsv)
@@ -96,7 +101,7 @@ The original filings contain names and home addresses. Only the FEC links, publi
 2. **Personal political giving is legal.** No paper ties a gift to the bill. The filings give no compliance determination for individual gifts.
 3. **Ricketts already supported chip restrictions.** Ricketts sponsored the [SAFE Chips Act](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3374.xml) on December 4, 2025. Before that, on October 30, 2025, Ricketts had signed on to Tom Cotton's [Chip Security Act](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml).
 4. **The October $100,000 went to a shared fund.** Ricketts Victory shared proceeds with the NRSC, the Senate Republican campaign committee, and listed media spending for the election. [Report 2036086](https://docquery.fec.gov/dcdev/posted/2036086.fec), lines 56 and 58–62, shows a $136,479 media expense and NRSC transfers. The report does not trace the October gift to any ad. Only $101,500 of the full $234,500 appears in the campaign and leadership PAC accounts.
-5. **OpenAI backs MATCH, too.** The company wrote: "We've also told Congress we support the Chip Security Act, the AI OVERWATCH Act, and the MATCH Act." ([OpenAI](https://openai.com/index/combatting-adversarial-distillation/), copy of November 24, 2026). The [OpenAI comparison](tables/all_companies_by_day.tsv) starts with relatively few, smaller gifts from 11 people over more than three years. The largest entry was $5,000.
+5. **OpenAI backs MATCH, too.** The company wrote: "We've also told Congress we support the Chip Security Act, the AI OVERWATCH Act, and the MATCH Act." ([OpenAI](https://openai.com/index/combatting-adversarial-distillation/), copy of November 24, 2026). No gift of its people to Ricketts is left in this count.
 6. **Ricketts ran for reelection in 2026.** Money can arrive late in an election cycle. In this race, $10,921,331.89 of the [campaign’s receipts](tables/reports.tsv) came from April 1 through November 23, 2026, about 70% of receipts since January 2025.
 7. **The public announcement preceded introduction.** Ricketts and Andy Kim [announced the bill on April 2](https://www.ricketts.senate.gov/news/press-releases/ricketts-kim-to-introduce-match-act-level-the-global-playing-field-for-u-s-tech/), eleven days before filing. The [Democrats' release](https://www.democrats.senate.gov/newsroom/press-releases/leader-schumer-and-senators-kim-ricketts-risch-introduce-match-act-to-level-the-global-playing-field-for-us-tech) is dated April 3. The result is the same. Nothing from people listing Anthropic appears before May 1.
 8. **The campaign took in $15.6 million** from January 2025 through November 23, 2026. The [period totals on Form 3, line 16](tables/reports.tsv) add to $15,591,169.87. The $53,000 reaching the campaign was about 0.34% of that sum.

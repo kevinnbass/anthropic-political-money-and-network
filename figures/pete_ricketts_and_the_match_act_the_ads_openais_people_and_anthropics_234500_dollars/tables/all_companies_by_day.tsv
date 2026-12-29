@@ -1,29 +1,10 @@
 day	company	giver	fund	dollars	report	line
 2023-03-24	Google	G01	Pete Ricketts for Senate	3300.00	1980858	30
-2023-06-07	OpenAI	O01	Pete Ricketts for Senate, share	3300.00	1968417	230
-2023-07-26	OpenAI	O02	Pete Ricketts for Senate, share	454.50	1968417	231
 2023-09-29	Meta	M01	Pete Ricketts for Senate	2500.00	1968417	98
-2023-09-29	OpenAI	O01	Pete Ricketts for Senate, share	1800.00	1968417	315
-2023-12-28	OpenAI	O03	Pete Ricketts for Senate, share	454.50	1968418	481
-2024-01-06	OpenAI	O04	Pete Ricketts for Senate	3300.00	1980860	581
-2024-01-06	OpenAI	O04	Pete Ricketts for Senate	3300.00	1980860	583
-2024-03-29	OpenAI	O05	Pete Ricketts for Senate, share	250.00	1968451	636
 2024-03-31	Microsoft	M01	Pete Ricketts for Senate	3300.00	1980860	526
 2024-03-31	Microsoft	M01	Pete Ricketts for Senate	3300.00	1980860	527
-2024-04-16	OpenAI	O06	Pete Ricketts for Senate, share	800.00	1968451	637
-2024-04-16	OpenAI	O06	Pete Ricketts for Senate, share	700.00	1968451	638
-2024-04-24	OpenAI	O01	Pete Ricketts for Senate	1500.00	1968448	68
 2024-04-25	Google	G02	Pete Ricketts for Senate	1500.00	1968451	247
-2024-05-20	OpenAI	O07	Pete Ricketts for Senate, share	3300.00	1968451	678
-2024-08-15	OpenAI	O02	Pete Ricketts for Senate, share	3300.00	1980861	1017
 2024-09-20	Meta	M02	Pete Ricketts for Senate	2500.00	1980861	441
-2025-04-24	OpenAI	O08	Pete Ricketts for Senate, share	500.00	1997366	467
-2025-05-01	OpenAI	O02	American Excellence PAC, share	5000.00	1970946	60
-2025-05-08	OpenAI	O09	Pete Ricketts for Senate	250.00	1997366	227
-2025-09-29	OpenAI	O10	Pete Ricketts for Senate, share	1000.00	2042188	422
-2025-12-18	OpenAI	O01	Pete Ricketts for Senate	3500.00	1997362	69
-2025-12-18	OpenAI	O01	Pete Ricketts for Senate	3500.00	1997362	70
-2025-12-18	OpenAI	O11	Pete Ricketts for Senate	2000.00	1997362	296
 2026-02-16	Google	G03	Pete Ricketts for Senate	3500.00	1997470	30
 2026-02-16	Google	G04	Pete Ricketts for Senate	1000.00	1997470	659
 2026-02-17	Google	G01	Pete Ricketts for Senate	3500.00	1997470	694

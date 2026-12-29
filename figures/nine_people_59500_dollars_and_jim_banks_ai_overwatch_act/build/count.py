@@ -15,9 +15,9 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 from evidence import ROOT,T,BILL,DETAIL,amount,at_company,digest,dt,extract,require,rows,table
 
 INDEX='2ee04022b2f7f9a25f623874fe024ee97b3c7e61cd3dadd9e739eb6fdfd3c878'
-REVIEW={'README.md':'a4dade89bf26eb3b41c7bde3dcf39e7221f1025da03e7dc12932a1ad7fb6261e',
-        'LIMITS.md':'405607343dd1ef4ce5ba1a976d2a4f8a23c5d5a62c61bc0044acf789aa63e285',
-        'ALT.txt':'f8421d714bb8db4088374f8f1d1cbf4377b7eca03e75fc10c00a741a94934db7'}
+REVIEW={'README.md':'b4b6706fb5bcc5d7e9b5b7ee2457939b724a9f7edeb9b8e5f84b93a3ba17c7d8',
+        'LIMITS.md':'081126cddeeb5305e56d72c4423a672cec804c9902bb6e43446fe7177145327e',
+        'ALT.txt':'9aa9f1b59eb23e7bad6006e6b98963caf25b551ff79ecf1e54476442bedcc658'}
 START,END=dt('2025-01-01'),dt('2026-11-23')
 DATES=['2025-08-01','2025-09-02','2025-11-06','2026-04-30','2026-06-24','2026-07-13']
 
@@ -198,7 +198,7 @@ def pictures(gifts):
     require(words.startswith(art.headline+' '+art.subtitle) and art.foot in words,'card wording')
     rule=('The giver counts when the report of that day or an earlier one prints Anthropic or an AI safety '
           'group as employer, or when the person had given $500 or more to a PAC of that field by then.')
-    change='No other employer was replaced this way in either corrected report.'
+    change='Only one other employer was replaced this way, a law firm'
     require(all(t in words and t in page for t in (rule,change,'No paper says why.',
             'What could be read beforehand')),'page and card')
     for phrase in ('Aug. 19: $1,500, employer left open. The April report printed Anthropic.',

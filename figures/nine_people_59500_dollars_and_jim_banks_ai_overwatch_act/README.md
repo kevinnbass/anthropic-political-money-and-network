@@ -47,9 +47,11 @@ The quarterly comparison uses **all $201,153.48 given directly by individuals** 
 
 The [employer table](tables/employers_first_and_corrected_report.tsv) shows only gifts from this group. For April the campaign listed Anthropic or Anthropic PBC on nine receipts from five people. The September correction reads “Information Requested” on all nine. The entries for somebody at METR and somebody at Encode still name the same employers. The other two April givers qualify through earlier gifts to the PAC of Americans for Responsible Innovation. The table also shows the same change from Anthropic to “Information Requested” on three June joint fund receipts.
 
-**No other employer was replaced this way in either corrected report.** No paper says why.
+**Only one other employer was replaced this way, a law firm, on the gift of one attorney.** It gave $1,500 on June 9 through the joint fund, which stands as $700 and $800 in the campaign’s report. Three entries of one person who was listed as retired changed, too. No paper says why.
 
 The count across all lines is ours. We compared the reports by person across both pairs twice, with two separate programs. To repeat the count, compare the campaign’s first report [1994865](https://docquery.fec.gov/dcdev/posted/1994865.fec) with its correction [2011599](https://docquery.fec.gov/dcdev/posted/2011599.fec), then the joint fund’s first report [1994622](https://docquery.fec.gov/dcdev/posted/1994622.fec) with its correction [2011598](https://docquery.fec.gov/dcdev/posted/2011598.fec). Start with every individual receipt that named an employer. Check where the same person’s corrected entry says “Information Requested.” Count each person once across both pairs, even for multiple gifts.
+
+*An older version of this page said that no other employer was replaced. The attorney was missed.*
 
 See also the [earlier page on the two versions of the campaign report](https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/jim_banks_donor_report_named_anthropic_13_times_then_zero).
 

@@ -1,6 +1,6 @@
 # Anthropic's people gave Republican senators and their party $675,000 in 12 days.
 
-![A two-tone July bar shows the party’s share of $674,893. Three dates, two committee chairs, the Congressional Record, 18 campaign gifts and two comparisons follow.](CARD.png)
+![Each rust dot is one of 49 gifts from people at Anthropic, placed by day and by the fund that received it first. Larger dots mean more dollars. Below are 57 twelve-day blocks, 12 destinations, two chairmen, three comparisons and two Congressional Record excerpts.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
@@ -18,7 +18,7 @@ The first **$156,500** came in on July 13. [One Team Senate Majority](https://do
 
 ## 1. The biggest 12 days since January 2025
 
-The [57 bars](tables/12_day_blocks_side_by_side.tsv) cover consecutive 12-day stretches from January 7, 2025 through November 21, 2026. They start at zero. Each of the 24 gaps means $0. The two shades of red form one bar. The lighter part is the party’s share.
+The [57 bars](tables/12_day_blocks_side_by_side.tsv) cover consecutive 12-day stretches from January 7, 2025 through November 21, 2026. They start at zero. Each of the 24 gaps means $0. The rust bar marks July 13–24, 2026. The other bars are gray. The list below the bars shows the party’s share.
 
 We picked the dates after counting. For the ranking, we moved the start one day at a time from January 1, 2025 through November 12, 2026. The last span ends November 23. July 13–24 ranks first. **July 12–23 ranks second at $665,393.** It shares 11 days with the peak.
 
@@ -93,7 +93,7 @@ In December, Congress passed versions of the measures in a separate package, [S.
 
 ## 3. One day at Wicker's campaign
 
-Each dot represents one of the [18 direct gifts from individuals](tables/wickers_campaign_july_to_september_2026.tsv) in the [campaign’s third-quarter report](https://docquery.fec.gov/dcdev/posted/2025759.fec). Dot area reflects dollars. The 11 red dots on July 23 came from [six people](tables/july_23_givers.tsv).
+Of the [18 direct gifts from individuals](tables/wickers_campaign_july_to_september_2026.tsv) in the [campaign’s third-quarter report](https://docquery.fec.gov/dcdev/posted/2025759.fec), 11 came from [six people](tables/july_23_givers.tsv) on July 23. The timeline shows the seven from people listing Anthropic alongside three gifts to Wicker’s PAC.
 
 | Employer as printed | People | Gifts | Campaign dollars |
 | --- | ---: | ---: | ---: |
@@ -102,7 +102,7 @@ Each dot represents one of the [18 direct gifts from individuals](tables/wickers
 | Myelin Strategy | 1 | 2 | $7,000 |
 | **July 23** | **6** | **11** | **$36,000** |
 
-The seven gifts from people listing Anthropic are the same $22,000 counted in panel 2. The other $14,000 on July 23 came from two people. One had previously listed Horizon Institute for Public Service, which [places fellows in congressional offices](https://horizonpublicservice.org/programs/). The other gave to PACs including those of Americans for Responsible Innovation and the AI Policy Network.
+The seven gifts from people listing Anthropic are the same $22,000 counted in the timeline’s Wicker row. The other $14,000 on July 23 came from two people. One had previously listed Horizon Institute for Public Service, which [places fellows in congressional offices](https://horizonpublicservice.org/programs/). The other gave to PACs including those of Americans for Responsible Innovation and the AI Policy Network.
 
 In the rest of the quarter, **all other people gave it $15,250 directly**. Two traders accounted for $14,000 on July 16. On September 28, **$9,500 more** came to the campaign from Wicker’s joint fund. That transfer sits outside the dots.
 
@@ -110,7 +110,7 @@ Wicker isn't on the ballot until 2030. All 18 direct gifts carry 2030 designatio
 
 ## 4. Nine times the usual
 
-Both pairs of bars use the same dollar scale. For each group we ranked the 172 twelve-day spans wholly within April through September 2026. The [usual amount](tables/the_usual_12_days.tsv) is the median, the average of the middle two. The [daily Democratic Senate totals](tables/democratic_senate_daily.tsv) include the Senate committee.
+The three rows compare July 13–24 with the usual 12 days. For each group we ranked the 172 twelve-day spans wholly within April through September 2026. The [usual amount](tables/the_usual_12_days.tsv) is the median, the average of the middle two. The [daily Democratic Senate totals](tables/democratic_senate_daily.tsv) include the Senate committee.
 
 | Recipients | Usual | July 13–24 | Times the usual |
 | --- | ---: | ---: | ---: |
