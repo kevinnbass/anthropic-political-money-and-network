@@ -71,6 +71,8 @@ def main():
     ok(byc['C00571703'] == 250000 and byc['C00928390'] == 105000 and S['C00571703'] == S['C00928390'] == 'other' and '$250,000 went to SLF PAC' in page and '$105,000 to Defending Our Values PAC' in page, 'the super PACs')
     mr, md = (usd([r for r in X if r['member_of_congress'].strip()]) for X in (R, D))
     ok(d0(mr) == '$3,729,492' and d0(md) == '$3,696,928' and d0(mr) in page and d0(md) in page, f'the members of Congress {mr} {md}')
+    kind = lambda T, k: d0(usd([r for r in T if r['member_of_congress'].strip() and r['kind'] == k]))
+    ok([kind(X, k) for k in ('campaign', 'joint fund') for X in (D, R)] == ['$1,720,619', '$857,524', '$1,265,309', '$2,579,635'] and "Of the members' money, Democrats got $1,720,619 and Republicans $857,524 straight to their campaigns. Through joint funds it was $1,265,309 and $2,579,635." in page, 'campaigns and joint funds')
     ok('$118,000' in c.LEFT[1] and '$118,000 to all others' in alt, 'the small sum on the card')
     j = defaultdict(Decimal)
     for r in jobs:
