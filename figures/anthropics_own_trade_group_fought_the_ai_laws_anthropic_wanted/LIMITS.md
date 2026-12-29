@@ -19,4 +19,4 @@
 - Signing and effective dates differ. The Illinois history gives July 6, 2026 for approval and January 1, 2027 for the effective date.
 - Each California strip combines the heading and one listed organization from a rendered Word file. The added ellipsis marks omissions. Rendering can change page breaks. Nebraska’s paired fields come from the same line. The Illinois exports are text, so the card quotes two fields with extra spacing around the separator. Dates on the slips identify scheduled hearings.
 - The June 2024 membership announcement gives no start date for dues. “Still listed” describes the first roster page saved on December 24, 2026. The six timeline points are equally spaced.
-- S17 describes a departure from ITI in progress. It does not confirm a completed exit. S16 gives aggregate dues, with a one-dollar difference between revenue lines and Schedule C.
+- S17 describes a departure from ITI in progress. On December 29, 2026 the list of ITI’s members had no Anthropic (S24). The day it left stands in neither. S16 gives aggregate dues, with a one-dollar difference between revenue lines and Schedule C.

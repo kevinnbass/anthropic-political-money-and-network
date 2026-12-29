@@ -146,6 +146,7 @@ if '--papers' in sys.argv:
     X = {}
     for s in S:
         p = have.get(s['sha256_of_the_saved_file']); ok(p, 'no copy of ' + s['source_id']); X[s['source_id']] = read(p) if p else ''
+    ok('Anthropic' not in X['S24'] and all(x in X['S24'] for x in ('OpenAI', 'NVIDIA', 'ITI Members')), 'the list of ITI')
     for q in Q: ok(norm(q['words']) in norm(X[q['source_id']]), q['id'] + ' is not in its paper')
     def lists(t):
         """heading -> names below it, for the lists at the end of a California analysis"""

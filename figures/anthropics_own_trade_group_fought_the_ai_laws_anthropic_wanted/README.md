@@ -84,7 +84,7 @@ TechNet reported $15,282,729 in dues out of $15,828,052 in revenue for 2025 ([it
 
 ## Axios reported that Anthropic was leaving a different group
 
-Axios reported on [September 8, 2026](https://www.axios.com/2026/09/08/anthropic-breaks-tech-group-chips) that Anthropic "is ending its membership in ITI over the group's efforts to block them from passing". The report concerns three chip bills that Anthropic supports. ITI is the Information Technology Industry Council.
+Axios reported on [September 8, 2026](https://www.axios.com/2026/09/08/anthropic-breaks-tech-group-chips) that Anthropic "is ending its membership in ITI over the group's efforts to block them from passing". The report concerns three chip bills that Anthropic supports. ITI is the Information Technology Industry Council. On December 29, 2026 Anthropic wasn’t on [its list of members](https://www.itic.org/about/membership/iti-members), and OpenAI was.
 
 ## Three other bills fell outside the comparison
 
