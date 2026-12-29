@@ -70,6 +70,17 @@ def again(receipts, docs, summer, fall, pairs):
         if '2026-07-01' <= c[6][:10] <= '2026-09-30' and kind.get(c[2]) == 'Quarterly' and float(c[7]) >= 1000:
             by[c[1]].add((letters(c[4]), letters(c[5]), c[15].strip()))
     equal(Counter(len(by[a] & by[b]) for a, b in combinations(sorted(by), 2)), pairs, 'pairs')
+    every, both = defaultdict(lambda: defaultdict(float)), Counter()
+    for c in year:
+        if '2026-07-01' <= c[6][:10] <= '2026-09-30' and kind.get(c[2]) == 'Quarterly':
+            giver = every[letters(c[4]), letters(c[5]), c[15].strip()]
+            giver[c[1]] = max(giver[c[1]], float(c[7]))
+    large = Counter()
+    for v in every.values():
+        for p in combinations(sorted(v), 2):
+            both[p] += 1
+            large[p] += min(v[p[0]], v[p[1]]) >= 1000
+    equal([(n, large[p]) for p, n in both.most_common(2)], [(12, 1), (10, 10)], 'the first two pairs with every gift counted')
     print(f"The state's files give the same ten, their {sum(found.values())} gifts and the same {sum(pairs.values()):,} pairs of {len(by)} campaigns.")
 
 
@@ -96,6 +107,8 @@ def check(args):
     first = min(r['day'] for r in work)
     equal((first, sum(r['day'] < first for r in summer if r['to'] == MEN[0])), ('2026-07-14', 5), 'five before the first entry')
     pairs = Counter({int(list(r.values())[0]): int(list(r.values())[1]) for r in share})
+    equal([r[0] for r in plain], [f'P{i:02}' for i in range(1, 11)], 'letters A to J are P01 to P10')
+    equal([sum(r[4] <= d for r in plain) for d in ('2026-07-10', '2026-07-13', '2026-07-15')]+[max(r[6] for r in plain[:7])], [3, 5, 7, '2026-07-26'], 'three, five, seven')
     equal((sum(pairs.values()), pairs[10], pairs[4]), (577*576//2, 1, 3), 'pairs')
     for m, best, before in ((MEN[0], 78000, 19150), (MEN[1], 68800, 49175)):
         v = sorted((D(r['dollars']) for r in quarters if r['campaign'] == m), reverse=True)
@@ -137,7 +150,7 @@ def check(args):
     if args.receipts and args.docs:
         again(args.receipts, args.docs, summer, fall, pairs)
     page, limits = [(ROOT/n).read_text(encoding='utf-8') for n in ('README.md', 'LIMITS.md')]
-    equal(page.splitlines()[0], '# The AI law passed. Ten people sent the politicians behind it $462,423.', 'headline')
+    equal(page.splitlines()[0], '# The AI bill became law. Four days later the money came.', 'headline')
     need(limits.startswith('# What this page does not show\n') and len((ROOT/'ALT.txt').read_text(encoding='utf-8')) < 1000, 'LIMITS or ALT')
     for link in re.findall(r'\]\((?!https:)([^)#]+)[^)]*\)', page+limits):
         need(link.startswith('../') or (ROOT/link).is_file(), 'local link '+link)

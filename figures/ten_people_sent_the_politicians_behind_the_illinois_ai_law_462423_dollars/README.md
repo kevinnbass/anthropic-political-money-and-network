@@ -1,10 +1,14 @@
-# The AI law passed. Ten people sent the politicians behind it $462,423.
+# The AI bill became law. Four days later the money came.
 
-![Nine rows, one for each campaign, and a time line from July to November 2026. One dot is one gift of one of the ten people. The dots start four days after the governor signed the AI law.](CARD.png)
+![Nine rows, one for each campaign, and a time line from July to November 2026. One dot is one gift, the letter in it is one of the ten people, and the dollars stand beside it. The dots start four days after the governor signed the AI law.](CARD.png)
 
-[The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
+![The same gifts as an order sheet. One column is one person, one row is one politician. In the summer each of the ten gave the same sum to the same two sponsors.](CARD_2.png)
 
-Governor JB Pritzker signed Illinois's AI law, [SB 315](https://www.ilga.gov/Legislation/BillStatus?GAID=18&DocNum=315&DocTypeID=SB&LegId=0&SessionID=114), on July 6, 2026. From July 10 to November 7 the same ten people gave **34 gifts, $462,423, to nine campaigns.** Seven of the ten list Anthropic as their employer, and $273,023 of the money is theirs. None gives an address in Illinois. **In the state's file for 2026, received up to December 14, no other campaign in Illinois has a gift from any of the ten.**
+[The cards in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
+
+A to J are the persons P01 to P10 of [the table](tables/the_ten_people.tsv).
+
+Governor JB Pritzker signed Illinois's AI law, [SB 315](https://www.ilga.gov/Legislation/BillStatus?GAID=18&DocNum=315&DocTypeID=SB&LegId=0&SessionID=114), on July 6, 2026. From July 10 to November 7 the same ten people gave **34 gifts, $462,423, to nine campaigns.** Seven of the ten list Anthropic as their employer, and $273,023 of the money is theirs. None gives an address in Illinois. "The money" is theirs: Didech and Gong-Gershowitz had other gifts before and after, [four from people at Anthropic among them](#what-else-came-from-anthropic). **In the state's file for 2026, received up to December 14, no other campaign in Illinois has a gift from any of the ten.**
 
 **No report says who asked them.** All of it was reported, and this page doesn't claim that a gift changed anything in the law, which was signed before the first of these gifts.
 
@@ -40,7 +44,7 @@ After the signature the group stands in two campaign reports with **50 entries o
 
 ## Two campaigns, ten givers in common
 
-577 campaigns and committees in Illinois reported a gift of $1,000 or more from a person for July to September. That makes 166,176 pairs. [How many givers do two of them share?](tables/shared_givers_of_every_pair.tsv) Didech and Gong-Gershowitz share ten. The next three pairs share four. Most campaigns are far apart from each other and share none, so a zero is nothing special. The ten is.
+577 campaigns and committees in Illinois reported a gift of $1,000 or more from a person for July to September. That makes 166,176 pairs. [How many people gave $1,000 or more to both?](tables/shared_givers_of_every_pair.tsv) At Didech and Gong-Gershowitz it is ten. At the next three pairs it is four. With smaller gifts counted, too, another pair is first: twelve people gave to both, but only one of the twelve gave $1,000 or more to each (reports 1026927 and 1027178). Most campaigns are far apart from each other and share none, so a zero is nothing special. The ten is.
 
 For Gong-Gershowitz the quarterly report lists no other gift from a person. Didech's lists $9,200 from other people and $64,300 from companies and groups, gaming companies among them. [Every gift](tables/gifts_july_to_december_2026.tsv). Neither had ever got that much from people in one quarter. The best before was $19,150 for Didech and $49,175 for Gong-Gershowitz, both in 2017. [Quarter by quarter](tables/gifts_of_people_by_quarter.tsv).
 

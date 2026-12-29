@@ -1,216 +1,110 @@
-"""Draws CARD.png and two previews out of the tables. One dot is one gift of one of the ten people, its area is the dollars, one scale."""
-import csv, math, sys
-from datetime import date
-from decimal import Decimal as D
+"""Draws CARD.png, the time line, and CARD_2.png, the order sheet: one letter is one of the ten people, one dot or cell is one gift."""
+import collections
+import csv
+import sys
 from functools import lru_cache
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 ROOT = Path(__file__).resolve().parent.parent
-W, H, L, R = 3000, 3750, 86, 2914
-paper, ink, sec, muted, rule = '#faf9f5', '#141413', '#4a4843', '#77736a', '#e1dcd0'
-rust, yellow, band = '#9a3e20', '#ffeb89', '#f3e6dc'
-SIGNED = date(2026, 7, 6)
-MEN = ['Daniel Didech', 'Jennifer Gong-Gershowitz']
-# name, first line under it, second line
-ROWS = [('Daniel Didech', 'the bill’s sponsor in the House'), ('Jennifer Gong-Gershowitz', 'chief co-sponsor in the House'),
-        ('Emanuel "Chris" Welch', 'Speaker of the House, chief co-sponsor'), ('Don Harmon', 'Senate President, filed it as a loan bill'),
-        ('Kwame Raoul', 'Attorney General, office signed in for it'), ('Tony McCombie', 'House Republican, chief co-sponsor'),
-        ('Mary Edly-Allen', 'the bill’s sponsor in the Senate'), ('Cristina Castro', 'co-sponsor in the Senate'), ('Sue Rezin', 'Senate Republican, chief co-sponsor')]
-
-
-def table(n):
-    with (ROOT/'tables'/(n+'.tsv')).open(encoding='utf8') as f:
-        return list(csv.DictReader(f, delimiter='\t'))
-
-
-def need(ok, what):
-    if not ok:
-        raise ValueError(what)
-
-
-def cash(v):
-    return f'${D(v):,.0f}'
-
-
-day = date.fromisoformat
-
-
-def the_gifts():
-    """every gift of the ten: day, to, person, employer, dollars"""
-    G = [(day(r['day']), r['to'], r['code'], r['employer or organization'], D(r['dollars'])) for r in table('gifts_july_to_december_2026') if r['code']]
-    G += [(day(r['day']), r['to'], r['person'], r['employer as printed'], D(r['dollars'])) for r in table('the_ten_in_the_fall')]
-    return sorted(G)
-
-
+W,H,L,RR=3600,5200,100,3500
+PAPER,INK,SEC,MUTE,RULE,RUST,NEW,BAND='#faf9f5','#141413','#4a4843','#77736a','#e1dcd0','#9a3e20','#1d4e6b','#f3e6dc'
+F=str(ROOT/'build/fonts')+'/'
 @lru_cache(None)
-def font(n, w, serif):
-    f = ImageFont.truetype(ROOT/'build/fonts'/('newsreader.woff2' if serif else 'inter.woff2'), n)
-    f.set_variation_by_axes([w, 48] if serif else [24, w])
-    return f
+def font(s,w=550,serif=False):
+    f=ImageFont.truetype(F+('newsreader.woff2' if serif else 'inter.woff2'),s); f.set_variation_by_axes([w,48] if serif else [26,w]); return f
+tl=lambda s,z,w=550,serif=False:d.textlength(s,font=font(z,w,serif))
+def t(x,y,s,size=54,w=550,c=INK,a='l',serif=False,width=None,an='s'):
+    while width and tl(s,size,w,serif)>width: size-=1
+    d.text((x,y),s,fill=c,font=font(size,w,serif),anchor=a+an); return tl(s,size,w,serif)
+def dash(x,y1,y2,c=INK,w=6):
+    y=y1
+    while y<y2: d.line((x,y,x,min(y+22,y2)),fill=c,width=w); y+=38
+def slant(x,y,s,size,c=INK):
+    f=font(size,600); w=int(d.textlength(s,font=f))+6; h=int(size*1.35); g=Image.new('L',(w,h),0); ImageDraw.Draw(g).text((2,h//2),s,fill=255,font=f,anchor='lm')
+    q=g.rotate(45,expand=True,resample=Image.BICUBIC); k=h/2*.7071; im.paste(Image.new('RGB',q.size,c),(int(x-k),int(y-q.height+k)),q)
+A=list(csv.DictReader(open(str(ROOT/'tables')+'/the_ten_people.tsv'),delimiter='\t')); B=list(csv.DictReader(open(str(ROOT/'tables')+'/the_ten_in_the_fall.tsv'),delimiter='\t'))
+LET={a['person']:'ABCDEFGHIJ'[i] for i,a in enumerate(A)}; ANT={LET[a['person']] for a in A if a['employer as printed']=='Anthropic'}
+G=[]
+for q in list(csv.reader(open(str(ROOT/'tables')+'/the_ten_people.tsv'),delimiter='\t'))[1:]:
+    G+=[('Daniel Didech',q[4],LET[q[0]],float(q[3])),('Jennifer Gong-Gershowitz',q[6],LET[q[0]],float(q[5]))]
+G+=[(b['to'].replace('"',''),b['day'],LET[b['person']],float(b['dollars'])) for b in B]
+tot=collections.Counter(); byp=collections.Counter()
+for n,_,l,v in G: tot[n]+=v; byp[l]+=v
+assert len(G)==34 and sum(tot.values())==462423,(len(G),sum(tot.values()))
+ROLE={'Daniel Didech':"the bill’s sponsor in the House",'Jennifer Gong-Gershowitz':'chief co-sponsor in the House','Emanuel Chris Welch':'House speaker, chief co-sponsor','Don Harmon':'Senate president, filed the bill*','Kwame Raoul':'attorney general, can sue under it','Tony McCombie':'chief co-sponsor in the House','Mary Edly-Allen':"the bill’s sponsor in the Senate",'Cristina Castro':'co-sponsor in the Senate','Sue Rezin':'chief co-sponsor in the Senate'}
+SH={'Emanuel Chris Welch':'Chris Welch','Jennifer Gong-Gershowitz':'J. Gong-Gershowitz'}
+OR=['Daniel Didech','Jennifer Gong-Gershowitz']+[k for k,_ in tot.most_common() if k not in('Daniel Didech','Jennifer Gong-Gershowitz')]; assert set(OR)==set(ROLE),set(OR)^set(ROLE)
+col=lambda l: RUST if l in ANT else NEW
+def head(a,b,sub): t(L,190,a,204,600,serif=True); t(L,392,b,204,600,RUST,serif=True,width=RR-L); t(L,486,sub,58,450,SEC,width=RR-L); d.line((L,530,RR,530),fill=INK,width=4)
+def key(y):
+    d.ellipse((L,y-44,L+56,y+12),fill=RUST); w=t(L+76,y,'lists Anthropic (7 people)',52,620); x=L+76+w+60; d.ellipse((x,y-44,x+56,y+12),fill=NEW); t(x+76,y,'lists another employer or none (3 people)',52,620)
+def foot(y):
+    d.line((L,y,RR,y),fill=INK,width=4); t(L,y+84,'In the state’s file for 2026 every other campaign in Illinois has $0 from these ten.',66,700,width=RR-L)
+    t(L,y+160,'91 of 177 lawmakers sponsored the bill, so many campaigns would fit. No report says who asked the ten. None gives an address in Illinois.',50,500,SEC,width=RR-L)
+    t(L,y+222,'$7,300 is the most that one person may give in a race with limits.   * In 2025, as a one-line change to a loan law.',50,500,SEC,width=RR-L)
+    t(L,y+288,'Sources   Illinois State Board of Elections, receipts to December 14, 2026; Illinois General Assembly, SB 315, Public Act 104-0538.',46,450,MUTE,width=RR-L); return y+334
 
 
-def draw():
-    G = the_gifts()
-    total = sum(g[4] for g in G)
-    lists = {g[2] for g in G if 'Anthropic' in g[3]}
-    need(len({g[2] for g in G}) == 10 and len(lists) == 7 and len(G) == 34 and {g[1] for g in G} == {r[0] for r in ROWS}, 'the ten and the nine')
-    im = Image.new('RGB', (W, H), paper)
-    g = ImageDraw.Draw(im)
-    boxes = []
-
-    def text(x, y, s, n, w=550, c=ink, serif=False, align='l', limit=None):
-        while True:
-            f = font(n, w, serif)
-            b = g.textbbox((x, y), s, font=f, anchor=align+'m')
-            if not limit or b[2]-b[0] <= limit:
-                break
-            n -= 1
-        need(n >= 40 and b[0] >= 0 and b[1] >= 0 and b[2] <= W and b[3] <= H, 'text bounds '+s+str(n))
-        for o in boxes:
-            need(b[2] <= o[0] or b[0] >= o[2] or b[3] <= o[1] or b[1] >= o[3], 'overlap '+s)
-        boxes.append(b)
-        g.text((x, y), s, font=f, anchor=align+'m', fill=c)
-        return b
-
-    def line(y, x=L, end=R, c=rule, width=3):
-        g.line((x, y, end, y), fill=c, width=width)
-    unit = 27/math.sqrt(7300)
-
-    def rad(v):
-        return unit*math.sqrt(float(v))
-
-    def disk(x, y, r, color):
-        k = 4
-        n = round(2*r*k)+2*k
-        m = Image.new('L', (n, n), 0)
-        ImageDraw.Draw(m).ellipse((k, k, n-k-1, n-k-1), fill=255)
-        m = m.resize((round(n/k), round(n/k)), Image.Resampling.LANCZOS)
-        im.paste(color, (round(x-m.width/2), round(y-m.height/2)), m)
-    text(L, 112, 'The AI law passed. Ten people sent', 156, 650, ink, True, limit=R-L)
-    text(L, 284, f'the politicians behind it {cash(total)}.', 156, 650, rust, True, limit=R-L)
-    text(L, 384, 'Illinois, July 10 to November 7, 2026. None of the ten gives an address in the state. Seven list Anthropic as their employer.', 50, 500, sec, limit=R-L)
-    line(430, c=ink, width=4)
-    text(L, 502, 'Nine campaigns got money from the ten. All nine are tied to the law.', 72, 730)
-    y = 582
-    disk(L+27, y, 27, rust)
-    x = text(L+68, y, 'One dot is one gift. Rust: lists Anthropic', 49, 620)[2]+48
-    disk(x+27, y, 27, ink)
-    text(x+68, y, 'another of the ten', 49, 620)
-    text(R, y, 'Bigger dot, more dollars. Big dots', 46, 560, sec, align='r')
-    text(R, y+58, 'push each other to the right.', 46, 560, sec, align='r')
-    a, b = date(2026, 7, 1), date(2026, 11, 16)
-    left, right = 940, 2500
-
-    def pos(d):
-        return left+(right-left)*((d-a).days+.5)/((b-a).days)
-    top = 720
-    hh = [430, 370, 204, 204, 128, 122, 122, 122, 122]
-    floor = top+sum(hh)
-    sx = round(pos(SIGNED))
-    g.line((sx, 640, sx, floor), fill=ink, width=5)
-    text(sx+22, 664, 'July 6: the governor signs the law', 54, 720)
-    F = table('the_groups_fundraising_entries')
-    drawn = []
-    base = top
-    for (name, what), h in zip(ROWS, hh):
-        bottom = base+h-(62 if name in MEN else 10)
-        mid = base+h/2
-        text(L, mid-26, name.replace('Emanuel "Chris"', 'Chris'), 54, 720, limit=780)
-        text(L, mid+28, what, 43, 520, sec, limit=780)
-        marks = []
-        for d, _, who, _, v in sorted((q for q in G if q[1] == name), key=lambda q: (q[0], -q[4])):
-            r = rad(v)
-            x, y = pos(d), bottom-r-4
-            for xx, yy, rr in sorted(marks, key=lambda t: -t[1]):
-                if math.hypot(x-xx, y-yy) < rr+r+2:
-                    y = min(y, yy-math.sqrt(max(0, (rr+r+2)**2-(x-xx)**2)))
-            if y-r < base:
-                x, y = max(xx+rr for xx, _, rr in marks)+r+4, bottom-r-4
-            need(y-r > base-6, name+' dot too high')
-            marks.append((x, y, r))
-            disk(x, y, r, rust if who in lists else ink)
-            drawn.append((d, name, who, v))
-        g.line((left, bottom, right, bottom), fill=muted, width=3)
-        if name not in MEN:
-            on = sorted({q[0] for q in G if q[1] == name})
-            text(sx+22, mid+8, on[0].strftime('%B ')+' and '.join(str(d.day) for d in on), 50, 640)
-        if name in MEN:
-            days = sorted({day(r['day']) for r in F if r['in the report of'] == name})
-            word, = {r['words'] for r in F if r['in the report of'] == name}
-            for d in days:
-                x = pos(d)
-                g.rectangle((x-10, bottom+14, x+10, bottom+34), fill=ink)
-            text(pos(days[-1])+30, bottom+26, f'the lobbying group’s “{word}”, {len(days)} days', 45, 660)
-        s = sum(q[4] for q in G if q[1] == name)
-        text(R, mid, cash(s), 84 if s > 60000 else 64, 720, rust, align='r')
-        base += h
-        if name != ROWS[-1][0]:
-            line(base-1, c=rule)
-    need(sorted(drawn) == sorted((q[0], q[1], q[2], q[4]) for q in G), 'every gift once')
-    for m in range(7, 12):
-        x = left+(right-left)*(date(2026, m, 1)-a).days/(b-a).days
-        g.line((x, floor-14, x, floor+8), fill=sec, width=3)
-        text(x+12, floor+30, date(2026, m, 1).strftime('%B'), 46, 600, sec)
-    text(L, floor+98, 'Every other campaign in Illinois', 54, 720)
-    text(R, floor+98, '$0', 64, 720, rust, align='r')
-    line(floor+58, c=rule)
-    y0 = floor+142
-    line(y0, c=ink, width=4)
-    text(L, y0+72, 'The group that lobbied for the law gave two of them its people’s work', 70, 730, limit=R-L)
-    lob = sum(r['who did it'] == "the group's lobbyist" for r in F)
-    need(len(F) == 50 and lob == 9, 'entries')
-    for i, (when, words, word) in enumerate([('May 13 and 26', 'The lobbyist of the Secure AI Project signs in for the bill. So does Anthropic.', 'Proponent'),
-                                            ('July 14 to August 5', 'The same lobbyist and two more policy directors stand in both reports, 50 entries.', 'Fundraising')]):
-        y = y0+156+i*74
-        text(L, y, when, 50, 700)
-        text(640, y, words, 50, 540, limit=1840)
-        f = font(56, 560, True)
-        w = g.textlength('“'+word+'”', font=f)
-        g.rectangle((R-w-14, y-33, R+4, y+35), fill=yellow)
-        text(R, y, '“'+word+'”', 56, 560, ink, True, 'r')
-    y1 = y0+286
-    line(y1, c=ink, width=4)
-    pairs = {int(list(r.values())[0]): int(list(r.values())[1]) for r in table('shared_givers_of_every_pair')}
-    n = sum(pairs.values())
-    need(sorted(pairs) == [0, 1, 2, 3, 4, 10] and pairs[10] == 1, 'pairs')
-    text(L, y1+68, 'Two campaigns, ten givers in common', 64, 730, limit=1340)
-    text(L, y1+196, '10', 150, 650, rust, True)
-    w = boxes[-1][2]
-    text(w+30, y1+158, 'Didech and Gong-Gershowitz, July to September', 46, 620, limit=1080)
-    text(w+30, y1+218, f'The next pair: 4. Compared: {n:,} pairs.', 46, 540, sec, limit=1080)
-    mid = 1530
-    g.line((mid-40, y1+30, mid-40, y1+270), fill=rule, width=4)
-    text(mid, y1+68, 'Neither ever got so much from people', 64, 730, limit=R-mid)
-    Q = table('gifts_of_people_by_quarter')
-    for i, name in enumerate(MEN):
-        v = sorted(((D(r['dollars']), r['quarter']) for r in Q if r['campaign'] == name), reverse=True)
-        need(v[0][1] == '2026 Q3', 'best quarter')
-        y = y1+158+i*62
-        text(mid, y, name.split()[-1], 46, 640)
-        text(mid+410, y, cash(v[0][0]), 54, 720, rust)
-        text(R, y, f'best quarter before: {cash(v[1][0])}, in {v[1][1][:4]}', 44, 540, sec, align='r')
-    y3 = y1+290
-    line(y3, c=ink, width=4)
-    first = min(day(r['day']) for r in F)
-    five = sum(q[1] == MEN[0] and q[0] < first for q in G)
-    need(five == 5, 'five before')
-    text(L, y3+44, 'It’s legal and all of it is reported. No report says who asked the ten. Five of them gave to Didech before the group’s first entry.', 47, 640, limit=R-L)
-    text(L, y3+98, '59 House members and 32 senators sponsored the bill, so many campaigns would fit. Gifts above $7,300: races without a limit.', 45, 520, sec, limit=R-L)
-    text(L, y3+148, 'Sources   Illinois State Board of Elections, receipts to December 14, 2026; Illinois General Assembly, SB 315, Public Act 104-0538.', 43, 520, muted, limit=R-L)
-    end = y3+184
-    need(end <= H, 'too high '+str(end))
-    print('end', end) if '--write' in sys.argv else None
-    return im.crop((0, 0, W, end))
+def draw(MODE):
+    global im,d
+    im=Image.new('RGB',(W,H),PAPER); d=ImageDraw.Draw(im)
+    if MODE=='T':
+        head('The AI bill became law.','Four days later the money came.','Illinois, 2026. Ten people, seven of them list Anthropic. One letter is one person, one dot is one gift with its dollars, by day.')
+        PER=[('07-10','07-15','July 10-15','ABCDEFG','seven people'),('07-25','07-26','July 25-26','ABCDEFG','the same seven'),('08-05','08-12','Aug. 5-12','HIJ','three more'),('08-29','08-29','Aug. 29','HIJ','the same three'),('10-13','10-23','Oct. 13-23','ADEF','the big sums'),('11-07','11-07','Nov. 7','EF','')]
+        z0=1080; x0,gap,cut=1190,92,118; u=(RR-60-x0-gap*5-cut)/26; r=u*.42; X={}; ed=[]; x=x0
+        for k,p in enumerate(PER):
+            for j,l in enumerate(p[3]): X[k,l]=x+u*(j+.5)+(cut if k==0 and l in 'FG' else 0)
+            z=x+u*len(p[3])+(cut if k==0 else 0); ed.append((x,z)); x=z+gap
+        top=1010; rh=196; bot=top+rh*9
+        for k,(p,(a,b)) in enumerate(zip(PER,ed)):
+            if k in(0,1): d.rectangle((a-18,top-10,b+58,bot+4),fill=BAND)
+            c=RUST if k in(0,1) else INK; t((a+b)/2,906,p[2],60 if k<2 else 52,720,c,'m',width=b-a+gap-6); t((a+b)/2,966,p[4],46,560,c if k<2 else SEC,'m',width=b-a+gap-6)
+        five=X[0,'E']+u*.5+cut*.70
+        for i,(xx,a,b) in enumerate(((1080,'May 13 and 26','Anthropic and the Secure AI Project, a group that lobbied for it, sign in for the bill'),(1130,'July 6','the governor signs the law'),(five,'July 14-15','that group’s first “Fundraising” entries at the top two'))):
+            dash(xx,612+i*68-44,bot if i<2 else 850); w=t(xx+20,612+i*68,a,54,740); t(xx+20+w+18,612+i*68,b,54,480,SEC,width=RR-xx-w-50)
+            if i==2: dash(xx,top-6,bot)
+        t(L,906,'2026 until July 9:',52,560,SEC); t(L,966,'$0 from these ten',56,740,RUST)
+        for i,n in enumerate(OR):
+            y0=top+rh*i; base=y0+rh-r-18; d.line((L,y0,RR,y0),fill=RULE,width=2); d.rectangle((L-4,y0+18,1066,y0+rh-8),fill=PAPER)
+            t(L,base-14,SH.get(n,n),56,680,width=640); t(L,base+38,ROLE[n],42,560,RUST,width=640); t(1050,base+14,f'${tot[n]:,.0f}',60,740,RUST,'r')
+            c=collections.Counter()
+            for m,q,l,v in G:
+                if m!=n: continue
+                k=[j for j,p in enumerate(PER) if p[0]<=q[5:]<=p[1]][0]; xm=X[k,l]
+                d.ellipse((xm-r,base-r,xm+r,base+r),fill=col(l)); t(xm,base+1,l,int(r*1.25),760,'#fff','m',an='m'); slant(xm+r*.35,base-r*.95,f'${v:,.0f}',36)
+        key(bot+74); end=foot(bot+124)
+    else:
+        head('Ten people. The same two sponsors.','The same sum to both.','Illinois, 2026. Seven of the ten list Anthropic. One column is one person, one row is one politician, in the cell are the dollars.')
+        cols='ABCDEFGHIJ'; x0=1090; cw=(RR-x0)/10; X={l:x0+cw*(i+.5) for i,l in enumerate(cols)}; first={}
+        for n,q,l,v in G: first[l]=min(first.get(l,'9'),q)
+        for l in cols:
+            d.ellipse((X[l]-52,580,X[l]+52,684),fill=col(l)); t(X[l],634,l,68,760,'#fff','m',an='m'); q=first[l]; t(X[l],744,('July ' if q[5:7]=='07' else 'Aug. ')+str(int(q[8:])),46,620,col(l),'m')
+        t(L,660,'July 6: the law is signed',56,700); t(L,744,'first gift',46,500,SEC); y=780; rh=126
+        for bi,ks in enumerate((OR[:2],OR[2:])):
+            t(L,y+56,['SUMMER: ALL TEN, TWO SPONSORS OF THE LAW','FALL: FOUR OF THEM, SEVEN MORE POLITICIANS TIED TO IT'][bi],52,760); y+=78
+            for l in cols:
+                if bi==0: d.rounded_rectangle((X[l]-cw/2+7,y,X[l]+cw/2-7,y+rh*2),18,fill=col(l))
+            for n in ks:
+                yy=y+rh/2; 
+                if bi==1: d.line((L,y,RR,y),fill=RULE,width=2)
+                t(L,yy+4,SH.get(n,n),54,680,width=600); t(L,yy+48,ROLE[n],40,560,RUST,width=640); t(1050,yy+20,f'${tot[n]:,.0f}',56,740,RUST,'r')
+                for l in cols:
+                    v=sum(z for m,q,p,z in G if m==n and p==l)
+                    if bi==1 and v: d.rounded_rectangle((X[l]-cw/2+7,y+7,X[l]+cw/2-7,y+rh-7),18,fill=col(l))
+                    if v: t(X[l],yy+18,f'{v:,.0f}',58,700,'#fff','m')
+                y+=rh
+            y+=26
+        d.line((L,y,RR,y),fill=INK,width=3); t(L,y+72,'Each of them gave',60,700)
+        for l in cols: t(X[l],y+72,f'${byp[l]:,.0f}',52,740,col(l),'m',width=cw-8)
+        key(y+160); end=foot(y+210)
+    return im.crop((0,0,W,int(end)))
 
 
 def pictures():
-    im = draw()
-    yield 'CARD.png', im
-    for w in (390, 1000):
-        yield f'preview{w}.png', im.resize((w, round(im.height*w/W)), Image.Resampling.LANCZOS)
+    for n,m in (('CARD','T'),('CARD_2','S')):
+        p=draw(m); yield n+'.png',p
+        for w in (390,1000): yield f"preview{w}{n[4:]}.png",p.resize((w,round(p.height*w/W)),Image.Resampling.LANCZOS)
 
 
-if __name__ == '__main__':
-    if '--write' in sys.argv:
-        for n, i in pictures():
-            i.save(ROOT/n)
+if __name__=='__main__' and '--write' in sys.argv:
+    for n,p in pictures(): p.save(ROOT/n)

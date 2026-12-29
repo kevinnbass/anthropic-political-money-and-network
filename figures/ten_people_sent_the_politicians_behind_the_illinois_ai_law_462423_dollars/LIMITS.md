@@ -10,7 +10,7 @@ In all other reports of 2026 we took the same last name and the same first three
 
 The file ends with receipts up to December 14, 2026. Reports for October to December come in January 2027. They can add gifts.
 
-## What "behind the law" and "tied to the law" mean
+## What "tied to the law" means
 
 Seven of the nine stand on the bill's list of sponsors, six of them by the day of the vote. Cristina Castro was added on May 30, 2026, after both chambers had passed the bill. Don Harmon filed SB 315 on January 24, 2025. It was a one-line change to a loan law then, and the AI text came in May 2026 from Mary Edly-Allen. We found no paper with Harmon's own vote on it. The office of Attorney General Kwame Raoul signed in as "Proponent" on May 13, and [section 25](https://github.com/kevinnbass/nvidia-doj-letter-network/blob/main/figures/SM1-illinois-ai-safety-act-and-anthropics-money-in-illinois-politics/pages/ilga_public_act_104_0538_pdf_page_22.pdf) lets only the Attorney General sue for the law's penalties.
 
@@ -24,7 +24,7 @@ They are gifts in kind: the group's people worked, and the campaign booked the v
 
 ## The pairs
 
-A giver counts once for each campaign with $1,000 or more in quarterly reports for July to September. The same person is the same last name, first name and state. Two people with one name in one state count as one.
+A giver counts once for each campaign with $1,000 or more in quarterly reports for July to September. With every reported gift, however small, the ten of these two campaigns come second, behind a pair with twelve, of whom one gave $1,000 or more to both. The same person is the same last name, first name and state. Two people with one name in one state count as one.
 
 ## The ten in Massachusetts
 
