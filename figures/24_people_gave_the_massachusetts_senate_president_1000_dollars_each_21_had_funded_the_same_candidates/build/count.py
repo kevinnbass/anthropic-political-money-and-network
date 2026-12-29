@@ -44,7 +44,7 @@ def check(args):
     equal(max(r['last_gift_to_the_three'] for r in people) < '2026-12-16', True, 'before December 16')
     equal(Counter(r['how_matched'] for r in people), {'name and ZIP area': 19, 'name and employer, other address': 2, 'no gift to these found': 3}, 'how matched')
     equal((sum(r['employer_as_typed'] == 'Anthropic' for r in people), sum(r['employer_as_typed'] == 'Not Employed' for r in people)), (1, 7), 'employers')
-    n = lambda r: (int(r['gifts_of_500_dollars_or_more']), int(r['from_people_who_had_funded_wiener_bores_or_rutinel']))
+    n = lambda r: (int(r['gifts_of_500_dollars_or_more']), int(r['from_people_who_had_given_500_dollars_or_more_to_wiener_bores_or_rutinel']))
     part = lambda a, b: tuple(map(sum, zip(*[n(r) for r in days if a <= r['day_of_deposit'] <= b])))
     equal((len(days), part('2026-01-01', '2026-12-31')[0]), (36, 196), 'days and gifts')
     equal([part(*z) for z in (('2026-01-06', '2026-07-29'), ('2026-08-12', '2026-08-12'), ('2026-08-19', '2026-11-25'), ('2026-12-16', '2026-12-16'), ('2026-12-23', '2026-12-23'))], [(119, 0), (11, 9), (40, 4), (24, 21), (2, 1)], 'the stretches')

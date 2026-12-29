@@ -1,6 +1,6 @@
 paper	address	file	day	sha256
 Table, how many people gave to the three	tables/how_many_people_gave_to_the_three.tsv	how_many_people_gave_to_the_three.tsv	2026-12-29	6a55e6974f53ff6d85276749dcb3cf2671932177dff18851a57d84ac49230e4e
-Table, spilka every day of deposit 2026	tables/spilka_every_day_of_deposit_2026.tsv	spilka_every_day_of_deposit_2026.tsv	2026-12-29	10afbd43d0b761113559f288f2cd6cf863a31f953505fe5aed590ca940d0f5ab
+Table, spilka every day of deposit 2026	tables/spilka_every_day_of_deposit_2026.tsv	spilka_every_day_of_deposit_2026.tsv	2026-12-29	a255bad12911791353257c9545f1d5fb3f65a28fe5a6e9391e72f13d3007e7a9
 Table, the 24 people	tables/the_24_people.tsv	the_24_people.tsv	2026-12-29	055c367382feeba81299537791a9df6faab69d6464cbb9e0dec200c8bcf27a18
 Table, the reports	tables/the_reports.tsv	the_reports.tsv	2026-12-29	6d67db9641114cddb009bcb398af3000f190ae7dc7cba18394ab2ec73f3f4f3b
 Massachusetts Office of Campaign and Political Finance, all reports of 2026, as of December 28	https://ocpf2.blob.core.windows.net/downloads/data2/ocpf-2026-reports.zip	ocpf-2026-reports.zip	2026-12-28	

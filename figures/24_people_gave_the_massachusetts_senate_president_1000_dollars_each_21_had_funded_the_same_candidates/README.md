@@ -1,6 +1,6 @@
 # 24 people, $1,000 each, one deposit. 21 had funded the same candidates.
 
-![Above, a sheet with one column for each of 24 people and the employer each one typed. All 24 gave Karen Spilka $1,000. 21 of them had given to Scott Wiener, Alex Bores or Manny Rutinel, sixteen to all three. Below, every gift of $500 or more to Karen Spilka in 2026 as a dot by day of deposit. From January to July all dots are gray, for people who hadn't given to any of the three. On August 12 nine of eleven are red, on December 16 it is 21 of 24.](CARD.png)
+![Above, a sheet with one column for each of 24 people and the employer each one typed. All 24 gave Karen Spilka $1,000. 21 of them had given to Scott Wiener, Alex Bores or Manny Rutinel, sixteen to all three. Below, every gift of $500 or more to Karen Spilka in 2026 as a dot by day of deposit. From January to July all dots are gray, for people who hadn't given $500 or more to any of the three. On August 12 nine of eleven are red, on December 16 it is 21 of 24.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
@@ -24,9 +24,9 @@ Each of the three is a state lawmaker behind an AI law, and each ran for Congres
 
 ## Not one of them before August
 
-In 2026 Spilka's campaign deposited 196 gifts of $500 or more [on 36 days](tables/spilka_every_day_of_deposit_2026.tsv). We looked up every giver in the reports of the three candidates.
+In 2026 Spilka's campaign deposited 196 gifts of $500 or more [on 36 days](tables/spilka_every_day_of_deposit_2026.tsv). We looked up every giver in the reports of the three candidates, and counted who had given one of them $500 or more by the day of the deposit.
 
-| Days of deposit | Gifts of $500 or more | From people who had given to one of the three |
+| Days of deposit | Gifts of $500 or more | From people who had given $500 or more to one of the three |
 | --- | ---: | ---: |
 | January 6 to July 29 | 119 | **0** |
 | August 12 | 11 | **9** |

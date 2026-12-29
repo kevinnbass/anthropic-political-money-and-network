@@ -105,7 +105,7 @@ def draw():
     t(L, y+88, 'Karen Spilka in 2026: every gift of $500 or more', 72, 740)
     w = t(L, y+154, 'One dot is one gift, one column one day of deposit.', 50, 500, SEC)
     x = L+w+50
-    for c, s in ((RUST, 'had given to one of the three'), (GRAY, 'had not')):
+    for c, s in ((RUST, 'had given $500 or more to one of the three'), (GRAY, 'had not')):
         d.ellipse((x, y+118, x+40, y+158), fill=c)
         x += 56+t(x+56, y+154, s, 50, 640, c if c == RUST else SEC)+50
     base = y+1170
@@ -115,7 +115,7 @@ def draw():
     month = ''
     for i, r in enumerate(D):
         cx = L+step*(i+.5)
-        a, b = int(r['gifts_of_500_dollars_or_more']), int(r['from_people_who_had_funded_wiener_bores_or_rutinel'])
+        a, b = int(r['gifts_of_500_dollars_or_more']), int(r['from_people_who_had_given_500_dollars_or_more_to_wiener_bores_or_rutinel'])
         for j in range(a):
             cy = base-24-j*38
             d.ellipse((cx-r0, cy-r0, cx+r0, cy+r0), fill=RUST if j < b else GRAY)
@@ -138,7 +138,7 @@ def draw():
     dash(xx, y+230, base)
     t(xx-26, y+290, 'July 24: the Senate votes for the AI rules', 50, 600, SEC, 'r')
     t(xx-26, y+354, 'July 30: six lawmakers are named to settle the law', 50, 600, SEC, 'r')
-    t(L, y+470, f'January to July: {first} gifts, none from anybody who had given to one of the three', 66, 740, INK, width=xx-L-40)
+    t(L, y+470, f'January to July: {first} gifts, none from anybody who had given that much to one of the three', 66, 740, INK, width=xx-L-40)
     y = base+100
     d.line((L, y, RR, y), fill=INK, width=4)
     t(L, y+66, 'The three campaigns: what they kept, after refunds, to November 23, 2026. No paper found says who asked for these gifts. $1,000 is the most one person may give there in a year.', 46, 500, SEC, width=RR-L)
