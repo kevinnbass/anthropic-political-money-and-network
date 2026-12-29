@@ -1,0 +1,20 @@
+field	value	source
+plan_day	2026-02-10	fgs_newsletter_20260213.html
+senator	Warren	fgs_newsletter_20260213.html
+newsletter_day	February 13, 2026	fgs_newsletter_20260213.html
+company	Anthropic	transformer_20260213.html
+role	CEO	transformer_20260213.html
+committee	Banking Committee	transformer_20260213.html
+meeting_time	earlier this week	transformer_20260213.html
+newsletter	FGS Global	fgs_newsletter_20260213.html
+briefing	Transformer	transformer_20260213.html
+number	S. 4456	BILLS-119s4456is.htm
+date	April 30, 2026	BILLS-119s4456is.htm
+sponsor	Mr. Banks	BILLS-119s4456is.htm
+action	introduced the following bill	BILLS-119s4456is.htm
+title	AI OVERWATCH Act	BILLS-119s4456is.htm
+office	IN THE SENATE OF THE UNITED STATES	BILLS-119s4456is.htm
+name	Jim Banks	Page title
+pac_minimum	500	Counting rule in README.md
+source	Federal Election Commission	Report addresses in the gift table
+record	Congressional Record	Senate amendment headers
