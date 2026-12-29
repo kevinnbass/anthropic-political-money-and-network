@@ -1,0 +1,128 @@
+day	person	employer_as_printed	for	dollars	report_of_the_pac
+2026-08-07	A	Anthropic	Chris Pappas	3500	2013337
+2026-08-07	A	Anthropic	James Talarico	3500	2013337
+2026-08-07	A	Anthropic	New Hampshire Senate, Democratic nominee	3500	2013337
+2026-08-07	A	Anthropic	New Jersey Democratic State Committee	10000	2013337
+2026-08-07	A	Anthropic	Roy Cooper	3500	2013337
+2026-08-07	A	Anthropic	the PAC itself	5000	2013337
+2026-08-08	B	no job listed	Chris Pappas	3500	2013337
+2026-08-08	B	no job listed	James Talarico	3500	2013337
+2026-08-08	B	no job listed	New Hampshire Senate, Democratic nominee	3500	2013337
+2026-08-08	B	no job listed	New Jersey Democratic State Committee	10000	2013337
+2026-08-08	B	no job listed	Roy Cooper	3500	2013337
+2026-08-08	B	no job listed	the PAC itself	5000	2013337
+2026-08-08	C	Anthropic	Chris Pappas	3500	2013337
+2026-08-08	C	Anthropic	James Talarico	3500	2013337
+2026-08-08	C	Anthropic	New Hampshire Senate, Democratic nominee	3500	2013337
+2026-08-08	C	Anthropic	New Jersey Democratic State Committee	10000	2013337
+2026-08-08	C	Anthropic	Roy Cooper	3500	2013337
+2026-08-08	C	Anthropic	the PAC itself	5000	2013337
+2026-08-08	D	Anthropic	Chris Pappas	3500	2013337
+2026-08-08	D	Anthropic	Democratic Senatorial Campaign Committee	40000	2013337
+2026-08-08	D	Anthropic	James Talarico	3500	2013337
+2026-08-08	D	Anthropic	New Hampshire Senate, Democratic nominee	3500	2013337
+2026-08-08	D	Anthropic	New Jersey Democratic State Committee	10000	2013337
+2026-08-08	D	Anthropic	Roy Cooper	3500	2013337
+2026-08-09	E	Anthropic	Chris Pappas	3500	2013337
+2026-08-09	E	Anthropic	James Talarico	3500	2013337
+2026-08-09	E	Anthropic	New Hampshire Senate, Democratic nominee	3500	2013337
+2026-08-09	E	Anthropic	Roy Cooper	3500	2013337
+2026-08-09	E	Anthropic	the PAC itself	5000	2013337
+2026-08-09	F	Anthropic	the PAC itself	5000	2013337
+2026-08-10	F	Anthropic	James Talarico	3500	2013337
+2026-08-10	F	Anthropic	Roy Cooper	3500	2013337
+2026-08-11	G	Adobe	James Talarico	3500	2013337
+2026-08-11	G	Adobe	Roy Cooper	3500	2013337
+2026-08-11	G	Adobe	the PAC itself	5000	2013337
+2026-08-11	H	Jane Street Capital	James Talarico	3500	2013337
+2026-08-11	H	Jane Street Capital	Roy Cooper	3500	2013337
+2026-08-11	H	Jane Street Capital	the PAC itself	5000	2013337
+2026-08-12	I	Trajectory Labs	James Talarico	3500	2013337
+2026-08-12	I	Trajectory Labs	Roy Cooper	3500	2013337
+2026-08-12	I	Trajectory Labs	the PAC itself	5000	2013337
+2026-08-12	J	Google	James Talarico	2666.67	2013337
+2026-08-12	J	Google	Roy Cooper	2666.67	2013337
+2026-08-12	J	Google	the PAC itself	2666.66	2013337
+2026-08-13	D	Anthropic	the PAC itself	5000	2013337
+2026-08-16	K	Anthropic	James Talarico	3500	2013337
+2026-08-16	K	Anthropic	Roy Cooper	3500	2013337
+2026-08-16	K	Anthropic	the PAC itself	5000	2013337
+2026-08-17	L	Anthropic	Chris Pappas	3500	2013337
+2026-08-17	L	Anthropic	James Talarico	3500	2013337
+2026-08-17	L	Anthropic	New Hampshire Senate, Democratic nominee	1500	2013337
+2026-08-17	L	Anthropic	Roy Cooper	3500	2013337
+2026-08-17	L	Anthropic	the PAC itself	5000	2013337
+2026-08-17	N	Anthropic	Manny Rutinel	3500	2013337
+2026-08-20	G	Adobe	Manny Rutinel	3500	2013337
+2026-08-20	M	Rethink Priorities	Manny Rutinel	3500	2013337
+2026-08-28	C	Anthropic	Annie Andrews	3500	2013337
+2026-08-28	C	Anthropic	Gabe Vasquez	3500	2013337
+2026-08-28	C	Anthropic	Kristen McDonald Rivet	3500	2013337
+2026-08-28	C	Anthropic	Mark Kelly	3500	2013337
+2026-08-28	C	Anthropic	Maxwell Frost	3500	2013337
+2026-08-28	C	Anthropic	Rebecca Cooke	3500	2013337
+2026-08-28	C	Anthropic	Steven Horsford	3500	2013337
+2026-08-29	D	Anthropic	Annie Andrews	3500	2013337
+2026-08-29	D	Anthropic	Gabe Vasquez	3500	2013337
+2026-08-29	D	Anthropic	Kristen McDonald Rivet	3500	2013337
+2026-08-29	D	Anthropic	Mark Kelly	3500	2013337
+2026-08-29	D	Anthropic	Maxwell Frost	3500	2013337
+2026-08-29	D	Anthropic	Rebecca Cooke	3500	2013337
+2026-08-29	D	Anthropic	Steven Horsford	3500	2013337
+2026-08-29	F	Anthropic	Annie Andrews	3500	2013337
+2026-08-29	F	Anthropic	Gabe Vasquez	3500	2013337
+2026-08-29	F	Anthropic	Kristen McDonald Rivet	3500	2013337
+2026-08-29	F	Anthropic	Mark Kelly	3500	2013337
+2026-08-29	F	Anthropic	Maxwell Frost	3500	2013337
+2026-08-29	F	Anthropic	Rebecca Cooke	3500	2013337
+2026-08-29	F	Anthropic	Steven Horsford	3500	2013337
+2026-08-29	M	Rethink Priorities	Annie Andrews	3500	2013337
+2026-08-29	M	Rethink Priorities	Gabe Vasquez	3500	2013337
+2026-08-29	M	Rethink Priorities	Kristen McDonald Rivet	3500	2013337
+2026-08-29	M	Rethink Priorities	Mark Kelly	3500	2013337
+2026-08-29	M	Rethink Priorities	Maxwell Frost	3500	2013337
+2026-08-29	M	Rethink Priorities	Rebecca Cooke	3500	2013337
+2026-08-29	M	Rethink Priorities	Steven Horsford	3500	2013337
+2026-08-30	I	Trajectory Labs	Annie Andrews	2000	2013337
+2026-08-30	I	Trajectory Labs	Gabe Vasquez	2000	2013337
+2026-08-30	I	Trajectory Labs	Kristen McDonald Rivet	2000	2013337
+2026-08-30	I	Trajectory Labs	Mark Kelly	2000	2013337
+2026-08-30	I	Trajectory Labs	Maxwell Frost	2000	2013337
+2026-08-30	I	Trajectory Labs	Rebecca Cooke	2000	2013337
+2026-08-30	I	Trajectory Labs	Steven Horsford	2000	2013337
+2026-09-01	B	no job listed	Annie Andrews	3500	2029278
+2026-09-01	B	no job listed	Gabe Vasquez	3500	2029278
+2026-09-01	B	no job listed	Kristen McDonald Rivet	3500	2029278
+2026-09-01	B	no job listed	Mark Kelly	3500	2029278
+2026-09-01	B	no job listed	Maxwell Frost	3500	2029278
+2026-09-01	B	no job listed	Rebecca Cooke	3500	2029278
+2026-09-01	B	no job listed	Steven Horsford	3500	2029278
+2026-09-03	A	Anthropic	Annie Andrews	3500	2029278
+2026-09-03	A	Anthropic	Democratic Congressional Campaign Committee	30000	2029278
+2026-09-03	A	Anthropic	Gabe Vasquez	3500	2029278
+2026-09-03	A	Anthropic	Kristen McDonald Rivet	3500	2029278
+2026-09-03	A	Anthropic	Mark Kelly	3500	2029278
+2026-09-03	A	Anthropic	Maxwell Frost	3500	2029278
+2026-09-03	A	Anthropic	Rebecca Cooke	3500	2029278
+2026-09-03	A	Anthropic	Steven Horsford	3500	2029278
+2026-09-11	N	Anthropic	Annie Andrews	3500	2029278
+2026-09-11	N	Anthropic	Gabe Vasquez	3500	2029278
+2026-09-11	N	Anthropic	Kristen McDonald Rivet	3500	2029278
+2026-09-11	N	Anthropic	Mark Kelly	3500	2029278
+2026-09-11	N	Anthropic	Maxwell Frost	3500	2029278
+2026-09-11	N	Anthropic	Rebecca Cooke	3500	2029278
+2026-09-11	N	Anthropic	Steven Horsford	3500	2029278
+2026-09-18	G	Adobe	Jon Ossoff	3500	2029278
+2026-09-18	K	Anthropic	Jon Ossoff	2000	2029278
+2026-09-18	M	Rethink Priorities	Jon Ossoff	3500	2029278
+2026-09-19	H	Jane Street Capital	Jon Ossoff	3500	2029278
+2026-09-19	O	OpenAI	Annie Andrews	3500	2029278
+2026-09-19	O	OpenAI	Gabe Vasquez	3500	2029278
+2026-09-19	O	OpenAI	Kristen McDonald Rivet	3500	2029278
+2026-09-19	O	OpenAI	Mark Kelly	3500	2029278
+2026-09-19	O	OpenAI	Maxwell Frost	3500	2029278
+2026-09-19	O	OpenAI	Rebecca Cooke	3500	2029278
+2026-09-19	O	OpenAI	Steven Horsford	3500	2029278
+2026-09-20	O	OpenAI	Jon Ossoff	3500	2029278
+2026-09-25	M	Rethink Priorities	the PAC itself	5000	2029278
+2026-10-02	O	OpenAI	the PAC itself	2000	2034198

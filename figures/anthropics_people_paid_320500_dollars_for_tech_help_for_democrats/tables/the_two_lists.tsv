@@ -1,0 +1,88 @@
+day	person	employer_as_printed	list	candidate	running_for	dollars	booked_for	report_of_the_pac
+2026-08-07	A	Anthropic	1	James Talarico	Senate, Texas	3500	general election 2026	2013337
+2026-08-07	A	Anthropic	1	Roy Cooper	Senate, North Carolina	3500	general election 2026	2013337
+2026-08-08	B	no job listed	1	James Talarico	Senate, Texas	3500	general election 2026	2013337
+2026-08-08	B	no job listed	1	Roy Cooper	Senate, North Carolina	3500	general election 2026	2013337
+2026-08-08	C	Anthropic	1	James Talarico	Senate, Texas	3500	general election 2026	2013337
+2026-08-08	C	Anthropic	1	Roy Cooper	Senate, North Carolina	3500	general election 2026	2013337
+2026-08-08	D	Anthropic	1	James Talarico	Senate, Texas	3500	general election 2026	2013337
+2026-08-08	D	Anthropic	1	Roy Cooper	Senate, North Carolina	3500	general election 2026	2013337
+2026-08-09	E	Anthropic	1	James Talarico	Senate, Texas	3500	general election 2026	2013337
+2026-08-09	E	Anthropic	1	Roy Cooper	Senate, North Carolina	3500	general election 2026	2013337
+2026-08-10	F	Anthropic	1	James Talarico	Senate, Texas	3500	general election 2026	2013337
+2026-08-10	F	Anthropic	1	Roy Cooper	Senate, North Carolina	3500	general election 2026	2013337
+2026-08-11	G	Adobe	1	James Talarico	Senate, Texas	3500	general election 2026	2013337
+2026-08-11	G	Adobe	1	Roy Cooper	Senate, North Carolina	3500	general election 2026	2013337
+2026-08-11	H	Jane Street Capital	1	James Talarico	Senate, Texas	3500	general election 2026	2013337
+2026-08-11	H	Jane Street Capital	1	Roy Cooper	Senate, North Carolina	3500	general election 2026	2013337
+2026-08-12	I	Trajectory Labs	1	James Talarico	Senate, Texas	3500	general election 2026	2013337
+2026-08-12	I	Trajectory Labs	1	Roy Cooper	Senate, North Carolina	3500	general election 2026	2013337
+2026-08-12	J	Google	1	James Talarico	Senate, Texas	2666.67	general election 2026	2013337
+2026-08-12	J	Google	1	Roy Cooper	Senate, North Carolina	2666.67	general election 2026	2013337
+2026-08-16	K	Anthropic	1	James Talarico	Senate, Texas	3500	general election 2026	2013337
+2026-08-16	K	Anthropic	1	Roy Cooper	Senate, North Carolina	3500	general election 2026	2013337
+2026-08-17	L	Anthropic	1	James Talarico	Senate, Texas	3500	general election 2026	2013337
+2026-08-17	L	Anthropic	1	Roy Cooper	Senate, North Carolina	3500	general election 2026	2013337
+2026-08-28	C	Anthropic	2	Annie Andrews	Senate, South Carolina	3500	general election 2026	2013337
+2026-08-28	C	Anthropic	2	Gabe Vasquez	House, New Mexico	3500	general election 2026	2013337
+2026-08-28	C	Anthropic	2	Kristen McDonald Rivet	House, Michigan	3500	general election 2026	2013337
+2026-08-28	C	Anthropic	2	Mark Kelly	Senate, Arizona	3500	primary 2028	2013337
+2026-08-28	C	Anthropic	2	Maxwell Frost	House, Florida	3500	general election 2026	2013337
+2026-08-28	C	Anthropic	2	Rebecca Cooke	House, Wisconsin	3500	general election 2026	2013337
+2026-08-28	C	Anthropic	2	Steven Horsford	House, Nevada	3500	general election 2026	2013337
+2026-08-29	D	Anthropic	2	Annie Andrews	Senate, South Carolina	3500	general election 2026	2013337
+2026-08-29	D	Anthropic	2	Gabe Vasquez	House, New Mexico	3500	general election 2026	2013337
+2026-08-29	D	Anthropic	2	Kristen McDonald Rivet	House, Michigan	3500	general election 2026	2013337
+2026-08-29	D	Anthropic	2	Mark Kelly	Senate, Arizona	3500	primary 2028	2013337
+2026-08-29	D	Anthropic	2	Maxwell Frost	House, Florida	3500	general election 2026	2013337
+2026-08-29	D	Anthropic	2	Rebecca Cooke	House, Wisconsin	3500	general election 2026	2013337
+2026-08-29	D	Anthropic	2	Steven Horsford	House, Nevada	3500	general election 2026	2013337
+2026-08-29	F	Anthropic	2	Annie Andrews	Senate, South Carolina	3500	general election 2026	2013337
+2026-08-29	F	Anthropic	2	Gabe Vasquez	House, New Mexico	3500	general election 2026	2013337
+2026-08-29	F	Anthropic	2	Kristen McDonald Rivet	House, Michigan	3500	general election 2026	2013337
+2026-08-29	F	Anthropic	2	Mark Kelly	Senate, Arizona	3500	primary 2028	2013337
+2026-08-29	F	Anthropic	2	Maxwell Frost	House, Florida	3500	general election 2026	2013337
+2026-08-29	F	Anthropic	2	Rebecca Cooke	House, Wisconsin	3500	general election 2026	2013337
+2026-08-29	F	Anthropic	2	Steven Horsford	House, Nevada	3500	general election 2026	2013337
+2026-08-29	M	Rethink Priorities	2	Annie Andrews	Senate, South Carolina	3500	general election 2026	2013337
+2026-08-29	M	Rethink Priorities	2	Gabe Vasquez	House, New Mexico	3500	general election 2026	2013337
+2026-08-29	M	Rethink Priorities	2	Kristen McDonald Rivet	House, Michigan	3500	general election 2026	2013337
+2026-08-29	M	Rethink Priorities	2	Mark Kelly	Senate, Arizona	3500	primary 2028	2013337
+2026-08-29	M	Rethink Priorities	2	Maxwell Frost	House, Florida	3500	general election 2026	2013337
+2026-08-29	M	Rethink Priorities	2	Rebecca Cooke	House, Wisconsin	3500	general election 2026	2013337
+2026-08-29	M	Rethink Priorities	2	Steven Horsford	House, Nevada	3500	general election 2026	2013337
+2026-08-30	I	Trajectory Labs	2	Annie Andrews	Senate, South Carolina	2000	general election 2026	2013337
+2026-08-30	I	Trajectory Labs	2	Gabe Vasquez	House, New Mexico	2000	general election 2026	2013337
+2026-08-30	I	Trajectory Labs	2	Kristen McDonald Rivet	House, Michigan	2000	general election 2026	2013337
+2026-08-30	I	Trajectory Labs	2	Mark Kelly	Senate, Arizona	2000	primary 2028	2013337
+2026-08-30	I	Trajectory Labs	2	Maxwell Frost	House, Florida	2000	general election 2026	2013337
+2026-08-30	I	Trajectory Labs	2	Rebecca Cooke	House, Wisconsin	2000	general election 2026	2013337
+2026-08-30	I	Trajectory Labs	2	Steven Horsford	House, Nevada	2000	general election 2026	2013337
+2026-09-01	B	no job listed	2	Annie Andrews	Senate, South Carolina	3500	general election 2026	2029278
+2026-09-01	B	no job listed	2	Gabe Vasquez	House, New Mexico	3500	general election 2026	2029278
+2026-09-01	B	no job listed	2	Kristen McDonald Rivet	House, Michigan	3500	general election 2026	2029278
+2026-09-01	B	no job listed	2	Mark Kelly	Senate, Arizona	3500	primary 2028	2029278
+2026-09-01	B	no job listed	2	Maxwell Frost	House, Florida	3500	general election 2026	2029278
+2026-09-01	B	no job listed	2	Rebecca Cooke	House, Wisconsin	3500	general election 2026	2029278
+2026-09-01	B	no job listed	2	Steven Horsford	House, Nevada	3500	general election 2026	2029278
+2026-09-03	A	Anthropic	2	Annie Andrews	Senate, South Carolina	3500	general election 2026	2029278
+2026-09-03	A	Anthropic	2	Gabe Vasquez	House, New Mexico	3500	general election 2026	2029278
+2026-09-03	A	Anthropic	2	Kristen McDonald Rivet	House, Michigan	3500	general election 2026	2029278
+2026-09-03	A	Anthropic	2	Mark Kelly	Senate, Arizona	3500	primary 2028	2029278
+2026-09-03	A	Anthropic	2	Maxwell Frost	House, Florida	3500	general election 2026	2029278
+2026-09-03	A	Anthropic	2	Rebecca Cooke	House, Wisconsin	3500	general election 2026	2029278
+2026-09-03	A	Anthropic	2	Steven Horsford	House, Nevada	3500	general election 2026	2029278
+2026-09-11	N	Anthropic	2	Annie Andrews	Senate, South Carolina	3500	general election 2026	2029278
+2026-09-11	N	Anthropic	2	Gabe Vasquez	House, New Mexico	3500	general election 2026	2029278
+2026-09-11	N	Anthropic	2	Kristen McDonald Rivet	House, Michigan	3500	general election 2026	2029278
+2026-09-11	N	Anthropic	2	Mark Kelly	Senate, Arizona	3500	primary 2028	2029278
+2026-09-11	N	Anthropic	2	Maxwell Frost	House, Florida	3500	general election 2026	2029278
+2026-09-11	N	Anthropic	2	Rebecca Cooke	House, Wisconsin	3500	general election 2026	2029278
+2026-09-11	N	Anthropic	2	Steven Horsford	House, Nevada	3500	general election 2026	2029278
+2026-09-19	O	OpenAI	2	Annie Andrews	Senate, South Carolina	3500	general election 2026	2029278
+2026-09-19	O	OpenAI	2	Gabe Vasquez	House, New Mexico	3500	general election 2026	2029278
+2026-09-19	O	OpenAI	2	Kristen McDonald Rivet	House, Michigan	3500	general election 2026	2029278
+2026-09-19	O	OpenAI	2	Mark Kelly	Senate, Arizona	3500	primary 2028	2029278
+2026-09-19	O	OpenAI	2	Maxwell Frost	House, Florida	3500	general election 2026	2029278
+2026-09-19	O	OpenAI	2	Rebecca Cooke	House, Wisconsin	3500	general election 2026	2029278
+2026-09-19	O	OpenAI	2	Steven Horsford	House, Nevada	3500	general election 2026	2029278
