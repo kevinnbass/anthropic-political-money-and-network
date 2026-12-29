@@ -1,0 +1,27 @@
+a	b	sideA	sideB	kind	usd	label	color	at	from
+people	camp	R	L	money	52500	$52,500	red	0.5	1994865 1920284 2000379 C00577999 1887192 1902294 1940168 1965129 2011599 2025003
+people	pac	R	L	money	8000	$8,000	red	0.86	1994865 1920284 2000379 C00832469 1684406 2054611
+safety	camp	R	L	money	41300	$41,300	green	0.24	1902294 1908444 1920284 1939948 1965129 2011599 METR 1920222 HZ C00577999 1887192 1940168 2025003
+safety	pac	R	L	money	7500	$7,500	green	0.17	1902294 1908444 1920284 1939948 1965129 2011599 METR 1920222 HZ C00832469 1684406 2000379 2054611
+aipn	camp	R	L	money	5000	$5,000	green	0.15	1970381 2011599 C00577999 1887192 1902294 1920284 1940168 1965129 2025003
+apac	camp	R	L	money	2500	$2,500	red	0.12	2013792 2025003 C00577999 1887192 1902294 1920284 1940168 1965129 2011599
+lob	pac	R	L	money	6500	$6,500	orange	0.3	1908444 1969960 1939948 2000379 Aquia25 Aquia26 Fierce25 Nav C00832469 1684406 2054611
+camp	banks	R	L	thin			violet		C00577999 1887192 1902294 1920284 1940168 1965129 2011599 2025003 Banking Portrait 3150
+pac	banks	R	L	thin			violet		C00832469 1684406 2000379 2054611 Banking Portrait 3150
+camp	swap	B	T	thin			red		C00577999 1887192 1902294 1920284 1940168 1965129 2011599 2025003 1994865 First Second
+banks	gain	R	L	thin		sponsor	blue	0.6	Banking Portrait 3150 Gain AMD
+banks	over	R	L	thin		sponsor	blue	0.5	Banking Portrait 3150 4456 Overwatch Nvidia
+banks	vis	R	L	thin		sponsor	blue	0.6	Banking Portrait 3150 5953 Text Encode
+gain	cais	R	L	back			green		3150 Gain AMD Center
+gain	anth	R	L	back			red		3150 Gain AMD Fierce25 Fierce2 Fierce3
+over	anth	R	L	back			red		4456 Overwatch Nvidia Fierce25 Fierce2 Fierce3
+over	net	R	L	back			green		4456 Overwatch Nvidia Network2 Network3
+vis	enc	R	L	back			green		5953 Text Encode
+vis	all	R	L	back			green		5953 Text Encode Alliance
+banks	fel	B	T	people			person		Banking Portrait 3150 Roster
+banks	adv	B	T	people			person		Banking Portrait 3150 Payroll Host
+good	hor	R	L	grant		$11.8 million	gold	0.5	Grant Roster
+hor	fel	R	L	people		placed both	person	0.45	Roster
+adv	trip	R	L	people			person		Payroll Host Trip
+pfa	tv	R	L	grant		$251,485	green	0.5	WFFT WPTA EPTA WTHR WTTV WXIN
+tv	banks	R	L	people			green		WFFT WPTA EPTA WTHR WTTV WXIN Banking Portrait 3150

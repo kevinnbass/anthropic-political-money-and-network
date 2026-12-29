@@ -1,0 +1,38 @@
+box	person	group	day	account	usd	type	filing	line	employer	election
+lob	R	Aquia Group	2025-06-26	leadership PAC	2500	direct	1908444	14	AQUIA GROUP	
+lob	R	Aquia Group	2026-03-25	leadership PAC	2500	direct	1969960	7	AQUIA GROUP	
+lob	S	Fierce Government Relations	2025-11-05	leadership PAC	1000	direct	1939948	18	FIERCE GOVERNMENT RELATIONS	
+lob	T	Navigators Global	2026-06-26	leadership PAC	500	direct	2000379	4	NAVIGATORS GLOBAL	
+people	A	Anthropic	2026-04-09	campaign	3500	direct	1994865	86	ANTHROPIC	P2030
+people	A	Anthropic	2026-04-09	campaign	3500	direct	1994865	87	ANTHROPIC	G2030
+people	B	Anthropic	2026-04-09	campaign	3500	direct	1994865	90	ANTHROPIC PBC	P2030
+people	B	Anthropic	2026-04-09	campaign	3500	direct	1994865	91	ANTHROPIC PBC	G2030
+people	C	Anthropic	2026-04-10	campaign	3500	direct	1994865	109	ANTHROPIC	P2030
+people	D	Anthropic	2026-04-16	campaign	3500	direct	1994865	161	ANTHROPIC	P2030
+people	D	Anthropic	2026-04-16	campaign	3500	direct	1994865	162	ANTHROPIC	G2030
+people	D	Anthropic	2026-06-23	leadership PAC	5000	memo	2000379	37	ANTHROPIC	
+people	E	Anthropic	2026-04-17	campaign	3500	direct	1994865	181	ANTHROPIC	P2030
+people	E	Anthropic	2026-04-17	campaign	3500	direct	1994865	182	ANTHROPIC	G2030
+people	F	Anthropic	2026-06-21	leadership PAC	2000	memo	2000379	34	ANTHROPIC PBC	
+people	F	Anthropic	2026-06-21	campaign	3500	memo	1994865	1980	ANTHROPIC PBC	G2030
+people	F	Anthropic	2026-06-21	campaign	3500	memo	1994865	1993	ANTHROPIC PBC	P2030
+people	G	Anthropic	2026-06-23	leadership PAC	1000	memo	2000379	38	ANTHROPIC	
+people	G	Anthropic	2026-06-23	campaign	3500	memo	1994865	1985	ANTHROPIC	G2030
+people	G	Anthropic	2026-06-23	campaign	3500	memo	1994865	2006	ANTHROPIC	P2030
+people	H	Anthropic	2025-09-04	campaign	3500	direct	1920284	1013	ANTHROPIC, PBC	P2030
+people	H	Anthropic	2025-09-04	campaign	3500	direct	1920284	1014	ANTHROPIC, PBC	G2030
+safety	I	Redwood Research	2025-06-01	leadership PAC	5000	direct	1908444	9	REDWOOD RESEARCH	
+safety	I	Redwood Research	2025-06-06	campaign	3500	direct	1902294	1217	REDWOOD RESEARCH	G2030
+safety	I	Redwood Research	2025-06-06	campaign	3500	direct	1902294	1218	REDWOOD RESEARCH	P2030
+safety	J	AI Lab Watch	2025-08-21	campaign	3500	direct	1920284	856	AI LAB WATCH	G2030
+safety	J	AI Lab Watch	2025-08-21	campaign	3500	direct	1920284	857	AI LAB WATCH	P2030
+safety	K	Encode AI	2026-04-17	campaign	3500	direct	2011599	187	ENCODE AI CORPORATION	G2030
+safety	K	Encode AI	2026-04-17	campaign	3500	direct	2011599	188	ENCODE AI CORPORATION	P2030
+safety	L	METR	2026-04-23	campaign	3500	direct	2011599	253	METR	P2030
+safety	L	METR	2026-04-23	campaign	3500	direct	2011599	254	METR	G2030
+safety	M	AVERI	2026-01-17	campaign	3300	direct	1965129	200	AVERI	P2030
+safety	N	80,000 Hours	2025-09-04	campaign	2000	direct	1920284	1008	80000 HOURS	P2030
+safety	O	Longview Philanthropy	2025-05-25	campaign	1000	direct	1902294	1039	LONGVIEW PHILANTHROPY	P2030
+safety	P	METR	2025-10-28	leadership PAC	2500	direct	1939948	60	MODEL EVALUATION AND THREAT RESEARCH	
+safety	Q	Horizon	2025-08-21	campaign	3500	direct	1920284	854	HORIZON	P2030
+safety	Q	Horizon	2025-08-21	campaign	3500	direct	1920284	855	HORIZON	G2030

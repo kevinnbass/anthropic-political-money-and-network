@@ -1,0 +1,26 @@
+id	x	y	w	style	title	body	from
+people	60	480	560	red	$60,500|Eight people filed under Anthropic	Their own money, Sept. 2025 to June 2026.	1994865 1920284 2000379
+safety	60	930	560	green	$48,800|Nine people around AI safety	Redwood Research, METR, Encode AI, Horizon, four more.	1902294 1908444 1920284 1939948 1965129 2011599 METR 1920222 HZ
+aipn	60	1370	560	green	AI Policy Network’s PAC	March 24, 2026. One check.	1970381 2011599
+apac	60	1625	560	red	Anthropic’s own PAC	Funded by employees. August 2026.	2013792 2025003
+lob	60	1880	560	orange	Three of Anthropic’s lobbyists	Own money, given while on Anthropic’s account.	1908444 1969960 1939948 2000379 Aquia25 Aquia26 Fierce25 Nav
+camp	1010	600	480	brown	Banks for Senate	Took $1.73 million in contributions since January 2025.	C00577999 1887192 1902294 1920284 1940168 1965129 2011599 2025003
+swap	1010	955	480	red key	13 entries, $45,500	July 15 report=ANTHROPIC|Sept. 11 report=INFORMATION REQUESTED|Same gifts, same dates.	1994865 2011599 First Second
+pac	1010	1620	480	brown	The leadership PAC	Its report still names Anthropic on $8,000.	C00832469 1684406 2000379 2054611
+banks	1740	560	440	violet member	Jim Banks	Republican, Indiana. Sits on Senate Banking.	Banking Portrait 3150
+gain	2370	480	430	blue	GAIN AI Act	Nov. 6, 2025. American buyers get chips first.	3150 Gain AMD
+over	2370	860	430	blue	AI OVERWATCH Act	April 30, 2026. Would block certain chip sales.	4456 Overwatch Nvidia
+vis	2370	1240	430	blue	Frontier Model Visibility Act	Dec. 14, 2026. Labs report even unreleased models.	5953 Text Encode
+cais	3010	480	430	green	Center for AI Safety Action Fund	Lobbying report, end of 2025.	Center
+anth	3010	790	430	red	Anthropic	Its hired firm Fierce listed both chip bills.	Fierce25 Fierce2 Fierce3
+net	3010	1080	430	green	AI Policy Network	Listed OVERWATCH in two quarters of 2026.	Network2 Network3
+enc	3010	1370	430	green	Encode AI	Banks’s announcement quotes its support.	Encode
+all	3010	1650	430	green	Alliance for Secure AI	Applauded Banks and co-sponsor Andy Kim.	Alliance
+fel	1740	1840	440	person person	Two AI fellows	In the Senate office, 2025 and 2026.	Roster
+adv	2330	1840	470	person person	AI policy adviser	Senate payroll from Aug. 3, 2026.	Payroll Host
+good	60	2220	560	gold	Good Ventures Foundation	For general support, year to June 2023.	Grant
+hor	1010	2220	480	gold	Horizon Institute	Places AI fellows in Congress and agencies.	Roster
+trip	3010	2010	430	gold	$4,859|Taiwan trip	A think tank, the Institute for Security and Technology. Oct. 10–17, 2026.	Trip Host
+pfa	60	2530	560	green	Public First Action	Its name stands on all six station papers.	WFFT WPTA EPTA WTHR WTTV WXIN
+tv	1010	2530	480	green	TV ads labeled “IN‑Banks”	339 spots, Sept. 30 to Oct. 27, 2026. $9,450 billed, $242,035 ordered.	WFFT WPTA EPTA WTHR WTTV WXIN
+say	1760	2480	1680	brown note		Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21. It says that its money can’t be used to influence elections. No filing says whose money paid for the ads.	Feb July

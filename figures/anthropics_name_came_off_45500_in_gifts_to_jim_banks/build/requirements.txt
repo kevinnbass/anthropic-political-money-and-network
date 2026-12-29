@@ -1,0 +1,2 @@
+# Python 3.10 or later, uses the standard library.
+# Linux Chrome headless shell 159.0.8154.112 for the signed rendering.

@@ -1,0 +1,28 @@
+day	kind	color	usd	end	label
+2025-05-25	gift	green	1000		
+2025-06-01	gift	green	5000		
+2025-06-06	gift	green	7000		
+2025-06-26	gift	orange	2500		
+2025-08-21	gift	green	14000		
+2025-09-04	gift	green	2000		
+2025-09-04	gift	red	7000		
+2025-10-28	gift	green	2500		
+2025-11-05	gift	orange	1000		
+2026-01-17	gift	green	3300		
+2026-03-24	gift	green	5000		
+2026-03-25	gift	orange	2500		
+2026-04-09	gift	red	14000		
+2026-04-10	gift	red	3500		
+2026-04-16	gift	red	7000		
+2026-04-17	gift	green	7000		
+2026-04-17	gift	red	7000		
+2026-04-23	gift	green	7000		
+2026-06-21	gift	red	9000		
+2026-06-23	gift	red	13000		
+2026-06-26	gift	orange	500		
+2026-08-25	gift	red	2500		
+2025-11-06	event		95	middle	Nov. 6, 2025|GAIN AI Act
+2026-04-30	event		95	middle	April 30, 2026|AI OVERWATCH Act
+2026-09-11	event		95	middle	Sept. 11, 2026|Anthropic’s name comes off
+2026-12-14	event		185	end	Dec. 14, 2026|Frontier Model Visibility Act
+2026-09-30	span	green		2026-10-27	TV ads

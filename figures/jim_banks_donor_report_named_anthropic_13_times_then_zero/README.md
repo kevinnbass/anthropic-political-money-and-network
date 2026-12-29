@@ -36,7 +36,7 @@ The seven people have letters here. The first nine entries are gifts straight to
 
 ## The joint fund
 
-It filed its July report [again on the same day](https://docquery.fec.gov/dcdev/posted/2011598.fec). Three entries, three people, $25,000, and the same change. They are partly the same checks, so nobody should add them to the $45,500.
+It filed its July report [again on the same day](https://docquery.fec.gov/dcdev/posted/2011598.fec). Three entries, three people, $25,000, and the same change. The entry of one donor of Lewis and Wilkins, the small law firm below, changed the same way. They are partly the same checks, so nobody should add them to the $45,500.
 
 | Day | Person | Dollars | Job | Employer in July | Employer in September | How it came |
 | --- | --- | ---: | --- | --- | --- | --- |
