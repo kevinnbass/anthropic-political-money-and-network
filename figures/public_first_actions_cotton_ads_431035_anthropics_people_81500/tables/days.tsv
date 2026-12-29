@@ -1,0 +1,30 @@
+date	route	link	dollars	label	ids	day	locator	giver	committee	address
+2025-04-07	joint	lj	1000		F1908072 L2 D2	2025-04-07	1908072:175	one of 3 lobbyists	Cotton Majority Committee	https://docquery.fec.gov/dcdev/posted/1908072.fec
+2025-05-08	event			Cotton introduces S. 1705	S1 S2	2025-05-08	Introduction, Senate heading.			
+2025-09-30	joint	pac2	1500		F1938051 F1940636	2025-09-30	1938051:215	ARI PAC	Cotton Majority Committee	https://docquery.fec.gov/dcdev/posted/1938051.fec
+2025-10-25	joint	joint	9000		F1938051	2025-10-25	1938051:115	one of 16	Cotton Majority Committee	https://docquery.fec.gov/dcdev/posted/1938051.fec
+2025-11-05	joint	lj	1000		F1938051 L3 D3	2025-11-05	1938051:124	one of 3 lobbyists	Cotton Majority Committee	https://docquery.fec.gov/dcdev/posted/1938051.fec
+2026-02-18	joint	lj	1000		F1963890 L5 D5	2026-02-18	1963890:94	one of 3 lobbyists	Cotton Majority Committee	https://docquery.fec.gov/dcdev/posted/1963890.fec
+2026-03-05	joint	lj	5000		F1963890 L4 D4	2026-03-05	1963890:201	one of 3 lobbyists	Cotton Majority Committee	https://docquery.fec.gov/dcdev/posted/1963890.fec
+2026-04-29	direct	personal	3500		F1995683	2026-04-29	1995683:639	one of 16	Cotton for Senate	https://docquery.fec.gov/dcdev/posted/1995683.fec
+2026-05-12	direct	personal	3500		F1995683	2026-05-12	1995683:1088	one of 16	Cotton for Senate	https://docquery.fec.gov/dcdev/posted/1995683.fec
+2026-05-13	direct	personal	3500		F1995683	2026-05-13	1995683:1116	one of 16	Cotton for Senate	https://docquery.fec.gov/dcdev/posted/1995683.fec
+2026-05-18	direct	personal	3500		F1995683	2026-05-18	1995683:1296	one of 16	Cotton for Senate	https://docquery.fec.gov/dcdev/posted/1995683.fec
+2026-05-18	direct	personal	3500		F1995683	2026-05-18	1995683:1300	one of 16	Cotton for Senate	https://docquery.fec.gov/dcdev/posted/1995683.fec
+2026-05-19	direct	personal	3500		F1995683	2026-05-19	1995683:1366	one of 16	Cotton for Senate	https://docquery.fec.gov/dcdev/posted/1995683.fec
+2026-05-20	direct	personal	3500		F1995683	2026-05-20	1995683:1410	one of 16	Cotton for Senate	https://docquery.fec.gov/dcdev/posted/1995683.fec
+2026-06-03	direct	personal	3500		F1995683	2026-06-03	1995683:2077	one of 16	Cotton for Senate	https://docquery.fec.gov/dcdev/posted/1995683.fec
+2026-06-22	direct	personal	3500		F1995683	2026-06-22	1995683:2845	one of 16	Cotton for Senate	https://docquery.fec.gov/dcdev/posted/1995683.fec
+2026-06-27	direct	ld	3500		F1995683 L1 D1	2026-06-27	1995683:3018	one of 3 lobbyists	Cotton for Senate	https://docquery.fec.gov/dcdev/posted/1995683.fec
+2026-07-04	joint	joint	5000		F2022366	2026-07-04	2022366:12	one of 16	Cotton Majority Committee	https://docquery.fec.gov/dcdev/posted/2022366.fec
+2026-07-11	event			TV ads run, July 11-24	TV01 TV02 TV05 TV06 TV07 TV08 TV09 TV10 TV11	2026-07-11 to 2026-07-24	Each p. 1, advertiser and product. Gross totals on pp. 11, 4, 11, 7, 5, 7, 10, 11, 4 respectively. See tv.tsv for prices and dates.			
+2026-07-17	joint	joint	13500		F2022366	2026-07-17	2022366:51	one of 16	Cotton Majority Committee	https://docquery.fec.gov/dcdev/posted/2022366.fec
+2026-07-18	joint	joint	13500		F2022366	2026-07-18	2022366:56	one of 16	Cotton Majority Committee	https://docquery.fec.gov/dcdev/posted/2022366.fec
+2026-07-22	joint	joint	13500		F2022366	2026-07-22	2022366:64	one of 16	Cotton Majority Committee	https://docquery.fec.gov/dcdev/posted/2022366.fec
+2026-07-24	joint	joint	9500		F2022366	2026-07-24	2022366:67	one of 16	Cotton Majority Committee	https://docquery.fec.gov/dcdev/posted/2022366.fec
+2026-08-23	direct	personal	3500		F2025400	2026-08-23	2025400:1909	one of 16	Cotton for Senate	https://docquery.fec.gov/dcdev/posted/2025400.fec
+2026-09-28	joint	joint	3500		F2022366	2026-09-28	2022366:163	one of 16	Cotton Majority Committee	https://docquery.fec.gov/dcdev/posted/2022366.fec
+2026-10-09	direct	pac0	2500		F2037445 F2031402	2026-10-09	2037445:575	Anthropic PAC	Cotton for Senate	https://docquery.fec.gov/dcdev/posted/2037445.fec
+2026-10-21	direct	pac1	5000		F2057831 F2059367	2026-10-21	2057831:986	AI Policy Network PAC	Cotton for Senate	https://docquery.fec.gov/dcdev/posted/2057831.fec
+2026-10-28	direct	personal	3500		F2057831	2026-10-28	2057831:585	one of 16	Cotton for Senate	https://docquery.fec.gov/dcdev/posted/2057831.fec
+2026-12-21	event			House passes revised text in S. 6088	S5 S6 S7	2026-12-21	S. 6088 roll 382. Revised text pp. 15–16. Presented to President. No enactment in saved status.			

@@ -1,0 +1,18 @@
+id	start	end	kind	color	dollars	a	b	label	ids	day	locator
+personal	direct	camp	gift	red	38500	0	-138		F1995683 F2025400 F2057831	2026-04-29 to 2026-10-28	1995683:639, 1995683:1088, 1995683:1116, 1995683:1296, 1995683:1300, 1995683:1366, 1995683:1410, 1995683:2077, 1995683:2845, 2025400:1909, 2057831:585
+pac0	apac	camp	gift	red	2500	0	-25		F2037445 F2031402	2026-10-09	2037445:575 receipt, 2031402:160 sent Sept. 30
+pac1	npac	camp	gift	green	5000	0	55		F2057831 F2059367	2026-10-21	2057831:986 receipt, 2059367:8 sent Oct. 20
+pac2	ari	fund	gift	green	1500	0	0		F1938051 F1940636	2025-09-30	1938051:215 receipt, 1940636:41 sent Sept. 17. Both headers line 2.
+ld	lobby	camp	gift	gold	3500	-54	129		F1995683 L1 D1	2026-06-27	1995683:3018, LD-203 item 19. LD-2 activity 1 and LD-203 items 19, 1, 4, 10 and 1 respectively, by lobbyist ID, in quarter of Anthropic work. FEC 1995683:3018, 1908072:175, 1938051:124, 1963890:94, 1963890:201
+lj	lobby	fund	gift	gold	8000	55	-122		F1908072 F1938051 F1963890 L2 D2 L3 D3 L4 D4 L5 D5	2025-04-07 to 2026-03-05	1908072:175, 1938051:124, 1963890:94, 1963890:201. D2–5 items 1,4,10,1. D4 items 11 and 12 split item 10.
+joint	six	fund	gift	red	67500	0	122		F1938051 F2022366	2025-10-25 to 2026-09-28	1938051:115, 2022366:12, 2022366:51, 2022366:56, 2022366:64, 2022366:67, 2022366:163
+s0	fund	camp	up	umber	29000	0	0	$21,000 from people at Anthropic	F1942040 F2025400 F2037445 F1902604 F1964685 F1938051 F2022366 F1908072 F1963890	2025-01-01 to 2026-11-23	Gross attributions only. 1942040:3696, 1942040:3766, 2025400:3704, 2025400:3714, 2025400:3698, 2037445:590, 1902604:3583, 1942040:3612, 1964685:1638, 1964685:1741, 1942040:3706. See shares.tsv.
+s1	fund	lead	split	umber	23500	-118	0	Leadership PAC	F1951401 F2030243 F1969109 F1938051 F2022366 F1963890 PAC	2025-01-01 to 2026-11-23	Gross attributions only. 1951401:108, 2030243:34, 2030243:25, 2030243:30, 2030243:23, 1969109:17. See shares.tsv.
+s2	fund	others	split	umber	16000	0	-105	America One	F2021271 F2022366	2025-01-01 to 2026-11-23	Gross attributions only. 2021271:24, 2021271:25, 2021271:26, 2021271:29. See shares.tsv.
+s3	fund	others	split	umber	8500	134	130	NRSC legal fund	F2032982 F2022366	2025-01-01 to 2026-11-23	Gross attributions only. 2032982:53801. See shares.tsv.
+tv	station	pfa	invoice	green	431035	0	0	Stations billed	TV01 TV02 TV05 TV06 TV07 TV08 TV09 TV10 TV11	2026-07-11 to 2026-07-24	Each p. 1, advertiser and product. Gross totals on pp. 11, 4, 11, 7, 5, 7, 10, 11, 4 respectively. See tv.tsv for prices and dates.
+staff	horizon	senator	person	violet		0	-295	The same person|was deputy|legislative director|in 2026	H1 H2 H3	2024 and 2026-04-01 to 2026-09-30	Horizon placements and profile. Senate 119–8 part I, cover, PDF pp. 947–948. Policy advisor/deputy legislative director, name withheld.
+office	camp	senator	relation	umber		-5	285	Campaign	S1 F1995683 F2009895	2025-01-01 to 2026-11-23	Cotton for Senate cover and joint statement, participant 1. No money goes to the person.
+sponsor	senator	bill	relation	umber		351	0	Introduced	S1 S2	2025-05-08	Sponsor and Senate heading.
+support	bill	network	relation	green		0	0	Backed it	N1	2026-01-13	Public letter, first paragraph.
+mention	bill	company	relation	gray		104	0	Listed it	B1	2026 Q2	Only an issue listing.

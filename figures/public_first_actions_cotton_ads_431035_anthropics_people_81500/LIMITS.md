@@ -1,0 +1,35 @@
+# What this page does not show
+
+## The television count
+
+Each [included invoice](tables/tv.tsv) names Public First Action in the advertiser field and Cotton in the product field. Eight say “AR-Cotton”. [KTHV](https://files.fcc.gov/download/4dcbcb35-c437-4aab-b917-0b4835f40f62.pdf) says “9039-ISSUE-US SENATOR COTTON”. Six advertiser labels append “PAC”. That label alone cannot identify a funding account. The billing address names an agency. The figure measures gross station charges, before commission. The invoices don’t show final payment or audience size.
+
+Count each airing of PFAARTV01H once, including each spot on the combined KHBS and KHOG invoice just once. Sum the listed rates and compare them with the gross totals. The [air dates](tables/airings.tsv) differ from invoice periods. In particular, the [second KATV invoice](https://files.fcc.gov/download/b9ac6895-ea25-4331-b3f0-22fc001e759c.pdf) covers a billing period ending July 26, but the last listed spot is July 24. The two [KATV bills](tables/excluded.tsv) bring the broader count to 1,061 spots and $552,535. The narrower rule here requires Cotton’s name.
+
+The [online ad](https://www.youtube.com/watch?v=cDn6zeNX8L0) credits Public First Action. Its closing words are visible at 29.5 seconds. We could not establish its first release date, match its script to the broadcasts or establish why the advertiser chose Cotton. Anthropic’s [first announcement](https://www.anthropic.com/news/donate-public-first-action) and [second announcement](https://www.anthropic.com/news/donation-public-first-action) total $40 million. Anthropic says both gifts were restricted to public education and policy and could not be used to influence candidate elections. No filing reviewed identifies which funds covered these ads.
+
+## Original gifts and later credits
+
+We used the campaign and joint fund reports listed in [sources.tsv](sources.tsv) from January 1, 2025 through November 23, 2026. We counted itemized individual receipts whose employer field reads Anthropic, Anthropic PBC or Anthropic, PBC. Employer entries are the filers’ reports. They can omit people or use variant spellings. The map’s “own money” describes receipts reported as personal contributions. These papers cannot independently establish the ultimate source of the money.
+
+[The counts](tables/people.tsv) use distinct first and last name pairs, ignoring case and surrounding spaces. Eleven direct givers plus six joint givers less one overlap makes 16. Names alone can miss variants or combine different people. The public tables omit personal names and persistent identifiers. To check distinct people, compare the original [filing lines](tables/days.tsv). The totals check uses the published group counts.
+
+Use the physical line in the linked electronic filing, counting the header as 1 and splitting records at newlines. Fields are separated by character 28. The [shares table](tables/shares.tsv) uses filing number followed by line number. Follow the original receipt to each recipient’s memo and then to its parent transfer. Check the date, giver, account and joint committee. A repeated original amount describes the same gift. Sum only the share column. Transfers can pool gifts and reflect costs. The chart shows gross allocations, so a committee’s bank deposit can differ.
+
+For example, the [October 25 gift](https://docquery.fec.gov/dcdev/posted/1938051.fec) on line 115 produced two [campaign entries](https://docquery.fec.gov/dcdev/posted/1942040.fec) on lines 3696 and 3766 and a [leadership PAC entry](https://docquery.fec.gov/dcdev/posted/1951401.fec) on line 108. Count $9,000 once. The [joint statement](https://docquery.fec.gov/dcdev/posted/2009895.fec) lists five participants. Only four have shares here. The Republican Party of Arkansas has none in these gifts.
+
+The [leadership PAC registration](https://docquery.fec.gov/dcdev/posted/1883591.fec) lists Cotton on line 5. [America One](https://docquery.fec.gov/dcdev/posted/1865425.fec) and the [NRSC](https://docquery.fec.gov/dcdev/posted/2032982.fec) are separate recipients. The latter’s line 53801 specifies legal proceedings. The map says nothing about how either used the money.
+
+## Lobbying and staff
+
+The [lobbyist table](tables/lobbyists.tsv) pairs a firm’s LD-2 for the quarter with the same lobbyist’s LD-203 contribution disclosure and a matching receipt. The selection covers five personal gifts from three people. It is limited to the documented matches. The [March report](https://lda.gov/filings/public/contribution/4d21d0d8-2f23-4375-9ac4-61e3ec71c3f0/print/) lists $5,000 in item 10 and its two shares in items 11 and 12. We excluded a [later $10,000 joint receipt](https://docquery.fec.gov/dcdev/posted/2053418.fec) on November 19, line 53. We could not verify its distribution or the same quarter’s lobbying match. It falls outside the 16-person group.
+
+The [five client filings](tables/who_lobbied_on_the_bill.tsv) are examples. [One outside firm](https://lda.gov/filings/public/filing/9389667a-a5ea-4572-bf77-a71207627990/print/) also listed the bill for Anthropic among several issues. A team list cannot tell us which person worked on which bill. The [AI Policy Network letter](https://theaipn.org/aipn-calls-on-congress-to-pass-chip-security-act/) states that group’s position. The [cosponsor table](tables/cosponsors.tsv) follows the [November 17, 2026 record](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml). The saved [S. 6088 history](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml) ends with presentation to the President.
+
+[Horizon’s review](https://horizonpublicservice.org/horizons-2024-year-in-review/) dates the placement. Its [directory](https://horizonpublicservice.org/fellows/) is a starting point for the role. The [Senate report](https://www.govinfo.gov/content/pkg/GPO-CDOC-119sdoc8/pdf/GPO-CDOC-119sdoc8-1.pdf#page=948) covers April through September 2026. It cannot establish later employment or an assignment on this bill.
+
+## What the checks cover
+
+In [sources.tsv](sources.tsv), day is the date checked. The hash covers the saved bytes. The file column gives neutral filenames for comparison. For FEC reports we hashed the extracted filing. For LD-2 and LD-203 search results we hashed the whole saved JSON or CSV and matched the filing identifier in the public link. The two announcements are text captures. H1 links to the directory for privacy and hashes the individual profile. The [official portrait](build/portrait.jpg) is included. The saved copies aren’t in this folder. Each one has its address in [sources.tsv](sources.tsv).
+
+The offline check uses the public tables, [labels](tables/copy.tsv), [boxes](tables/nodes.tsv), [connections](tables/links.tsv) and [quotations](tables/quotes.tsv). It cannot verify a speaker’s intent or the completeness of the filings. The supplied fonts and Pillow 12.1.1 with FreeType 2.14.2 and WOFF2 support reproduced the image here. Other font engines may rasterize differently.
