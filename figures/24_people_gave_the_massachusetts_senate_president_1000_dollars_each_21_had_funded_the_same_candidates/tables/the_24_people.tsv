@@ -1,0 +1,25 @@
+person	state	employer_as_typed	job_as_typed	to_Karen_Spilka	Wiener_gave	Wiener_paid_back	Wiener_kept	Bores_gave	Bores_paid_back	Bores_kept	Rutinel_gave	Rutinel_paid_back	Rutinel_kept	first_gift_to_the_three	last_gift_to_the_three	how_matched
+A	CA	Adobe	Research Scientist	1000	7000	0	7000	3500	0	3500	7000	3500	3500	2026-05-26	2026-08-20	name and ZIP area
+B	NM	Guidelight AI Standards	Member of Research Staff	1000	7000	0	7000	7000	3500	3500	7000	0	7000	2025-09-25	2025-10-23	name and ZIP area
+C	FL	Anthropic	Member of Technical Staff	1000	7000	0	7000	7000	3500	3500	7000	0	7000	2025-10-20	2026-02-05	name and employer, other address
+D	CA	Coefficient Giving	Managing Director	1000	7000	0	7000	7000	3500	3500	7000	3500	3500	2025-10-20	2026-08-26	name and ZIP area
+E	NY	Epoch AI	Researcher	1000	12500	5500	7000	7000	3500	3500	3500	0	3500	2025-01-27	2026-05-23	name and ZIP area
+F	CA	Center for American Continuity	COO	1000	7000	0	7000	7000	3500	3500	7500	500	7000	2025-04-10	2026-09-03	name and ZIP area
+G	CA	Not Employed	Not Employed	1000	7000	0	7000	7000	3500	3500	7000	0	7000	2025-10-20	2026-09-30	name and ZIP area
+H	CA	AI Futures Project	Researcher	1000	7000	0	7000	7000	3500	3500	7000	3500	3500	2025-10-20	2026-09-22	name and ZIP area
+I	CA	Not Employed	Not Employed	1000	7000	0	7000	7000	3500	3500	7000	0	7000	2025-12-28	2026-09-15	name and ZIP area
+J	CA	Not Employed	Not Employed	1000	7000	0	7000	7000	3500	3500	8000	0	8000	2025-06-25	2026-11-13	name and ZIP area
+K	CA	Future of Life Institute	Director of Operations	1000	7000	0	7000	7000	3500	3500	7000	0	7000	2025-10-18	2025-10-22	name and ZIP area
+L	DE	Not Employed	Not Employed	1000	7000	0	7000	7000	3500	3500	7000	0	7000	2025-01-27	2025-10-22	name and ZIP area
+M	MA	SecureBio	Director	1000	7000	0	7000	7000	3500	3500	3500	0	3500	2025-10-20	2026-03-30	name and ZIP area
+N	MA	Centre for Effective Altruism	Head of Community Health	1000	7000	0	7000	7000	3500	3500	3500	0	3500	2025-10-20	2026-03-30	name and ZIP area
+O	TX	own name	Technologist and philanthropist	1000	7000	0	7000	7000	3500	3500	3500	0	3500	2025-10-20	2026-03-31	name and ZIP area
+P	CA	Lorien Psychiatry	Psychiatrist	1000	1000	0	1000	7000	3500	3500	3300	0	3300	2025-01-28	2025-10-22	name and ZIP area
+Q	CA	own name	stock market speculator	1000	7000	0	7000	7000	3500	3500	0	0	0	2025-10-20	2025-10-22	name and ZIP area
+R	London	ARIA	Programme Director	1000	0	0	0	7000	3500	3500	21974	0	21974	2025-07-07	2026-09-30	name and employer, other address
+S	CA	Not Employed	Not Employed	1000	7000	0	7000	7000	3500	3500	0	0	0	2025-10-20	2025-12-08	name and ZIP area
+T	CA	OpenAI Foundation	Program Officer	1000	6980	0	6980	0	0	0	6800	0	6800	2025-02-27	2025-10-22	name and ZIP area
+U	CA	Not Employed	Not Employed	1000	0	0	0	7000	3500	3500	7000	0	7000	2025-10-20	2026-03-30	name and ZIP area
+V	CA	RAND	Researcher	1000	0	0	0	0	0	0	0	0	0			no gift to these found
+W	GA	Not Employed	Not Employed	1000	0	0	0	0	0	0	0	0	0			no gift to these found
+X	MA	EcoLogical Solutions	Green Hotelier & Sustainability Consultant	1000	0	0	0	0	0	0	0	0	0			no gift to these found

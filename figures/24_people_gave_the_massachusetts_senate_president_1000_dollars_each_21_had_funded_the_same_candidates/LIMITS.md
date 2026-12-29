@@ -1,0 +1,15 @@
+# What this page does not show
+
+**That somebody organized it.** The page shows that the same people gave to the same politicians. It doesn't show a list, a request or an organizer.
+
+**That the gifts have to do with the AI bill.** The dates stand side by side. No paper ties one of these gifts to the bill.
+
+**Who is one person.** The state's file and the federal reports have no common number for a giver. We took last name and first name, and for 19 of the 21 the first three digits of the ZIP code agree, too. Two, C and R, print another address, and there the employer agrees. One of the 19 has a very common name, in Delaware, with gifts to all three candidates from the same ZIP area. Five more givers of 2026 share a name with a giver to one of the three, at another address and with another employer. They count as gray.
+
+**The number for the whole country.** 123 counts a person by last name and first name out of the 27 reports, and adds up the gifts to each campaign. With the first three digits of the ZIP code it is 109, and then 15 of the 24 are among them, because C moved. Our first count, 112, came from a table that lacks most gifts after October 14, 2026. The reports for the last weeks of the year aren't out yet.
+
+**The employer.** It is what a giver typed. "Not Employed" can mean anything from retired to between two jobs. The table doesn't say that an employer knew of a gift.
+
+**What the campaigns kept.** The sums are gifts less refunds in the newest reports to November 23, 2026. Later refunds aren't in them. For Rutinel gifts to the joint fund are counted whole, and a part of them can have gone to others.
+
+**The three candidates as a measure.** We chose them because each of them is behind a state's AI law and ran for Congress in 2026. We knew that some of the 24 had given to them before we counted. The other 35 days of deposit were counted by the same rule.
