@@ -1,0 +1,16 @@
+paper	address	file	day	sha256
+Table, the 16 gifts	tables/the_16_gifts.tsv	the_16_gifts.tsv	2026-12-29	f31c120458e6ce9c49d64eb3faf0bbd6e2fd7e85e2e005382e162518aabf36a2
+Table, how many gave to all three	tables/how_many_gave_to_all_three.tsv	how_many_gave_to_all_three.tsv	2026-12-29	996a3ea650275f19f9df67cba64eb3b3ade9d4b2f36df8fafc8b1258bc907fd3
+Table, people by number of senators	tables/people_by_number_of_senators.tsv	people_by_number_of_senators.tsv	2026-12-29	8d51108157a60c42bb41858b1cf23e3035b59fdf290c1e40a0c866426bb0e522
+Table, the 21 funds	tables/the_21_funds.tsv	the_21_funds.tsv	2026-12-29	3624367d94b992ea3bfb298f3f837d6713a6cd79a6581444ca2b8fec7a7d9a80
+Table, Van Hollen’s joint fund by quarter	tables/van_hollens_joint_fund_by_quarter.tsv	van_hollens_joint_fund_by_quarter.tsv	2026-12-29	80d9fee98779ae78836f8328c4340cc2235c47db0fe88d1390de88863fdc22c9
+Nextgov on the hearing	https://www.nextgov.com/artificial-intelligence/2026/12/lawmakers-signal-aim-greater-frontier-ai-model-evaluation-funding-next-year/417878/	nextgov_dec17.html	2026-12-17	e7bad8343ddfb54e34bf727ecf213ba63f2ab1bb83aa3547c3e36a5c2d811e45
+Chris Van Hollen on X, the words of the post	https://x.com/ChrisVanHollen/status/2134065757109563484	two_posts_dec18.tsv	2026-12-18	ebc2bdc4efa2d7a745b3a6a82c350f8de02be39ddc503b532a0724d75113ab3a
+Senator Van Hollen and 16 senators to the president	https://www.vanhollen.senate.gov/news/press-releases/van-hollen-more-than-15-senate-democrats-push-trump-to-negotiate-ai-guardrails-with-xi	vanhollen_letter_20260923.txt	2026-09-23	408768a1429eee93b86edad30e5ad4e3c02e2d2a3b59385178775886a00d8d5e
+Senator Van Hollen on the run for leader	https://www.vanhollen.senate.gov/news/press-releases/van-hollen-statement-on-running-for-majority-leader	vanhollen_leader_20261112.txt	2026-11-12	0c4e4d952891213011e66ea3a2e7733f5de336b561e72b6f3c16afd21ca96120
+Senator Gillibrand on the Pentagon and Anthropic	https://www.gillibrand.senate.gov/?p=38795	g38795.html	2026-03-05	ccf3af3792fecfeb8761781c8db65ff45ad921f2197e6fef59dd8e6cebdece75
+DSCC on its chair	https://www.dscc.org/article/sen-kirsten-gillibrand-to-return-as-dscc-chair-for-2028-cycle-following-historic-gain-of-nine-senate-seats-that-delivered-a-56-seat-majority/	dscc_chair2028.html	2026-12-15	db5faa3c965fcf562647e501a1242c1749b870f2cbb52ca950ccda9b95161fe9
+Senator Padilla on the order on state AI laws	https://www.padilla.senate.gov/newsroom/press-releases/padilla-statement-on-trumps-executive-order-undermining-californias-ai-leadership	padilla_eo.html	2025-12-11	e7788abb3ff2bbf24d5afc91032bc92c192267586f90d69377f40ca947af81c6
+Senate, senators whose terms expire in 2031	https://www.senate.gov/senators/Class_I.htm	class1.html	2026-12-29	7b24c74499d96004a365c6482b741eb5b42f550488ca578d0666723c53e800c5
+Senate, senators whose terms expire in 2029	https://www.senate.gov/senators/Class_III.htm	class3.html	2026-12-29	c4ca1feda0a50c4271c4e43d0967d1558247f0d9c0a876b691b7d84ebabe4b64
+Federal Election Commission, contribution limits	https://www.fec.gov/help-candidates-and-committees/candidate-taking-receipts/contribution-limits/	fec_limits.html	2026-12-29	aaf9fa5a2c6e44f2bd2478f9d8b0066ec6aacc93526269c4dc98cfa51880bcde

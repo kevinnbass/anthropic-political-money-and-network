@@ -1,0 +1,17 @@
+person	employer_as_printed	state	day	senator	fund	committee	dollars	report
+A	Anthropic	CA	2026-08-24	Chris Van Hollen	Van Hollen Victory Fund	C00487207	12000	2022916
+A	Anthropic	CA	2026-09-29	Kirsten Gillibrand	Gillibrand Victory Fund	C00768762	12000	2025748
+A	Anthropic	CA	2026-09-29	Alex Padilla	Adelante Fund	C00868117	12000	2027308
+B	Anthropic	CA	2026-09-26	Kirsten Gillibrand	Gillibrand Victory Fund	C00768762	12000	2025748
+B	Anthropic	CA	2026-09-26	Alex Padilla	Adelante Fund	C00868117	12000	2027308
+B	Anthropic	CA	2026-09-26	Chris Van Hollen	Van Hollen Victory Fund	C00487207	12000	2022916
+C	Anthropic	CA	2026-09-29	Kirsten Gillibrand	Gillibrand Victory Fund	C00768762	12000	2025748
+C	Anthropic	CA	2026-09-29	Alex Padilla	Adelante Fund	C00868117	12000	2027308
+C	Anthropic	CA	2026-09-29	Chris Van Hollen	Van Hollen Victory Fund	C00487207	12000	2022916
+D	Anthropic	IL	2026-09-29	Kirsten Gillibrand	Gillibrand Victory Fund	C00768762	12000	2025748
+D	Anthropic	IL	2026-09-29	Alex Padilla	Adelante Fund	C00868117	12000	2027308
+D	Anthropic	IL	2026-09-30	Chris Van Hollen	Van Hollen Victory Fund	C00487207	12000	2022916
+E	Anthropic	CA	2026-08-24	Chris Van Hollen	Van Hollen Victory Fund	C00487207	12000	2022916
+F	Anthropic	CA	2026-09-26	Alex Padilla	Adelante Fund	C00868117	12000	2027308
+G	Anthropic	CA	2026-09-29	Chris Van Hollen	Van Hollen Victory Fund	C00487207	12000	2022916
+H	Anthropic	CA	2026-09-29	Chris Van Hollen	Van Hollen Victory Fund	C00487207	12000	2022916
