@@ -107,6 +107,8 @@ def check(args):
     equal({(r['receiver'], r['day_of_deposit']): D(r['dollars_from_people_at_anthropic']) for r in q if int(r['gifts_from_people_at_anthropic'])}, dict(ours), 'days of deposit')
     equal([(int(r['gifts_from_people_at_anthropic']), int(r['all_gifts_from_individuals'])) for n in names[:6] for r in q if (r['receiver'], r['day_of_deposit']) == (n, '2026-08-12')].count((10, 10)), 5, 'ten of ten')
     equal([(r['workplace_as_printed'], r['people'], r['same_names']) for r in p if r['days'] == '1'][1:], [('Smith, Costello & Crawford', '3', '3'), ('Kearney, Donovan & McGee, P.C.', '3', '3'), ('Bulfinch Strategies Group', '3', '3')], 'workplaces, one day')
+    equal([(r['people'], r['same_names']) for r in p if r['days'] == '14' and r['workplace_as_printed'] == 'Anthropic'], [('6', '13')], 'Anthropic within 14 days')
+    equal(max(int(r['same_names']) for r in p if r['days'] == '14' and r['workplace_as_printed'] != 'Anthropic'), 7, 'the others within 14 days')
     before = [r for r in q if r['day_of_deposit'] <= '2026-07-30']
     require(before and all(int(r['gifts_from_people_at_anthropic']) == 0 for r in before), 'nothing in July')
     listed = [r for r in g if r['receiver'] in names]
@@ -114,6 +116,25 @@ def check(args):
     equal((sum(D(r['dollars']) for r in listed), sum(D(r['dollars']) for r in listed if r['receiver'] in four), sum(D(r['dollars']) for r in listed if r['day_of_deposit'] > '2026-09-01')), (D('206357.14'), D('32964.23'), D('64928.58')), 'the primary')
     equal([sum(int(r['gifts_from_people_at_anthropic']) for r in q if r['day_of_deposit'] == d) for d in ('2026-08-07', '2026-08-10', '2026-08-12')], [3, 12, 93], 'first days')
     equal(sum(all(D(r[n]) > 0 for n in names[u:w]) or not any(D(r[n]) > 0 for n in names[u:w]) for r in a for u, w in ((0, 6), (6, 11), (11, 16), (16, 19))), 67, '67 of 68')
+    # the letters, the newcomers, who handled the rules
+    lt, hand, steps = table('the_letters'), table('who_handled_the_ai_rules'), table('the_ai_rules_step_by_step')
+    equal([r['letter'] for r in lt], list('ABCDEFGHIJKLMNOPQR'), 'letters')
+    for r in lt:
+        v = [q for q in g if q['giver'] == r['giver'] and q['receiver'] in names]
+        equal((len(v), len({q['receiver'] for q in v}), sum((D(q['dollars']) for q in v), D(0)), min((q['day_of_deposit'] for q in v), default='none')),
+              (int(r['gifts_to_them']), int(r['names_on_the_list']), D(r['dollars_to_them']), r['first_deposit_for_a_name_on_the_list']), 'letter ' + r['letter'])
+    new = [r for r in lt if r['new_in_september'] == 'yes']
+    equal(([r['letter'] for r in new], sum(int(r['gifts_to_them']) for r in new), sum(D(r['dollars_to_them']) for r in new), sorted(int(r['names_on_the_list']) for r in new)), (list('MNOPQ'), 55, D(49000), [3, 6, 11, 16, 19]), 'five new people')
+    require(all('2026-09-02' <= r['first_deposit_for_a_name_on_the_list'] <= '2026-09-16' for r in new), 'their first days')
+    m1 = [q for q in g if q['giver'] == lt[12]['giver'] and q['day_of_deposit'] == '2026-09-02']
+    equal((len(m1), {q['dollars'] for q in m1}, min(q['day_of_deposit'] for q in g if 'Rodrigues' in q['receiver'])), (11, {'312.50'}, '2026-09-14'), 'M on September 2, and no gift to Rodrigues yet')
+    for r in hand:
+        v = [q for q in g if q['receiver'] == r['lawmaker']]
+        equal((len(v), sum((D(q['dollars']) for q in v), D(0))), (int(r['gifts_from_people_at_anthropic']), D(r['dollars'])), r['lawmaker'])
+    dem = [r for r in hand if r['party'] == 'Democrat']
+    paid = {r['lawmaker'] for r in dem if D(r['dollars'])}
+    equal((len(dem), len(paid), sum(D(r['dollars']) for r in dem), len(hand)), (16, 11, D('107410.74'), 18), 'who handled the rules')
+    equal({last(n) for n in lawmakers + ['Carole Fiola']} - {last(n) for n in paid}, {'brownsberger', 'cusack', 'lawn', 'oday'}, 'the four others')
     for r in rows(ROOT/'sources.tsv'):
         if r['file'].endswith('.tsv'):
             equal(digest(T/r['file']), r['sha256'], r['file'])
@@ -124,8 +145,8 @@ def check(args):
     equal({r['file'] for r in rows(ROOT/'sources.tsv') if r['file'].endswith('.tsv')}, {p.name for p in T.glob('*.tsv')}, 'table list')
     if args.papers:
         read = lambda n: ' '.join(re.sub('<[^>]*>', ' ', (args.papers/n).read_text(encoding='utf-8', errors='replace')).split())
-        for n, words in {'mgl55_7A.html': ['shall not exceed the sum of $1,000 in a calendar year', 'the sum of five thousand dollars', 'the sum of five hundred dollars'],
-                         'fec_ao.html': ['divided equally among all of the committees listed on the form'], 'ocpf_970cmr1.txt': ['deemed to take place on the day the funds are received'],
+        for n, words in {'mgl55_10A.html': ['any person charged with the responsibility of delivering individual contributions from a group of officers or employees'], 'mgl55_7A.html': ['shall not exceed the sum of $1,000 in a calendar year', 'the sum of five thousand dollars', 'the sum of five hundred dollars'],
+                         'fec_ao.html': ['divided equally among all of the committees listed on the form'], 'ocpf_970cmr1.txt': ['deemed to take place on the day the funds are received', 'are not subject to the provisions of M.G.L. c. 55, § 10A unless the', 'within ten days thereafter, the original report shall be filed'],
                          'h5576_history.html': ['148 YEAS to 2 NAYS', 'House NON-concurred in the Senate amendment'],
                          'globe_20260828.html': ['for his seat in Tuesday’s primary election', 'facing a challenge from the Boston Mayor', 'including Brownsberger and Rush', 'the same amounts on the same days to the same candidates', 'are personal and not company-directed'],
                          'senate_journal_july_23.txt': ['Messrs. Rush, Moore, Lewis, Mark, Montigny and Collins and Ms. Edwards moved 471']}.items():
@@ -133,19 +154,41 @@ def check(args):
                 require(w in read(n), n + ': ' + w)
         house, senate = [' '.join((args.papers/n).read_text(encoding='utf-8', errors='replace').lower().split()) for n in ('h5576_text.txt', 's3228_text.txt')]
         require(all(house.count(w) == 0 and senate.count(w) > 30 for w in ('frontier', 'catastrophic')), "no safety rules in the House's bill, a chapter in the Senate's")
+        flat = lambda n: ' '.join((args.papers/n).read_text(encoding='utf-8', errors='replace').split())
+        for n, f, words in (('S.2630', 's2630_text.txt', ['Michael O. Moore']), ('H.5527', 'h5527_text.txt', ['CAROLE A. FIOLA', 'a large frontier developer shall annually retain a third party to', 'less frequently than once every one-hundred-eighty (180) days']),
+                            ('H.5562', 'h5562_text.txt', ['AARON MICHLEWITZ', 'substituting therefor the accompanying bill']), ('H.5576', 'h5576_text.txt', []),
+                            ('S.3178', 's3178_text.txt', ['Michael J. Rodrigues', 'There shall be a special commission to review and assess emerging']), ('S.3224', 'rush_amendment_471_s3224.txt', []), ('S.3228', 's3228_text.txt', [])):
+            text = flat(f)
+            for r in steps:
+                if r['bill'] == n and r['the_word_frontier']:
+                    equal((text.lower().count('frontier'), text.lower().count('catastrophic')), (int(r['the_word_frontier']), int(r['the_word_catastrophic'])), n)
+            for w in words:
+                require(w in text, n + ': ' + w)
+        require('7/2/2026' in read('h5527_history.html') and 'referred to the committee on Bonding, Capital Expenditures and State Assets' in read('h5527_history.html'), 'the history of H.5527')
+        require('Rodrigues' not in read('globe_20260828.html'), 'the Globe without Rodrigues')
+        people = {}
+        for n in ('maHouse.html', 'maSenate.html'):
+            for tr in re.findall(r'<tr\b.*?</tr>', (args.papers/n).read_text(encoding='utf-8', errors='replace'), re.S):
+                i = re.search(r'/Legislators/Profile/(\w+)', tr)
+                if i:
+                    people[i[1].upper()] = 'Democrat' in re.sub('<[^>]+>', ' ', tr)
+        ring = {x.upper() for n in ('J33', 'J12', 'J32', 'H34', 'S30') for x in re.findall(r'/Legislators/Profile/(\w+)', (args.papers/f'committee_{n}.html').read_text(encoding='utf-8', errors='replace'))}
+        equal((sum(people.values()), sum(people.values())-len(dem), len({x for x in ring if people.get(x)})), (166, 150, 68), 'Democrats in the legislature')
         print('Papers match.')
     if args.archive:
         recount(args.archive, g, set(sixteen), x, require)
         everybody(args.archive, g, names, q, p, require)
         print("The state's file gives the same people, gifts, days of deposit and everybody else.")
+    import draw_boxes
     import draw_card
     import draw_list
     equal(page.splitlines()[0], '# ' + ' '.join(draw_card.title), 'headline')
     require('It looks coordinated' in page and 'No record found says who made a list' in page, 'the conclusion and its limit')
-    require(len((ROOT/'ALT.txt').read_text(encoding='utf-8')) < 1300 and limits.startswith('# What this page does not show\n'), 'ALT or limits')
+    require(len((ROOT/'ALT.txt').read_text(encoding='utf-8')) < 1800 and limits.startswith('# What this page does not show\n'), 'ALT or limits')
+    require('leading part in the rules | 16 | **11** |' in page and '| 150 | 4 |' in page and '55 gifts, $49,000' in page, 'the two shares and the newcomers on the page')
     for link in re.findall(r'\]\((?!https:)([^)#]+)[^)]*\)', page + limits):
         require((ROOT/link).is_file(), 'local link ' + link)
-    for name, im in {**draw_card.render(), **draw_list.render()}.items():
+    for name, im in {**draw_card.render(), **draw_boxes.render(), **draw_list.render()}.items():
         with Image.open(ROOT/name) as saved:
             require(saved.size == im.size and ImageChops.difference(saved.convert('RGB'), im).getbbox() is None, 'Image differs: ' + name)
     for line in (ROOT/'MANIFEST.sha256').read_text().splitlines():

@@ -14,6 +14,23 @@ It means that the people who gave seem to have acted together, from one list. It
 
 "Personal gifts" on the card are the state's record type 201, gifts by individuals. Campaigns deposited other money that day, too, such as gifts from committees. "Nothing before July 31" means that no gift to these names in the 2026 file prints Anthropic as the employer or in the job.
 
+## Who counts as having had a part in the AI rules
+
+We set the parts after seeing the gifts. Another choice gives another share:
+
+- **All members of the committees.** 68 Democrats sit on the five committees that recommended a bill with the rules or took them out, by the rosters of December 29. Nine of them got money.
+- **The scheduling committee.** The House's committee on Steering, Policy and Scheduling had H.5527 for two days and put it on the calendar. Its chair, Kevin Honan, isn't in our 16 and got nothing.
+- **Other AI proposals.** Senator Dylan Fernandes moved amendment 183, which the Senate rejected. It is about computer monitoring of workers and automated decisions and has no word on frontier models. Fernandes got nothing. H.77 of Farley-Bouvier is about AI at work, too, and 26 others signed it, Collins among them.
+- **Votes.** The House passed its bill 148 to 2. The Senate adopted the audits after remarks, and no roll call on them is in the journal. So everybody else had a vote, too.
+
+The chairs are those of the rosters of December 29, 2026. Moore, Fiola, Michlewitz and Rodrigues signed the reports. For the committee of Finn and Cronin the bill's history has the recommendation and no name.
+
+A box on the card says what a lawmaker did. It doesn't say that a gift was for it. The boxed gifts came in the same waves as the pale ones.
+
+## What the September gifts show
+
+They show that the order of September 2 was made for the same 16 names, before the state's file or the Globe had all 16 as receivers. They don't show who passed the names on, or when. A person can have asked a colleague. "Recruited" is a question, not a finding.
+
 ## How the workplaces were compared
 
 A workplace is what the campaign printed. "The," "and," "Inc." and the like are left out, and two spellings count as one workplace when their next seven letters agree. That can join two firms or split one. Retired, self-employed and unemployed people, students and cities as employers are left out. A person is a last name and the first letter of the first name. Gifts of every kind of payment count. A search with another rule for employer and person, for 14 days, found the same firms without The Karol Group.

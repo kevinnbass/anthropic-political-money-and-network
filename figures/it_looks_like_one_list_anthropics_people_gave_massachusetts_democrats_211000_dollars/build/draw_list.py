@@ -1,4 +1,4 @@
-"""Picture 2, the list: 19 names in four blocks, 17 people in columns, one dot a gift. Drawn by payouts-desk, checked by payouts-supervisor."""
+"""Picture 3, the list: 19 names in four blocks, 17 people in columns, one dot a gift. Drawn by payouts-desk, checked by payouts-supervisor."""
 import sys
 from functools import lru_cache
 from pathlib import Path
@@ -86,7 +86,7 @@ def render():
     t(L,y+122,'that the gifts "are personal and not company-directed". Six more gifts, $6,000, went outside this pattern.',46,500,SEC,width=R-L)
     t(L,y+178,'Sources   Massachusetts campaign finance office (OCPF), gifts July 31 to December 28, 2026; General Laws chapter 55, section 7A; Boston Globe.',44,450,MUTE,width=R-L)
     im = im.crop((0, 0, W, int(y+225)))
-    return {'CARD_2.png': im, 'preview390_2.png': im.resize((390, round(im.height*390/W)), Image.Resampling.LANCZOS), 'preview1000_2.png': im.resize((1000, round(im.height*1000/W)), Image.Resampling.LANCZOS)}
+    return {'CARD_3.png': im, 'preview390_3.png': im.resize((390, round(im.height*390/W)), Image.Resampling.LANCZOS), 'preview1000_3.png': im.resize((1000, round(im.height*1000/W)), Image.Resampling.LANCZOS)}
 
 
 if __name__ == '__main__':

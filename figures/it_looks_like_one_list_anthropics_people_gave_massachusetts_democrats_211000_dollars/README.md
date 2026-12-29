@@ -2,9 +2,11 @@
 
 ![A time line with 19 rows, one for each name that got money. One dot is one gift. On August 12 a solid column runs through eleven rows, and the later gifts step down the page.](CARD.png)
 
-![19 names in four blocks, 17 people in columns. Every person fills whole blocks, and one ring marks the only gift that is missing.](CARD_2.png)
+![A time line with a letter in every dot. Red boxes hold the eleven lawmakers and the governor who had a part in the AI rules, the rest is pale.](CARD_2.png)
 
-[The cards in words](ALT.txt) · [What this page does not show](LIMITS.md) · Card 1 at [390 px](preview390.png) and [1000 px](preview1000.png) · Card 2 at [390 px](preview390_2.png) and [1000 px](preview1000_2.png)
+![19 names in four blocks, 17 people in columns. Every person fills whole blocks, and one ring marks the only gift that is missing.](CARD_3.png)
+
+[The cards in words](ALT.txt) · [What this page does not show](LIMITS.md) · Card 1 at [390 px](preview390.png) and [1000 px](preview1000.png) · Card 2 at [390 px](preview390_2.png) and [1000 px](preview1000_2.png) · Card 3 at [390 px](preview390_3.png) and [1000 px](preview1000_3.png)
 
 Six lawmakers have been negotiating the AI law of Massachusetts since July 30, 2026. On **August 12**, 13 days later, eleven campaigns and party funds deposited **93 gifts, $73,357.10, from the same ten people who list Anthropic as their employer.** All ten gave to the same first six names.
 
@@ -32,12 +34,14 @@ After August 12 the next names followed: seven gifts to Michael Finn on August 1
 
 ## Why August?
 
-By then it was open if the state gets these rules at all. The House's bill has no safety rules for AI companies ([H.5576](https://malegislature.gov/Bills/194/H5576.pdf), 225 pages, the word "frontier" doesn't occur). The Senate's version has a chapter of them ([S.3228](https://malegislature.gov/Bills/194/S3228.pdf)). The days come from the [bill's history](https://malegislature.gov/Bills/194/H5576).
+By then it was open if the state gets AI safety rules at all. They had been in the House's bill in June, and the House took them out in July. The Senate voted for them, and the House said no. [Every step with its paper](tables/the_ai_rules_step_by_step.tsv).
 
 | Day | What happened | Gifts from people at Anthropic to the 19 names in 2026 |
 | --- | --- | --- |
-| July 8 | The House passes the bill without AI safety rules, 148 to 2 | none |
-| July 24 | The Senate passes its version with AI safety rules and yearly audits | none |
+| June 22 | A House bill has the rules, with a yearly outside audit and an outside test of the models at least every 180 days ([H.5527](https://malegislature.gov/Bills/194/H5527)) | none |
+| July 6 | The House's committee on Ways and Means puts another text in its place, without the rules ([H.5562](https://malegislature.gov/Bills/194/H5562)) | none |
+| July 8 | The House passes the bill without them, 148 to 2 ([H.5576](https://malegislature.gov/Bills/194/H5576.pdf), the word "frontier" doesn't occur on its 225 pages) | none |
+| July 24 | The Senate passes its version with the rules, a yearly outside audit and an outside test at least every 120 days ([S.3228](https://malegislature.gov/Bills/194/S3228.pdf)) | none |
 | July 30 | The House says no to the Senate's version, and six negotiators are named | none |
 | August 7 | The first deposits, three gifts to the governor | 3 |
 | August 10 | Governor, lieutenant governor and state party | 12 |
@@ -48,6 +52,29 @@ The dates stand side by side. No paper found says that one led to the other. The
 **It was election season, too.** The state's primary was on September 1. The [Globe](https://www.bostonglobe.com/2026/08/28/newsletters/anthropic-campaign-donations-legislature-the-scrum/) names four of the 19 with a challenger: Rush, Brownsberger, Lawn and Collins. They got $32,964.23 of the $206,357.14 that went to the 19, 16 percent. Of the $206,357.14, $64,928.58 was deposited after the primary.
 
 **August 12 is a day of deposit.** Card gifts mostly arrive once a week: 4,043 of the 5,548 card gifts of 2026 to these eleven names were deposited on a Wednesday, and August 12 was one. **On the Wednesday before, August 5, six of the eleven got 201 gifts, and none came from people at Anthropic.** So the ten gave within about a week, not on one day.
+
+## Who handled the AI rules?
+
+We followed the rules through the bills and wrote down every Democrat with one of these leading parts: negotiates the final law, leads a chamber, moved the audit amendment, or chairs a committee that recommended a bill with the rules or took them out.
+
+| | Democrats | Got money from people at Anthropic |
+| --- | ---: | ---: |
+| With a leading part in the rules | 16 | **11** |
+| Everybody else in the legislature | 150 | 4 |
+
+The eleven are Michlewitz, Finegold, Rodrigues, Fiola, Spilka, Mariano, Rush, Collins, Moore, Farley-Bouvier and Finn, with $107,410.74 together. **Five of the 16 got nothing: Jason Lewis, Paul Mark, Mark Montigny and Lydia Edwards, who moved the audits, too, and John Cronin, who chairs a committee with Finn.** The four others with money are Brownsberger, Cusack, Lawn and O'Day, all leaders or committee chairs. The two Republican negotiators, Soter and Durant, got nothing. [Every name with its part](tables/who_handled_the_ai_rules.tsv).
+
+**We set these parts after seeing the gifts,** so the two shares describe what happened and prove no plan. Michlewitz signed the report of July 6 that left the rules out, so a part in the rules doesn't mean support for them. [Who else could be counted](LIMITS.md).
+
+## After August
+
+**Five more people at Anthropic show up between September 2 and September 16.** None of them had a gift to any of the 19 names before. Together they gave 55 gifts, $49,000, in the same blocks: 19, 16, 11, 6 and 3 names. Four have nothing else in this count. One of them had given Burhan Azeem $1,000 on August 3. [The letters, person by person](tables/the_letters.tsv).
+
+**The first of the five is M on the card.** The eleven gifts of September 2 are $312.50 each. $5,000 over 16 names is $312.50, so on that day M's order already had 16 names. One of the 16 is Michael Rodrigues. **On September 2 the state's file had no gift to Rodrigues from anybody at Anthropic.** The first two, from M and N, were deposited on September 14, and the older givers' eight on September 21. The Globe's article of August 28 doesn't have the name Rodrigues.
+
+Three people had made room for a 14th lawmaker long before that. A, B and C gave everybody the maximum, but D, E and F split a sum, and their shares of $642.86 fit only when 14 lawmakers divide $9,000 (F left out one). They were deposited on August 12, when nobody could see a gift to Rodrigues.
+
+Most other late dots can be late deposits. A campaign that brings its money to the bank once a month shows a gift weeks after its neighbor.
 
 ## Who else gives like this?
 
@@ -62,7 +89,7 @@ We went through every workplace printed in the state's 446,950 gifts from indivi
 
 [Smith, Costello & Crawford](https://www.publicpolicylaw.com/) offers "consulting and lobbying services." At Kearney, Donovan & McGee 125 of the 398 gifts print a lobbyist's job. [Bulfinch](https://bulfinchstrategies.com/) calls itself "public policy architects." $200 a year is the most that a lobbyist may give a candidate.
 
-**With 14 days instead of one, five more workplaces do it.** The law firm Morgan & Morgan has the most people, 23, with the same three names. The others are O'Neill and Associates, Brian Hickey Associates, The Karol Group and Tremont Strategies Group. Kearney, Donovan & McGee then has three people with seven names in common. [The table for 1, 7 and 14 days](tables/workplaces_that_gave_like_this.tsv).
+**With 14 days instead of one, five more workplaces do it.** At Anthropic it is then six people with 13 names in common. The law firm Morgan & Morgan has the most people, 23, with the same three names. The others are O'Neill and Associates, Brian Hickey Associates, The Karol Group and Tremont Strategies Group. Kearney, Donovan & McGee then has three people with seven names in common. [The table for 1, 7 and 14 days](tables/workplaces_that_gave_like_this.tsv).
 
 ## 1. The list
 
@@ -92,6 +119,8 @@ We went through every workplace printed in the state's 446,950 gifts from indivi
 **The cent.** Four of the 14 lawmakers got a cent less than the others, and in both $10,000 splits they are the same four: Rush, Brownsberger, Cusack and Collins. In the split with 15 names it's those four again. They aren't neighbors in the alphabet. In the state's whole file for 2026 one other gift has one of these two sums, the one to O'Day that stays out of this count ([limits](LIMITS.md)). That looks like one split with the names in one order, used more than once. It says nothing about who made it.
 
 [The legal maximum, name by name](tables/the_legal_maximum.tsv).
+
+**Asking is allowed, delivering has to be reported.** By [chapter 55, section 10A](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVIII/Chapter55/Section10A) and [970 CMR 1.07](https://ocpf2.blob.core.windows.net/pdf/legaldocs/970CMR1.pdf) a lobbyist, a political action committee or a person in charge of delivering pooled gifts of a company's employees has to report such gifts to the state within ten days. Only asking for gifts isn't enough. The state's bulk file has no type for these reports, so we can't see if there is one, and no paper here says that anybody collected or delivered gifts.
 
 **Forms can do this.** Some donation forms list several recipients and divide one amount equally among them, as the [Federal Election Commission described in 2014](https://www.fec.gov/updates/ao-2014-13-contributions-earmarked-for-multiple-committees). No paper here shows that such a form was used, or which one.
 
@@ -146,6 +175,7 @@ An [earlier page](https://github.com/kevinnbass/anthropic-political-money-and-ne
 - [Every day of deposit](tables/every_deposit_day.tsv) · [Every workplace that gave like this](tables/workplaces_that_gave_like_this.tsv)
 - [The list](tables/the_list.tsv) · [Every gift](tables/every_gift_since_july_31.tsv) · [Who got it](tables/who_got_it.tsv) · [The legal maximum](tables/the_legal_maximum.tsv)
 - [The first 16 and everybody else](tables/the_sixteen_and_everybody_else.tsv) · [Leaders and chairs](tables/leaders_and_chairs.tsv) · [The negotiators](tables/the_negotiators.tsv)
+- [The letters](tables/the_letters.tsv) · [Who handled the AI rules](tables/who_handled_the_ai_rules.tsv) · [The rules step by step](tables/the_ai_rules_step_by_step.tsv)
 - [August 12](tables/august_12.tsv) · [Before July 31](tables/before_july_31.tsv) · [Senate passages and dates](tables/senate_and_dates.tsv) · [Addresses, dates and file hashes](sources.tsv)
 
 The gifts come from the [reports of the Massachusetts Office of Campaign and Political Finance for 2026](https://ocpf2.blob.core.windows.net/downloads/data2/ocpf-2026-reports.zip), as of December 28. That file holds names and home addresses and isn't copied here.
@@ -159,4 +189,4 @@ python3 -IB build/count.py --check
 sha256sum -c MANIFEST.sha256
 ```
 
-The checker rebuilds the list from the 219 gifts, tests that every person gave in whole blocks, does the split of $5,000 and $10,000 again, adds up every table and draws both cards again in memory. With the state's file it repeats the whole count, everybody else's gifts and the search through all workplaces: `python3 -IB build/count.py --check --archive ocpf-2026-reports.zip`. One gift changed by a dollar stops it. Success ends with `count: PASS`.
+The checker rebuilds the list and the letters from the 219 gifts, tests that every person gave in whole blocks, does the split of $5,000 and $10,000 again, adds up every table and draws the three cards again in memory. With the state's file it repeats the whole count, everybody else's gifts and the search through all workplaces: `python3 -IB build/count.py --check --archive ocpf-2026-reports.zip`. One gift changed by a dollar stops it. Success ends with `count: PASS`.
