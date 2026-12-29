@@ -1,0 +1,210 @@
+day	giver	employer_as_printed	receiver	office_in_the_file	dollars	report_number_at_the_state	report_filed
+2026-08-03	M01	Anthropic PBC	Burhan Azeem	Senate	1000.00	1040142	8/28/2026
+2026-08-07	M02	Anthropic	Maura T. Healey	Statewide	1000.00	1037448	8/7/2026
+2026-08-07	M03	Anthropic	Maura T. Healey	Statewide	1000.00	1037448	8/7/2026
+2026-08-07	M04	Anthropic PBC	Maura T. Healey	Statewide	1000.00	1037448	8/7/2026
+2026-08-10	M05	Anthropic	Democratic State Committee	N/A	5000.00	1039426	8/24/2026
+2026-08-10	M06	Anthropic PBC	Democratic State Committee	N/A	5000.00	1039426	8/24/2026
+2026-08-10	M02	Anthropic	Democratic State Committee	N/A	5000.00	1039426	8/24/2026
+2026-08-10	M03	Anthropic	Democratic State Committee	N/A	5000.00	1039426	8/24/2026
+2026-08-10	M04	Anthropic PBC	Democratic State Committee	N/A	5000.00	1039426	8/24/2026
+2026-08-10	M05	Anthropic	Kimberley Driscoll	Statewide	1000.00	1043897	9/22/2026
+2026-08-10	M06	Anthropic PBC	Kimberley Driscoll	Statewide	1000.00	1043897	9/22/2026
+2026-08-10	M02	Anthropic	Kimberley Driscoll	Statewide	1000.00	1043897	9/22/2026
+2026-08-10	M03	Anthropic	Kimberley Driscoll	Statewide	1000.00	1043897	9/22/2026
+2026-08-10	M04	Anthropic PBC	Kimberley Driscoll	Statewide	1000.00	1043897	9/22/2026
+2026-08-10	M05	Anthropic	Maura T. Healey	Statewide	1000.00	1037895	8/11/2026
+2026-08-10	M06	Anthropic PBC	Maura T. Healey	Statewide	1000.00	1037895	8/11/2026
+2026-08-12	M07	Anthropic	Aaron Michlewitz	House	642.86	1039589	8/24/2026
+2026-08-12	M08	Anthropic	Aaron Michlewitz	House	642.86	1039589	8/24/2026
+2026-08-12	M09	Anthropic PBC	Aaron Michlewitz	House	642.86	1039589	8/24/2026
+2026-08-12	M05	Anthropic	Aaron Michlewitz	House	1000.00	1039589	8/24/2026
+2026-08-12	M06	Anthropic PBC	Aaron Michlewitz	House	1000.00	1039589	8/24/2026
+2026-08-12	M10	Anthropic	Aaron Michlewitz	House	1000.00	1039589	8/24/2026
+2026-08-12	M03	Anthropic	Aaron Michlewitz	House	1000.00	1039589	8/24/2026
+2026-08-12	M11	Anthropic	Aaron Michlewitz	House	1000.00	1039589	8/24/2026
+2026-08-12	M12	Anthropic	Aaron Michlewitz	House	1000.00	1039589	8/24/2026
+2026-08-12	M13	Anthropic	Aaron Michlewitz	House	1000.00	1039589	8/24/2026
+2026-08-12	M07	Anthropic	Barry R. Finegold	Senate	642.86	1038025	8/12/2026
+2026-08-12	M08	Anthropic	Barry R. Finegold	Senate	642.86	1038025	8/12/2026
+2026-08-12	M09	Anthropic PBC	Barry R. Finegold	Senate	642.86	1038025	8/12/2026
+2026-08-12	M05	Anthropic	Barry R. Finegold	Senate	1000.00	1038025	8/12/2026
+2026-08-12	M06	Anthropic PBC	Barry R. Finegold	Senate	1000.00	1038025	8/12/2026
+2026-08-12	M10	Anthropic	Barry R. Finegold	Senate	1000.00	1038025	8/12/2026
+2026-08-12	M03	Anthropic	Barry R. Finegold	Senate	1000.00	1038025	8/12/2026
+2026-08-12	M11	Anthropic	Barry R. Finegold	Senate	1000.00	1038025	8/12/2026
+2026-08-12	M12	Anthropic	Barry R. Finegold	Senate	1000.00	1038025	8/12/2026
+2026-08-12	M13	Anthropic	Barry R. Finegold	Senate	1000.00	1038025	8/12/2026
+2026-08-12	M05	Anthropic	Committee for a Democratic Senate Pol Action Comm.	N/A	500.00	1038028	8/12/2026
+2026-08-12	M06	Anthropic PBC	Committee for a Democratic Senate Pol Action Comm.	N/A	500.00	1038028	8/12/2026
+2026-08-12	M10	Anthropic	Committee for a Democratic Senate Pol Action Comm.	N/A	500.00	1038028	8/12/2026
+2026-08-12	M03	Anthropic	Committee for a Democratic Senate Pol Action Comm.	N/A	500.00	1038028	8/12/2026
+2026-08-12	M11	Anthropic	Committee for a Democratic Senate Pol Action Comm.	N/A	500.00	1038028	8/12/2026
+2026-08-12	M07	Anthropic	Committee for a Democratic Senate Pol Action Comm.	N/A	500.00	1038028	8/12/2026
+2026-08-12	M08	Anthropic	Committee for a Democratic Senate Pol Action Comm.	N/A	500.00	1038028	8/12/2026
+2026-08-12	M12	Anthropic	Committee for a Democratic Senate Pol Action Comm.	N/A	500.00	1038028	8/12/2026
+2026-08-12	M13	Anthropic	Committee for a Democratic Senate Pol Action Comm.	N/A	500.00	1038028	8/12/2026
+2026-08-12	M09	Anthropic PBC	Committee for a Democratic Senate Pol Action Comm.	N/A	500.00	1038028	8/12/2026
+2026-08-12	M05	Anthropic	House Victory Fund Political Action Committee	N/A	500.00	1042991	9/10/2026
+2026-08-12	M06	Anthropic PBC	House Victory Fund Political Action Committee	N/A	500.00	1042991	9/10/2026
+2026-08-12	M10	Anthropic	House Victory Fund Political Action Committee	N/A	500.00	1042991	9/10/2026
+2026-08-12	M03	Anthropic	House Victory Fund Political Action Committee	N/A	500.00	1042991	9/10/2026
+2026-08-12	M11	Anthropic	House Victory Fund Political Action Committee	N/A	500.00	1042991	9/10/2026
+2026-08-12	M07	Anthropic	House Victory Fund Political Action Committee	N/A	500.00	1042991	9/10/2026
+2026-08-12	M08	Anthropic	House Victory Fund Political Action Committee	N/A	500.00	1042991	9/10/2026
+2026-08-12	M12	Anthropic	House Victory Fund Political Action Committee	N/A	500.00	1042991	9/10/2026
+2026-08-12	M13	Anthropic	House Victory Fund Political Action Committee	N/A	500.00	1042991	9/10/2026
+2026-08-12	M09	Anthropic PBC	House Victory Fund Political Action Committee	N/A	500.00	1042991	9/10/2026
+2026-08-12	M07	Anthropic	John Lawn	House	642.86	1039125	8/22/2026
+2026-08-12	M08	Anthropic	John Lawn	House	642.86	1039125	8/22/2026
+2026-08-12	M09	Anthropic	John Lawn	House	642.86	1039125	8/22/2026
+2026-08-12	M05	Anthropic	John Lawn	House	1000.00	1039125	8/22/2026
+2026-08-12	M06	Anthropic	John Lawn	House	1000.00	1039125	8/22/2026
+2026-08-12	M03	Anthropic	John Lawn	House	1000.00	1039125	8/22/2026
+2026-08-12	M07	Anthropic	Karen Spilka	Senate	642.86	1037999	8/12/2026
+2026-08-12	M08	Anthropic	Karen Spilka	Senate	642.86	1037999	8/12/2026
+2026-08-12	M09	Anthropic PBC	Karen Spilka	Senate	642.86	1037999	8/12/2026
+2026-08-12	M05	Anthropic	Karen Spilka	Senate	1000.00	1037999	8/12/2026
+2026-08-12	M06	Anthropic PBC	Karen Spilka	Senate	1000.00	1037999	8/12/2026
+2026-08-12	M10	Anthropic	Karen Spilka	Senate	1000.00	1037999	8/12/2026
+2026-08-12	M03	Anthropic	Karen Spilka	Senate	1000.00	1037999	8/12/2026
+2026-08-12	M11	Anthropic	Karen Spilka	Senate	1000.00	1037999	8/12/2026
+2026-08-12	M12	Anthropic	Karen Spilka	Senate	1000.00	1037999	8/12/2026
+2026-08-12	M13	Anthropic	Karen Spilka	Senate	1000.00	1037999	8/12/2026
+2026-08-12	M07	Anthropic	Mark James Cusack	House	642.85	1038039	8/12/2026
+2026-08-12	M08	Anthropic	Mark James Cusack	House	642.85	1038039	8/12/2026
+2026-08-12	M09	Anthropic PBC	Mark James Cusack	House	642.85	1038039	8/12/2026
+2026-08-12	M05	Anthropic	Mark James Cusack	House	1000.00	1038039	8/12/2026
+2026-08-12	M06	Anthropic PBC	Mark James Cusack	House	1000.00	1038039	8/12/2026
+2026-08-12	M10	Anthropic	Mark James Cusack	House	1000.00	1038039	8/12/2026
+2026-08-12	M03	Anthropic	Mark James Cusack	House	1000.00	1038039	8/12/2026
+2026-08-12	M07	Anthropic	Michael Rush	Senate	642.85	1038006	8/12/2026
+2026-08-12	M08	Anthropic	Michael Rush	Senate	642.85	1038006	8/12/2026
+2026-08-12	M09	Anthropic PBC	Michael Rush	Senate	642.85	1038006	8/12/2026
+2026-08-12	M05	Anthropic	Michael Rush	Senate	1000.00	1038006	8/12/2026
+2026-08-12	M06	Anthropic PBC	Michael Rush	Senate	1000.00	1038006	8/12/2026
+2026-08-12	M10	Anthropic	Michael Rush	Senate	1000.00	1038006	8/12/2026
+2026-08-12	M03	Anthropic	Michael Rush	Senate	1000.00	1038006	8/12/2026
+2026-08-12	M07	Anthropic Pbc	Nicholas P. Collins	Senate	642.85	1041994	9/3/2026
+2026-08-12	M08	Anthropic Pbc	Nicholas P. Collins	Senate	642.85	1041994	9/3/2026
+2026-08-12	M09	Anthropic Pbc	Nicholas P. Collins	Senate	642.85	1041994	9/3/2026
+2026-08-12	M05	Anthropic Pbc	Nicholas P. Collins	Senate	1000.00	1041994	9/3/2026
+2026-08-12	M06	Anthropic Pbc	Nicholas P. Collins	Senate	1000.00	1041994	9/3/2026
+2026-08-12	M03	Anthropic Pbc	Nicholas P. Collins	Senate	1000.00	1041994	9/3/2026
+2026-08-12	M07	Anthropic	Ronald Mariano	House	642.86	1038032	8/12/2026
+2026-08-12	M08	Anthropic	Ronald Mariano	House	642.86	1038032	8/12/2026
+2026-08-12	M09	Anthropic PBC	Ronald Mariano	House	642.86	1038032	8/12/2026
+2026-08-12	M05	Anthropic	Ronald Mariano	House	1000.00	1038032	8/12/2026
+2026-08-12	M06	Anthropic PBC	Ronald Mariano	House	1000.00	1038032	8/12/2026
+2026-08-12	M10	Anthropic	Ronald Mariano	House	1000.00	1038032	8/12/2026
+2026-08-12	M03	Anthropic	Ronald Mariano	House	1000.00	1038032	8/12/2026
+2026-08-12	M11	Anthropic	Ronald Mariano	House	1000.00	1038032	8/12/2026
+2026-08-12	M12	Anthropic	Ronald Mariano	House	1000.00	1038032	8/12/2026
+2026-08-12	M13	Anthropic	Ronald Mariano	House	1000.00	1038032	8/12/2026
+2026-08-12	M07	Anthropic	William N. Brownsberger	Senate	642.85	1038097	8/12/2026
+2026-08-12	M08	Anthropic	William N. Brownsberger	Senate	642.85	1038097	8/12/2026
+2026-08-12	M09	Anthropic PBC	William N. Brownsberger	Senate	642.85	1038097	8/12/2026
+2026-08-12	M05	Anthropic	William N. Brownsberger	Senate	1000.00	1038097	8/12/2026
+2026-08-12	M06	Anthropic PBC	William N. Brownsberger	Senate	1000.00	1038097	8/12/2026
+2026-08-12	M10	Anthropic	William N. Brownsberger	Senate	1000.00	1038097	8/12/2026
+2026-08-12	M03	Anthropic	William N. Brownsberger	Senate	1000.00	1038097	8/12/2026
+2026-08-18	M07	Anthropic	Michael J. Finn	House	642.86	1038554	8/18/2026
+2026-08-18	M08	Anthropic	Michael J. Finn	House	642.86	1038554	8/18/2026
+2026-08-18	M09	Anthropic	Michael J. Finn	House	642.86	1038554	8/18/2026
+2026-08-18	M05	Anthropic	Michael J. Finn	House	1000.00	1038554	8/18/2026
+2026-08-18	M14	Anthropic	Michael J. Finn	House	1000.00	1038554	8/18/2026
+2026-08-18	M10	Anthropic	Michael J. Finn	House	1000.00	1038554	8/18/2026
+2026-08-18	M03	Anthropic	Michael J. Finn	House	1000.00	1038554	8/18/2026
+2026-08-19	M04	Anthropic PBC	Aaron Michlewitz	House	1000.00	1046895	10/6/2026
+2026-08-19	M04	Anthropic PBC	Barry R. Finegold	Senate	1000.00	1038750	8/19/2026
+2026-08-19	M04	Anthropic Pbc	Committee for a Democratic Senate Pol Action Comm.	N/A	500.00	1038671	8/19/2026
+2026-08-19	M04	Anthropic PBC	House Victory Fund Political Action Committee	N/A	500.00	1042992	9/10/2026
+2026-08-19	M04	Anthropic PBC	John Lawn	House	1000.00	1049176	10/26/2026
+2026-08-19	M04	Anthropic	Karen Spilka	Senate	1000.00	1038749	8/19/2026
+2026-08-19	M15	Anthropic PBC	Mark James Cusack	House	1000.00	1038657	8/19/2026
+2026-08-19	M15	Anthropic Pbc	Michael Rush	Senate	1000.00	1038720	8/19/2026
+2026-08-19	M04	Anthropic Pbc	Nicholas P. Collins	Senate	1000.00	1039199	8/22/2026
+2026-08-19	M04	Anthropic Pbc	Ronald Mariano	House	1000.00	1038677	8/19/2026
+2026-08-19	M04	Anthropic PBC	William N. Brownsberger	Senate	1000.00	1038709	8/19/2026
+2026-08-21	M16	Anthropic	Michael Moore	Senate	642.86	1039470	8/24/2026
+2026-08-21	M08	Anthropic	Michael Moore	Senate	642.86	1039470	8/24/2026
+2026-08-21	M09	Anthropic	Michael Moore	Senate	642.86	1039470	8/24/2026
+2026-08-21	M05	Anthropic	Michael Moore	Senate	1000.00	1039470	8/24/2026
+2026-08-21	M06	Anthropic	Michael Moore	Senate	1000.00	1039470	8/24/2026
+2026-08-21	M03	Anthropic	Michael Moore	Senate	1000.00	1039470	8/24/2026
+2026-08-26	M04	Anthropic Pbc	Michael Moore	Senate	1000.00	1040124	8/28/2026
+2026-08-26	M07	Anthropic Pbc	Tricia Farley-Bouvier	House	642.86	1039894	8/26/2026
+2026-08-26	M08	Anthropic Pbc	Tricia Farley-Bouvier	House	642.86	1039894	8/26/2026
+2026-08-26	M09	Anthropic Pbc	Tricia Farley-Bouvier	House	642.86	1039894	8/26/2026
+2026-08-26	M05	Anthropic Pbc	Tricia Farley-Bouvier	House	1000.00	1039894	8/26/2026
+2026-08-26	M06	Anthropic Pbc	Tricia Farley-Bouvier	House	1000.00	1039894	8/26/2026
+2026-08-26	M03	Anthropic Pbc	Tricia Farley-Bouvier	House	1000.00	1039894	8/26/2026
+2026-08-26	M04	Anthropic Pbc	Tricia Farley-Bouvier	House	1000.00	1041915	9/3/2026
+2026-09-02	M17	Anthropic	Aaron Michlewitz	House	312.50	1046901	10/6/2026
+2026-09-02	M17	Anthropic	Barry R. Finegold	Senate	312.50	1041112	9/2/2026
+2026-09-02	M17	Anthropic	Committee for a Democratic Senate Pol Action Comm.	N/A	312.50	1041347	9/2/2026
+2026-09-02	M17	Anthropic	House Victory Fund Political Action Committee	N/A	312.50	1047136	10/8/2026
+2026-09-02	M17	Anthropic	John Lawn	House	312.50	1049185	10/26/2026
+2026-09-02	M17	Anthropic	Karen Spilka	Senate	312.50	1041628	9/2/2026
+2026-09-02	M17	Anthropic	Mark James Cusack	House	312.50	1041194	9/2/2026
+2026-09-02	M17	Anthropic	Michael Rush	Senate	312.50	1041625	9/2/2026
+2026-09-02	M17	Anthropic Pbc	Nicholas P. Collins	Senate	312.50	1044307	9/28/2026
+2026-09-02	M17	Anthropic	Ronald Mariano	House	312.50	1041350	9/2/2026
+2026-09-02	M17	Anthropic	William N. Brownsberger	Senate	312.50	1041865	9/3/2026
+2026-09-08	M17	Anthropic	Michael J. Finn	House	312.50	1042534	9/8/2026
+2026-09-08	M04	Anthropic	Michael J. Finn	House	1000.00	1042534	9/8/2026
+2026-09-09	M18	Anthropic	Committee for a Democratic Senate Pol Action Comm.	N/A	500.00	1042968	9/10/2026
+2026-09-09	M19	Anthropic	Democratic State Committee	N/A	5000.00	1046054	10/5/2026
+2026-09-10	M18	Anthropic PBC	Aaron Michlewitz	House	1000.00	1046905	10/6/2026
+2026-09-10	M18	Anthropic PBC	Barry R. Finegold	Senate	1000.00	1043180	9/14/2026
+2026-09-10	M18	Anthropic PBC	House Victory Fund Political Action Committee	N/A	500.00	1047138	10/8/2026
+2026-09-10	M18	Anthropic PBC	Karen Spilka	Senate	1000.00	1043220	9/14/2026
+2026-09-10	M18	Anthropic PBC	Mark James Cusack	House	1000.00	1042949	9/10/2026
+2026-09-10	M17	Anthropic	Michael Moore	Senate	312.50	1046446	10/5/2026
+2026-09-10	M18	Anthropic Pbc	Michael Rush	Senate	1000.00	1043222	9/14/2026
+2026-09-10	M18	Anthropic PBC	Ronald Mariano	House	1000.00	1042971	9/10/2026
+2026-09-10	M18	Anthropic PBC	William N. Brownsberger	Senate	1000.00	1042961	9/10/2026
+2026-09-11	M19	Anthropic	Maura T. Healey	Statewide	1000.00	1049426	10/27/2026
+2026-09-14	M20	Anthropic	Democratic State Committee	N/A	5000.00	1046057	10/5/2026
+2026-09-14	M19	Anthropic	Kimberley Driscoll	Statewide	1000.00	1043214	9/14/2026
+2026-09-14	M20	Anthropic	Kimberley Driscoll	Statewide	1000.00	1043214	9/14/2026
+2026-09-14	M18	Anthropic	Michael J. Rodrigues	Senate	1000.00	1045824	10/2/2026
+2026-09-16	M19	Anthropic	Aaron Michlewitz	House	1000.00	1046907	10/6/2026
+2026-09-16	M21	Anthropic PBC	Aaron Michlewitz	House	1000.00	1046907	10/6/2026
+2026-09-16	M19	Anthropic	Barry R. Finegold	Senate	1000.00	1043449	9/16/2026
+2026-09-16	M21	Anthropic PBC	Barry R. Finegold	Senate	1000.00	1043449	9/16/2026
+2026-09-16	M19	Anthropic	Committee for a Democratic Senate Pol Action Comm.	N/A	500.00	1043414	9/16/2026
+2026-09-16	M21	Anthropic Pbc	Committee for a Democratic Senate Pol Action Comm.	N/A	500.00	1043414	9/16/2026
+2026-09-16	M19	Anthropic	House Victory Fund Political Action Committee	N/A	500.00	1047139	10/8/2026
+2026-09-16	M21	Anthropic PBC	House Victory Fund Political Action Committee	N/A	500.00	1047139	10/8/2026
+2026-09-16	M19	Anthropic	John Lawn	House	1000.00	1049187	10/26/2026
+2026-09-16	M19	Anthropic	Karen Spilka	Senate	1000.00	1043391	9/16/2026
+2026-09-16	M21	Anthropic PBC	Karen Spilka	Senate	1000.00	1043391	9/16/2026
+2026-09-16	M19	Anthropic	Mark James Cusack	House	1000.00	1043432	9/16/2026
+2026-09-16	M20	Anthropic	Maura T. Healey	Statewide	1000.00	1044363	9/29/2026
+2026-09-16	M19	Anthropic	Michael Rush	Senate	1000.00	1043393	9/16/2026
+2026-09-16	M19	Anthropic Pbc	Nicholas P. Collins	Senate	1000.00	1044044	9/23/2026
+2026-09-16	M19	Anthropic	Ronald Mariano	House	1000.00	1043417	9/16/2026
+2026-09-16	M21	Anthropic Pbc	Ronald Mariano	House	1000.00	1043417	9/16/2026
+2026-09-16	M19	Anthropic	William N. Brownsberger	Senate	1000.00	1044383	9/29/2026
+2026-09-21	M13	Anthropic	Democratic State Committee	N/A	5000.00	1046069	10/5/2026
+2026-09-21	M13	Anthropic	Kimberley Driscoll	Statewide	1000.00	1043800	9/21/2026
+2026-09-21	M07	Anthropic	Michael J. Rodrigues	Senate	642.86	1043858	9/22/2026
+2026-09-21	M08	Anthropic	Michael J. Rodrigues	Senate	642.86	1043858	9/22/2026
+2026-09-21	M09	Anthropic	Michael J. Rodrigues	Senate	642.86	1043858	9/22/2026
+2026-09-21	M06	Anthropic	Michael J. Rodrigues	Senate	1000.00	1043858	9/22/2026
+2026-09-21	M10	Anthropic	Michael J. Rodrigues	Senate	1000.00	1043858	9/22/2026
+2026-09-21	M03	Anthropic	Michael J. Rodrigues	Senate	1000.00	1043858	9/22/2026
+2026-09-21	M22	Anthropic Pmb	Michael J. Rodrigues	Senate	1000.00	1043858	9/22/2026
+2026-09-21	M17	Anthropic Pbc	Tricia Farley-Bouvier	House	312.50	1043799	9/21/2026
+2026-09-22	M19	Anthropic Pbc	Tricia Farley-Bouvier	House	1000.00	1043886	9/22/2026
+2026-09-23	M13	Anthropic	Maura T. Healey	Statewide	1000.00	1047691	10/15/2026
+2026-09-28	M18	Anthropic	Michael J. Finn	House	1000.00	1044298	9/28/2026
+2026-09-28	M19	Anthropic	Michael J. Finn	House	1000.00	1044298	9/28/2026
+2026-10-05	M19	Anthropic	Michael Moore	Senate	1000.00	1048436	10/22/2026
+2026-11-04	M05	Anthropic	Carole Fiola	House	1000.00	1053541	11/15/2026
+2026-11-04	M04	Anthropic	Carole Fiola	House	1000.00	1053541	11/15/2026
+2026-11-14	M19	Anthropic	Michael J. Rodrigues	Senate	1000.00	1053845	11/20/2026
+2026-11-16	M03	Anthropic	Carole Fiola	House	1000.00	1053587	11/16/2026
+2026-11-16	M23	Anthropic	Carole Fiola	House	1000.00	1053587	11/16/2026
+2026-12-16	M08	Anthropic	Karen Spilka	Senate	1000.00	1056946	12/16/2026

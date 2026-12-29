@@ -1,0 +1,17 @@
+field	value	source
+candidate	Burhan Azeem	Senate filing, absent from Senate roster
+through	26	Wednesday before Boston Globe publication
+senate	2026-07-24	H.5576 history
+conference	2026-07-30	H.5576 history
+start	2026-07-31	Day after appointment
+end	2026-12-28	OCPF reporting cutoff for this count
+bill	S.3228	Senate reprint
+amendment	471	rush_amendment_471_s3224.pdf
+offered	July 23, 2026	rush_amendment_471_s3224.pdf
+page	4	rush_amendment_471_s3224.pdf
+line	72	rush_amendment_471_s3224.pdf
+audit	Section 3A. (a) A large frontier developer shall annually retain a third party to perform an independent audit of compliance with the requirements of section 2 except for subsection (c 1/2) of said section 2. The third party shall conduct audits consistent with generally accepted auditing standards and best practices and shall possess demonstrated competence to perform the audit, including experience employing or contracting with individuals who possess technical expertise in the safety of frontier models.	S.3228 lines 3422–3427
+risk	(b)(1) A large frontier developer shall engage at least 1 third party to conduct an independent evaluation of the developer’s frontier models with respect to each category of catastrophic risk. A large frontier developer shall engage a third party to conduct its evaluation not more than 30 days after publishing each risk report under subsection (c 1/2) of section 2 and in any event shall conduct an independent evaluation not less than once every 120 days.	S.3228 lines 3457–3461
+funding	providing resources and funding for nascent organizations seeking to become third party evaluators.	S.3228 lines 3531–3532
+statement	are personal and not company-directed	Boston Globe
+window	Between Aug. 7 and Wednesday	Boston Globe, August 28, 2026
