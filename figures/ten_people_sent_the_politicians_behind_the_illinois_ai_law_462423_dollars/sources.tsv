@@ -1,0 +1,16 @@
+paper	address	file	day	sha256
+Table, gifts july to december 2026	tables/gifts_july_to_december_2026.tsv	gifts_july_to_december_2026.tsv	2026-12-29	0578a486319f60dbe7f74681144d002788c531b6131ba7daf27e430ae259a3b7
+Table, gifts of people by quarter	tables/gifts_of_people_by_quarter.tsv	gifts_of_people_by_quarter.tsv	2026-12-29	b9c09f92abccd1c99d5fa2c9877364f6eadb93e697556fb6b9833dfc44c5e345
+Table, shared givers of every pair	tables/shared_givers_of_every_pair.tsv	shared_givers_of_every_pair.tsv	2026-12-29	282092f307d76c6e36092425f6a6b17c7a65a7e558fd4c994eb154afebb294f7
+Table, the groups fundraising entries	tables/the_groups_fundraising_entries.tsv	the_groups_fundraising_entries.tsv	2026-12-29	02387bc19a9c43806623fa7007bd196c7f7c8fb47ce345a17608661d00f5a089
+Table, the lobbyist register	tables/the_lobbyist_register.tsv	the_lobbyist_register.tsv	2026-12-29	4c23f503a0571332cb093b83f5c1b2ba2b736a09d3c847977fc1aec065141dae
+Table, the ten in two states	tables/the_ten_in_two_states.tsv	the_ten_in_two_states.tsv	2026-12-29	7691d59fcf873657a6f9d7dabb1354b2f186d50f6a7a3176235e4dde558f66bb
+Table, the ten in the fall	tables/the_ten_in_the_fall.tsv	the_ten_in_the_fall.tsv	2026-12-29	38fe2cb0ccca2aabecd6537129d829bf774f6b2a3a6e605d775fbe86f0ae48b2
+Table, the ten people	tables/the_ten_people.tsv	the_ten_people.tsv	2026-12-29	fefc75654fd5a4c42a6269d7ae2639fe969616febf5dafa627fcc3dcd393fa3f
+SB 315, its sponsors and every step	https://www.ilga.gov/Legislation/BillStatus?GAID=18&DocNum=315&DocTypeID=SB&LegId=0&SessionID=114	ilga_sb315_status.html	2026-07-06	cf733752caa614dd2f7d5018aeeeb680e2aad3613edc61d15e5787101ff9b200
+Witness slips, May 13, 2026	https://www.ilga.gov/Legislation/BillStatus/ExportWitnessSlips?legdocid=210927&legislationname=SB0315	il_sb315_slips_export_210927.dat	2026-05-13	8e536492f03b87ce469a4d626d0d53da5854cd8eb817d6d84851f9ac77b7e8b0
+Witness slips, May 26, 2026	https://www.ilga.gov/Legislation/BillStatus/ExportWitnessSlips?legdocid=197587&legislationname=SB0315	il_sb315_slips_export_197587.dat	2026-05-26	47435321259addb16b75468d17443c7dbaba074317a6daba4ae285cab625baa6
+Limits for gifts since January 1, 2025	https://github.com/kevinnbass/nvidia-doj-letter-network/blob/main/figures/SM1-illinois-ai-safety-act-and-anthropics-money-in-illinois-politics/pages/isbe_contribution_limits_effective_2025-01-01.pdf	isbe_contribution_limits_effective_2025-01-01.pdf	2025-01-01	4e17a684cf203679f17e033ca3ee93b58dccd6f4a4a8f4d484a34470263ed00e
+Races without limits, 2026 general election	https://github.com/kevinnbass/nvidia-doj-letter-network/blob/main/figures/SM1-illinois-ai-safety-act-and-anthropics-money-in-illinois-politics/pages/isbe_limits_off_list_2026_general_election.html	isbe_limits_off_list_2026_general_election.html	2026-12-19	245b085a48dce63358f04bda553627cd1af1f510aa1a6a1da7c62b364dfd3e5a
+Public Act 104-0538, page 22, section 25	https://github.com/kevinnbass/nvidia-doj-letter-network/blob/main/figures/SM1-illinois-ai-safety-act-and-anthropics-money-in-illinois-politics/pages/ilga_public_act_104_0538_pdf_page_22.pdf	ilga_public_act_104_0538_pdf_page_22.pdf	2026-07-06	41a6d880822f1274de1d6889ca6e05effd533098ba9c2d4c0a2e5de2ac3b46c3
+Secure AI Project, Bills We Support, text	https://secureaiproject.org/bills-we-support/	saip_bills.txt	2026-12-08	6bd50b098d32368e606ecab89eda4cafb6bd6b53f32c51e6bd0b76094d334c18

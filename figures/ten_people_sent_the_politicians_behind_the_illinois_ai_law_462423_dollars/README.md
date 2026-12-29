@@ -1,0 +1,70 @@
+# The AI law passed. Ten people sent the politicians behind it $462,423.
+
+![Nine rows, one for each campaign, and a time line from July to November 2026. One dot is one gift of one of the ten people. The dots start four days after the governor signed the AI law.](CARD.png)
+
+[The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
+
+Governor JB Pritzker signed Illinois's AI law, [SB 315](https://www.ilga.gov/Legislation/BillStatus?GAID=18&DocNum=315&DocTypeID=SB&LegId=0&SessionID=114), on July 6, 2026. From July 10 to November 7 the same ten people gave **34 gifts, $462,423, to nine campaigns.** Seven of the ten list Anthropic as their employer, and $273,023 of the money is theirs. None gives an address in Illinois. **In the state's file for 2026, received up to December 14, no other campaign in Illinois has a gift from any of the ten.**
+
+**No report says who asked them.** All of it was reported, and this page doesn't claim that a gift changed anything in the law, which was signed before the first of these gifts.
+
+## The nine
+
+| Campaign of | Part in the law | From the ten | Gifts | Days |
+| --- | --- | ---: | ---: | --- |
+| Rep. Daniel Didech, Democrat | the bill's sponsor in the House | $68,800 | 10 | July 10 to August 12 |
+| Rep. Jennifer Gong-Gershowitz, Democrat | chief co-sponsor in the House | $68,800 | 10 | July 25 to August 29 |
+| House Speaker Emanuel "Chris" Welch, Democrat | chief co-sponsor in the House | $125,123 | 2 | October 13 |
+| Senate President Don Harmon, Democrat | filed SB 315 in January 2025, then one line on loans | $119,000 | 3 | October 14 and 21 |
+| Attorney General Kwame Raoul, Democrat | office signed in for the bill, alone can sue for its penalties | $30,000 | 3 | October 15 |
+| Rep. Tony McCombie, Republican | chief co-sponsor in the House | $16,500 | 1 | October 23 |
+| Sen. Mary Edly-Allen, Democrat | the bill's sponsor in the Senate | $14,600 | 2 | November 7 |
+| Sen. Cristina Castro, Democrat | co-sponsor in the Senate since May 30, after the vote | $14,600 | 2 | October 14 and 21 |
+| Sen. Sue Rezin, Republican | chief co-sponsor in the Senate | $5,000 | 1 | October 15 |
+
+All ten gave in the summer, each of them the same sum to Didech and to Gong-Gershowitz: nine times $7,300 and once $3,100. $7,300 is [the most that one person may give a candidate](https://github.com/kevinnbass/nvidia-doj-letter-network/blob/main/figures/SM1-illinois-ai-safety-act-and-anthropics-money-in-illinois-politics/pages/isbe_contribution_limits_effective_2025-01-01.pdf). Four of the ten, two of them at Anthropic, gave the $324,823 of the fall. The larger sums went to races [without a limit](https://github.com/kevinnbass/nvidia-doj-letter-network/blob/main/figures/SM1-illinois-ai-safety-act-and-anthropics-money-in-illinois-politics/pages/isbe_limits_off_list_2026_general_election.html): Welch, Harmon, Raoul and McCombie stand on the state's list. [The ten in the summer](tables/the_ten_people.tsv) and [four of them in the fall](tables/the_ten_in_the_fall.tsv), without their names.
+
+## How common is it to be a sponsor?
+
+Very common, and that is the strongest point against a big reading. **59 House members and 32 senators stand on the bill's list.** That is 91 of 177 seats. The House passed it 110 to 0 and the Senate 52 to 5. A gift to a leader of either chamber is easily a gift to a sponsor. What stands out is that nobody without a part in this law got anything from the ten.
+
+## The lobbyist's fundraising
+
+The [Secure AI Project](https://secureaiproject.org/bills-we-support/), a group from California, lobbied for the bill. Its lobbyist signed in as "Proponent" at the hearings of [May 13](https://www.ilga.gov/Legislation/BillStatus/ExportWitnessSlips?legdocid=210927&legislationname=SB0315) and [May 26](https://www.ilga.gov/Legislation/BillStatus/ExportWitnessSlips?legdocid=197587&legislationname=SB0315), and so did Anthropic. On May 20 the slip for another version said "No Position On Merits." OpenAI signed in for the bill on May 13, too.
+
+After the signature the group stands in two campaign reports with **50 entries of its people's work, booked as gifts in kind:** 31 at Didech from July 14 on, $2,693.56, with the word "Fundraising," and 19 at Gong-Gershowitz from July 15 on, $993.49, with the words "Fund raising." Nine of the 50 carry the lobbyist's name, the others two more of the group's policy directors. [All 50](tables/the_groups_fundraising_entries.tsv).
+
+**Five of the ten had already given to Didech, July 10 to 13, before the group's first entry.** No paper says that the group's work brought a single gift.
+
+[The state's register of lobbyists](tables/the_lobbyist_register.tsv) has the group for 2025 and 2026, with this lobbyist on its list both years. Anthropic stands in it for 2026 through a consultant. That consultant gave Didech $1,500 on July 13 and has seven clients in the register, a sports betting alliance and a group of ambulance companies among them. The group's outside firm, Cornerstone Government Affairs, gave Didech and Gong-Gershowitz $1,000 each. It has 35 clients and gave to more than 40 campaigns from July to September.
+
+## Two campaigns, ten givers in common
+
+577 campaigns and committees in Illinois reported a gift of $1,000 or more from a person for July to September. That makes 166,176 pairs. [How many givers do two of them share?](tables/shared_givers_of_every_pair.tsv) Didech and Gong-Gershowitz share ten. The next three pairs share four. Most campaigns are far apart from each other and share none, so a zero is nothing special. The ten is.
+
+For Gong-Gershowitz the quarterly report lists no other gift from a person. Didech's lists $9,200 from other people and $64,300 from companies and groups, gaming companies among them. [Every gift](tables/gifts_july_to_december_2026.tsv). Neither had ever got that much from people in one quarter. The best before was $19,150 for Didech and $49,175 for Gong-Gershowitz, both in 2017. [Quarter by quarter](tables/gifts_of_people_by_quarter.tsv).
+
+## What else came from Anthropic
+
+The company itself gave Didech $14,600 and Gong-Gershowitz $10,000 in October and November. Before the summer two other people at Anthropic had given Didech $2,500 each on February 11, and two had given Gong-Gershowitz $1,000 each on March 7. None of the four is one of the ten. [An older page](https://github.com/kevinnbass/nvidia-doj-letter-network/tree/main/figures/SM1-illinois-ai-safety-act-and-anthropics-money-in-illinois-politics) counts everything that Anthropic and all its people gave in Illinois in 2026, $617,123 to 57 committees. It counts by the word Anthropic. This page follows ten people, and three of them don't list it.
+
+## And in Massachusetts
+
+The group's page says that it has supported lawmakers with bills like this in "nine states so far." Its list below that sentence has a tenth, New Jersey. Massachusetts is one of the nine. **All ten gave money there in 2026, too, at least $175,000 in the state's file.** [The ten in both states](tables/the_ten_in_two_states.tsv). Five of them stand on the page about Massachusetts, with its list of 19 names. The largest single gift, $100,000 on July 24, went to a housing group's PAC. Five of the ten gave $1,000 each to one candidate for the state Senate, Burhan Azeem. No paper ties the gifts in the two states to each other. The Massachusetts gifts have [a page of their own](../it_looks_like_one_list_anthropics_people_gave_massachusetts_democrats_211000_dollars/).
+
+## How to check it
+
+Python 3.11 or later and [Pillow](build/requirements.txt). From this directory:
+
+```sh
+python3 -IB build/count.py --check
+sha256sum -c MANIFEST.sha256
+```
+
+With the state's two files the count runs again from the start, the search for the ten in all receipts of 2026 and the 166,176 pairs included. They are [Receipts.txt](https://www.elections.il.gov/campaigndisclosuredatafiles/Receipts.txt) and [FiledDocs.txt](https://www.elections.il.gov/campaigndisclosuredatafiles/FiledDocs.txt), as they stood on December 14, 2026:
+
+```sh
+python3 -IB build/count.py --check --receipts Receipts.txt --docs FiledDocs.txt
+```
+
+They hold names and home addresses and aren't copied here. Success ends with `count: PASS`. [Addresses, dates and file hashes](sources.tsv).

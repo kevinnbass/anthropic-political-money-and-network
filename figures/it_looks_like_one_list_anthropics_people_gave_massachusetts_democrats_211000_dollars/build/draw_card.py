@@ -133,6 +133,9 @@ def render():
     label(e+4, top-20, f': {len(wave)} gifts from {len({g["giver"] for g in wave})} people', 58, 760, RUST)
     label(2500, top-20, 'later', 46, 600, SEC, 'm')
     label(R, top-20, 'Until Dec. 28', 46, 600, SEC, 'r')
+    require(all(int(q['gifts_from_people_at_anthropic']) == 0 for q in Q if q['day_of_deposit'] <= str(conf)), 'nothing before')
+    label(L, 672, '2026 until July 30:', 48, 600, SEC)
+    label(L, 734, '$0 to these 19 names', 56, 740, RUST)
     y = top
     for n in order:
         h = heights[n]

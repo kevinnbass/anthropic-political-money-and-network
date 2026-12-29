@@ -28,7 +28,24 @@ From July 31 to December 28 it was **219 gifts, $211,357.14, 18 people, 21 recip
 | Nicholas Collins | 37 | 6 |
 | William Brownsberger | 51 | 7 |
 
-Before July 31 no gift to any of the 19 names in the state's 2026 file prints Anthropic. After August 12 the next names followed: seven gifts to Michael Finn on August 18, six to James O'Day on August 20, six to Michael Moore on August 21, seven to Tricia Farley-Bouvier on August 26, eight to Michael Rodrigues on September 21. [Every day of deposit for the 19 names](tables/every_deposit_day.tsv) has everybody else's gifts beside them.
+After August 12 the next names followed: seven gifts to Michael Finn on August 18, six to James O'Day on August 20, six to Michael Moore on August 21, seven to Tricia Farley-Bouvier on August 26, eight to Michael Rodrigues on September 21. [Every day of deposit for the 19 names](tables/every_deposit_day.tsv) has everybody else's gifts beside them.
+
+## Why August?
+
+By then it was open if the state gets these rules at all. The House's bill has no safety rules for AI companies ([H.5576](https://malegislature.gov/Bills/194/H5576.pdf), 225 pages, the word "frontier" doesn't occur). The Senate's version has a chapter of them ([S.3228](https://malegislature.gov/Bills/194/S3228.pdf)). The days come from the [bill's history](https://malegislature.gov/Bills/194/H5576).
+
+| Day | What happened | Gifts from people at Anthropic to the 19 names in 2026 |
+| --- | --- | --- |
+| July 8 | The House passes the bill without AI safety rules, 148 to 2 | none |
+| July 24 | The Senate passes its version with AI safety rules and yearly audits | none |
+| July 30 | The House says no to the Senate's version, and six negotiators are named | none |
+| August 7 | The first deposits, three gifts to the governor | 3 |
+| August 10 | Governor, lieutenant governor and state party | 12 |
+| August 12 | Eleven campaigns and funds | **93** |
+
+The dates stand side by side. No paper found says that one led to the other. The bill's history shows no step after July 30, so the later deposits of August and September follow no step that we know of.
+
+**It was election season, too.** The state's primary was on September 1. The [Globe](https://www.bostonglobe.com/2026/08/28/newsletters/anthropic-campaign-donations-legislature-the-scrum/) names four of the 19 with a challenger: Rush, Brownsberger, Lawn and Collins. They got $32,964.23 of the $206,357.14 that went to the 19, 16 percent. Of the $206,357.14, $64,928.58 was deposited after the primary.
 
 **August 12 is a day of deposit.** Card gifts mostly arrive once a week: 4,043 of the 5,548 card gifts of 2026 to these eleven names were deposited on a Wednesday, and August 12 was one. **On the Wednesday before, August 5, six of the eleven got 201 gifts, and none came from people at Anthropic.** So the ten gave within about a week, not on one day.
 

@@ -107,6 +107,12 @@ def check(args):
     equal({(r['receiver'], r['day_of_deposit']): D(r['dollars_from_people_at_anthropic']) for r in q if int(r['gifts_from_people_at_anthropic'])}, dict(ours), 'days of deposit')
     equal([(int(r['gifts_from_people_at_anthropic']), int(r['all_gifts_from_individuals'])) for n in names[:6] for r in q if (r['receiver'], r['day_of_deposit']) == (n, '2026-08-12')].count((10, 10)), 5, 'ten of ten')
     equal([(r['workplace_as_printed'], r['people'], r['same_names']) for r in p if r['days'] == '1'][1:], [('Smith, Costello & Crawford', '3', '3'), ('Kearney, Donovan & McGee, P.C.', '3', '3'), ('Bulfinch Strategies Group', '3', '3')], 'workplaces, one day')
+    before = [r for r in q if r['day_of_deposit'] <= '2026-07-30']
+    require(before and all(int(r['gifts_from_people_at_anthropic']) == 0 for r in before), 'nothing in July')
+    listed = [r for r in g if r['receiver'] in names]
+    four = ('Michael Rush', 'William N. Brownsberger', 'John Lawn', 'Nicholas P. Collins')
+    equal((sum(D(r['dollars']) for r in listed), sum(D(r['dollars']) for r in listed if r['receiver'] in four), sum(D(r['dollars']) for r in listed if r['day_of_deposit'] > '2026-09-01')), (D('206357.14'), D('32964.23'), D('64928.58')), 'the primary')
+    equal([sum(int(r['gifts_from_people_at_anthropic']) for r in q if r['day_of_deposit'] == d) for d in ('2026-08-07', '2026-08-10', '2026-08-12')], [3, 12, 93], 'first days')
     equal(sum(all(D(r[n]) > 0 for n in names[u:w]) or not any(D(r[n]) > 0 for n in names[u:w]) for r in a for u, w in ((0, 6), (6, 11), (11, 16), (16, 19))), 67, '67 of 68')
     for r in rows(ROOT/'sources.tsv'):
         if r['file'].endswith('.tsv'):
@@ -120,10 +126,13 @@ def check(args):
         read = lambda n: ' '.join(re.sub('<[^>]*>', ' ', (args.papers/n).read_text(encoding='utf-8', errors='replace')).split())
         for n, words in {'mgl55_7A.html': ['shall not exceed the sum of $1,000 in a calendar year', 'the sum of five thousand dollars', 'the sum of five hundred dollars'],
                          'fec_ao.html': ['divided equally among all of the committees listed on the form'], 'ocpf_970cmr1.txt': ['deemed to take place on the day the funds are received'],
-                         'globe_20260828.html': ['the same amounts on the same days to the same candidates', 'are personal and not company-directed'],
+                         'h5576_history.html': ['148 YEAS to 2 NAYS', 'House NON-concurred in the Senate amendment'],
+                         'globe_20260828.html': ['for his seat in Tuesday’s primary election', 'facing a challenge from the Boston Mayor', 'including Brownsberger and Rush', 'the same amounts on the same days to the same candidates', 'are personal and not company-directed'],
                          'senate_journal_july_23.txt': ['Messrs. Rush, Moore, Lewis, Mark, Montigny and Collins and Ms. Edwards moved 471']}.items():
             for w in words:
                 require(w in read(n), n + ': ' + w)
+        house, senate = [' '.join((args.papers/n).read_text(encoding='utf-8', errors='replace').lower().split()) for n in ('h5576_text.txt', 's3228_text.txt')]
+        require(all(house.count(w) == 0 and senate.count(w) > 30 for w in ('frontier', 'catastrophic')), "no safety rules in the House's bill, a chapter in the Senate's")
         print('Papers match.')
     if args.archive:
         recount(args.archive, g, set(sixteen), x, require)
