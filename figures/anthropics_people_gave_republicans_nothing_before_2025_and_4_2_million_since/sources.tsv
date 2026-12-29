@@ -1,0 +1,61 @@
+source_id	what	address	file	saved	sha256_of_the_saved_file
+S1	FEC search, gifts with the employer Anthropic, 2021 and 2022	https://www.fec.gov/data/receipts/individual-contributions/?contributor_employer=Anthropic&two_year_transaction_period=2022	emp22.json	2026-12-28	addac3c5df70875589d81c2a013b7f6aa8ca29efb61f31a6977b455e0bca370e
+S2	FEC search, gifts with the employer Anthropic, 2023 and 2024, page 1 of 4	https://www.fec.gov/data/receipts/individual-contributions/?contributor_employer=Anthropic&two_year_transaction_period=2024	emp24.json	2026-12-28	c494d04f43ebdc2c4155a35be5db83c6f8a5ea38a66e8b860d1f0580ce79c8de
+S3	FEC search, gifts with the employer Anthropic, 2023 and 2024, page 2 of 4	https://www.fec.gov/data/receipts/individual-contributions/?contributor_employer=Anthropic&two_year_transaction_period=2024	emp24_2.json	2026-12-28	827b6202a02b4355ad0dc7d494832395251f7b40d2521ac4db3508946f4b57f3
+S4	FEC search, gifts with the employer Anthropic, 2023 and 2024, page 3 of 4	https://www.fec.gov/data/receipts/individual-contributions/?contributor_employer=Anthropic&two_year_transaction_period=2024	emp24_3.json	2026-12-28	63dea84c9a9208b443cdc379a6d3b5271c6064c1b93554de0a0a4a615cac0253
+S5	FEC search, gifts with the employer Anthropic, 2023 and 2024, page 4 of 4	https://www.fec.gov/data/receipts/individual-contributions/?contributor_employer=Anthropic&two_year_transaction_period=2024	emp24_4.json	2026-12-28	300648a5fc07abe3eb3d758612084ec5baa1ec331cdb16554a3593e556be5db4
+S6	Frontier Ledger, giving lines: every gift line of 2025 and 2026, read from the reports	https://github.com/kevinnbass/frontier-ledger/blob/ed85d2edca2e6c0870fa26dec70ee72ad8dc550d/docs/data/frontier-ledger.sqlite	giving_lines.json	2026-12-28	c33a48b9b17c0e0db64d8df4bae5fa4833229be277586905511b5bdedc28e7d1
+S7	FEC report of Josh Hawley Victory Committee, January to March 2025: the first gift	https://docquery.fec.gov/dcdev/posted/1886539.fec	1886539.fec	2026-12-28	99d9f369e6c06a5f57c8c460d55cb5ba482d4b5be4f156cfb1bf1a9d9d6a6843
+S8	FEC report of One Team Senate Majority, July to September 2026	https://docquery.fec.gov/dcdev/posted/2024256.fec	2024256.fec	2026-12-28	19243bac1f1522362a203c0f72a8d985c8d1c0f568ad710ffd643568ec31d90e
+S9	FEC report of Keirsey for Congress, end of 2021	https://docquery.fec.gov/dcdev/posted/1564269.fec	1564269.fec	2026-12-28	a88e14bf54ecd35c70f4e2c5663c45414fc449764ef8957da74553329280e83c
+S10	FEC report of Chuck Edwards for Congress, July to September 2022	https://docquery.fec.gov/dcdev/posted/1639589.fec	1639589.fec	2026-12-28	3f5da86dd141c7d4d005157176b798938971fdd0f86bcbbbf17fb8396e8ee29a
+S11	FEC report of Britt for Alabama, October 2022	https://docquery.fec.gov/dcdev/posted/1652940.fec	1652940.fec	2026-12-28	af4e6f4df3212a924261eb62a056f290b9b8cd56139d777664a69ccd33e65485
+S12	FEC report of Garret Graves's campaign, second half of 2022	https://docquery.fec.gov/dcdev/posted/1688641.fec	1688641.fec	2026-12-28	3de7fea68b86b6676062f5394439f94743d0cc2c4052fb0400f4cc76042efebb
+S13	FEC report of Alabama First PAC, second half of 2023	https://docquery.fec.gov/dcdev/posted/1748078.fec	1748078.fec	2026-12-28	ad35df9ad43cc36fd2d590b9128528c7a9e16cfeb4ef1ef41bc03ab52c391fda
+S14	FEC report 1940466	https://docquery.fec.gov/dcdev/posted/1940466.fec	1940466.fec	2026-12-28	8b38da22c4ab495a190ea1af5d52cf4cb34c4dfa7e634703c2972a975df7d3a3
+S15	FEC report 1940481	https://docquery.fec.gov/dcdev/posted/1940481.fec	1940481.fec	2026-12-28	9bee9e5ee7f8621b7390a859984bb0cf35f60b4cb1ea2f17f12e708ddde775ab
+S16	FEC report 1989486	https://docquery.fec.gov/dcdev/posted/1989486.fec	1989486.fec	2026-12-28	863a4bba5ca831ce97a06eafc2f95c2c476bdd4974009e5e352b3506384cae81
+S17	FEC report 1993388	https://docquery.fec.gov/dcdev/posted/1993388.fec	1993388.fec	2026-12-28	0b6c4228dd0273c6940265f5442950632c92e14c3716f456e56f3e6e8bfbaa9e
+S18	FEC report 1994540	https://docquery.fec.gov/dcdev/posted/1994540.fec	1994540.fec	2026-12-28	e3bceb4421603121c1586c00805ce7fe486b836f92e7777a8c53cabe895fafa6
+S19	FEC report 1994622	https://docquery.fec.gov/dcdev/posted/1994622.fec	1994622.fec	2026-12-28	d08630be96fd4baacb178de791841843b189df1f9b1f1c23a9ea5341d36eb2f7
+S20	FEC report 1994865	https://docquery.fec.gov/dcdev/posted/1994865.fec	1994865.fec	2026-12-28	696ea424b0fb4fbabd42a61949559ce5d0e54ab6950f8fce3e38ade435d62c24
+S21	FEC report 1995196	https://docquery.fec.gov/dcdev/posted/1995196.fec	1995196.fec	2026-12-28	1e59b9849f0ed884a501589d7bad58b2d2d7ae376699050cc4a5ae0859c3009d
+S22	FEC report 1995251	https://docquery.fec.gov/dcdev/posted/1995251.fec	1995251.fec	2026-12-28	66bc83f43067634a37a58437a5171f944b63e0737f18ea7087afa279357790eb
+S23	FEC report 1996828	https://docquery.fec.gov/dcdev/posted/1996828.fec	1996828.fec	2026-12-28	887d230340016fccf8c10d819628897af6e4326801190876982d3417cc919d6c
+S24	FEC report 2000966	https://docquery.fec.gov/dcdev/posted/2000966.fec	2000966.fec	2026-12-28	9074ac6715d34d1d446ba372ac7a758deefd57fa065d5b3e4944ef5edd8f5e66
+S25	FEC report 2023010	https://docquery.fec.gov/dcdev/posted/2023010.fec	2023010.fec	2026-12-28	2ebb1161b3c8ec1650f1487e66ac1b4998d7c4ba27689a31f52300d531ada726
+S26	FEC report 2023659	https://docquery.fec.gov/dcdev/posted/2023659.fec	2023659.fec	2026-12-28	a8c365d158dce71fbfcdb9f6697132364a8b414ec7da129702fac551d83ae612
+S27	FEC report 2023761	https://docquery.fec.gov/dcdev/posted/2023761.fec	2023761.fec	2026-12-28	eb353a61c483129486e36b3cf7fc92f7e41754b98f475304b8498b805ff38031
+S28	FEC report 2024740	https://docquery.fec.gov/dcdev/posted/2024740.fec	2024740.fec	2026-12-28	eb19b37c959115850b15b01e5b911e8a534c11d236be798bad4cb9e17b8e27aa
+S29	FEC report 2025647	https://docquery.fec.gov/dcdev/posted/2025647.fec	2025647.fec	2026-12-28	0b851b70457bea007552d763db3ae49ff6128869d399a5eb0af3c7ffb68d1679
+S30	FEC report 2026159	https://docquery.fec.gov/dcdev/posted/2026159.fec	2026159.fec	2026-12-28	cd61741d6d4084cbf5fe71a7b51bb2aac95ef78dd747350c47151f6162a3cc86
+S31	FEC report 2026650	https://docquery.fec.gov/dcdev/posted/2026650.fec	2026650.fec	2026-12-28	374e2b14c32cf47b173fa314ae78ea35eb8cbff6a5e69048fdd7bbcd8aa6e44f
+S32	FEC report 2026655	https://docquery.fec.gov/dcdev/posted/2026655.fec	2026655.fec	2026-12-28	eff72b4e8a796670ef0bc2e848b9971b3c75330c76abb031f3c8c33f6706991b
+S33	FEC report 2026951	https://docquery.fec.gov/dcdev/posted/2026951.fec	2026951.fec	2026-12-28	4c9aedd1af2a1d56d67a14d0902d6656c883bcaff54852fb4695268a0e55ec8b
+S34	FEC report 2027109	https://docquery.fec.gov/dcdev/posted/2027109.fec	2027109.fec	2026-12-28	eabb501b6113332c36a8fcdfcb6a9913ff2e289327d54e4302998daa03270f21
+S35	FEC report 2027137	https://docquery.fec.gov/dcdev/posted/2027137.fec	2027137.fec	2026-12-28	d35436e5c0cd658baf4d3a14c05883ef66092b4f4205e40650593cb024b443a6
+S36	FEC report 2036086	https://docquery.fec.gov/dcdev/posted/2036086.fec	2036086.fec	2026-12-28	1b2c89f10357e6bca7e92a90e42469569bb0430b95a5621bbe0177414476bcf9
+S37	FEC report 2036338	https://docquery.fec.gov/dcdev/posted/2036338.fec	2036338.fec	2026-12-28	8908facfe1257e98a09512f5d1eba04e6a455dec7ff5a181636660c5a8b5613c
+S38	FEC report 2037178	https://docquery.fec.gov/dcdev/posted/2037178.fec	2037178.fec	2026-12-28	7f73367e53b9529f903033d4c96c09beb7cc992ec62e48958030215d1b32c9b0
+S39	FEC report 2038441	https://docquery.fec.gov/dcdev/posted/2038441.fec	2038441.fec	2026-12-28	14ff8dbf684ee7dfcf235f3c106422d7cbbf08680c458e3c046c5c2c3cb4bfb3
+S40	FEC report 2038826	https://docquery.fec.gov/dcdev/posted/2038826.fec	2038826.fec	2026-12-28	6123045c976d82f0ef4346fb6a4f5b4b6e3410c48bd80a148307c1970ff5d524
+S41	FEC report 2039153	https://docquery.fec.gov/dcdev/posted/2039153.fec	2039153.fec	2026-12-28	7581614f818b769d99d082e927dbadc26013c52e0a528ffe7afa8d84ed5bc11d
+S42	FEC report 2039587	https://docquery.fec.gov/dcdev/posted/2039587.fec	2039587.fec	2026-12-28	a508569e23959d0cac08a0f643171ee37dca0aa292051f97fc0c7d896f054422
+S43	FEC report 2039608	https://docquery.fec.gov/dcdev/posted/2039608.fec	2039608.fec	2026-12-28	343e144006c366637bc98bcf0be226caddcd4fbf712fedbb347b264c1ae62f0c
+S44	FEC report 2043226	https://docquery.fec.gov/dcdev/posted/2043226.fec	2043226.fec	2026-12-28	3a266693c9f746d85ea5116c9c5eca1de3ef24e7e36071f66fb575ffbd5ea567
+S45	FEC report 2043589	https://docquery.fec.gov/dcdev/posted/2043589.fec	2043589.fec	2026-12-28	6a76aff0919323461d5779b874f0615be4f0d7146f5cd31e1eef63493e03cf31
+S46	FEC report 2044451	https://docquery.fec.gov/dcdev/posted/2044451.fec	2044451.fec	2026-12-28	cd9dd6c27092d9c07faff985caeae80fb49e711ec82c2e8c2126d378d1e4db58
+S47	FEC report 2045197	https://docquery.fec.gov/dcdev/posted/2045197.fec	2045197.fec	2026-12-28	31cd81433bba7f13e4335b316ecc249f7ac5e03b37872977fbb724e9c6d304d4
+S48	FEC report 2046400	https://docquery.fec.gov/dcdev/posted/2046400.fec	2046400.fec	2026-12-28	abb23172b1748521003bf7ae40d8cc9d0c3ebf89d44f1129f3a8c29ad878b9bd
+S49	FEC report 2046941	https://docquery.fec.gov/dcdev/posted/2046941.fec	2046941.fec	2026-12-28	dc4bcfdb6735abc4179872c040f78b14219e8de6d7ceb38d7dc1f2990150ad7a
+S50	FEC report 2047032	https://docquery.fec.gov/dcdev/posted/2047032.fec	2047032.fec	2026-12-28	5395ef607e91685c583abf10ac1597e7753f4ed8dcb132affaec7cf26362ccde
+S51	FEC report 2047503	https://docquery.fec.gov/dcdev/posted/2047503.fec	2047503.fec	2026-12-28	e4ed563de85522a7dff191a6e04a57c5e455466f9d646329ce6865f61b96b350
+S52	FEC report 2048467	https://docquery.fec.gov/dcdev/posted/2048467.fec	2048467.fec	2026-12-28	972b9b593f4649d80a72fc6cfc83caba8322b1e1f6866ceb042f9b3906bb9bb6
+S53	FEC report 2049722	https://docquery.fec.gov/dcdev/posted/2049722.fec	2049722.fec	2026-12-28	99ca26ffceae54f366683002905a1f023d9c8c6fb84b41729774da38f7bac19f
+S54	FEC report 2049769	https://docquery.fec.gov/dcdev/posted/2049769.fec	2049769.fec	2026-12-28	7e468bea5b92855a81b16528e26127fa934ce40fd96d85dcdc00eec18475daaa
+S55	FEC report 2050807	https://docquery.fec.gov/dcdev/posted/2050807.fec	2050807.fec	2026-12-28	a659ea85dcbe22a978e8c9cbf0ca574b302983772d74cd5f29fce1580959a66a
+S56	FEC report 2052617	https://docquery.fec.gov/dcdev/posted/2052617.fec	2052617.fec	2026-12-28	6ffed5fe78ff95c777fd8f81bfec0cdffca2edaae733a62d39aa56b7292c4b94
+S57	FEC report 2056716	https://docquery.fec.gov/dcdev/posted/2056716.fec	2056716.fec	2026-12-28	af300adf15a811995181a78e4daa16754be8bcda49a64b1bf2fc75e5de6dde3d
+S58	FEC report 2057252	https://docquery.fec.gov/dcdev/posted/2057252.fec	2057252.fec	2026-12-28	feb349e54a59c0cb9e801c6b78b45c9479c28cecd6a0255b1d532dd94ca85ee8
+S59	FEC report 2057276	https://docquery.fec.gov/dcdev/posted/2057276.fec	2057276.fec	2026-12-28	9b0741542ea431d037bc229248481210b23b95205db5c1a6b0773f31c7331eb2
+S60	FEC report 2059892	https://docquery.fec.gov/dcdev/posted/2059892.fec	2059892.fec	2026-12-28	c9fc542b277a2e0bf60ffd3b9abaa7660b2a64fe19f19802c190bbfad026d995
