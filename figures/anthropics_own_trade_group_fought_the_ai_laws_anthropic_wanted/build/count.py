@@ -1,10 +1,32 @@
 """Holds this page against its tables.  python3 -IB build/count.py --check
-With copies of the sources in a folder: python3 -IB build/count.py --papers FOLDER  (needs pdftotext)"""
+With copies of the sources in a folder: python3 -IB build/count.py --papers FOLDER  (needs Poppler and LibreOffice Writer)"""
 import hashlib, html, io, re, subprocess, sys, zipfile
 from pathlib import Path
 O = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(O / 'build'))
-import draw_card
+from collections import Counter
+import evidence
+from PIL import Image, ImageChops
+
+# Check inputs before rendering, including edits which leave a plausible total.
+manifest=(O/'MANIFEST.sha256').read_text().splitlines()
+listed=set()
+for line in manifest:
+    h,name=line.split('  ',1)
+    listed.add(name)
+    path=O/name
+    if not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest()!=h:
+        print('FAULT changed or missing file',name)
+        print('count: FAIL')
+        sys.exit(1)
+required={'sources.tsv','README.md','LIMITS.md','ALT.txt','CARD.png'} | {
+    'tables/'+p.name for p in (O/'tables').iterdir() if p.is_file()}
+if not required.issubset(listed):
+    print('FAULT incomplete manifest')
+    print('count: FAIL')
+    sys.exit(1)
+import draw_card, notes
+from datetime import date
 F = []
 def ok(x, w):
     if not x: F.append(w)
@@ -22,12 +44,17 @@ TITLE = "Anthropic's own trade group fought the AI laws Anthropic wanted"
 YES, NO = {'support', 'proponent'}, {'oppose', 'opposition', 'opponent', 'oppose unless amended'}
 split = [r for r in B if r['anthropic_in_the_paper'].lower() in YES and r['technet_in_the_paper'].lower() in NO]
 ok(len(B) == len(split) == 4 and len({r['state'] for r in B}) == 3, 'four bills in three states, yes against no')
-ok(sum(r['what_became_of_it'].startswith('law since') for r in B) == 3, 'three are law')
+ok(sum(r['what_became_of_it'].startswith('signed on') for r in B) == 3, 'three are law')
 for r in B:
     ok((r['card_anthropic'], r['card_technet']) == ('YES', 'NO'), 'the card: ' + r['bill'])
-    ok((r['card_technet_under'] == 'unless changed') == ('unless' in r['technet_in_the_paper'].lower()), 'unless changed: ' + r['bill'])
-    under = ' ' + r['card_technet_under'] if r['card_technet_under'] else ''
-    ok(f"{r['card_place']}, {r['card_bill']}, {r['bill']}: Anthropic YES, TechNet NO{under}." in AL, 'the words under the picture: ' + r['bill'])
+    ok((r['card_technet_under'] == 'Oppose Unless Amended') == ('unless' in r['technet_in_the_paper'].lower()), 'conditional opposition: ' + r['bill'])
+    ok(r['bill'] in AL and r['bill'] in LI+T, 'alt or page: '+r['bill'])
+    for side,who in [('anthropic',draw_card.ant),('technet',draw_card.net)]:
+        ok(draw_card.stance(r,who)==r[side+'_in_the_paper'], 'list position: '+r['bill']+' '+who)
+        subset=[e for e in draw_card.selected(r) if e['organization'].lower().startswith(who.lower())]
+        ok([e['source'] for e in subset]==r[side+'_source'].split(', '), 'paper order: '+r['bill'])
+        for e in subset:
+            ok(e['period'].split(',')[0] in r[side+'_day'] and e['period'][-4:] in r[side+'_day'], 'day: '+r['bill'])
     line = next((l for l in T.split('\n') if l.startswith(f"| {r['state']}, {r['bill']} | {r['what_it_does']} |")), '')
     for c in ('anthropic_in_the_paper', 'anthropic_day', 'technet_in_the_paper', 'technet_day', 'what_became_of_it'):
         ok(r[c] in line, f"{r['bill']}: {c} is not on the page")
@@ -38,7 +65,9 @@ for r in L:
 for q in Q:
     ok('"' + q['words'] + '"' in T, q['id'] + ' is not on the page')
 ok(T.startswith('# ' + TITLE + '\n') and f'![{AL.strip()}](CARD.png)' in T and ' '.join(draw_card.HEAD).translate(fix) == TITLE and TITLE in AL, 'the title')
-ok(draw_card.FOOT in AL and draw_card.SOURCES in AL, 'the foot of the card')
+ok('continuous membership' in AL and 'positions may predate' in draw_card.FOOT,'limits')
+for q in rows('tables/passages.tsv'):
+    ok(q['text'] in T and q['mark'] in q['text'], 'marked words '+q['bill'])
 for s in S:
     ok('(' + s['address'] + ')' in T, 'a source without a link: ' + s['source_id'])
     ok(re.fullmatch('[0-9a-f]{64}', s['sha256_of_the_saved_file']), 'the hash of ' + s['source_id'])
@@ -48,12 +77,66 @@ for x in ('Every day of the membership', 'What Anthropic pays TechNet', 'Why Tec
     ok(x in LI, 'a limit: ' + x)
 w = re.search(r'\bsecret|\bon purpose\b|\bbought\b|\bcoordinat|\bhypocri|\billegal|\blied?\b|\b(he|him|his|she|her|hers)\b', re.sub(r'\]\([^)]*\)', ']', T + LI + AL), re.I)
 ok(not w, 'a word that must not stand: ' + (w[0] if w else ''))
-words = ' '.join(draw_card.HEAD + tuple(x for c in draw_card.COLUMNS for x in c[:2]) + (draw_card.FOOT, draw_card.SOURCES) + tuple(' '.join((r['card_place'], r['card_bill'], r['bill'], r['card_anthropic'], r['card_technet'], r['card_technet_under'])) for r in B)).split()
-print(len(words), 'words on the card'); ok(len(words) <= 80, 'more than 80 words on the card')
-n = draw_card.difference(draw_card.draw()); print(n, 'pixels of the card differ'); ok(n == 0, 'the card')
-
+sides=[
+  ('S3',{'Support':56,'Opposition':5,'Oppose Unless Amended':4}),
+  ('S5',{'support':27,'oppose':13,'neutral':32}),
+  ('S7',{'Proponent':5,'Opponent':7}),
+  ('S9',{'Proponent':1,'Opponent':4,'No Position On Merits':2}),
+  ('S8',{'Proponent':14,'Opponent':3}),
+  ('S12',{'SUPPORT':9,'OPPOSITION':5})]
+for k,counts in sides:
+    cnt=Counter(e['position'] for e in draw_card.entries if e['source']==k and e['bill']!=L[-1]['bill'])
+    ok(cnt==counts,k+' position counts')
+    print(k,sum(cnt.values()),'entries',dict(cnt))
+ok([r['bill'] for r in B]==['SB 53','LB 1083','SB 315','AB 1405'],'bill order and numbers')
+ok([r['bill'] for r in B]==[r['bill'] for r in draw_card.rec],'topic order')
+for k, pages in [('S3',['27','29']),('S5',['297','298']),('S12',['6','7'])]:
+    fields=[r for r in draw_card.crops if r['source']==k]
+    ok(len(fields)==4,k+' field count')
+    for who,page in zip([draw_card.ant,draw_card.net],pages):
+        pair=[r for r in fields if r['who']==who]
+        ok({(r['field'],r['page']) for r in pair}=={('position',page),('principal',page)},k+' crop pages')
+        for r in pair:
+            with Image.open(O/'tables'/r['image']) as patch:
+                ok(patch.size==(int(r['width']),int(r['height'])),k+' dimensions')
+ok(len(draw_card.crops)==12,'six image pairs')
+ok(all(len(t['topic'].split())==6 for t in draw_card.rec),'six words per bill')
+ok([r['topic_source'] for r in draw_card.rec]==['S3','S23','S11','S12'],'bill descriptions')
+ok([r['paper_day_or_paired_hearings'] for r in draw_card.rec]==[r['anthropic_day'] for r in B[:3]]+['August 27, 2026'],'caption dates')
+ok(len(draw_card.AGREEMENT.split())==5 and draw_card.AGREEMENT in AL,'five-word agreement')
+ok('Oppose Unless Amended' in AL and B[0]['technet_in_the_paper']=='Oppose Unless Amended','conditional opposition')
+ok(notes.lists() in T and notes.supplement()==(O/'tables'/'counts.svg').read_text(),'README lists and chart')
+expected=[(k,day,org,pos,org+'|'+pos) for k,day in [('S7','2026-05-13'),('S8','2026-05-26')]
+          for org,pos in [('Anthropic','Proponent'),('TechNet','Opponent')]]
+ok([tuple(t.values()) for t in draw_card.slips]==expected,'Illinois export fields')
+ok([e['date'] for e in draw_card.timeline]==['2024-06-06','2025-09-29','2026-04-17','2026-07-06','2026-09-09','2026-12-24'],'timeline dates')
+ok([e['source'] for e in draw_card.timeline]==['S1','S22','S6','S11','S15','S2'],'timeline sources')
+ok([e['event'] for e in draw_card.timeline]==['new member','signed','died','signed','signed','still listed'],'timeline events')
+for i,e in enumerate(draw_card.timeline):
+    dt=date.fromisoformat(e['date'])
+    if 0<i<len(draw_card.timeline)-1:
+        r=B[i-1]
+        ok(e['label']==r['bill'] and e['source']==r['source_of_that'] and
+           e['event']+' on '+dt.strftime('%B %-d, %Y')==r['what_became_of_it'],'bill history '+r['bill'])
+    else:
+        ok(e['label']==draw_card.ant and (dt.strftime('%B %-d, %Y')==draw_card.I['announced'] if not i else e['date']==draw_card.I['listed']),'membership endpoint')
+    ok(draw_card.short(dt.strftime('%B %-d')) in AL,'alt date '+e['date'])
+ok({who:draw_card.side(B[1],who) for who in draw_card.orgs}=={'Amazon':'oppose','Anthropic':'support','Apple':'neutral','TechNet':'oppose'},'member comparison')
+ok(all(draw_card.side(L[-1],org)=='support' for org in ['TechNet','Anthropic']),'agreement')
+ok(draw_card.I['listed']==S[1]['saved'] and draw_card.I['announced']=='June 6, 2024','member dates')
+im=draw_card.draw()
+n=draw_card.difference(im)
+print(n, 'pixels of the card differ')
+ok(n == 0, 'the card')
+ok(im.width==3000 and 3000<=im.height<=3750,'card shape')
+for w in (390,430,1000,1200):
+    preview=Image.open(O/f'preview{w}.png')
+    expected=im.resize((w,round(im.height*w/im.width)),Image.Resampling.LANCZOS)
+    ok(preview.size==expected.size and not ImageChops.difference(preview,expected).getbbox(),f'preview {w}')
 if '--papers' in sys.argv:
-    have = {hashlib.sha256(p.read_bytes()).hexdigest(): p for p in Path(sys.argv[sys.argv.index('--papers') + 1]).rglob('*') if p.is_file()}
+    folder=Path(sys.argv[sys.argv.index('--papers')+1])
+    evidence.check(folder)
+    have = {s['sha256_of_the_saved_file']:folder/s['file'] for s in S}
     def read(p):
         b = p.read_bytes()
         if b[:4] == b'%PDF': return subprocess.run(['pdftotext', '-layout', str(p), '-'], capture_output=True, check=True).stdout.decode('utf-8', 'replace')
@@ -93,7 +176,17 @@ if '--papers' in sys.argv:
     r = have[S[15]['sha256_of_the_saved_file']].read_text(encoding='utf-8'); g = lambda k: re.findall(rf'<{k}>(\d+)<', r)
     dues = [int(m) for m in re.findall(r'<Desc>(?:MEMBERSHIP|SUPPLEMENTAL) DUES</Desc>.*?<TotalRevenueColumnAmt>(\d+)<', r, re.S)]
     ok(len(dues) == 2 and f'${sum(dues):,}' in T and f"${int(g('CYTotalRevenueAmt')[0]):,}" in T, 'the dues'); print(sum(dues), 'dues')
-    print(len(S), 'papers read,', len(Q), 'quotations and every position looked up')
+    ok(int(g('DuesAssessmentsAmt')[0])==sum(dues)+1,'Schedule C difference')
+    ok('Governor Approved' in X['S11'] and 'Effective Date January 1, 2027' in X['S11'],'approval versus effective date')
+    ok(norm('Anthropic supports all three bills') in norm(X['S17']),'Axios')
+    for q in rows('tables/passages.tsv'):
+        ok(q['text'] in X[q['source']], 'direct excerpt '+q['source'])
+    ok(re.search(r'Mar 24, 2026\s+Banking, Commerce and Insurance\s+AM2618\s+filed',X['S6']) and 'removes all of the language from LB 1083' in X['S23'],'Nebraska substitute')
+    ok('September 11, 2025' in X['S3'] and 'may not have had time to update' in X['S3'],'Assembly warning')
+    ok('2026-09-08' in have[S[16]['sha256_of_the_saved_file']].read_text(),'Axios date')
+    ok('TECHNET DEVELOPS POLICY POSITIONS IN COLLABORATION WITH ITS MEMBERS' in r,'membership statement')
+    ok('recast the responsibilities' in X['S19'] and '8/26/26' in X['S19'],'SB 813 amendment')
+    print(len(S),'source references,',len(have),'distinct papers,',len(Q),'original quotations checked')
 print(len(B), 'bills,', len(L), 'left out,', len(Q), 'quotations,', len(S), 'sources')
 for x in F: print('FAULT', x)
 print('count: FAIL' if F else 'count: PASS')

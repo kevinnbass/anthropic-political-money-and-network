@@ -1,0 +1,13 @@
+who	page	field	image	source	left	top	width	height	dpi
+Anthropic	297	principal	anthropic_principal.png	S5	4419	4468	857	179	1152
+Anthropic	297	position	anthropic_position.png	S5	8163	4468	416	179	1152
+TechNet	298	principal	technet_principal.png	S5	4419	9332	464	179	1152
+TechNet	298	position	technet_position.png	S5	8163	9332	395	179	1152
+Anthropic	27	position	s3_anthropic_position.png	S3	1137	8632	703	225	1152
+Anthropic	27	principal	s3_anthropic_principal.png	S3	1137	10180	1145	225	1152
+TechNet	29	position	s3_technet_position.png	S3	1137	2507	2068	225	1152
+TechNet	29	principal	s3_technet_principal.png	S3	1137	3582	650	225	1152
+Anthropic	6	position	s12_anthropic_position.png	S12	1137	9202	1151	261	1152
+Anthropic	6	principal	s12_anthropic_principal.png	S12	1137	9909	940	261	1152
+TechNet	7	position	s12_technet_position.png	S12	1137	2251	1512	261	1152
+TechNet	7	principal	s12_technet_principal.png	S12	1137	3731	752	261	1152
