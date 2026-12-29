@@ -1,0 +1,14 @@
+paper	address	file	day	sha256
+Table, every gift	tables/every_gift.tsv	every_gift.tsv	2026-12-29	655ba495b4dff731784660442fc64ffa92d72931380b07c73f3fbf6855b16415
+Table, the three	tables/the_three.tsv	the_three.tsv	2026-12-29	e252056692e9ba4be5a251797a626309cc79ad16e6f3f25509f64b9f431e9ce2
+Table, who gave to both Republicans	tables/who_gave_to_both_republicans.tsv	who_gave_to_both_republicans.tsv	2026-12-29	99aa866bdd79a87f3b59b2cbac5c08603d7cdf12110227602d9cd00b2dba2126
+Table, Guthrie’s gifts from everybody in three stretches	tables/guthries_gifts_from_everybody.tsv	guthries_gifts_from_everybody.tsv	2026-12-29	a4a58e9ff44b9944e5c49526c1e4e5b647e55c9f2cbc803e557778557864f868
+Table, Anthropic’s own PAC	tables/anthropics_own_pac.tsv	anthropics_own_pac.tsv	2026-12-29	6d8f34b92d9840b3e699cdebce3308ad59154192b81f922a86dd8cecafff492e
+Table, the first five of the House	tables/first_five_of_433_house_members.tsv	first_five_of_433_house_members.tsv	2026-12-29	a627b7bc006180757de2398150a33d12219232bf50bd4f68e3d93396e4c0b8d3
+H.R. 9925, the FRONTIER Act, as introduced	https://www.govinfo.gov/content/pkg/BILLS-119hr9925ih/html/BILLS-119hr9925ih.htm	hr9925.htm	2026-07-23	1cb2203f39667e6d323d270503b49a17d49af9a5ab245a4c90646a7a29b3c9d1
+H.R. 9925, the record of the bill	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9925.xml	BILLSTATUS-119hr9925.xml	2026-12-14	92b6d60643574b10dca8f97975336b283b2659692f45b0d6e9ede7c537fd9ec3
+Obernolte and Trahan on the first draft	https://obernolte.house.gov/media/press-releases/obernolte-trahan-release-discussion-draft-great-american-ai-act	obernolte_draft_20260604.txt	2026-06-04	f35149509bc5eaa489b3749735826ff5bccdc6d03f414a4a00be0e5eced54fcd
+Trahan and Obernolte on the bill	https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3823	trahan_20260723.txt	2026-07-23	30224f7e80931b51b598dfb01696a9a108e30aa6ef6f99dfde9b756d6cc451de
+Trahan on the updated version	https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3871	trahan_20261119.txt	2026-11-19	caa27c5728a6bde269f053d84a4cd42196530eefe78de1a9e4bbeb6c981ac7ee
+The Record on Guthrie and the bill	https://therecord.media/frontier-act-ai-bill-house-brett-guthrie	therecord_guthrie_20260916.txt	2026-09-16	ac98ad0d9e47a9e94c3728279e2ccb725c332745da460fa7cf25c3f794f50877
+Our count of the members of Congress, November 2026	https://github.com/kevinnbass/anthropic-political-money-and-network/blob/main/tables/top_members.tsv	top_members.tsv	2026-11-26	6e32d1c77a0ed18430d44b5394e610f93eb64ed79735d93301c70e87c61a063c

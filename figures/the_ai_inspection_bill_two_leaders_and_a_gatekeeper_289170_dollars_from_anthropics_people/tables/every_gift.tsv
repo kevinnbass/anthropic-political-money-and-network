@@ -1,0 +1,53 @@
+day	letter_if_the_person_gave_to_two_or_more	politician	way	fund	dollars	lines_in_the_report	report	kind	person_key
+2025-11-03		Jay Obernolte	campaign	Jay Obernolte for Congress	7287.12	4	1945887	gift	single 1
+2025-12-08	A	Brett Guthrie	campaign	Guthrie for Congress	500.00	1	1944128	gift	A
+2026-01-26	B	Brett Guthrie	campaign	Guthrie for Congress	7000.00	2	1967348	gift	B
+2026-01-27		Brett Guthrie	own PAC	Bringing Republican Excellence to Town PAC	5000.00	1	2053212	gift	single 2
+2026-01-27		Brett Guthrie	campaign	Guthrie for Congress	3500.00	1	1967348	gift	single 2
+2026-02-02		Brett Guthrie	campaign	Guthrie for Congress	3500.00	1	1967348	gift	single 2
+2026-02-07		Lori Trahan	own PAC	Spike PAC	5000.00	1	1966917	gift	single 3
+2026-05-01	C	Brett Guthrie	joint fund	Guthrie Victory Fund	7000.00	1	2052504	gift	C
+2026-05-01	E	Brett Guthrie	joint fund	Guthrie Victory Fund	7000.00	1	2052504	gift	E
+2026-05-01	C	Jay Obernolte	campaign	Jay Obernolte for Congress	7000.00	2	1978495	gift	C
+2026-05-01	D	Jay Obernolte	campaign	Jay Obernolte for Congress	7000.00	2	1978495	gift	D
+2026-05-01	E	Jay Obernolte	campaign	Jay Obernolte for Congress	7287.11	3	1978495	gift	E
+2026-05-03	D	Brett Guthrie	joint fund	Guthrie Victory Fund	7000.00	1	2052504	gift	D
+2026-05-11	E	Jay Obernolte	campaign	Jay Obernolte for Congress	-287.11	1	1978495	refund	E
+2026-05-16	F	Brett Guthrie	joint fund	Guthrie Victory Fund	7000.00	1	2052504	gift	F
+2026-05-20	A	Jay Obernolte	campaign	Jay Obernolte for Congress	500.00	1	1994775	gift	A
+2026-05-31	F	Jay Obernolte	campaign	Jay Obernolte for Congress	7000.00	2	1994775	gift	F
+2026-06-23	G	Brett Guthrie	joint fund	Guthrie Victory Fund	12913.22	1	2052504	gift	G
+2026-06-24	H	Brett Guthrie	joint fund	Guthrie Victory Fund	25000.00	1	2052504	gift	H
+2026-06-29	I	Brett Guthrie	joint fund	Guthrie Victory Fund	12500.00	1	2024138	gift	I
+2026-06-30	J	Brett Guthrie	joint fund	Guthrie Victory Fund	12500.00	1	2024138	gift	J
+2026-07-16	K	Jay Obernolte	campaign	Jay Obernolte for Congress	3500.00	1	2046400	gift	K
+2026-07-16	L	Jay Obernolte	campaign	Jay Obernolte for Congress	3500.00	1	2046400	gift	L
+2026-07-17	B	Jay Obernolte	campaign	Jay Obernolte for Congress	3500.00	1	2046400	gift	B
+2026-07-22	H	Jay Obernolte	joint fund	Obernolte Victory Fund	10000.00	1	2023184	gift	H
+2026-07-23	I	Jay Obernolte	joint fund	Obernolte Victory Fund	10000.00	1	2023184	gift	I
+2026-08-10	M	Brett Guthrie	campaign	Guthrie for Congress	3500.00	1	2027623	gift	M
+2026-08-10	M	Jay Obernolte	campaign	Jay Obernolte for Congress	3500.00	1	2046400	gift	M
+2026-08-11		Jay Obernolte	campaign	Jay Obernolte for Congress	3500.00	1	2046400	gift	single 4
+2026-08-11	J	Jay Obernolte	campaign	Jay Obernolte for Congress	3500.00	1	2046400	gift	J
+2026-08-13		Jay Obernolte	campaign	Jay Obernolte for Congress	2826.50	1	2046400	gift	single 5
+2026-08-13		Jay Obernolte	campaign	Jay Obernolte for Congress	3643.56	1	2046400	gift	single 6
+2026-08-23		Brett Guthrie	own PAC	Bringing Republican Excellence to Town PAC	5000.00	1	2053266	gift	single 7
+2026-08-23		Brett Guthrie	campaign	Guthrie for Congress	3500.00	1	2027623	gift	single 7
+2026-08-23	K	Brett Guthrie	own PAC	Bringing Republican Excellence to Town PAC	5000.00	1	2053266	gift	K
+2026-08-23	K	Brett Guthrie	campaign	Guthrie for Congress	3500.00	1	2027623	gift	K
+2026-08-26		Lori Trahan	own PAC	Spike PAC	5000.00	1	2026957	gift	single 8
+2026-08-26		Lori Trahan	own PAC	Spike PAC	5000.00	1	2026957	gift	single 9
+2026-08-30		Lori Trahan	own PAC	Spike PAC	5000.00	1	2026957	gift	single 10
+2026-08-31		Lori Trahan	own PAC	Spike PAC	5000.00	1	2026957	gift	single 11
+2026-09-01	G	Brett Guthrie	campaign	Guthrie for Congress	3500.00	1	2027623	gift	G
+2026-09-01	L	Brett Guthrie	own PAC	Bringing Republican Excellence to Town PAC	5000.00	1	2053266	gift	L
+2026-09-01	L	Brett Guthrie	campaign	Guthrie for Congress	3500.00	1	2027623	gift	L
+2026-09-02		Lori Trahan	own PAC	Spike PAC	5000.00	1	2026957	gift	single 12
+2026-09-03	N	Lori Trahan	own PAC	Spike PAC	5000.00	1	2026957	gift	N
+2026-09-09	G	Brett Guthrie	own PAC	Bringing Republican Excellence to Town PAC	5000.00	1	2053266	gift	G
+2026-09-10		Jay Obernolte	campaign	Jay Obernolte for Congress	-143.56	1	2046400	refund	single 6
+2026-09-11		Jay Obernolte	joint fund	Obernolte Victory Fund	10000.00	1	2023184	gift	single 13
+2026-09-11	N	Jay Obernolte	campaign	Jay Obernolte for Congress	2500.00	1	2046400	gift	N
+2026-09-14	G	Jay Obernolte	campaign	Jay Obernolte for Congress	3500.00	1	2046400	gift	G
+2026-10-02		Jay Obernolte	campaign	Jay Obernolte for Congress	3643.56	1	2037178	gift	single 14
+2026-10-22		Lori Trahan	campaign	Lori Trahan for Congress	3500.00	1	2058738	gift	single 3
