@@ -170,7 +170,7 @@ def draw():
     text(360,1800,f"The trail for {cash(sums[scott])} ends at {scott}'s joint fund.",48,550,SEC,limit=1340)
     # The same total by receiver, set in the space over the quiet months.
     recipients=sorted([r for r in landed if r['receiver']!='together'],key=lambda r:-int(r['dollars']))
-    text(360,1304,f'Where the money landed, {period}',61,730)
+    text(360,1304,f'Where the gifts of {period} landed',61,730)
     for i,r in enumerate(recipients):
         x=360+845*(i//6)
         y=1372+68*(i%6)
