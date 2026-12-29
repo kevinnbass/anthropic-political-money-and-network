@@ -1,0 +1,14 @@
+paper	address	file	day	sha256
+Table, 35 employers of the givers	tables/employers_of_the_givers.tsv	employers_of_the_givers.tsv	2026-12-29	9808040604fd70ad8330f1f20ee07c5492be3b9761df97303e839375d3b915fc
+Table, the 120 leadership PACs	tables/every_leadership_PAC.tsv	every_leadership_PAC.tsv	2026-12-29	f1dbd67031469b06ac68afc972549dda1f5b29eb8081a46277640ba3932496dc
+Table, by party	tables/by_party.tsv	by_party.tsv	2026-12-29	97779daf5ae2ef49686d3a023430db7c9c9299ef26fd738a252062de29be1c9a
+Table, the committee and the rest	tables/the_committee.tsv	the_committee.tsv	2026-12-29	2674dd67a5174baa3dbbb929cd9e7d83714e46a29fd83eccb3433415e655a835
+Table, the 24 Democrats	tables/the_24_democrats.tsv	the_24_democrats.tsv	2026-12-29	6d55b7b6edc889bed195101c1b75b570dc9b9a7c64b9a0129cdc6882496d3c00
+Table, by month	tables/by_month.tsv	by_month.tsv	2026-12-29	7fa9b4ff0738948ca296c9e58e3dd9add23c1157dceee1a624a207b3e2560963
+Table, Deborah Ross’s two funds	tables/deborah_ross.tsv	deborah_ross.tsv	2026-12-29	e5ca4c539dd815eabb590e0dfc30d6522826765ed8c443bfab633916beeb7608
+Federal Election Commission, types of nonconnected PACs	https://www.fec.gov/help-candidates-and-committees/registering-pac/types-nonconnected-pacs/	fec_types.html	2026-12-29	0cee22e6a33eb0e2ab499837cc2fe9fa4a18997213a1c05734c3bf29c32f37cf
+Federal Election Commission, contribution limits	https://www.fec.gov/help-candidates-and-committees/candidate-taking-receipts/contribution-limits/	fec_limits.html	2026-12-29	aaf9fa5a2c6e44f2bd2478f9d8b0066ec6aacc93526269c4dc98cfa51880bcde
+Clerk of the House, members and committees	https://clerk.house.gov/xml/lists/MemberData.xml	MemberData_20261223.xml	2026-12-23	9e86e5b543004ad7653c67c684f47ac4cdac1e9095f9534a61e375824f839152
+The Senate’s list of its members, of December 15, 2026	https://www.senate.gov/general/contact_information/senators_cfm.xml	senators_cfm_20261229.xml	2026-12-29	22665303ee9602e06ac6e09e307b4afa1f4e1305c2313ec910b71d9732ccb548
+H.R. 9925, the record of the bill	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9925.xml	BILLSTATUS-119hr9925.xml	2026-12-15	92b6d60643574b10dca8f97975336b283b2659692f45b0d6e9ede7c537fd9ec3
+Nextgov on a Senate hearing	https://www.nextgov.com/artificial-intelligence/2026/12/lawmakers-signal-aim-greater-frontier-ai-model-evaluation-funding-next-year/417878/	nextgov_dec17.html	2026-12-17	e7bad8343ddfb54e34bf727ecf213ba63f2ab1bb83aa3547c3e36a5c2d811e45
