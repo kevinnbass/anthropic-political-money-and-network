@@ -1,0 +1,41 @@
+industry	company	label	seven	former_aides	senators
+tech	Google	Google	yes	19	16
+tech	Meta	Meta	yes	15	14
+tech	Amazon	Amazon	yes	13	14
+tech	AMD	AMD	no	13	12
+tech	Apple	Apple	no	12	11
+tech	Oracle	Oracle	no	10	9
+tech	Nvidia	Nvidia	yes	9	8
+tech	Cisco	Cisco	no	8	10
+tech	Palantir	Palantir	no	7	8
+tech	Anthropic	Anthropic	yes	6	6
+tech	Qualcomm	Qualcomm	no	6	8
+tech	Microsoft	Microsoft	yes	5	5
+tech	Dell	Dell	no	4	3
+tech	Intel	Intel	no	4	4
+tech	OpenAI	OpenAI	yes	4	4
+tech	Salesforce	Salesforce	no	4	4
+tech	Samsung	Samsung	no	4	4
+tech	Hewlett Packard Enterprise	HPE	no	3	3
+tech	HP	HP	no	3	3
+tech	TikTok (ByteDance)	TikTok	no	3	4
+drug	Amgen	Amgen	no	15	13
+drug	GSK	GSK	no	12	11
+drug	Vertex	Vertex	no	12	10
+drug	Bristol Myers Squibb	Bristol Myers Squibb	no	10	10
+drug	AbbVie	AbbVie	no	9	9
+drug	Eli Lilly	Eli Lilly	no	9	10
+drug	Pfizer	Pfizer	no	9	7
+drug	Johnson & Johnson	Johnson & Johnson	no	8	8
+drug	Novartis	Novartis	no	8	10
+drug	Novo Nordisk	Novo Nordisk	no	8	8
+drug	Roche (Genentech)	Roche	no	8	8
+drug	Sanofi	Sanofi	no	7	7
+drug	Neurocrine	Neurocrine	no	6	6
+drug	Alkermes	Alkermes	no	5	4
+drug	Bayer	Bayer	no	5	5
+drug	Boehringer Ingelheim	Boehringer Ingelheim	no	5	6
+drug	Gilead	Gilead	no	5	5
+drug	Merck	Merck	no	4	4
+drug	Takeda	Takeda	no	2	2
+drug	Biogen	Biogen	no	1	1
