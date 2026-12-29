@@ -1,0 +1,54 @@
+day	person	sponsor	paid_to	dollars	lines_in_the_report	report	employer_printed
+2026-04-09	A	Jim Banks	campaign	7000	2	2011599	Information Requested
+2026-04-09	N	Jim Banks	campaign	7000	2	2011599	Information Requested
+2026-04-10	I	Jim Banks	campaign	3500	1	2011599	Information Requested
+2026-04-16	B	Jim Banks	campaign	7000	2	2011599	Information Requested
+2026-04-17	J	Jim Banks	campaign	7000	2	2011599	Information Requested
+2026-04-29	C	Tom Cotton	campaign	3500	1	1995683	Anthropic
+2026-04-29	C	Brian Mast	campaign	7000	2	2043226	job title in the employer column
+2026-04-29	C	John Moolenaar	campaign	3000	1	1993939	Anthropic
+2026-05-01	A	Brian Mast	campaign	7000	1	2043226	Anthropic
+2026-05-01	A	Pete Ricketts	joint fund	7000	1	1995004	Anthropic
+2026-05-01	D	Brian Mast	campaign	7000	1	2043226	Anthropic
+2026-05-01	D	Pete Ricketts	joint fund	7000	1	1995004	Anthropic
+2026-05-04	B	Brian Mast	joint fund	2000	1	1989553	Anthropic
+2026-05-04	E	Brian Mast	joint fund	15000	1	1989553	Anthropic
+2026-05-04	F	Brian Mast	campaign	7000	1	2043226	Anthropic
+2026-05-04	F	Pete Ricketts	joint fund	7000	1	1995004	Anthropic
+2026-05-06	C	Bill Huizenga	campaign	7000	2	2023784	Information Requested
+2026-05-11	K	Brian Mast	campaign	7000	2	2043226	job title in the employer column
+2026-05-12	O	Tom Cotton	campaign	3500	1	1995683	Anthropic
+2026-05-13	G	Tom Cotton	campaign	3500	1	1995683	Anthropic
+2026-05-16	G	John Moolenaar	campaign	7000	1	1993939	Anthropic
+2026-05-18	D	Tom Cotton	campaign	3500	1	1995683	Anthropic
+2026-05-18	J	Tom Cotton	campaign	3500	1	1995683	Anthropic
+2026-05-19	A	Tom Cotton	campaign	3500	1	1995683	Anthropic
+2026-05-19	A	John Moolenaar	campaign	7000	1	1993939	Anthropic
+2026-05-20	B	Tom Cotton	campaign	3500	1	1995683	Anthropic
+2026-05-20	B	John Moolenaar	campaign	7000	1	1993939	Anthropic
+2026-05-20	G	Bill Huizenga	campaign	7000	2	2023784	Anthropic
+2026-05-27	A	Bill Huizenga	campaign	7000	2	2023784	Anthropic
+2026-05-27	B	Bill Huizenga	campaign	7000	2	2023784	Anthropic
+2026-06-03	I	Tom Cotton	campaign	3500	1	1995683	Anthropic
+2026-06-09	K	Bill Huizenga	joint fund	9000	1	1993645	Anthropic
+2026-06-09	P	Pete Ricketts	joint fund	8500	1	1995004	Anthropic
+2026-06-15	B	Pete Ricketts	joint fund	8500	1	1995004	Anthropic
+2026-06-21	Q	Jim Banks	joint fund	9000	1	2011598	Information Requested
+2026-06-22	A	Pete Ricketts	joint fund	5000	1	1995004	Anthropic
+2026-06-22	L	Tom Cotton	campaign	3500	1	1995683	Anthropic
+2026-06-22	L	Pete Ricketts	joint fund	7000	1	1995004	Anthropic
+2026-06-23	B	Jim Banks	joint fund	8000	1	2011598	Information Requested
+2026-06-23	H	Jim Banks	joint fund	8000	1	2011598	Information Requested
+2026-06-23	H	Pete Ricketts	joint fund	17000	1	1995004	Anthropic
+2026-06-30	E	Pete Ricketts	joint fund	16500	1	1995004	Anthropic
+2026-07-04	B	Tom Cotton	joint fund	5000	1	2022366	Anthropic
+2026-07-17	H	Tom Cotton	joint fund	13500	1	2022366	Anthropic
+2026-07-22	E	Tom Cotton	joint fund	13500	1	2022366	Anthropic
+2026-07-24	F	Tom Cotton	joint fund	9500	1	2022366	Anthropic
+2026-08-19	I	Jim Banks	campaign	1500	1	2025003	Information Requested
+2026-08-23	R	Tom Cotton	campaign	3500	1	2025400	Anthropic
+2026-09-28	S	Tom Cotton	joint fund	3500	1	2022366	Anthropic
+2026-10-02	M	Pete Ricketts	campaign	500	1	2036338	Anthropic
+2026-10-06	T	John Moolenaar	campaign	3500	1	2039153	Anthropic
+2026-10-14	M	John Moolenaar	campaign	250	1	2039153	Anthropic
+2026-10-28	U	Tom Cotton	campaign	3500	1	2057831	Anthropic

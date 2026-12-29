@@ -1,0 +1,8 @@
+person	employer	state	to_Cotton	to_Maloy	to_Blackburn	first_gift_to_Cotton	first_gift_to_Maloy	first_gift_to_Blackburn	order
+A	Anthropic	California	3500	3500	10600	2026-04-29	2026-06-10	2026-06-23	Cotton, Maloy, Blackburn
+B	Anthropic	New Hampshire	3500	3500	5300	2026-05-12	2026-06-10	2026-06-23	Cotton, Maloy, Blackburn
+C	Anthropic	California	3500	3500	10600	2026-05-13	2026-06-18	2026-06-25	Cotton, Maloy, Blackburn
+D	Anthropic	California	3500	3500	10600	2026-05-18	2026-06-18	2026-06-24	Cotton, Maloy, Blackburn
+E	Anthropic	California	8500	3500	10600	2026-05-20	2026-06-10	2026-06-25	Cotton, Maloy, Blackburn
+F	Redwood Research	California	3500	3500	5000	2026-05-08	2026-06-18	2026-04-06	Blackburn, Cotton, Maloy
+G	AI Futures Project	California	3500	3500	10600	2026-10-03	2026-06-23	2026-06-29	Maloy, Blackburn, Cotton
