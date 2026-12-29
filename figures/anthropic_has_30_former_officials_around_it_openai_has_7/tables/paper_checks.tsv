@@ -1,0 +1,38 @@
+line	person	card_name	post_source	post_text	role_source	checked_role_source	role_locator	qualification
+2	Christopher Liddell	Chris Liddell	S3	Deputy White House Chief of Staff	S3	S3	Chris Liddell has been appointed to Anthropic’s Board of Directors.	Paper prints Chris.
+3	Richard Fontaine	Richard Fontaine	S4	roles at the National Security Council, in the State Department	S5	S5	joins Shah, national security expert Richard Fontaine, and former Federal Reserve Chair Ben Bernanke.	Also on S1. Counts as trustee only.
+4	Ben Bernanke	Ben Bernanke	S6	former Chair of the Federal Reserve	S5	S5	joins Shah, national security expert Richard Fontaine, and former Federal Reserve Chair Ben Bernanke.	—
+5	Roy Blunt	Roy Blunt	S1	Former U.S. Senator for Missouri	S1	S1	Members of the Council	—
+6	David S. Cohen	David S. Cohen	S1	former Deputy Director of CIA	S1	S1	Members of the Council	—
+7	Bryan P. Fenton	Bryan P. Fenton	S1	former Commander of U.S. Special Operations Command	S1	S1	Members of the Council	—
+8	Christopher Fonzone	Christopher Fonzone	S1	former General Counsel of ODNI	S1	S1	Members of the Council	—
+9	Amaryllis Fox Kennedy	Amaryllis Fox Kennedy	S1	former Deputy Director of National Intelligence for Policy and Capabilities	S1	S1	Members of the Council	Also on S9 line 18. Counts as adviser only.
+10	Lisa E. Gordon-Hagerty	Lisa E. Gordon-Hagerty	S1	Administrator of the National Nuclear Security Administration	S1	S1	Members of the Council	—
+11	Josh Hodges	Josh Hodges	S1	Senior Director for Western Hemisphere Affairs at the National Security Council	S1	S1	Members of the Council	—
+12	Jill M. Hruby	Jill M. Hruby	S1	Administrator of the National Nuclear Security Administration	S1	S1	Members of the Council	—
+13	Dave Luber	Dave Luber	S1	former Director of Cybersecurity at the National Security Agency	S1	S1	Members of the Council	—
+14	Austin "Scott" Miller	Austin "Scott" Miller	S1	Commander of NATO’s Resolute Support Mission and United States Forces–Afghanistan	S1	S1	Members of the Council	—
+15	Patrick M. Shanahan	Patrick M. Shanahan	S1	former Acting Secretary of Defense	S1	S1	Members of the Council	—
+16	John List	John List	S2	White House Council of Economic Advisers from 2002 to 2003	S2	S2	The Economic Advisory Council members	April 2025 announcement, before the May addition.
+17	Tomas J. Philipson	Tomas J. Philipson	S2	Acting Chairman of the White House Council of Economic Advisers	S2	S2	The Economic Advisory Council members	April 2025 announcement, before the May addition.
+18	Ioana Marinescu	Ioana Marinescu	S29	principal economist at the US Department of Justice Antitrust Division	S2	S2	The Economic Advisory Council members	April 2025 announcement, before the May addition.
+19	Ben Buchanan	Ben Buchanan	S32	Biden's Special Adviser on AI	S33	S33	Page 1, “I am an outside advisor to Anthropic”	House Intelligence Committee disclosure for July 21, 2026.
+20	Michael Hsu	Michael Hsu	S34	Acting Comptroller of the Currency	S35	S35	policy advisor to Stripe and Anthropic	—
+21	Austin Agrella	Austin Agrella	S10	Special Asst to the President and Deputy Cabinet Secretary	S10	S10	LD-2 line 18, Austin Agrella	—
+22	Micah Ketchel	Micah Ketchel	S9	Special Assistant to the President & Senior Advisor to the NSA, White House	S9	S9	LD-2 line 18, Micah Ketchel	—
+23	Carlos Trujillo	Carlos Trujillo	S11	US OAS Ambassador	S11	S11	LD-2 line 18, Carlos Trujillo	—
+24	Caroline Farr	Caroline Farr	S11	Senior Advisor, Department of Treasury	S11	S11	LD-2 line 18, Caroline Farr	—
+25	Jacobus Vreeburg	Jake Vreeburg	S22	NSC-Staff Officer, Acting Dep. Exec. Sec., Dep. Exec. Sec.	S12	S12	LD-2 line 18, Jake Vreeburg	Both filings print Jake.
+26	Kirk Blalock	Kirk Blalock	S22	Special Assistant to the President, Deputy Director of Public Liaison, The White House	S12	S12	LD-2 line 18, Kirk Blalock	—
+27	Kirsten Chadwick	Kirsten Chadwick	S22	Special Assistant to the President, Deputy Director of Public Liaison, The White House	S12	S12	LD-2 line 18, Kirsten Chadwick	—
+28	Patrick Clifton	Patrick Clifton	S22	Special Asst. to the President for Operations	S12	S12	LD-2 line 18, Patrick Clifton	—
+29	Lisa Kountoupes	Lisa Kountoupes	S25	Deputy Assistant to the President & House Liaison	S8	S8	LD-2 line 18, Lisa Kountoupes	—
+30	Leslie Zelenko	Leslie Zelenko	S24	Deputy Assistant Secretary for Legislation, Senior Advisor/Congressional Liaison-HHS	S8	S8	LD-2 line 18, Leslie Zelenko	—
+31	Chris Cox	Chris Cox	S23	Deputy Assistant to the President for Legislative Affairs, White House	S13	S13	LD-2 line 18, Chris Cox	—
+32	Paul Nakasone	Paul Nakasone	S36	longest-serving leader of USCYBERCOM and also led the National Security Agency	S36	S36	Paul M. Nakasone has joined our Board of Directors.	—
+33	Paul Christiano	Paul Christiano	S28	Senior Tech Advisor	S28	S28	appointment of Paul Christiano to the OpenAI Foundation Board	Federal job still held when the Foundation seat was announced.
+34	Rob Joyce	Rob Joyce	S37	Director of Cybersecurity	S37	S37	Safety and Security Committee of OpenAI	S39 also explicitly describes advising OpenAI.
+35	John Carlin	John Carlin	S38	Acting Deputy Attorney General	S39	S39	OpenAI will retain and consult with other safety, security, and technical experts to support this work, including former cybersecurity officials, Rob Joyce, who advises OpenAI on security, and John Carlin.	Planned consultation in 2024. The post is on both papers.
+36	Ed Pagano	Ed Pagano	S26	Dep Asst to the President for Leg Affairs and Sen Liaison	S18	S18	LD-2 line 18, Ed Pagano	—
+37	Josh Teitelbaum	Josh Teitelbaum	S18	Deputy Assistant Secretary of Commerce	S18	S18	LD-2 line 18, Josh Teitelbaum	—
+38	Jonathan Hiler	Jonathan Hiler	S27	Director of Legislative Affairs, Office of the Vice President	S19	S19	LD-2 line 18, Jonathan Hiler	—

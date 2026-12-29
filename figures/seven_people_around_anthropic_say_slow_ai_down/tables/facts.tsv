@@ -1,0 +1,37 @@
+field	value	source	locator
+essay	2026-09-12	S1	time element, dateTime attribute
+essay_title	We Must Pace the Frontier	S1	page title
+followup	2026-11-30	S16	time element, dateTime attribute
+followup_title	We Must Pace the Frontier, Part 2	S16	page title
+company	Anthropic	S10	release title
+round	$124 million	S10	amount raised, entire Series A
+round_day	2021-05-28	S10	published
+clark_print	2026-10-19	S2	byline
+speech	2026-10-17	S2	opening paragraph, year of newsletter
+clark_source	Import AI 477	S2	title
+clark_venue	IMF	S2	opening paragraph
+npr	2026-11-18	S3	NPR dateline
+times	2026-11-19	S4	EA Forum repost timestamp and excerpt header
+stake	into a nonprofit in early 2025	S4	spokesman, paragraph after statement
+bbc	2026-12-05	S5	Financial Express, article:published_time
+show	2026-12-07	S21	PublishedUtc
+stamp	28:42	S6	segment containing sentence
+show_name	The Chuck ToddCast	S21	title
+heading	2023-10-27	S7	byline, text is an h2
+job	January 2025	S8	Family Members of Our Executive Officers
+house_day	2026-07-21	S9	hearing date, not signature
+page	1	S9	one-based page containing the answer
+disclosure	I am an outside advisor to Anthropic, and AI company, and on the FOCI board of Endgame, a cybersecurity company, but I am not representing either entity and I am uncertain if they have interests in this hearing.	S9	entire answer on affiliations, original spelling
+group	Public First Action	S12	first announcement
+first_day	2026-02-12	S12	published
+first_sum	$20 million	S12	headline
+second_day	2026-07-21	S13	published
+second_sum	$20 million	S13	headline
+total	$40 million	S13	first paragraph
+x_local	2026-12-06	S15	created_at in America/Chicago
+x_odds	I think the chances of that happening are very low	S15	sentence following conditional
+alignment	we used that time to advance alignment	S1	sentence before the commercial advantage passage
+country	China	S15	condition in the first sentence
+nation	United States	S1	end of the commercial advantage passage
+platform	X	S15	platform in sources.tsv
+chamber	House	S9	first paragraph

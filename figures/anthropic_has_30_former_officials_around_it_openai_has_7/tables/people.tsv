@@ -1,0 +1,38 @@
+company	group	person	post	employer	matched_text	post_source	role_source
+Anthropic	directors and trustees	Christopher Liddell	Deputy White House staff chief	White House	Deputy White House	S3	S3
+Anthropic	directors and trustees	Richard Fontaine	National Security Council	White House	roles at the National Security Council	S4	S5
+Anthropic	directors and trustees	Ben Bernanke	Federal Reserve chair	Federal Reserve	Chair of the Federal Reserve	S6	S5
+Anthropic	advisers	Roy Blunt	U.S. senator from Missouri	Congress	U.S. Senator	S1	S1
+Anthropic	advisers	David S. Cohen	CIA deputy director	Defense & intelligence	Deputy Director of CIA	S1	S1
+Anthropic	advisers	Bryan P. Fenton	Special Operations commander	Defense & intelligence	Special Operations Command	S1	S1
+Anthropic	advisers	Christopher Fonzone	ODNI general counsel	Defense & intelligence	General Counsel of ODNI	S1	S1
+Anthropic	advisers	Amaryllis Fox Kennedy	Deputy director, U.S. intelligence	Defense & intelligence	Deputy Director of National Intelligence	S1	S1
+Anthropic	advisers	Lisa E. Gordon-Hagerty	U.S. nuclear security chief	Energy	National Nuclear Security Administration	S1	S1
+Anthropic	advisers	Josh Hodges	NSC senior director	White House	Western Hemisphere Affairs	S1	S1
+Anthropic	advisers	Jill M. Hruby	U.S. nuclear security chief	Energy	National Nuclear Security Administration	S1	S1
+Anthropic	advisers	Dave Luber	NSA cybersecurity director	Defense & intelligence	Cybersecurity at the National Security Agency	S1	S1
+Anthropic	advisers	Austin "Scott" Miller	Led U.S. forces in Afghanistan	Defense & intelligence	Forces–Afghanistan	S1	S1
+Anthropic	advisers	Patrick M. Shanahan	Acting defense secretary	Defense & intelligence	Acting Secretary of Defense	S1	S1
+Anthropic	advisers	John List	Council of Economic Advisers	White House	Advisers from	S2	S2
+Anthropic	advisers	Tomas J. Philipson	Acting head, White House CEA	White House	Acting Chairman	S2	S2
+Anthropic	advisers	Ioana Marinescu	DOJ principal economist	Justice	Antitrust Division	S29	S2
+Anthropic	advisers	Ben Buchanan	Presidential AI adviser	White House	Special Adviser on AI	S32	S33
+Anthropic	advisers	Michael Hsu	Acting comptroller of the currency	Treasury	Comptroller	S34	S35
+Anthropic	outside lobbyists	Austin Agrella	Deputy cabinet secretary	White House	Deputy Cabinet Secretary	S10	S10
+Anthropic	outside lobbyists	Micah Ketchel	Special assistant to the president	White House	Senior Advisor to the NSA	S9	S9
+Anthropic	outside lobbyists	Carlos Trujillo	U.S. ambassador to OAS	State	OAS Ambassador	S11	S11
+Anthropic	outside lobbyists	Caroline Farr	Senior Treasury adviser	Treasury	Department of Treasury	S11	S11
+Anthropic	outside lobbyists	Jacobus Vreeburg	NSC deputy executive secretary	White House	NSC-Staff Officer	S22	S12
+Anthropic	outside lobbyists	Kirk Blalock	Public liaison deputy director	White House	Public Liaison	S22	S12
+Anthropic	outside lobbyists	Kirsten Chadwick	Public liaison deputy director	White House	Public Liaison	S22	S12
+Anthropic	outside lobbyists	Patrick Clifton	Special assistant to the president	White House	President for Operations	S22	S12
+Anthropic	outside lobbyists	Lisa Kountoupes	President’s House liaison	White House	House Liaison	S25	S8
+Anthropic	outside lobbyists	Leslie Zelenko	HHS deputy assistant secretary	Health & Human Services	Liaison-HHS	S24	S8
+Anthropic	outside lobbyists	Chris Cox	Deputy assistant to the president	White House	Legislative Affairs, White House	S23	S13
+OpenAI	directors and trustees	Paul Nakasone	NSA director	Defense & intelligence	USCYBERCOM	S36	S36
+OpenAI	directors and trustees	Paul Christiano	NIST senior tech adviser	Commerce	Senior Tech Advisor	S28	S28
+OpenAI	advisers	Rob Joyce	NSA cybersecurity director	Defense & intelligence	Director of Cybersecurity	S37	S37
+OpenAI	advisers	John Carlin	Acting deputy attorney general	Justice	Acting Deputy Attorney General	S38	S39
+OpenAI	outside lobbyists	Ed Pagano	President’s Senate liaison	White House	Sen Liaison	S26	S18
+OpenAI	outside lobbyists	Josh Teitelbaum	Commerce deputy assistant secretary	Commerce	Secretary of Commerce	S18	S18
+OpenAI	outside lobbyists	Jonathan Hiler	VP’s legislative affairs director	White House	Office of the Vice President	S27	S19
