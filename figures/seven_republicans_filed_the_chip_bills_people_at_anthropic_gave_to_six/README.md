@@ -56,9 +56,10 @@ In 2026 4,807 people in the country gave $500 or more to at least one of the sev
 
 1. **People who agree with a bill give to its sponsors.** That needs no organizer.
 2. **They gave to many others.** Mike Rounds, Shelley Moore Capito, Tom Emmer and Kevin Cramer, who filed none of the eight bills, each got $50,000 or more by June 15.
-3. **One of the seven got nothing,** and Baumgartner filed the MATCH Act in the House.
+3. **One of the seven got nothing from these people,** and Baumgartner filed the MATCH Act in the House. Anthropic’s own PAC, which its employees pay into, [gave Baumgartner](https://docquery.fec.gov/dcdev/posted/2031402.fec) $1,500 on September 30. In 2026 it also gave to Ricketts ($2,000), Cotton ($2,500), Banks ([$2,500](https://docquery.fec.gov/dcdev/posted/2013792.fec)), Mast ([$2,500](https://docquery.fec.gov/dcdev/posted/2007147.fec)) and Huizenga ($3,500, [part in June](https://docquery.fec.gov/dcdev/posted/1999114.fec)). These gifts aren’t in the sums.
 4. **$3,500 and $7,000 are the usual top sums** for one candidate, so equal sums prove little. The equal names and weeks are the find.
 5. **Eleven other Republicans had a gift from people who list Anthropic before April 9.** The sponsors weren’t the first.
+6. **There was money close by in the weeks with $0.** From February 5 to 18 people who list Anthropic [gave the Republicans’ Senate committee](https://docquery.fec.gov/dcdev/posted/1955499.fec) $88,600. In February and March two of them [gave $105,000](https://docquery.fec.gov/dcdev/posted/2007298.fec) to Defending Our Values PAC, days after its ads for Ricketts. The $0 is for the campaigns and joint funds of the seven. And 2026 wasn’t the start: in 2025 it was [$25,000 for four of them](LIMITS.md).
 
 ## How to check it
 
