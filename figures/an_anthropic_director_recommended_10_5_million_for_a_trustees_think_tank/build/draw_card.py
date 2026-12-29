@@ -7,11 +7,13 @@ O = Path(__file__).resolve().parent.parent
 PAPER, INK, SEC, MUT, HAIR, ACC, ACCT, GREY, SOFT = '#faf9f5', '#141413', '#4a4843', '#77736a', '#e1dcd0', '#c96442', '#9a3e20', '#8d897d', '#f0e3da'
 W, H = 3600, 5200
 mx = 110
-KICK = "ANTHROPIC'S BOARD, ANTHROPIC'S TRUST AND THE THINK TANK RAND, 2023 TO 2025"
-HEAD = ('An Anthropic director recommended', "$10.5 million for a trustee's think tank.")
-FOOT = ("The money went to RAND, and it wasn't Anthropic's. The board chose the trustees, and no paper that we have says how Luke Muehlhauser voted. The first papers that we have are of April 17, 2023 for the seat and of July 17, 2023 for the trustee. Muehlhauser says that the seat was unpaid and came without shares. Trustees got no shares, either. "
-        "RAND's spokesperson spoke of initial recommendations for some provisions of the order, by the same letter. We found no answer to the senator. President Trump ended the order on January 20, 2025.")
-SOURCES = "Sources: Coefficient Giving's archive of Open Philanthropy's award pages and its list of grants; Vox, July 17, 2023; Anthropic, May 28, 2021 and September 19, 2023; Luke Muehlhauser, April 17, 2023 and June 12, 2024; Senator Ted Cruz to RAND, September 13, 2024, page 3."
+KICK = "ANTHROPIC'S BOARD, ANTHROPIC'S TRUST AND THE THINK TANK RAND"
+HEAD = ('An Anthropic director recommended', '$10.5 million. A trustee got to spend it.')
+SUB = "It was for RAND, the think tank that the trustee ran. The director: Luke Muehlhauser, whose day job was at the donor. The trustee: Jason Matheny. The donor: Open Philanthropy, today Coefficient Giving, the group of early Anthropic investor Dustin Moskovitz and Cari Tuna."
+FOOT = ("The money went to RAND, and it wasn't Anthropic's. The board chose the trustees, and no paper that we have says how Luke Muehlhauser voted. The first papers that we have are of April 17, 2023 for the seat and of July 17, 2023 for the trustee. Both seats came without shares. We found no answer to the senator.")
+SOURCES = "Sources: Coefficient Giving's list of grants and archive of award pages; Good Ventures Foundation, tax return to June 30, 2023; Vox, July 17, 2023; Anthropic, Sept. 19, 2023; Luke Muehlhauser, April 17, 2023 and June 12, 2024; Senator Ted Cruz to RAND, Sept. 13, 2024, page 3."
+QUOTES = (("The donor's page on the $10.5 million", ('Q1', 'Q2')), ("Anthropic on its first trustees", ('Q9',)), ("Vox on the seats that the trust was to fill", ('Q14',)))
+MARKS = {'Q1': 'at the discretion of RAND president and CEO Jason Matheny', 'Q2': 'recommended by Luke Muehlhauser,', 'Q9': 'The Anthropic board chose these initial Trustees', 'Q14': 'and Muehlhauser will transition to the trust'}
 MONTHS = 'January February March April May June July August September October November December'.split()
 
 
@@ -20,20 +22,31 @@ def table(name):
     return [dict(zip(lines[0], x)) for x in lines[1:]]
 
 
-def gifts():
-    v = lambda t: int(t.strip('$').replace(',', ''))
-    return [(r['day'], v(r['dollars']), r['muehlhauser_and_anthropic'] == 'on the board') for r in table('the_gifts.tsv')]
+def money(t):
+    return int(t.strip('$').replace(',', ''))
+
+
+def awards():
+    return [(r['day_on_the_donors_list'], money(r['dollars']), r['title'], r['recommended_by'] == 'Luke Muehlhauser') for r in table('every_award_to_rand.tsv')]
 
 
 def numbers():
-    G = gifts()
-    if [(d, m) for d, m, _ in G] != [('2023-04-06', 5500000), ('2023-10-02', 10500000), ('2024-04-05', 2500000), ('2024-07-01', 5000000), ('2025-05-31', 2500000)] or sum(m for _, m, b in G if b) != 13000000:
-        raise ValueError('the gifts')
+    A, G = awards(), table('the_gifts.tsv')
+    P = [money(r['paid_to_rand']) for r in table('paid_by_the_tax_returns.tsv') if r['year_to'] == '2023-06-30']
+    if len(A) != 17 or sum(m for _, m, _, _ in A) != 86955751 or sum(m for _, m, _, l in A if l) != 26000000 or [money(r['dollars']) for r in G] != [m for _, m, _, l in A if l] or P.count(10500000) != 1:
+        raise ValueError('the awards')
+    return A
+
+
+def shorten(t):
+    """the long sentence on the trustees ends on the card after the interview process; dots show it"""
+    a = ' to surface individuals'
+    return t[:t.index(a)] + ' \u2026' if a in t else t
 
 
 def draw():
     from PIL import Image, ImageDraw, ImageFont
-    numbers()
+    A = numbers()
     im = Image.new('RGB', (W, H), PAPER)
     D = ImageDraw.Draw(im)
     cache = {}
@@ -96,76 +109,90 @@ def draw():
         im.paste(p, (x + 30, y + 30))
         return y + p.size[1] + 60
 
-    def arrow(x0, y0, x1, y1, col, w=16):
-        import math
-        t = math.atan2(y1 - y0, x1 - x0)
-        D.line((x0, y0, x1 - 40 * math.cos(t), y1 - 40 * math.sin(t)), fill=col, width=w)
-        D.polygon([(x1, y1), (x1 - 62 * math.cos(t - .45), y1 - 62 * math.sin(t - .45)), (x1 - 62 * math.cos(t + .45), y1 - 62 * math.sin(t + .45))], fill=col)
+    def quote(x, y, words, mark, width):
+        """the words of a paper, cut at the end of a line of thought, with the marked words on yellow"""
+        t = '\u201c' + shorten(words) + '\u201d'
+        f, i, pos = serif(58, 500), t.index(mark), 0
+        for line in wrap(t, f, width):
+            j = t.index(line, pos)
+            a, b = max(i, j), min(i + len(mark), j + len(line))
+            if a < b:
+                D.rectangle((x + D.textlength(line[:a - j], font=f) - 4, y + 4, x + D.textlength(line[:b - j], font=f) + 4, y + 66), fill='#ffe694')
+            D.text((x, y), line, font=f, fill=INK)
+            pos = j + len(line)
+            y += 72
+        return y
 
-    # panel 1: the circle
-    title(y, '1  The circle: who picked whom, and who recommended the money')
-    y += 150
-    bw, bh = 1180, 850
-    xr = W - mx - bw
-    for x, role, name, lines in ((mx, "On Anthropic's board", 'Luke Muehlhauser', ('Vox: \u201crepresents Series A', 'shareholders\u201d', '', 'Day job: AI policy money at', 'Open Philanthropy, the donor', 'group of Series A investor', 'Dustin Moskovitz')),
-                                 (xr, 'Trustee of Anthropic', 'Jason Matheny', ('The trust was to fill most', "of the board's seats,", "Muehlhauser's among them", '', 'Day job: president of RAND,', 'which got the money \u201cto be', 'spent at the discretion of\u201d', 'its president'))):
-        D.rectangle((x, y, x + bw, y + bh), fill='#ffffff', outline=HAIR, width=5)
-        D.rectangle((x, y, x + bw, y + 112), fill=ACCT)
-        D.text((x + 44, y + 20), role, font=sans(60, 700), fill='#ffffff')
-        D.text((x + 44, y + 138), name, font=serif(118), fill=INK)
-        yy = y + 306
-        for l in lines:
-            D.text((x + 44, yy), l, font=sans(56, 600), fill=SEC)
-            yy += 72 if l else 26
-    cx = (mx + bw + xr) / 2
-    a, b = mx + bw + 30, xr - 30
-    mid(cx, y + 4, 'The board chose the', sans(54, 700), INK)
-    mid(cx, y + 68, 'first five trustees', sans(54, 700), INK)
-    arrow(a, y + 164, b, y + 164, INK, 16)
-    mid(cx, y + 208, 'The trust was to fill', sans(54, 700), INK)
-    mid(cx, y + 272, "Muehlhauser's seat", sans(54, 700), INK)
-    arrow(b, y + 368, a, y + 368, INK, 16)
-    mid(cx, y + 432, '$10.5 million', serif(134), ACCT)
-    mid(cx, y + 596, 'for RAND, October 2, 2023', sans(54, 700), INK)
-    arrow(a, y + 694, b, y + 694, ACCT, 24)
-    mid(cx, y + 734, '\u201crecommended by', sans(50, 600), SEC)
-    mid(cx, y + 792, 'Luke Muehlhauser\u201d', sans(50, 600), SEC)
-    y += bh + 66
+    y -= 40
+    y = para(mx, y, SUB, sans(54, 500), full, SEC, 70) + 44
 
-    # panel 2: the gifts in time
-    title(y, '2  Muehlhauser recommended $13 million for RAND while on the board, and more around it')
-    y += 150
+    # panel 1: every award
+    title(y, '1  All 17 of the donor’s awards to RAND: Muehlhauser recommended $26 million of $87 million')
+    y += 124
+    D.rectangle((mx, y + 8, mx + 48, y + 56), fill=ACCT)
+    D.text((mx + 70, y), "recommended by Luke Muehlhauser, for RAND's president to spend", font=sans(52, 600), fill=ACCT)
+    z = mx + 1880
+    D.rectangle((z, y + 8, z + 48, y + 56), fill='#cfc9ba')
+    D.text((z + 70, y), "recommended by others, or no page with a name", font=sans(52, 600), fill=SEC)
+    y += 92
+    x0, k, rh, last = mx + 1620, 1330 / 16500000, 80, None
+    for d, m, t, l in A:
+        if d[:4] != last:
+            D.line((mx, y, W - mx, y), fill=HAIR, width=3)
+            D.text((mx, y + 9), d[:4], font=sans(54, 700), fill=INK)
+            last = d[:4]
+        D.text((mx + 180, y + 10), t, font=sans(52, 700 if l else 400), fill=ACCT if l else SEC)
+        D.rectangle((x0, y + 13, x0 + max(6, round(m * k)), y + rh - 11), fill=ACCT if l else '#cfc9ba')
+        lab = f'${m / 10 ** 6:.2f}'.rstrip('0').rstrip('.') + ' million' if m >= 1000000 else f'${m:,}'
+        D.text((x0 + max(6, round(m * k)) + 24, y + 6), lab, font=sans(56, 700), fill=ACCT if l else INK)
+        y += rh
+    y += 44
+
+    # panel 2: the year 2023
     import datetime
-    d0 = datetime.date(2023, 3, 1)
-    d1 = datetime.date(2025, 7, 1)
-    px = lambda d: mx + 640 + (datetime.date.fromisoformat(d) - d0).days / (d1 - d0).days * (full - 640)
-    for i, (lab, a, b, col) in enumerate((("Muehlhauser on the board", '2023-04-17', '2024-05-28', INK), ("Matheny in Anthropic's trust", '2023-07-17', '2023-12-15', GREY))):
-        yy = y + i * 92
-        D.text((mx, yy + 4), lab, font=sans(48, 600), fill=SEC)
-        D.rectangle((px(a), yy, px(b), yy + 62), fill=col)
-    base = y + 660
-    for d, m, on in gifts():
-        x = px(d)
-        h = 300 * m / 10500000
-        D.rectangle((x - 62, base - h, x + 62, base), fill=ACCT if on else '#dcb7a4')
-        lab = f'${m / 10 ** 6:.1f}'.replace('.0', '') + 'M'
-        mid(x - (52 if m == 10500000 else 0), base - h - 74, lab, sans(58, 700), INK)
-        mid(x, base + 20, datetime.date.fromisoformat(d).strftime('%b ') + str(int(d[8:])), sans(48, 600), SEC)
-        mid(x, base + 76, d[:4], sans(48, 600), MUT)
-    D.text((mx, base - 190), 'For RAND, recommended', font=sans(48, 600), fill=SEC)
-    D.text((mx, base - 126), 'by Muehlhauser', font=sans(48, 600), fill=SEC)
-    D.text((mx, base - 62), 'dark: on the board that day', font=sans(44, 600), fill=ACCT)
-    D.line((mx, base, W - mx, base), fill=GREY, width=5)
-    e = px('2023-10-30')
-    D.line((e, y + 210, e, base), fill=INK, width=7)
-    D.text((e + 24, y + 210), "October 30, 2023: Biden's order on AI", font=sans(50, 700), fill=INK)
-    y = base + 184
+    title(y, '2  2023: the seat, the money and the trustee')
+    y += 126
+    d0, d1 = datetime.date(2023, 3, 1), datetime.date(2023, 12, 31)
+    a0 = mx + 860
+    px = lambda d: a0 + (datetime.date.fromisoformat(d) - d0).days / (d1 - d0).days * (W - mx - a0)
+    top = y
+    for i in range(3, 13):
+        q = px(f'2023-{i:02d}-01')
+        D.line((q, top, q, top + 372), fill=HAIR, width=3)
+        D.text((q + 10, top + 376), MONTHS[i - 1][:4 if i == 9 else 3 if len(MONTHS[i - 1]) > 5 else 5], font=sans(48, 500), fill=MUT)
+    row = lambda i: top + 12 + i * 122
+    for i, (p, q) in enumerate((("Muehlhauser", "on Anthropic's board"), ("$10.5 million", 'for RAND'), ('Matheny, RAND\u2019s head,', "in Anthropic's trust"))):
+        D.text((mx, row(i) - 6), p, font=sans(52, 700), fill=ACCT if i == 1 else INK)
+        D.text((mx, row(i) + 48), q, font=sans(48, 500), fill=SEC)
+    f = sans(48, 700)
+    D.rectangle((px('2023-04-17'), row(0), W - mx, row(0) + 84), fill=INK)
+    D.text((px('2023-04-17') + 26, row(0) + 13), 'by April 17, the first paper that we have, until May 2024', font=f, fill='#ffffff')
+    D.rectangle((px('2023-04-06'), row(1), px('2023-06-30'), row(1) + 84), fill=ACCT)
+    D.text((px('2023-04-06') + 22, row(1) + 13), 'paid by June 30: tax return', font=f, fill='#ffffff')
+    q = px('2023-10-02')
+    D.ellipse((q - 34, row(1) + 8, q + 34, row(1) + 76), outline=ACCT, width=12)
+    D.text((q - 60 - D.textlength("October 2: the donor's list", font=f), row(1) + 13), "October 2: the donor's list", font=f, fill=ACCT)
+    D.rectangle((px('2023-07-17'), row(2), px('2023-12-15'), row(2) + 84), fill=GREY)
+    D.text((px('2023-07-17') + 26, row(2) + 13), 'named in Vox on July 17, left in December', font=f, fill='#ffffff')
+    y = top + 372 + 104
 
-    # panel 3: the senator
-    title(y, '3  Senator Ted Cruz to Matheny, September 13, 2024')
-    y = photo(mx, y + 134, 'cruz_order.png', full) + 26
-    y = photo(mx, y, 'cruz_money.png', full) + 24
-    y = para(mx, y, 'The letter names the trust and the $16 million. It doesn\'t name the director who had recommended it.', sans(56, 600), full, SEC, 74) + 40
+    # panel 3: the papers
+    title(y, '3  The board chose the trustees, and the trust was to fill the director\u2019s seat')
+    y += 126
+    Q = {r['id']: r['words'] for r in table('quotations.tsv')}
+    cw, yy = (full - 120) // 3, y
+    for c, (lab, ids) in enumerate(QUOTES):
+        x, v = mx + c * (cw + 60), y
+        D.text((x, v), lab, font=sans(48, 700), fill=INK)
+        v += 78
+        for n in ids:
+            v = quote(x, v, Q[n], MARKS[n], cw) + 18
+        yy = max(yy, v)
+    y = yy + 26
+
+    # panel 4: the senator
+    title(y, '4  Senator Ted Cruz to Matheny in 2024: the letter doesn’t say who recommended it')
+    y = photo(mx, y + 124, 'cruz_money.png', full) + 40
     D.line((mx, y, W - mx, y), fill=INK, width=5)
     y = para(mx, y + 28, FOOT, sans(48, 400), W - 2 * mx, MUT, 62) + 8
     y = para(mx, y, SOURCES, sans(48, 600), W - 2 * mx, SEC, 62)
