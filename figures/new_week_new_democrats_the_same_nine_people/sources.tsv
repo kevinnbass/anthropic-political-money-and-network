@@ -1,0 +1,13 @@
+paper	address	file	day	sha256
+Table, every gift of the nine	tables/every_gift_of_the_nine.tsv	every_gift_of_the_nine.tsv	2026-12-29	ae43e73273f6f27cf381b2ca7c08d38ea86c3cae41ee293b9ccc12d77325a0e2
+Table, first and earlier gifts	tables/first_gifts_to_the_22.tsv	first_gifts_to_the_22.tsv	2026-12-29	bfc04ee4361b1fbe95846a35f2cc022c513feabb2305a69952305c1a5fe3217a
+Table, how many of the 41 campaigns got $3,500 or more from one person	tables/how_many_of_the_41.tsv	how_many_of_the_41.tsv	2026-12-29	e96c2c06b2de4cf367b4096476fb60f4a2d7b43c411ddd92f4908993bf533979
+Table, the 41 campaigns and their 82 reports	tables/the_41_campaigns.tsv	the_41_campaigns.tsv	2026-12-29	397fe6124f7f3e68d23e18d60b674b96eeaddb95d2a17e8923cc4ef41127fdd0
+Table, the nine people	tables/the_nine_people.tsv	the_nine_people.tsv	2026-12-29	370fcaa61f4233054b1e9781bf09a372b0c5288c4cba0d993d1caa742b138a1e
+Federal Election Commission, contribution limits	https://www.fec.gov/help-candidates-and-committees/candidate-taking-receipts/contribution-limits/	fec_limits.html	2026-12-27	aaf9fa5a2c6e44f2bd2478f9d8b0066ec6aacc93526269c4dc98cfa51880bcde
+Zinc Collective PAC, report for August 2026	https://docquery.fec.gov/dcdev/posted/2013337.fec			
+Zinc Collective PAC, report for September 2026	https://docquery.fec.gov/dcdev/posted/2029278.fec			
+ActBlue, report for July 2026	https://docquery.fec.gov/dcdev/posted/2034267.fec			
+ActBlue, report for August 2026	https://docquery.fec.gov/dcdev/posted/2034271.fec			
+ActBlue, report for September 2026	https://docquery.fec.gov/dcdev/posted/2033365.fec			
+ActBlue, report for October 1 to 14, 2026	https://docquery.fec.gov/dcdev/posted/2038132.fec			

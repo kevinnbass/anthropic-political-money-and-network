@@ -1,42 +1,42 @@
-committee	name	party	people_who_list_Anthropic_with_500_dollars_or_more	of_the_eight	reports
-C00915645	Josh Turek For Iowa	Democrat	13	ABCDEGH	2027547 2039835
-C00897751	Peggy Flanagan For Minnesota	Democrat	11	ABCDEGH	2009318 2026364 2057029
+committee	name	party	people_who_list_Anthropic_with_500_dollars_or_more	of_the_nine	reports
+C00915645	Josh Turek For Iowa	Democrat	13	ABCDEGHI	2027547 2039835
+C00897751	Peggy Flanagan For Minnesota	Democrat	11	ABCDEGHI	2009318 2026364 2057029
 C00919084	Talarico For Texas	Democrat	11	ABCDFGH	2027782 2039855
-C00955609	Troy Jackson For Maine	Democrat	10	ABCDEGH	2026344 2038981
-C00660464	Chris Pappas For Senate	Democrat	9	ACDG	2010001 2027053 2036889
-C00896670	Manny Rutinel For Congress	Democrat	9	EH	2059020 2059096
+C00955609	Troy Jackson For Maine	Democrat	10	ABCDEGHI	2026344 2038981
+C00660464	Chris Pappas For Senate	Democrat	9	ABCDG	2010001 2027053 2036889
+C00896670	Manny Rutinel For Congress	Democrat	9	EHI	2059020 2059096
 C00913566	Cooper For North Carolina	Democrat	8	ABCDFG	2025350 2038149
 C00791897	Greg Casar For Congress	Democrat	8	ABCDEFG	2022695 2035933
 C00720078	Jay Obernolte For Congress	Republican	8		2037178 2046400
 C00459099	Delbene For Congress	Democrat	8	EH	2032746 2037662
 C00655613	Susie Lee For Congress	Democrat	8	EH	2039038 2048322
 C00829812	Mcclellan For Congress	Democrat	7	H	2038425 2057393
-C00343871	Schiff For Senate	Democrat	7	ABCDEG	2026014
+C00343871	Schiff For Senate	Democrat	7	ABCDEGI	2026014
 C00905307	Biss For Congress	Democrat	7	ABCDFG	2025731 2038504
 C00443689	People For Ben	Democrat	7	G	2027329 2039261
-C00864207	Kristen For Michigan	Democrat	6	ABCDEFG	2024736 2056728
+C00864207	Kristen For Michigan	Democrat	6	ABCDEFGI	2024736 2056728
 C00581074	Darren Soto For Congress	Democrat	6	FGH	2004624 2025419 2038632
 C00367862	Mike Rogers For Congress	Republican	6		2026949 2039417
-C00844993	Cooke For Congress	Democrat	6	ABCDEFGH	2003110 2027874 2039493
-C00786822	Maxwell Alejandro Frost For Congress	Democrat	5	ABCDEFG	2004727 2023176 2039852
+C00844993	Cooke For Congress	Democrat	6	ABCDEFGHI	2003110 2027874 2039493
+C00786822	Maxwell Alejandro Frost For Congress	Democrat	5	ABCDEFGI	2004727 2023176 2039852
 C00588772	Maggie For Nh	Democrat	5	H	2023640
-C00503185	Ro For Congress Inc	Democrat	5	ABDG	2025567 2036910
-C00843391	Lisa Blunt Rochester For Senate	Democrat	5		2023503
+C00503185	Ro For Congress Inc	Democrat	5	ABDGI	2025567 2036910
+C00843391	Lisa Blunt Rochester For Senate	Democrat	5	H	2023503
 C00445023	Guthrie For Congress	Republican	5	FG	2027623 2034915
 C00903815	Eric Chung For Michigan	Democrat	5	BCDG	2027394
-C00789404	Gabe Vasquez For Congress	Democrat	5	ABCDEFG	2027885 2039740
-C00906024	Dr. Annie Andrews For Senate	Democrat	5	ABCDEFG	2027000 2051478
+C00789404	Gabe Vasquez For Congress	Democrat	5	ABCDEFGI	2027885 2039740
+C00906024	Dr. Annie Andrews For Senate	Democrat	5	ABCDEFGI	2027000 2051478
 C00922799	Johnny Garcia For Congress	Democrat	5	H	2027255 2039948
-C00909283	Scott Wiener For Congress	Democrat	4	E	2057772 2057778
+C00909283	Scott Wiener For Congress	Democrat	4	EI	2057772 2057778
 C00933978	Alaskans For Mary	Democrat	4	H	2004737 2026590 2039590
 C00257642	People For Patty Murray	Democrat	4		2024646
 C00605592	Pramila For Congress	Democrat	4	ABCF	2023538 2034889
-C00696526	Mark Kelly For Senate	Democrat	4	ABCDFG	2026162
+C00696526	Mark Kelly For Senate	Democrat	4	ABCDEFGI	2026162
 C00838060	Gabe Amo For Congress	Democrat	4	E	2010082 2024582 2038414
 C00916452	Lindsay For Iowa	Democrat	4	H	2026442 2038234
 C00443218	Wicker For Senate	Republican	4	AF	2025759
 C00652628	Dr Kim Schrier For Congress	Democrat	4	H	2027448 2039238
-C00668228	Nevadans For Steven Horsford	Democrat	4	ABCDFG	2027718 2038694
+C00668228	Nevadans For Steven Horsford	Democrat	4	ABCDEFGI	2027718 2038694
 C00902379	Villegas For Congress	Democrat	4	ABC	2058886 2058911
 C00732826	Strickland For Washington	Democrat	4	E	2019442 2036245
 C00795005	Kevin Mullin For Congress	Democrat	4	A	2039353 2045976

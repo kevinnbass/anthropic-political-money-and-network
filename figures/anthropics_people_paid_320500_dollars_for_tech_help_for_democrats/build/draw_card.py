@@ -111,9 +111,9 @@ def draw():
     t(bx, top+206, 'else gave to these two. Six of', 62, 720, RUST, width=RR-bx)
     t(bx, top+284, 'the 12 are on list 2, too.', 62, 720, RUST, width=RR-bx)
     d.rectangle((x0+30, top+2*rh+20, X['2'][0]-pitch/2-30, end-20), fill=PAPER)
-    yy = top+2*rh+330
-    for s in ('Nine people, one day each:', 'all seven names,', 'no other candidate.'):
-        t(x0+90, yy, s, 104, 600, INK if s != 'no other candidate.' else RUST, serif=True, width=1200)
+    yy = top+2*rh+270
+    for s in ('Nine people, one day each:', 'all seven names, and that day', 'no other candidate', 'through this PAC.'):
+        t(x0+90, yy, s, 104, 600, INK if s == 'Nine people, one day each:' else RUST, serif=True, width=1200)
         yy += 128
     t(x0+90, yy+40, 'In the PAC’s reports nobody else', 58, 600, SEC, width=1200)
     t(x0+90, yy+112, 'gave to Kelly, Andrews or Frost.', 58, 600, SEC, width=1200)

@@ -38,7 +38,7 @@ The fees fit only gifts to the PAC itself. For the gifts marked for candidates w
 | For each name | $41,167 | $30,000 |
 | Together | $82,333 | $210,000 |
 
-[Every gift by day](tables/the_two_lists.tsv), the givers by letter and without names. Each of the 12 gave the same sum to both names of list 1. Each of the nine gave the same sum to all seven names of list 2, on one day, and that day to no other candidate through this PAC. One of them added the party’s House campaign committee. Six people stand on both lists.
+[Every gift by day](tables/the_two_lists.tsv), the givers by letter and without names. Each of the 12 gave the same sum to both names of list 1. Each of the nine gave the same sum to all seven names of list 2, on one day, and that day to no other candidate through this PAC. One of them added the party’s House campaign committee. Two of the nine gave to others that day in another way: on September 3 A gave $3,500 each to Adam Schiff, Josh Turek and Troy Jackson through ActBlue, and on September 11 N gave to the same three and to Peggy Flanagan. Six people stand on both lists.
 
 The employers, as printed: Anthropic for eight of the 15. Adobe, Google, Jane Street Capital, OpenAI, Rethink Priorities and Trajectory Labs stand for one person each. One lists no job.
 

@@ -14,6 +14,8 @@
 
 **Small gifts.** The 95 are the people whom the reports name. A PAC doesn’t have to name everybody who gives $200 or less in a year.
 
-**Other roads to the same campaigns.** These people also gave to campaigns directly and through other funds. Only gifts through this PAC stand here.
+**Other roads to campaigns.** These people also gave to campaigns directly and through other funds, two of the nine even on the same day. Only gifts through this PAC stand here.
+
+**One day for one gift.** The days here are those of the PAC’s reports. A campaign can print another day for the same help, up to a week later.
 
 **The time after November 23, 2026.** The reports end on that day.
