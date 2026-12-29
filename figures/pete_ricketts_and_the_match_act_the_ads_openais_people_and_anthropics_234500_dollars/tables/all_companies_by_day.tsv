@@ -1,0 +1,55 @@
+day	company	giver	fund	dollars	report	line
+2023-03-24	Google	G01	Pete Ricketts for Senate	3300.00	1980858	30
+2023-06-07	OpenAI	O01	Pete Ricketts for Senate, share	3300.00	1968417	230
+2023-07-26	OpenAI	O02	Pete Ricketts for Senate, share	454.50	1968417	231
+2023-09-29	Meta	M01	Pete Ricketts for Senate	2500.00	1968417	98
+2023-09-29	OpenAI	O01	Pete Ricketts for Senate, share	1800.00	1968417	315
+2023-12-28	OpenAI	O03	Pete Ricketts for Senate, share	454.50	1968418	481
+2024-01-06	OpenAI	O04	Pete Ricketts for Senate	3300.00	1980860	581
+2024-01-06	OpenAI	O04	Pete Ricketts for Senate	3300.00	1980860	583
+2024-03-29	OpenAI	O05	Pete Ricketts for Senate, share	250.00	1968451	636
+2024-03-31	Microsoft	M01	Pete Ricketts for Senate	3300.00	1980860	526
+2024-03-31	Microsoft	M01	Pete Ricketts for Senate	3300.00	1980860	527
+2024-04-16	OpenAI	O06	Pete Ricketts for Senate, share	800.00	1968451	637
+2024-04-16	OpenAI	O06	Pete Ricketts for Senate, share	700.00	1968451	638
+2024-04-24	OpenAI	O01	Pete Ricketts for Senate	1500.00	1968448	68
+2024-04-25	Google	G02	Pete Ricketts for Senate	1500.00	1968451	247
+2024-05-20	OpenAI	O07	Pete Ricketts for Senate, share	3300.00	1968451	678
+2024-08-15	OpenAI	O02	Pete Ricketts for Senate, share	3300.00	1980861	1017
+2024-09-20	Meta	M02	Pete Ricketts for Senate	2500.00	1980861	441
+2025-04-24	OpenAI	O08	Pete Ricketts for Senate, share	500.00	1997366	467
+2025-05-01	OpenAI	O02	American Excellence PAC, share	5000.00	1970946	60
+2025-05-08	OpenAI	O09	Pete Ricketts for Senate	250.00	1997366	227
+2025-09-29	OpenAI	O10	Pete Ricketts for Senate, share	1000.00	2042188	422
+2025-12-18	OpenAI	O01	Pete Ricketts for Senate	3500.00	1997362	69
+2025-12-18	OpenAI	O01	Pete Ricketts for Senate	3500.00	1997362	70
+2025-12-18	OpenAI	O11	Pete Ricketts for Senate	2000.00	1997362	296
+2026-02-16	Google	G03	Pete Ricketts for Senate	3500.00	1997470	30
+2026-02-16	Google	G04	Pete Ricketts for Senate	1000.00	1997470	659
+2026-02-17	Google	G01	Pete Ricketts for Senate	3500.00	1997470	694
+2026-02-17	Google	G05	Pete Ricketts for Senate	3500.00	1997470	523
+2026-02-18	Google	G06	Pete Ricketts for Senate	3500.00	1997470	350
+2026-02-18	Google	G07	Pete Ricketts for Senate	3500.00	1997470	533
+2026-03-01	Microsoft	M01	Pete Ricketts for Senate	3500.00	1997470	660
+2026-03-01	Microsoft	M01	Pete Ricketts for Senate	3500.00	1997470	661
+2026-05-01	Anthropic	A01	Pete Ricketts Victory Fund	7000.00	1995004	65
+2026-05-01	Anthropic	A02	Pete Ricketts Victory Fund	7000.00	1995004	10
+2026-05-04	Anthropic	A03	Pete Ricketts Victory Fund	7000.00	1995004	34
+2026-06-09	Anthropic	A04	Pete Ricketts Victory Fund	8500.00	1995004	80
+2026-06-15	Anthropic	A05	Pete Ricketts Victory Fund	8500.00	1995004	76
+2026-06-22	Anthropic	A02	Pete Ricketts Victory Fund	5000.00	1995004	12
+2026-06-22	Anthropic	A06	Pete Ricketts Victory Fund	7000.00	1995004	29
+2026-06-23	Anthropic	A07	Pete Ricketts Victory Fund	17000.00	1995004	41
+2026-06-30	Anthropic	A05	Pete Ricketts Victory Fund	16500.00	1995004	78
+2026-06-30	Anthropic	A08	Pete Ricketts Victory Fund	16500.00	1995004	49
+2026-07-14	Anthropic	A09	Pete Ricketts for Senate, share	3500.00	2027137	3027
+2026-07-14	Anthropic	A09	American Excellence PAC, share	5000.00	2054155	63
+2026-07-14	Anthropic	A10	Pete Ricketts for Senate, share	3500.00	2027137	3030
+2026-07-14	Anthropic	A10	American Excellence PAC, share	5000.00	2054155	67
+2026-07-23	Anthropic	A11	Pete Ricketts for Senate, share	3500.00	2027137	3026
+2026-07-23	Anthropic	A11	American Excellence PAC, share	5000.00	2054155	62
+2026-08-07	Anthropic	A12	Pete Ricketts for Senate, share	3500.00	2027137	3033
+2026-08-07	Anthropic	A12	American Excellence PAC, share	5000.00	2054155	70
+2026-09-23	Meta	M02	Pete Ricketts for Senate	1000.00	2027137	1185
+2026-10-02	Anthropic	A13	Pete Ricketts for Senate	500.00	2036338	111
+2026-10-05	Anthropic	A01	Ricketts Victory	100000.00	2036086	26
