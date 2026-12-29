@@ -2,7 +2,7 @@
 
 **This page is out of date, and some of it is wrong.** It says 23 people and $203,446.42. It's 18 people and $211,357.14: five second spellings of a name were counted as five more people, and ten gifts were missing. It says that people "gave" on August 12. That is the day of deposit. The newer page has the right count and the list that the gifts show.
 
-The files are kept as they were, so that nobody loses an address. Please use [the newer page](../it_looks_like_one_list_anthropics_people_gave_massachusetts_democrats_211000_dollars/).
+The files are kept as they were, so that nobody loses an address. The check in the build folder now stops at the headline, because the headline moved under this notice. Please use [the newer page](../it_looks_like_one_list_anthropics_people_gave_massachusetts_democrats_211000_dollars/).
 
 ---
 

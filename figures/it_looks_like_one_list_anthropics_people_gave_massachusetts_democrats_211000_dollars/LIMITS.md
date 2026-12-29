@@ -8,6 +8,18 @@ The order of the names and the four blocks are ours. They follow from who gave t
 
 The Federal Election Commission's text of 2014 describes one donation service. The card gifts here can have come through that service, another one or the campaigns' own pages. The state's file doesn't say.
 
+## What "it looks coordinated" means
+
+It means that the people who gave seem to have acted together, from one list. It is our conclusion, not the finding of a court or an agency. It doesn't use "coordinated" in the sense that campaign finance law gives that word, and it accuses nobody of breaking a rule. People may agree on whom to support.
+
+"Personal gifts" on the card are the state's record type 201, gifts by individuals. Campaigns deposited other money that day, too, such as gifts from committees. "Nothing before July 31" means that no gift to these names in the 2026 file prints Anthropic as the employer or in the job.
+
+## How the workplaces were compared
+
+A workplace is what the campaign printed. "The," "and," "Inc." and the like are left out, and two spellings count as one workplace when their next seven letters agree. That can join two firms or split one. Retired, self-employed and unemployed people, students and cities as employers are left out. A person is a last name and the first letter of the first name. Gifts of every kind of payment count. A search with another rule for employer and person, for 14 days, found the same firms without The Karol Group.
+
+A workplace whose people gave the same way without printing their employer can't be found like this. For the people at Anthropic we used the more careful rule below.
+
 ## Who is one person
 
 The state's file has no number for a giver. We took two entries for one person when last names agree or nearly agree, first names agree or one is short for the other, and house number or ZIP agree. That joined five second spellings. Names and addresses are in the state's file and are not copied here. The codes M01 to M23 come from the older table. Five of them are gone because their gifts belong to another code.

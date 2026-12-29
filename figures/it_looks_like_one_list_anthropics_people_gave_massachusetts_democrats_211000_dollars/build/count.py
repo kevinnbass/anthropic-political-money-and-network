@@ -1,7 +1,6 @@
 """Check the list, the split, every table, the page and all image pixels."""
 import argparse
 import hashlib
-import math
 import re
 import sys
 from collections import Counter, defaultdict
@@ -12,7 +11,7 @@ from PIL import Image, ImageChops
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from evidence import ROOT, T, rows, table, digest, require
-from recount import recount
+from recount import everybody, recount
 
 FUNDS = ('Committee for a Democratic Senate Pol Action Comm.', 'House Victory Fund Political Action Committee')
 PARTY = 'Democratic State Committee'
@@ -72,7 +71,6 @@ def check(args):
     equal(sum(Counter(r[n] for n in sixteen) == parts for r in a), 2, 'two people with that split')
     less = [tuple(n for n in sixteen if r[n] == '642.85') for r in a if '642.85' in r.values()]
     equal((len(less), set(less)), (3, {('Michael Rush', 'William N. Brownsberger', 'Mark James Cusack', 'Nicholas P. Collins')}), 'the same four names with a cent less')
-    equal(math.comb(14, 4), 1001, 'ways to draw four of 14')
     equal(sum(all(r[n] == '312.50' for n in sixteen) for r in a), 1, 'one person with the other')
     # receivers, negotiators, reach, posts
     for r in b:
@@ -100,6 +98,16 @@ def check(args):
     v = [q for q in g if q['day_of_deposit'] == '2026-08-12']
     equal((len(v), len({q['giver'] for q in v}), sum(D(q['dollars']) for q in v)), (93, 10, D('73357.10')), 'August 12')
     print('219 gifts, 18 people, 21 receivers, $211,357.14. 17 people in whole blocks of one list, one gift missing.')
+    # the day, everybody else's gifts, the workplaces
+    q, p = table('every_deposit_day'), table('workplaces_that_gave_like_this')
+    ours = Counter()
+    for r in g:
+        if r['receiver'] in names:
+            ours[r['receiver'], r['day_of_deposit']] += D(r['dollars'])
+    equal({(r['receiver'], r['day_of_deposit']): D(r['dollars_from_people_at_anthropic']) for r in q if int(r['gifts_from_people_at_anthropic'])}, dict(ours), 'days of deposit')
+    equal([(int(r['gifts_from_people_at_anthropic']), int(r['all_gifts_from_individuals'])) for n in names[:6] for r in q if (r['receiver'], r['day_of_deposit']) == (n, '2026-08-12')].count((10, 10)), 5, 'ten of ten')
+    equal([(r['workplace_as_printed'], r['people'], r['same_names']) for r in p if r['days'] == '1'][1:], [('Smith, Costello & Crawford', '3', '3'), ('Kearney, Donovan & McGee, P.C.', '3', '3'), ('Bulfinch Strategies Group', '3', '3')], 'workplaces, one day')
+    equal(sum(all(D(r[n]) > 0 for n in names[u:w]) or not any(D(r[n]) > 0 for n in names[u:w]) for r in a for u, w in ((0, 6), (6, 11), (11, 16), (16, 19))), 67, '67 of 68')
     for r in rows(ROOT/'sources.tsv'):
         if r['file'].endswith('.tsv'):
             equal(digest(T/r['file']), r['sha256'], r['file'])
@@ -119,13 +127,16 @@ def check(args):
         print('Papers match.')
     if args.archive:
         recount(args.archive, g, set(sixteen), x, require)
+        everybody(args.archive, g, names, q, p, require)
         print("The state's file gives the same people, gifts, days of deposit and everybody else.")
     import draw_card
+    import draw_list
     equal(page.splitlines()[0], '# ' + ' '.join(draw_card.title), 'headline')
-    require(len((ROOT/'ALT.txt').read_text(encoding='utf-8')) < 1000 and limits.startswith('# What this page does not show\n'), 'ALT or limits')
+    require('It looks coordinated' in page and 'No record found says who made a list' in page, 'the conclusion and its limit')
+    require(len((ROOT/'ALT.txt').read_text(encoding='utf-8')) < 1300 and limits.startswith('# What this page does not show\n'), 'ALT or limits')
     for link in re.findall(r'\]\((?!https:)([^)#]+)[^)]*\)', page + limits):
         require((ROOT/link).is_file(), 'local link ' + link)
-    for name, im in draw_card.render().items():
+    for name, im in {**draw_card.render(), **draw_list.render()}.items():
         with Image.open(ROOT/name) as saved:
             require(saved.size == im.size and ImageChops.difference(saved.convert('RGB'), im).getbbox() is None, 'Image differs: ' + name)
     for line in (ROOT/'MANIFEST.sha256').read_text().splitlines():

@@ -1,12 +1,51 @@
-# Anthropic's people gave Massachusetts Democrats $211,000. Looks like one list.
+# Ten people at Anthropic, 93 gifts, one deposit day. It looks coordinated.
 
-![17 people in rows, 19 names in columns, one dot a gift. The dots fill whole blocks of the same list. Below, how many of the first 16 names everybody else in the state gave to, and a time line of the gifts to the six negotiators.](CARD.png)
+![A time line with 19 rows, one for each name that got money. One dot is one gift. On August 12 a solid column runs through eleven rows, and the later gifts step down the page.](CARD.png)
 
-[The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
+![19 names in four blocks, 17 people in columns. Every person fills whole blocks, and one ring marks the only gift that is missing.](CARD_2.png)
 
-Six lawmakers have been negotiating the state's AI law since July 30, 2026. This page counts the gifts of people who list Anthropic as their employer, deposited from July 31 to December 28, 2026: **219 gifts, $211,357.14, 18 people, 21 recipients.** All of it went to Democrats and their party's funds.
+[The cards in words](ALT.txt) · [What this page does not show](LIMITS.md) · Card 1 at [390 px](preview390.png) and [1000 px](preview1000.png) · Card 2 at [390 px](preview390_2.png) and [1000 px](preview1000_2.png)
 
-**17 of the 18 gave in whole blocks of one list.** Five gave to all 19 names on it, $22,000 each, the most that state law lets one person give to those 19 in a year. Three split $10,000, $10,000 and $5,000 evenly over the same 16. **No record found says who made a list.** Anthropic told the [Boston Globe](https://www.bostonglobe.com/2026/08/28/newsletters/anthropic-campaign-donations-legislature-the-scrum/) that the gifts "are personal and not company-directed."
+Six lawmakers have been negotiating the AI law of Massachusetts since July 30, 2026. On **August 12**, 13 days later, eleven campaigns and party funds deposited **93 gifts, $73,357.10, from the same ten people who list Anthropic as their employer.** All ten gave to the same first six names.
+
+From July 31 to December 28 it was **219 gifts, $211,357.14, 18 people, 21 recipients,** all Democrats and their party's funds. **17 of the 18 gave in whole blocks of one list of 19 names.**
+
+"It looks coordinated" is a conclusion from this pattern. **No record found says who made a list, or that anybody organized the gifts.** Anthropic told the [Boston Globe](https://www.bostonglobe.com/2026/08/28/newsletters/anthropic-campaign-donations-legislature-the-scrum/) that the gifts "are personal and not company-directed."
+
+## August 12
+
+| Name | Gifts from individuals that day | From people at Anthropic |
+| --- | ---: | ---: |
+| House Speaker Ronald Mariano | 10 | 10 |
+| Aaron Michlewitz, negotiator | 10 | 10 |
+| Barry Finegold, negotiator | 10 | 10 |
+| Committee for a Democratic Senate | 10 | 10 |
+| House Victory Fund | 10 | 10 |
+| Senate President Karen Spilka | 11 | 10 |
+| Mark Cusack | 7 | 7 |
+| Michael Rush | 12 | 7 |
+| John Lawn | 19 | 6 |
+| Nicholas Collins | 37 | 6 |
+| William Brownsberger | 51 | 7 |
+
+Before July 31 no gift to any of the 19 names in the state's 2026 file prints Anthropic. After August 12 the next names followed: seven gifts to Michael Finn on August 18, six to James O'Day on August 20, six to Michael Moore on August 21, seven to Tricia Farley-Bouvier on August 26, eight to Michael Rodrigues on September 21. [Every day of deposit for the 19 names](tables/every_deposit_day.tsv) has everybody else's gifts beside them.
+
+**August 12 is a day of deposit.** Card gifts mostly arrive once a week: 4,043 of the 5,548 card gifts of 2026 to these eleven names were deposited on a Wednesday, and August 12 was one. **On the Wednesday before, August 5, six of the eleven got 201 gifts, and none came from people at Anthropic.** So the ten gave within about a week, not on one day.
+
+## Who else gives like this?
+
+We went through every workplace printed in the state's 446,950 gifts from individuals in 2026 and asked: did three or more of its people give to the same three or more names on one day of deposit?
+
+| Workplace | Day | People | Same names | Usual gift |
+| --- | --- | ---: | ---: | ---: |
+| **Anthropic** | August 12 | **10** | **6** | $500 to $1,000 |
+| Smith, Costello & Crawford | April 22 | 3 | 3 | $200 |
+| Kearney, Donovan & McGee | April 22 | 3 | 3 | $200 |
+| Bulfinch Strategies Group | April 1 | 3 | 3 | $200 |
+
+[Smith, Costello & Crawford](https://www.publicpolicylaw.com/) offers "consulting and lobbying services." At Kearney, Donovan & McGee 125 of the 398 gifts print a lobbyist's job. [Bulfinch](https://bulfinchstrategies.com/) calls itself "public policy architects." $200 a year is the most that a lobbyist may give a candidate.
+
+**With 14 days instead of one, five more workplaces do it.** The law firm Morgan & Morgan has the most people, 23, with the same three names. The others are O'Neill and Associates, Brian Hickey Associates, The Karol Group and Tremont Strategies Group. Kearney, Donovan & McGee then has three people with seven names in common. [The table for 1, 7 and 14 days](tables/workplaces_that_gave_like_this.tsv).
 
 ## 1. The list
 
@@ -27,11 +66,13 @@ Six lawmakers have been negotiating the state's AI law since July 30, 2026. This
 | 3 | the first, 6 names | $5,000 | the legal maximum for every name |
 | 2 | the last, 3 names | $7,000 | the legal maximum for every name |
 
+**Four blocks and 17 people make 68 choices. In 67 of them the person took the whole block or nothing of it.** Once, one name of five is missing. The blocks are read off the same gifts, so this number describes the pattern and is no odds against chance.
+
 [The list, person by person](tables/the_list.tsv) has a code for each person and no names. The order of the blocks is ours, read off the gifts. Nobody's printed list was found.
 
 **The arithmetic.** $5,000 over 16 names is $312.50 each. $10,000 over 16 names would be $625 each, but [chapter 55, section 7A](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVIII/Chapter55/Section7A) allows a person only $500 a year to a committee such as the two funds. With $500 for each fund, $9,000 is left for 14 lawmakers. In whole cents that is ten times $642.86 and four times $642.85, and that is what the two people gave.
 
-**The cent.** Four of the 14 lawmakers got a cent less than the others, and in both $10,000 splits they are the same four: Rush, Brownsberger, Cusack and Collins. In the split with 15 names it's those four again. If the four were drawn by luck, a second person would hit the same four once in 1,001 times. They aren't neighbors in the alphabet. In the state's whole file for 2026 one other gift has one of these two sums, the one to O'Day that stays out of this count ([limits](LIMITS.md)). That looks like one split with the names in one order, used more than once. It says nothing about who made it.
+**The cent.** Four of the 14 lawmakers got a cent less than the others, and in both $10,000 splits they are the same four: Rush, Brownsberger, Cusack and Collins. In the split with 15 names it's those four again. They aren't neighbors in the alphabet. In the state's whole file for 2026 one other gift has one of these two sums, the one to O'Day that stays out of this count ([limits](LIMITS.md)). That looks like one split with the names in one order, used more than once. It says nothing about who made it.
 
 [The legal maximum, name by name](tables/the_legal_maximum.tsv).
 
@@ -85,6 +126,7 @@ An [earlier page](https://github.com/kevinnbass/anthropic-political-money-and-ne
 
 ## The tables and the sources
 
+- [Every day of deposit](tables/every_deposit_day.tsv) · [Every workplace that gave like this](tables/workplaces_that_gave_like_this.tsv)
 - [The list](tables/the_list.tsv) · [Every gift](tables/every_gift_since_july_31.tsv) · [Who got it](tables/who_got_it.tsv) · [The legal maximum](tables/the_legal_maximum.tsv)
 - [The first 16 and everybody else](tables/the_sixteen_and_everybody_else.tsv) · [Leaders and chairs](tables/leaders_and_chairs.tsv) · [The negotiators](tables/the_negotiators.tsv)
 - [August 12](tables/august_12.tsv) · [Before July 31](tables/before_july_31.tsv) · [Senate passages and dates](tables/senate_and_dates.tsv) · [Addresses, dates and file hashes](sources.tsv)
@@ -100,4 +142,4 @@ python3 -IB build/count.py --check
 sha256sum -c MANIFEST.sha256
 ```
 
-The checker rebuilds the list from the 219 gifts, tests that every person gave in whole blocks, does the split of $5,000 and $10,000 again, adds up every table and draws the card again in memory. With the state's file it repeats the whole count: `python3 -IB build/count.py --check --archive ocpf-2026-reports.zip`. One gift changed by a dollar stops it. Success ends with `count: PASS`.
+The checker rebuilds the list from the 219 gifts, tests that every person gave in whole blocks, does the split of $5,000 and $10,000 again, adds up every table and draws both cards again in memory. With the state's file it repeats the whole count, everybody else's gifts and the search through all workplaces: `python3 -IB build/count.py --check --archive ocpf-2026-reports.zip`. One gift changed by a dollar stops it. Success ends with `count: PASS`.
