@@ -1,4 +1,4 @@
-# The AI bill became law. Four days later the money came.
+# The AI bill became law. Then ten people gave $462,423.
 
 ![Nine rows, one for each campaign, and a time line from July to November 2026. One dot is one gift, the letter in it is one of the ten people, and the dollars stand beside it. The dots start four days after the governor signed the AI law.](CARD.png)
 
@@ -8,16 +8,16 @@
 
 A to J are the persons P01 to P10 of [the table](tables/the_ten_people.tsv).
 
-Governor JB Pritzker signed Illinois's AI law, [SB 315](https://www.ilga.gov/Legislation/BillStatus?GAID=18&DocNum=315&DocTypeID=SB&LegId=0&SessionID=114), on July 6, 2026. From July 10 to November 7 the same ten people gave **34 gifts, $462,423, to nine campaigns.** Seven of the ten list Anthropic as their employer, and $273,023 of the money is theirs. None gives an address in Illinois. "The money" is theirs: Didech and Gong-Gershowitz had other gifts before and after, [four from people at Anthropic among them](#what-else-came-from-anthropic). **In the state's file for 2026, received up to December 14, no other campaign in Illinois has a gift from any of the ten.**
+Governor JB Pritzker signed Illinois's AI law, [SB 315](https://www.ilga.gov/Legislation/BillStatus?GAID=18&DocNum=315&DocTypeID=SB&LegId=0&SessionID=114), on July 6, 2026. From July 10 to November 7 the same ten people gave **34 gifts, $462,423, to nine campaigns.** Seven of the ten list Anthropic as their employer, and $273,023 of the money is theirs. None gives an address in Illinois. Didech and Gong-Gershowitz had other gifts before and after, [four from people at Anthropic among them](#what-else-came-from-anthropic). **In the state's file for 2026, received up to December 14, no other campaign for state or local office has a gift from any of the ten.** That file has no races for Congress. [There it looks different](#races-for-congress).
 
-**No report says who asked them.** All of it was reported, and this page doesn't claim that a gift changed anything in the law, which was signed before the first of these gifts.
+**No report says who asked them**, or whether anybody did. All of it was reported, and this page doesn't claim that a gift changed anything in the law, which was signed before the first of these gifts.
 
 ## The nine
 
 | Campaign of | Part in the law | From the ten | Gifts | Days |
 | --- | --- | ---: | ---: | --- |
 | Rep. Daniel Didech, Democrat | the bill's sponsor in the House | $68,800 | 10 | July 10 to August 12 |
-| Rep. Jennifer Gong-Gershowitz, Democrat | chief co-sponsor in the House | $68,800 | 10 | July 25 to August 29 |
+| Rep. Jennifer Gong-Gershowitz, Democrat | chief co-sponsor in the House, leader of the House Democrats' AI working group | $68,800 | 10 | July 25 to August 29 |
 | House Speaker Emanuel "Chris" Welch, Democrat | chief co-sponsor in the House | $125,123 | 2 | October 13 |
 | Senate President Don Harmon, Democrat | filed SB 315 in January 2025, then one line on loans | $119,000 | 3 | October 14 and 21 |
 | Attorney General Kwame Raoul, Democrat | office signed in for the bill, alone can sue for its penalties | $30,000 | 3 | October 15 |
@@ -26,21 +26,33 @@ Governor JB Pritzker signed Illinois's AI law, [SB 315](https://www.ilga.gov/Leg
 | Sen. Cristina Castro, Democrat | co-sponsor in the Senate since May 30, after the vote | $14,600 | 2 | October 14 and 21 |
 | Sen. Sue Rezin, Republican | chief co-sponsor in the Senate | $5,000 | 1 | October 15 |
 
-All ten gave in the summer, each of them the same sum to Didech and to Gong-Gershowitz: nine times $7,300 and once $3,100. $7,300 is [the most that one person may give a candidate](https://github.com/kevinnbass/nvidia-doj-letter-network/blob/main/figures/SM1-illinois-ai-safety-act-and-anthropics-money-in-illinois-politics/pages/isbe_contribution_limits_effective_2025-01-01.pdf). Four of the ten, two of them at Anthropic, gave the $324,823 of the fall. The larger sums went to races [without a limit](https://github.com/kevinnbass/nvidia-doj-letter-network/blob/main/figures/SM1-illinois-ai-safety-act-and-anthropics-money-in-illinois-politics/pages/isbe_limits_off_list_2026_general_election.html): Welch, Harmon, Raoul and McCombie stand on the state's list. [The ten in the summer](tables/the_ten_people.tsv) and [four of them in the fall](tables/the_ten_in_the_fall.tsv), without their names.
+All ten gave in the summer, each of them the same sum to Didech and to Gong-Gershowitz: nine times $7,300 and once $3,100. $7,300 is [the most that one person may give a candidate for one election, where limits apply](https://github.com/kevinnbass/nvidia-doj-letter-network/blob/main/figures/SM1-illinois-ai-safety-act-and-anthropics-money-in-illinois-politics/pages/isbe_contribution_limits_effective_2025-01-01.pdf). Four of the ten, two of them at Anthropic, gave the $324,823 of the fall. The larger sums went to races [without a limit](https://github.com/kevinnbass/nvidia-doj-letter-network/blob/main/figures/SM1-illinois-ai-safety-act-and-anthropics-money-in-illinois-politics/pages/isbe_limits_off_list_2026_general_election.html): Welch, Harmon, Raoul and McCombie stand on the state's list. [The ten in the summer](tables/the_ten_people.tsv) and [four of them in the fall](tables/the_ten_in_the_fall.tsv), without their names.
 
 ## How common is it to be a sponsor?
 
-Very common, and that is the strongest point against a big reading. **59 House members and 32 senators stand on the bill's list.** That is 91 of 177 seats. The House passed it 110 to 0 and the Senate 52 to 5. A gift to a leader of either chamber is easily a gift to a sponsor. What stands out is that nobody without a part in this law got anything from the ten.
+Very common, and that is the strongest point against a big reading. **59 House members and 32 senators stand on the bill's list.** That is 91 of 177 seats. The House passed it 110 to 0 and the Senate 52 to 5. A gift to a leader of either chamber is easily a gift to a sponsor. What stands out is that in the state's file nobody without a part in this law got anything from the ten.
+
+Gong-Gershowitz is more than one of many sponsors. [Capitol News Illinois](https://capitolnewsillinois.com/news/behind-the-scenes-of-illinois-ai-regulatory-negotiations/) called the representative "the leader of the House Democrats' AI working group" on May 14, 2026.
+
+## Races for Congress
+
+Gifts to candidates for Congress are filed in Washington, not in the state's file. **At least seven of the ten gave to Illinois candidates for Congress in 2026, too:** Daniel Biss, Bill Foster, La Shawn K. Ford, Donna Miller, Juliana Stratton, Darin LaHood and Raja Krishnamoorthi. An eighth person has the same name and employer and another ZIP code. Together it is 29 gifts, $86,500, before two refunds of $3,500 each. The first are from March, before the law. [Gift by gift](tables/the_ten_and_congress.tsv).
+
+## What the campaigns and the newspapers said
+
+The [Chicago Sun-Times](https://chicago.suntimes.com/the-watchdogs/2026/12/11/anthropic-artificial-intelligence-claude-illinois-legislators-don-harmon-chris-welch-kwame-raoul-campaign-contributions-regulation) wrote on December 11, 2026 about the money from Anthropic and its employees in Illinois, with the sums of Harmon, Welch, Raoul and Didech. It came before this page. Raoul's campaign told the paper: "Our campaign did not solicit those contributions and we do not believe they constitute a conflict of interest with the office." Didech said that "the political support of people who value AI safety is a really important thing ... I think that counterweight is really important," with all the money that others in the industry spend against regulation in mind. What this page adds is the ten: the same people, the same sums to two sponsors, and the count of all pairs.
 
 ## The lobbyist's fundraising
 
-The [Secure AI Project](https://secureaiproject.org/bills-we-support/), a group from California, lobbied for the bill. Its lobbyist signed in as "Proponent" at the hearings of [May 13](https://www.ilga.gov/Legislation/BillStatus/ExportWitnessSlips?legdocid=210927&legislationname=SB0315) and [May 26](https://www.ilga.gov/Legislation/BillStatus/ExportWitnessSlips?legdocid=197587&legislationname=SB0315), and so did Anthropic. On May 20 the slip for another version said "No Position On Merits." OpenAI signed in for the bill on May 13, too.
+The [Secure AI Project](https://secureaiproject.org/bills-we-support/), a group with bills in several states, lobbied for the bill. Its lobbyist signed in as "Proponent" at the hearings of [May 13](https://www.ilga.gov/Legislation/BillStatus/ExportWitnessSlips?legdocid=210927&legislationname=SB0315) and [May 26](https://www.ilga.gov/Legislation/BillStatus/ExportWitnessSlips?legdocid=197587&legislationname=SB0315), and so did Anthropic. On May 20 the slip for another version said "No Position On Merits." OpenAI signed in for the bill on May 13, too.
 
 After the signature the group stands in two campaign reports with **50 entries of its people's work, booked as gifts in kind:** 31 at Didech from July 14 on, $2,693.56, with the word "Fundraising," and 19 at Gong-Gershowitz from July 15 on, $993.49, with the words "Fund raising." Nine of the 50 carry the lobbyist's name, the others two more of the group's policy directors. [All 50](tables/the_groups_fundraising_entries.tsv).
 
 **Five of the ten had already given to Didech, July 10 to 13, before the group's first entry.** No paper says that the group's work brought a single gift.
 
-[The state's register of lobbyists](tables/the_lobbyist_register.tsv) has the group for 2025 and 2026, with this lobbyist on its list both years. Anthropic stands in it for 2026 through a consultant. That consultant gave Didech $1,500 on July 13 and has seven clients in the register, a sports betting alliance and a group of ambulance companies among them. The group's outside firm, Cornerstone Government Affairs, gave Didech and Gong-Gershowitz $1,000 each. It has 35 clients and gave to more than 40 campaigns from July to September.
+The [San Francisco Standard](https://sfstandard.com/2026/09/24/ai-safety-movement-campaign-donations/) wrote on September 24, 2026: "Groups like Encode, the Safe AI Project, and Americans for Responsible Innovation all consult on AI policy, but they also offer advice to donors looking for pro-safety candidates to support and occasionally reach out to their networks proactively about candidates they strongly endorse." It prints "Safe" there and "Secure AI Project" higher up in the same story. It names neither Illinois nor any of the ten.
+
+[The state's register of lobbyists](tables/the_lobbyist_register.tsv) has the group for 2025 and 2026, with this lobbyist on its list both years. Anthropic stands in it for 2026 itself, with two lobbyists, and through four outside firms. Two of the four contracts were marked as ended on December 29. One of the four is a consultant's own firm. That consultant gave Didech $1,500 on July 13 and has other clients, too, a sports betting alliance and a group of ambulance companies among them. The group's outside firm, Cornerstone Government Affairs, gave Didech and Gong-Gershowitz $1,000 each. It has dozens of clients and gave to more than 40 campaigns from July to September.
 
 ## Two campaigns, ten givers in common
 
@@ -50,7 +62,7 @@ For Gong-Gershowitz the quarterly report lists no other gift from a person. Dide
 
 ## What else came from Anthropic
 
-The company itself gave Didech $14,600 and Gong-Gershowitz $10,000 in October and November. Before the summer two other people at Anthropic had given Didech $2,500 each on February 11, and two had given Gong-Gershowitz $1,000 each on March 7. None of the four is one of the ten. [An older page](https://github.com/kevinnbass/nvidia-doj-letter-network/tree/main/figures/SM1-illinois-ai-safety-act-and-anthropics-money-in-illinois-politics) counts everything that Anthropic and all its people gave in Illinois in 2026, $617,123 to 57 committees. It counts by the word Anthropic. This page follows ten people, and three of them don't list it.
+The company itself gave Didech $14,600 and Gong-Gershowitz $10,000 in October and November. Before the summer two other people at Anthropic had given Didech $2,500 each on February 11, and two had given Gong-Gershowitz $1,000 each on March 7. None of the four is one of the ten. [An older page](https://github.com/kevinnbass/nvidia-doj-letter-network/tree/main/figures/SM1-illinois-ai-safety-act-and-anthropics-money-in-illinois-politics) counts everything that Anthropic and all its people gave in Illinois in 2026, $617,123 to 57 committees. It counts by the word Anthropic, and by that word Mary Edly-Allen has $0. This page follows ten people. Three of them don't list the company, and the gift of P05 to Edly-Allen on November 7 leaves the employer empty.
 
 ## And in Massachusetts
 

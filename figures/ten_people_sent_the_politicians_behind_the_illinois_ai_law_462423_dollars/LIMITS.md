@@ -4,11 +4,15 @@
 
 The state's file has no number for a giver. The ten are the people whose last name, first name and state stand in both quarterly reports, Didech's and Gong-Gershowitz's, for July to September 2026. We chose them for that, so it is no surprise that they gave to both. **What we didn't choose is where else their gifts went.**
 
-In all other reports of 2026 we took the same last name and the same first three letters of the first name. Each of the 14 gifts of the fall agrees in ZIP code, employer or street with the person of the summer. One gift of $5,000 prints the Center for Effective Altruism as the employer of a person who lists another employer everywhere else, with the same ZIP code. Two lines leave the employer empty. An employer is what a campaign writes down.
+In all other reports of 2026 we took the same last name and the same first three letters of the first name. Each of the 14 gifts of the fall agrees in ZIP code, employer or street with the person of the summer, a misspelled employer counted. One gift of $5,000 prints the Center for Effective Altruism as the employer of a person who lists another employer everywhere else, with the same ZIP code. Two lines leave the employer empty. An employer is what a campaign writes down.
 
 **The page doesn't say that the ten had never given in Illinois.** A gift from 2017 carries the name of one of them, with an address in Pennsylvania. It may be the same person or not.
 
 The file ends with receipts up to December 14, 2026. Reports for October to December come in January 2027. They can add gifts.
+
+**One large gift rests on less.** The $50,000 of P01 to Emanuel "Chris" Welch prints another ZIP code and street than P01's gifts of the summer, and the employer misspelled, "Trajactory Labs." Name, state and employer agree.
+
+**Gifts to candidates for Congress** come from the campaigns' own reports in Washington, up to November 23, 2026. We searched the reports of every Illinois candidate's committees. Seven of the ten agree there in name, state and ZIP code. The eighth, P02, agrees in name and employer only. Shares of joint funds are marked. An entry of $500 from a lawyer in Mississippi with one of the names is left out.
 
 ## What "tied to the law" means
 
