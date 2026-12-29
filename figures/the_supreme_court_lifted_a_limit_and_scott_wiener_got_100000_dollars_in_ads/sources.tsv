@@ -1,0 +1,16 @@
+paper	address	file	day	sha256
+Table, the days	tables/the_days.tsv	the_days.tsv	2026-12-29	d94f71c6713bb248a0e88931bb8f83124c0e219795ddd6736f4c4ee31da0e60d
+Table, the ten gifts	tables/the_ten_gifts.tsv	the_ten_gifts.tsv	2026-12-29	b7c6c4b02752d76defa88f285ee4569817e77b29a94bed474a6fd92d858f2048
+Table, who gave in the eight weeks before	tables/who_gave_before_the_ads.tsv	who_gave_before_the_ads.tsv	2026-12-29	6563695fd4b168c17480f17e37380bbeff3bc7def6992fab3ec4c9d418f79cd4
+Table, what the party spent, by candidate	tables/what_the_party_spent_on_federal_candidates.tsv	what_the_party_spent_on_federal_candidates.tsv	2026-12-29	e4aaa835eb45e48d5d99240c3a7f3adfcdd428d68ea17fa73a8527936029afc7
+Table, every payment, line by line	tables/every_payment_for_a_federal_candidate.tsv	every_payment_for_a_federal_candidate.tsv	2026-12-29	04705f260e45b5d7e95584f7cdaa5653e8feebe25563c27dcc4070d8344ae243
+Supreme Court, NRSC v. FEC, No. 24-621, the text of the opinion	https://www.supremecourt.gov/opinions/25pdf/24-621_h315.pdf	nrsc_v_fec_opinion.txt	2026-06-30	0d403f0f243700e276d164fa11e112ed32d9082d7b1537bc37edccf34887e8e4
+Federal Election Commission, FEC Record on the ruling	https://www.fec.gov/updates/supreme-court-finds-limits-on-coordinated-party-expenditures-unconstitutional-in-nrsc-v-fec-609-us-____2026/	fec_nrsc.html	2026-07-01	147ff68397394479d69185da17ef8be7e49f513bf6b346d4c27ae0a47648496b
+11 CFR 110.1, Cornell Law School	https://www.law.cornell.edu/cfr/text/11/110.1	cfr110_1.html	2026-12-29	e88923dcc4ea206fa98a126736e01e7b79366b6ac6666fe48b5f490b93cf0ac0
+11 CFR 109.32, Cornell Law School	https://www.law.cornell.edu/cfr/text/11/109.32	cfr109_32.html	2026-12-29	cde7af0be08551999ee0e655367ecf620fce0c730fdd8df5b3ecf30eda9e94eb
+11 CFR 109.33, Cornell Law School	https://www.law.cornell.edu/cfr/text/11/109.33	cfr109_33.html	2026-12-29	8f11366c510e64a377cfb40146537da7dce888f8ddf962cd59d0f1363b8a0a05
+11 CFR 114.2, Cornell Law School	https://www.law.cornell.edu/cfr/text/11/114.2	cfr114_2.html	2026-12-29	2a4269fccff2e70e4cb8d5409768086250b332b0582fa90bda478aff74c9ffbd
+San Francisco Democratic Party, its members	https://www.sfdems.org/members	sfdem_members.html	2026-12-29	01c4794b456eccd95c6cc0b6d529f061353cb52dab8d080910d864b81996d571
+Anthropic, endorsement of SB 53	https://www.anthropic.com/news/anthropic-is-endorsing-sb-53	anthropic_sb53.html	2025-09-08	ad3aeca3d54ce02a0f0d710bf995f67cc3184130574aec210d4bc1a74d044af4
+Senator Scott Wiener’s office on SB 53	https://sd11.senate.ca.gov/news/governor-newsom-signs-senator-wieners-landmark-ai-law-set-commonsense-guardrails-boost	ca_sb53_wiener.html	2025-09-29	e056a8adbd06d30e37a75b8df1f4e344a0ae2c6b3d792ed202da1fa0a8271d03
+Ballotpedia News on the election	https://news.ballotpedia.org/2026/11/09/scott-wiener-defeated-connie-chan-in-the-general-election-for-californias-11th-congressional-district/	ballotpedia_ca11.html	2026-11-09	f8893367cfca184621418fd1c61559e13c662f981f95c65f11083253d1061754
