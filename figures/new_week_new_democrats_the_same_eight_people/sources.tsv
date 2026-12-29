@@ -1,0 +1,7 @@
+paper	address	file	day	sha256
+Table, every gift of the eight	tables/every_gift_of_the_eight.tsv	every_gift_of_the_eight.tsv	2026-12-29	be12b4ca9f59b7a94d85439e02b50ecb5c803340abd947761a82505541a2b14f
+Table, first and earlier gifts	tables/first_gifts_to_the_21.tsv	first_gifts_to_the_21.tsv	2026-12-29	b8b5bd137a5c4a05c21c24c6c598141ac432bccfde5b8a28544628b44b3af825
+Table, how many of the 41 campaigns got $3,500 or more from one person	tables/how_many_of_the_41.tsv	how_many_of_the_41.tsv	2026-12-29	3538655dd0dc3a726bec2b3bf840473b6c696d31f3c5ba5b5095b01b9ced20b5
+Table, the 41 campaigns and their 82 reports	tables/the_41_campaigns.tsv	the_41_campaigns.tsv	2026-12-29	1e9beb4889c99e9110062b0a9f208ca4633b9be38325f1b6c58742e56520e55a
+Table, the eight people	tables/the_eight_people.tsv	the_eight_people.tsv	2026-12-29	18ee372f87f08e52ce25c20aa2337724d52793596e13974ec03edd2e0f241d61
+Federal Election Commission, contribution limits	https://www.fec.gov/help-candidates-and-committees/candidate-taking-receipts/contribution-limits/	fec_limits.html	2026-12-27	aaf9fa5a2c6e44f2bd2478f9d8b0066ec6aacc93526269c4dc98cfa51880bcde
