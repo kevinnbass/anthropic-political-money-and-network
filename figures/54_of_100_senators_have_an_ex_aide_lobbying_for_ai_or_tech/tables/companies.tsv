@@ -1,0 +1,78 @@
+industry	company	rank	lobbying_dollars_reported	basis	lobbyists	counted	one_of_the_seven_ai	senators_with_a_former_aide
+tech	Meta	1	5880000	own report	89	yes	yes	14
+tech	Amazon	2	4490000	own report	102	yes	yes	14
+tech	Google	3	4400000	own report	94	yes	yes	16
+tech	Apple	4	3090000	own report	63	yes	no	11
+tech	Oracle	5	2890000	own report	54	yes	no	9
+tech	Microsoft	6	2660000	own report	71	yes	yes	5
+tech	Nvidia	7	2150000	own report	29	yes	yes	8
+tech	TikTok (ByteDance)	8	2120000	own report	36	yes	no	4
+tech	Palantir	9	2110000	own report	38	yes	no	8
+tech	Anthropic	10	2110000	own report	42	yes	yes	6
+tech	OpenAI	11	1530000	own report	22	yes	yes	4
+tech	Dell	12	1490000	own report	29	yes	no	3
+tech	Qualcomm	13	1270000	own report	37	yes	no	8
+tech	Salesforce	14	1250000	own report	30	yes	no	4
+tech	Cisco	15	1120000	own report	38	yes	no	10
+tech	Intel	16	1070000	own report	20	yes	no	4
+tech	Hewlett Packard Enterprise	17	1000000	own report	37	yes	no	3
+tech	HP	18	950000	own report	16	yes	no	3
+tech	AMD	19	920000	own report	46	yes	no	12
+tech	Samsung	20	870000	own report	42	yes	no	4
+tech	Uber	21	840000	own report		no	no	
+tech	Intuit	22	810000	own report		no	no	
+tech	Palo Alto Networks	23	780000	own report		no	no	
+tech	SAP	24	730000	own report		no	no	
+tech	Alibaba	25	730000	own report		no	no	
+tech	Micron	26	720000	own report		no	no	
+tech	Scale AI	27	610000	own report		no	no	
+tech	Applied Materials	28	600000	own report		no	no	
+tech	Tencent	29	590000	own report		no	no	
+tech	TSMC	30	570000	own report		no	no	
+tech	Broadcom	31	500000	own report		no	no	
+tech	Adobe	32	440000	own report		no	no	
+tech	IBM	33	430000	own report		no	no	
+tech	GlobalFoundries	34	430000	own report		no	no	
+tech	Texas Instruments	35	360000	own report		no	no	
+tech	Snap	36	250000	own report		no	no	
+tech	X Corp	37	200000	sum of its lobbying firms		no	no	
+tech	CoreWeave	38	190000	own report		no	no	
+tech	ServiceNow	39	160000	own report		no	no	
+tech	Databricks	40	120000	sum of its lobbying firms		no	no	
+tech	Cohere	41	60000	sum of its lobbying firms		no	no	
+tech	xAI	42	30000	sum of its lobbying firms		no	no	
+tech	Hugging Face	43	0	sum of its lobbying firms		no	no	
+drug	Pfizer	1	3600000	own report	43	yes	no	7
+drug	Amgen	2	3150000	own report	112	yes	no	13
+drug	Bristol Myers Squibb	3	3050000	own report	49	yes	no	10
+drug	Roche (Genentech)	4	2980000	own report	91	yes	no	8
+drug	Eli Lilly	5	2590000	own report	67	yes	no	10
+drug	Merck	6	2390000	own report	45	yes	no	4
+drug	Gilead	7	2320000	own report	65	yes	no	5
+drug	Johnson & Johnson	8	2220000	own report	75	yes	no	8
+drug	Novo Nordisk	9	2010000	own report	60	yes	no	8
+drug	Bayer	10	1710000	own report	48	yes	no	5
+drug	GSK	11	1530000	own report	39	yes	no	11
+drug	Takeda	12	1450000	own report	36	yes	no	2
+drug	Sanofi	13	1250000	own report	39	yes	no	7
+drug	Vertex	14	1100000	own report	47	yes	no	10
+drug	AbbVie	15	1050000	own report	52	yes	no	9
+drug	Boehringer Ingelheim	16	1020000	own report	42	yes	no	6
+drug	Alkermes	17	970000	own report	36	yes	no	4
+drug	Neurocrine	18	940000	own report	26	yes	no	6
+drug	Biogen	19	880000	own report	21	yes	no	1
+drug	Novartis	20	840000	own report	65	yes	no	10
+drug	AstraZeneca	21	810000	own report		no	no	
+drug	EMD Serono	22	730000	own report		no	no	
+drug	Regeneron	23	590000	own report		no	no	
+drug	Astellas	24	480000	own report		no	no	
+drug	CSL	25	470000	own report		no	no	
+drug	Viatris	26	450000	own report		no	no	
+drug	Eisai	27	450000	own report		no	no	
+drug	Incyte	28	380000	own report		no	no	
+drug	Daiichi Sankyo	29	370000	own report		no	no	
+drug	UCB	30	360000	own report		no	no	
+drug	Otsuka	31	310000	own report		no	no	
+drug	Teva	32	310000	own report		no	no	
+drug	Biomarin	33	200000	own report		no	no	
+drug	Moderna	34	70000	own report		no	no	
