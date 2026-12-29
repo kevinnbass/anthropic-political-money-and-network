@@ -134,6 +134,9 @@ def check(args):
     for day,value in daily.most_common(4):
         require(draw_card.md(day)+' ('+draw_card.cash(value,True)+')' in page,'Daily total in page')
     require(draw_card.deck in page and len((ROOT/'ALT.txt').read_text(encoding='utf-8'))<1000,'deck or ALT')
+    equal(len(eq),43,'dots of the six')
+    for words in ('bars start at zero','Darker cells'):
+        require(words not in page,'old picture on the page')
     for name,im in draw_card.render().items():
         with Image.open(ROOT/name) as saved:
             equal((saved.size,saved.mode),(im.size,im.mode),name)

@@ -1,6 +1,6 @@
 # Massachusetts is writing its AI law. Anthropic's people gave Democrats $203,000.
 
-![Gifts to the six negotiators and 16 other recipients, daily totals, ten rows for August 12 and the printed 120-day provision.](CARD.png)
+![A time line with one dot for each gift to the six negotiators, ten people and their gifts of August 12, the gifts to 16 others and the printed 120-day provision.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
@@ -10,9 +10,9 @@ Six lawmakers have been negotiating it since July 30, 2026. Gifts of people who 
 
 The [Massachusetts House and Senate](https://malegislature.gov/Bills/194/H5576) named the six to work out differences over an economic development bill. The Senate version includes an AI chapter. The six negotiate. Both chambers vote on any deal. If both approve, the bill goes to the governor for signature. The [Boston Globe](https://www.bostonglobe.com/2026/08/28/newsletters/anthropic-campaign-donations-legislature-the-scrum/) reported closed-door talks on August 28. **The saved bill history ends on July 30, 2026**, with the appointments. The Senate language is a proposal.
 
-## 1. The six at the table
+## Four Democrats got money. Two Republicans got $0.
 
-The [209 gifts](tables/every_gift_since_july_31.tsv) total **$203,446.42 from 23 people to 20 recipients**. One of the 209 lines prints “Anthropic Pmb” as the employer. The count includes that $1,000 gift to Rodrigues on September 21, report 1043858. The headline rounds to the nearest thousand dollars. The first six bars and the party totals use whole dollars. All bars start at zero and use the same scale.
+The [209 gifts](tables/every_gift_since_july_31.tsv) total **$203,446.42 from 23 people to 20 recipients**. One of the 209 lines prints “Anthropic Pmb” as the employer. The count includes that $1,000 gift to Rodrigues on September 21, report 1043858. The headline rounds to the nearest thousand dollars. **On the card one dot is one gift, and its area is the dollars, on one scale everywhere.** Every one of the 209 gifts is drawn once, 43 on the time line of the six and 166 in the rows of the 16 others. The pane for August 12 shows that day's 93 gifts a second time, person by person. Dots of one day stand on top of each other, more than three in two columns. The sums are in whole dollars.
 
 | Negotiator | Chamber | Party | People at Anthropic | All individual gifts | Share | People at five other companies |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
@@ -27,13 +27,13 @@ The [table of negotiators](tables/the_negotiators.tsv) gives separate columns fo
 
 **The other 16 recipients received $165,035.68.** Of that amount, $110,410.68 went to individual campaigns. The Democratic State Committee received $40,000. The Committee for a Democratic Senate and the House Victory Fund each received $7,312.50. The [recipient table](tables/who_got_it.tsv) lists the committee names as filed. Each gift counts once. No joint fund shares enter the count.
 
-## 2. What happened when
+## What happened when
 
 On **July 24**, the Senate passed the amended economic development bill. [S.3228](https://malegislature.gov/Bills/194/S3228) is the reprint. On **July 30**, the House declined the Senate amendment. The Senate insisted. Each chamber named three negotiators, according to the [history of H.5576](https://malegislature.gov/Bills/194/H5576).
 
 **Why start on July 31?** The count begins the day after the two chambers named the six on July 30. [Before July 31](tables/before_july_31.tsv), the same state file shows 12 more gifts from people listing Anthropic. Eleven gifts totaling $11,000 went to Burhan Azeem, a candidate for the state Senate. On July 24, the day the Senate passed the bill, one person gave $100,000 to the Abundant Housing Massachusetts Independent Expenditure PAC, a housing group. Nothing found ties those gifts to the bill. The six received $0 from people listing Anthropic from January 1 through July 30.
 
-The first [gift in the count](tables/every_gift_since_july_31.tsv) was $1,000 to Azeem on August 3. The four largest daily totals were August 10 ($32,000), August 12 ($73,357.10), September 16 ($16,000) and September 21 ($12,241.08). The card rounds these daily totals to whole dollars.
+The first [gift in the count](tables/every_gift_since_july_31.tsv) was $1,000 to Azeem on August 3. The four largest daily totals were August 10 ($32,000), August 12 ($73,357.10), September 16 ($16,000) and September 21 ($12,241.08).
 
 | Gift dates in 2026 | Gifts | Dollars |
 | --- | ---: | ---: |
@@ -56,15 +56,15 @@ The Globe printed **$63,428 from ten people on August 12** from the reports file
 
 The December file cannot reproduce the exact version available to the Globe. It gives **$136,142.84 for August 7–26**. The Globe described sitting politicians, the Senate leaders’ PAC and the state party. This count includes the House fund too. Filing dates and revisions limit comparisons with the original reporting. The $66,303.58 above counts only gifts dated after August 26.
 
-## 3. August 12: ten people, one list
+## August 12: ten people, one list
 
-The [August 12 grid](tables/august_12.tsv) contains **93 gifts totaling $73,357.10**. Each code represents one person. Darker cells mean larger gifts. A dash means zero. The card puts the six common recipients first. All ten gave to [Senate President Karen Spilka and House Speaker Ronald Mariano](https://malegislature.gov/Legislators/Leadership), Michlewitz, Finegold and both party funds. Six of the ten gave to all eleven recipients.
+The [August 12 grid](tables/august_12.tsv) contains **93 gifts totaling $73,357.10**. Each row is one person, and each column is who got the money. The table has a code for each person, the card has none. No name of a giver stands here. The card puts the six common recipients first. All ten gave to [Senate President Karen Spilka and House Speaker Ronald Mariano](https://malegislature.gov/Legislators/Leadership), Michlewitz, Finegold and both party funds. Six of the ten gave to all eleven recipients.
 
 M07, M08 and M09 have identical rows. Each row shows **nine** gifts to lawmakers, five of $642.86 and four of $642.85. That adds up to $5,785.70. Another $500 to each party fund brings the row total to **$6,785.70**.
 
 No paper says why three people gave $642.86 or $642.85. Dividing $4,500 by seven as evenly as possible to the cent gives five shares of $642.86 and two of $642.85. The filings give no evidence of a seven-way split.
 
-## 4. What the bill asks for
+## What the bill asks for
 
 On July 23, Senator Michael Rush offered [amendment 471](https://malegislature.gov/Bills/194/S3224.pdf) with a yearly independent audit and an independent risk check at least once every 120 days. **Rush is not one of the [six negotiators](tables/the_negotiators.tsv).** [Eleven gifts to Rush](tables/who_got_it.tsv) totaled $9,241.05 from August 12 to September 16. Mark Cusack and William Brownsberger got the same sum, and Michael Finn three cents more.
 

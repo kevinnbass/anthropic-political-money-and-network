@@ -80,146 +80,186 @@ def render():
     label(L,287,title[1],151,650,RUST,width=R-L,serif=True)
     label(L,368,deck,47,490,SEC,width=R-L)
     rule(399)
-    heading(1,502,f'The {sixword} at the table')
-    for party,x,shade in [(six[0]['party'],1900,RUST),(six[-1]['party'],R,INK)]:
-        n = sum(D(r[col]) for r in six if r['party']==party)
-        label(x,502,party+'s '+cash(n),93,650,shade,'r',885,True)
+    # One dot is one gift. Area is dollars, one scale for the whole card.
+    unit = 19
+    def radius(v):
+        return unit*(float(v)/1000)**.5
+    def dot(x,y,v):
+        r = radius(v)
+        k = 4
+        n = round(2*r*k)+2*k
+        m = Image.new('L',(n,n),0)
+        ImageDraw.Draw(m).ellipse((k,k,n-k-1,n-k-1),fill=255)
+        m = m.resize((round(n/k),round(n/k)),Image.Resampling.LANCZOS)
+        im.paste(RUST,(round(x-m.width/2),round(y-m.height/2)),m)
+        drawn.append(D(v))
+    drawn = []
+    paid = [r for r in six if D(r[col])]
+    empty = [r for r in six if not D(r[col])]
+    heading(1,502,f"{words[len(paid)].title()} {paid[0]['party']}s got money. {words[len(empty)].title()} {empty[0]['party']}s got $0.")
+    label(R,502,'Together '+cash(sum(D(r[col]) for r in six)),62,680,RUST,'r',num=True)
+    # The key
+    x = L+unit
+    dot(x,585,1000)
+    label(x+36,601,f'One dot is one gift from a person at {company}. Bigger is more dollars.',50,640)
+    x = items[-1][0][2]+110
+    for v in (500,1000,5000):
+        dot(x,585,v)
+        label(x+radius(v)+14,601,cash(v),46,560,SEC)
+        x = items[-1][0][2]+85
+    del drawn[:]
     companies = [k.split('_')[2].title().replace('Openai','OpenAI') for k in others]
-    compare = ', '.join(companies[:-1])+' and '+companies[-1]
-    label(L,578,'Name',SMALL,640,SEC)
-    label(730,578,'Chamber and party',SMALL,640,SEC)
-    base,span = 1190,1435
-    label(base,578,'People at '+company,SMALL,670,RUST)
-    label(R,578,'People at '+compare,SMALL,600,GREEN,'r',1240)
-    maximum = max(D(r['dollars']) for r in B)
-    def bar(y,v,main):
-        px = round(D(v)*span/maximum)
-        if px:
-            h = 21 if main else 16
-            d.rectangle((base,y-h,base+px-1,y+h-1),fill=BAR if main else SEC)
-        else:
-            d.line((base,y-22,base,y+22),fill=MUTE,width=4)
-        label(base+px+24,y+19,cash(v,not main),59 if main else 51,710 if main else 620,
-              RUST if main and px else INK,num=True)
-    for i,row in enumerate(six):
-        y = 638+i*80
-        rule(y-40,RULE)
-        label(L,y+20,row['negotiator'],60,690,width=634)
-        label(730,y+18,row['chamber']+' · '+row['party'],49,520,SEC,width=440)
-        bar(y,row[col],True)
-        label(R,y+18,cash(sum(D(row[c]) for c in others)),53,680,GREEN,'r',num=True)
-    rule(1086)
-    label(L,1151,f'The other {len(outside)} recipients',61,700)
-    label(R,1150,'People at '+company+'   ·   Same dollar scale',47,570,SEC,'r')
-    candidates = {I['candidate']}
-    def name_role(row):
-        name,role = row['receiver'],row['who']
-        if role.startswith('fund'):
-            return role[0].upper()+role[1:],''
-        if role.startswith('state D'):
-            return role[0].upper()+role[1:],''
-        if name==sponsor:
-            return name,'Senate · offered the audit amendment'
-        if role.startswith('state '):
-            return name,role.split()[-1]+' candidate' if name in candidates else role.split()[-1]
-        return name,role.replace('Lieutenant Governor','Lt. governor').replace('President of the Senate','Senate president').replace('Speaker of the House','House speaker')
-    for i,row in enumerate(outside):
-        y = 1213+i*67
-        rule(y-34,RULE)
-        name,role = name_role(row)
-        label(L,y+18,name,53,610,width=696 if role else 1060)
-        if role:
-            label(1150,y+15,role,43,490,SEC,'r',708 if name==sponsor else 360)
-        bar(y,row['dollars'],False)
-    rule(2279)
-    heading(2,2351,'What happened when')
-    label(R,2350,f'Gifts by day, {start.year}',49,550,SEC,'r')
+    require(all(D(r[k])==0 for r in six for k in others),'other companies')
     origin = passed.replace(day=1)
+    left,right = 730,2560
     def pos(day):
-        return L+round((R-L)*((day-origin).days+.5)/((end-origin).days+1))
-    floor = 2589
+        return left+(right-left)*((day-origin).days+.5)/((end-origin).days+1)
+    top = 784
+    heights = [262,262,212,136,112,112]
+    floor = top+sum(heights)
+    for day,s,side in [(passed,'Senate passes the AI rules','r'),(conf,sixword.title()+' negotiators named','l')]:
+        x = round(pos(day))
+        d.line((x,662,x,floor),fill=INK,width=4)
+        q = x-18 if side=='r' else x+18
+        label(q,692,md(day),50,740,INK,side)
+        label(q,748,s,48,560,SEC,side)
+    label(R,692,', '.join(companies)+':',45,560,SEC,'r',1330)
+    label(R,748,f'$0 to all {sixword}',50,700,INK,'r')
+    y = top
+    stacks = {}
+    for row,h in zip(six,heights):
+        name = row['negotiator']
+        base = y+h-14
+        mid = y+h/2+4
+        label(L,mid-(22 if h<140 else 9),name,56,690,width=600)
+        label(L,mid+(27 if h<140 else 41),row['chamber']+' · '+row['party'],44,520,SEC)
+        d.line((L,base+5,R,base+5),fill=RULE,width=3)
+        d.line((left,base+5,right,base+5),fill=MUTE,width=3)
+        gifts = [g for g in G if g['receiver']==name]
+        days = {}
+        for g in sorted(gifts,key=lambda g:-D(g['dollars'])):
+            days.setdefault(date.fromisoformat(g['day']),[]).append(g['dollars'])
+        for day,v in days.items():
+            wide = 2 if len(v)>3 else 1
+            up = [base]*wide
+            for n,s in enumerate(v):
+                c = n%wide
+                r = radius(s)
+                dot(pos(day)+(c*2-wide+1)*unit,up[c]-r,s)
+                up[c] -= 2*r
+            stacks[name,day] = min(up)
+        label(R,mid+28,cash(row[col]),78,720,RUST if gifts else INK,'r',num=True)
+        big = max(days,key=lambda k:len(days[k]),default=None)
+        if big and len(days[big])>3:
+            label(pos(big)+2*unit+18,stacks[name,big]+34,f'{md(big)}: {len(days[big])} gifts',44,600,SEC)
+        elif big:
+            for day in sorted(days):
+                label(pos(day)+(-34 if day==min(days) else 34),base-24,md(day),44,560,SEC,'r' if day==min(days) else 'l')
+        y += h
+    one,two = [sorted((g['day'],g['giver'],g['dollars']) for g in G if g['receiver']==r['negotiator']) for r in six[:2]]
+    require(one==two and len({g[1] for g in one})==len(one),'the same gifts')
+    line = top+heights[0]
+    x = 1690
+    d.line((x-34,line-96,x-20,line-96,x-20,line+96,x-34,line+96),fill=SEC,width=4)
+    d.rectangle((x-10,line-13,R,line-5),fill=PAPER)
+    label(x+8,line-26,f'The same {words[len(one)]} people gave to both,',52,660)
+    label(x+8,line+42,f'on the same {words[len({g[0] for g in one})]} days, the same sums.',52,660)
+    for n,s in enumerate(['$0 from','January','to '+md(conf)]):
+        label(left+4,top+62+n*50,s,43,560,SEC,width=pos(passed)-left-16)
     for m in range(origin.month,end.month+1):
-        day = date(origin.year,m,1)
-        x = pos(day)-7
-        d.line((x,2557,x,floor+8),fill=RULE,width=3)
-        label(x,floor+53,day.strftime('%B'),46,560,SEC)
-    rule(floor,MUTE)
-    def high(day):
-        return floor-round(181*daily[day]/daily[peak])
-    for day in daily:
-        x = pos(day)
-        d.rectangle((x-6,high(day),x+5,floor-1),fill=RUST if day==peak else BAR)
-    for day,x,parts in [(passed,L,['Senate','passes its','AI chapter']),
-                        (conf,L+211,['House','says no,',sixword+' named'])]:
-        label(x,2415,md(day),48,750)
-        for i,part in enumerate(parts):
-            label(x,2458+i*43,part,42,540,SEC,width=193)
-        point = pos(day)
-        d.line((x+147,2556,point,2573,point,floor-1),fill=SEC,width=3)
-    # The four largest days, in calendar order.
-    early,_,sep,late = sorted(day for day,_ in daily.most_common(4))
-    label(pos(early)-8,2433,md(early),44,640,SEC,'r')
-    label(pos(early)-8,2491,cash(daily[early]),50,700,INK,'r')
-    d.line((pos(early)-21,2499,pos(early),high(early)-5),fill=MUTE,width=3)
-    label(pos(peak)+28,2433,md(peak),52,680,RUST)
-    label(pos(peak)+28,2517,cash(daily[peak]),75,720,RUST)
-    for day,offset,leader in [(sep,-23,0),(late,258,-75)]:
-        x = pos(day)+offset
-        label(x,2433,md(day),46,560,SEC,'m')
-        label(x,2506,cash(daily[day]),58,680,INK,'m')
-        d.line((x+leader,2520,pos(day),high(day)-7),fill=MUTE,width=3)
-    # Find the last campaign among the four to receive a first gift.
-    paid = {r['negotiator'] for r in six if D(r[col])}
-    last = max((r for r in B if r['receiver'] in paid),key=lambda r:r['first_day'])['receiver']
-    gifts = [g for g in G if g['receiver']==last]
-    first_day, last_day = [date.fromisoformat(f(g['day'] for g in gifts)) for f in (min,max)]
-    subtotal = sum(D(g['dollars']) for g in gifts)
-    first_x,last_x = pos(first_day),pos(last_day)
-    label(1955,2433,f'{md(first_day)} to {last_day.day}: {last} gets',49,560,SEC)
-    label(1955,2506,cash(subtotal),58,700)
-    label(items[-1][0][2],2506,f', the last of the {words[len(paid)]}',52,550)
-    d.line((first_x,high(first_day)-7,first_x,2530,last_x,2530,last_x,high(last_day)-7),fill=MUTE,width=3)
-    for box,s in items:
-        for day in daily:
-            if box[0] < pos(day)+6 and box[2] > pos(day)-6 and box[1] < floor:
-                require(box[3]+5 <= high(day),'Label touches a bar: '+s)
-    rule(2671)
-    heading(3,2750,f'{md(peak)}: {words[len(A)]} people, one list')
+        x = left+(right-left)*(date(origin.year,m,1)-origin).days/((end-origin).days+1)
+        d.line((x,floor,x,floor+18),fill=SEC,width=3)
+        label(x+10,floor+52,date(origin.year,m,1).strftime('%B'),46,560,SEC)
+    # Ten people, one day
+    cut = floor+78
+    rule(cut)
+    heading(2,cut+82,f'{md(peak)}: {words[len(A)]} people at {company}, one list')
     initial = list(A[0])[1:-1]
     cols = sorted(initial,key=lambda k:-sum(D(a[k])>0 for a in A))
     count = sum(all(D(a[k]) for a in A) for k in cols)
-    label(R,2749,f'All {words[len(A)]} gave to the same {words[count]} recipients   ·   Dollars',46,530,SEC,'r',1570)
+    label(L,cut+146,f'Each row is one person. Each column is who got the money. All {words[len(A)]} gave to the first {words[count]}.',49,560,SEC,width=R-L)
     roles = {r['receiver']:r['who'] for r in B}
     labels = [roles[k].split()[2]+' fund' if roles[k].startswith('fund') else k.split()[-1] for k in cols]
-    widths = [max(190,round(d.textlength(s,font=font(41,610,False)))+18) for s in labels]
-    x = L+141
-    extra = (R-x-sum(widths))/len(cols)
-    label(L,2817,'Code',42,610,SEC)
-    values = sorted({D(a[k]) for a in A for k in cols if D(a[k])})
-    shades = dict(zip(values,('#f4d9c9','#efbda8','#edb49c',RUST),strict=True))
-    for j,(k,s) in enumerate(zip(cols,labels)):
-        right = R if j==len(cols)-1 else x+round(widths[j]+extra)
-        mid = (x+right)//2
-        label(mid,2817,s,42,610,SEC,'m',right-x-6)
+    widths = [max(150,d.textlength(s,font=font(42,610,False))+26) for s in labels]
+    x0,x1 = L,2215
+    extra = (x1-x0-sum(widths))/len(cols)
+    head,step = cut+212,47
+    d.rectangle((x0,head+20,x0+sum(widths[:count])+extra*count-8,head+22+step*len(A)),fill='#f3e6dc')
+    label(2440,head,'Total',42,610,SEC,'r')
+    x = x0
+    for k,s,w in zip(cols,labels,widths):
+        mid = x+(w+extra)/2
+        label(mid,head,s,42,610,SEC,'m')
         for i,a in enumerate(A):
-            y = 2835+52*i
-            if not j:
-                label(L,y+41,a['giver'],48,620,num=True)
-            v = D(a[k])
-            if v:
-                shade = shades[v]
-                d.rectangle((x+2,y,right-2,y+48),fill=shade)
-                label(mid,y+41,cash(v,True)[1:],48,590,PAPER if v==values[-1] else INK,'m',right-x-10,num=True)
-            else:
-                label(mid,y+38,'–',44,450,MUTE,'m')
-        x = right
-    rule(3375)
-    heading(4,3450,'What the bill asks for')
-    label(R,3448,f"Amendment {I['amendment']}, offered by Senator {sponsor} · {I['offered']} · page {I['page']}",47,550,SEC,'r')
+            if D(a[k]):
+                dot(mid,head+21+step*(i+.5),a[k])
+        x += w+extra
+    for i,a in enumerate(A):
+        label(2440,head+21+step*(i+.5)+16,cash(a['all']),47,640,INK,'r',num=True)
+    grid = len(drawn)
+    split = [i for i,a in enumerate(A) if any(D(a[k])%1 for k in cols)]
+    odd = sorted({a[k] for i,a in enumerate(A) if i in split for k in cols if D(a[k])%1},reverse=True)
+    lawmakers = {sum(D(A[i][k])%1>0 for k in cols) for i in split}
+    require(split==list(range(split[0],split[-1]+1)) and len(split)==3 and lawmakers=={9} and len(odd)==2,'the three rows')
+    ya,yb = head+21+step*split[0]+5,head+21+step*(split[-1]+1)-5
+    d.line((2462,ya,2478,ya,2478,yb,2462,yb),fill=SEC,width=3)
+    for n,s in enumerate([f'These three: ${odd[0]}',f'or ${odd[1]} to every','lawmaker, $500 to','both funds']):
+        label(2497,(ya+yb)/2-56+n*46,s,41,560,SEC,width=R-2497)
+    # Everybody else
+    cut = head+21+step*len(A)+24
+    rule(cut)
+    rest = sum(D(r['dollars']) for r in outside)
+    heading(3,cut+82,f'{words[len(outside)].title()} others got {cash(rest)}')
+    label(R,cut+80,'July 31 to '+md(end)+', the same dots',47,550,SEC,'r')
+    candidates = {I['candidate']}
+    def short(row):
+        name,role = row['receiver'],row['who']
+        if role.startswith('state D'):
+            return role[0].upper()+role[1:],''
+        if role.startswith('fund'):
+            return role[0].upper()+role[1:],''
+        if name==sponsor:
+            return name,'offered amendment '+I['amendment']
+        if role.startswith('state '):
+            return name,role.split()[-1]+(' candidate' if name in candidates else '')
+        return name,{'President of the Senate':'Senate president','Speaker of the House':'House speaker'}.get(role,role)
+    def line_of_gifts(row,x0,x1,mid):
+        name,role = short(row)
+        label(x0,mid+16,name,47,620)
+        if role:
+            label(items[-1][0][2]+16,mid+15,role,40,500,SEC)
+        after = items[-1][0][2]+22
+        label(x1,mid+17,cash(row['dollars']),50,680,INK,'r',num=True)
+        before = items[-1][0][0]-20
+        v = [g['dollars'] for g in sorted((g for g in G if g['receiver']==row['receiver']),key=lambda g:(-D(g['dollars']),g['day']))]
+        x = before-sum(2*radius(s) for s in v)
+        require(x>=after,'No room for the gifts of '+name+f' {x-after:.0f}')
+        for s in v:
+            dot(x+radius(s),mid,s)
+            x += 2*radius(s)
+    first,more = outside[0],outside[1:]
+    y = cut+112
+    line_of_gifts(first,L,1545,y+48)
+    require(D(first['dollars'])>sum(D(r[col]) for r in six),'party and six')
+    label(1610,y+65,f'More than all {sixword} negotiators together.',50,600,SEC)
+    y += 98
+    half = (len(more)+1)//2
+    for i,row in enumerate(more):
+        c,n = divmod(i,half)
+        yy = y+n*56
+        x0,x1 = (L,1510) if not c else (1572,R)
+        d.line((x0,yy,x1,yy),fill=RULE,width=3)
+        line_of_gifts(row,x0,x1,yy+28)
+    a12 = sum(D(a[k])>0 for a in A for k in cols)
+    require(len(drawn)-a12==len(G) and sum(drawn)-sum(D(a['all']) for a in A)==total,'every gift once in panes 1 and 3')
+    cut = y+half*56+14
+    rule(cut)
+    heading(4,cut+76,'The Senate wants a risk check every 120 days')
+    label(R,cut+74,f"Amendment {I['amendment']} by {sponsor} · {I['offered']} · page {I['page']}",44,550,SEC,'r')
     strip = Image.open(STRIP).convert('RGB')
     mat = Image.new('RGB',strip.size,PAPER)
     ImageDraw.Draw(mat).rectangle((1744,16,2750,94),fill=YELLOW)
-    im.paste(ImageChops.multiply(strip,mat),((W-strip.width)//2,3460))
+    im.paste(ImageChops.multiply(strip,mat),((W-strip.width)//2,cut+86))
     rule(3573)
     label(L,3628,'Personal gifts, legal. '+company+' told the Boston Globe that they "'+I['statement']+'".',49,590,width=R-L)
     label(L,3680,"Most of the money went to people outside the "+sixword+". No paper here reports a request for money.",47,505,SEC,width=R-L)
