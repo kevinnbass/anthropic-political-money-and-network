@@ -12,7 +12,7 @@ From April 28 to May 3, 2026 twelve people gave to the same three candidates in 
 
 | Who | What matters | From these people | Gifts | People | Days | Everybody else, same days |
 | --- | --- | ---: | ---: | ---: | --- | --- |
-| Will Dreher | ran for Washington's State House | $61,200 | 27 | 27 | April 28 to May 2, 2026 | 21 people, $16,549 |
+| Will Dreher | ran for Washington's State House | $61,200 | 27 | 27 | April 28 to May 2, 2026 | 20 people, $16,545 |
 | David Siffert | won New York Assembly seat | $33,500 | 12 | 12 | April 29 to May 3, 2026 | 5 people, $2,968 |
 | Amish Shah | won Arizona seat in Congress | $46,500 | 14 | 14 | April 29 to May 1, 2026 | 30 people, $7,598 |
 
@@ -31,7 +31,7 @@ The employer on each person's gifts of these days. What every single gift prints
 ## What stands out
 
 - **Five of the twelve list somebody else:** Google, the AI Futures Project, Coefficient Giving, an AI safety group, and one is self-employed.
-- **Of the 51 people named as giving Dreher in those days, 11 list Anthropic** and at least nine more list other AI companies, AI safety groups or a grant giver.
+- **Of the 50 people named as giving Dreher in those days, 11 list Anthropic** and at least nine more list other AI companies, AI safety groups or a grant giver.
 - **Ten of the twelve gave the PAC of Manny Rutinel, who ran for Congress in Colorado, $5,000 each by the end of June,** two of them by April 29. On that day, the first day of these gifts to Shah, the PAC gave Shah $3,500, too. [The PAC's givers by day and letter](tables/rutinels_pac_by_letter.tsv).
 
 ## What happened when

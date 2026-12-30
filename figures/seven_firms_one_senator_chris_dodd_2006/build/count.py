@@ -29,6 +29,13 @@ for w in(f'{pe} people',f'${do:,}',f"{int(b['people']):,} people",f"${int(b['dol
 for r in f:
     v=[o for o in O if o['employer']==r['employer']]
     if v[0]['people']!=r['people'] or any(int(o['people'])>12 for o in v[1:]): stop('the other campaigns of '+r['employer'])
+T7=tab('seven_firms.tsv'); B7=tab('seven_firms_by_week.tsv'); O7={r['what']:int(r['count']) for r in tab('the_two_periods.tsv')}
+for r in T7:
+    q=next(x for x in f if x['employer']==r['firm'])
+    if (r['people_nov8_dec31_2006'],r['dollars_nov8_dec31_2006'])!=(q['people'],q['dollars']): stop('the first picture: '+r['firm'])
+# one person stands at two firms in 2003 and 2004
+if (sum(int(r['people_2003_04']) for r in T7)-1,sum(int(r['dollars_2003_04']) for r in T7))!=(O7['people_2003_04'],O7['dollars_2003_04']) or (pe,do)!=(O7['people'],O7['dollars']): stop('the two periods')
+if f"{O7['people_2003_04']} people" not in page or f"${O7['dollars_2003_04']:,}" not in page: stop('2003 and 2004 on the page')
 for l in (E/'MANIFEST.sha256').read_text().split('\n'):
     if l:
         h,n=l.split('  ',1)
@@ -38,5 +45,7 @@ if '--no-picture' not in sys.argv:
     with tempfile.TemporaryDirectory() as d:
         r=subprocess.run([sys.executable,'-IB',str(E/'build/draw_card.py'),d+'/x.png'],capture_output=True,text=True)
         if r.returncode: stop('the picture: '+r.stderr[-300:])
-        if ImageChops.difference(Image.open(d+'/x.png').convert('RGB'),Image.open(E/'CARD.png').convert('RGB')).getbbox(): stop('the picture is another one')
+        if ImageChops.difference(Image.open(d+'/x.png').convert('RGB'),Image.open(E/'CARD_2.png').convert('RGB')).getbbox(): stop('the picture is another one')
+        r=subprocess.run([sys.executable,'-IB',str(E/'build/draw_first.py'),d+'/y.png'],capture_output=True,text=True)
+        if r.returncode or ImageChops.difference(Image.open(d+'/y.png').convert('RGB'),Image.open(E/'CARD.png').convert('RGB')).getbbox(): stop('the first picture is another one')
 print(len(G),'gifts,',len(R),'employers,',f'${do:,} from the seven'); print('count: PASS')

@@ -5,7 +5,7 @@ Table, other counts	tables/other_counts.tsv	other_counts.tsv	2026-12-29	dfb571f8
 Table, siffert until primary day	tables/siffert_until_primary_day.tsv	siffert_until_primary_day.tsv	2026-12-29	925c7b5ae2d143982df40e5ad7870315a3f4c3a8785eb6a925835698e0a8faa0
 Table, the 36 gifts	tables/the_36_gifts.tsv	the_36_gifts.tsv	2026-12-29	acfcb2bfe6619d8ee8f4d72067f812dfaabc18e56be1ef9f0e1a7f7fcb889ef0
 Table, the employer test	tables/the_employer_test.tsv	the_employer_test.tsv	2026-12-29	8dbf0041f76ee7299962ffb46d2686a0a9790d73f4b310b0e62477f6f1b75096
-Table, the sums	tables/the_sums.tsv	the_sums.tsv	2026-12-29	3bbd0a62f05304f4bcb05bf4e89eb019eeb2c384f8905a7248e6c6dcca3593bd
+Table, the sums	tables/the_sums.tsv	the_sums.tsv	2026-12-29	e388cc636e00bf0a482f0e55e82b72263673ae61330ffb69182ff1ff2447a70f
 Table, the three candidates	tables/the_three_candidates.tsv	the_three_candidates.tsv	2026-12-29	20321695263cf05b1dd15880f278f74ceb3b019c58d58b2260a9c131ce47b131
 Table, the words	tables/the_words.tsv	the_words.tsv	2026-12-29	835b7d6f43b7ba48e8e573eb86390fabb65182450de6f1479e24c8fd359ac55b
 Table, the words left out	tables/the_words_left_out.tsv	the_words_left_out.tsv	2026-12-29	078596122cb6fe66576512f8f2989df750ee9cfb8d0ec8cc26dd046cf722dd61
@@ -32,4 +32,4 @@ The employer test, first way	tables/the_employer_test.tsv	employer_test_named_wa
 The employer test, second way	tables/the_employer_test.tsv	employer_test_named_way2.txt	2026-12-29	563fac1f1de0683e6f43cb793d40b1829c292d344dc34b49f7bd35ea349dcf19
 The employer test, people without an employer	tables/the_words_left_out.tsv	employer_test_no_job.txt	2026-12-29	7ebba61778b534ce3cc12558a32ad6cb4cfa0957b38ce77ffd99b6b81306b30e
 New York lobbying register, two reports	https://data.ny.gov/d/t9kf-dqbc	lobby_reports_naming_siffert.tsv	2026-12-29	fa5602cdf070a5c7d96c3c0b4c3ecb7224c075748b5ee34966eb845449f167e2
-Table, the 27 people and their employers	tables/the_27_people_and_their_employers.tsv	the_27_people_and_their_employers.tsv	2026-12-30	9ea29929563c584840de3a6be04bd78061c5da5b5fd08421a1ce42bc8f85d75e
+Table, the 27 people and their employers	tables/the_27_people_and_their_employers.tsv	the_27_people_and_their_employers.tsv	2026-12-30	00f26c055709f656be49cc36909919e07d1148c843d99e342a17de46f6988961

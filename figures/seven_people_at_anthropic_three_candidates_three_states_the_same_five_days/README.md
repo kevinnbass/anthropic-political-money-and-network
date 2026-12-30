@@ -4,7 +4,7 @@
 
 **Twelve people. Three states. Five don't list Anthropic.** The twelve people who gave to all three, with the five who don't list Anthropic, and 15 more who gave to Will Dreher in the same days. The letters A to L are those of this page. [The map with every gift, its tables and its limits](map/README.md).
 
-Tables that came with the map: [the 27 people on the map and the employer each one lists, with the count of all 51 at Dreher](tables/the_27_people_and_their_employers.tsv).
+Tables that came with the map: [the 27 people on the map and the employer each one lists, with the count of all 50 at Dreher](tables/the_27_people_and_their_employers.tsv).
 
 ![A time line with three rows, David Siffert, Amish Shah and Will Dreher, and one lettered dot for each of 36 gifts from April 28 to May 3, 2026. Seven rust letters, A to G, list Anthropic, five gray ones, H to L, don’t; all stand in every row. Below, the test of 154,888 named employers with the 159 people who list no job, ten of the twelve letters on October 20, 2025, the official count of Siffert’s primary and The Village View on Siffert and New York’s AI law.](CARD.png)
 
@@ -16,7 +16,7 @@ From April 29 to May 3, 2026 seven people who list Anthropic as their employer e
 | --- | ---: | ---: | ---: | ---: |
 | The seven who list Anthropic | $21,000 | $24,500 | $15,600 | $61,100 |
 | All twelve | $33,500 | $39,500 | $27,600 | $100,600 |
-| Everybody named as giving from April 28 to May 3 | 17 people | 53 people | 51 people | |
+| Everybody named as giving from April 28 to May 3 | 17 people | 53 people | 50 people | |
 
 [Every gift by day and letter](tables/the_36_gifts.tsv) · [The sums](tables/the_sums.tsv). The five list Google, AI Futures Project, Coefficient Giving, an AI safety group and self-employed. One of the seven gave Dreher $1,200 in these days and $1,200 more on August 29, which isn’t in the sums.
 
