@@ -1,6 +1,6 @@
 # Six people at Anthropic gave $372,000. Six others later gave $535,000.
 
-![The candidate said no to Anthropic employees. Then six others gave $535,000. Bars. People who list Anthropic: until August 3, 2026 six people gave $372,000, the last gift came in May; after August 3 nobody. The others around them: until August 3 nine people gave $302,600, after August 3 six people gave $535,000. On August 3 the Anchorage Press quoted the candidate: "I think I'm going to avoid support from any other Anthropic employees". After that day 7,438 others gave $3,142,974. The six at Anthropic had last given in May.](CARD.png)
+![He said no to more Anthropic employees. Then six others gave $535,000. Two lines that climb, February to November 2026, gift by gift. Red, six people who list Anthropic: $372,000, the last gift on May 7, a broken line from there on. Blue, the 13 others on this list: $302,600 until August 3, $837,600 in the end. An upright line marks August 3, when the Anchorage Press printed the candidate's words: "I think I'm going to avoid support from any other Anthropic employees." Three days later one person gave $85,000.](CARD.png)
 
 [The picture in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 

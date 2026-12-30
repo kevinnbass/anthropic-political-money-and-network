@@ -18,6 +18,10 @@ t=f"{sum(s.values()):,.2f}".replace('.00','')
 if f'${t}' not in page: stop('the sum of all dots isn\'t on the page: $'+t)
 a=sum(p['employer_on_the_latest_gifts'].lower().startswith('anthropic') for p in P)
 if f'{len(P)-TWICE} people, {a} of them list' not in page: stop('the number of people')
+L={p['person'] for p in P if p['group']=='Anthropic'}; F=lambda a,after: sum(float(g['dollars']) for g in G if (g['person'] in L)==a and (g['day']>'2026-08-03')==after); alt=(E/'ALT.txt').read_text()
+for w,v in (('six who list Anthropic',F(True,False)),('13 others until August 3',F(False,False)),('13 others in the end',F(False,False)+F(False,True)),('six others after August 3',F(False,True))):
+    if f'${v:,.0f}' not in alt: stop('ALT.txt has another sum for the '+w)
+if F(True,True): stop('a gift from Anthropic after August 3')
 for l in (E/'MANIFEST.sha256').read_text().split('\n'):
     if l:
         h,f=l.split('  ',1)

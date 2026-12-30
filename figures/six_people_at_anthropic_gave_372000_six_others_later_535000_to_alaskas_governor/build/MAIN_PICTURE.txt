@@ -1,1 +1,1 @@
-CARD.png is the comparison (build/draw_second.py), CARD_2.png is the map (build/map.py).
+CARD.png is the time line with two lines (build/draw_second.py), CARD_2.png is the map (build/map.py).
