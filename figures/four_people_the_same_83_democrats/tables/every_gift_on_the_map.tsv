@@ -1,0 +1,72 @@
+day	person	employer_as_printed	receiver	dollars	report
+2025-01-27	D	Jane Street Capital	Manny Rutinel	6600	1886793
+2025-01-28	B	Model Evaluation Threat Research	Manny Rutinel	6600	1886793
+2025-06-25	C	XYZ Venture Capital	Manny Rutinel	7000	1903273
+2025-10-20	B	[the giver's own name]	Alex Bores	7000	1958064
+2025-10-20	C	XYZ Venture Capital	Alex Bores	7000	1958064
+2025-10-20	D	Jane Street	Alex Bores	7000	1958064
+2025-10-22	B	Model Evaluation Threat Research	Scott Wiener	7000	2010862
+2025-10-22	C	Age Bold	Scott Wiener	7000	2010862
+2025-10-22	D	Jane Street	Scott Wiener	7000	2010862
+2026-03-31	A	Anthropic	Scott Wiener	7000	2010863
+2026-03-31	A	Anthropic	Alex Bores	7000	1967248
+2026-03-31	A	Anthropic	Manny Rutinel	3500	1966670
+2026-05-11	C	Not Employed	Mallory McMorrow	7000	1996944
+2026-05-17	B	Trajectory Labs	Jon Ossoff	20000	1996950
+2026-05-17	C	Not Employed	Jon Ossoff	20000	1996950
+2026-05-17	C	Not Employed	Brad Lander	3500	2019643
+2026-05-18	A	Anthropic	Jon Ossoff	20000	1996950
+2026-05-22	B	[the giver's own name]	Brad Lander	3500	2019643
+2026-05-25	A	Anthropic	Brad Lander	3500	2019643
+2026-05-26	D	Jane Street	Brad Lander	3500	2019643
+2026-06-02	A	Anthropic, PBC	Mallory McMorrow	7000	1996944
+2026-06-02	D	Jane Street Capital	Mallory McMorrow	7000	1996944
+2026-06-03	B	Trajectory Labs	Mallory McMorrow	7000	1996944
+2026-06-07	A	Anthropic PBC	Manny Rutinel	3500	1985081
+2026-07-23	B	Trajectory Labs PBC	Jon Ossoff	12000	2027182
+2026-07-23	C	Not Employed	Peggy Flanagan	7000	2026364
+2026-07-30	A	Anthropic	Peggy Flanagan	3500	2026364
+2026-07-30	B	Trajectory Labs PBC	Peggy Flanagan	3500	2026364
+2026-07-30	D	Jane Street	Peggy Flanagan	3500	2026364
+2026-08-08	A	Anthropic	James Talarico	3500	2027782
+2026-08-08	C	Not Employed	James Talarico	3500	2027782
+2026-08-08	A	Anthropic	Roy Cooper	3500	2025350
+2026-08-08	C	Not Employed	Roy Cooper	3500	2025350
+2026-08-08	A	Anthropic	Chris Pappas	3500	2010001
+2026-08-08	C	Not-Employed	Chris Pappas	3500	2010001
+2026-08-11	D	Jane Street Capital	James Talarico	3500	2027782
+2026-08-11	D	Jane Street Capital	Roy Cooper	3500	2025350
+2026-08-12	B	Trajectory Labs	James Talarico	3500	2027782
+2026-08-12	B	Trajectory Labs	Roy Cooper	3500	2025350
+2026-08-13	A	Anthropic	Daniel Biss	3500	2025731
+2026-08-14	C	Self-Employed	Daniel Biss	3500	2025731
+2026-08-15	B	Trajectory Labs Pbc	Daniel Biss	3500	2025731
+2026-08-18	D	Jane Street	Daniel Biss	3500	2025731
+2026-08-21	A	Anthropic	Greg Casar	3500	2022695
+2026-08-21	C	Not Employed	Greg Casar	3500	2022695
+2026-08-21	D	Jane Street	Greg Casar	3500	2022695
+2026-08-22	B	Trajectory Labs PBC	Greg Casar	3500	2022695
+2026-08-25	D	Jane Street	Brad Lander	3500	2026847
+2026-09-01	A	Anthropic	Adam Schiff	3500	2026014
+2026-09-01	B	Trajectory Labs PBC	Adam Schiff	3500	2026014
+2026-09-01	A	Anthropic	Peggy Flanagan	3500	2026364
+2026-09-01	B	Trajectory Labs PBC	Peggy Flanagan	3500	2026364
+2026-09-01	A	Anthropic	Josh Turek	3500	2027547
+2026-09-01	B	Trajectory Labs PBC	Josh Turek	3500	2027547
+2026-09-01	A	Anthropic	Troy Jackson	3500	2026344
+2026-09-01	B	Trajectory Labs PBC	Troy Jackson	3500	2026344
+2026-09-02	C	Not Employed	Adam Schiff	3500	2026014
+2026-09-02	D	Jane Street	Adam Schiff	3500	2026014
+2026-09-02	D	Jane Street	Peggy Flanagan	3500	2026364
+2026-09-02	C	Not Employed	Josh Turek	3500	2027547
+2026-09-02	D	Jane Street	Josh Turek	3500	2027547
+2026-09-02	C	Not Employed	Troy Jackson	3500	2026344
+2026-09-02	D	Jane Street	Troy Jackson	3500	2026344
+2026-09-19	D	Jane Street Capital	Jon Ossoff	3500	2026660
+2026-09-24	B	Trajectory Labs PBC	Chris Pappas	3500	2027053
+2026-09-25	A	Anthropic PBC	Jon Ossoff	13500	2027182
+2026-09-28	D	Jane Street Capital	Chris Pappas	3500	2027053
+2026-11-13	A	Anthropic	The same 83 campaigns	581000	2053516
+2026-11-13	B	Not Employed; Trajectory Labs	The same 83 campaigns	83000	2053516
+2026-11-13	C	Not Employed	The same 83 campaigns	83000	2053516
+2026-11-16	D	Jane Street Capital	The same 83 campaigns	83000	2053516
