@@ -12,6 +12,7 @@ from PIL import Image, ImageChops
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import draw_card
+import draw_grid
 ROOT = Path(__file__).resolve().parent.parent
 FIVE = ('Brett Guthrie', 'Shelley Moore Capito', 'Jay Obernolte', 'Pete Ricketts', 'Brian Mast')
 
@@ -34,6 +35,43 @@ def rows(p):
         return list(csv.DictReader(f, delimiter='\t', quoting=csv.QUOTE_NONE))
 
 
+# what the grid has to print: receiver, then day and dollars of A, B, C and W. Typed in after a look at the reports.
+GRID = {
+    'Brett Guthrie': (('05-03', 7000), ('05-01', 7000), ('05-01', 7000), ('04-13', 7231.40)),
+    'Jay Obernolte': (('05-01', 7000), ('05-01', 7000), ('05-01', 7000), ('04-10', 7000)),
+    'Brian Mast': (('05-04', 7000), ('05-01', 7000), ('05-01', 7000), ('04-16', 7000)),
+    'Pete Ricketts': (('05-04', 7000), ('05-01', 7000), ('05-01', 7000), ('04-22', 7000)),
+    'Shelley Moore Capito': (('05-02', 7000), ('05-11', 7000), ('05-02', 7000), ('04-12', 7000)),
+    'Mike Rounds': (('06-01', 7000), ('05-19', 7000), ('05-18', 7000), ('05-18', 7000))}
+
+
+def grid(page, limits, alt):
+    """every field of the grid against both tables of the gifts, the list above and the picture in words"""
+    N = draw_grid.numbers()
+    need([r[0] for r in N['who']] == list(GRID) and len(N['field']) == 24, 'grid: the six rows')
+    for table, to in ((ROOT/'map/tables/every_gift_on_the_map.tsv', 'receiver'), (ROOT/'tables/every_gift_to_the_six.tsv', 'to')):
+        T = rows(table)
+        for n, line in GRID.items():
+            for p, (day, dollars) in zip('ABCW', line):
+                g = [(r['day'], float(r['dollars'])) for r in T if r['person'] == p and r[to] == n]
+                need(g == [('2026-'+day, dollars)] and N['field'][n, p] == g[0], f'grid: {p} to {n} in {table.name}')
+                need({r['employer_as_printed'].lower() for r in T if r['person'] == p} == {'anrok' if p == 'W' else 'anthropic'}, 'grid: the employer of '+p)
+    need(N['firm'] == {'A': 'Anthropic', 'B': 'Anthropic', 'C': 'Anthropic', 'W': 'Anrok'}, 'grid: the employers')
+    for n, line in GRID.items():
+        words = ', '.join(f"{p} {draw_grid.usd(m)} on {draw_grid.date('2026-'+d)}" for p, (d, m) in zip('ABCW', line))
+        need(any(s.startswith(n+' (') and s.endswith(': '+words+'.') for s in alt.splitlines()), 'grid: ALT.txt, '+n)
+    need(N['count'] == {'1': 1560, '2': 21, '3': 8, '4': 0, '5': 1, '6': 4, 'at least one': 1594}, 'grid: how many of the six')
+    M = rows(ROOT/'map/tables/every_gift_on_the_map.tsv')
+    for r in rows(ROOT/'map/tables/who_got_it.tsv'):
+        g = [x for x in M if x['receiver'] == r['receiver']]
+        need(len({x['person'] for x in g}) == int(r['people']) and (min(x['day'] for x in g), max(x['day'] for x in g)) == (r['first_day'], r['last_day']), 'grid: people or days of '+r['receiver'])
+    need('1,594 people' in page and page.index('](CARD_2.png)') < page.index('](map/CARD.png)') < page.index('](CARD.png)'), 'the order of the pictures on the page')
+    need((len(M), len({x['person'] for x in M})) == (53, 22) and '29 more gifts from 18 more people' in limits, 'what the grid leaves out')
+    with Image.open(ROOT/'CARD_2.png') as saved:
+        im = draw_grid.draw()
+        need(saved.size == im.size and ImageChops.difference(saved.convert('RGB'), im).getbbox() is None, 'Image differs: CARD_2.png')
+
+
 def check(args):
     G, K, E, V, R, D, S6 = [draw_card.table(n) for n in ('every_gift_to_the_five', 'how_many_of_the_five_a_person_gave_to_in_may', 'the_acts_and_the_primaries', 'the_gavels', 'the_reports', 'democratic_committees_may_1_to_11', 'mike_rounds_by_june_1')]
     M = draw_card.money
@@ -53,8 +91,9 @@ def check(args):
     need(sum(int(r['dollars_from_people_who_list_Anthropic']) for r in D) == 160000, 'the Democratic committees')
     need({r['person']: (r['day'], float(r['dollars'])) for r in S6 if r['person'] in 'ABCD'} == {'C': ('2026-05-18', 7000), 'B': ('2026-05-19', 7000), 'A': ('2026-06-01', 7000), 'D': ('2026-06-01', 1000)} and M(S6) == 61600, 'Mike Rounds')
     need(set(G[0]) == {'day', 'person', 'lawmaker', 'paid_to', 'dollars', 'already_taken_off_because_paid_back'}, 'a column too many in the gift table')
-    page, limits = [(ROOT/n).read_text(encoding='utf-8') for n in ('README.md', 'LIMITS.md')]
-    need(page.startswith('# Three people at Anthropic. The same five Republicans. $7,000 each time.\n') and len((ROOT/'ALT.txt').read_text(encoding='utf-8')) < 1000, 'headline or ALT')
+    page, limits, alt = [(ROOT/n).read_text(encoding='utf-8') for n in ('README.md', 'LIMITS.md', 'ALT.txt')]
+    grid(page, limits, alt)
+    need(page.startswith('# Three people at Anthropic. The same five Republicans. $7,000 each time.\n') and len(alt.split('The first card (CARD.png). ')[1]) < 1000, 'headline or ALT')
     need('docquery' not in page+limits and not any(r['report'] in page+limits for r in R), 'a single report on the page')
     for s in ('$105,000', '$59,787', '$150,500', '$276,883', '$487,170', '973', '$63,000', '$136,000', '$160,000', '$54,600', '25 people', 'May 12', 'May 19', 'June 2', '17 Democratic', 'Mike Rounds, a Republican from South Dakota, $7,000')+tuple(f'${M(r for r in G if r["lawmaker"] == n):,.0f}' for n in FIVE):
         need(s in page, 'not on the page: '+s)
@@ -116,7 +155,7 @@ def check(args):
     for line in (ROOT/'MANIFEST.sha256').read_text().splitlines():
         a, n = line.split('  ', 1)
         need(digest(ROOT/n) == a, n)
-    print('Card, previews and manifest match.')
+    print('24 fields of the grid, both cards, previews and manifest match.')
     print('count: PASS')
 
 

@@ -1,16 +1,24 @@
 # Three people at Anthropic. The same five Republicans. $7,000 each time.
 
+![A grid of four people by six Republicans. Every field is full: $7,000 in 23 of the 24 and $7,231.40 in one, each with its day in 2026. A, B and C list Anthropic, W lists Anrok. Below: of 1,594 people who gave to at least one of the six, 1,560 gave to one and four gave to all six.](CARD_2.png)
+
+**Only four people gave to all six Republicans. Three list Anthropic.** From April 10 to June 1, 2026 the reports name 1,594 people who gave to at least one of these six, and 1,560 of them gave to only one. We picked the six after we had seen the gifts, so the count shows how rare the match is and doesn't show who chose. [What the grid leaves out](LIMITS.md).
+
+## The map with the other givers
+
 ![Four people, the same six Republicans, $7,000 each. Three list Anthropic. One row a politician, one letter a person, one dot a gift, by day.](map/CARD.png)
 
-**Four people, the same six Republicans, $7,000 each. Three list Anthropic.** The three, and a fourth person who doesn't list Anthropic and gave to the same six Republicans. Persons who stand on this page already keep their letters. [The map with every gift, its tables and its limits](map/README.md).
+**Four people, the same six Republicans, $7,000 each. Three list Anthropic.** The map adds 18 more people to the four of the grid. Persons who stand on this page already keep their letters. [The map with every gift, its tables and its limits](map/README.md).
 
 Tables that came with the map: [every gift to the six from the 13 people who list Anthropic and nine who don't](tables/every_gift_to_the_six.tsv) · [how many of the six a person gave to, everybody](tables/how_many_of_the_six_a_person_gave_to.tsv).
 
+## The first card: three people, five Republicans, 11 days
+
 ![A time line with five rows, one for each lawmaker, lettered dots for the gifts from people who list Anthropic, a sixth row for Mike Rounds and three small charts.](CARD.png)
 
-[The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
+[The pictures in words](ALT.txt) · [What this page does not show](LIMITS.md) · this card at [390 px](preview390.png), [430 px](preview430.png) and [1000 px](preview1000.png)
 
-From May 1 to 11, 2026 three people who list Anthropic as their employer each gave $7,000 to the same five Republicans in Congress. **That is $35,000 a person and $105,000 together.** Nine of the 15 gifts, $63,000, carry the first of May. A fourth person gave $7,000 to four of the five by May 31.
+From May 1 to 11, 2026 three people who list Anthropic as their employer each gave $7,000 to the same five Republicans in Congress. **That is $35,000 a person and $105,000 together.** Nine of the 15 gifts, $63,000, carry the first of May. Another person who lists Anthropic, D on the card and on the map, gave $7,000 to four of the five by May 31.
 
 **Two facts belong right beside it.** By June 1 all three had also given Senator Mike Rounds, a Republican from South Dakota, $7,000. And from May 1 to 11 other people at Anthropic gave $160,000 to 17 Democratic committees. That is more than the $136,000 that the five got in these days from everybody who lists Anthropic.
 

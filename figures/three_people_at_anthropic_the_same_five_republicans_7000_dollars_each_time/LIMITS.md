@@ -1,5 +1,23 @@
 # What this page does not show
 
+## The grid of four people and six Republicans
+
+**The other givers on the map.** The grid shows 24 gifts of four people. [The map](map/README.md) has 29 more gifts from 18 more people: ten who list Anthropic and eight who don't. D, who lists Anthropic, gave to five of the six, but only $1,000 to Rounds and nothing to Ricketts. K, who lists Anthropic, too, gave to Mast alone, $15,000.
+
+**How the six were picked.** We picked them, and the days from April 10 to June 1, after we had seen the gifts of these people. That four people match on all six is a fact of the reports. It is no test that was fixed beforehand, and the grid isn't everything that they gave: B gave Ricketts $5,000 more on June 22, and the three at Anthropic gave to other Republicans, too.
+
+**One field isn't $7,000.** W gave $7,231.40 to Brett Guthrie's joint fund. The grid prints it.
+
+**What was paid back.** At Obernolte W and C each gave $287.11 above the $7,000 and got it back. The grid prints $7,000.
+
+**Gifts in two lines.** In nine of the 24 fields the report has two lines of $3,500 on the same day: all four at Obernolte, all four at Rounds, and W at Mast. The grid shows the sum.
+
+**Who counts as one of the 1,594.** Everybody whom a report names with a gift to one of the six, matched by last and first name. After refunds it is 1,592, and still four gave to all six. If the ZIP code has to match, too, one of the four falls into two people, because one report prints another address, and then only three gave to all six. Small givers whom the reports don't name are missing.
+
+**Acts and primaries.** The days of the bills and the primaries aren't on the grid. Obernolte filed the bill in July, after the gifts. Ricketts signed on to the chip bill on April 30, after W's gift and before the other three. Five of the six had primaries from May 12 to June 2, and that can explain the days. No record ties a gift to a bill.
+
+## The whole page
+
 **That somebody organized it.** The page shows that the same people gave to the same lawmakers in the same days. It doesn’t show a list, a request or an organizer.
 
 **That a gift has to do with an act.** Gifts, acts and primaries stand side by side by day. No record ties one to the other, and none shows that a lawmaker knew of a gift when a bill was filed.
