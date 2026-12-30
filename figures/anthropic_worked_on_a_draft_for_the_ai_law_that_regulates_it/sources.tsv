@@ -1,0 +1,44 @@
+paper	address	file	day	sha256
+Table, ten versions of the bill	tables/ten_versions_of_the_bill.tsv	ten_versions_of_the_bill.tsv	2026-12-29	d3d4770ae0a527a283bb73034b2852a6b451408183f6ca2c309a1274e0d620c7
+Table, the 18 points	tables/the_18_points.tsv	the_18_points.tsv	2026-12-29	19cb55694bdcdeea5dbf132e762538eb9162b6813ae52d4e4168befbac0ba475
+Table, the older bill	tables/the_older_bill.tsv	the_older_bill.tsv	2026-12-29	c806cebcb39f18a4f606a966cf5fd177779884a2651ce36a7085acb5a628598f
+Table, the words	tables/the_words.tsv	the_words.tsv	2026-12-29	36e168ec274cc7dc1ffec768582944075ccef11105736c0a2960b79bc316a398
+Anthropic, Proposed Frontier Model Transparency Framework, PDF	https://assets.claude.com/19cc4bf9eb6a94f9762ac67368f3322cf82b09fe.pdf	framework.pdf	2025-07-07	4020e85931c1a2f22f720d56416d2dcc99e112ced7d21272777d7ea2eeb83c66
+The same as text	https://assets.claude.com/19cc4bf9eb6a94f9762ac67368f3322cf82b09fe.pdf	framework.txt	2025-07-07	f8461a177d852a87e8cdc2a172919ffcb944b7b3c1e7cc97f349f157b17b61f6
+SB 53, version of 2025-01-07, out of the bulk file	https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip	sb53_2025-01-07.txt	2025-01-07	c84ee5983cfaaac80daa440bcf60cad5fb11fb8524a3b1c17cab71cc5b07416e
+SB 53, version of 2025-02-27, out of the bulk file	https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip	sb53_2025-02-27.txt	2025-02-27	6ef703013477b2268efc62fc514d294327e739ef216696273f7bc173037ee153
+SB 53, version of 2025-03-27, out of the bulk file	https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip	sb53_2025-03-27.txt	2025-03-27	09fa4a31e45446292330e3063544ae3d12539e1a74c926f798984c817cf7b724
+SB 53, version of 2025-05-23, out of the bulk file	https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip	sb53_2025-05-23.txt	2025-05-23	b7df56868fb2854944a12293c2d851395d0ed50be0904dad283398b61b29b117
+SB 53, version of 2025-07-08, out of the bulk file	https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip	sb53_2025-07-08.txt	2025-07-08	1133d5a4d44d6628b77f05221bac91a5abe846d0e23cafd033a966dada94ca89
+SB 53, version of 2025-07-17, out of the bulk file	https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip	sb53_2025-07-17.txt	2025-07-17	2439ef6b3a9a455632082ebb86be991f6884c1f821d3ed47b013b0d3e34ca558
+SB 53, version of 2025-09-02, out of the bulk file	https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip	sb53_2025-09-02.txt	2025-09-02	42fe67546f3611559b902399e20b4ee098d956e5c7c209617e312b75535c4f6c
+SB 53, version of 2025-09-05, out of the bulk file	https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip	sb53_2025-09-05.txt	2025-09-05	4e11766ff8a4e6b0ea817ebeddad8114e79fa57caa1e7da1c3ed02c6afeb8180
+SB 53, version of 2025-09-17, out of the bulk file	https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip	sb53_2025-09-17.txt	2025-09-17	4e11766ff8a4e6b0ea817ebeddad8114e79fa57caa1e7da1c3ed02c6afeb8180
+SB 53, version of 2025-09-29, out of the bulk file	https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip	sb53_2025-09-29.txt	2025-09-29	4e11766ff8a4e6b0ea817ebeddad8114e79fa57caa1e7da1c3ed02c6afeb8180
+SB 53, version of 2025-01-07, official file	https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip	sb53_2025-01-07.xml	2025-01-07	350e1208a0da2909e6a930f9773887960d82b6a5ef5409dec922cc7e9155f2ff
+SB 53, version of 2025-02-27, official file	https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip	sb53_2025-02-27.xml	2025-02-27	e7e6a11526c21457ace4c1c658242668089f2a808a239825663b4cc052cd670d
+SB 53, version of 2025-03-27, official file	https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip	sb53_2025-03-27.xml	2025-03-27	2f76d7a9b411e488e6cc7ea487ce690ceb0d7f4ac212149a1b7f9ccd44fec562
+SB 53, version of 2025-05-23, official file	https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip	sb53_2025-05-23.xml	2025-05-23	fa2f70049c2ccbd7b8a15dd193f400b4d580501da005b909c4765e96173a47e5
+SB 53, version of 2025-07-08, official file	https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip	sb53_2025-07-08.xml	2025-07-08	d143c5f5977b511425652b7c5647daa8ebf27dd6b87f90d76005272b5f055a36
+SB 53, version of 2025-07-17, official file	https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip	sb53_2025-07-17.xml	2025-07-17	acd26ae1b81bdb3143e6160b1b73a4f0b460a385c8b1f6b5a1b81cf61b47c273
+SB 53, version of 2025-09-02, official file	https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip	sb53_2025-09-02.xml	2025-09-02	b28b48ef5b53090b534ccf3f843a5cd8690eb0cc3c7ca39180d127befc98184e
+SB 53, version of 2025-09-05, official file	https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip	sb53_2025-09-05.xml	2025-09-05	92da975d3d7d81b904145a9ec4745a94699f12b2ac86e91c166d9edd5bddcd20
+SB 53, version of 2025-09-17, official file	https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip	sb53_2025-09-17.xml	2025-09-17	50705479d5b2f975095c8e49f4a2a580300f2af984e968f7dbd483f09ae468cd
+SB 53, version of 2025-09-29, official file	https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip	sb53_2025-09-29.xml	2025-09-29	20c44f4865db314fae2747d998189d47e70bf4cafb4add7be2294d0a73562b3c
+SB 1047, version of 2024-07-03	https://downloads.leginfo.legislature.ca.gov/pubinfo_2023.zip	sb1047_2024-07-03.txt	2024-07-03	8ff7d861efef614e6964dad49404a040cea883ebed2ddbd4da97b94f5cc98095
+SB 1047, version of 2024-08-19	https://downloads.leginfo.legislature.ca.gov/pubinfo_2023.zip	sb1047_2024-08-19.txt	2024-08-19	d11f180156bf03f95f04af1591999572626f2382aaea5c16dcccd199e499b326
+SB 1047, version of 2024-09-03	https://downloads.leginfo.legislature.ca.gov/pubinfo_2023.zip	sb1047_2024-09-03.txt	2024-09-03	d339f83b452fa24367510c8558d685c5adebc6eafed1dfb0e96fcdbf3abe2651
+SB 1047, version of 2024-07-03, official file	https://downloads.leginfo.legislature.ca.gov/pubinfo_2023.zip	sb1047_2024-07-03.xml	2024-07-03	015833569109899a03ac7dbbcf3153fdb8a0427d277439a0d46d240ae9c4bb2e
+SB 1047, version of 2024-08-19, official file	https://downloads.leginfo.legislature.ca.gov/pubinfo_2023.zip	sb1047_2024-08-19.xml	2024-08-19	fcef1fa101c524c73dfef06636f37e990a39fc38cb0af52bedda32a845573bb3
+SB 1047, version of 2024-09-03, official file	https://downloads.leginfo.legislature.ca.gov/pubinfo_2023.zip	sb1047_2024-09-03.xml	2024-09-03	c6cfb763be5b92b3868ee7e821980e63d3e8e019ef225e674ed03b4d97f7985e
+Anthropic, letter on SB 1047, page 7	https://s3.documentcloud.org/documents/25003075/sia-sb-1047-anthropic.pdf	letter_20240723_line.json	2024-07-23	01e9ed1a7bc0141b2845de3a47fed9cd600628b598112a723f38e9a081ae5122
+Anthropic, letter on SB 1047, page 6 (an SSP is the safety plan)	https://s3.documentcloud.org/documents/25003075/sia-sb-1047-anthropic.pdf	letter_20240723_asks.tsv	2024-07-23	ea91b7cab934c3adb07cba84849a3cb937079e708f098869b60b71b20fc8fcf3
+Senator Scott Wiener, author of SB 1047 and SB 53	https://sd11.senate.ca.gov/news/senator-wieners-groundbreaking-artificial-intelligence-bill-advances-assembly-floor-amendments	wiener_20240815.txt	2024-08-15	35a85d7a9bed6fe36a7e1028a090634a07685226da134ada3b2d1befff9f661d
+California Report on Frontier AI Policy, printed page 26	https://www.gov.ca.gov/wp-content/uploads/2025/06/June-17-2025-%E2%80%93-The-California-Report-on-Frontier-AI-Policy.pdf	report_20250617.txt	2025-06-17	123cb4cf50edc95ba4beb91c9b68f4c77aa43f5341d055f1eb3df0286a3d36d8
+Anthropic, page on its framework	https://www.anthropic.com/news/the-need-for-transparency-in-frontier-ai	need_for_transparency.txt	2025-07-07	1fdc16a126a92e9088d922cf1cc208e64d1ad31f0d20eda4d726f84f4c65baa1
+Assembly committee, analysis of SB 53	https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip	analysis_20250716.txt	2025-07-16	007930f276087721bff7d31b85b0fd924e447b04f7cfdd06840802d1b01f61b5
+Anthropic, page on its support	https://www.anthropic.com/news/anthropic-is-endorsing-sb-53	endorsing_sb53.txt	2025-09-08	23b8d9652cff27f7c10712d03f315f4be3b8a46af6fd3066c5a9c19134bc137c
+Assembly committee, analysis of SB 53	https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip	analysis_20250911.txt	2025-09-11	342ed72b6528f40f8202f68e49bcf22e2896fbd920ffd0c0a0939a1bfc2ee4d4
+Anthropic on Cuéllar	https://www.anthropic.com/news/tino-cuellar	tino_cuellar.txt	2026-08-04	9668f9e9eade367a8d6bdc7aa33bc68e885c71d6a2bc51dd05bf59730b76ede0
+Dario Amodei on X	https://x.com/DarioAmodei/status/2112732230124818891	amodei_x_20261020.txt	2026-10-20	81df17a76a3b7536649f8009240322019bc035a7eb5d01f007a2f4980c1740cb
+Dario Amodei on X, on SB 1047	https://x.com/DarioAmodei/status/2129813875638100084	amodei_x_20261207.txt	2026-12-06	3159a2d91c3fba1ad5a767524d8d8e3d56d05c82988dbd5ae9ab96c5fc4a91e0
