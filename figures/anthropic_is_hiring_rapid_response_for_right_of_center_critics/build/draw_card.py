@@ -61,18 +61,22 @@ def draw():
             y += size*lh
         return y
 
-    A, B, F = table('all_736_ads'), table('words_on_the_board'), table('the_five_ads')
-    n = {r['words']: int(r['ads that have them']) for r in B}
-    need(len(A) == 736 and [r['title'] for r in A if r['critics'] == 'yes'] == ['Policy Communications Manager, DC'] and n['right-of-center'] == 1 and n['left-of-center'] == 0, 'the board')
+    A, F = table('all_736_ads'), table('the_ads_read_together')
+    ads = {}
+    for r in F:
+        ads.setdefault(r['what'].split(',')[0], r)
+    need(len(A) == 736 and [r['title'] for r in A if r['critics'] == 'yes'] == ['Policy Communications Manager, DC'] and len({r['id'] for r in F}) == 8, 'the ads')
+    pay = {r['id']: [int(v.strip('$').replace(',', '')) for v in r['pay a year'].split(' to ')] for r in F}
+    total = [sum(v[k] for v in pay.values()) for k in (0, 1)]
 
-    def crop(name, x, y, width):
+    def crop(name, x, y, scale):
         y = int(y)
         with Image.open(ROOT/'build/crops'/name) as z:
             z = z.convert('RGB')
-            z = z.resize((width-46, round(z.height*(width-46)/z.width)), Image.Resampling.LANCZOS)
+            z = z.resize((round(z.width*scale), round(z.height*scale)), Image.Resampling.LANCZOS)
         h = z.height+40
-        d.rectangle((x, y, x+width, y+h), fill='#bdb6a6')
-        d.rectangle((x+3, y+3, x+width-3, y+h-3), fill=z.getpixel((2, 2)))
+        d.rectangle((x, y, RR, y+h), fill='#bdb6a6')
+        d.rectangle((x+3, y+3, RR-3, y+h-3), fill=z.getpixel((2, 2)))
         im.paste(z, (x+23, y+20))
         return y+h
 
@@ -80,48 +84,54 @@ def draw():
     t(L, 412, 'for “right-of-center critics”.', 206, 600, RUST, serif=True)
     t(L, 526, 'Policy Communications Manager, Washington. $265,000 to $295,000 a year. Up since December 4, 2026, open on December 29.', 58, 450, SEC, width=RR-L)
     d.line((L, 572, RR, 572), fill=INK, width=4)
-    t(L, 664, '1  Two tasks of that job, cut out of the ad', 66, 780)
-    y = crop('critics.png', L, 706, RR-L)
-    y = crop('voices.png', L, y+34, RR-L)
-    t(L, y+82, 'A surrogate is somebody who speaks for you. The ad doesn’t say who the voices will be.', 56, 550, SEC, width=RR-L)
-    y += 134
+    t(L, 664, '1  Three lines of that job, cut out of the ad', 66, 780)
+    with Image.open(ROOT/'build/crops/critics.png') as z:
+        k = (RR-L-46)/z.width
+    with Image.open(ROOT/'build/crops/voices.png') as z:
+        k = min(k, (RR-L-46)/z.width)
+    y = 706
+    for lab, name in (('Two of the tasks', 'critics.png'), ('', 'voices.png'), ('And what “strong candidates may also have”', 'media.png')):
+        if lab:
+            t(L, y+52, lab, 50, 600, SEC)
+            y += 74
+        y = crop(name, L, y, k)+26
+    t(L, y+56, 'A surrogate is somebody who speaks for you. The ad doesn’t say who the voices will be.', 56, 550, SEC, width=RR-L)
+    y += 104
     d.line((L, y, RR, y), fill=INK, width=4)
-    top = y
-    x, rw = 1610, RR-1610
-    t(L, y+92, '2  “Critics” are in 1 of 736 ads', 66, 780, width=1400)
-    y += 142
-    cols, step = 28, 48.5
-    k0 = [k for k, r in enumerate(A) if r['critics'] == 'yes'][0]
-    for k in range(736):
-        cx, cy = L+step*(k % cols)+step/2, y+step*(k//cols)+step/2
-        q = 24 if k == k0 else 17
-        d.ellipse((cx-q, cy-q, cx+q, cy+q), fill=RUST if k == k0 else '#b9b2a3')
-    y += round(step*27)+76
-    t(L, y, 'And they’re on the right.', 78, 600, RUST, serif=True)
-    for a, b in (('“right-of-center”', '1 ad, the same one'), ('“left-of-center”', '0')):
-        y += 74
-        t(L, y, a, 52, 700)
-        t(L+520, y, b, 52, 550, SEC)
-    low = y+40
-    y = top+92
-    d.line((1550, top+40, 1550, low), fill=RULE, width=4)
-    t(x, y, '3  Read the ads together. It’s a campaign.', 66, 780, width=rw)
-    y += 44
-    for a, job, s, m in (('The critics', 'Policy Communications Manager, DC', '“Rapid-response or war-room experience from a campaign, administration, or fast-moving corporate environment”', ''),
-                         ('The polls', 'Policy Advocacy – Political Research', '“research to test core messages, policy proposals, and campaign themes” and “rapid-response polling”', ''),
-                         ('The House', 'External Affairs, US Federal', '“run campaigns across issue areas using communications, third-party groups, political engagement, and internal and external resources”', ''),
-                         ('The states', 'State and Local Affairs Lead, Midwest', '“engagement with state legislatures, governors’ offices, attorneys general, state agencies, and local governments”', ''),
-                         ('The bill', 'Policy Development, Safety Practices', '“On a given day, you might go from talking with a researcher about how loss of control monitoring works to talking with legislative staff about how to write it into a bill.”', 'write it into a bill.”')):
-        y += 74
-        z = t(x, y, a, 58, 800, RUST)
-        t(x+z+26, y, job, 44, 500, MUTE, width=rw-z-26)
-        y = para(x, y+72, s, 60, rw, 480, lh=1.2, mark=m)-10
-        d.line((x, y-22, RR, y-22), fill=RULE, width=3) if a != 'The bill' else None
-    need(y-20 < low+40, 'right column too long: '+str(y-low))
-    y = low+30
+    t(L, y+96, '2  Eight open jobs. One campaign.', 84, 780, width=RR-L)
+    y += 150
+    x2, w1 = 1840, 1660
+    ROWS = ((('The idea', 'the idea', 'Policy Development, AI Governance', '“Develop novel policy proposals on pacing the frontier” and work on bills on “government authority to block dangerous models”', 'authority to block dangerous models”'),
+             ('The polls', 'the polls', 'Political Research', '“research to test core messages, policy proposals, and campaign themes” and “rapid-response polling”', 'campaign themes”')),
+            (('The ads', 'the ads', 'Copywriter, Policy', '“ads for newsletters read by key opinion formers”, and “plenty of room to guide the narrative around what we’re doing”', 'guide the narrative'),
+             ('The money', 'the money', 'Compliance, Political Law', '“Maintain the corporate political giving log and vetting workflow for candidate, committee, 527 and c4 contributions”', 'corporate political giving')),
+            (('The House', 'the House', 'External Affairs, US Federal', '“run campaigns across issue areas using communications, third-party groups, political engagement, and internal and external resources”', '“run campaigns'),
+             ('The states', 'the states', 'State and Local Affairs, Midwest', '“Manage the outside advisors and registered lobbyists who support Anthropic’s work in your region”', 'registered lobbyists')),
+            (('The bill', 'the bill', 'Policy Development, Safety', '“talking with a researcher about how loss of control monitoring works to talking with legislative staff about how to write it into a bill”', 'write it into a bill”'), None))
+    for row in ROWS:
+        low = y
+        for x, cell in zip((L, x2), row):
+            if cell is None:
+                t(x, y+70, 'The voices and the critics', 72, 800, RUST, width=w1)
+                para(x, y+148, 'The ad on top. All eight together pay', 66, w1, 480, lh=1.2)
+                t(x, y+262, f'${total[0]:,} to ${total[1]:,}', 104, 700, serif=True, width=w1)
+                t(x, y+326, 'a year, one person each', 50, 500, SEC)
+                low = max(low, y+356)
+                continue
+            head, key, job, s, m = cell
+            r = ads[key]
+            z = t(x, y+70, head, 72, 800, RUST)
+            t(x+z+26, y+70, job+', '+r['pay a year'].replace(' to ', '–'), 44, 500, MUTE, width=w1-z-26)
+            low = max(low, para(x, y+148, s, 66, w1, 480, lh=1.2, mark=m))
+        y = low-20
+        if row is not ROWS[-1]:
+            d.line((L, y, RR, y), fill=RULE, width=3)
+        y += 14
+    y += 20
     d.line((L, y, RR, y), fill=INK, width=4)
-    for s, wt, col in (('The ad also wants “credibility across the political spectrum”. No paper shows a voice that was prepared or paid. OpenAI looks for “credible third-party voices”, too.', 450, SEC),
-                     ('Sources: Anthropic’s job board, all 736 ads in full text, read on Dec. 29, 2026, 6:29 PM Central; the ad opened again at 6:44 PM. Every ad with its address on the page.', 450, MUTE)):
+    for s, wt, col in (('The first ad also wants “credibility across the political spectrum”. No paper shows a voice that was prepared or paid. OpenAI looks for such voices, too.', 450, SEC),
+                     ('These are eight separate ads, and reading them together is ours. The job on the money keeps the rules on giving. The safety bills would bind Anthropic, too.', 450, SEC),
+                     ('Sources: Anthropic’s job board, all 736 ads in full text, read on Dec. 29, 2026, 6:29 PM Central; the eight ads opened again until 6:59 PM. Every ad with its address on the page.', 450, MUTE)):
         y += 66
         t(L, y, s, 48, wt, col, width=RR-L)
     return im.crop((0, 0, W, int(y+56)))

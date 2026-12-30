@@ -30,14 +30,16 @@ def clean(s):
 
 
 def check(args):
-    A, B, F = [draw_card.table(n) for n in ('all_736_ads', 'words_on_the_board', 'the_five_ads')]
+    A, B, F = [draw_card.table(n) for n in ('all_736_ads', 'words_on_the_board', 'the_ads_read_together')]
     need(len(A) == 736 and len({r['id'] for r in A}) == 736, '736 ads')
     need([r['id'] for r in A if r['critics'] == 'yes'] == ['5499471008'], 'one ad with critics')
     n = {r['words']: int(r['ads that have them']) for r in B}
     need((n['critics'], n['right-of-center'], n['left-of-center'], n['White House']) == (1, 1, 0, 1), 'the words')
     page, limits = [(ROOT/k).read_text(encoding='utf-8') for k in ('README.md', 'LIMITS.md')]
     need(page.startswith('# Anthropic is hiring "rapid-response" for "right-of-center critics".\n') and len((ROOT/'ALT.txt').read_text(encoding='utf-8')) < 1000, 'headline or ALT')
-    need(all(r['words of the ad'] in page for r in F), 'the five ads')
+    need(all(r['words of the ad'] in page for r in F), 'the eight ads')
+    pay = {r['id']: [int(v.strip('$').replace(',', '')) for v in r['pay a year'].split(' to ')] for r in F}
+    need(len(pay) == 8 and [sum(v[k] for v in pay.values()) for k in (0, 1)] == [1975000, 2240000] and '$1,975,000 to $2,240,000' in page, 'the pay together')
     with (ROOT/'sources.tsv').open(encoding='utf-8', newline='') as f:
         for r in csv.DictReader(f, delimiter='\t'):
             if r['address'].startswith('tables/'):
@@ -52,6 +54,9 @@ def check(args):
         need(sum('right-of-center' in s.lower() for s in T.values()) == 1 and not sum('left-of-center' in s.lower() or 'left of center' in s.lower() for s in T.values()), 'right and left, counted again')
         for r in F:
             need(r['words of the ad'] in T[r['id']] and r['words of the ad']+'zz' not in T[r['id']], r['words of the ad'][:60])
+        for i in pay:
+            live = clean((args.papers/'live'/(i+'.html')).read_text(encoding='utf-8', errors='replace'))
+            need(all(r['words of the ad'] in live for r in F if r['id'] == i), 'the live ad '+i)
         o = clean((args.papers/'openai_ad.txt').read_text(encoding='utf-8'))
         need('identifying credible third-party voices' in o, 'OpenAI')
         need('mobilize credible messengers and allies' in clean((args.papers/'google_ad.txt').read_text(encoding='utf-8')), 'Google')

@@ -10,6 +10,8 @@
 
 **That only Anthropic does this.** OpenAI and Google have jobs of a similar kind.
 
-**That the five jobs work as one team.** They are five ads on one board. Reading them together is ours.
+**That the eight jobs work as one team.** They are eight ads on one board. Reading them together is ours. The eight ads for towns with data centers are left out: they are about building sites.
+
+**That Anthropic gave money to a candidate or a group.** One ad is for somebody who keeps the log of corporate political giving. It names no gift.
 
 One job can be advertised for several places, so 736 ads are fewer than 736 jobs.

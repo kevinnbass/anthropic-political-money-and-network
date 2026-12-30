@@ -1,6 +1,6 @@
 paper	address	file	day	sha256
 Table, all 736 ads	tables/all_736_ads.tsv	all_736_ads.tsv	2026-12-29	a78932ae8a5bf070e8e92d66bfee7c2e313bf33b5454deafd0e21d7ded97a07e
-Table, the five ads	tables/the_five_ads.tsv	the_five_ads.tsv	2026-12-29	8d79fef1aea63c921293adc42e73720030398b817efa7337d27aeb3d0e467872
+Table, the ads read together	tables/the_ads_read_together.tsv	the_ads_read_together.tsv	2026-12-29	bbd81af9a290aa4022fd3d38bc83d55c4bbd7ed965d48539cffedc4e4bdca6b2
 Table, words on the board	tables/words_on_the_board.tsv	words_on_the_board.tsv	2026-12-29	b6098d78cdbf2942ce2c5b9b1cc961eaa915db38b581d9ee9481956070900502
 Anthropic, the ad, opened at 6:44 PM Central	https://job-boards.greenhouse.io/anthropic/jobs/5499471008	ad_live_supervisor.html	2026-12-29	207bc92982a5761d2e2822f283cdaeab6955c9fc3a5f49c92060b4460de1fe42
 Anthropic, print of the ad, 6:40 PM Central	https://job-boards.greenhouse.io/anthropic/jobs/5499471008	ad_policy_communications_dc_print.pdf	2026-12-29	38af38d5690ef271edaeb3e6555d30ef45bf534e0d1e6cff207d749845b99323
@@ -9,5 +9,13 @@ Anthropic, Political Research	https://job-boards.greenhouse.io/anthropic/jobs/54
 Anthropic, US Federal	https://job-boards.greenhouse.io/anthropic/jobs/5498556008	ad_us_federal_live.txt	2026-12-29	a103b71564c30d268179d296bc655eb2b1d01dd1dd01800d1fc35617698d3590
 Anthropic, Midwest	https://job-boards.greenhouse.io/anthropic/jobs/5435343008	ad_midwest.txt	2026-12-29	dccee6815403f228b62dec7cf5bcb49c4c20b5c70ea95c05a643bec8b779a03b
 Anthropic, Safety Practices & Standards	https://job-boards.greenhouse.io/anthropic/jobs/5511630008	ad_safety_practices.txt	2026-12-29	98c2698c4970d1f41aa37a555dac4768416a9270d1fd825edb68518d307b17fb
+Anthropic, live at 6:59 PM Central	https://job-boards.greenhouse.io/anthropic/jobs/5499471008	live/5499471008.html	2026-12-29	207bc92982a5761d2e2822f283cdaeab6955c9fc3a5f49c92060b4460de1fe42
+Anthropic, live at 6:59 PM Central	https://job-boards.greenhouse.io/anthropic/jobs/5499863008	live/5499863008.html	2026-12-29	fabdfc7765840d9f440fae43e81eb15037bed65006810c503be56750e98d8b1b
+Anthropic, live at 6:59 PM Central	https://job-boards.greenhouse.io/anthropic/jobs/5435471008	live/5435471008.html	2026-12-29	fbd18ec37941f1f67bd79ad64d869cea6a63a2df7c6eb1a172c3eaee179345c2
+Anthropic, live at 6:59 PM Central	https://job-boards.greenhouse.io/anthropic/jobs/5503180008	live/5503180008.html	2026-12-29	38b649cb4a43e2f1294cf472aaf4c757fb52dba1c5dbab3ba29e6b1cb0c25e0b
+Anthropic, live at 6:59 PM Central	https://job-boards.greenhouse.io/anthropic/jobs/5433952008	live/5433952008.html	2026-12-29	6ac3ec4ae22e532292fb5df9a7308103d9387361fcedfd2d903b83a296ed2cc5
+Anthropic, live at 6:59 PM Central	https://job-boards.greenhouse.io/anthropic/jobs/5498556008	live/5498556008.html	2026-12-29	3d007b5e35eab5da042e65f878c428bf06c53a4e88e8a0ac0608a6635446aae6
+Anthropic, live at 6:59 PM Central	https://job-boards.greenhouse.io/anthropic/jobs/5435343008	live/5435343008.html	2026-12-29	c0cbeb975994e38a75b0bf1a582af482b6c6ceffcbf5077ffc355c6f5c565cdb
+Anthropic, live at 6:59 PM Central	https://job-boards.greenhouse.io/anthropic/jobs/5511630008	live/5511630008.html	2026-12-29	b61be181d50025484b646c9d5b06d550370d7dcbfdd0c22f263802ac31328d8a
 OpenAI, US External Affairs Manager	https://jobs.ashbyhq.com/openai/544af761-e37a-450c-884b-b96506c1b883	openai_ad.txt	2026-12-29	93c29fae75d404da54010228bc60a672279c4e3095352fdb513fc69b38366692
 Google, Manager, Regional Policy Campaigns	https://www.google.com/about/careers/applications/jobs/results/112264850171667142	google_ad.txt	2026-12-29	080c74338a8e56fcbd1ae25bf56696a70d3550656377407234bb134f920e1b44
