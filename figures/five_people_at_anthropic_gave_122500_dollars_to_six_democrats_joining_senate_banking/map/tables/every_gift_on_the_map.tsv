@@ -1,0 +1,87 @@
+day	person	employer_as_printed	receiver	dollars	report
+2026-04-30	A	Anthropic Pbc	Chris Pappas	7000.00	2001226
+2026-05-02	B	Anthropic	Chris Pappas	7000.00	2001226
+2026-07-05	B	Anthropic	Roy Cooper	3500.00	2025350
+2026-07-09	C	Anthropic PBC	Abdul El-Sayed	7000.00	2027035
+2026-07-09	F	Trajectory Labs PBC	Abdul El-Sayed	7000.00	2027035
+2026-07-09	G	Jane Street	Abdul El-Sayed	7000.00	2027035
+2026-07-14	D	Anthropic	Abdul El-Sayed	7000.00	2027035
+2026-07-23	A	Anthropic	Peggy Flanagan	7000.00	2026364
+2026-07-23	C	Anthropic PBC	Peggy Flanagan	7000.00	2026364
+2026-07-23	H	Not Employed	Peggy Flanagan	7000.00	2026364
+2026-07-30	D	Anthropic	Peggy Flanagan	3500.00	2026364
+2026-07-30	F	Trajectory Labs PBC	Peggy Flanagan	3500.00	2026364
+2026-07-30	G	Jane Street	Peggy Flanagan	3500.00	2026364
+2026-08-07	C	Anthropic PBC	Chris Pappas	3500.00	2010001
+2026-08-07	C	Anthropic	James Talarico	3500.00	2027782
+2026-08-07	C	Anthropic	Roy Cooper	3500.00	2025350
+2026-08-08	D	Anthropic	Chris Pappas	3500.00	2010001
+2026-08-08	H	Not-Employed	Chris Pappas	3500.00	2010001
+2026-08-08	A	Anthropic	James Talarico	3500.00	2027782
+2026-08-08	D	Anthropic	James Talarico	3500.00	2027782
+2026-08-08	H	Not Employed	James Talarico	3500.00	2027782
+2026-08-08	A	Anthropic	Roy Cooper	3500.00	2025350
+2026-08-08	D	Anthropic	Roy Cooper	3500.00	2025350
+2026-08-08	H	Not Employed	Roy Cooper	3500.00	2025350
+2026-08-10	B	Anthropic PBC	Abdul El-Sayed	3500.00	2062202
+2026-08-10	B	Anthropic	Troy Jackson	3500.00	2026344
+2026-08-10	B	Anthropic	James Talarico	3500.00	2027782
+2026-08-10	B	Anthropic	Sherrod Brown	3500.00	2027030
+2026-08-10	B	Anthropic	Mary Peltola	7000.00	2026590
+2026-08-10	B	Anthropic	Josh Turek	3500.00	2027547
+2026-08-11	G	Jane Street Capital	James Talarico	3500.00	2027782
+2026-08-11	G	Jane Street Capital	Roy Cooper	3500.00	2025350
+2026-08-12	F	Trajectory Labs	James Talarico	3500.00	2027782
+2026-08-12	F	Trajectory Labs	Roy Cooper	3500.00	2025350
+2026-08-13	C	Anthropic	Mary Peltola	7000.00	2026590
+2026-08-13	D	Anthropic	Mary Peltola	7000.00	2026590
+2026-08-13	F	Trajectory Labs PBC	Mary Peltola	7000.00	2026590
+2026-08-13	G	Jane Street Group, LLC	Mary Peltola	7000.00	2026590
+2026-08-16	E	Anthropic	Mary Peltola	7000.00	2026590
+2026-08-17	E	Anthropic	Abdul El-Sayed	3500.00	2062202
+2026-08-17	A	Anthropic	Mary Peltola	7000.00	2026590
+2026-08-17	H	Not Employed	Mary Peltola	7000.00	2026590
+2026-08-17	E	Anthropic	Roy Cooper	3500.00	2025350
+2026-09-01	D	Anthropic	Peggy Flanagan	3500.00	2026364
+2026-09-01	F	Trajectory Labs PBC	Peggy Flanagan	3500.00	2026364
+2026-09-01	J	OpenAI	Peggy Flanagan	3500.00	2026364
+2026-09-01	D	Anthropic	Troy Jackson	3500.00	2026344
+2026-09-01	F	Trajectory Labs PBC	Troy Jackson	3500.00	2026344
+2026-09-01	J	OpenAI	Troy Jackson	3500.00	2026344
+2026-09-01	D	Anthropic	Josh Turek	3500.00	2027547
+2026-09-01	F	Trajectory Labs PBC	Josh Turek	3500.00	2027547
+2026-09-01	J	OpenAI	Josh Turek	3500.00	2027547
+2026-09-02	G	Jane Street	Peggy Flanagan	3500.00	2026364
+2026-09-02	I	Rethink Priorities	Peggy Flanagan	3500.00	2026364
+2026-09-02	A	Anthropic	Troy Jackson	3500.00	2026344
+2026-09-02	G	Jane Street	Troy Jackson	3500.00	2026344
+2026-09-02	H	Not Employed	Troy Jackson	3500.00	2026344
+2026-09-02	I	Rethink Priorities	Troy Jackson	3500.00	2026344
+2026-09-02	A	Anthropic	Josh Turek	3500.00	2027547
+2026-09-02	G	Jane Street	Josh Turek	3500.00	2027547
+2026-09-02	H	Not Employed	Josh Turek	3500.00	2027547
+2026-09-02	I	Rethink Priorities	Josh Turek	3500.00	2027547
+2026-09-02	B	Anthropic	Adam Hamilton	3500.00	2027467
+2026-09-03	C	Anthropic PBC	Troy Jackson	3500.00	2026344
+2026-09-03	C	Anthropic PBC	Josh Turek	3500.00	2027547
+2026-09-03	A	Anthropic	Annie Andrews	3500.00	2027000
+2026-09-03	C	Anthropic	Annie Andrews	3500.00	2027000
+2026-09-03	D	Anthropic	Annie Andrews	3500.00	2027000
+2026-09-03	F	Trajectory Labs Pbc	Annie Andrews	2000.00	2027000
+2026-09-03	H	Not Employed	Annie Andrews	3500.00	2027000
+2026-09-03	I	Rethink Priorities	Annie Andrews	3500.00	2027000
+2026-09-07	E	Anthropic	Chris Pappas	7000.00	2027053
+2026-09-07	E	Anthropic	Troy Jackson	3500.00	2026344
+2026-09-07	E	Anthropic	James Talarico	3500.00	2027782
+2026-09-07	E	Anthropic	Sherrod Brown	3500.00	2027030
+2026-09-16	B	Anthropic PBC	Juliana Stratton	3500.00	2027349
+2026-09-24	B	Anthropic	Peggy Flanagan	3500.00	2026364
+2026-09-24	F	Trajectory Labs PBC	Chris Pappas	3500.00	2027053
+2026-09-24	J	Openai	Annie Andrews	3500.00	2027000
+2026-09-28	G	Jane Street Capital	Chris Pappas	3500.00	2027053
+2026-09-28	J	OpenAI	Chris Pappas	3500.00	2027053
+2026-09-30	C	Anthropic PBC	Troy Jackson	3500.00	2026344
+2026-10-05	E	Anthropic	Josh Turek	3500.00	2039835
+2026-10-05	E	Anthropic	Adam Hamilton	3500.00	2040157
+2026-10-09	A	report not read for this	Abdul El-Sayed	3500.00	2062217
+2026-10-13	D	Anthropic	Adam Hamilton	3500.00	2040157

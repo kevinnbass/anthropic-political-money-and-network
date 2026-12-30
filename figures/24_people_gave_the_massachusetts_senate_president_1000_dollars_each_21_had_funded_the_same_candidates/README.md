@@ -1,12 +1,18 @@
 # 24 people, $1,000 each, one deposit. 21 had funded the same candidates.
 
-![Above, a sheet with one column for each of 24 people and the employer each one typed. All 24 gave Karen Spilka $1,000. 21 of them had given to Scott Wiener, Alex Bores or Manny Rutinel, sixteen to all three. Below, every gift of $500 or more to Karen Spilka in 2026 as a dot by day of deposit. From January to July all dots are gray, for people who hadn't given $500 or more to any of the three. On August 12 nine of eleven are red, on December 16 it is 21 of 24.](CARD.png)
+![24 people gave Karen Spilka $1,000 each. One of them lists Anthropic. One row a politician, one letter a person, one dot a gift, by day.](map/CARD.png)
+
+**24 people gave Karen Spilka $1,000 each. One of them lists Anthropic.** The same 24 people with the employer each one typed, and what they gave to Scott Wiener, Alex Bores and Manny Rutinel before, by day. The letters are those of this page. [The map with every gift, its tables and its limits](map/README.md).
+
+Tables that came with the map: [every gift of the 24 to the four, by day](tables/the_24_people_gift_by_gift.tsv).
+
+![Above, a sheet with one column for each of 24 people and the employer each one typed. All 24 gave Karen Spilka $1,000. 21 of them had given to Scott Wiener, Alex Bores or Manny Rutinel, seventeen to all three. Below, every gift of $500 or more to Karen Spilka in 2026 as a dot by day of deposit. From January to July all dots are gray, for people who hadn't given $500 or more to any of the three. On August 12 nine of eleven are red, on December 16 it is 21 of 24.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
-Karen Spilka is the president of the Massachusetts Senate. On December 16, 2026 Spilka's campaign deposited **24 gifts of $1,000,** the most that one person may give a candidate there [in a year](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVIII/Chapter55/Section7A). **21 of the 24 people had already given to at least two of three candidates for Congress in other states.** Sixteen had given to all three.
+Karen Spilka is the president of the Massachusetts Senate. On December 16, 2026 Spilka's campaign deposited **24 gifts of $1,000,** the most that one person may give a candidate there [in a year](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVIII/Chapter55/Section7A). **21 of the 24 people had already given to at least two of three candidates for Congress in other states.** Seventeen had given to all three.
 
-**No paper found says who asked for these gifts, or that anybody did.** Personal gifts are allowed, and every one of these stands in a public report.
+**No record found says who asked for these gifts, or that anybody did.** Personal gifts are allowed, and every one of these stands in a public report.
 
 ## The three candidates
 
@@ -15,12 +21,12 @@ Each of the three is a state lawmaker behind an AI law, and each ran for Congres
 | Candidate | The law | How many of the 24 had given | What the campaign kept of it |
 | --- | --- | ---: | ---: |
 | Scott Wiener, California | [SB 53](https://sd11.senate.ca.gov/news/governor-newsom-signs-senator-wieners-landmark-ai-law-set-commonsense-guardrails-boost), signed September 29, 2025 | 19 | $126,980 |
-| Alex Bores, New York | [A6453, the RAISE Act](https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A06453&term=2025&Summary=Y&Actions=Y), signed December 19, 2025 | 20 | $70,000 |
-| Manny Rutinel, Colorado | [SB24-205](https://leg.colorado.gov/bills/sb24-205), signed May 17, 2024, one of three prime sponsors | 19 | $120,574 |
+| Alex Bores, New York | [A6453, the RAISE Act](https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A06453&term=2025&Summary=Y&Actions=Y), signed December 19, 2025 | 21 | $73,500 |
+| Manny Rutinel, Colorado | [SB24-205](https://leg.colorado.gov/bills/sb24-205), signed May 17, 2024, one of three prime sponsors, [replaced in May 2026](https://leg.colorado.gov/bills/sb26-189) | 19 | $120,574 |
 
-[All 24, with what they gave and got back](tables/the_24_people.tsv), by letter and without names. The sums come out of [27 reports to the Federal Election Commission](tables/the_reports.tsv), in the newest version of each, to November 23, 2026. Bores lost the primary and paid 19 of the 20 their $3,500 for the general election back on August 6, 2026. One person's $21,974 for Rutinel went mostly to a joint fund.
+[All 24, with what they gave and got back](tables/the_24_people.tsv), by letter and without names. The sums come out of [27 reports to the Federal Election Commission](tables/the_reports.tsv), in the newest version of each, to November 23, 2026. Bores lost the primary and paid 20 of the 21 back on August 6, 2026, $3,500 to 19 of them and $3,440 to one. One person's $21,974 for Rutinel went mostly to a joint fund.
 
-**How rare is that?** By November 23, 2026 5,603 people in the whole country had given $500 or more to at least one of the three. [123 of them gave that to all three](tables/how_many_people_gave_to_the_three.tsv). Sixteen of the 123 are among these 24.
+**How rare is that?** By November 23, 2026 5,602 people in the whole country had given $500 or more to at least one of the three. [About 125 of them gave that to all three](tables/how_many_people_gave_to_the_three.tsv). Seventeen of them are among these 24. (Corrected on December 30, 2026: one gift of $6,940 to Bores stood under another form of the first name.)
 
 ## Not one of them before August
 
@@ -38,7 +44,7 @@ Ten of the eleven gifts of August 12 came from people who list Anthropic as thei
 
 ## What was on the table
 
-On July 24 the Senate passed a bill on the economy with [rules for the biggest AI companies](https://malegislature.gov/Bills/194/S3228.pdf), an independent evaluation "not less than once every 120 days" among them. The House said no to that version on [July 30](https://malegislature.gov/Bills/194/H5576/BillHistory), and six lawmakers were named to settle it. A post on [LessWrong](https://www.lesswrong.com/posts/fjoDczdRdCNfgdD7j/massachusetts-might-become-the-first-us-state-to-require) of December 6 says that "in practice, Ron Mariano (Speaker of the House) and Karen Spilka (Senate President) heavily influence that decision." It asks people in Massachusetts to write to their lawmakers and doesn't ask for money. The session ends on January 5, 2027.
+On July 24 the Senate passed a bill on the economy with [rules for the biggest AI companies](https://malegislature.gov/Bills/194/S3228.pdf), an independent evaluation "not less than once every 120 days" among them. It is one part of a large bill on the economy. The House refused the Senate's version of the whole bill on [July 30](https://malegislature.gov/Bills/194/H5576/BillHistory), and six lawmakers were named to settle it. A post on [LessWrong](https://www.lesswrong.com/posts/fjoDczdRdCNfgdD7j/massachusetts-might-become-the-first-us-state-to-require) of December 6 says that "in practice, Ron Mariano (Speaker of the House) and Karen Spilka (Senate President) heavily influence that decision." It asks people in Massachusetts to write to their lawmakers and doesn't ask for money. The session ends on January 5, 2027.
 
 ## What speaks against a big reading
 

@@ -1,5 +1,11 @@
 # The AI bill became law. Then ten people gave $462,423.
 
+![The AI bill became law. Then ten people gave $462,423. One row a politician, one letter a person, one dot a gift, by day.](map/CARD.png)
+
+**The AI bill became law. Then ten people gave $462,423.** The same ten people with the employer each one lists, seven who list Anthropic and three who don't. A to J are the persons P01 to P10 of this page. [The map with every gift, its tables and its limits](map/README.md).
+
+Tables that came with the map: [the 15 gifts of the three in Illinois, each with the nearest gift of one of the seven](tables/the_three_in_illinois.tsv) · [the ten in the federal reports of 2025 and 2026](tables/the_three_and_the_seven.tsv) · [the same 83 campaigns for Congress](tables/the_same_83_campaigns.tsv) · [how often such gifts fall together by chance](tables/is_it_only_the_calendar.tsv) · [the same seven campaigns in August](tables/the_same_seven_campaigns.tsv) · [what the two sponsors' campaigns paid for a hotel in San Francisco and for flights](tables/the_hotel_and_the_flights.tsv) · [the five gifts of October 15 to the Attorney General](tables/october_15_the_attorney_general.tsv).
+
 ![Nine rows, one for each campaign, and a time line from July to November 2026. One dot is one gift, the letter in it is one of the ten people, and the dollars stand beside it. The dots start four days after the governor signed the AI law.](CARD.png)
 
 ![The same gifts as an order sheet. One column is one person, one row is one politician. In the summer each of the ten gave the same sum to the same two sponsors.](CARD_2.png)
@@ -62,7 +68,7 @@ For Gong-Gershowitz the quarterly report lists no other gift from a person. Dide
 
 ## What else came from Anthropic
 
-The company itself gave Didech $14,600 and Gong-Gershowitz $10,000 in October and November. Before the summer two other people at Anthropic had given Didech $2,500 each on February 11, and two had given Gong-Gershowitz $1,000 each on March 7. None of the four is one of the ten. [An older page](https://github.com/kevinnbass/nvidia-doj-letter-network/tree/main/figures/SM1-illinois-ai-safety-act-and-anthropics-money-in-illinois-politics) counts everything that Anthropic and all its people gave in Illinois in 2026, $617,123 to 57 committees. It counts by the word Anthropic, and by that word Mary Edly-Allen has $0. This page follows ten people. Three of them don't list the company, and the gift of P05 to Edly-Allen on November 7 leaves the employer empty.
+The company itself gave Didech $14,600 and Gong-Gershowitz $10,000 in October and November. Before the summer two other people at Anthropic had given Didech $2,500 each on February 11, and the same two had given Gong-Gershowitz $1,000 each on March 7. Neither of the two is one of the ten. [An older page](https://github.com/kevinnbass/nvidia-doj-letter-network/tree/main/figures/SM1-illinois-ai-safety-act-and-anthropics-money-in-illinois-politics) counts everything that Anthropic and all its people gave in Illinois in 2026, $617,123 to 57 committees. It counts by the word Anthropic, and by that word Mary Edly-Allen has $0. This page follows ten people. Three of them don't list the company, and the gift of P05 to Edly-Allen on November 7 leaves the employer empty.
 
 ## And in Massachusetts
 

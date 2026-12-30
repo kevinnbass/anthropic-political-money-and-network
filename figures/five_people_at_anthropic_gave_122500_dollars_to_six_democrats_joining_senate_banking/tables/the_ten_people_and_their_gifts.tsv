@@ -1,0 +1,87 @@
+day	person	employer_as_printed	to	dollars
+2026-07-09	C	Anthropic	Abdul El-Sayed	7000.00
+2026-07-09	F	Trajectory Labs	Abdul El-Sayed	7000.00
+2026-07-09	G	Jane Street	Abdul El-Sayed	7000.00
+2026-07-14	D	Anthropic	Abdul El-Sayed	7000.00
+2026-08-10	B	Anthropic	Abdul El-Sayed	3500.00
+2026-08-17	E	Anthropic	Abdul El-Sayed	3500.00
+2026-10-09	A	Anthropic	Abdul El-Sayed	3500.00
+2026-09-02	B	Anthropic	Adam Hamilton	3500.00
+2026-10-05	E	Anthropic	Adam Hamilton	3500.00
+2026-10-13	D	Anthropic	Adam Hamilton	3500.00
+2026-09-03	A	Anthropic	Annie Andrews	3500.00
+2026-09-03	C	Anthropic	Annie Andrews	3500.00
+2026-09-03	D	Anthropic	Annie Andrews	3500.00
+2026-09-03	F	Trajectory Labs	Annie Andrews	2000.00
+2026-09-03	H	none	Annie Andrews	3500.00
+2026-09-03	I	Rethink Priorities	Annie Andrews	3500.00
+2026-09-24	J	OpenAI	Annie Andrews	3500.00
+2026-04-30	A	Anthropic	Chris Pappas	7000.00
+2026-05-02	B	Anthropic	Chris Pappas	7000.00
+2026-08-07	C	Anthropic	Chris Pappas	3500.00
+2026-08-08	D	Anthropic	Chris Pappas	3500.00
+2026-08-08	H	none	Chris Pappas	3500.00
+2026-09-07	E	Anthropic	Chris Pappas	7000.00
+2026-09-24	F	Trajectory Labs	Chris Pappas	3500.00
+2026-09-28	G	Jane Street	Chris Pappas	3500.00
+2026-09-28	J	OpenAI	Chris Pappas	3500.00
+2026-08-07	C	Anthropic	James Talarico	3500.00
+2026-08-08	A	Anthropic	James Talarico	3500.00
+2026-08-08	D	Anthropic	James Talarico	3500.00
+2026-08-08	H	none	James Talarico	3500.00
+2026-08-10	B	Anthropic	James Talarico	3500.00
+2026-08-11	G	Jane Street	James Talarico	3500.00
+2026-08-12	F	Trajectory Labs	James Talarico	3500.00
+2026-09-07	E	Anthropic	James Talarico	3500.00
+2026-08-10	B	Anthropic	Josh Turek	3500.00
+2026-09-01	D	Anthropic	Josh Turek	3500.00
+2026-09-01	F	Trajectory Labs	Josh Turek	3500.00
+2026-09-01	J	OpenAI	Josh Turek	3500.00
+2026-09-02	A	Anthropic	Josh Turek	3500.00
+2026-09-02	G	Jane Street	Josh Turek	3500.00
+2026-09-02	H	none	Josh Turek	3500.00
+2026-09-02	I	Rethink Priorities	Josh Turek	3500.00
+2026-09-03	C	Anthropic	Josh Turek	3500.00
+2026-10-05	E	Anthropic	Josh Turek	3500.00
+2026-09-16	B	Anthropic	Juliana Stratton	3500.00
+2026-08-10	B	Anthropic	Mary Peltola	7000.00
+2026-08-13	C	Anthropic	Mary Peltola	7000.00
+2026-08-13	D	Anthropic	Mary Peltola	7000.00
+2026-08-13	F	Trajectory Labs	Mary Peltola	7000.00
+2026-08-13	G	Jane Street	Mary Peltola	7000.00
+2026-08-16	E	Anthropic	Mary Peltola	7000.00
+2026-08-17	A	Anthropic	Mary Peltola	7000.00
+2026-08-17	H	none	Mary Peltola	7000.00
+2026-07-23	A	Anthropic	Peggy Flanagan	7000.00
+2026-07-23	C	Anthropic	Peggy Flanagan	7000.00
+2026-07-23	H	none	Peggy Flanagan	7000.00
+2026-07-30	D	Anthropic	Peggy Flanagan	3500.00
+2026-07-30	F	Trajectory Labs	Peggy Flanagan	3500.00
+2026-07-30	G	Jane Street	Peggy Flanagan	3500.00
+2026-09-01	D	Anthropic	Peggy Flanagan	3500.00
+2026-09-01	F	Trajectory Labs	Peggy Flanagan	3500.00
+2026-09-01	J	OpenAI	Peggy Flanagan	3500.00
+2026-09-02	G	Jane Street	Peggy Flanagan	3500.00
+2026-09-02	I	Rethink Priorities	Peggy Flanagan	3500.00
+2026-09-24	B	Anthropic	Peggy Flanagan	3500.00
+2026-07-05	B	Anthropic	Roy Cooper	3500.00
+2026-08-07	C	Anthropic	Roy Cooper	3500.00
+2026-08-08	A	Anthropic	Roy Cooper	3500.00
+2026-08-08	D	Anthropic	Roy Cooper	3500.00
+2026-08-08	H	none	Roy Cooper	3500.00
+2026-08-11	G	Jane Street	Roy Cooper	3500.00
+2026-08-12	F	Trajectory Labs	Roy Cooper	3500.00
+2026-08-17	E	Anthropic	Roy Cooper	3500.00
+2026-08-10	B	Anthropic	Sherrod Brown	3500.00
+2026-09-07	E	Anthropic	Sherrod Brown	3500.00
+2026-08-10	B	Anthropic	Troy Jackson	3500.00
+2026-09-01	D	Anthropic	Troy Jackson	3500.00
+2026-09-01	F	Trajectory Labs	Troy Jackson	3500.00
+2026-09-01	J	OpenAI	Troy Jackson	3500.00
+2026-09-02	A	Anthropic	Troy Jackson	3500.00
+2026-09-02	G	Jane Street	Troy Jackson	3500.00
+2026-09-02	H	none	Troy Jackson	3500.00
+2026-09-02	I	Rethink Priorities	Troy Jackson	3500.00
+2026-09-03	C	Anthropic	Troy Jackson	3500.00
+2026-09-07	E	Anthropic	Troy Jackson	3500.00
+2026-09-30	C	Anthropic	Troy Jackson	3500.00

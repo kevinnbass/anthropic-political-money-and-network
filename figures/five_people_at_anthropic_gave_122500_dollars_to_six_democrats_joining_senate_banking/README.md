@@ -1,5 +1,11 @@
 # Five people at Anthropic gave $122,500 to six Democrats joining Senate Banking.
 
+![Ten people funded the same Democrats. Five of them don't list Anthropic. One row a politician, one letter a person, one dot a gift, by day.](map/CARD.png)
+
+**Ten people funded the same Democrats. Five of them don't list Anthropic.** The five who list Anthropic, and five who don't and gave to the same incoming Democratic senators. The letters A to E are those of this page. [The map with every gift, its tables and its limits](map/README.md).
+
+Tables that came with the map: [the ten people, every gift to the 12 Democrats](tables/the_ten_people_and_their_gifts.tsv) · [how many people gave to the same politician on the same day as one of the five at Anthropic, on how many dates](tables/same_politician_same_day_5637_people.tsv).
+
 ![One row for each of the six Democrats joining the Senate Banking Committee. Every gift from five people who list Anthropic is a dot with a letter, A to E, by day in 2026. Ten of the 36 gifts fall on August 7 to 10. At the right stand the sums from all of Anthropic's people and from Nvidia's. Below, export controls in the Senate's rules, what the same five gave to six other new Democrats, and how many people gave like that.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)

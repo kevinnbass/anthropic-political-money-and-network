@@ -25,3 +25,5 @@
 **El-Sayed's reports of December 23, 2026.** The campaign filed three reports again on that day. We read their lines for the two companies at the Federal Election Commission's interface, and they are the same as in the version before. The count of all people uses the version before.
 
 **What the six think about chips or AI.** This page doesn't look at that.
+
+The map of December 30, 2026 has [limits of its own](map/LIMITS.md).

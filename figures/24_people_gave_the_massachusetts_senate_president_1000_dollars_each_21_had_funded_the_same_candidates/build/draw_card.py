@@ -96,9 +96,9 @@ def draw():
         cells = {r['person']: float(r[k+'_kept']) for r in P}
         row(name, small, sum(cells.values()), cells, RUST)
     n = [sum(float(r[k+'_gave']) > 0 for k in ('Wiener', 'Bores', 'Rutinel')) for r in P]
-    need((n.count(3), n.count(2), n.count(1), n.count(0)) == (16, 5, 0, 3), 'three, two, one, none')
+    need((n.count(3), n.count(2), n.count(1), n.count(0)) == (17, 4, 0, 3), 'three, two, one, none')
     N = {r['campaigns_a_person_gave_500_dollars_or_more_to']: int(r['people_in_the_country']) for r in table('how_many_people_gave_to_the_three')}
-    t(L, y+76, f'16 gave to all three, five to two. In the whole country only {N["3"]} people gave $500 or more to all three.', 62, 720, RUST, width=RR-L)
+    t(L, y+76, f'17 gave to all three, four to two. In the whole country only about 125 people gave $500 or more to all three.', 62, 720, RUST, width=RR-L)
     y += 124
     d.line((L, y, RR, y), fill=INK, width=4)
     # every gift of $500 or more
@@ -141,7 +141,7 @@ def draw():
     t(L, y+470, f'January to July: {first} gifts, none from anybody who had given that much to one of the three', 66, 740, INK, width=xx-L-40)
     y = base+100
     d.line((L, y, RR, y), fill=INK, width=4)
-    t(L, y+66, 'The three campaigns, Rutinel with the joint fund: gifts after refunds, to November 23, 2026. No paper found says who asked for these gifts. $1,000 is the most one person may give there in a year.', 46, 500, SEC, width=RR-L)
+    t(L, y+66, 'The three campaigns, Rutinel with the joint fund: gifts after refunds, to November 23, 2026. No record found says who asked for these gifts. $1,000 is the most one person may give there in a year.', 46, 500, SEC, width=RR-L)
     t(L, y+124, 'Ten of the 11 gifts of August 12 came from people at Anthropic, on another page. A deposit gathers about a week of card gifts. One of the 24 lists Anthropic.', 46, 500, SEC, width=RR-L)
     t(L, y+182, 'Sources   Massachusetts campaign finance office (OCPF), to December 28, 2026; Federal Election Commission; Massachusetts legislature.', 44, 450, MUTE, width=RR-L)
     return im.crop((0, 0, W, int(y+222)))

@@ -38,8 +38,8 @@ def check(args):
         for k in three:
             equal(float(r[k+'_gave'])-float(r[k+'_paid_back']), float(r[k+'_kept']), r['person']+' '+k)
     had = [sum(float(r[k+'_gave']) > 0 for k in three) for r in people]
-    equal(Counter(had), {3: 16, 2: 5, 0: 3}, 'how many of the three')
-    equal([(sum(float(r[k+'_gave']) > 0 for r in people), sum(float(r[k+'_kept']) for r in people)) for k in three], [(19, 126980), (20, 70000), (19, 120574)], 'the three')
+    equal(Counter(had), {3: 17, 2: 4, 0: 3}, 'how many of the three')
+    equal([(sum(float(r[k+'_gave']) > 0 for r in people), sum(float(r[k+'_kept']) for r in people)) for k in three], [(19, 126980), (21, 73500), (19, 120574)], 'the three')
     equal(sum(r['Bores_paid_back'] == '3500' for r in people), 19, 'what Bores paid back')
     equal(max(r['last_gift_to_the_three'] for r in people) < '2026-12-16', True, 'before December 16')
     equal(Counter(r['how_matched'] for r in people), {'name and ZIP area': 19, 'name and employer, other address': 2, 'no gift to these found': 3}, 'how matched')
@@ -48,11 +48,11 @@ def check(args):
     part = lambda a, b: tuple(map(sum, zip(*[n(r) for r in days if a <= r['day_of_deposit'] <= b])))
     equal((len(days), part('2026-01-01', '2026-12-31')[0]), (36, 196), 'days and gifts')
     equal([part(*z) for z in (('2026-01-06', '2026-07-29'), ('2026-08-12', '2026-08-12'), ('2026-08-19', '2026-11-25'), ('2026-12-16', '2026-12-16'), ('2026-12-23', '2026-12-23'))], [(119, 0), (11, 9), (40, 4), (24, 21), (2, 1)], 'the stretches')
-    equal([(int(r['people_in_the_country']), int(r['of_the_24'])) for r in nation], [(5254, 0), (226, 5), (123, 16)], 'the country')
+    equal([(int(r['people_in_the_country']), int(r['of_the_24'])) for r in nation], [(5253, 0), (225, 4), (124, 17)], 'the country')
     equal(len(reports), 27, 'reports')
     page, limits, alt = [(ROOT/n).read_text(encoding='utf-8') for n in ('README.md', 'LIMITS.md', 'ALT.txt')]
     equal(page.splitlines()[0], '# 24 people, $1,000 each, one deposit. 21 had funded the same candidates.', 'headline')
-    equal((limits.startswith('# What this page does not show\n'), len(alt) < 1000, '5,603' in page and 5254+226+123 == 5603), (True, True, True), 'limits, alt, sum')
+    equal((limits.startswith('# What this page does not show\n'), len(alt) < 1000, '5,602' in page and 5253+225+124 == 5602), (True, True, True), 'limits, alt, sum')
     for r in rows(ROOT/'sources.tsv'):
         if r['address'].startswith('tables/'):
             equal(digest(ROOT/'tables'/r['file']), r['sha256'], r['file'])
@@ -86,7 +86,7 @@ def check(args):
     for line in (ROOT/'MANIFEST.sha256').read_text().splitlines():
         h, f = line.split('  ', 1)
         equal(digest(ROOT/f), h, f)
-    print('24 people, 21 with gifts to two or three of the three, 16 to all three.')
+    print('24 people, 21 with gifts to two or three of the three, 17 to all three.')
     print('Card, previews and manifest match.')
     print('count: PASS')
 

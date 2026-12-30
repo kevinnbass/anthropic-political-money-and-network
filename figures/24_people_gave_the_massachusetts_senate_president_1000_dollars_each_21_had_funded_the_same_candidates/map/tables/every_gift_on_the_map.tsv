@@ -1,0 +1,98 @@
+day	person	employer_as_printed	receiver	dollars	report
+2025-01-27	E	Epoch AI	Manny Rutinel	2500	1886793
+2025-01-27	L	Cornerstone Research	Manny Rutinel	6600	1886793
+2025-01-28	P	Self Employed	Manny Rutinel	3300	1886793
+2025-02-27	T	Open Philanthropy	Manny Rutinel	6000	1886793
+2025-04-10	F	Open Philanthropy	Manny Rutinel	7000	1903273
+2025-06-25	J	XYZ Venture Capital	Manny Rutinel	7000	1903273
+2025-06-27	L	Cornerstone Research	Manny Rutinel	400	1903273
+2025-06-30	T	Redwood Research	Manny Rutinel	800	1903273
+2025-07-07	R	Advanced Research + Invention Agency	Manny Rutinel	2250	1921489
+2025-08-15	E	Epoch AI	Manny Rutinel	100	1921489
+2025-09-25	B	Self Employed	Manny Rutinel	7000	1921489
+2025-10-18	K	Future of Life Institute	Manny Rutinel	7000	1943158
+2025-10-20	B	[the giver's own name]	Alex Bores	7000	1958064
+2025-10-20	C	Anthropic PBC	Alex Bores	7000	1958064
+2025-10-20	D	Open Philanthropy	Alex Bores	7000	1958064
+2025-10-20	E	Epoch AI	Alex Bores	7000	1958064
+2025-10-20	F	Open Philanthropy	Alex Bores	7000	1958064
+2025-10-20	G	Safe SuperIntelligence	Alex Bores	7000	1958064
+2025-10-20	H	AI Futures Project	Alex Bores	7000	1958064
+2025-10-20	J	XYZ Venture Capital	Alex Bores	7000	1958064
+2025-10-20	K	Future Of Life Institute	Alex Bores	7000	1958064
+2025-10-20	L	Cornerstone Research	Alex Bores	7000	1958064
+2025-10-20	M	SecureBio	Alex Bores	7000	1958064
+2025-10-20	N	Centre For Effective Altruism	Alex Bores	7000	1958064
+2025-10-20	O	[the giver's own name]	Alex Bores	7000	1958064
+2025-10-20	Q	[the giver's own name]	Alex Bores	7000	1958064
+2025-10-20	S	AI Lab Watch	Alex Bores	7000	1958064
+2025-10-20	T	Open Philanthropy	Alex Bores	6940	1958064
+2025-10-20	U	NTT Research	Alex Bores	7000	1958064
+2025-10-21	C	Anthropic Pbc	Scott Wiener	7000	2045906
+2025-10-21	P	a psychiatry practice	Alex Bores	7000	1958064
+2025-10-22	D	Open Philanthropy	Scott Wiener	7000	2045906
+2025-10-22	E	Epoch Ai	Scott Wiener	12500	2045906
+2025-10-22	F	Open Philanthropy	Scott Wiener	7000	2045906
+2025-10-22	G	Safe SuperIntelligence	Scott Wiener	7000	2045906
+2025-10-22	H	Ai Futures Project	Scott Wiener	7000	2045906
+2025-10-22	J	Age Bold	Scott Wiener	7000	2045906
+2025-10-22	K	Future Of Life Institute	Scott Wiener	7000	2045906
+2025-10-22	L	Cornerstone Research	Scott Wiener	7000	2045906
+2025-10-22	M	SecureBio	Scott Wiener	7000	2045906
+2025-10-22	N	Centre For Effective Altruism	Scott Wiener	7000	2045906
+2025-10-22	P	a psychiatry practice	Scott Wiener	1000	2045906
+2025-10-22	Q	[the giver's own name]	Scott Wiener	7000	2045906
+2025-10-22	T	Open Philanthropy	Scott Wiener	6980	2045906
+2025-10-23	B	[the giver's own name]	Scott Wiener	7000	2045906
+2025-10-23	O	[the giver's own name]	Scott Wiener	7000	2045906
+2025-11-09	R	ARIA	Alex Bores	7000	1958064
+2025-12-08	S	Ai Lab Watch	Scott Wiener	7000	2045906
+2025-12-28	I	Google	Scott Wiener	7000	2045906
+2025-12-28	I	Google	Alex Bores	7000	1958064
+2026-02-05	C	Anthropic PBC	Manny Rutinel	7000	1966670
+2026-03-29	H	AI Futures Project	Manny Rutinel	3500	1966670
+2026-03-30	G	Safe Superintelligence	Manny Rutinel	3500	1966670
+2026-03-30	I	Google	Manny Rutinel	3500	1966670
+2026-03-30	M	Google	Manny Rutinel	3500	1966670
+2026-03-30	N	Centre for Effective Altruism	Manny Rutinel	3500	1966670
+2026-03-30	U	NTT Research	Manny Rutinel	7000	1966670
+2026-03-31	O	Self Employed	Manny Rutinel	3500	1966670
+2026-03-31	R	Advanced Research + Invention Agency	Manny Rutinel	4740.43	1966670
+2026-04-17	E	Epoch AI	Manny Rutinel	100	1985081
+2026-05-23	E	Epoch AI	Manny Rutinel	800	1985081
+2026-05-26	A	Adobe	Scott Wiener	7000	2045933
+2026-05-26	A	Adobe	Alex Bores	3500	1982842
+2026-05-26	A	Adobe	Manny Rutinel	3500	1985081
+2026-06-07	D	Coefficient Giving	Manny Rutinel	3500	1985081
+2026-08-20	A	Adobe	Manny Rutinel	3500	2059020
+2026-08-26	D	Managing Director	Manny Rutinel	3500	2059020
+2026-09-03	F	Not Employed	Manny Rutinel	500	2026424
+2026-09-15	I	Not Employed	Manny Rutinel	3500	2059020
+2026-09-22	H	AI Futures Project	Manny Rutinel	3500	2059020
+2026-09-30	G	Not Employed	Manny Rutinel	3500	2059020
+2026-09-30	R	Advanced Research + Invention Agency	Manny Rutinel	14983.47	2026424
+2026-11-13	J	XYZ Venture Capital	Manny Rutinel	1000	2059129
+2026-12-16	A	Adobe	Karen Spilka	1000	OCPF 1056946
+2026-12-16	B	Guidelight AI Standards	Karen Spilka	1000	OCPF 1056946
+2026-12-16	C	Anthropic	Karen Spilka	1000	OCPF 1056946
+2026-12-16	D	Coefficient Giving	Karen Spilka	1000	OCPF 1056946
+2026-12-16	E	Epoch AI	Karen Spilka	1000	OCPF 1056946
+2026-12-16	F	Center for American Continuity	Karen Spilka	1000	OCPF 1056946
+2026-12-16	G	Not Employed	Karen Spilka	1000	OCPF 1056946
+2026-12-16	H	AI Futures Project	Karen Spilka	1000	OCPF 1056946
+2026-12-16	I	Not Employed	Karen Spilka	1000	OCPF 1056946
+2026-12-16	J	Not Employed	Karen Spilka	1000	OCPF 1056946
+2026-12-16	K	Future of Life Institute	Karen Spilka	1000	OCPF 1056946
+2026-12-16	L	Not Employed	Karen Spilka	1000	OCPF 1056946
+2026-12-16	M	SecureBio	Karen Spilka	1000	OCPF 1056946
+2026-12-16	N	Centre for Effective Altruism	Karen Spilka	1000	OCPF 1056946
+2026-12-16	O	own name	Karen Spilka	1000	OCPF 1056946
+2026-12-16	P	a psychiatry practice	Karen Spilka	1000	OCPF 1056946
+2026-12-16	Q	own name	Karen Spilka	1000	OCPF 1056946
+2026-12-16	R	ARIA	Karen Spilka	1000	OCPF 1056946
+2026-12-16	S	Not Employed	Karen Spilka	1000	OCPF 1056946
+2026-12-16	T	OpenAI Foundation	Karen Spilka	1000	OCPF 1056946
+2026-12-16	U	Not Employed	Karen Spilka	1000	OCPF 1056946
+2026-12-16	V	RAND	Karen Spilka	1000	OCPF 1056946
+2026-12-16	W	Not Employed	Karen Spilka	1000	OCPF 1056946
+2026-12-16	X	EcoLogical Solutions	Karen Spilka	1000	OCPF 1056946

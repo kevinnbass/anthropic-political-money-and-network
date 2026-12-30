@@ -1,0 +1,35 @@
+day	person	employer_as_printed	receiver	dollars	report
+2026-07-10	A	Trajectory Labs, PBC	Daniel Didech	7300.00	1025269
+2026-07-10	B	Anthropic	Daniel Didech	7300.00	1025269
+2026-07-10	C	Anthropic	Daniel Didech	7300.00	1025269
+2026-07-11	D	Anthropic	Daniel Didech	7300.00	1025269
+2026-07-13	E	Anthropic	Daniel Didech	7300.00	1025269
+2026-07-14	F	Not Employed	Daniel Didech	7300.00	1025269
+2026-07-15	G	Adobe	Daniel Didech	7300.00	1025269
+2026-07-25	A	Trajectory Labs, PBC	J. Gong-Gershowitz	7300.00	1024240
+2026-07-25	B	Anthropic	J. Gong-Gershowitz	7300.00	1024240
+2026-07-25	C	Anthropic	J. Gong-Gershowitz	7300.00	1024240
+2026-07-25	D	Anthropic	J. Gong-Gershowitz	7300.00	1024240
+2026-07-26	E	Anthropic	J. Gong-Gershowitz	7300.00	1024240
+2026-07-26	F	Not Employed	J. Gong-Gershowitz	7300.00	1024240
+2026-07-26	G	Adobe	J. Gong-Gershowitz	7300.00	1024240
+2026-08-05	H	Anthropic, PBC	Daniel Didech	7300.00	1025269
+2026-08-05	I	Anthropic	Daniel Didech	3100.00	1025269
+2026-08-12	J	Anthropic	Daniel Didech	7300.00	1025269
+2026-08-29	H	Anthropic	J. Gong-Gershowitz	7300.00	1024240
+2026-08-29	I	Anthropic	J. Gong-Gershowitz	3100.00	1024240
+2026-08-29	J	Anthropic	J. Gong-Gershowitz	7300.00	1024240
+2026-10-13	A	Trajactory Labs	Chris Welch	50000.00	1025214
+2026-10-13	D	Anthropic	Chris Welch	75123.00	1025214
+2026-10-14	E	Anthropic	Don Harmon	73000.00	1026312
+2026-10-14	E	Anthropic	Cristina Castro	7300.00	1025470
+2026-10-15	A	Trajectory Labs PBC	Kwame Raoul	2000.00	1027859
+2026-10-15	E	Anthropic	Kwame Raoul	16500.00	1027859
+2026-10-15	F	Not Employed	Kwame Raoul	11500.00	1027859
+2026-10-15	A	Center for Effective Altruism	Sue Rezin	5000.00	1026708
+2026-10-21	A	Trajectory Labs, PBC	Don Harmon	8000.00	1028247
+2026-10-21	F	Not Employed	Don Harmon	38000.00	1028247
+2026-10-21	F	Not employed	Cristina Castro	7300.00	1028173
+2026-10-23	A	nothing	Tony McCombie	16500.00	1028460
+2026-11-07	E	nothing	Mary Edly-Allen	7300.00	1029747
+2026-11-07	F	Not employed	Mary Edly-Allen	7300.00	1029747
