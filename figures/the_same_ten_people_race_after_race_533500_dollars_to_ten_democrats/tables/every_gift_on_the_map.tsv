@@ -1,0 +1,86 @@
+day	person	employer_as_printed	receiver	dollars	report
+2026-03-20	A	MIT	Zach Wahls	7000	1979508
+2026-03-20	C	Anthropic	Zach Wahls	500	1979508
+2026-03-22	J	Not Employed	Zach Wahls	500	1979508
+2026-03-23	D	Anthropic PBC	Zach Wahls	7000	1979508
+2026-03-25	J	Not Employed	Zach Wahls	6500	1979508
+2026-03-29	I	Jane Street	Zach Wahls	7000	1979508
+2026-03-29	A	Anthropic	Mallory McMorrow	7000	1966642
+2026-03-29	E	Anthropic	Mallory McMorrow	7000	1966642
+2026-03-31	B	Anthropic	Zach Wahls	7000	1979508
+2026-03-31	C	Anthropic	Zach Wahls	6500	1979508
+2026-05-11	H	Google, Inc.	Mallory McMorrow	7000	1996944
+2026-05-11	J	Not Employed	Mallory McMorrow	7000	1996944
+2026-05-12	C	Anthropic, PBC	Mallory McMorrow	7000	1996944
+2026-05-15	F	Anthropic	Jon Ossoff	20000	1996950
+2026-05-16	C	Anthropic	Brad Lander	3500	2019643
+2026-05-16	D	Anthropic	Brad Lander	3500	2019643
+2026-05-17	C	Anthropic	Jon Ossoff	20000	1996950
+2026-05-17	E	Anthropic	Jon Ossoff	20000	1996950
+2026-05-17	G	Trajectory Labs	Jon Ossoff	20000	1996950
+2026-05-17	J	Not Employed	Jon Ossoff	20000	1996950
+2026-05-17	J	Not Employed	Brad Lander	3500	2019643
+2026-05-18	A	Anthropic	Jon Ossoff	19000	1996950
+2026-05-18	B	Anthropic	Jon Ossoff	20000	1996950
+2026-05-18	H	Google	Jon Ossoff	20000	1996950
+2026-05-18	A	Anthropic PBC	Brad Lander	3500	2019643
+2026-05-18	E	Anthropic	Brad Lander	3500	2019643
+2026-05-21	D	Anthropic	Jon Ossoff	1000	1996950
+2026-05-22	F	Anthropic	Brad Lander	3500	2019643
+2026-05-22	G	[the giver's own name]	Brad Lander	3500	2019643
+2026-05-23	A	Anthropic PBC	Eric Chung	7000	1997138
+2026-05-23	F	Anthropic	Eric Chung	3500	1997138
+2026-05-25	B	Anthropic	Brad Lander	3500	2019643
+2026-05-26	I	Jane Street	Brad Lander	3500	2019643
+2026-06-02	B	Anthropic, PBC	Mallory McMorrow	7000	1996944
+2026-06-02	D	Anthropic, PBC	Mallory McMorrow	7000	1996944
+2026-06-02	F	Anthropic, PBC	Mallory McMorrow	7000	1996944
+2026-06-02	I	Jane Street Capital	Mallory McMorrow	7000	1996944
+2026-06-03	G	Trajectory Labs	Mallory McMorrow	7000	1996944
+2026-06-04	H	Google	Brad Lander	3500	2019646
+2026-06-05	C	Anthropic	Eric Chung	1000	1997138
+2026-06-30	F	Anthropic	Angie Craig	7000	2011230
+2026-07-01	C	Anthropic	Angie Craig	7000	2003115
+2026-07-01	J	Not Employed	Angie Craig	7000	2003115
+2026-07-09	A	Anthropic PBC	Abdul El-Sayed	7000	2027035
+2026-07-09	E	Anthropic	Abdul El-Sayed	7000	2027035
+2026-07-09	G	Trajectory Labs PBC	Abdul El-Sayed	7000	2027035
+2026-07-09	I	Jane Street	Abdul El-Sayed	7000	2027035
+2026-07-14	B	Anthropic	Abdul El-Sayed	7000	2027035
+2026-07-14	H	Google	Abdul El-Sayed	7000	2027035
+2026-07-22	B	Anthropic	Eric Chung	3500	2027394
+2026-07-22	I	Jane Street	Eric Chung	3500	2027394
+2026-07-23	G	Trajectory Labs PBC	Jon Ossoff	12000	2027182
+2026-07-23	C	Anthropic	Eric Chung	2500	2027394
+2026-07-23	G	Trajectory Labs PBC	Eric Chung	3500	2027394
+2026-07-23	H	Google	Eric Chung	3500	2027394
+2026-07-23	J	Not Employed	Eric Chung	3500	2027394
+2026-07-23	A	Anthropic PBC	Peggy Flanagan	7000	2026364
+2026-07-23	C	Anthropic	Peggy Flanagan	7000	2026364
+2026-07-23	H	Google DeepMind	Peggy Flanagan	4500	2026364
+2026-07-23	J	Not Employed	Peggy Flanagan	7000	2026364
+2026-07-24	D	Anthropic	Eric Chung	3500	2027394
+2026-07-30	B	Anthropic	Peggy Flanagan	3500	2026364
+2026-07-30	D	Anthropic	Peggy Flanagan	3500	2026364
+2026-07-30	F	Anthropic	Peggy Flanagan	3500	2026364
+2026-07-30	G	Trajectory Labs PBC	Peggy Flanagan	3500	2026364
+2026-07-30	I	Jane Street	Peggy Flanagan	3500	2026364
+2026-08-06	E	Anthropic	Peggy Flanagan	3500	2026364
+2026-08-25	I	Jane Street	Brad Lander	3500	2026847
+2026-08-25	A	Anthropic	Patrick Roath	7000	2026615
+2026-08-25	I	Jane Street	Patrick Roath	3500	2026615
+2026-08-26	B	Anthropic	Patrick Roath	7000	2026615
+2026-08-27	G	Trajectory Labs PBC	Patrick Roath	3500	2026615
+2026-09-01	B	Anthropic	Peggy Flanagan	3500	2026364
+2026-09-01	G	Trajectory Labs PBC	Peggy Flanagan	3500	2026364
+2026-09-01	B	Anthropic	Josh Turek	3500	2027547
+2026-09-01	G	Trajectory Labs PBC	Josh Turek	3500	2027547
+2026-09-02	I	Jane Street	Peggy Flanagan	3500	2026364
+2026-09-02	C	Anthropic	Josh Turek	3500	2027547
+2026-09-02	I	Jane Street	Josh Turek	3500	2027547
+2026-09-02	J	Not Employed	Josh Turek	3500	2027547
+2026-09-03	D	Anthropic	Peggy Flanagan	3500	2026364
+2026-09-03	A	Anthropic PBC	Josh Turek	3500	2027547
+2026-09-03	D	Anthropic	Josh Turek	3500	2027547
+2026-09-07	E	Anthropic	Peggy Flanagan	3500	2026364
+2026-09-07	E	Anthropic	Josh Turek	3500	2027547
