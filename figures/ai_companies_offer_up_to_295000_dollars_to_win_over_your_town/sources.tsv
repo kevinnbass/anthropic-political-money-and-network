@@ -1,0 +1,21 @@
+paper	address	file	day	sha256
+Table, all 735 anthropic ads	tables/all_735_anthropic_ads.tsv	all_735_anthropic_ads.tsv	2026-12-30	e251dd5bfcdec541f413504b72568cc65af2eca4028caa28a2c3320be84d0819
+Table, all 875 openai titles	tables/all_875_openai_titles.tsv	all_875_openai_titles.tsv	2026-12-30	e65228e1b99f2fb72bf00d8adc0817d263dd1206a819580784a9f9bb88e6842f
+Table, five american jobs	tables/five_american_jobs.tsv	five_american_jobs.tsv	2026-12-30	146702880ef9ea0cdc8981fbde150fe0f77cbd9ccb9801872c79467367eb304d
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	534ee316deffa0e6d2f04dfcd5a2e947fadd7966670934d2f39ab1157cffbf4e
+Table, whole set	tables/whole_set.tsv	whole_set.tsv	2026-12-30	c0c3214b89ea646b2d427599bcc48e464c3c01f1f33ea8c227cf32c67af32994
+OpenAI, Community Engagement Lead, Texas	https://jobs.ashbyhq.com/openai/b5a6e300-5f33-4ac8-9fb3-11578e5cdd14	oa_b5a6e300-5f33-4ac8-9fb3-11578e5cdd14.html	2026-12-30	56e6dc28926cf2b37f5690412bc3c7e8bb757f6cb822d9429f578594c8a85e2b
+OpenAI, Community Engagement Lead, Southeast	https://jobs.ashbyhq.com/openai/ecb1119c-0439-4b8d-938b-851b3ed84a02	oa_ecb1119c-0439-4b8d-938b-851b3ed84a02.html	2026-12-30	2d646365906d56a4a5e76714d4b665c6902526cde0e59a31214fbda58d68a770
+Anthropic, Community Engagement Manager, Data Centers (Ohio)	https://job-boards.greenhouse.io/anthropic/jobs/5498412008	ad_5498412008.html	2026-12-30	788159839e6da078ccb7ff578db604a77ae61c05e17659cb67b9d7862abfd12e
+Anthropic, Community Engagement Manager, Data Centers (Indiana & Kentucky)	https://job-boards.greenhouse.io/anthropic/jobs/5454535008	ad_5454535008.html	2026-12-30	0aca2cc7a1ad800e406142b276b32b35b63ae02b0a0c085732ddd99b5b9f0bc1
+Anthropic, Community Engagement Manager, Data Centers (Louisiana)	https://job-boards.greenhouse.io/anthropic/jobs/5452691008	ad_5452691008.html	2026-12-30	977f875a2bea14d3836be95f725030d66051d335405d7ee9510037d887238357
+Anthropic, Community Engagement Manager, Data Centers (Montana & Utah)	https://job-boards.greenhouse.io/anthropic/jobs/5454315008	ad_5454315008.html	2026-12-30	cffd063fd1c3d5d80027844e94c372b23df342c1bc0f28476d7fa233ee9282a1
+Anthropic, Community Engagement Manager, Data Centers (West Texas)	https://job-boards.greenhouse.io/anthropic/jobs/5391983008	ad_5391983008.html	2026-12-30	bd25b73ff8e4999ec04ddf5f0f25e4fcf0e739d57d31d862cee8d1092b7682a7
+Anthropic, Community Engagement Manager, Data Centres (Canada)	https://job-boards.greenhouse.io/anthropic/jobs/5486907008	ad_5486907008.html	2026-12-30	fc0d1842b26864dc98fda15357d129cae1cb09294cdd26f175929f49cbad4518
+Anthropic, Head of Community Relations, Compute	https://job-boards.greenhouse.io/anthropic/jobs/5456315008	ad_5456315008.html	2026-12-30	77eff9ee3272959dc7a213f0b9a1359305b8554f68c0ab63c46e8fd9e0a7e157
+Anthropic, Covering electricity price increases from our data centers	https://www.anthropic.com/news/covering-electricity-price-increases	covering-electricity-price-increases.html	2026-12-30	92ddca704c35359342119d4465ceebbf416052f5056c3f58e7d3cc9cafa0e565
+Anthropic, Community Engagement Manager, Data Centres (Australia)	https://job-boards.greenhouse.io/anthropic/jobs/5493884008	ad_5493884008.html	2026-12-30	bdf912a73e5925ba655633179e3997518ae9626cded0fedcd1a58520ecceac6a
+Anthropic, Community Engagement Manager, Data Centres (United Kingdom)	https://job-boards.greenhouse.io/anthropic/jobs/5504935008	ad_5504935008.html	2026-12-30	51db76ebc931f68530e4c3c8266013aedd193de998568dbafb2057db250523e8
+Anthropic, all 735 ads in full text	https://boards-api.greenhouse.io/v1/boards/anthropic/jobs?content=true	anthropic_735_ads_20261230.json	2026-12-30	16dd826bb030e690a1242b3e42dc77c417d930a988894eefc76f5330c240da09
+OpenAI, the job board, 875 titles	https://jobs.ashbyhq.com/openai	openai_ashby.html	2026-12-30	f21af658a1e99a610080c5ee8fcb58aa6607558b348173f3d7a4477396af4eab
+Wikipedia, Police jury	https://en.wikipedia.org/wiki/Police_jury	wikipedia_police_jury.html	2026-12-30	3dc0ae02f880634ade382b813386b78f69c0e871c82b21686ea39f8a03e8f094
