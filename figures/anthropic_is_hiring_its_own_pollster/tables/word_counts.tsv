@@ -1,0 +1,5 @@
+words	in the ad	on the whole page	rule
+poll or polling	13	13	\bpoll(?:s|ing)?\b
+message or messaging	7	7	\bmessag(?:e|es|ing)\b
+campaign or campaigns	7	10	\bcampaigns?\b
+safe or safety	3	5	\bsafe(?:ty)?\b
