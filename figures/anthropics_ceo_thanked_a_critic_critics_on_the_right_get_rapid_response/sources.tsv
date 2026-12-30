@@ -1,0 +1,12 @@
+paper	address	file	read on	sha256
+Table, the quotations	tables/the_words.tsv	the_words.tsv	2026-12-29	6857ec714aea5dea98e3a5c7b54671caa061268a78c8c1069e6961d78dfa5592
+Table, all 736 ads	tables/all_736_ads.tsv	all_736_ads.tsv	2026-12-29	a78932ae8a5bf070e8e92d66bfee7c2e313bf33b5454deafd0e21d7ded97a07e
+Table, 47 older policy ads	tables/older_policy_ads.tsv	older_policy_ads.tsv	2026-12-29	0fc2ced7ed9ec21d23f1a14296720ab3e66650f98dcd531afc316af346c61e7e
+Dario Amodei on X, Oct. 20, 2026	https://x.com/DarioAmodei/status/2112732230124818891	2112732230124818891.json.gz	2026-12-29	218f553664dabe876df2ad67f95a674093d10c32b6cd76aa6f900c944e89d3a5
+Center for AI Safety, Nov. 18, 2026	https://safe.ai/news/anthropic-is-not-a-safe-ai-company	cais_statement_20261118.txt	2026-12-29	b6ab7bab1638f188007ba8bade568a2c5aece21e962e53804df7bdfa0641d475
+Fortune, Nov. 28, 2026	https://fortune.com/2026/11/28/anthropic-ipo-culture-clash-ai-safety-effective-altruism/	fortune_20261128.txt	2026-12-29	6e119b9f0238e17d249de30956e3c16d408fcc8bb54fc3c6083d7ff3244f21fa
+Anthropic, Chris Olah, May 25, 2026	https://www.anthropic.com/news/chris-olah-pope-leo-encyclical	ant_vatican.txt	2026-12-29	d088de1efa610fb55905ee63a02bc6d2f08064aa67fe1227ec73cf456b5679bf
+Dario Amodei, The Adolescence of Technology, January 2026	https://www.darioamodei.com/essay/the-adolescence-of-technology	adolescence_20260126.txt	2026-12-29	573112617558e2e1b73bf93c8bd5447d7ab0fa9bee00e4fe656a4f7bd7c05497
+Anthropic, the ad, text	https://job-boards.greenhouse.io/anthropic/jobs/5499471008	ad_5499471008.txt	2026-12-29	2feb21918cf8347176f26d0679c4ae3ab702f25243ba63670a8c247772312035
+Anthropic, the ad, page	https://job-boards.greenhouse.io/anthropic/jobs/5499471008	ad_5499471008.html	2026-12-29	207bc92982a5761d2e2822f283cdaeab6955c9fc3a5f49c92060b4460de1fe42
+Anthropic, all 736 ads in full text	https://boards-api.greenhouse.io/v1/boards/anthropic/jobs?content=true	anthropic_board_736_ads.json	2026-12-29	226210518971925ea6e694a66c5755a89610cca7e1f3dd24b975bd02ff4d58d5
