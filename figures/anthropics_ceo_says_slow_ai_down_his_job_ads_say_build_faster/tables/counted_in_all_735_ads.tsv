@@ -1,0 +1,16 @@
+rule	exact words	ads that have them	which
+in the text of the ad	to achieve the speed and scale required for frontier AI development	1	Data Center Energy Lead
+in the text of the ad	expedite approval processes	1	Data Center Energy Lead
+in the text of the ad	on the fastest possible schedule	2	Senior Data Center Capacity Delivery Manager; Senior Data Center Capacity Delivery Manager, AUS
+in the text of the ad	faster than the industry normally does	2	Data Center Electrical Engineer; Data Center Mechanical Engineer
+in the text of the ad	build and deliver faster than normal	1	Senior Data Center Capacity Delivery Manager, AUS
+in the text of the ad	faster than the equipment industry has been asked to go	1	Supply Chain Manager, Data Center Infrastructure Equipment
+in the text of the ad	at a pace the equipment industry has rarely been asked to match	1	Supplier Industrialization Engineer
+in the text of the ad	to get it built fast	1	Structural Engineer, Data Center Infrastructure
+in the text of the ad	at a scale and pace that outruns	1	Data Center OFE - Sourcing Lead, Data Center Power & Cooling
+in the text of the ad	surface concerns before they escalate	8	Community Engagement Manager, Data Centers (Indiana & Kentucky); Community Engagement Manager, Data Centers (Louisiana); Community Engagement Manager, Data Centers (Montana & Utah); Community Engagement Manager, Data Centers (Ohio); Community Engagement Manager, Data Centers (West Texas); Community Engagement Manager, Data Centres (Australia); Community Engagement Manager, Data Centres (Canada); Community Engagement Manager, Data Centres (United Kingdom)
+in the text of the ad	move quickly and responsibly	8	Community Engagement Manager, Data Centers (Indiana & Kentucky); Community Engagement Manager, Data Centers (Louisiana); Community Engagement Manager, Data Centers (Montana & Utah); Community Engagement Manager, Data Centers (Ohio); Community Engagement Manager, Data Centers (West Texas); Community Engagement Manager, Data Centres (Australia); Community Engagement Manager, Data Centres (Canada); Community Engagement Manager, Data Centres (United Kingdom)
+in the text of the ad	bring community input into how projects are planned	8	Community Engagement Manager, Data Centers (Indiana & Kentucky); Community Engagement Manager, Data Centers (Louisiana); Community Engagement Manager, Data Centers (Montana & Utah); Community Engagement Manager, Data Centers (Ohio); Community Engagement Manager, Data Centers (West Texas); Community Engagement Manager, Data Centres (Australia); Community Engagement Manager, Data Centres (Canada); Community Engagement Manager, Data Centres (United Kingdom)
+in the title	Community Engagement Manager, Data Cent	8	Community Engagement Manager, Data Centers (Indiana & Kentucky); Community Engagement Manager, Data Centers (Louisiana); Community Engagement Manager, Data Centers (Montana & Utah); Community Engagement Manager, Data Centers (Ohio); Community Engagement Manager, Data Centers (West Texas); Community Engagement Manager, Data Centres (Australia); Community Engagement Manager, Data Centres (Canada); Community Engagement Manager, Data Centres (United Kingdom)
+in the title	Pacing	1	Technical Program Manager, Pacing
+control, made-up words: must be 0	zebra quartz	0	

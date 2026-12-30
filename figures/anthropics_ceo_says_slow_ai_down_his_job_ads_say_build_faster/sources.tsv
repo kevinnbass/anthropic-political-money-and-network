@@ -1,0 +1,20 @@
+document	address	file	day read	sha256
+Table, every quotation	tables/quotations.tsv	quotations.tsv	2026-12-30	f4a9563d26918ead830dc9a2bb901b1dc3761ccaa06d8d4a2dfa631f11c61a98
+Table, what was counted	tables/counted_in_all_735_ads.tsv	counted_in_all_735_ads.tsv	2026-12-30	3fabeb07290c332964fa9e2727a0200435ef822fb1ec69166864543b8d010a2c
+Table, all 735 ads	tables/all_735_ads.tsv	all_735_ads.tsv	2026-12-30	94c8314c05d12a20b320edd45c0b22e8ef3f048b89fa6fd2a161ab98ded563d8
+Table, the bars	tables/bars_on_the_card.tsv	bars_on_the_card.tsv	2026-12-30	7fde96d7b124489ff086fa110002aaa425a8b4a340f2e9bb998a482b7efc96d8
+Anthropic, all 735 ads in full text	https://boards-api.greenhouse.io/v1/boards/anthropic/jobs?content=true	anthropic_735_ads_20261230.json	2026-12-30	16dd826bb030e690a1242b3e42dc77c417d930a988894eefc76f5330c240da09
+Dario Amodei, We Must Pace the Frontier	https://darioamodei.com/post/we-must-pace-the-frontier	essay1.html	2026-12-30	346a14ea12a7eedc79251aac8fdfb131f912fe3000607698ab2ca58cdcff48eb
+Dario Amodei, We Must Pace the Frontier, Part 2	https://darioamodei.com/post/we-must-pace-the-frontier-part-2	essay2.html	2026-12-30	e287f9492b6815a088513da5e9543d299f4e59321d626fe38c2c9117cd569222
+Anthropic, Covering electricity price increases from our data centers	https://www.anthropic.com/news/covering-electricity-price-increases	covering-electricity-price-increases.html	2026-12-30	92ddca704c35359342119d4465ceebbf416052f5056c3f58e7d3cc9cafa0e565
+Anthropic, Data Center Energy Lead	https://job-boards.greenhouse.io/anthropic/jobs/5454474008	ad_5454474008.html	2026-12-30	586695cc54e316832deefcaf0dd6f09d04d7b285e157b085f5869ffe8fc9add7
+Anthropic, Senior Data Center Capacity Delivery Manager	https://job-boards.greenhouse.io/anthropic/jobs/5128936008	ad_5128936008.html	2026-12-30	8c2051cd9fb74eeae5cc00b1f1657c8ed062ef7459833232691df3ce6ed371ba
+Anthropic, Senior Data Center Capacity Delivery Manager, AUS	https://job-boards.greenhouse.io/anthropic/jobs/5215130008	ad_5215130008.html	2026-12-30	14fcb4d531602709601f265b9358cf574d0a06abb3cd2af1518910aa630bd057
+Anthropic, Data Center Electrical Engineer	https://job-boards.greenhouse.io/anthropic/jobs/5508491008	ad_5508491008.html	2026-12-30	476a71a732eb4b77d2df36cadc8bb0ab20d685a54e5e2d4ba918ad37a5e682af
+Anthropic, Data Center Mechanical Engineer	https://job-boards.greenhouse.io/anthropic/jobs/5508496008	ad_5508496008.html	2026-12-30	01bd4f3500dd541a47d69bc744cd5f377557aaccb5521a13f3661f098f533bad
+Anthropic, Supply Chain Manager, Data Center Infrastructure Equipment	https://job-boards.greenhouse.io/anthropic/jobs/5399225008	ad_5399225008.html	2026-12-30	0ac9dd126cc6d1f67bee3584ede9dddc9802b06c32d3aa7552c705fa86b02d55
+Anthropic, Supplier Industrialization Engineer	https://job-boards.greenhouse.io/anthropic/jobs/5504201008	ad_5504201008.html	2026-12-30	290bdadff11a8a46b3f7494a63fb035b197bf644904d067a3f757ef48c7273c8
+Anthropic, Structural Engineer, Data Center Infrastructure	https://job-boards.greenhouse.io/anthropic/jobs/5499889008	ad_5499889008.html	2026-12-30	4d83e29501284f5fd5a8f54810000e93a575daff169396d45220e0e235dfbccd
+Anthropic, Data Center OFE - Sourcing Lead, Data Center Power & Cooling	https://job-boards.greenhouse.io/anthropic/jobs/5409569008	ad_5409569008.html	2026-12-30	9364983a4fcc80473de2c639b104970446bdfd571dbb083af895bc959e413239
+Anthropic, Community Engagement Manager, Data Centers (Ohio)	https://job-boards.greenhouse.io/anthropic/jobs/5498412008	ad_5498412008.html	2026-12-30	788159839e6da078ccb7ff578db604a77ae61c05e17659cb67b9d7862abfd12e
+Anthropic, Technical Program Manager, Pacing	https://job-boards.greenhouse.io/anthropic/jobs/5479135008	ad_5479135008.html	2026-12-30	03eaa146691bca9bbfeb5d7865a171dadf8f3d7e42aae75226892d45e5d7f68e
