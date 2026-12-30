@@ -1,0 +1,59 @@
+day	person	employer_as_printed	receiver	dollars	report
+2025-01-27	A	Anthropic	Manny Rutinel	6600	1886793
+2025-01-27	L	an AI safety group	Manny Rutinel	6600	1886793
+2025-01-28	N	Model Evaluation Threat Research	Manny Rutinel	6600	1886793
+2025-02-22	J	Facebook	Manny Rutinel	7000	1886793
+2025-06-24	F	Anthropic	Manny Rutinel	7000	1903273
+2025-06-27	H	OpenAI	Manny Rutinel	7000	1903273
+2025-06-27	L	an AI safety group	Manny Rutinel	400	1903273
+2025-06-28	N	Model Evaluation & Threat Research	Manny Rutinel	400	1903273
+2025-10-20	A	Anthropic	Alex Bores	7000	1958064
+2025-10-20	B	Anthropic	Alex Bores	7000	1958064
+2025-10-20	E	Anthropic	Alex Bores	7000	1958064
+2025-10-20	F	Anthropic	Alex Bores	7000	1958064
+2025-10-20	G	Anthropic PBC	Alex Bores	7000	1958064
+2025-10-20	H	OpenAI	Alex Bores	7000	1958064
+2025-10-20	I	Google	Alex Bores	7000	1958064
+2025-10-20	J	Anthropic	Alex Bores	7000	1958064
+2025-10-20	K	AI Futures Project	Alex Bores	7000	1958064
+2025-10-20	L	an AI safety group	Alex Bores	7000	1958064
+2025-10-20	M	Open Philanthropy	Alex Bores	7000	1958064
+2025-10-20	N	own name	Alex Bores	7000	1958064
+2025-10-21	G	Anthropic Pbc	Scott Wiener	7000	2010862
+2025-10-22	A	Anthropic	Scott Wiener	7000	2010862
+2025-10-22	E	Anthropic	Scott Wiener	7000	2010862
+2025-10-22	F	Anthropic	Scott Wiener	7000	2010862
+2025-10-22	H	OpenAI	Scott Wiener	7000	2010862
+2025-10-22	I	Google	Scott Wiener	7000	2010862
+2025-10-22	K	Ai Futures Project	Scott Wiener	7000	2010862
+2025-10-22	L	an AI safety group	Scott Wiener	7000	2010862
+2025-10-22	M	Open Philanthropy	Scott Wiener	7000	2010862
+2025-10-22	N	Model Evaluation Threat Research	Scott Wiener	7000	2010862
+2025-11-06	J	Facebook	Scott Wiener	7000	2010862
+2025-11-28	D	Anthropic, Pbc	Scott Wiener	3500	2010862
+2025-12-06	B	Anthropic	Scott Wiener	7000	2010862
+2025-12-22	D	Anthropic, Pbc	Scott Wiener	1000	2010862
+2026-02-05	G	Anthropic PBC	Manny Rutinel	7000	1966670
+2026-03-24	I	Google	Manny Rutinel	7000	1966670
+2026-03-29	K	AI Futures Project	Manny Rutinel	3500	1966670
+2026-03-31	B	Anthropic	Manny Rutinel	7000	1966670
+2026-03-31	C	Anthropic	Manny Rutinel	3500	1966670
+2026-03-31	E	Anthropic	Manny Rutinel	3500	1966670
+2026-03-31	C	Anthropic	Alex Bores	7000	1967248
+2026-03-31	C	Anthropic	Scott Wiener	7000	2010863
+2026-04-28	D	Anthropic, Pbc	Alex Bores	7000	1982842
+2026-04-28	D	Anthropic, Pbc	Scott Wiener	2500	2010864
+2026-04-29	A	Anthropic	Amish Shah	3500	1989705
+2026-04-29	J	Facebook	Amish Shah	3500	1989705
+2026-04-29	L	an AI safety group	Amish Shah	1000	1989705
+2026-04-30	B	Anthropic	Amish Shah	3500	1989705
+2026-04-30	C	Anthropic	Amish Shah	3500	1989705
+2026-04-30	D	Anthropic	Amish Shah	3500	1989705
+2026-04-30	E	Anthropic	Amish Shah	3500	1989705
+2026-04-30	F	Anthropic	Amish Shah	3500	1989705
+2026-04-30	H	Openai	Amish Shah	3500	1989705
+2026-04-30	I	Google	Amish Shah	3500	1989705
+2026-04-30	K	Ai Futures Project	Amish Shah	3500	1989705
+2026-04-30	M	Coefficient Giving	Amish Shah	3500	1989705
+2026-04-30	N	own name	Amish Shah	3500	1989705
+2026-05-01	G	Anthropic	Amish Shah	3500	1989705
