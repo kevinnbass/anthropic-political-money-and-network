@@ -1,0 +1,10 @@
+who	dollars	what it is	where it stands
+Marsha Blackburn	73200.00	campaign for governor of Tennessee, 14 gifts	https://github.com/kevinnbass/anthropic-political-money-and-network/blob/main/tables/state_lines.tsv
+Amy Klobuchar	34000.00	campaign for governor of Minnesota, 9 gifts	https://github.com/kevinnbass/anthropic-political-money-and-network/blob/main/tables/state_lines.tsv
+Michael Bennet	1450.00	campaign for governor of Colorado, two gifts, one of them given back	https://github.com/kevinnbass/anthropic-political-money-and-network/blob/main/tables/state_lines.tsv
+Tim Scott	75000.00	Tim Scott Victory Fund, a joint fund, 9 gifts; no part of them is listed at the campaign or the leadership PAC	https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/main/data/money/frozen_employee_gifts.tsv
+Mike Lee	38500.00	Mike Lee Victory Fund, a joint fund, the rest of 4 gifts of $51,500; $13,000 of them is listed at the leadership PAC and counted	https://docquery.fec.gov/dcdev/posted/2050807.fec
+Angela Alsobrooks	36000.00	Alsobrooks Victory Fund, a joint fund, 3 gifts; no part of them is listed yet at the campaign or the leadership PAC	https://docquery.fec.gov/dcdev/posted/2055180.fec
+Bernie Moreno	16000.00	Team Moreno, a joint fund, 2 gifts; no part of them is listed yet at the campaign or the leadership PAC	https://docquery.fec.gov/dcdev/posted/2056716.fec
+Bernie Sanders	10.00	one gift through ActBlue, named in the report of ActBlue alone	https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/main/data/money/frozen_employee_gifts.tsv
+Jim Banks	45500.00	13 entries; the campaign first reported Anthropic as the employer, its corrected report says INFORMATION REQUESTED	https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/main/figures/BK1-banks-amended-reports
