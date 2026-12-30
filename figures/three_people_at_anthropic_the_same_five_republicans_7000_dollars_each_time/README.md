@@ -1,0 +1,73 @@
+# Three people at Anthropic. The same five Republicans. $7,000 each time.
+
+![A time line with five rows, one for each lawmaker, lettered dots for the gifts from people who list Anthropic, a sixth row for Mike Rounds and three small charts.](CARD.png)
+
+[The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
+
+From May 1 to 11, 2026 three people who list Anthropic as their employer each gave $7,000 to the same five Republicans in Congress. **That is $35,000 a person and $105,000 together.** Nine of the 15 gifts, $63,000, carry the first of May. A fourth person gave $7,000 to four of the five by May 31.
+
+**Two facts belong right beside it.** By June 1 all three had also given Senator Mike Rounds, a Republican from South Dakota, $7,000. And from May 1 to 11 other people at Anthropic gave $160,000 to 17 Democratic committees. That is more than the $136,000 that the five got in these days from everybody who lists Anthropic.
+
+**No report says who picked the five, or if anybody did.** The gifts are legal, and the reports list each one as a personal gift.
+
+## The five
+
+| Lawmaker | State | Chairs | From people who list Anthropic, January 2025 to November 23, 2026 |
+| --- | --- | --- | ---: |
+| Brett Guthrie | Kentucky | [Committee on Energy and Commerce](https://clerk.house.gov/xml/lists/MemberData.xml) | $122,913 |
+| Shelley Moore Capito | West Virginia | [Committee on Environment and Public Works](https://www.senate.gov/general/committee_membership/committee_memberships_SSEV.xml) | $104,000 |
+| Jay Obernolte | California | [Subcommittee on Research and Technology](https://clerk.house.gov/xml/lists/MemberData.xml) | $102,757 |
+| Pete Ricketts | Nebraska | [Subcommittee on East Asia, the Pacific, and International Cybersecurity Policy](https://www.senate.gov/general/committee_membership/committee_memberships_SSFR.xml) | $100,500 |
+| Brian Mast | Florida | [Committee on Foreign Affairs](https://clerk.house.gov/xml/lists/MemberData.xml) | $57,000 |
+
+Together it is $487,170 from 25 people: $59,787 in the 16 months before May 2026, $150,500 in May and $276,883 from June to November 23. [Every gift](tables/every_gift_to_the_five.tsv), by day and by letter, without names. [The reports to the Federal Election Commission](tables/the_reports.tsv) in the newest version of each: 91 of the five and one of Rounds.
+
+The names are public at the FEC. We leave them out.
+
+## How rare is that?
+
+The reports of May 2026 list 973 people with a gift to at least one of the five. [Four of them gave to more than two](tables/how_many_of_the_five_a_person_gave_to_in_may.tsv): three to all five and one to four. All four list Anthropic. Of the 13 who gave to two, none does.
+
+## The sixth name
+
+[Mike Rounds got $7,000 from C on May 18, from B on May 19 and from A on June 1](tables/mike_rounds_by_june_1.tsv), the day before the primary in South Dakota. D gave $1,000 on June 1. From April 29 to June 1 ten people who list Anthropic gave Rounds’ campaign $54,600.
+
+## The days
+
+| 2026 | What | Paper |
+| --- | --- | --- |
+| December 18, 2025 | Mast files a House bill on AI chips (AI OVERWATCH Act) | [record](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6875.xml) |
+| January 21 | Mast’s committee votes for it, 42 to 2 | [record](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6875.xml) |
+| April 13 | Ricketts files the MATCH Act, on chip machines | [record](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4281.xml) |
+| April 22 | Mast’s committee votes for the House MATCH Act, 36 to 8 | [record](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8170.xml) |
+| April 30 | Ricketts signs on to a Senate bill on AI chips (AI OVERWATCH Act) | [record](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4456.xml) |
+| May 12 | primaries of Capito and Ricketts | [FEC list](https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf) |
+| May 19 | primary of Guthrie | [FEC list](https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf) |
+| June 2 | primaries of Obernolte and Rounds | [FEC list](https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf) |
+| June 18 | Obernolte files an AI security bill | [record](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9363.xml) |
+| June 24 | Ricketts offers MATCH rules for the defense bill | [record](https://www.govinfo.gov/content/pkg/CREC-2026-06-24/html/CREC-2026-06-24-pt1-PgS3527.htm) |
+| July 23 | Obernolte files the FRONTIER Act, on AI | [record](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9925.xml) |
+| August 18 | primary of Mast | [FEC list](https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf) |
+
+## What speaks against a big reading
+
+1. **The primaries explain the days.** Capito and Ricketts had theirs on May 12, Guthrie on May 19 and Obernolte on June 2. A gift for a primary comes before it. Mast’s primary was on August 18.
+2. **$7,000 is the usual top sum.** One person may give a candidate [$3,500 for each election](https://www.fec.gov/help-candidates-and-committees/candidate-taking-receipts/contribution-limits/), so $7,000 for a primary and a general election. Equal sums prove little. The equal names are the find.
+3. **Colleagues talk to each other.** That needs no organizer.
+4. **Others at Anthropic gave Democrats more.** From May 1 to 11 twelve other people who list Anthropic gave $160,000 to [17 Democratic committees](tables/democratic_committees_may_1_to_11.tsv). The five got $136,000 in the same days. None of the $160,000 came from A, B, C or D.
+5. **Many Republicans hold a gavel.** On the House Clerk’s list of December 22, 2026 [78 of the 221 members who sit with the House Republicans](https://clerk.house.gov/xml/lists/MemberData.xml) chair a committee or a subcommittee, 21 of them a full committee. The Senate isn’t counted here.
+6. **“In May” matters.** From April to June a fifth person gave to all five. That person lists another company.
+7. **May 11 is a chosen end.** The three gave to other Republicans, too, before and after these 11 days. By June 1 all three had given to Mike Rounds, so the list of five becomes a list of six. One of the three gave Senator Jim Banks $7,000 on April 9.
+8. **Money from people at Anthropic came before May 1, too.** In mid-April three others gave Capito $7,000 each, and on April 29 one gave Mast $7,000. No paper ties a gift to an act.
+9. **Capito’s row has no act of its own, and neither has Guthrie’s.** The acts on this time line belong to Ricketts, Mast and Obernolte.
+
+## How to check it
+
+Python 3.11 or later and [Pillow](build/requirements.txt). From this directory:
+
+```sh
+python3 -IB build/count.py --check
+sha256sum -c MANIFEST.sha256
+```
+
+The federal reports hold names and home addresses and aren’t copied here, only their addresses. Success ends with `count: PASS`. [Addresses, dates and file hashes](sources.tsv).

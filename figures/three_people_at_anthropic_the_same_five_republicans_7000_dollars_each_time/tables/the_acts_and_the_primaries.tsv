@@ -1,0 +1,13 @@
+day	kind	lawmaker	what	saved_file	exact_words	address
+2025-12-18	act	Brian Mast	Mast files a House bill on AI chips (AI OVERWATCH Act)	BILLSTATUS-119hr6875.xml	Rep. Mast, Brian J. [R-FL-21]	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6875.xml
+2026-01-21	act	Brian Mast	Mast’s committee votes for it, 42 to 2	BILLSTATUS-119hr6875.xml	Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 42 - 2.	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6875.xml
+2026-04-13	act	Pete Ricketts	Ricketts files the MATCH Act, on chip machines	BILLSTATUS-119s4281.xml	Sen. Ricketts, Pete [R-NE]	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4281.xml
+2026-04-22	act	Brian Mast	Mast’s committee votes for the House MATCH Act, 36 to 8	BILLSTATUS-119hr8170.xml	Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 36 - 8.	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8170.xml
+2026-04-30	act	Pete Ricketts	Ricketts signs on to a Senate bill on AI chips (AI OVERWATCH Act)	BILLSTATUS-119s4456.xml	<sponsorshipDate>2026-04-30</sponsorshipDate>	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4456.xml
+2026-05-12	primary	Capito and Ricketts	primaries of Capito and Ricketts	fec_2026_primary_dates.txt	West Virginia S 5/12	https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+2026-05-19	primary	Brett Guthrie	primary of Guthrie	fec_2026_primary_dates.txt	Kentucky S 5/19	https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+2026-06-02	primary	Jay Obernolte and Mike Rounds	primaries of Obernolte and Rounds	fec_2026_primary_dates.txt	South Dakota S 6/2	https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+2026-06-18	act	Jay Obernolte	Obernolte files an AI security bill	BILLSTATUS-119hr9363.xml	<introducedDate>2026-06-18</introducedDate>	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9363.xml
+2026-06-24	act	Pete Ricketts	Ricketts offers MATCH rules for the defense bill	CREC-2026-06-24-pt1-PgS3527.htm	SA 6398. Mr. RICKETTS (for himself and Mr. Kim) submitted an amendment	https://www.govinfo.gov/content/pkg/CREC-2026-06-24/html/CREC-2026-06-24-pt1-PgS3527.htm
+2026-07-23	act	Jay Obernolte	Obernolte’s FRONTIER Act, on AI	BILLSTATUS-119hr9925.xml	Referred to the Committee on Energy and Commerce, and in addition to the Committee on Science, Space, and Technology	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9925.xml
+2026-08-18	primary	Brian Mast	primary of Mast	fec_2026_primary_dates.txt	Florida S 8/18	https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf

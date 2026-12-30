@@ -1,0 +1,67 @@
+day	person	lawmaker	paid_to	dollars	already_taken_off_because_paid_back
+2025-10-06	E	Brian Mast	campaign	5000.00	0.00
+2025-11-03	F	Jay Obernolte	campaign	7287.12	0.00
+2025-12-08	G	Brett Guthrie	campaign	500.00	0.00
+2026-01-26	H	Brett Guthrie	campaign	7000.00	0.00
+2026-01-27	I	Brett Guthrie	campaign	3500.00	0.00
+2026-02-02	I	Brett Guthrie	campaign	3500.00	0.00
+2026-04-13	H	Shelley Moore Capito	campaign	7000.00	0.00
+2026-04-14	E	Shelley Moore Capito	campaign	7000.00	0.00
+2026-04-15	J	Shelley Moore Capito	campaign	7000.00	0.00
+2026-04-27	F	Shelley Moore Capito	campaign	5000.00	0.00
+2026-04-29	H	Brian Mast	campaign	7000.00	0.00
+2026-05-01	B	Jay Obernolte	campaign	7000.00	0.00
+2026-05-01	A	Jay Obernolte	campaign	7000.00	0.00
+2026-05-01	C	Jay Obernolte	campaign	7000.00	287.11
+2026-05-01	C	Pete Ricketts	joint fund	7000.00	0.00
+2026-05-01	B	Pete Ricketts	joint fund	7000.00	0.00
+2026-05-01	B	Brian Mast	campaign	7000.00	0.00
+2026-05-01	C	Brian Mast	campaign	7000.00	0.00
+2026-05-01	C	Brett Guthrie	joint fund	7000.00	0.00
+2026-05-01	B	Brett Guthrie	joint fund	7000.00	0.00
+2026-05-02	A	Shelley Moore Capito	campaign	7000.00	0.00
+2026-05-02	C	Shelley Moore Capito	campaign	7000.00	0.00
+2026-05-03	A	Brett Guthrie	joint fund	7000.00	0.00
+2026-05-04	E	Brian Mast	joint fund	2000.00	0.00
+2026-05-04	K	Brian Mast	joint fund	15000.00	0.00
+2026-05-04	A	Pete Ricketts	joint fund	7000.00	0.00
+2026-05-04	A	Brian Mast	campaign	7000.00	0.00
+2026-05-11	B	Shelley Moore Capito	campaign	7000.00	0.00
+2026-05-11	D	Shelley Moore Capito	campaign	7000.00	0.00
+2026-05-11	D	Brian Mast	campaign	7000.00	0.00
+2026-05-16	D	Brett Guthrie	joint fund	7000.00	0.00
+2026-05-20	G	Jay Obernolte	campaign	500.00	0.00
+2026-05-31	D	Jay Obernolte	campaign	7000.00	0.00
+2026-06-09	J	Pete Ricketts	joint fund	8500.00	0.00
+2026-06-15	E	Pete Ricketts	joint fund	8500.00	0.00
+2026-06-22	B	Pete Ricketts	joint fund	5000.00	0.00
+2026-06-22	L	Pete Ricketts	joint fund	7000.00	0.00
+2026-06-23	M	Pete Ricketts	joint fund	17000.00	0.00
+2026-06-23	N	Brett Guthrie	joint fund	12913.22	0.00
+2026-06-24	M	Brett Guthrie	joint fund	25000.00	0.00
+2026-06-29	O	Brett Guthrie	joint fund	12500.00	0.00
+2026-06-30	K	Pete Ricketts	joint fund	16500.00	0.00
+2026-06-30	E	Pete Ricketts	joint fund	16500.00	0.00
+2026-06-30	K	Brett Guthrie	joint fund	12500.00	0.00
+2026-07-16	P	Jay Obernolte	campaign	3500.00	0.00
+2026-07-16	E	Jay Obernolte	campaign	3500.00	0.00
+2026-07-17	H	Jay Obernolte	campaign	3500.00	0.00
+2026-07-22	M	Jay Obernolte	joint fund	10000.00	0.00
+2026-07-23	O	Jay Obernolte	joint fund	10000.00	0.00
+2026-08-10	Q	Brett Guthrie	campaign	3500.00	0.00
+2026-08-10	Q	Jay Obernolte	campaign	3500.00	0.00
+2026-08-11	R	Jay Obernolte	campaign	3500.00	0.00
+2026-08-11	K	Jay Obernolte	campaign	3500.00	0.00
+2026-08-13	S	Jay Obernolte	campaign	3500.00	143.56
+2026-08-13	T	Jay Obernolte	campaign	2826.50	0.00
+2026-08-23	U	Brett Guthrie	campaign	3500.00	0.00
+2026-08-23	P	Brett Guthrie	campaign	3500.00	0.00
+2026-09-01	N	Brett Guthrie	campaign	3500.00	0.00
+2026-09-01	E	Brett Guthrie	campaign	3500.00	0.00
+2026-09-11	V	Jay Obernolte	joint fund	10000.00	0.00
+2026-09-11	W	Jay Obernolte	campaign	2500.00	0.00
+2026-09-14	N	Jay Obernolte	campaign	3500.00	0.00
+2026-09-24	H	Shelley Moore Capito	joint fund	41500.00	0.00
+2026-09-24	X	Shelley Moore Capito	joint fund	8500.00	0.00
+2026-10-02	Y	Pete Ricketts	campaign	500.00	0.00
+2026-10-02	X	Jay Obernolte	campaign	3643.56	0.00
