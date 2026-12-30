@@ -10,7 +10,7 @@ Rep. Darren Soto of Florida sits on the House committee that will question the h
 
 ## Who got it
 
-| Who | What matters | From these people | Gifts | People | Days | Other people, same days |
+| Who | What matters | From these people | Gifts | People | Days | Others whom the report names, same days |
 | --- | --- | ---: | ---: | ---: | --- | --- |
 | Darren Soto | campaign for the House, Florida | $29,000 | 10 | 10 | August 2 to October 20, 2026 | 108 people, $95,946 |
 | Soto's PAC | the Sunshine Organization | $15,000 | 3 | 3 | September 13 to September 23, 2026 | 0 people, $0 |
@@ -28,7 +28,7 @@ The employer on each person's latest gifts. What every single gift prints stands
 ## What stands out
 
 - **Before August 2026 it was $0.** From January 1, 2025 to August 1, 2026 no gift to Soto's campaign or PAC lists Anthropic, OpenAI, Google DeepMind or Trajectory Labs.
-- **In September 2026 three people gave to Soto's PAC, $5,000 each, and all three list Anthropic.** From January 2025 to November 23, 2026 six people gave to that PAC, these three among them.
+- **In September 2026 three people gave directly to Soto's PAC, $5,000 each, and all three list Anthropic.** From January 2025 to November 23, 2026 six people gave directly to that PAC, these three among them.
 - **Two people gave to both on one day,** September 13, $8,500 each.
 
 ## What happened when

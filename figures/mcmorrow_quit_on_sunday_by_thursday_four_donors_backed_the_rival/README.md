@@ -1,6 +1,6 @@
 # McMorrow quit on Sunday. By Thursday four donors backed the rival.
 
-![Dots, one for each of the 193 people who had given McMorrow $7,000 by July 5. Of the 15 who list Anthropic, Google, Jane Street, Trajectory Labs or Coefficient Giving, six gave El-Sayed $7,000 from July 5 to 14, 2026. Of the 178 other people nobody did. Of the six, three list Anthropic, one Google, one Jane Street and one Trajectory Labs. The employers were chosen after the gifts were seen.](CARD.png)
+![Two lines in time. Gray: what six people had given Mallory McMorrow, $42,000 by June 3, 2026. McMorrow quits on Sunday, July 5. Red: what the same six had given Abdul El-Sayed, nothing in the reports before, $28,000 on Thursday, July 9, and $42,000 by July 14. Below: of McMorrow's $7,000 donors, 6 of the 15 who list Anthropic, Google, Jane Street, Trajectory Labs or Coefficient Giving gave El-Sayed $7,000 from July 5 to 14, and 0 of 178 other people. The employers were chosen after the gifts were seen.](CARD.png)
 
 [The picture in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
@@ -13,6 +13,8 @@ The map shows 15 people. Fourteen of them gave McMorrow $7,000 in 2026 and list 
 ## The map: who gave to whom, day by day
 
 ![McMorrow quit on Sunday. By Thursday four donors backed the rival. One row a politician, one letter a person, one dot a gift, by day.](CARD_2.png)
+
+**The 15 in the first picture aren't the 15 of the map.** The first picture counts everybody who gave McMorrow $7,000 by July 5 and lists one of the five employers. That takes in a person at Google who gave in March 2025 and isn't on the map, and it leaves out letter L, who lists no employer.
 
 ## Who got it
 
@@ -37,6 +39,7 @@ The employer on each person's latest gifts. What every single gift prints stands
 
 ## What stands out
 
+- **Six people had given McMorrow $42,000. Nine days after McMorrow quit, the same six had given El-Sayed $42,000.** [Day by day](tables/the_six_day_by_day.tsv).
 - **193 people had given McMorrow $7,000 by July 5.** In the nine days after it six of them gave El-Sayed $7,000, and it's these six. Of the 187 others one gave El-Sayed $3,500, one gave $1,000, and 185 gave nothing.
 - **For July 9 the report names about 330 givers to El-Sayed.** Only these four gave $7,000. For July 14 it names about 410, and only these two gave $7,000. On other days of those nine 16 more people gave $7,000.
 - **None of the six stands in El-Sayed's reports before McMorrow quit.**
@@ -66,6 +69,7 @@ The employer on each person's latest gifts. What every single gift prints stands
 - [Every gift on the map](tables/every_gift_on_the_map.tsv) · [The people, by letter](tables/the_people.tsv) · [Who got it](tables/who_got_it.tsv) · [What happened when](tables/what_happened_when.tsv)
 - [What the 193 people with $7,000 to McMorrow gave El-Sayed, before and after](tables/what_the_193_gave_el_sayed.tsv)
 - [Who moved by July 14, by employer](tables/who_moved_by_employer.tsv)
+- [What the six had given both, day by day](tables/the_six_day_by_day.tsv)
 - [El-Sayed from July 5 to 14, day by day](tables/el_sayed_day_by_day.tsv)
 - Report [1966642](https://docquery.fec.gov/dcdev/posted/1966642.fec) to the Federal Election Commission: McMorrow for Michigan, January to March 2026
 - Report [1996944](https://docquery.fec.gov/dcdev/posted/1996944.fec) to the Federal Election Commission: McMorrow for Michigan, April to June 2026

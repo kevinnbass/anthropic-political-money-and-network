@@ -1,0 +1,7 @@
+day	receiver	people	dollars_that_day	sum_to_mcmorrow	sum_to_el_sayed
+2026-03-29	Mallory McMorrow	A, F	14000	14000	0
+2026-05-11	Mallory McMorrow	P	7000	21000	0
+2026-06-02	Mallory McMorrow	C, N	14000	35000	0
+2026-06-03	Mallory McMorrow	O	7000	42000	0
+2026-07-09	Abdul El-Sayed	A, F, N, O	28000	42000	28000
+2026-07-14	Abdul El-Sayed	C, P	14000	42000	42000

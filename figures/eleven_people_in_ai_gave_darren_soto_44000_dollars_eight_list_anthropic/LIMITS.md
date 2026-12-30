@@ -6,3 +6,4 @@
 - Soto's new joint fund, Coqui Victory Fund 2026, lists nobody from an AI company. It got $35,000 through the donation site ActBlue without the givers' names in its own report, and those givers aren't checked.
 - The reports end on November 23, 2026. A gift of up to $200 stands in no list of names.
 - An employer line stands for one person, never for the employer.
+- Reports name only people who gave more than $200 in all. Smaller gifts aren't in the number of the others.

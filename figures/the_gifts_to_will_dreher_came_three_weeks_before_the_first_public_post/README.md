@@ -1,6 +1,6 @@
 # The gifts came first. The public post came three weeks later.
 
-![One dot for each person who gave to Will Dreher. April 11 to 27, 2026: 105 people, none of them from the AI world. April 28 to May 3, the next six days: 50 people, 21 of them from the AI world. May 21: the first post I found from outside the campaign that asks for gifts to Dreher. By then 24 people from the AI world had given. From the AI world means that the person lists an AI company, an AI safety group or a grant giver of that field. Each person's own money, not the employer's.](CARD.png)
+![Two lines in time, April 11 to May 31, 2026: what people had given Will Dreher. Red, from the AI world: nothing until April 27, then $49,200 from 21 people in six days, and $72,000 by May 31. Blue, all others named: $154,975 by May 31. An upright line on May 21: the first post I found from outside the campaign that asks for gifts to Dreher. Below: 0 of 105 donors before April 28 came from the AI world, and 21 of the 50 of April 28 to May 3. From the AI world means that the person lists an AI company, an AI safety group or a grant giver of that field. Each person's own money, not the employer's.](CARD.png)
 
 [The picture in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
@@ -36,6 +36,7 @@ The employer on each person's gift to Dreher. What every single gift prints stan
 ## What stands out
 
 - **21 of the 24 gave from April 28 to May 3**, $49,200. The 29 other people of those six days gave $31,945.
+- **By May 31 people from the AI world had given $72,000**, and all others whom the state's file names had given $154,975. [Day by day](tables/dreher_day_by_day.tsv), added up from the state's file.
 - **Ten of the 24 gave to three candidates in three states** from April 28 to May 3: to Dreher, to Amish Shah in Arizona and to David Siffert in New York. Two more people, who list other employers and aren't on the map, did the same.
 - **After the post of May 21 ten more came by the end of August**: four by May 27, three on May 30 and 31, and three later.
 
@@ -47,7 +48,7 @@ The employer on each person's gift to Dreher. What every single gift prints stan
 
 1. **The campaign itself was taking gifts from April 11 on.** We looked for posts by others.
 2. **The post of May 21 says itself that others had given before:** "A number of donors" worried about AI "have donated to him" already.
-3. **A Seattle news site told the story in June.** Post Alley wrote that the blogger who later wrote that post gave Dreher the maximum on April 28 "after they talked", and that this nod "uncorked about 50 donations within a week". By the state's file 50 people gave from April 28 to May 3, and 21 of them list an AI company, an AI safety group or a grant giver.
+3. **A Seattle news site told the story in June.** Post Alley wrote that the blogger who later wrote that post gave Dreher the maximum in late April "after they talked", and that this nod "uncorked about 50 donations within a week". By the state's file 50 people gave from April 28 to May 3, and 21 of them list an AI company, an AI safety group or a grant giver.
 4. **A donor told The Stranger how it went:** after a talk with Dreher the donor gave and encouraged friends at AI companies to give, too. That is word of mouth, and it is no secret.
 5. **An earlier public post may stand where we can't look.** The Effective Altruism Forum, X, Substack and mail lists are closed to our programs. One such post would change the title.
 6. **Dreher answered.** On [KNKX](https://www.knkx.org/politics/2026-10-12/ai-critic-will-dreher-challenges-northeast-seattle-state-rep-gerry-pollet), about gifts from people in the AI industry: "I don't know those folks, but from what I have read in their public statements, they are pretty desperate for anyone to strongly regulate AI."
@@ -57,6 +58,7 @@ The employer on each person's gift to Dreher. What every single gift prints stan
 ## The tables and the reports
 
 - [Who gave to Dreher before and after April 28](tables/before_and_after.tsv)
+- [What Dreher had been given by each day, April 11 to May 31](tables/dreher_day_by_day.tsv)
 - [Every gift on the map](tables/every_gift_on_the_map.tsv) · [The people, by letter](tables/the_people.tsv) · [Who got it](tables/who_got_it.tsv) · [What happened when](tables/what_happened_when.tsv)
 - Report [110354284](https://data.wa.gov/resource/kv7h-kjye.json?filer_id=DREHW--760) to the Washington Public Disclosure Commission: Will Dreher
 - Report [110354285](https://data.wa.gov/resource/kv7h-kjye.json?filer_id=DREHW--760) to the Washington Public Disclosure Commission: Will Dreher

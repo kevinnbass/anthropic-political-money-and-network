@@ -1,48 +1,66 @@
-"""python3 -IB build/draw_second.py OUT.png : who had given to Will Dreher before and after April 28, 2026. Every number comes out of ../tables."""
-import csv,sys
-from collections import Counter
+"""python3 -IB build/draw_second.py OUT.png : what people had given Will Dreher, day by day, the AI world and everybody else. Every number comes out of ../tables."""
+import csv,sys,datetime as dt
 from pathlib import Path
 from PIL import Image,ImageDraw,ImageFont
-ROOT=Path(__file__).resolve().parent.parent
-PAPER,INK,SEC,MUTE,RULE,RUST,GRAY='#faf9f5','#141413','#4a4843','#77736a','#e1dcd0','#9a3e20','#bdb8ac'
-W,M,S=3200,130,3      # width, margin; dots are drawn three times as large and made smaller, so that their edges are smooth
-MIN=80                # no letter smaller than this: 10.7 px at 430 px
-def rows(n): return list(csv.DictReader((ROOT/'tables'/n).read_text().rstrip('\n').split('\n'),delimiter='\t',quoting=csv.QUOTE_NONE))
-def font(size,w=500,serif=False):
-    assert size>=MIN; f=ImageFont.truetype(str(ROOT/'build/fonts'/('newsreader.woff2' if serif else 'inter.woff2')),size); f.set_variation_by_axes([w,60] if serif else [28,w]); return f
-im=Image.new('RGB',(W,4000),PAPER); d=ImageDraw.Draw(im)
-def text(x,y,s,size,w=500,c=INK,serif=False,room=None):
-    """draws one line with its baseline at y and stops when it doesn't fit"""
-    f=font(size,w,serif); n=f.getlength(s); assert x+n<=(room or W-M)+2,('too wide',s,round(x+n)); d.text((x,y),s,font=f,fill=c,anchor='ls'); return x+n
-def rule(y): d.rectangle((M,y,W-M,y+3),fill=RULE)
-def dots(x,y,colors,cols,pitch,r):
-    """one dot a person, row by row; x and y are the upper left corner; gives back the lower edge"""
-    n=-(-len(colors)//cols); w,h=cols*pitch,n*pitch; b=Image.new('RGB',(w*S,h*S),PAPER); e=ImageDraw.Draw(b)
-    for i,c in enumerate(colors):
-        a,o=(i%cols*pitch+r)*S,(i//cols*pitch+r)*S; e.ellipse((a-r*S,o-r*S,a+r*S,o+r*S),fill=c)
-    im.paste(b.resize((w,h),Image.LANCZOS),(x,y)); return y+(n-1)*pitch+2*r
-def save(y):
-    assert y<=W*1.25,('too tall',y); im.crop((0,0,W,y)).save(sys.argv[1])
-A,B_,C,_=rows('before_and_after.tsv'); n=lambda r:(int(r['of_them_from_the_ai_world']),int(r['people_who_gave_dreher'])); (a0,a1),(b0,b1),(c0,_)=n(A),n(B_),n(C)
-dreher=[g for g in rows('every_gift_on_the_map.tsv') if g['receiver']=='Will Dreher']; assert len({g['person'] for g in dreher if g['day']<='2026-05-03'})==b0==21 and len({g['person'] for g in dreher if g['day']<='2026-05-20'})==c0==24
-P,R,COLS=118,46,25
-text(M,250,'The gifts came first.',156,680,INK,True)
-text(M,450,'The public post came three weeks later.',156,680,RUST,True)
-text(M,615,"Each dot is one person who gave to Will Dreher, who ran for Washington's State",80,500,SEC)
-text(M,720,'House on rules for AI. Red: from the AI world.',80,500,SEC)
-rule(795)
-x=text(M,1060,f'{a0} of {a1}',240,680,MUTE,True)+70
-text(x,1045,'April 11 to 27, 2026, the first givers',88,600)
-y=dots(M,1150,[RUST]*a0+[GRAY]*(a1-a0),COLS,P,R)+90
-rule(y)
-x=text(M,y+265,f'{b0} of {b1}',240,680,RUST,True)+70
-text(x,y+250,'April 28 to May 3, the next six days',88,600)
-y=dots(M,y+355,[RUST]*b0+[GRAY]*(b1-b0),COLS,P,R)+90
-rule(y)
-text(M,y+150,'May 21: the first post I found from outside the campaign that asks',88,680,RUST)
-text(M,y+265,f'for gifts to Dreher. By then {c0} people from the AI world had given.',88,680,RUST)
-rule(y+335)
-text(M,y+460,'AI world: the person lists an AI company, an AI safety group or a grant giver of',80,500)
-text(M,y+565,"that field. Each person's own money, not the employer's.",80,500)
-text(M,y+685,"Source: Washington Public Disclosure Commission, LessWrong",80,450,MUTE)
-save(round(y+770))
+ROOT=Path(__file__).resolve().parent.parent; T=ROOT/'tables'; FN=str(ROOT/'build/fonts')+'/'
+rd=lambda n:list(csv.DictReader(open(T/n),delimiter='\t',quoting=csv.QUOTE_NONE)); D=dt.date; iso=D.fromisoformat
+INK,SEC,RUST,BLUE,BG,GR='#141413','#5a5750','#9a3e20','#1d4e6b','#faf9f5','#b3aea2'
+W=3600; im=Image.new('RGB',(W,5000),BG); d=ImageDraw.Draw(im,'RGBA'); TEXTS,SHAPES=[],[]
+def f(s,w,serif=False):
+    assert s>=60,('too small',s); x=ImageFont.truetype(FN+('newsreader.woff2' if serif else 'inter.woff2'),s); x.set_variation_by_axes([w,48] if serif else [26,w]); return x
+def text(x,y,t,size,w=560,c=INK,serif=False,a='ls'):
+    """one line of text; its box is kept, and check() stops when it leaves the page or touches a text, a line or a bar"""
+    fo=f(size,w,serif); d.text((x,y),t,font=fo,fill=c,anchor=a); TEXTS.append((t,d.textbbox((x,y),t,font=fo,anchor=a)))
+def bar(x0,y0,x1,y1,c): d.rectangle((x0,y0,x1,y1),fill=c); SHAPES.append((x0,y0,x1,y1))
+def line(p,c,w):
+    d.line(p,fill=c,width=w,joint='curve'); h=w/2
+    for (a,b),(e,g) in zip(p,p[1:]): SHAPES.append((min(a,e)-h,min(b,g)-h,max(a,e)+h,max(b,g)+h))
+def rule(y): line([(100,y),(3500,y)],INK,5)
+def check(h):
+    hit=lambda p,q,g: p[0]-g<q[2] and q[0]<p[2]+g and p[1]-g<q[3] and q[1]<p[3]+g
+    for i,(t,b) in enumerate(TEXTS):
+        assert b[0]>=95 and b[2]<=3510 and b[1]>=40 and b[3]<=h-30,('leaves its place',t,b)
+        for u,q in TEXTS[i+1:]: assert not hit(b,q,8),('texts touch',t,u)
+        for q in SHAPES: assert not hit(b,q,10),('text touches a line or a bar',t,b,q)
+    assert h<=1.2*W,('too tall',h)
+def units(x,y,n,k,w,h):
+    """n little blocks, one a person, the first k in rust"""
+    for i in range(n): bar(x+i*w,y,x+i*w+w-6,y+h,RUST if i<k else GR)
+def save(h): check(h); im.crop((0,0,W,h)).save(sys.argv[1]); print('PASS',W,h,f'{h/W:.2f}',len(TEXTS),'texts')
+DAY=[(iso(r['day']),int(r['new_people_ai_world']),int(r['new_people_everybody_else']),int(r['dollars_ai_world']),int(r['dollars_everybody_else']),int(r['people_who_had_given_before'])) for r in rd('dreher_day_by_day.tsv')]
+d0,d1=DAY[0][0],DAY[-1][0]; JUMP,LAST,POST=D(2026,4,28),D(2026,5,3),iso(rd('what_happened_when.tsv')[0]['day'])
+S=lambda k,a,b:sum(r[k] for r in DAY if a<=r[0]<=b)
+B={(r['from'],r['to']):(int(r['of_them_from_the_ai_world']),int(r['people_who_gave_dreher'])) for r in rd('before_and_after.tsv')}
+a0,a1=B['2026-04-11','2026-04-27']; b0,b1=B['2026-04-28','2026-05-03']; c0,_=B['2026-04-28','2026-05-20']
+assert (d0,d1,POST)==(D(2026,4,11),D(2026,5,31),D(2026,5,21)) and (a0,a1,b0,b1,c0)==(0,105,21,50,24)
+assert (S(1,d0,D(2026,4,27)),S(2,d0,D(2026,4,27)))==(a0,a1) and S(1,JUMP,LAST)==b0 and b0+S(2,JUMP,LAST)+S(5,JUMP,LAST)==b1 and S(1,d0,D(2026,5,20))==c0
+G=[g for g in rd('every_gift_on_the_map.tsv') if g['receiver']=='Will Dreher']
+for r in DAY:
+    if r[0]<=D(2026,5,27): assert r[3]==sum(float(g['dollars']) for g in G if g['day']==r[0].isoformat()),r
+jump,ai,ot=S(3,JUMP,LAST),S(3,d0,d1),S(4,d0,d1); assert (jump,ai,ot,S(3,d0,D(2026,4,27)))==(49200,72000,154975,0)
+text(100,205,'The gifts came first.',192,600,INK,True); text(100,425,'The public post came three weeks later.',192,600,RUST,True)
+text(100,556,"What people had given Will Dreher for Washington's State House by each day of spring 2026.",70,480,SEC)
+text(100,644,'Red: donors who list an AI company, an AI safety group or a grant giver of that field.',70,480,SEC); rule(700)
+x0,x1,yb,yt=110,2860,2920,1420; X=lambda t:x0+(t-d0).days/((d1-d0).days+1)*(x1-x0); Y=lambda v:yb-v/ot*(yb-yt)
+def steps(k):
+    p=[(x0,yb)]; v=0
+    for r in DAY:
+        if r[k]: p+=[(X(r[0]),Y(v)),(X(r[0]),Y(v+r[k]))]; v+=r[k]
+    return p+[(x1,Y(v))]
+xj,xp=X(JUMP),X(POST); d.rectangle((xj,1400,X(D(2026,5,4)),yb),fill=(243,230,220,190))
+po,pa=steps(4),steps(3); d.polygon(po+[(x1,yb)],fill=(29,78,107,40)); d.polygon(pa+[(x1,yb)],fill=(154,62,32,80))
+line(po,BLUE,20); line(pa,RUST,26); line([(x0,yb),(x1,yb)],INK,6)
+for t,s in ((D(2026,4,11),'April 11'),(JUMP,'April 28'),(D(2026,5,10),'May 10'),(POST,'May 21')): line([(X(t),yb),(X(t),yb+22)],INK,4); text(X(t),yb+90,s,62)
+line([(xj,1000),(xj,yb)],INK,4); line([(xp,800),(xp,yb)],INK,10)
+for i,(t,w) in enumerate((('April 28:',720),('the first gift',540),('from the AI world',540))): text(xj-40,1060+i*78,t,62,w,a='rs')
+text(xp-46,870,'May 21:',76,700,a='rs')
+for i,t in enumerate(('Neyman\'s post, the first','I found from outside','the campaign that','asks for gifts')): text(xp-46,985+i*112,t,104,600,INK,True,'rs')
+text(x1+36,Y(ot)+50,f'${ot:,}',124,600,BLUE,True); text(x1+36,Y(ot)+134,'all others named,',60,660,BLUE); text(x1+36,Y(ot)+212,'by May 31',62,560,BLUE)
+text(x1+36,Y(ai)+50,f'${ai:,}',124,600,RUST,True); text(x1+36,Y(ai)+134,'the AI world,',62,660,RUST); text(x1+36,Y(ai)+212,'by May 31',62,560,RUST)
+xm=(X(D(2026,5,4))+xp)/2; text(xm,Y(jump)-205,f'${jump:,}',124,600,RUST,True,'ms'); text(xm,Y(jump)-105,'in six days, from 21 people',62,660,RUST,a='ms')
+y=3090; rule(y); text(100,y+100,'How many of the donors came from the AI world',84,740)
+for i,(k,n,s) in enumerate(((a0,a1,'April 11 to 27'),(b0,b1,'April 28 to May 3'))):
+    yy=y+290+i*210; text(100,yy,f'{k} of {n}',170,600,RUST if k else SEC,True); text(840,yy-10,s,64,640); units(1500,yy-110,n,k,19,110)
+y=3700; rule(y); text(100,y+95,"Each person's own money, not the employer's. The state's file doesn't say who asked.",72,720)
+for i,t in enumerate(('A donor told The Stranger: "I encouraged some of my friends at AI companies to donate, too." I made the rule after','I saw the gifts. It leaves out one of the first 105, who leads a group that works on AI laws. An earlier post may stand on X,','Substack or the EA Forum, where I could not search. Source: Washington Public Disclosure Commission, LessWrong.')): text(100,y+190+i*80,t,60,470,SEC)
+save(y+410)

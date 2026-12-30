@@ -18,6 +18,11 @@ t=f"{sum(s.values()):,.2f}".replace('.00','')
 if f'${t}' not in page: stop('the sum of all dots isn\'t on the page: $'+t)
 a=sum(p['employer_on_the_latest_gifts'].lower().startswith('anthropic') for p in P)
 if f'{len(P)-TWICE} people, {a} of them list' not in page: stop('the number of people')
+T1=rows(E/'tables/dreher_day_by_day.tsv')      # the first picture
+for b in rows(E/'tables/before_and_after.tsv'):
+    d=[r for r in T1 if b['from']<=r['day']<=b['to']]
+    if sum(int(r['new_people_ai_world']) for r in d)!=int(b['of_them_from_the_ai_world']): stop('people from the AI world from '+b['from'])
+if [f"{sum(int(r[k]) for r in T1):,}" for k in ('dollars_ai_world','dollars_everybody_else')]!=['72,000','154,975'] or '$72,000' not in page or '$154,975' not in page: stop('the sums of May 31')
 for l in (E/'MANIFEST.sha256').read_text().split('\n'):
     if l:
         h,f=l.split('  ',1)

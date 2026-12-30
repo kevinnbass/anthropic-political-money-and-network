@@ -18,6 +18,11 @@ t=f"{sum(s.values()):,.2f}".replace('.00','')
 if f'${t}' not in page: stop('the sum of all dots isn\'t on the page: $'+t)
 a=sum(p['employer_on_the_latest_gifts'].lower().startswith('anthropic') for p in P)
 if f'{len(P)-TWICE} people, {a} of them list' not in page: stop('the number of people')
+six={g['person'] for g in G if g['receiver']=='Abdul El-Sayed' and '2026-07-05'<=g['day']<='2026-07-14'}; run={'Mallory McMorrow':0,'Abdul El-Sayed':0}; T6=rows(E/'tables/the_six_day_by_day.tsv')      # the first picture
+for r in T6:
+    d=[g for g in G if g['person'] in six and g['receiver']==r['receiver'] and g['day']==r['day']]; v=sum(float(g['dollars']) for g in d); run[r['receiver']]+=v
+    if (v,run['Mallory McMorrow'],run['Abdul El-Sayed'],sorted({g['person'] for g in d}))!=(float(r['dollars_that_day']),float(r['sum_to_mcmorrow']),float(r['sum_to_el_sayed']),r['people'].split(', ')): stop('the six on '+r['day'])
+if len(T6)!=len({(g['day'],g['receiver']) for g in G if g['person'] in six and g['receiver'] in run}) or len(six)!=6: stop('a day of the six is missing')
 for l in (E/'MANIFEST.sha256').read_text().split('\n'):
     if l:
         h,f=l.split('  ',1)
