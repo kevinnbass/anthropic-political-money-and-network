@@ -1,0 +1,39 @@
+document	address	file	day	sha256
+Table, boards	tables/boards.tsv	boards.tsv	2026-12-30	70b7ad836971f14deff5788e64f2a4c8814d1a2db0fd76b5b7e238013bea05bf
+Table, all 9374 ads	tables/all_9374_ads.tsv	all_9374_ads.tsv	2026-12-30	a7f85dc3234426f85504a7466ccb9b29d37fc364be789f91b74c348eb6086541
+Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	d957f801db6fe32cda410c5d9a05f03bc1a0f28d00e022ea7cb4bbb3b4a82cc1
+Table, searched by their own search	tables/searched_by_their_own_search.tsv	searched_by_their_own_search.tsv	2026-12-30	04a704af4994d285032ff2c25992e55444f7660f27f514b1d6eceb6f25b4020c
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	dbcac0bc2c1ff9869ea8b48ac80d83f51506c70bfa0b15f0501d219ea257e829
+Anthropic, the ad as a browser showed it at 9:34 AM Central	https://job-boards.greenhouse.io/anthropic/jobs/5499471008	ad_live_20261230.html	2026-12-30	05d98e0037d042a65a8b3c550337e1853a4b4d71d72f2a4e1a61753386690e34
+Anthropic, the ad as data	https://job-boards.greenhouse.io/anthropic/jobs/5499471008	anthropic_5499471008.json	2026-12-30	3408def9b9851e872ec440bbfb6015981a903a60f872b74ac4001e6ea482593b
+OpenAI, US External Affairs Manager, Global Affairs	https://jobs.ashbyhq.com/openai/544af761-e37a-450c-884b-b96506c1b883	openai_544af761-e37a-450c-884b-b96506c1b883.html	2026-12-30	ad2fe0aa51428885ac7b3cd37ef6850521a770590119733cebf9fef208d20ad0
+OpenAI, Community Engagement Lead, Texas	https://jobs.ashbyhq.com/openai/b5a6e300-5f33-4ac8-9fb3-11578e5cdd14	openai_b5a6e300-5f33-4ac8-9fb3-11578e5cdd14.html	2026-12-30	ff9233199e5cacee35c561c9bd8583469145463287c37074e702dcb9f4184acd
+OpenAI, Community Engagement Lead, Southeast	https://jobs.ashbyhq.com/openai/ecb1119c-0439-4b8d-938b-851b3ed84a02	openai_ecb1119c-0439-4b8d-938b-851b3ed84a02.html	2026-12-30	609eeb4946b664cd2437391e42e8c10f230b9f91b665e63df156cf38d4096a39
+Meta, Social Media Lead, Infrastructure	https://www.metacareers.com/profile/job_details/1827570578454236/	1827570578454236.json	2026-12-30	94765990a97c0414a58baba26b38fb2974f54aeb4925fc5b3ab1a0f9aa1e3108
+Waymo, Policy Manager, Federal Affairs - Congress	https://careers.withwaymo.com/jobs?gh_jid=8354441	waymo_8354441.json	2026-12-30	77801aceac8419f1ee74f27d0bd39663ea30c8631679e9b8bd0f720e378a278e
+Waymo, Senior Manager, Federal Policy and Government Affairs	https://pac.org/job/senior-manager-federal-policy-and-government-affairs-2	pac_waymo_rep2.html	2025-08-29	65bd45d65afc27b6b5da9c56c5c60a5c0abd5462465f5ffa5fb146350b6a09aa
+Google, Fortune on a job ad of Google	https://fortune.com/2016/12/06/donald-trump-google-lobbying/	fortune_google_2016.html	2016-12-06	cc67af43df32f77fa76ed6c66bb1ac970c3c0fdb0266a7eb83d007cee5f414d2
+Google, its own search for "critics"	https://www.google.com/about/careers/applications/jobs/results/?q=%22critics%22	q6.html	2026-12-30	ee2e358accb86656dcac08c0adb8f21b9c3c993ae2b1b093c7cd9e8af7e8c04f
+Amazon, its own search for critics	https://www.amazon.jobs/en/search?base_query=critics	q2.json	2026-12-30	5ec2cd021eadc6ef288a9c23c005de07b4dd5724fb7be537d0327167a447e601
+Anduril, the job board	https://boards-api.greenhouse.io/v1/boards/andurilindustries/jobs?content=true	all_9374_ads_text.jsonl.gz	2026-12-30	6bdfa9e50d85296e3efe0ecc96afd0328e7b06a6002a4baea06f565483aaf501
+Meta, the job board	https://www.metacareers.com/jobsearch/sitemap.xml	all_9374_ads_text.jsonl.gz	2026-12-30	6bdfa9e50d85296e3efe0ecc96afd0328e7b06a6002a4baea06f565483aaf501
+OpenAI, the job board	https://jobs.ashbyhq.com/openai	all_9374_ads_text.jsonl.gz	2026-12-30	6bdfa9e50d85296e3efe0ecc96afd0328e7b06a6002a4baea06f565483aaf501
+Anthropic, the job board	https://boards-api.greenhouse.io/v1/boards/anthropic/jobs?content=true	all_9374_ads_text.jsonl.gz	2026-12-30	6bdfa9e50d85296e3efe0ecc96afd0328e7b06a6002a4baea06f565483aaf501
+Databricks, the job board	https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true	all_9374_ads_text.jsonl.gz	2026-12-30	6bdfa9e50d85296e3efe0ecc96afd0328e7b06a6002a4baea06f565483aaf501
+Cloudflare, the job board	https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs?content=true	all_9374_ads_text.jsonl.gz	2026-12-30	6bdfa9e50d85296e3efe0ecc96afd0328e7b06a6002a4baea06f565483aaf501
+CoreWeave, the job board	https://boards-api.greenhouse.io/v1/boards/coreweave/jobs?content=true	all_9374_ads_text.jsonl.gz	2026-12-30	6bdfa9e50d85296e3efe0ecc96afd0328e7b06a6002a4baea06f565483aaf501
+Palantir, the job board	https://api.lever.co/v0/postings/palantir?mode=json	all_9374_ads_text.jsonl.gz	2026-12-30	6bdfa9e50d85296e3efe0ecc96afd0328e7b06a6002a4baea06f565483aaf501
+Waymo, the job board	https://boards-api.greenhouse.io/v1/boards/waymo/jobs?content=true	all_9374_ads_text.jsonl.gz	2026-12-30	6bdfa9e50d85296e3efe0ecc96afd0328e7b06a6002a4baea06f565483aaf501
+Roblox, the job board	https://boards-api.greenhouse.io/v1/boards/roblox/jobs?content=true	all_9374_ads_text.jsonl.gz	2026-12-30	6bdfa9e50d85296e3efe0ecc96afd0328e7b06a6002a4baea06f565483aaf501
+Airbnb, the job board	https://boards-api.greenhouse.io/v1/boards/airbnb/jobs?content=true	all_9374_ads_text.jsonl.gz	2026-12-30	6bdfa9e50d85296e3efe0ecc96afd0328e7b06a6002a4baea06f565483aaf501
+Reddit, the job board	https://boards-api.greenhouse.io/v1/boards/reddit/jobs?content=true	all_9374_ads_text.jsonl.gz	2026-12-30	6bdfa9e50d85296e3efe0ecc96afd0328e7b06a6002a4baea06f565483aaf501
+Perplexity, the job board	https://jobs.ashbyhq.com/perplexity	all_9374_ads_text.jsonl.gz	2026-12-30	6bdfa9e50d85296e3efe0ecc96afd0328e7b06a6002a4baea06f565483aaf501
+Scale AI, the job board	https://boards-api.greenhouse.io/v1/boards/scaleai/jobs?content=true	all_9374_ads_text.jsonl.gz	2026-12-30	6bdfa9e50d85296e3efe0ecc96afd0328e7b06a6002a4baea06f565483aaf501
+Cohere, the job board	https://jobs.ashbyhq.com/cohere	all_9374_ads_text.jsonl.gz	2026-12-30	6bdfa9e50d85296e3efe0ecc96afd0328e7b06a6002a4baea06f565483aaf501
+Pinterest, the job board	https://boards-api.greenhouse.io/v1/boards/pinterest/jobs?content=true	all_9374_ads_text.jsonl.gz	2026-12-30	6bdfa9e50d85296e3efe0ecc96afd0328e7b06a6002a4baea06f565483aaf501
+Figure AI, the job board	https://boards-api.greenhouse.io/v1/boards/figureai/jobs?content=true	all_9374_ads_text.jsonl.gz	2026-12-30	6bdfa9e50d85296e3efe0ecc96afd0328e7b06a6002a4baea06f565483aaf501
+Together AI, the job board	https://boards-api.greenhouse.io/v1/boards/togetherai/jobs?content=true	all_9374_ads_text.jsonl.gz	2026-12-30	6bdfa9e50d85296e3efe0ecc96afd0328e7b06a6002a4baea06f565483aaf501
+Discord, the job board	https://boards-api.greenhouse.io/v1/boards/discord/jobs?content=true	all_9374_ads_text.jsonl.gz	2026-12-30	6bdfa9e50d85296e3efe0ecc96afd0328e7b06a6002a4baea06f565483aaf501
+Stability AI, the job board	https://boards-api.greenhouse.io/v1/boards/stabilityai/jobs?content=true	all_9374_ads_text.jsonl.gz	2026-12-30	6bdfa9e50d85296e3efe0ecc96afd0328e7b06a6002a4baea06f565483aaf501
+Inflection AI, the job board	https://boards-api.greenhouse.io/v1/boards/inflectionai/jobs?content=true	all_9374_ads_text.jsonl.gz	2026-12-30	6bdfa9e50d85296e3efe0ecc96afd0328e7b06a6002a4baea06f565483aaf501
+Imbue, the job board	https://boards-api.greenhouse.io/v1/boards/imbue/jobs?content=true	all_9374_ads_text.jsonl.gz	2026-12-30	6bdfa9e50d85296e3efe0ecc96afd0328e7b06a6002a4baea06f565483aaf501

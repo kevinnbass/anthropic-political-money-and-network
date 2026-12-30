@@ -1,0 +1,9 @@
+words	ads that have them	which	rule
+critics	3	1 ad of Anthropic (people who criticize it), 2 of Waymo (computer programs)	whole word, capital or small letters
+critic	6	5 ads of Waymo (computer programs), 1 of Airbnb ("Be a critic for existing and new technologies")	whole word
+opposition	3	2 ads of OpenAI ("reduce risk of opposition") and 1 of Meta ("local opposition"), all three about building sites	whole word
+detractors, opponents, naysayers	5	read: a customer survey, factory yields, people who abuse accounts; nobody who criticizes the company	whole words, one or many
+skeptical of OpenAI	1	1 ad of OpenAI: groups whose trust is to be won	these words
+right-of-center	1	1 ad of Anthropic	whole word, with or without hyphens
+left-of-center	1	1 ad of Waymo, for a lobbyist who works with House Democrats	whole word, with or without hyphens
+customer, customers	4672	the control: found at all 22 companies	whole words
