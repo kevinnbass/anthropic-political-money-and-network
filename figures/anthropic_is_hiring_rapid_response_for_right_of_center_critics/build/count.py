@@ -38,6 +38,8 @@ def check(args):
     page, limits = [(ROOT/k).read_text(encoding='utf-8') for k in ('README.md', 'LIMITS.md')]
     need(page.startswith('# Anthropic is hiring "rapid-response" for "right-of-center critics".\n') and len((ROOT/'ALT.txt').read_text(encoding='utf-8')) < 1000, 'headline or ALT')
     need(all(r['words of the ad'] in page for r in F), 'the eight ads')
+    O = draw_card.table('older_policy_ads')
+    need(len(O) == 47 and all(r['names critics'] == 'no' and r['address'].startswith('https://') for r in O) and '[47 older policy ads]' in page, '47 older ads')
     pay = {r['id']: [int(v.strip('$').replace(',', '')) for v in r['pay a year'].split(' to ')] for r in F}
     need(len(pay) == 8 and [sum(v[k] for v in pay.values()) for k in (0, 1)] == [1975000, 2240000] and '$1,975,000 to $2,240,000' in page, 'the pay together')
     with (ROOT/'sources.tsv').open(encoding='utf-8', newline='') as f:

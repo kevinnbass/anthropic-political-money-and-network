@@ -6,7 +6,7 @@
 
 **That Anthropic keeps a list of critics,** or does anything against them. The task is to have answers ready.
 
-**That Anthropic never looked for somebody for critics on the left.** We searched the 736 ads that were open on one evening. Older ads are not in it.
+**That Anthropic never looked for somebody for critics on the left.** We searched the 736 ads that were open on one evening and 47 older policy ads, and not every ad it ever had. One older ad outside policy does have the word, without a side: a head of social media was to talk with developers, fans and critics. For voices it did name the left: an ad of February 2026 asks for credibility with conservative, progressive or civil rights organizations.
 
 **That only Anthropic does this.** OpenAI and Google have jobs of a similar kind.
 

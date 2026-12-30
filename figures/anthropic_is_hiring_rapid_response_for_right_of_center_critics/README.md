@@ -28,6 +28,14 @@ Anthropic's board had 736 ads on that evening. [All of them, with title, place, 
 | third-party voices | 2 | Community Engagement Manager, Data Centres (Canada); Policy Communications Manager, DC |
 | rapid-response or rapid response | 5 | Insider Risk Investigator; Policy Advocacy - Political Research; Policy Communications Manager, DC; Policy Design Lead, Health; Policy Design Manager, Conventional Weapons |
 
+## The older ads
+
+[47 older policy ads](tables/older_policy_ads.tsv), from May 2024 to November 2026, 41 of them on Anthropic's own pages as the Internet Archive kept them, the other 6 as copies on job sites. The word critics is in none of them. It isn't every ad that Anthropic ever had.
+
+In April 2025 a [job in policy communications](https://pac.org/job/policy-communications-lead) was to "craft our responses to policy developments that impact the AI industry". In December 2026 it's a "rapid-response prep process for politics, White House and administration issues, and right-of-center critics".
+
+Two older ads name the other side as well. In February 2026 an [External Affairs Manager](https://web.archive.org/web/20260225081017/https://job-boards.greenhouse.io/anthropic/jobs/5113094008) should have "credibility within one or more ideological communities (conservative, progressive, or civil rights organizations)". And a [job in Congress](https://web.archive.org/web/20260225081017/https://job-boards.greenhouse.io/anthropic/jobs/5106251008) was "specifically focused on the Democratic party in the House of Representatives".
+
 ## Eight open jobs, read together
 
 One person each, they pay $1,975,000 to $2,240,000 a year together, by the ranges in the ads. All eight were open on December 29, 2026 at 6:59 PM Central.
@@ -58,7 +66,7 @@ One person each, they pay $1,975,000 to $2,240,000 a year together, by the range
 
 ## What speaks against a big reading
 
-1. **Other companies do this, too.** [OpenAI's ad](https://jobs.ashbyhq.com/openai/544af761-e37a-450c-884b-b96506c1b883) for a US External Affairs Manager speaks of "identifying credible third-party voices". Google advertises for people to "mobilize credible messengers and allies".
+1. **Other companies do this, too.** [OpenAI's ad](https://jobs.ashbyhq.com/openai/544af761-e37a-450c-884b-b96506c1b883) for a US External Affairs Manager speaks of "identifying credible third-party voices", of "trusted validators" and of "rapid-response moments", and it wants somebody who can earn trust with groups "that may be skeptical of OpenAI". The word critics isn't in it. Google advertises for people to "mobilize credible messengers and allies".
 2. **The ad wants more than one side.** The job has "a particular focus on building credibility across the political spectrum", and the ad speaks of "a responsibility to engage openly and credibly".
 3. **The government is on the right.** So it's no surprise that a job in Washington looks there. And "politics" can mean the left, too.
 4. **An ad is a wish list.** No paper here shows a voice that was found, prepared or paid.
@@ -76,4 +84,4 @@ python3 -IB build/count.py --check
 sha256sum -c MANIFEST.sha256
 ```
 
-Success ends with `count: PASS`. With the saved papers, `--papers FOLDER` counts the words again in the full text of all 736 ads and finds every quotation. [Addresses, days and file hashes](sources.tsv). The two lines on the card are cut out of a print of the page; the marks are ours.
+Success ends with `count: PASS`. With the saved papers, `--papers FOLDER` counts the words again in the full text of all 736 ads and finds every quotation. [Addresses, days and file hashes](sources.tsv). The three lines on the card are cut out of a print of the page; the marks are ours.
