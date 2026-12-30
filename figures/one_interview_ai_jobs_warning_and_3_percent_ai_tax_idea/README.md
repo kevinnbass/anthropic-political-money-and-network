@@ -19,7 +19,7 @@ In May 2025 Dario Amodei, the CEO of Anthropic, told Axios that unemployment cou
 - No paper says that the bill's 3 percent comes from Amodei. Bill Gates called for a token tax, too.
 - The tax would cost Anthropic money, and Amodei said so in the interview.
 - Anthropic's economists can't measure first-time workers, and junior jobs fell more where AI is used most.
-- 15 is a floor: it counts hearings, speeches and bills, not X or television. Those same papers have the forecasts of Musk and Gates about as often.
+- 15 is a floor: it counts hearings, speeches, bills, letters, releases, a report and op-eds. Hearings, speeches and bills have the forecasts of Musk and Gates about as often.
 - The bill's rate is the higher of 3 percent of AI revenue and 2 percent of the tokens' value, and it rises when unemployment by the wider U-4 measure is above 5 percent.
 
 **Sources of this card**

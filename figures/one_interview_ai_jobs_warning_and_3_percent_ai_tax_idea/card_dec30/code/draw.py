@@ -141,10 +141,11 @@ def draw():
     foot = [('No paper says that the bill’s 3% is from Amodei. The warning can still come true.', INK, 660, ('no words that join the two in the bill, the release or the article // in the next one to five years (May 28, 2025)', Q['release']['address'], 'papers/20260807_casar_casar_20260807.txt ; papers/hr10044.txt ; papers/axios_in_the_record.txt', 'whole')),
       ('The article has no study for the half. Amodei’s essay has reasons, but no calculation.', SEC, 450, q('reasons')),
       ('The economists can’t measure first-time workers. Junior jobs fell more where AI is used most.', SEC, 450, (Q['first-time']['words']+' // '+Q['junior']['words'], *q('junior')[1:])),
-      ('15 is a floor: X and TV weren’t searched. Bill Gates called for a token tax, too.', SEC, 450, q('gates')),
+      ('15 is a floor: it counts hearings, speeches, bills, letters, releases, a report and op-eds.', SEC, 450, ('the kinds in the column paper: hearing, speech, floor speech, bill, letter, release, report, op-ed', 'the 15 papers', 'tables/the_15_uses.tsv', 'column paper')),
+      ('Bill Gates called for a token tax, too.', SEC, 450, q('gates')),
       ('Hearings, floor speeches and bills have Musk’s and Gates’s forecasts as often as this one.', SEC, 450, ('six papers each', 'the papers named in the table', 'tables/musk_and_gates_in_hearings_speeches_and_bills.tsv', 'counted by build/check.py')),
       ('Sources: House hearing 119-60730, the 15 papers, H.R. 10044, BLS, Fortune, Amodei, Anthropic.', MUTE, 450, ('names of the papers', '', '', ''))]
-    for s, c_, w_, sr in foot: y += 74; t(L, y, s, 64, w_, c_, src=sr)
+    for s, c_, w_, sr in foot: y += 69; t(L, y, s, 64, w_, c_, src=sr)
     return im.crop((0, 0, W, y+50)), E
 
 if __name__ == '__main__':
