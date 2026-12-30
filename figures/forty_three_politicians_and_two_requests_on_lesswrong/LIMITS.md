@@ -1,0 +1,21 @@
+# What this page does not show
+
+- No record found says who recommended the 39 politicians to people in AI, and no such list was found. That doesn't mean that there is none.
+- Public advice for everybody wasn't searched as a whole. We know of one case: the columnist Matthew Yglesias had [recommended](https://www.slowboring.com/p/the-midterm-candidates-who-deserve) Mary Peltola, Josh Turek and Rebecca Cooke before their waves. Nothing shows whether these donors followed it.
+- Nothing here says that Neyman, Stein-Perlman, Shooster or Citizens for Safe AI recommended any of the 39.
+- A post before a wave is a sequence, not a cause. The first wave to Bores begins on October 19, 2025, a day before the post on LessWrong.
+- LessWrong was searched as it was open to the public on December 30, 2026. Deleted posts, drafts and private messages are missing.
+- The Effective Altruism Forum, X, Signal and private messages weren't searched. A request may stand there for some of the 41.
+- A politician counts as named when the name stands in a post or comment. A program found the names, and an AI model read the lines and took out other people of the same name. A nickname or a misspelling can be missed.
+- On September 3, 2026 a weekly column on LessWrong passed on the words of the columnist Matthew Yglesias, "raising money for Wiener & Bores & Rutinel". It asks readers for nothing and is counted as a mention. All four waves to Rutinel are older.
+- On September 24, 2024 a post passed on a donation page for Democrats that names no candidate in the post. It is in the table, not on the card.
+- One more wave meets the rule and is left out: Ro Khanna, September 20 to 23, 2026, 8 people, $28,000. With it there would be 44 politicians and 56 waves. LessWrong didn't ask for Khanna, either.
+- The rule is ours, and we set it after we had seen many of these gifts. Smaller waves than four people, and waves of two and two in an ordinary week, aren't listed.
+- To see what chance does, the givers' days were moved by lot. Of the strongest waves (10 or more in the column how_unusual) 12 were found and fewer than one was expected by chance. From 6 to 10 it was 11 found and about 3 expected. Among the waves of two and two with 5 to 6 it was 3 found and 2.7 expected. This test also held the waves to parties and other PACs and left out the first days of Bores and Wiener.
+- Two waves meet the rule only with the employer on another gift: in the wave to Zach Wahls two people list Anthropic on that gift, in the one to Tom Perriello it is one. Both have one more person who lists Anthropic on another gift.
+- An employer line is what the giver wrote. Jane Street is a trading firm and not an AI company.
+- The day is the day in the campaign's report. A campaign can book gifts of several days on one day, or late.
+- The dollars are before money paid back. Bores's campaign paid a part back to many of these people after the lost primary.
+- Federal gifts only, from the reports filed up to December 27, 2026. Gifts of 2024 weren't counted.
+- The 17 waves in state races come from the states' own files and from another rule, 14 days. They weren't counted again for this page. The wave to Will Dreher came before the request on LessWrong.
+- We read the articles in Politico and the San Francisco Standard in saved copies.
