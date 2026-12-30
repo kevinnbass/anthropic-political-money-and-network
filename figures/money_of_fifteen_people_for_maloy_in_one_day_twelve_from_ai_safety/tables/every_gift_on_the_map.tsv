@@ -1,0 +1,53 @@
+day	person	employer_as_printed	receiver	dollars	report
+2026-05-12	C	Anthropic	Mike Rounds	1100	1997207
+2026-05-12	T	METR	Mike Rounds	7000	1997207
+2026-05-12	C	Anthropic	Tom Cotton	3500	1995683
+2026-05-13	G	Anthropic	Mike Rounds	7000	1997207
+2026-05-13	G	Anthropic	Tom Cotton	3500	1995683
+2026-05-13	L	Redwood Research	Bill Huizenga	7000	2023784
+2026-05-16	G	Anthropic PBC	John Moolenaar	7000	1993939
+2026-05-18	D	Anthropic	Mike Rounds	7000	1997215
+2026-05-18	D	Anthropic	Tom Cotton	3500	1995683
+2026-05-18	L	Redwood Research	Nathaniel Moran	3500	1995891
+2026-05-19	E	Anthropic	Mike Rounds	7000	1997215
+2026-05-19	E	Anthropic	Tom Cotton	3500	1995683
+2026-05-19	E	Anthropic PBC	John Moolenaar	7000	1993939
+2026-05-20	A	Anthropic	Mike Rounds	7000	1997215
+2026-05-20	A	Anthropic	Tom Cotton	3500	1995683
+2026-05-20	A	Anthropic PBC	John Moolenaar	7000	1993939
+2026-05-20	G	Anthropic	Bill Huizenga	7000	2023784
+2026-05-21	G	Anthropic	Nathaniel Moran	3500	1995891
+2026-05-27	A	Anthropic	Bill Huizenga	7000	2023784
+2026-05-27	E	Anthropic	Bill Huizenga	7000	2023784
+2026-05-28	K	Horizon	Mike Rounds	7000	1997215
+2026-05-28	D	Anthropic	Nathaniel Moran	3500	1995891
+2026-05-28	E	Anthropic	Nathaniel Moran	3500	1995891
+2026-05-28	K	Horizon	John Moolenaar	7000	1993939
+2026-06-01	F	Anthropic	Mike Rounds	7000	1997215
+2026-06-01	H	Anthropic	Mike Rounds	1000	1997215
+2026-06-03	K	Horizon	Bill Huizenga	7000	2023784
+2026-06-04	K	Horizon	Nathaniel Moran	3500	1995891
+2026-06-05	M	Ai Policy Network	Nathaniel Moran	500	1995891
+2026-06-10	A	Anthropic	Celeste Maloy	3500	1993380
+2026-06-10	B	Anthropic	Celeste Maloy	3500	1993380
+2026-06-10	C	Anthropic	Celeste Maloy	3500	1993380
+2026-06-10	K	Myelin Strategy	Celeste Maloy	3500	1993380
+2026-06-15	S	Uc Berkeley	Tom Cotton	3500	1995683
+2026-06-18	D	Anthropic	Celeste Maloy	3500	1993380
+2026-06-18	E	Anthropic	Celeste Maloy	3500	1993380
+2026-06-18	F	Anthropic	Celeste Maloy	3500	1993380
+2026-06-18	G	Anthropic	Celeste Maloy	3500	1993380
+2026-06-18	H	Anthropic	Celeste Maloy	3500	1993380
+2026-06-18	I	Anthropic	Celeste Maloy	3500	1993380
+2026-06-18	J	Anthropic	Celeste Maloy	3500	1993380
+2026-06-18	L	Redwood Research	Celeste Maloy	3500	1993380
+2026-06-18	M	Ai Policy Network	Celeste Maloy	1000	1993380
+2026-06-18	N	Machine Intelligence Research Inst	Celeste Maloy	3500	1993380
+2026-06-18	O	Longview Philanthropy	Celeste Maloy	1000	1993380
+2026-06-18	P	Trajectory Labs	Celeste Maloy	3500	1993380
+2026-06-22	S	UC Berkeley	John Moolenaar	7000	1993939
+2026-06-23	Q	Ai Futures Project	Celeste Maloy	3500	1993380
+2026-06-23	R	Tarbell Center for Ai Journalism	Celeste Maloy	3500	1993380
+2026-06-23	S	UC Berkeley	Celeste Maloy	7000	1993380
+2026-06-23	T	n/a	Celeste Maloy	3500	1993380
+2026-06-23	R	Tarbell Center For Ai Journalism	Tom Cotton	3500	1995683
