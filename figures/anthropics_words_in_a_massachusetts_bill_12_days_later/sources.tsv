@@ -1,0 +1,19 @@
+paper	address	file	day	sha256
+Table, every shared passage	tables/every_shared_passage.tsv	every_shared_passage.tsv	2026-12-29	e3a5b7c9f17cc8d0b3cc7b71ddf2cb64c9376e8dbdde9af92b5dff9659123e5b
+Table, nine steps side by side	tables/nine_steps_side_by_side.tsv	nine_steps_side_by_side.tsv	2026-12-29	5d7ae8a630952157292ac64d5e57402a7203fd053ff7a2133453d70180f8b77e
+Table, shared passages by bill	tables/shared_passages_by_bill.tsv	shared_passages_by_bill.tsv	2026-12-29	e2b592891fb5746e60cb2eaeb556a03e8ae6e67702bbc4031e82930d44142029
+Table, the 16 passages in 13378 bills and papers	tables/the_16_passages_in_13378_bills_and_papers.tsv	the_16_passages_in_13378_bills_and_papers.tsv	2026-12-29	6344732a1ffe434a3f8c7d36a5f1c024549506527baa07132fcedf46fbbd5ab6
+Table, the ten older texts	tables/the_ten_older_texts.tsv	the_ten_older_texts.tsv	2026-12-29	d0a480a0ea6237d98775f70bf1926978db809d50cf2da495a701f2eba3404e73
+Table, what happened	tables/what_happened.tsv	what_happened.tsv	2026-12-29	d01c62f3e71466407aae77b48bd0b0020d3dd55e58484b30be375a3fc3bcfd39
+Votes of the committees on H.5527	https://malegislature.gov/Bills/194/H5527/Committee	ma_h5527_committee_votes.html	2026-07-06	50019626ea8c2b3a194036cec025ef97b9584095865e04eeb95f8a7672b79a55
+History of S.3178, amendment 471	https://malegislature.gov/Bills/194/S3178/BillHistory	ma_s3178_history.json	2026-07-24	35d34906dbb49f0bb12c58d3c37d7dac45f6eb4ebe01c2009e4d7dba49df2811
+Anthropic, Responsible Scaling Policy 3.1	https://assets.claude.com/bf04581e4f329735fd90634f6a1962c13c0bd351.pdf	anthropic_rsp_v3.1_20260402.pdf	2026-04-02	5aa73a3b3155ef856e429711c8d156e18d9b5ce1e28c2e0a74019a2c3c764d7b
+Anthropic, Advanced AI Framework, PDF	https://www-cdn.anthropic.com/files/4zrzovbb/website/0a58d567024a8b448ff15158ebc3625328dfcc1f.pdf	anthropic_framework_june2026.pdf	2026-06-10	188237ed8efe9c08f5411d941965b0ec14a722c67a1f1d964395da218ca2c751
+Anthropic, Advanced AI Framework, text	https://www-cdn.anthropic.com/files/4zrzovbb/website/0a58d567024a8b448ff15158ebc3625328dfcc1f.pdf	anthropic_jun2026.txt	2026-06-10	dd7a658c3ef5bfefebb490da36b6994ebb4884f19a7f26237e6e0d48da488f4d
+Dario Amodei, essay of June 10, 2026	https://darioamodei.com/post/policy-on-the-ai-exponential	amodei_essay_june2026.txt	2026-06-10	dc128e43d8b12d256fbfa93f649d02b2693253e06215e75618d22ab6a758066b
+Massachusetts H.5527, PDF	https://malegislature.gov/Bills/194/H5527.pdf	ma_h5527.pdf	2026-06-22	c5f871c07a8f60f6021a0ba02a799da5398cfb7ff5c0aaf8313fee680b09050f
+Massachusetts H.5527, text	https://malegislature.gov/Bills/194/H5527.pdf	ma_h5527.txt	2026-06-22	a2e0961f0f2a99925bef9f36b38daf3569e59ca4694087ac380384ea92f77c3f
+Massachusetts S.2630, text	https://malegislature.gov/Bills/194/S2630	ma_s2630.txt	2025-10-16	f7daea54f0da5505a395a15b9bf976320ca8fed2a9c7f9627836824d6c777e79
+Massachusetts S.3228, text	https://malegislature.gov/Bills/194/S3228.pdf	ma_s3228.txt	2026-07-24	e0112ce99f0bf8de4f4b767a9fbc2188b2bab7f193a92f5d21cbc367c72f5acb
+Missouri HB 539, text	https://documents.house.mo.gov/billtracking/bills271/hlrbillspdf/0737H.01I.pdf	mo_hb539.txt	2026-12-14	6400c32338bb31ab7d8c4e255502d33877f26f62626ed26e498375ea41a10f5d
+Boston Globe	https://www.bostonglobe.com/2026/06/26/business/anthropic-massachusetts-ai-regulations-bill/	globe_0626.txt	2026-06-26	779b1063c8c2bd9732ea6fe8a80e0ea4f3254909369c2d414a83d976894da177
