@@ -1,0 +1,121 @@
+day	person	employer_as_printed	receiver	dollars	report
+2026-08-28	B	Anthropic	Mark Kelly	3500	2026162
+2026-08-28	B	Anthropic	Rebecca Cooke	3500	2027874
+2026-08-28	B	Anthropic	Maxwell Frost	3500	2023176
+2026-08-28	B	Anthropic	Steven Horsford	3500	2027718
+2026-08-28	B	Anthropic	Kristen McDonald Rivet	3500	2024736
+2026-08-28	B	Anthropic	Gabe Vasquez	3500	2027885
+2026-08-28	B	Anthropic	Annie Andrews	3500	2027000
+2026-08-29	A	Anthropic	Mark Kelly	3500	2026162
+2026-08-29	C	Anthropic	Mark Kelly	3500	2026162
+2026-08-29	G	Rethink Priorities	Mark Kelly	3500	2026162
+2026-08-29	A	Anthropic	Rebecca Cooke	3500	2027874
+2026-08-29	C	Anthropic	Rebecca Cooke	3500	2027874
+2026-08-29	G	Rethink Priorities	Rebecca Cooke	3500	2027874
+2026-08-29	A	Anthropic	Maxwell Frost	3500	2023176
+2026-08-29	C	Anthropic	Maxwell Frost	3500	2023176
+2026-08-29	G	Rethink Priorities	Maxwell Frost	3500	2023176
+2026-08-29	A	Anthropic	Steven Horsford	3500	2027718
+2026-08-29	C	Anthropic	Steven Horsford	3500	2027718
+2026-08-29	G	Rethink Priorities	Steven Horsford	3500	2027718
+2026-08-29	A	Anthropic	Kristen McDonald Rivet	3500	2024736
+2026-08-29	C	Anthropic	Kristen McDonald Rivet	3500	2024736
+2026-08-29	G	Rethink Priorities	Kristen McDonald Rivet	3500	2024736
+2026-08-29	A	Anthropic	Gabe Vasquez	3500	2027885
+2026-08-29	C	Anthropic	Gabe Vasquez	3500	2027885
+2026-08-29	G	Rethink Priorities	Gabe Vasquez	3500	2027885
+2026-08-29	A	Anthropic	Annie Andrews	3500	2027000
+2026-08-29	C	Anthropic	Annie Andrews	3500	2027000
+2026-08-29	G	Rethink Priorities	Annie Andrews	3500	2027000
+2026-08-30	H	Trajectory Labs (METR in 2025)	Mark Kelly	2000	2026162
+2026-08-30	H	Trajectory Labs (METR in 2025)	Rebecca Cooke	2000	2027874
+2026-08-30	H	Trajectory Labs (METR in 2025)	Maxwell Frost	2000	2023176
+2026-08-30	H	Trajectory Labs (METR in 2025)	Steven Horsford	2000	2027718
+2026-08-30	H	Trajectory Labs (METR in 2025)	Kristen McDonald Rivet	2000	2024736
+2026-08-30	H	Trajectory Labs (METR in 2025)	Gabe Vasquez	2000	2027885
+2026-08-30	H	Trajectory Labs (METR in 2025)	Annie Andrews	2000	2027000
+2026-09-01	F	Not Employed	Mark Kelly	3500	2026162
+2026-09-01	F	Not Employed	Rebecca Cooke	3500	2027874
+2026-09-01	F	Not Employed	Maxwell Frost	3500	2023176
+2026-09-01	F	Not Employed	Steven Horsford	3500	2027718
+2026-09-01	F	Not Employed	Kristen McDonald Rivet	3500	2024736
+2026-09-01	F	Not Employed	Gabe Vasquez	3500	2027885
+2026-09-01	F	Not Employed	Annie Andrews	3500	2027000
+2026-09-01	A	Anthropic	Adam Schiff	3500	2026014
+2026-09-01	H	Trajectory Labs (METR in 2025)	Adam Schiff	3500	2026014
+2026-09-01	I	OpenAI	Adam Schiff	3500	2026014
+2026-09-01	A	Anthropic	Josh Turek	3500	2027547
+2026-09-01	H	Trajectory Labs (METR in 2025)	Josh Turek	3500	2027547
+2026-09-01	I	OpenAI	Josh Turek	3500	2027547
+2026-09-01	A	Anthropic	Troy Jackson	3500	2026344
+2026-09-01	H	Trajectory Labs (METR in 2025)	Troy Jackson	3500	2026344
+2026-09-01	I	OpenAI	Troy Jackson	3500	2026344
+2026-09-01	A	Anthropic	Peggy Flanagan	3500	2026364
+2026-09-01	H	Trajectory Labs (METR in 2025)	Peggy Flanagan	3500	2026364
+2026-09-01	I	OpenAI	Peggy Flanagan	3500	2026364
+2026-09-02	B	Anthropic	Adam Schiff	3500	2026014
+2026-09-02	F	Not Employed	Adam Schiff	3500	2026014
+2026-09-02	G	Rethink Priorities	Adam Schiff	3500	2026014
+2026-09-02	J	Jane Street	Adam Schiff	3500	2026014
+2026-09-02	B	Anthropic	Josh Turek	3500	2027547
+2026-09-02	F	Not Employed	Josh Turek	3500	2027547
+2026-09-02	G	Rethink Priorities	Josh Turek	3500	2027547
+2026-09-02	J	Jane Street	Josh Turek	3500	2027547
+2026-09-02	B	Anthropic	Troy Jackson	3500	2026344
+2026-09-02	F	Not Employed	Troy Jackson	3500	2026344
+2026-09-02	G	Rethink Priorities	Troy Jackson	3500	2026344
+2026-09-02	J	Jane Street	Troy Jackson	3500	2026344
+2026-09-02	G	Rethink Priorities	Peggy Flanagan	3500	2026364
+2026-09-02	J	Jane Street	Peggy Flanagan	3500	2026364
+2026-09-03	D	Anthropic PBC	Mark Kelly	3500	2026162
+2026-09-03	D	Anthropic PBC	Rebecca Cooke	3500	2027874
+2026-09-03	D	Anthropic PBC	Maxwell Frost	3500	2023176
+2026-09-03	D	Anthropic PBC	Steven Horsford	3500	2027718
+2026-09-03	D	Anthropic PBC	Kristen McDonald Rivet	3500	2024736
+2026-09-03	D	Anthropic PBC	Gabe Vasquez	3500	2027885
+2026-09-03	D	Anthropic PBC	Annie Andrews	3500	2027000
+2026-09-03	D	Anthropic PBC	Adam Schiff	3500	2026014
+2026-09-03	E	Anthropic	Adam Schiff	3500	2026014
+2026-09-03	D	Anthropic PBC	Josh Turek	3500	2027547
+2026-09-03	E	Anthropic	Josh Turek	3500	2027547
+2026-09-03	D	Anthropic PBC	Troy Jackson	3500	2026344
+2026-09-03	E	Anthropic	Troy Jackson	3500	2026344
+2026-09-03	E	Anthropic	Peggy Flanagan	3500	2026364
+2026-09-07	K	Anthropic	Adam Schiff	3500	2026014
+2026-09-07	K	Anthropic	Josh Turek	3500	2027547
+2026-09-07	K	Anthropic	Troy Jackson	3500	2026344
+2026-09-07	K	Anthropic	Peggy Flanagan	3500	2026364
+2026-09-09	N	Coefficient Giving	Adam Schiff	3500	2026014
+2026-09-09	N	Coefficient Giving	Josh Turek	3500	2027547
+2026-09-09	N	Coefficient Giving	Troy Jackson	3500	2026344
+2026-09-09	N	Coefficient Giving	Peggy Flanagan	3500	2026364
+2026-09-11	L	Anthropic	Mark Kelly	3500	2029278
+2026-09-11	L	Anthropic	Rebecca Cooke	3500	2027874
+2026-09-11	L	Anthropic	Maxwell Frost	3500	2023176
+2026-09-11	L	Anthropic	Steven Horsford	3500	2029278
+2026-09-11	L	Anthropic	Kristen McDonald Rivet	3500	2024736
+2026-09-11	L	Anthropic	Gabe Vasquez	3500	2027885
+2026-09-11	L	Anthropic	Annie Andrews	3500	2027000
+2026-09-11	L	Anthropic	Adam Schiff	3500	2026014
+2026-09-11	L	Anthropic	Josh Turek	3500	2027547
+2026-09-11	L	Anthropic	Troy Jackson	3500	2026344
+2026-09-11	L	Anthropic	Peggy Flanagan	3500	2026364
+2026-09-14	O	AI Futures Project	Adam Schiff	3500	2026014
+2026-09-14	O	AI Futures Project	Josh Turek	3500	2027547
+2026-09-14	O	AI Futures Project	Troy Jackson	3500	2026344
+2026-09-14	O	AI Futures Project	Peggy Flanagan	3500	2026364
+2026-09-17	P	Hadrian Biodefense	Adam Schiff	1000	2026014
+2026-09-17	P	Hadrian Biodefense	Josh Turek	1000	2027547
+2026-09-17	P	Hadrian Biodefense	Troy Jackson	1000	2026344
+2026-09-17	P	Hadrian Biodefense	Peggy Flanagan	1000	2026364
+2026-09-19	I	OpenAI	Mark Kelly	3500	2026162
+2026-09-19	I	OpenAI	Rebecca Cooke	3500	2027874
+2026-09-19	I	OpenAI	Maxwell Frost	3500	2023176
+2026-09-19	I	OpenAI	Steven Horsford	3500	2027718
+2026-09-19	I	OpenAI	Kristen McDonald Rivet	3500	2024736
+2026-09-19	I	OpenAI	Gabe Vasquez	3500	2027885
+2026-09-19	I	OpenAI	Annie Andrews	3500	2027000
+2026-09-22	M	Anthropic	Adam Schiff	3500	2026014
+2026-09-22	M	Anthropic	Josh Turek	3500	2027547
+2026-09-22	M	Anthropic	Troy Jackson	3500	2026344
+2026-09-22	M	Anthropic	Peggy Flanagan	3500	2026364
