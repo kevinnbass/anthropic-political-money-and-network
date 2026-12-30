@@ -1,0 +1,18 @@
+paper	address	file	day	sha256
+Table, every gift	tables/every_gift.tsv	every_gift.tsv	2026-12-29	587abb8c23448a534fb547c500462faf7b574869ae15063826d0ce7b8ca97f96
+Table, joint funds	tables/joint_funds.tsv	joint_funds.tsv	2026-12-29	88eae25c47ac5166fead921bff488fda6d50daa3067ef407fdd95e4cec91c456
+Table, new democrats on other committees	tables/new_democrats_on_other_committees.tsv	new_democrats_on_other_committees.tsv	2026-12-29	f0df572406105dfd22fac67d508ed5b50314d7e2d3c0136be27b1431f0887f35
+Table, people who gave 3500 to at least five	tables/people_who_gave_3500_to_at_least_five.tsv	people_who_gave_3500_to_at_least_five.tsv	2026-12-29	441e14a623a2403de1e3c92faf8eea47a716a7c74f6278488c4b2dcf4d94677c
+Table, the 13 democrats	tables/the_13_democrats.tsv	the_13_democrats.tsv	2026-12-29	f1938f43e18ac136176e593384bda6f77adc1c1950ab865fe6b074b4bea6a0b5
+Table, the five to other new democrats	tables/the_five_to_other_new_democrats.tsv	the_five_to_other_new_democrats.tsv	2026-12-29	12d254f9d21c8c2a87ce8b5678a25887d9583b2c07ef8ae699628a2880459013
+Table, the reports	tables/the_reports.tsv	the_reports.tsv	2026-12-29	1e7c15cce6f41da0f571e2adcc0e1476895df21d78b388d3d33d2081c80e0919
+Table, the words	tables/the_words.tsv	the_words.tsv	2026-12-29	94f1fac97b7685e225579f2f429c1dc7ab68d11619ff9f81733a354fabc4c209
+Table, what two campaigns took in	tables/what_two_campaigns_took_in.tsv	what_two_campaigns_took_in.tsv	2026-12-29	d0d8d0b73c4e95b6b4805776d85049f26c2a6792550b01a6b55d24f5e0ce8acf
+Table, who gave to how many of the six	tables/who_gave_to_how_many_of_the_six.tsv	who_gave_to_how_many_of_the_six.tsv	2026-12-29	d1ec94a13ddceee49898da94b8082e35434cb5d58fc5cba3b09cb49dbddd59cd
+Senate Democrats	https://www.democrats.senate.gov/newsroom/press-releases/leader-schumer-unveils-democratic-committee-assignments-for-the-120th-congress-as-senate-democratic-majority-prepares-to-hit-the-ground-running	schumer_assignments_20261229.html	2026-12-29	9d8ac99fdb6e517733d905074d73f9d3e2df24d1428a28f692144e4825032002
+Standing Rules of the Senate, Rule XXV	https://www.govinfo.gov/content/pkg/CDOC-117sdoc9/pdf/CDOC-117sdoc9.pdf	CDOC-117sdoc9_page_20.txt	2022-06-14	e26b1ee50168f3e45269a2d810fb4e1152870006238aaa5660a44e4eff6bb04e
+Senate, Rule XXIV	https://www.rules.senate.gov/rules-of-the-senate	senate_rules.html	2026-09-14	e54f8aa2a1ddc44874d8897a284d2e89dd35fd93e0aa7f930d63f088388e1479
+Senate Banking Committee	https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls	committee_hearing_page.html	2026-12-03	cab7dc927ba72a586d972ac53e54b534d2c18cf200bc87da8e02f0ac18f10a6a
+Senate Banking Committee	https://www.banking.senate.gov/about/membership	committee_membership_page.html	2026-12-03	5edd373cea4378ab19369afad2f56ac79e11b97237a78c52338bb5c45ff56ca4
+Senate Banking Committee	https://www.banking.senate.gov/about/history	committee_history.html	2026-12-29	4fc2b76a75d6c8a32e188b75d8249e1b68e5b02804231cf47a9115494d6e4baf
+Standing Rules of the Senate, whole document	https://www.govinfo.gov/content/pkg/CDOC-117sdoc9/pdf/CDOC-117sdoc9.pdf	CDOC-117sdoc9.pdf	2022-06-14	eda1311b19f515db973fa73044b9c868cf6e41c962c076b6ab6102861891212e

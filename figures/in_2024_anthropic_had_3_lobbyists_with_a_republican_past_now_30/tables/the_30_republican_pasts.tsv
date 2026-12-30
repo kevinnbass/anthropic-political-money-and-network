@@ -1,0 +1,31 @@
+number	row	firm	former boss, short	first quarter	report
+1	A1	Aquia	House Judiciary Committee, Republican staff	2023 Q1	https://lda.gov/filings/public/filing/7c921e66-2c9a-4838-afc6-82fc4633c673/print/
+2	A2	Aquia	Rep. Will Hurd (and a Democrat, Chet Edwards)	2023 Q1	https://lda.gov/filings/public/filing/7c921e66-2c9a-4838-afc6-82fc4633c673/print/
+3	A5	Aquia	Rep. Will Hurd, Trump’s White House	2024 Q1	https://lda.gov/filings/public/filing/7c921e66-2c9a-4838-afc6-82fc4633c673/print/
+4	A7	Aquia	Rep. Jason Smith, House Republican Conference	2025 Q1	https://lda.gov/filings/public/filing/7c921e66-2c9a-4838-afc6-82fc4633c673/print/
+5	A26	Aquia	Reps. Pat Fallon, Mark Alford, Ralph Norman	2026 Q1	https://lda.gov/filings/public/filing/7c921e66-2c9a-4838-afc6-82fc4633c673/print/
+6	A6	Anthropic itself	Trump’s White House	2025 Q1	https://lda.gov/filings/public/filing/d0b9f104-2212-4fcc-8304-5c978c366768/print/
+7	A9	Anthropic itself	George W. Bush’s White House	2025 Q2	https://lda.gov/filings/public/filing/d0b9f104-2212-4fcc-8304-5c978c366768/print/
+8	A8	Anthropic itself	Reps. Cathy McMorris Rodgers, Laurel Lee	2025 Q2	https://lda.gov/filings/public/filing/d0b9f104-2212-4fcc-8304-5c978c366768/print/
+9	A23	Anthropic itself	Rep. Spencer Bachus’s committee staff	2026 Q1	https://lda.gov/filings/public/filing/d0b9f104-2212-4fcc-8304-5c978c366768/print/
+10	A44	Anthropic itself	Reps. French Hill, Tim Griffin	2026 Q3	https://lda.gov/filings/public/filing/d0b9f104-2212-4fcc-8304-5c978c366768/print/
+11	A43	Anthropic itself	Sens. Mel Martinez, James Risch	2026 Q3	https://lda.gov/filings/public/filing/d0b9f104-2212-4fcc-8304-5c978c366768/print/
+12	A10	Continental Strategy	Chief of staff to Marco Rubio	2025 Q2	https://lda.gov/filings/public/filing/abc974e3-a2b3-41a8-aa82-08e2fae4756c/print/
+13	A11	Continental Strategy	Intern for Rep. Ted Budd	2025 Q2	https://lda.gov/filings/public/filing/abc974e3-a2b3-41a8-aa82-08e2fae4756c/print/
+14	A32	Continental Strategy	Ambassador under Trump	2026 Q1	https://lda.gov/filings/public/filing/abc974e3-a2b3-41a8-aa82-08e2fae4756c/print/
+15	A46	Continental Strategy	Trump’s Treasury	2026 Q3	https://lda.gov/filings/public/filing/abc974e3-a2b3-41a8-aa82-08e2fae4756c/print/
+16	A13	Fierce	Rep. Elise Stefanik	2025 Q4	https://lda.gov/filings/public/filing/2cc797fa-e091-4272-96a3-bc0f11dc1c3e/print/
+17	A14	Fierce	Sens. Tim Hutchinson, William Cohen	2025 Q4	https://lda.gov/filings/public/filing/2cc797fa-e091-4272-96a3-bc0f11dc1c3e/print/
+18	A18	Fierce	George W. Bush’s White House	2025 Q4	https://lda.gov/filings/public/filing/2cc797fa-e091-4272-96a3-bc0f11dc1c3e/print/
+19	A15	Fierce	George W. Bush’s White House	2025 Q4	https://lda.gov/filings/public/filing/2cc797fa-e091-4272-96a3-bc0f11dc1c3e/print/
+20	A17	Fierce	Trump’s White House	2025 Q4	https://lda.gov/filings/public/filing/2cc797fa-e091-4272-96a3-bc0f11dc1c3e/print/
+21	A42	Fierce	Sens. John Thune, Orrin Hatch	2026 Q2	https://lda.gov/filings/public/filing/2cc797fa-e091-4272-96a3-bc0f11dc1c3e/print/
+22	A21	Thorn Run	Rep. Roger Williams	2025 Q4	https://lda.gov/filings/public/filing/d27fb382-5dd0-4b1c-9039-3a3b2c7ab9f7/print/
+23	A19	Kountoupes Denham	Rep. Cathy McMorris Rodgers	2025 Q4	https://lda.gov/filings/public/filing/53c96e3d-6604-4e42-91bb-12f51686106c/print/
+24	A36	Navigators Global	White House under Bush, then Trump	2026 Q1	https://lda.gov/filings/public/filing/7b077098-cf19-45e1-a46c-f609c31f41de/print/
+25	A35	Navigators Global	Rep. Mike Rogers of Michigan	2026 Q1	https://lda.gov/filings/public/filing/7b077098-cf19-45e1-a46c-f609c31f41de/print/
+26	A38	Navigators Global	Sens. Joni Ernst, Bob Corker	2026 Q1	https://lda.gov/filings/public/filing/7b077098-cf19-45e1-a46c-f609c31f41de/print/
+27	A39	Navigators Global	Reps. Pat Meehan, Mike Conaway	2026 Q1	https://lda.gov/filings/public/filing/7b077098-cf19-45e1-a46c-f609c31f41de/print/
+28	A30	Ballard Partners	Rep. Mike Waltz, Trump’s White House	2026 Q1	https://lda.gov/filings/public/filing/62079cf1-23ea-4988-918e-c690b0f61217/print/
+29	A29	Ballard Partners	McCain and Romney campaigns, Florida	2026 Q1	https://lda.gov/filings/public/filing/62079cf1-23ea-4988-918e-c690b0f61217/print/
+30	A45	Ballard Partners	Trump’s intelligence office	2026 Q3	https://lda.gov/filings/public/filing/62079cf1-23ea-4988-918e-c690b0f61217/print/

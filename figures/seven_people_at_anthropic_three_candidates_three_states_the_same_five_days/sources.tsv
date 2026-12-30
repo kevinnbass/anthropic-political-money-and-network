@@ -1,0 +1,34 @@
+paper	address	file	day	sha256
+Table, bores the twelve	tables/bores_the_twelve.tsv	bores_the_twelve.tsv	2026-12-29	a35b235ebffa24645e67cd490e24b2f1c23460a4b51ee0d9219166f759b887c5
+Table, lobbying reports	tables/lobbying_reports.tsv	lobbying_reports.tsv	2026-12-29	2d086824b2c88c7440e3a17793624c583588ccd999cd4dfb58feb96e3d312ecf
+Table, other counts	tables/other_counts.tsv	other_counts.tsv	2026-12-29	dfb571f8b42acdf38747e5c1bd30f9b22bac61ce04e7e9dcdba8d11d2a78f923
+Table, siffert until primary day	tables/siffert_until_primary_day.tsv	siffert_until_primary_day.tsv	2026-12-29	925c7b5ae2d143982df40e5ad7870315a3f4c3a8785eb6a925835698e0a8faa0
+Table, the 36 gifts	tables/the_36_gifts.tsv	the_36_gifts.tsv	2026-12-29	acfcb2bfe6619d8ee8f4d72067f812dfaabc18e56be1ef9f0e1a7f7fcb889ef0
+Table, the employer test	tables/the_employer_test.tsv	the_employer_test.tsv	2026-12-29	8dbf0041f76ee7299962ffb46d2686a0a9790d73f4b310b0e62477f6f1b75096
+Table, the sums	tables/the_sums.tsv	the_sums.tsv	2026-12-29	5fba44ce3605d71fc153c76ddb5674d69275b7e45db7afa5fa7dc271fb346c52
+Table, the three candidates	tables/the_three_candidates.tsv	the_three_candidates.tsv	2026-12-29	20321695263cf05b1dd15880f278f74ceb3b019c58d58b2260a9c131ce47b131
+Table, the words	tables/the_words.tsv	the_words.tsv	2026-12-29	d6065f23d1bd900697aeb354ecef695d23806084077adecbeb14b62939a19dfa
+Table, the words left out	tables/the_words_left_out.tsv	the_words_left_out.tsv	2026-12-29	078596122cb6fe66576512f8f2989df750ee9cfb8d0ec8cc26dd046cf722dd61
+PoliticsNY	https://politicsny.com/2026/05/27/campaign-insiders-a-qa-with-ad-66-candidate-david-siffert/	politicsny_20260527.html	2026-05-27	fbb840bd0607343834e7bc7b13aa455492ed7a1f90cfa8e56b8382834e824d34
+City & State	https://www.cityandstateny.com/personality/2026/07/david-siffert-talks-nonbinary-identity-and-bill-drafting/414883/	cityandstate_20260720.html	2026-07-20	0966e6ced868a6e7ae28e9445e4da18660fa11fb790be5c998bd7d435c182149
+The Village View	https://villageview.nyc/2026/08/01/we-have-a-new-assembly-member-david-siffert-wins-by-15-votes/	villageview_20260801.html	2026-08-01	d547bbf036b1a4923a3177baea0660003b12fcbd2b2d7e7a5a2f297eb5bc6274
+The Copper Courier	https://coppercourier.com/news/politics/amish-shah-data-center-stance/	coppercourier_20261006.txt	2026-10-06	e2163d7683f91a1af429c3c85246cdc311726ede39d91388e97cbfbb901eac3a
+KNKX Public Radio	https://www.knkx.org/politics/2026-10-12/ai-critic-will-dreher-challenges-northeast-seattle-state-rep-gerry-pollet	knkx_20261012.txt	2026-10-12	41a469e4214f8e51462a2559ff2358c4cfdae329b07a812c0950790de3afcf6c
+Post Alley	https://www.postalley.org/2026/06/26/the-battle-over-ai-comes-to-a-north-seattle-legislature-race/	postalley_20260626.html	2026-06-26	108f1685736e9714dd2f8b1046bcb332e6f93a714c6956f3fda86056ca74fe82
+Politico, printed by Yahoo News	https://www.yahoo.com/news/politics/articles/ai-doomers-won-2026-100000274.html	politico_yahoo_20261106.txt	2026-11-06	8291a39ac8a52f5eadc87eea6caf9d5ba201d0a2ce0770e0b877513aaa2ef9bb
+LessWrong	https://www.lesswrong.com/posts/TbsdA7wG9TvMQYMZj/consider-donating-to-alex-bores-author-of-the-raise-act-1	forum_bores_20251020.html	2025-10-20	a656b64c1ba204dc04c5b1d945704d4e10edea51527a10338f7876dc86982084
+LessWrong	https://www.lesswrong.com/posts/prHnjtXAKrPPZt8eB?commentId=PueG4aFDFkaAGoxoL	forum_appeal_and_answer.txt	2026-05-22	dc7ed74744854ca97694e2aa99c1812fc7f0b524dd39f70e3f39b92a39b01755
+New York City Board of Elections, primary, 66th Assembly District	https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary%20Election/Democratic%20-Assembly%2066-For%20Website.pdf	ad66_count.pdf	2026-12-29	37c5fe3532b17672ddc86e4612cf31dfd69e35254b40a089cd3ea309eb52e177
+The same, general election	https://vote.nyc/sites/default/files/pdf/election_results/2026/20261103General%20Election/00101900066New%20York%20Member%20of%20the%20Assembly%2066th%20Assembly%20District%20Recap.csv	ad66_general_recap.csv	2026-12-29	88eff56ec5ea974add2ba5a2f82efce5a6359475c3444710c45fc577601f5d74
+Wikipedia, House elections in Arizona 2026	https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arizona	wiki_az01.html	2026-12-29	305019514b797d5c083d39a416112cba0937bd8ec627101bf2403e7521a26c23
+Clerk of the House, members-elect	https://clerk.house.gov/xml/lists/unofficial-120-member-elect-data.xml	unofficial-120-member-elect-data.xml	2026-12-29	98479e3e8899a7bbe22b59d5b78cdaf1d559f824ce7fe2b1fa77a119d95104b1
+King County, final results, House district 46 position 1	https://kingcounty.gov/en/dept/elections/results/2026/november-general	kc_house46_position1.csv	2026-12-29	c5f7076d04cc7ba3ffeeeee5f6eeffb2137a031cfafce078c0462dd68b8b14c5
+New York, contribution limits 2026	https://www.hamiltoncountyny.gov/sites/default/files/2026-contribution-limits.pdf	limits_2026_hamilton.pdf	2026-12-29	02e3f16290d8c043e4a2db1e80060a11f1fbfd4c19a2765168128aa504581964
+Federal contribution limits	https://www.fec.gov/help-candidates-and-committees/candidate-taking-receipts/contribution-limits/	fec_limits.html	2026-12-29	aaf9fa5a2c6e44f2bd2478f9d8b0066ec6aacc93526269c4dc98cfa51880bcde
+LessWrong, appeal for Dreher, May 21, 2026	https://www.lesswrong.com/posts/prHnjtXAKrPPZt8eB?commentId=PueG4aFDFkaAGoxoL	forum_appeal_and_answer.txt	2026-12-29	dc7ed74744854ca97694e2aa99c1812fc7f0b524dd39f70e3f39b92a39b01755
+FEC, report of Amish for Arizona, first line	https://www.fec.gov/	shah_report_first_line.txt	2026-12-29	b3f81327a52bf99a251bd1e25bf76d3fac4a81fd0160e21831feb45ef2b1d209
+The employer test, what was read	tables/the_words_left_out.tsv	employer_test_step1.txt	2026-12-29	9e945fd3d350f6de57c9ff379b29d93288fcd01e10ad1be7591d8d1fb03b3806
+The employer test, first way	tables/the_employer_test.tsv	employer_test_named_way1.txt	2026-12-29	752c65ff8e20502723b8a341090c93ddbaf23ce59f4cd1607c3f8dd0828b740b
+The employer test, second way	tables/the_employer_test.tsv	employer_test_named_way2.txt	2026-12-29	563fac1f1de0683e6f43cb793d40b1829c292d344dc34b49f7bd35ea349dcf19
+The employer test, people without an employer	tables/the_words_left_out.tsv	employer_test_no_job.txt	2026-12-29	7ebba61778b534ce3cc12558a32ad6cb4cfa0957b38ce77ffd99b6b81306b30e
+New York lobbying register, two reports	https://data.ny.gov/d/t9kf-dqbc	lobby_reports_naming_siffert.tsv	2026-12-29	fa5602cdf070a5c7d96c3c0b4c3ecb7224c075748b5ee34966eb845449f167e2

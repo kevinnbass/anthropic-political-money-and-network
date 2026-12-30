@@ -1,0 +1,30 @@
+paper	address	file	day	sha256
+Table, assembly vote on sb 813	tables/assembly_vote_on_sb_813.tsv	assembly_vote_on_sb_813.tsv	2026-12-29	8ed2e59ba0ba693aeec3819617c4c844b1eb1b8df73bdfc4f002f87b60e6d566
+Table, calendar	tables/calendar.tsv	calendar.tsv	2026-12-29	4ad3e35b5ef9ccbdc9c99306457a91f4ba79a9323a630c4f8bebdf2398fc458b
+Table, committee roll call on sb 813	tables/committee_roll_call_on_sb_813.tsv	committee_roll_call_on_sb_813.tsv	2026-12-29	92642b72ed2f57ffb7e182a34418a8f5e772dd504460439907bf4d96f8deca98
+Table, every check	tables/every_check.tsv	every_check.tsv	2026-12-29	2a4fa0d95b386e7d45ce4450cb004a1c397c19245a1fd008be2085366a7f370c
+Table, four companies	tables/four_companies.tsv	four_companies.tsv	2026-12-29	326bbe2daf025488672963c1d13524ae5fec1fd14859578ed10f41ec3e4895bb
+Table, the 60 democrats	tables/the_60_democrats.tsv	the_60_democrats.tsv	2026-12-29	39f5478794dc4761770b286d99e2a263d317223e5fb39a2603ba84731c4d8156
+Table, the companys notice of october 30	tables/the_companys_notice_of_october_30.tsv	the_companys_notice_of_october_30.tsv	2026-12-29	dd1df8cda3b46ae8a491039fc58e65c863b3fd9606cab8929641d591bfcb1ace
+Table, three committees	tables/three_committees.tsv	three_committees.tsv	2026-12-29	9cb0a23fcd8584a121b8f05764bccdd78342540710f4d512d786b490999cb6d7
+Anthropic’s notice of Oct. 30, 2026, Form 497 no. 3225050, eight rows	https://campaignfinance.cdn.sos.ca.gov/dbwebexport.zip	notice_3225050.tsv	2026-12-29	001940918df34f9a05bcad653c66b17532714705b2b44b6421a5c5286a1c0754
+California’s campaign money register, gifts of four companies as the receivers reported them, 2026	https://campaignfinance.cdn.sos.ca.gov/dbwebexport.zip	register_company_rows_2026.tsv	2026-12-29	96f11bef286074d367ee3274e0d8067c8ec3b520d2a7cc0c7402f4c66bd96f0d
+Our table of Anthropic’s gifts in California	https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/anthropic_state_money_by_party	state_page_california.tsv	2026-12-29	5e72d9b68ace54bcb4bc77862693b9cd2d09f19a69bd70f840ccf7c3c3100ca2
+Our table of other companies’ gifts in California	https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/anthropic_state_money_by_party	state_page_companies.tsv	2026-12-29	7598c87884912da019fa352266b4a70504396ca74f6dff228ca22e95dff77680
+Members of the legislature on Aug. 28, 2026	https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/anthropic_state_money_by_party	state_page_legislature.tsv	2026-12-29	8be02bbe01f78b2e558a254529d88d4be092efc8db6adeec2f9d5e5cd89909b1
+Votes on SB 813, Aug. 30, 2026	https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/anthropic_state_money_by_party	state_page_two_votes.tsv	2026-12-29	883cc1014bf16cf2dacb9e77b40eb60dc72a3c3e4e86b54566f2727209b42fd4
+The committee’s members, April 15, 2026	https://web.archive.org/web/20260415223457/https://apcp.assembly.ca.gov/members	roster_20260415.txt	2026-12-29	7a6f272c6451df51d384160b7f9a06833a010de3ae0ed727cefc06a66ca5ecc8
+The committee’s members, Aug. 16, 2026	https://web.archive.org/web/20260816234541/https://apcp.assembly.ca.gov/members	roster_20260816.txt	2026-12-29	7a6f272c6451df51d384160b7f9a06833a010de3ae0ed727cefc06a66ca5ecc8
+Judiciary’s members, Oct. 17, 2026	https://web.archive.org/web/20261017022850/https://ajud.assembly.ca.gov/members	roster_judiciary_20261017.txt	2026-12-29	30f8ae1fd84eea4f78c77f35581dfd8c96e4ea31c3c61b839f827a6fa2411632
+Appropriations’ members, Oct. 21, 2026	https://web.archive.org/web/20261021074018/https://apro.assembly.ca.gov/members	roster_appropriations_20261021.txt	2026-12-29	dcacc4cbdae7ce5e96aefcf4a53030517416d47c668d3c55d70ca0a774e22980
+The committee’s roll call, July 1, 2026	https://apcp.assembly.ca.gov/media/1215	rollcall_20260701.pdf	2026-12-29	612b9f294c6b538d662a9df5e18ee51e4493085a3c470e4df6b3b04644db0414
+The committee’s roll call, its text	https://apcp.assembly.ca.gov/media/1215	rollcall_20260701.txt	2026-12-29	c3a46075e6df58a226fbc70b0cf37018d000fd96d3fc8a47a3aad20b14ce6b77
+The committee’s agenda, July 1, 2026	https://apcp.assembly.ca.gov/media/1214	agenda_20260701.txt	2026-12-29	818f1695e0025d88fbd0f7ec9b60d304e2c9ec3361d31bce83a5ab6dc05bbbb5
+The committee’s paper on SB 813	https://apcp.assembly.ca.gov/media/1213	sb813_committee_analysis_20260630.txt	2026-12-29	1bb916905d8bb8d5821e4962d091bca01117c5913ccd8cf96065ed493e2ccfcf
+The Senate’s paper on SB 813	https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip	sb813_senate_floor_20260922.txt	2026-12-29	3cb9a7d64bc397ac3c0a05f530064ea8df0329840dccf56f76ce59f6f3ef73f5
+Histories of four AI bills	https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip	bill_histories.tsv	2026-12-29	df00dc62eccbc543dd5d85701b14de1e7bf91454e2805faeae72b84fc8ddc112
+Limits for gifts, 2025 and 2026	https://www.fppc.ca.gov/learn/campaign-rules/state-contribution-limits.html	fppc_limits.txt	2026-12-29	e80ddafb279b6fe20f3f9764edbca18d1ccccd0fc860e8fbce8753ad302a0c99
+Wikipedia, 2026 California State Assembly election, district 42	https://en.wikipedia.org/wiki/2026_California_State_Assembly_election	wikipedia_district_42.txt	2026-12-29	8f74b801a980a4c5d70bc1e1cc2f5f63f1dcf72a65fac430a454f62fe6e121de
+Wikipedia, the same page, the day of the primary	https://en.wikipedia.org/wiki/2026_California_State_Assembly_election	wikipedia_primary_day.txt	2026-12-29	b2c7c5a2e4773f19346d450258261b0dc7df10aebb90e8ea58e5519b6238e303
+LegiScan’s title of SB 574, from a saved list	https://legiscan.com/CA/bill/SB574/2025	legiscan_sb574.txt	2026-12-29	e8c973e87c433db68a1f209f6bc029617927f1816a13c240edca4e464844e149
+Bay Area Legislative Leaders PAC, rows of its filings 1970877, 2934649 and 3138784, from a saved copy of the state’s register	https://campaignfinance.cdn.sos.ca.gov/dbwebexport.zip	bay_area_pac.tsv	2026-12-29	611247bae45f4f21d0590f253f85bb116b3284757cad5767ddc5e16981f6d0cb

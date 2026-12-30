@@ -2,6 +2,8 @@
 
 ![Anthropic has 30 former federal officials around it. OpenAI has 7: every one of the 37 by name and old post, with the count by department and the count of employees](CARD.png)
 
+**Correction, December 29, 2026:** OpenAI has at least 8, not 7. One of its lobbying firms, Mercury, was missing here. Its lobbying report for July to September 2026 (no. 62cac228-b504-4184-94fd-bffbb3e0cb0e at lda.gov) names two lobbyists for OpenAI, and one of them is a former member of Congress. The card, the title and the tables still have the old count and are being made again.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
 | | Anthropic | OpenAI |
@@ -36,7 +38,7 @@ The [row checks](tables/paper_checks.tsv) cover all 37 people. Each row cites a 
 
 Tarun Chhabra appears in neither count. The [Senate witness list](build/senate.txt) and Hoover give a policy leadership title. CGCI describes a special adviser. [LIMITS.md](LIMITS.md) links all three accounts.
 
-The [lobbying recount](tables/reports.tsv) uses line 18 of each saved third-quarter LD-2, across all issue sections. Repeated appearances of the same first name, surname and suffix count once. The 14 saved reports contain 42 distinct names for Anthropic and 20 for OpenAI. For OpenAI, Akin Gump lists 8, Miller Strategies 4, DLA Piper 2 and the company itself 6. The first three firms account for 14 outside names. The three documented qualifying posts are linked below. Registration forms and earlier reports can establish a past job. They do not add names to the quarterly roster.
+The [lobbying recount](tables/reports.tsv) uses line 18 of each saved third-quarter LD-2, across all issue sections. Repeated appearances of the same first name, surname and suffix count once. The 14 saved reports contain 42 distinct names for Anthropic and 20 for OpenAI. One more report of OpenAI’s for that quarter, by the firm Mercury, isn’t among these 14: with it, it’s 22 names, counted later on a page of its own. For OpenAI, Akin Gump lists 8, Miller Strategies 4, DLA Piper 2 and the company itself 6. The first three firms account for 14 outside names. The three documented qualifying posts are linked below. Registration forms and earlier reports can establish a past job. They do not add names to the quarterly roster.
 
 ## The 30 around Anthropic
 
