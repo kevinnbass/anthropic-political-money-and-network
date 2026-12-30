@@ -15,6 +15,8 @@ People who list Anthropic as their employer gave candidates for state office $18
 | 2025 | $48,265.52 | 30 | 19 | 10 | $26,288 |
 | 2026 | $3,063,664.24 | 468 | 57 | 18 | $1,404,732.31 |
 
+Not in this table: $950,000 that six people who list Anthropic gave to the DGA Victory Fund, a fund of the Democratic governors, in September 2026. It works in many states and reports the same gifts in several of them, among them Minnesota. With it, $2.4 million of 2026 went to parties, PACs and funds.
+
 ## The ten who got the most in 2026
 
 | Candidate | Party | Race | From people who list Anthropic | People | What became of the candidate |

@@ -81,7 +81,7 @@ def draw():
         t(x3, y+130, r['what became of the candidate'], 62, 600, width=RR-x3)
         y += rh
     d.line((L, y, RR, y), fill=RULE, width=3)
-    other = float(next(r for r in years if r['year'] == '2026')['dollars to all others'])
+    other = float(next(r for r in years if r['year'] == '2026')['dollars to all others'])+950000  # the DGA Victory Fund, see README
     for i, s in enumerate([
             f"Left out: ${other/1e6:.1f} million in 2026 to parties, PACs and funds, $1.0 million of it to Anthropic's own Texas PAC.",
             'Reports on file in December 2026, less money sent back. Outside Massachusetts the newest gift is from October.',
