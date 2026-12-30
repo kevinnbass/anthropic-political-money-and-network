@@ -1,6 +1,6 @@
 # What this page does not show
 
-**That Benioff ordered, changed or stopped a story.** No document I have shows that.
+**That Benioff ordered, changed or stopped a story.** The count shows what the stories leave out, not why.
 
 **That TIME hid the tie.** It prints it in eight of the 28 stories, and in some others.
 
