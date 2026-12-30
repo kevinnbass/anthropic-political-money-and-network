@@ -1,0 +1,1 @@
+CARD.png is the comparison (build/draw_second.py), CARD_2.png is the map (build/map.py).

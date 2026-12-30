@@ -1,0 +1,67 @@
+day	person	employer_as_printed	receiver	dollars	report
+2023-04-24	A	not printed	Jay Shooster	5000	Florida Division of Elections
+2023-04-25	B	not printed	Jay Shooster	10000	Florida Division of Elections
+2023-05-02	C	not printed	Jay Shooster	5000	Florida Division of Elections
+2023-05-15	D	not printed	Jay Shooster	10000	Florida Division of Elections
+2023-05-30	E	not printed	Jay Shooster	5000	Florida Division of Elections
+2023-06-07	F	not printed	Jay Shooster	1000	Florida Division of Elections
+2023-06-07	G	not printed	Jay Shooster	15	Florida Division of Elections
+2023-06-08	H	not printed	Jay Shooster	1000	Florida Division of Elections
+2023-06-11	I	not printed	Jay Shooster	500	Florida Division of Elections
+2023-07-02	C	not printed	Jay Shooster	1000	Florida Division of Elections
+2023-08-16	D	not printed	Jay Shooster	100	Florida Division of Elections
+2023-08-17	J	not printed	Jay Shooster	1000	Florida Division of Elections
+2023-08-22	K	not printed	Jay Shooster	500	Florida Division of Elections
+2023-09-06	L	not printed	Jay Shooster	1000	Florida Division of Elections
+2023-12-23	M	not printed	Jay Shooster	1000	Florida Division of Elections
+2024-01-29	B	not printed	Jay Shooster	1000	Florida Division of Elections
+2024-03-27	N	not printed	Jay Shooster	1000	Florida Division of Elections
+2024-03-28	E	not printed	Jay Shooster	6000	Florida Division of Elections
+2024-03-29	O	not printed	Jay Shooster	1000	Florida Division of Elections
+2024-04-30	D	not printed	Jay Shooster	900	Florida Division of Elections
+2024-07-19	K	not printed	Jay Shooster	150	Florida Division of Elections
+2024-07-24	I	not printed	Jay Shooster	500	Florida Division of Elections
+2024-08-19	O	not printed	Jay Shooster	10000	Florida Division of Elections
+2024-08-21	B	not printed	Jay Shooster	1000	Florida Division of Elections
+2024-08-21	C	not printed	Jay Shooster	1000	Florida Division of Elections
+2024-08-21	J	not printed	Jay Shooster	1000	Florida Division of Elections
+2024-08-22	M	not printed	Jay Shooster	1000	Florida Division of Elections
+2024-08-28	G	not printed	Jay Shooster	1000	Florida Division of Elections
+2024-08-29	N	not printed	Jay Shooster	1000	Florida Division of Elections
+2024-08-30	E	not printed	Jay Shooster	1000	Florida Division of Elections
+2025-01-27	A	Epoch AI	Manny Rutinel	2500	1886793
+2025-01-27	B	OpenAI	Manny Rutinel	3300	1886793
+2025-01-27	C	DoorDash	Manny Rutinel	6600	1886793
+2025-01-27	D	a trading firm	Manny Rutinel	6600	1886793
+2025-01-27	F	Academia.edu	Manny Rutinel	6600	1886793
+2025-01-27	H	Self Employed	Manny Rutinel	3300	1886793
+2025-01-27	I	a small firm	Manny Rutinel	572	1886793
+2025-01-27	J	Cornerstone Research	Manny Rutinel	6600	1886793
+2025-01-27	K	a health company	Manny Rutinel	4000	1886793
+2025-01-27	L	Not Employed	Manny Rutinel	500	1886793
+2025-01-27	M	Stealth	Manny Rutinel	1000	1886793
+2025-01-27	N	Meta	Manny Rutinel	3300	1886793
+2025-01-27	O	Not Employed	Manny Rutinel	6600	1886793
+2025-01-28	E	Open Philanthropy	Manny Rutinel	6500	1886793
+2025-01-28	G	80000 Hours	Manny Rutinel	6600	1886793
+2025-10-20	A	Epoch AI	Alex Bores	7000	1958064
+2025-10-20	B	OpenAI	Alex Bores	7000	1958064
+2025-10-20	C	DoorDash	Alex Bores	7000	1958064
+2025-10-20	D	a trading firm	Alex Bores	7000	1958064
+2025-10-20	E	Open Philanthropy	Alex Bores	7000	1958064
+2025-10-20	F	Academia.Edu	Alex Bores	7000	1958064
+2025-10-20	G	80000 Hours	Alex Bores	7000	1958064
+2025-10-20	H	Self-Employed	Alex Bores	3500	1958064
+2025-10-20	I	a small AI safety group	Alex Bores	1400	1958064
+2025-10-20	J	Cornerstone Research	Alex Bores	7000	1958064
+2025-10-20	K	a health company	Alex Bores	7000	1958064
+2025-10-20	L	Not Employed	Alex Bores	500	1958064
+2025-10-20	M	[the giver's own name]	Alex Bores	7000	1958064
+2025-10-20	N	Meta	Alex Bores	7000	1958064
+2025-10-20	O	Not Employed	Alex Bores	7000	1958064
+2025-10-22	A	Epoch Ai	Scott Wiener	7000	2045906
+2025-10-22	D	a trading firm	Scott Wiener	7000	2045906
+2025-10-22	E	Open Philanthropy	Scott Wiener	3700	2045906
+2025-10-22	F	Academia.edu	Scott Wiener	7000	2045906
+2025-10-22	G	80,000 Hours	Scott Wiener	6000	2045906
+2025-10-22	J	Cornerstone Research	Scott Wiener	7000	2045906
