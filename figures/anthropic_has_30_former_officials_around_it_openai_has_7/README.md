@@ -1,30 +1,32 @@
-# Anthropic has 30 former federal officials around it. OpenAI has 7.
+# Anthropic has 31 former federal officials around it. OpenAI has 8.
 
-![Anthropic has 30 former federal officials around it. OpenAI has 7: every one of the 37 by name and old post, with the count by department and the count of employees](CARD.png)
+![Anthropic has 31 former federal officials around it. OpenAI has 8: every one of the 39 by name and old post, with the count by department and the count of employees](CARD.png)
 
-**Correction, December 29, 2026:** OpenAI has at least 8, not 7. One of its lobbying firms, Mercury, was missing here. Its lobbying report for July to September 2026 (no. 62cac228-b504-4184-94fd-bffbb3e0cb0e at lda.gov) names two lobbyists for OpenAI, and one of them is a former member of Congress. The card, the title and the tables still have the old count and are being made again.
+**Corrected on December 29, 2026.** Until then this page said 30 and 7, and more than four times. Both counts were one too low. OpenAI’s lobbying firm Mercury was missing, because its report prints the client as “Open AI”, in two words. One of its two lobbyists, Cheri Bustos, was a member of Congress from 2013 to 2023. At Anthropic Sylvester Lukis was missing, because the report of Ballard Partners leaves the old post empty. The [firm’s own page](https://ballardpartners.com/team-member/sylvester-lukis/) names three federal jobs. Since that day the title, the card, the tables and every sum say 31 and 8, almost four times. The address of the page keeps the old numbers, so that no link breaks.
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
 | | Anthropic | OpenAI |
 | --- | ---: | ---: |
 | Advisers | 16 | 2 |
-| Outside lobbyists | 11 | 3 |
+| Outside lobbyists | 12 | 4 |
 | Directors and trustees | 3 | 2 |
-| **Around the company, not employees** | **30** | **7** |
+| **Around the company, not employees** | **31** | **8** |
 | **Employees, at least** | **25** | **30** |
 
 ## Reading the card
 
 The two vertical bars use the same scale. Each branch ends beside one name and one federal post. The widest gap is among advisers, 16 at Anthropic and 2 at OpenAI. The [roster with short labels](tables/people.tsv) gives the two source IDs for each row. [Names as printed](tables/printed_names.tsv) links Chris Liddell and Jake Vreeburg to the longer names in the original table.
 
-Of the 37 posts shown, 16 were in the White House group and 9 in defense or intelligence. The [five rows on the card](tables/employer_groups.tsv) combine Energy and Treasury and group the six remaining posts under “All others.” The [employer table](tables/employers.tsv) gives each side and the rule for each category. The next comparison is of employees. We found at least 30 such people among OpenAI’s employees and at least 25 among Anthropic’s. The last panel quotes [Anthropic’s advisory council page](https://www.anthropic.com/national-security-and-public-sector-advisory-council), read December 28, 2026. The yellow emphasis is ours. The [full sentence and dates](tables/evidence.tsv) come from the saved pages and source index.
+Of the 39 posts shown, 16 were in the White House group and 9 in defense or intelligence. The [five rows on the card](tables/employer_groups.tsv) combine Energy and Treasury and group the eight remaining posts under “All others.” The [employer table](tables/employers.tsv) gives each side and the rule for each category. The next comparison is of employees. We found at least 30 such people among OpenAI’s employees and at least 25 among Anthropic’s. The last panel quotes [Anthropic’s advisory council page](https://www.anthropic.com/national-security-and-public-sector-advisory-council), read December 29, 2026. The yellow emphasis is ours. The [full sentence and dates](tables/evidence.tsv) come from the saved pages and source index.
 
 ## One rule for both companies
 
 A federal post qualifies if it was a job in the U.S. executive branch or an independent federal agency, an elected seat in Congress or a command as a general. We exclude congressional staff work alone, internships, other military service, seats on public advisory committees alone, and state and foreign posts.
 
-The outside count covers directors and trustees, publicly identified advisers, and outside lobbyists listed for July through September 2026. A person with several roles appears once. Richard Fontaine is a trustee and also appears on the national security council (S1, S4, S5). Amaryllis Fox Kennedy is an adviser and also appears on Ballard’s report (S1, S9). Thus 11 is the number assigned to Anthropic’s lobbying group. Counting the adviser again would give 12 qualifying outside lobbyists but would count one person twice across groups.
+For the lobbyists we took the newest report of every firm that had registered for either company and had not ended it: nine firms for Anthropic and four for OpenAI. We searched the Senate’s register again on December 29, 2026, and found no newer registration for either. For each lobbyist we then read the old posts on all reports for the company, on older reports for other clients and on the page of the firm, where it could be opened.
+
+The outside count covers directors and trustees, publicly identified advisers, and outside lobbyists listed for July through September 2026. A person with several roles appears once. Richard Fontaine is a trustee and also appears on the national security council (S1, S4, S5). Amaryllis Fox Kennedy is an adviser and also appears on Ballard’s report (S1, S9). Thus 12 is the number assigned to Anthropic’s lobbying group. Counting the adviser again would give 13 qualifying outside lobbyists but would count one person twice across groups.
 
 The count of employees includes in-house lobbyists. Both lists are minimum counts from public sources. Working for a company after government is legal. [Limits and unresolved cases](LIMITS.md) explain the dates and uncertainty about employment.
 
@@ -34,13 +36,13 @@ Each person contributes the single post selected in the [outside table](tables/a
 
 ### What the papers show
 
-The [row checks](tables/paper_checks.tsv) cover all 37 people. Each row cites a federal post and a company role. One paper sometimes documents both. [Sources](sources.tsv) lists addresses, dates and file hashes. The 2025 economic council announcement (S2) includes List, Philipson and Marinescu before the May 9 addition. It does not establish current membership. The 2024 OpenAI page (S39) describes plans to consult John Carlin. The [Daily Beast article via Yahoo](https://www.yahoo.com/news/biden-staffers-powerful-home-keep-222139963.html) (S32) identifies Ben Buchanan as a former presidential AI adviser. On page 1 of the [House disclosure](https://docs.house.gov/meetings/IG/IG00/20260721/119472/HHRG-119-IG00-TTF-BuchananB-20260721.pdf) for July 21, 2026 (S33), Buchanan wrote “I am an outside advisor to Anthropic”.
+The [row checks](tables/paper_checks.tsv) cover all 39 people. Each row cites a federal post and a company role. One paper sometimes documents both. [Sources](sources.tsv) lists addresses, dates and file hashes. The 2025 economic council announcement (S2) includes List, Philipson and Marinescu before the May 9 addition. It does not establish current membership. The 2024 OpenAI page (S39) describes plans to consult John Carlin. The [Daily Beast article via Yahoo](https://www.yahoo.com/news/biden-staffers-powerful-home-keep-222139963.html) (S32) identifies Ben Buchanan as a former presidential AI adviser. On page 1 of the [House disclosure](https://docs.house.gov/meetings/IG/IG00/20260721/119472/HHRG-119-IG00-TTF-BuchananB-20260721.pdf) for July 21, 2026 (S33), Buchanan wrote “I am an outside advisor to Anthropic”.
 
 Tarun Chhabra appears in neither count. The [Senate witness list](build/senate.txt) and Hoover give a policy leadership title. CGCI describes a special adviser. [LIMITS.md](LIMITS.md) links all three accounts.
 
-The [lobbying recount](tables/reports.tsv) uses line 18 of each saved third-quarter LD-2, across all issue sections. Repeated appearances of the same first name, surname and suffix count once. The 14 saved reports contain 42 distinct names for Anthropic and 20 for OpenAI. One more report of OpenAI’s for that quarter, by the firm Mercury, isn’t among these 14: with it, it’s 22 names, counted later on a page of its own. For OpenAI, Akin Gump lists 8, Miller Strategies 4, DLA Piper 2 and the company itself 6. The first three firms account for 14 outside names. The three documented qualifying posts are linked below. Registration forms and earlier reports can establish a past job. They do not add names to the quarterly roster.
+The [lobbying recount](tables/reports.tsv) uses line 18 of each saved third-quarter LD-2, across all issue sections. Repeated appearances of the same first name, surname and suffix count once. The 15 saved reports contain 42 distinct names for Anthropic and 22 for OpenAI. For OpenAI, Akin Gump lists 8, Miller Strategies 4, DLA Piper 2, Mercury 2 and the company itself 6. The four firms account for 16 outside names. The four documented qualifying posts are linked below. Registration forms and earlier reports can establish a past job. They do not add names to the quarterly roster.
 
-## The 30 around Anthropic
+## The 31 around Anthropic
 
 | Person | Federal post | Around the company as |
 | --- | --- | --- |
@@ -65,6 +67,7 @@ The [lobbying recount](tables/reports.tsv) uses line 18 of each saved third-quar
 | Michael Hsu | [Acting Comptroller of the Currency](https://occ.gov/about/who-we-are/history/previous-comptrollers/previous-acting-comptrollers/bio-michael-hsu.html) | [adviser](https://osfflondon2026.sched.com/speaker/mhsu2112) |
 | Austin Agrella | [Special assistant to the president](https://lda.gov/filings/public/filing/7c921e66-2c9a-4838-afc6-82fc4633c673/print/) | [outside lobbyist](https://lda.gov/filings/public/filing/7c921e66-2c9a-4838-afc6-82fc4633c673/print/) |
 | Micah Ketchel | [Special assistant to the president](https://lda.gov/filings/public/filing/62079cf1-23ea-4988-918e-c690b0f61217/print/) | [outside lobbyist](https://lda.gov/filings/public/filing/62079cf1-23ea-4988-918e-c690b0f61217/print/) |
+| Sylvester Lukis | [Special assistant to the general counsel, Health and Human Services; special assistant U.S. attorney](https://ballardpartners.com/team-member/sylvester-lukis/) | [outside lobbyist](https://lda.gov/filings/public/filing/62079cf1-23ea-4988-918e-c690b0f61217/print/) |
 | Carlos Trujillo | [Ambassador to the Organization of American States](https://lda.gov/filings/public/filing/abc974e3-a2b3-41a8-aa82-08e2fae4756c/print/) | [outside lobbyist](https://lda.gov/filings/public/filing/abc974e3-a2b3-41a8-aa82-08e2fae4756c/print/) |
 | Caroline Farr | [Senior adviser, Treasury Department](https://lda.gov/filings/public/filing/abc974e3-a2b3-41a8-aa82-08e2fae4756c/print/) | [outside lobbyist](https://lda.gov/filings/public/filing/abc974e3-a2b3-41a8-aa82-08e2fae4756c/print/) |
 | Jacobus Vreeburg | [Deputy executive secretary, National Security Council](https://lda.gov/filings/public/filing/172432ea-dba7-488d-a8de-b4744a91d884/print/) | [outside lobbyist](https://lda.gov/filings/public/filing/2cc797fa-e091-4272-96a3-bc0f11dc1c3e/print/) |
@@ -75,7 +78,7 @@ The [lobbying recount](tables/reports.tsv) uses line 18 of each saved third-quar
 | Leslie Zelenko | [Deputy assistant secretary, Health and Human Services](https://lda.gov/filings/public/filing/2af89927-4a25-4f9b-86d4-d63de40bb85c/print/) | [outside lobbyist](https://lda.gov/filings/public/filing/53c96e3d-6604-4e42-91bb-12f51686106c/print/) |
 | Chris Cox | [Deputy assistant to the president](https://lda.gov/filings/public/filing/2797e93c-4d13-4570-aee7-d61488b3023e/print/) | [outside lobbyist](https://lda.gov/filings/public/filing/7b077098-cf19-45e1-a46c-f609c31f41de/print/) |
 
-## The 7 around OpenAI
+## The 8 around OpenAI
 
 | Person | Federal post | Around the company as |
 | --- | --- | --- |
@@ -86,12 +89,24 @@ The [lobbying recount](tables/reports.tsv) uses line 18 of each saved third-quar
 | Ed Pagano | [Deputy assistant to the president](https://lda.gov/filings/public/filing/08ac6b59-7311-48c9-9663-396fac14423e/print/) | [outside lobbyist](https://lda.gov/filings/public/filing/5134c182-7a89-41db-805e-afe6f927adbd/print/) |
 | Josh Teitelbaum | [Deputy assistant secretary of commerce](https://lda.gov/filings/public/filing/5134c182-7a89-41db-805e-afe6f927adbd/print/) | [outside lobbyist](https://lda.gov/filings/public/filing/5134c182-7a89-41db-805e-afe6f927adbd/print/) |
 | Jonathan Hiler | [Director of legislative affairs, Office of the Vice President](https://lda.gov/filings/public/filing/f821e371-a1ce-48f8-bffb-b34a2c5d94d9/print/) | [outside lobbyist](https://lda.gov/filings/public/filing/dbf3bb9f-f2fe-4d67-b469-1acbb1ab41f4/print/) |
+| Cheri Bustos | [Member of Congress from Illinois, 2013 to 2023](https://lda.gov/filings/public/filing/62cac228-b504-4184-94fd-bffbb3e0cb0e/print/) | [outside lobbyist](https://lda.gov/filings/public/filing/62cac228-b504-4184-94fd-bffbb3e0cb0e/print/) |
 
-Paul Christiano still held a federal post when OpenAI announced the board seat on September 9, 2026. OpenAI says Christiano stays out of every OpenAI matter in that job, and out of model evaluations. The latest OpenAI mention of John Carlin we found was in 2024. Both are counted. Without Christiano the comparison is 30 to 6.
+The firm’s [page on Cheri Bustos](https://www.mercuryllc.com/team/hon-cheri-bustos/) names the seat, Illinois’ 17th Congressional District. Mercury’s earlier reports print “US Senator”. That is a mistake, and the report of November 2, 2026, corrects it.
+
+Paul Christiano still held a federal post when OpenAI announced the board seat on September 9, 2026. OpenAI says Christiano stays out of every OpenAI matter in that job, and out of model evaluations. The latest OpenAI mention of John Carlin we found was in 2024. Both are counted. Without Christiano the comparison is 31 to 7.
 
 ## The employees
 
 [55 people](tables/employees.tsv), 25 at Anthropic and 30 at OpenAI. Senior people are named there. For the others the table gives the work and the old post. The table withholds 26 names. Seven rows omit one or both addresses to protect those identities. On the global affairs row for Chris Lehane, S73 documents the current title and S74 describes the earlier appointment.
+
+## What speaks against a big reading
+
+1. Among the employees we found more former officials at OpenAI: at least 30, against at least 25 at Anthropic.
+2. Anthropic publishes its councils by name. OpenAI may have advisers it doesn’t name. More openness can look like more people.
+3. Sixteen of Anthropic’s 31 are advisers. Three of them stand on a page of April 2025, and we don’t know if they’re still active. Without these three the comparison is 28 to 8.
+4. OpenAI also takes in former officials as employees. Dan Driscoll, a former Secretary of the Army, joined on November 2, 2026, as “Senior Counselor”. We count Driscoll among the employees. As an adviser it would be 31 to 9.
+5. The posts aren’t equal. A Fed chair, a senator and an assistant to a department’s lawyer each count as one.
+6. Working for a company after government is legal, and no paper here says that anybody did anything for a company in office.
 
 ## How to check it
 

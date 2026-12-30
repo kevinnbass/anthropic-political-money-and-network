@@ -1,6 +1,6 @@
 company	source	registrant	period	kind	appearances	people	in_outside_group
 Anthropic	S8	Kountoupes Denham Carr & Reid	Q3 2026	outside	6	4	2
-Anthropic	S9	Ballard Partners	Q3 2026	outside	5	5	1
+Anthropic	S9	Ballard Partners	Q3 2026	outside	5	5	2
 Anthropic	S10	Aquia Group	Q3 2026	outside	5	5	1
 Anthropic	S11	Continental Strategy	Q3 2026	outside	4	4	2
 Anthropic	S12	Fierce Government Relations	Q3 2026	outside	6	6	4
@@ -12,4 +12,5 @@ Anthropic	S17	Anthropic	Q3 2026	in-house	31	9	0
 OpenAI	S18	Akin Gump	Q3 2026	outside	9	8	2
 OpenAI	S19	Miller Strategies	Q3 2026	outside	16	4	1
 OpenAI	S20	DLA Piper	Q3 2026	outside	2	2	0
+OpenAI	S109	Mercury Public Affairs	Q3 2026	outside	2	2	1
 OpenAI	S21	OpenAI	Q3 2026	in-house	14	6	0

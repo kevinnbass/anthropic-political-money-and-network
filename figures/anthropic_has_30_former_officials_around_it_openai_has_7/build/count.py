@@ -76,7 +76,10 @@ def check(paper_dir):
             f'all {len(outside)} have left' in limits, 'LIMITS counts')
     for r in agency:
         require(int(r[a])+int(r[b])==int(r['total']), 'employer sum for '+r['employer'])
-    require(len(set(x['source'] for x in reports))==len(reports),'report repeated')
+    require(len(set(x['source'] for x in reports))==len(reports)==15,'report repeated or missing')
+    firms=Counter(x['company'] for x in reports if x['kind']=='outside')
+    require((firms[a],firms[b])==(9,4),'lobbying firms')
+    require('Mercury Public Affairs' in {x['registrant'] for x in reports},'Mercury missing again')
     for c in (a,b):
         require(sum(int(x[c]) for x in agency)==totals[c], 'employer total '+c)
         forms=[r for r in reports if r['company']==c]
@@ -85,10 +88,11 @@ def check(paper_dir):
         print(c, 'outside', [n[c,s] for s in g], '=', totals[c], 'payroll minimum',payroll[c],
               'LD-2 appearances', count('appearances'), 'distinct',count('people'))
     require('Tarun Chhabra' not in names.union(public) and 'Tarun Chhabra' in limits,'exclusion')
-    require(totals[a]>4*totals[b],'fourfold comparison')
+    require(3.5*totals[b]<totals[a]<4*totals[b],'almost four times')
+    require('almost four times' in page and (page.count('more than four'),(limits+alt).count('more than four'))==(1,0),'old comparison')
     require(sum(r['role_source']=='S33' and r['person']=='Ben Buchanan' for r in papers)==1,'disclosure')
     require(sum(r['person']=='Amaryllis Fox Kennedy' and r['group']==g[0] for r in outside)==1,'adviser overlap')
-    require(len(papers)==37 and (totals[a],totals[b])==(30,7),'roster size')
+    require(len(papers)==39 and (totals[a],totals[b])==(31,8),'roster size')
     require((payroll[a],payroll[b])==(25,30),'payroll minima')
     require(len([r for r in staff if r['person']=='name not printed here'])==26,'payroll redactions')
     panel=read(TABLE/'employer_groups.tsv')
@@ -97,11 +101,11 @@ def check(paper_dir):
     for c in (a,b):
         group=[r for r in outside if r['company']==c]
         lobby=sum(r['group']==g[1] or 'also a lobbyist' in r['note'] for r in group)
-        require(lobby=={a:12,b:3}[c], 'registered lobbyists '+c)
+        require(lobby=={a:13,b:4}[c], 'registered lobbyists '+c)
         print(c,lobby,'qualifying outside lobbyists,',n[c,g[1]],'assigned to lobbying')
     require(len([r for r in outside if r['person']=='Paul Christiano' and r['company']==b])==1,'Christiano')
     require(len([r for r in staff if 'the address shows the name' in r.values()])==7,'withheld links')
-    require('30 to 6' in limits and '30 to 6' in alt,'Christiano comparison')
+    require('31 to 7' in limits and '31 to 7' in alt and '30 to 6' not in page+limits+alt,'Christiano comparison')
     print(len(papers),'complete citation pairs.')
     if paper_dir:
         for s in sources:
@@ -120,14 +124,14 @@ def check(paper_dir):
     require(not re.search(r'\bbought\b|coordinat|\billegal|\bhid\b|\bbribe|influenc|/(home|mnt|tmp)/',page+limits+alt,re.I),
             'unexpected wording or machine path')
     for ref in re.findall(r'\]\(([^)]+)\)',page+limits):
-        require(ref in refs if ref.startswith('http') else (ROOT/ref).is_file(),'broken reference '+ref)
+        require(ref in refs or ref in derive.ALSO if ref.startswith('http') else (ROOT/ref).is_file(),'broken reference '+ref)
     im=card.draw()
-    require(im.width==3000 and 3000<=im.height<=3750,'card size')
+    require((im.width,im.height)==(3600,4320),'card size')
     require(card.difference(im)==0,'image differs from redraw')
     # Recount the actual solid dots at the two label edges, independently of the loop in the renderer.
-    for c,x,end,color in [(a,1460,3090,card.BAR),(b,1945,1970,card.LEAF)]:
+    for c,x,end,color in [(a,1460,2935,card.BAR),(b,1945,1940,card.LEAF)]:
         rgb=tuple(bytes.fromhex(color[1:]))
-        scan=(im.getpixel((x,y))==rgb for y in range(780,end))
+        scan=(im.getpixel((card.k(x),y))==rgb for y in range(card.k(750),card.k(end)))
         dots=sum(1 for solid,span in groupby(scan) if solid and len(list(span))>15)
         require(dots==totals[c],'rendered marks for '+c)
         print(c,dots,'rendered dots')
@@ -136,9 +140,9 @@ def check(paper_dir):
     print('Card and both previews match pixel for pixel.')
     # Lock the reviewed input tables and source index.
     for name,digest in {
-        'tables/around_the_company.tsv':'2b09b63e92c76c9a0aa6de36d5bcc26727598d876bd44fcd8bc2ae4e1d453b2b',
+        'tables/around_the_company.tsv':'33ba7e556e912a9a664b1cf2c9ac31af9358276f87c153ab22c2247ee8bf06cf',
         'tables/employees.tsv':'7bb92fc56a93346575d48ab69646ee2082cef86cec8431e93dd2371890d49429',
-        'sources.tsv':'985b7adc29e430f57ddf2ce09c36fefadb5ce03cb4fb234f8377084bb1fc5caa'
+        'sources.tsv':'0c8dc1a8a1de8aee62387bc0222c21c03f7802e6d2e5e382faa86f37256b9117'
     }.items():
         require(sha(ROOT/name)==digest,'input differs from reviewed version '+name)
     manifest=ROOT/'MANIFEST.sha256'

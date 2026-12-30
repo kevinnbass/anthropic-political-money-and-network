@@ -46,7 +46,9 @@ RULES = [
  ('OAS Ambassador','U.S. ambassador to OAS','State'),
  ('Department of Treasury','Senior Treasury adviser','Treasury'),
  ('NSC-Staff Officer','NSC deputy executive secretary',WH),
- ('Public Liaison','Public liaison deputy director',WH),
+ ('Public Liaison','Special assistant to the president',WH),
+ ('General Counsel at the U.S. Department of Health','Special assistant, HHS','Health & Human Services'),
+ ('Congresswoman','Congresswoman from Illinois','Congress'),
  ('President for Operations','Special assistant to the president',WH),
  ('House Liaison','President’s House liaison',WH),
  ('Liaison-HHS','HHS deputy assistant secretary','Health & Human Services'),
@@ -144,6 +146,7 @@ ANCHORS={
  'S37':'Safety and Security Committee of OpenAI',
  'S39':'OpenAI will retain and consult with other safety, security, and technical experts to support this work, including former cybersecurity officials, Rob Joyce, who advises OpenAI on security, and John Carlin.'
 }
+ALSO=()  # links on the page that are not papers of the count
 def norm(t):
     return re.sub('[^a-z0-9]','',t.lower())
 
@@ -161,7 +164,7 @@ def audit(people,aliases,open_page):
         postbody=norm(page.body)
         assert norm(job) in postbody and norm(last) in postbody,(name,old)
         # For shared sources, check the job near this surname, not just somewhere on the page.
-        if old in {'S1','S2','S11','S22','S18','S24','S25','S26','S27'}:
+        if old in {'S1','S2','S11','S22','S18','S24','S25','S26','S27','S109'}:
             nearby=postbody.split(norm(last))[1:]
             assert any(norm(job) in s[:360] for s in nearby),(name,old)
         other=open_page(used)
@@ -170,6 +173,12 @@ def audit(people,aliases,open_page):
         if r['group']=='outside lobbyists':
             assert any(norm(' '.join(n))==norm(name) for n in other.names),name
             evidence='LD-2 line 18, '+name
+            if used=='S109':
+                assert 'Client Name Self Check if client is a state or local government or instrumentality Open AI' in other.body
+                assert 'representing Illinois’ 17th Congressional District' in open_page('S111').body
+                caveat='Client printed as Open AI. S111 names the Illinois district.'
+            if old=='S110':
+                caveat='The report leaves the old post empty. S110 is the page of the lobbying firm.'
         else:
             evidence=ANCHORS[used]
             assert evidence in other.body,(used,evidence)
@@ -228,19 +237,20 @@ def papers(folder):
     assert 'Tuesday, December 2nd, 2025' in senate and 'Tarun Chhabra' in senate
     assert 'Head of National Security Policy, Anthropic' in senate
     assert ANCHORS['S31'] in open_page('S31').body
+    now=open_page('S112').body
+    assert re.search('Board of Directors Dario Amodei .*Chris Liddell .*LTBT Trustees Dr. Ben Bernanke Richard Fontaine',now)
     assert 'long advocated for thoughtful AI regulation' in open_page('S7').body
     assert 'its Board is elected by stockholders and the Long-Term Benefit Trust' in open_page('S3').body
     people=derive()['people.tsv']
     a,b=dict.fromkeys(r['company'] for r in people)
     reports=[]
     pooled={a:set(),b:set()}
-    for i in range(8,22):
-        sid='S'+str(i)
+    for sid in ['S'+str(i) for i in range(8,21)]+['S109','S21']:
         p=open_page(sid)
         assert p.quarters==['Q3'] and 'LD-2' in p.body,sid
         client,year=re.search(r'7\. Client Name (.+?) 6\. House ID# .*?8\. Year (\d{4})',p.body).groups()
         assert year==library[sid]['read_on_or_dated'][:4]
-        co=next(c for c in pooled if c.lower() in client.lower())
+        co=next(c for c in pooled if norm(c) in norm(client))  # one report prints Open AI in two words
         unique=set(p.names)
         assert not pooled[co]&unique and unique
         pooled[co]|=unique

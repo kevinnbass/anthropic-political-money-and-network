@@ -127,7 +127,7 @@ It’s the day on line 1 of the registration, not the day it was filed. [The tab
 
 Without the one who had also worked for a Democratic member of Congress, it goes from 2 to 29.
 
-Another page here has the title "Anthropic has 30 former federal officials". That’s another count, by federal posts and not by party, and the same number by chance.
+Another page here counts former federal officials around both companies, 31 at Anthropic and 8 at OpenAI. That’s another count, by federal posts and not by party.
 
 Another page here counts 20 lobbyists for OpenAI in the same quarter, this one 22. The two more are on the reports of Mercury, which writes the client’s name as "Open AI", in two words.
 

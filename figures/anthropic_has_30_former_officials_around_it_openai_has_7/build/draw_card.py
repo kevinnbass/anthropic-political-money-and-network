@@ -8,7 +8,10 @@ from PIL import Image,ImageDraw,ImageFont,ImageChops
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from derive import ROOT,TABLE,read
 
-W,H,L,R=3000,3750,82,2918
+# The layout is written on a sheet 3000 wide and drawn K times as large.
+K=1.2
+W,H,L,R=3000,3600,82,2918
+k=lambda v:round(v*K)
 PAPER,INK,GRAY,MUTED,HAIR='#faf9f5','#141413','#4a4843','#6b685f','#e1dcd0'
 RUST,GREEN='#9a3e20','#2f6b4a'
 BAR,LEAF='#c8603f',GREEN
@@ -18,7 +21,7 @@ SIZES=dict(title=171,person=52,post=48,group=65,foot=46)
 @lru_cache(None)
 def font(size,w=500,serif=False):
     assert size>=40
-    t=ImageFont.truetype(str(ROOT/'build/fonts'/(FAMILIES[serif]+'.woff2')),size)
+    t=ImageFont.truetype(str(ROOT/'build/fonts'/(FAMILIES[serif]+'.woff2')),k(size))
     t.set_variation_by_axes([w,60] if serif else [32,w])
     return t
 
@@ -67,32 +70,36 @@ def alt():
 
 class Layout:
     def __init__(self):
-        self.im=Image.new('RGB',(W,H),PAPER)
+        self.im=Image.new('RGB',(k(W),k(H)),PAPER)
         self.d=ImageDraw.Draw(self.im)
         self.boxes=[]
     def text(self,x,y,t,size,w=500,col=INK,serif=False,anchor='l',limit=None,mark=False):
         face=font(size,w,serif)
         t=str(t)
-        width=face.getlength(t)
-        box=self.d.textbbox((x,y),t,anchor=anchor+'s',font=face)
+        width=face.getlength(t)/K
+        box=self.d.textbbox((k(x),k(y)),t,anchor=anchor+'s',font=face)
         if limit and width>limit:raise ValueError(('Too long',round(width-limit),t))
-        if min(box[:2])<0 or box[2]>W or box[3]>H:raise ValueError((t,box))
+        if min(box[:2])<0 or box[2]>k(W) or box[3]>k(H):raise ValueError((t,box))
         for q,v in self.boxes:
             if min(box[2],q[2])-max(box[0],q[0])>3 and min(box[3],q[3])-max(box[1],q[1])>3:
                 raise ValueError(('Overlap',t,v,box,q))
         self.boxes.append((box,t))
-        if mark:self.d.rectangle((box[0]-3,box[1]-3,box[2]+4,box[3]+2),fill=YELLOW)
-        self.d.text((x,y),t,font=face,fill=col,anchor=anchor+'s')
+        if mark:self.d.rectangle((box[0]-4,box[1]-4,box[2]+5,box[3]+3),fill=YELLOW)
+        self.d.text((k(x),k(y)),t,font=face,fill=col,anchor=anchor+'s')
         return x+width
     def rule(self,x,end,y,col=HAIR,width=3):
-        self.d.line((x,y,end,y),col,width)
+        self.d.line((k(x),k(y),k(end),k(y)),col,k(width))
+    def bar(self,x0,y0,x1,y1,color):
+        self.d.rectangle((k(x0),k(y0),k(x1)-1,k(y1)-1),color)
     def flow(self,x0,x1,rows,color):
         """Draw the equal-height source units and taper each into its own labelled row."""
+        x0,x1=k(x0),k(x1)
+        rows=[(k(a),k(b)) for a,b in rows]
         s=3
-        left=min(x0,x1)-44
-        top=int(min(min(p) for p in rows))-50
-        bottom=int(max(max(p) for p in rows))+50
-        layer=Image.new('RGB',((abs(x1-x0)+88)*s,(bottom-top)*s),PAPER)
+        left=min(x0,x1)-54
+        top=int(min(min(p) for p in rows))-60
+        bottom=int(max(max(p) for p in rows))+60
+        layer=Image.new('RGB',((abs(x1-x0)+108)*s,(bottom-top)*s),PAPER)
         d=ImageDraw.Draw(layer)
         def loc(x,y):return (round((x-left)*s),round((y-top)*s))
         def tint(pct):
@@ -100,19 +107,19 @@ class Layout:
         sign=1 if x1>x0 else -1
         for y0,y1 in rows:
             path=[]
-            for k in range(101):
-                t=k/100
+            for step in range(101):
+                t=step/100
                 u=t*t*(3-2*t)
                 x=x0+(x1-x0)*t
                 y=y0*(1-u)+y1*u
-                path.append((x,y,23*(1-u)+5*u))
+                path.append((x,y,25*(1-u)+6*u))
             d.polygon([loc(x,y-rad) for x,y,rad in path]+[loc(x,y+rad) for x,y,rad in path[::-1]],tint(.54))
-            d.rectangle([loc(min(x0,x0-38*sign),y0-25),loc(max(x0,x0-38*sign),y0+25)],color)
-            d.ellipse([loc(x1-15,y1-15),loc(x1+15,y1+15)],fill=color)
+            d.rectangle([loc(min(x0,x0-46*sign),y0-27),loc(max(x0,x0-46*sign),y0+27)],color)
+            d.ellipse([loc(x1-17,y1-17),loc(x1+17,y1+17)],fill=color)
         self.im.paste(layer.resize((layer.width//s,layer.height//s),Image.Resampling.LANCZOS),(left,top))
     def heading(self,n,x,y,t,size):
         self.text(x,y,str(n),size,720)
-        self.d.line((x+round(size*.95),y-round(size*.76),x+round(size*.95),y+round(size*.06)),fill=MUTED,width=4)
+        self.d.line((k(x+size*.95),k(y-size*.76),k(x+size*.95),k(y+size*.06)),fill=MUTED,width=5)
         xx=x+round(size*1.32)
         self.text(xx,y,t,size,730,limit=R-xx)
     def main(self):
@@ -130,37 +137,37 @@ class Layout:
         self.rule(L,1695,699)
         self.rule(1755,R,699)
         for c in (a,b):
-            y=700
-            src=820
+            y=694
+            src=800
             links=[]
             for ig,g in enumerate(groups):
                 data=who(c,g)
                 start=L if c==a else 1990
                 if ig:
                     self.rule(start,1388 if c==a else R,y)
-                T(start,y+76,f'{len(data)}  {g}',SIZES['group'],730,colors[c])
-                y+=97
+                T(start,y+68,f'{len(data)}  {g}',SIZES['group'],730,colors[c])
+                y+=85
                 for idx,r in enumerate(data):
                     name=label(r)
                     if c==a:
-                        T(L,y+51,name,SIZES['person'],680,limit=570)
-                        T(687,y+51,r['post'],SIZES['post'],455,GRAY,limit=720)
-                        links.append((src,y+33))
-                        y+=67
+                        T(L,y+47,name,SIZES['person'],680,limit=570)
+                        T(687,y+47,r['post'],SIZES['post'],455,GRAY,limit=726)
+                        links.append((src,y+30))
+                        y+=61
                     else:
-                        T(start,y+51,name,55,690)
-                        T(start,y+104,r['post'],49,450,GRAY,limit=R-start)
-                        links.append((src,y+57))
-                        y+=129
-                    src+=51
-                y+=16
+                        T(start,y+48,name,55,690)
+                        T(start,y+99,r['post'],49,450,GRAY,limit=R-start)
+                        links.append((src,y+54))
+                        y+=116
+                    src+=47
+                y+=14
                 src+=9
             self.flow(1657 if c==a else 1793,1460 if c==a else 1945,links,BAR if c==a else LEAF)
-            assert len(links)==tot[c] and y<(3100 if c==a else 1985)
+            assert len(links)==tot[c] and y<(2935 if c==a else 1945),(c,y)
     def employers(self):
         x=1770
         T=self.text
-        y=1985
+        y=1950
         self.rule(x,R,y,INK,5)
         top=agencies[0]
         self.heading(2,x,y+95,f'{top["total"]} of {len(people)} posts at the {top["employer"]}',66)
@@ -169,42 +176,42 @@ class Layout:
         T(2798,y+184,b,48,670,GREEN,anchor='r')
         T(R,y+184,'All',48,670,anchor='r')
         for i,row in enumerate(agencies):
-            yy=y+276+92*i
+            yy=y+266+77*i
             u,v=int(row[a]),int(row[b])
-            self.rule(x,R,yy-64)
+            self.rule(x,R,yy-55)
             T(x,yy,row['employer'],49,560,limit=553)
             x0=2345
-            if u:self.d.rectangle((x0,yy-33,x0+u*10-1,yy-6),BAR)
-            if v:self.d.rectangle((x0+u*10,yy-33,x0+(u+v)*10-1,yy-6),GREEN)
+            if u:self.bar(x0,yy-33,x0+u*10,yy-6,BAR)
+            if v:self.bar(x0+u*10,yy-33,x0+(u+v)*10,yy-6,GREEN)
             T(2602,yy,u,48,680,RUST,anchor='r')
             T(2798,yy,v,48,680,GREEN,anchor='r')
             T(R,yy,row['total'],48,725,anchor='r')
     def payroll(self):
         T=self.text
-        x,y=1770,2698
+        x,y=1770,2580
         self.rule(x,R,y,INK,5)
         self.heading(3,x,y+95,'Found among employees',68)
         for j,c in enumerate((a,b)):
-            yy=y+220+122*j
+            yy=y+205+112*j
             T(x,yy,c,58,700,colors[c])
-            self.d.rectangle((2100,yy-47,2100+14*pay[c]-1,yy-5),BAR if j==0 else GREEN)
+            self.bar(2100,yy-47,2100+14*pay[c],yy-5,BAR if j==0 else GREEN)
             T(2572,yy,'at least',49,530,GRAY)
             T(R,yy,pay[c],104,680,colors[c],True,'r')
     def proof(self):
         T=self.text
-        y=3100
+        y=2948
         self.rule(L,R,y,INK,5)
         self.heading(4,L,y+95,f'{a}’s {e["title"]}',66)
         T(R,y+95,'Read '+asof,46,550,GRAY,anchor='r')
         prefix,first,line2,last=re.fullmatch(
             r'(.*?includes )(.*?)( as well as .*?from the )(.*)',excerpt).groups()
-        x=T(L,y+218,'“'+prefix,88,560,INK,True)
-        T(x,y+218,first,88,600,INK,True,mark=True)
-        x=T(L,y+319,line2.lstrip(),88,560,INK,True)
-        T(x,y+319,last+' …”',88,600,INK,True,mark=True)
-        self.rule(L,R,3476,INK,4)
+        x=T(L,y+212,'“'+prefix,88,560,INK,True)
+        T(x,y+212,first,88,600,INK,True,mark=True)
+        x=T(L,y+310,line2.lstrip(),88,560,INK,True)
+        T(x,y+310,last+' …”',88,600,INK,True,mark=True)
+        self.rule(L,R,3318,INK,4)
         for i,line in enumerate(foot):
-            T(L,3562+i*71,line,52 if i==0 else SIZES['foot'],685 if i==0 else 480,INK if not i else GRAY,limit=R-L)
+            T(L,3404+i*69,line,52 if i==0 else SIZES['foot'],685 if i==0 else 480,INK if not i else GRAY,limit=R-L)
 def draw():
     s=Layout()
     s.main()

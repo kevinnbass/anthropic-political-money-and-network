@@ -20,19 +20,21 @@ line	person	card_name	post_source	post_text	role_source	checked_role_source	role
 20	Michael Hsu	Michael Hsu	S34	Acting Comptroller of the Currency	S35	S35	policy advisor to Stripe and Anthropic	—
 21	Austin Agrella	Austin Agrella	S10	Special Asst to the President and Deputy Cabinet Secretary	S10	S10	LD-2 line 18, Austin Agrella	—
 22	Micah Ketchel	Micah Ketchel	S9	Special Assistant to the President & Senior Advisor to the NSA, White House	S9	S9	LD-2 line 18, Micah Ketchel	—
-23	Carlos Trujillo	Carlos Trujillo	S11	US OAS Ambassador	S11	S11	LD-2 line 18, Carlos Trujillo	—
-24	Caroline Farr	Caroline Farr	S11	Senior Advisor, Department of Treasury	S11	S11	LD-2 line 18, Caroline Farr	—
-25	Jacobus Vreeburg	Jake Vreeburg	S22	NSC-Staff Officer, Acting Dep. Exec. Sec., Dep. Exec. Sec.	S12	S12	LD-2 line 18, Jake Vreeburg	Both filings print Jake.
-26	Kirk Blalock	Kirk Blalock	S22	Special Assistant to the President, Deputy Director of Public Liaison, The White House	S12	S12	LD-2 line 18, Kirk Blalock	—
-27	Kirsten Chadwick	Kirsten Chadwick	S22	Special Assistant to the President, Deputy Director of Public Liaison, The White House	S12	S12	LD-2 line 18, Kirsten Chadwick	—
-28	Patrick Clifton	Patrick Clifton	S22	Special Asst. to the President for Operations	S12	S12	LD-2 line 18, Patrick Clifton	—
-29	Lisa Kountoupes	Lisa Kountoupes	S25	Deputy Assistant to the President & House Liaison	S8	S8	LD-2 line 18, Lisa Kountoupes	—
-30	Leslie Zelenko	Leslie Zelenko	S24	Deputy Assistant Secretary for Legislation, Senior Advisor/Congressional Liaison-HHS	S8	S8	LD-2 line 18, Leslie Zelenko	—
-31	Chris Cox	Chris Cox	S23	Deputy Assistant to the President for Legislative Affairs, White House	S13	S13	LD-2 line 18, Chris Cox	—
-32	Paul Nakasone	Paul Nakasone	S36	longest-serving leader of USCYBERCOM and also led the National Security Agency	S36	S36	Paul M. Nakasone has joined our Board of Directors.	—
-33	Paul Christiano	Paul Christiano	S28	Senior Tech Advisor	S28	S28	appointment of Paul Christiano to the OpenAI Foundation Board	Federal job still held when the Foundation seat was announced.
-34	Rob Joyce	Rob Joyce	S37	Director of Cybersecurity	S37	S37	Safety and Security Committee of OpenAI	S39 also explicitly describes advising OpenAI.
-35	John Carlin	John Carlin	S38	Acting Deputy Attorney General	S39	S39	OpenAI will retain and consult with other safety, security, and technical experts to support this work, including former cybersecurity officials, Rob Joyce, who advises OpenAI on security, and John Carlin.	Planned consultation in 2024. The post is on both papers.
-36	Ed Pagano	Ed Pagano	S26	Dep Asst to the President for Leg Affairs and Sen Liaison	S18	S18	LD-2 line 18, Ed Pagano	—
-37	Josh Teitelbaum	Josh Teitelbaum	S18	Deputy Assistant Secretary of Commerce	S18	S18	LD-2 line 18, Josh Teitelbaum	—
-38	Jonathan Hiler	Jonathan Hiler	S27	Director of Legislative Affairs, Office of the Vice President	S19	S19	LD-2 line 18, Jonathan Hiler	—
+23	Sylvester Lukis	Sylvester Lukis	S110	Special Assistant to the General Counsel at the U.S. Department of Health and Human Services, Special Assistant U.S. Attorney in the District of Columbia	S9	S9	LD-2 line 18, Sylvester Lukis	The report leaves the old post empty. S110 is the page of the lobbying firm.
+24	Carlos Trujillo	Carlos Trujillo	S11	US OAS Ambassador	S11	S11	LD-2 line 18, Carlos Trujillo	—
+25	Caroline Farr	Caroline Farr	S11	Senior Advisor, Department of Treasury	S11	S11	LD-2 line 18, Caroline Farr	—
+26	Jacobus Vreeburg	Jake Vreeburg	S22	NSC-Staff Officer, Acting Dep. Exec. Sec., Dep. Exec. Sec.	S12	S12	LD-2 line 18, Jake Vreeburg	Both filings print Jake.
+27	Kirk Blalock	Kirk Blalock	S22	Special Assistant to the President, Deputy Director of Public Liaison, The White House	S12	S12	LD-2 line 18, Kirk Blalock	—
+28	Kirsten Chadwick	Kirsten Chadwick	S22	Special Assistant to the President, Deputy Director of Public Liaison, The White House	S12	S12	LD-2 line 18, Kirsten Chadwick	—
+29	Patrick Clifton	Patrick Clifton	S22	Special Asst. to the President for Operations	S12	S12	LD-2 line 18, Patrick Clifton	—
+30	Lisa Kountoupes	Lisa Kountoupes	S25	Deputy Assistant to the President & House Liaison	S8	S8	LD-2 line 18, Lisa Kountoupes	—
+31	Leslie Zelenko	Leslie Zelenko	S24	Deputy Assistant Secretary for Legislation, Senior Advisor/Congressional Liaison-HHS	S8	S8	LD-2 line 18, Leslie Zelenko	—
+32	Chris Cox	Chris Cox	S23	Deputy Assistant to the President for Legislative Affairs, White House	S13	S13	LD-2 line 18, Chris Cox	—
+33	Paul Nakasone	Paul Nakasone	S36	longest-serving leader of USCYBERCOM and also led the National Security Agency	S36	S36	Paul M. Nakasone has joined our Board of Directors.	—
+34	Paul Christiano	Paul Christiano	S28	Senior Tech Advisor	S28	S28	appointment of Paul Christiano to the OpenAI Foundation Board	Federal job still held when the Foundation seat was announced.
+35	Rob Joyce	Rob Joyce	S37	Director of Cybersecurity	S37	S37	Safety and Security Committee of OpenAI	S39 also explicitly describes advising OpenAI.
+36	John Carlin	John Carlin	S38	Acting Deputy Attorney General	S39	S39	OpenAI will retain and consult with other safety, security, and technical experts to support this work, including former cybersecurity officials, Rob Joyce, who advises OpenAI on security, and John Carlin.	Planned consultation in 2024. The post is on both papers.
+37	Ed Pagano	Ed Pagano	S26	Dep Asst to the President for Leg Affairs and Sen Liaison	S18	S18	LD-2 line 18, Ed Pagano	—
+38	Josh Teitelbaum	Josh Teitelbaum	S18	Deputy Assistant Secretary of Commerce	S18	S18	LD-2 line 18, Josh Teitelbaum	—
+39	Jonathan Hiler	Jonathan Hiler	S27	Director of Legislative Affairs, Office of the Vice President	S19	S19	LD-2 line 18, Jonathan Hiler	—
+40	Cheri Bustos	Cheri Bustos	S109	2013-2023 Congresswoman	S109	S109	LD-2 line 18, Cheri Bustos	Client printed as Open AI. S111 names the Illinois district.
