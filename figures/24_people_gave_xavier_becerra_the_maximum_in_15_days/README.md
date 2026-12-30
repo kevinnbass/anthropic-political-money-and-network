@@ -1,6 +1,6 @@
 # 24 people gave Xavier Becerra $39,200 each. Only 12 list Anthropic.
 
-![Dots, one for each person who had given Becerra $39,200 or more, the most one person may give for one election. From April 2, 2025, to May 17, 2026: 22 people, none of them from the circle. In the next 15 days, May 18 to June 1, 2026: 36 people, 24 of them from the circle. 12 of the 24 list Anthropic, 12 are others from the circle, and 12 people come from outside it.](CARD.png)
+![For 13 months, not one. Then 24 in 15 days. Two lines that climb from April 2025 to June 1, 2026: how many people had given Becerra $39,200, the legal maximum for one election. Red, the circle: nobody for 411 days, then 24 from May 18 to June 1. Blue, everybody else: 22 before May 18, 35 by June 1. 12 of the 24 list Anthropic.](CARD.png)
 
 [The picture in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
@@ -9,6 +9,12 @@ Xavier Becerra won California's race for governor on November 3. From May 18 to 
 In the circle are people who list an AI company, a group around AI safety or effective altruism, or the trading firm Jane Street, and people who had already given $1,000 or more to both Alex Bores and Scott Wiener, who wrote the AI laws of New York and California. On this map everybody gave at least $5,000 to the politician of the row in the days of that row.
 
 By May 17 another 22 people had given Becerra $39,200 or more. None of them is from this circle.
+
+**Why the picture has 35 others and not 34:** the picture shows on which day a person's gifts had reached $39,200 in all. 12 people from outside the circle gave the full sum inside the 15 days, and one more had given $10,000 before them and the rest in them. For the circle it is 24 both ways. [The day for each of the 59](tables/when_each_person_had_given_39200_dollars.tsv).
+
+## The same as dots
+
+![Dots, one for each person who had given Becerra $39,200 or more, the most one person may give for one election. From April 2, 2025, to May 17, 2026: 22 people, none of them from the circle. In the next 15 days, May 18 to June 1, 2026: 36 people, 24 of them from the circle. 12 of the 24 list Anthropic, 12 are others from the circle, and 12 people come from outside it.](CARD_3.png)
 
 **On the map: 33 people, 16 of them list Anthropic, 55 gifts, $1,792,200.** Each letter is one person with that person's own money. In California a company may give to a campaign, too, up to the same limit. Every dot on this map is a person's gift, and an employer line says where that person works, not who paid.
 
@@ -64,6 +70,7 @@ The employer as the gift to Becerra prints it, or the gift to Porter or Bonta wh
 
 - [Every gift on the map](tables/every_gift_on_the_map.tsv) · [The people, by letter](tables/the_people.tsv) · [Who got it](tables/who_got_it.tsv) · [What happened when](tables/what_happened_when.tsv)
 - [All counts of this page and of the post](tables/the_counts.tsv)
+- [The day on which each of 59 people had given $39,200](tables/when_each_person_had_given_39200_dollars.tsv)
 - [The 36 people who gave Becerra $39,200 from May 18 to June 1, 2026](tables/the_36_at_the_maximum.tsv)
 - [The 83 people who gave Porter $5,000 or more, and what they gave Becerra](tables/83_people_who_gave_porter_5000_or_more.tsv)
 - [Encode's California committee: who paid in and whom it paid, January 2025 to October 17, 2026](tables/encodes_committee.tsv)
