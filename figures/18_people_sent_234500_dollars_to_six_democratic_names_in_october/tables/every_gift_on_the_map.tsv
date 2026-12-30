@@ -1,0 +1,45 @@
+day	person	employer_as_printed	receiver	dollars	report
+2026-10-15	A	Anthropic	New Hampshire Dems	10000	2059199
+2026-10-15	B	Anthropic	New Hampshire Dems	10000	2059199
+2026-10-15	H	Openai	New Hampshire Dems	10000	2059199
+2026-10-15	K	Trajectory Labs Pbc	New Hampshire Dems	10000	2059199
+2026-10-15	N	Rethink Priorities	New Hampshire Dems	10000	2059199
+2026-10-16	D	Anthropic	New Hampshire Dems	10000	2059199
+2026-10-16	G	Anthropic	New Hampshire Dems	10000	2059199
+2026-10-16	C	Anthropic PBC	Jim Clyburn	3500	2057899
+2026-10-16	F	Anthropic	Jim Clyburn	3500	2057899
+2026-10-16	H	OpenAI	Jim Clyburn	2000	2057899
+2026-10-16	N	Rethink Priorities	Jim Clyburn	3500	2057899
+2026-10-16	T	Salesforce	Jim Clyburn	3500	2057899
+2026-10-17	E	Anthropic	New Hampshire Dems	10000	2059199
+2026-10-17	A	Anthropic	Jim Clyburn	3500	2057899
+2026-10-17	E	Anthropic	Jim Clyburn	3500	2057899
+2026-10-17	Q	80000 Hours	Jim Clyburn	3500	2057899
+2026-10-18	B	Anthropic	Jim Clyburn	3500	2057899
+2026-10-20	F	Anthropic	Ben Ray Luján	3500	2058965
+2026-10-20	T	Not Employed	Ben Ray Luján	3500	2058965
+2026-10-21	A	Anthropic	Stefany Shaheen	3500	2056672
+2026-10-21	B	Anthropic	Stefany Shaheen	3500	2056672
+2026-10-21	C	Anthropic PBC	Stefany Shaheen	3500	2056672
+2026-10-21	S	Jane Street	Stefany Shaheen	3500	2056672
+2026-10-21	A	Anthropic	Ben Ray Luján	3500	2058965
+2026-10-21	B	Anthropic	Ben Ray Luján	3500	2058965
+2026-10-21	C	Anthropic	Ben Ray Luján	3500	2058965
+2026-10-21	N	Rethink Priorities	Ben Ray Luján	3500	2058965
+2026-10-21	A	Anthropic	Jamie Raskin	8500	2055255
+2026-10-21	C	Anthropic PBC	Jamie Raskin	8500	2055255
+2026-10-21	T	Not Employed	Jamie Raskin	8500	2055255
+2026-10-21	A	Anthropic	Yassamin Ansari	3500	2057708
+2026-10-21	C	Anthropic PBC	Yassamin Ansari	3500	2057708
+2026-10-22	J	Google DeepMind	Ben Ray Luján	3500	2058965
+2026-10-22	L	AI Futures Project	Ben Ray Luján	3500	2058965
+2026-10-23	D	Anthropic	Stefany Shaheen	3500	2056672
+2026-10-23	D	Anthropic	Ben Ray Luján	3500	2058965
+2026-10-23	D	Anthropic	Yassamin Ansari	3500	2057708
+2026-10-23	M	SecureBio	Yassamin Ansari	3500	2057708
+2026-10-24	K	Trajectory Labs PBC	Jamie Raskin	8500	2055255
+2026-10-24	L	AI Futures Project	Jamie Raskin	8500	2055255
+2026-10-24	P	Coefficient Giving	Jamie Raskin	8500	2055255
+2026-10-24	P	Coefficient Giving	Yassamin Ansari	3500	2057708
+2026-10-26	T	Not Employed	Stefany Shaheen	3500	2056672
+2026-10-26	R	Centre For Effective Altruism	Yassamin Ansari	3500	2057708
