@@ -11,3 +11,17 @@
 - "Others" are people with a name. Small gifts without names and lump lines aren't counted.
 - Employers that could name one person stand as "a small AI safety group". A and H list two different ones.
 - An employer line stands for one person, never for the employer.
+- The order of days is not a cause. Gifts, platform and post stand in the order of their dates, and this page doesn't say that one led to the other.
+- The Archive stamps its first copy of the platform 20260514003700, which is 12:37 AM world time. In Seattle it was still May 13, 5:37 PM, so this page says May 13. The platform page's last change before it was on May 12.
+- The added words came between that copy and Neyman's post of May 21. We don't know the day. The post is the first place where we found them, and the copy of June 4 shows them on the page itself.
+- The announcement of April 17 comes from a copy of May 13. By the page's own stamp it was last changed on April 21.
+- The Internet Archive has few copies. A page nobody saved, a talk or a post on social media can hold earlier words on catastrophic risks.
+- "No money from the political groups of Brad Carson" rests on the state's file of gifts and the state's file of outside spending. We looked there by name for Public First Action, Public First, Jobs and Democracy PAC, Defending Our Values PAC, Americans for Responsible Innovation, its PAC, Center for Responsible Innovation and Responsible Innovation PAC, and also for Encode, the Secure AI Project and the AI Policy Network. We found 0 lines. The same search finds 42 lines with Anthropic or OpenAI. In the state's list of who hires lobbyists, Carson's groups have 0 lines, too, while Encode has 10 and Anthropic has 3. A person who works for one of these groups and lists another employer would not show. The outside spending for Dreher was $56.54, from a local group.
+- Neyman's post is stamped May 21, 6:27 PM world time, and was last edited six minutes later. Dreher's answer is stamped May 22, 5:05 AM world time. In Seattle it was 10:05 PM on May 21.
+- The platform was edited often and not only on AI. Between the copies of May 13 and June 4, points on housing and public safety changed as well.
+- The twelve were picked because they gave to all three candidates. Shared givers in one week don't show who suggested it, or if anybody did.
+- The second donation page is dated by a record inside the page and by its number. That is good to about a day, not to the hour, and it doesn't say if the page came before or after any gift.
+- McMorrow's wave is counted by a rule for clusters. Other gifts from the AI world came before and after it. By employer line about as much had come by May 28 as came after it.
+- The words like "catastrophic" were counted with a word list of ours. Another list gives other counts.
+- This page is about one case and shows no pattern. At the other candidates whose pages we could compare, no new AI safety demand stood in the first copy after their first such gifts. Two got such demands later, and so did rivals without such gifts. We read those pages only in part.
+- The 105 people by April 27 are those with a name. The same file has lines of small gifts without names, for up to 68 more people.
