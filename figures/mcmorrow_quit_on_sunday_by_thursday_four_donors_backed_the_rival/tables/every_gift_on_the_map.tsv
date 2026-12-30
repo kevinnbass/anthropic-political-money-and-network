@@ -1,0 +1,69 @@
+day	person	employer_as_printed	receiver	dollars	report
+2026-03-20	K	Jane Street	Mallory McMorrow	3500.00	1966642
+2026-03-20	K	Jane Street	Mallory McMorrow	3500.00	1966642
+2026-03-29	A	Anthropic	Mallory McMorrow	3500.00	1966642
+2026-03-29	A	Anthropic	Mallory McMorrow	3500.00	1966642
+2026-03-29	F	Anthropic	Mallory McMorrow	3500.00	1966642
+2026-03-29	F	Anthropic	Mallory McMorrow	3500.00	1966642
+2026-03-29	J	Anthropic	Mallory McMorrow	3500.00	1966642
+2026-03-29	J	Anthropic	Mallory McMorrow	3500.00	1966642
+2026-05-11	D	Anthropic, PBC	Mallory McMorrow	3500.00	1996944
+2026-05-11	D	Anthropic, PBC	Mallory McMorrow	3500.00	1996944
+2026-05-11	L	Not Employed	Mallory McMorrow	3500.00	1996944
+2026-05-11	L	Not Employed	Mallory McMorrow	3500.00	1996944
+2026-05-11	P	Google, Inc.	Mallory McMorrow	3500.00	1996944
+2026-05-11	P	Google, Inc.	Mallory McMorrow	3500.00	1996944
+2026-05-12	B	Anthropic, PBC	Mallory McMorrow	3500.00	1996944
+2026-05-12	B	Anthropic, PBC	Mallory McMorrow	3500.00	1996944
+2026-05-20	K	Jane Street	Peggy Flanagan	3500.00	1995192
+2026-06-02	C	Anthropic, PBC	Mallory McMorrow	3500.00	1996944
+2026-06-02	C	Anthropic, PBC	Mallory McMorrow	3500.00	1996944
+2026-06-02	E	Anthropic, PBC	Mallory McMorrow	3500.00	1996944
+2026-06-02	E	Anthropic, PBC	Mallory McMorrow	3500.00	1996944
+2026-06-02	H	Anthropic, PBC	Mallory McMorrow	3500.00	1996944
+2026-06-02	H	Anthropic, PBC	Mallory McMorrow	3500.00	1996944
+2026-06-02	N	Jane Street Capital	Mallory McMorrow	3500.00	1996944
+2026-06-02	N	Jane Street Capital	Mallory McMorrow	3500.00	1996944
+2026-06-03	G	Anthropic, PBC	Mallory McMorrow	3500.00	1996944
+2026-06-03	G	Anthropic, PBC	Mallory McMorrow	3500.00	1996944
+2026-06-03	O	Trajectory Labs	Mallory McMorrow	3500.00	1996944
+2026-06-03	O	Trajectory Labs	Mallory McMorrow	3500.00	1996944
+2026-06-07	R	CoEfficient Giving	Mallory McMorrow	3500.00	1996944
+2026-06-07	R	CoEfficient Giving	Mallory McMorrow	3500.00	1996944
+2026-06-30	E	Anthropic	Angie Craig	3500.00	2011230
+2026-06-30	E	Anthropic	Angie Craig	3500.00	2011230
+2026-07-01	B	Anthropic	Angie Craig	3500.00	2003115
+2026-07-01	B	Anthropic	Angie Craig	3500.00	2003115
+2026-07-01	L	Not Employed	Angie Craig	3500.00	2003115
+2026-07-01	L	Not Employed	Angie Craig	3500.00	2003115
+2026-07-01	R	Coefficient Giving	Angie Craig	3500.00	2003115
+2026-07-01	R	Coefficient Giving	Angie Craig	3500.00	2003115
+2026-07-09	A	Anthropic PBC	Abdul El-Sayed	3500.00	2027035
+2026-07-09	A	Anthropic PBC	Abdul El-Sayed	3500.00	2027035
+2026-07-09	F	Anthropic	Abdul El-Sayed	3500.00	2027035
+2026-07-09	F	Anthropic	Abdul El-Sayed	3500.00	2027035
+2026-07-09	N	Jane Street	Abdul El-Sayed	3500.00	2027035
+2026-07-09	N	Jane Street	Abdul El-Sayed	3500.00	2027035
+2026-07-09	O	Trajectory Labs PBC	Abdul El-Sayed	3500.00	2027035
+2026-07-09	O	Trajectory Labs PBC	Abdul El-Sayed	3500.00	2027035
+2026-07-14	C	Anthropic	Abdul El-Sayed	3500.00	2027035
+2026-07-14	C	Anthropic	Abdul El-Sayed	3500.00	2027035
+2026-07-14	P	Google	Abdul El-Sayed	3500.00	2027035
+2026-07-14	P	Google	Abdul El-Sayed	3500.00	2027035
+2026-07-23	A	Anthropic PBC	Peggy Flanagan	3500.00	2026364
+2026-07-23	A	Anthropic PBC	Peggy Flanagan	3500.00	2026364
+2026-07-23	B	Anthropic	Peggy Flanagan	3500.00	2026364
+2026-07-23	B	Anthropic	Peggy Flanagan	3500.00	2026364
+2026-07-23	L	Not Employed	Peggy Flanagan	3500.00	2026364
+2026-07-23	L	Not Employed	Peggy Flanagan	3500.00	2026364
+2026-07-23	P	Google DeepMind	Peggy Flanagan	1000.00	2026364
+2026-07-23	P	Google DeepMind	Peggy Flanagan	3500.00	2026364
+2026-07-24	D	Anthropic	Peggy Flanagan	1000.00	2026364
+2026-07-24	D	Anthropic	Peggy Flanagan	3500.00	2026364
+2026-07-30	C	Anthropic	Peggy Flanagan	3500.00	2026364
+2026-07-30	E	Anthropic	Peggy Flanagan	3500.00	2026364
+2026-07-30	H	Anthropic	Peggy Flanagan	3500.00	2026364
+2026-07-30	N	Jane Street	Peggy Flanagan	3500.00	2026364
+2026-07-30	O	Trajectory Labs PBC	Peggy Flanagan	3500.00	2026364
+2026-08-05	K	Jane Street	Abdul El-Sayed	3500.00	2062202
+2026-08-06	F	Anthropic	Peggy Flanagan	3500.00	2026364
