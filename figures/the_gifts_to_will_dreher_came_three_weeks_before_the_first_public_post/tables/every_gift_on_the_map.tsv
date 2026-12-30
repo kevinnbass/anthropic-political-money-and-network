@@ -1,0 +1,51 @@
+day	person	employer_as_printed	receiver	dollars	report
+2026-04-28	A	an AI safety group	Will Dreher	2400	110354284
+2026-04-29	B	Anthropic	Will Dreher	2400	110354285
+2026-04-29	C	Anthropic	Will Dreher	2400	110354285
+2026-04-29	D	Anthropic	Will Dreher	2400	110354285
+2026-04-29	E	Anthropic	Will Dreher	2400	110354285
+2026-04-29	F	Anthropic	Will Dreher	2400	110354285
+2026-04-29	G	Anthropic PBC	Will Dreher	2400	110354285
+2026-04-29	H	an AI safety group	Will Dreher	2400	110354285
+2026-04-29	A	an AI safety group	Amish Shah	1000	1989705
+2026-04-29	B	Anthropic	Amish Shah	3500	1989705
+2026-04-29	F	Facebook	Amish Shah	3500	1989705
+2026-04-29	A	an AI safety group	David Siffert	500	NY 32-Day Pre-Primary
+2026-04-29	B	Anthropic	David Siffert	3000	NY 32-Day Pre-Primary
+2026-04-30	I	Anthropic, PBC	Will Dreher	2400	110354284
+2026-04-30	C	Anthropic	Amish Shah	3500	1989705
+2026-04-30	D	Anthropic	Amish Shah	3500	1989705
+2026-04-30	J	Anthropic	Amish Shah	3500	1989705
+2026-04-30	K	Anthropic	Amish Shah	3500	1989705
+2026-04-30	L	Anthropic	Amish Shah	3500	1989705
+2026-04-30	M	Ai Futures Project	Amish Shah	3500	1989705
+2026-04-30	N	Openai	Amish Shah	3500	1989705
+2026-04-30	O	Coefficient Giving	Amish Shah	3500	1989705
+2026-04-30	C	Anthropic	David Siffert	3000	NY 32-Day Pre-Primary
+2026-04-30	D	Anthropic	David Siffert	3000	NY 32-Day Pre-Primary
+2026-04-30	J	Anthropic	David Siffert	3000	NY 32-Day Pre-Primary
+2026-04-30	K	Anthropic	David Siffert	3000	NY 32-Day Pre-Primary
+2026-04-30	L	Anthropic	David Siffert	3000	NY 32-Day Pre-Primary
+2026-04-30	M	AI Futures Project	David Siffert	3000	NY 32-Day Pre-Primary
+2026-05-01	E	Anthropic	Amish Shah	3500	1989705
+2026-05-01	O	Coefficient Giving	David Siffert	3000	NY 32-Day Pre-Primary
+2026-05-02	J	Anthropic	Will Dreher	1200	110386810
+2026-05-02	K	Anthropic	Will Dreher	2400	110386810
+2026-05-02	L	Anthropic	Will Dreher	2400	110386810
+2026-05-02	M	AI Futures Project	Will Dreher	2400	110386810
+2026-05-02	N	OpenAI	Will Dreher	2400	110386810
+2026-05-02	O	Coefficient Giving	Will Dreher	2400	110386810
+2026-05-02	P	Anthropic	Will Dreher	2400	110386810
+2026-05-02	Q	SecureBio	Will Dreher	2400	110386810
+2026-05-02	R	METR	Will Dreher	2400	110386810
+2026-05-02	S	Redwood	Will Dreher	2400	110386810
+2026-05-02	T	DeepMind	Will Dreher	2400	110386810
+2026-05-02	U	Coefficient Giving	Will Dreher	2400	110386810
+2026-05-03	E	Anthropic	David Siffert	3000	NY 32-Day Pre-Primary
+2026-05-04	V	Anthropic	Will Dreher	2400	110360135
+2026-05-04	W	OpenAI	Will Dreher	2400	110360135
+2026-05-20	X	Anthropic	Will Dreher	1200	110360147
+2026-05-24	Y	Constellation Institute	Will Dreher	2400	110360148
+2026-05-26	AA	Epoch AI	Will Dreher	2400	110361360
+2026-05-26	Z	Anthropic PBC	Will Dreher	2400	110361360
+2026-05-27	AB	Anthropic	Will Dreher	2400	110361361
