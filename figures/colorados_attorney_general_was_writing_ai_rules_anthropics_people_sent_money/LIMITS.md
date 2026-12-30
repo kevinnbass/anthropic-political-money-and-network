@@ -1,6 +1,6 @@
 # What this page does not show
 
-**Why anybody gave.** The state’s file has a day, a sum and an employer, no reason. No paper that we found links a gift to the rules, or says who asked for it.
+**Why anybody gave.** The state’s file has a day, a sum and an employer, no reason. No record that we found links a gift to the rules, or says who asked for it.
 
 **That Anthropic gave.** These are personal gifts of people who list Anthropic as their employer. The company isn’t in the state’s files of 2025 and 2026 as a giver under its own name.
 
@@ -19,3 +19,5 @@
 **Every other gift of the 17.** The count of their other gifts comes from the reports that we hold. Federal reports leave out many small gifts, so it is “at least”. The gifts to the four AI lawmakers we found again in the state files.
 
 **The passage on the card** is cut from the state’s Word file as printed by our program. The line breaks can differ from yours.
+
+The map of December 30, 2026 has [limits of its own](map/LIMITS.md).

@@ -2,13 +2,13 @@
 
 **That the five acted together.** The days, the sums and the names in the reports agree. No report says why.
 
-**That a gift was for a law or for a vote.** No paper found says that.
+**That a gift was for a law or for a vote.** No record found says that.
 
 **That the five belong to the network that Politico describes.** The article speaks of Bores and names none of them.
 
 **That the five read Eric Neyman’s posts.** No report says who read a post or used a link.
 
-**That nobody asked for Pallone.** We found no public appeal. A private one would leave no trace in these papers, and private tips existed: in the post on Bores, Neyman invites big donors to write privately about other "good political donation opportunities". Pallone isn’t named there.
+**That nobody asked for Pallone.** We found no public appeal. A private one would leave no trace in these records, and private tips existed: in the post on Bores, Neyman invites big donors to write privately about other "good political donation opportunities". Pallone isn’t named there.
 
 **That Anthropic gave or asked.** These are gifts of people. The employer is what a giver told the campaign. One of the five wrote "Self" at Pallone and the own name at the two others, and we call that self-employed.
 
@@ -21,3 +21,5 @@
 **What the chairmanship will bring.** Pallone was elected chairman 14 months after these gifts. The hearing with the CEOs was announced and not yet held on December 29, 2026.
 
 **The newest numbers for ever.** Wiener’s report for the quarter has been amended five times. We use the version of November 2, 2026. The ten lines of the five are the same in the version before it.
+
+The map of December 30, 2026 has [limits of its own](map/LIMITS.md).

@@ -1,5 +1,9 @@
 # Colorado’s attorney general was writing AI rules. Anthropic’s people sent money.
 
+![17 people at Anthropic. One attorney general who was writing AI rules. One row a politician, one letter a person, one dot a gift, by day.](map/CARD.png)
+
+**17 people at Anthropic. One attorney general who was writing AI rules.** The same 17 people, and where else they gave in the same two weeks. The letters are those of this page. [The map with every gift, its tables and its limits](map/README.md).
+
 ![A time line. Between two upright lines, August 11, when the draft rules were filed, and September 4, the last day for comments that count for the next draft, stand 17 dots, one for each gift, from August 21 to September 3, 2026. Before them one dot, after them none. Below: the marked sentence of the state’s notice, a ranking of employers, the Californians who gave in those two weeks, the share of the money, the law’s words on who enforces it, and what Weiser says about Big Tech.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
@@ -43,12 +47,12 @@ One letter is one person. We print no names.
 
 | Day | What happened | |
 | --- | --- | --- |
-| 2026-08-11 | Weiser’s office files draft rules for AI chatbots and for AI in decisions on jobs, loans and housing | [paper](https://coag.gov/ai/) |
-| 2026-09-04 | last day for comments that count for the next draft | [paper](https://coag.gov/app/uploads/2026/08/2026.08.11-Notice-of-Hearing.docx) |
-| 2026-10-06 | the next draft | [paper](https://coag.gov/ai/) |
-| 2026-10-26 | comments close | [paper](https://coag.gov/app/uploads/2026/08/2026.08.11-Notice-of-Hearing.docx) |
-| 2026-11-03 | Weiser is elected governor | [paper](https://www.coloradopolitics.com/2026/11/03/phil-weiser-victor-marx-colorado-governor-election-results/) |
-| 2026-11-19 | the rules are adopted | [paper](https://coag.gov/ai/) |
+| 2026-08-11 | Weiser’s office files draft rules for AI chatbots and for AI in decisions on jobs, loans and housing | [source](https://coag.gov/ai/) |
+| 2026-09-04 | last day for comments that count for the next draft | [source](https://coag.gov/app/uploads/2026/08/2026.08.11-Notice-of-Hearing.docx) |
+| 2026-10-06 | the next draft | [source](https://coag.gov/ai/) |
+| 2026-10-26 | comments close | [source](https://coag.gov/app/uploads/2026/08/2026.08.11-Notice-of-Hearing.docx) |
+| 2026-11-03 | Weiser is elected governor | [source](https://www.coloradopolitics.com/2026/11/03/phil-weiser-victor-marx-colorado-governor-election-results/) |
+| 2026-11-19 | the rules are adopted | [source](https://coag.gov/ai/) |
 
 ## 14 of 17 Californians
 
@@ -99,7 +103,7 @@ For each employer, the 14 days with the most people who gave Weiser $500 or more
 
 ## What speaks against a big reading
 
-1. **No paper that we found ties the gifts to the rules,** or says that anybody asked for them.
+1. **No record that we found ties the gifts to the rules,** or says that anybody asked for them.
 2. **We don’t know whether Anthropic commented on the rules.** The state’s comment site opens only in a browser, and we could not read it.
 3. **Weiser promises to be tougher.** After the election Weiser spoke of a different approach from the outgoing governor, Jared Polis, and [told The Gazette](https://gazette.com/2026/12/29/gov-elect-phil-weiser-outlines-priorities-ahead-of-swearing-in/): “I want to crack down on Big Tech on abuses like the social media concerns I have or AI concerns like surveillance pricing,” and “We’re going to be much more aggressive and hold them accountable.”
 4. **It is a small part of the money.** Individuals gave $273,820 in those 14 days, in 1,470 gifts. The 17 are 9% of it, and 0.2% of the $9.8 million that the campaign took in before returns.
@@ -129,4 +133,4 @@ python3 -IB build/count.py --check
 sha256sum -c MANIFEST.sha256
 ```
 
-Success ends with `count: PASS`. The state’s two files, [2025](https://tracer.sos.colorado.gov/PublicSite/Docs/BulkDataDownloads/2025_ContributionData.csv.zip) and [2026](https://tracer.sos.colorado.gov/PublicSite/Docs/BulkDataDownloads/2026_ContributionData.csv.zip), are open to everybody. With them in a folder, `--state FOLDER` counts them again, `--ma` and `--il` do the same for Massachusetts and Illinois. We used the files as saved on December 12, 2026. With the saved papers, `--papers FOLDER` finds every quotation. [Addresses and file hashes](sources.tsv).
+Success ends with `count: PASS`. The state’s two files, [2025](https://tracer.sos.colorado.gov/PublicSite/Docs/BulkDataDownloads/2025_ContributionData.csv.zip) and [2026](https://tracer.sos.colorado.gov/PublicSite/Docs/BulkDataDownloads/2026_ContributionData.csv.zip), are open to everybody. With them in a folder, `--state FOLDER` counts them again, `--ma` and `--il` do the same for Massachusetts and Illinois. We used the files as saved on December 12, 2026. With the saved sources, `--papers FOLDER` finds every quotation. [Addresses and file hashes](sources.tsv).

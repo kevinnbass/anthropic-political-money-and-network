@@ -86,15 +86,14 @@ def draw():
     d.rectangle((left[DAYS[1]], 816, RR, end), fill=BAND)
     # what happened
     xa = left[DAYS[0]]
-    dash(xa, 560, end)
     d.ellipse((L, 592, L+84, 676), fill=RUST)
     t(L+112, 658, 'Rust: lists Anthropic', 74, 720, RUST)
     d.ellipse((L, 712, L+84, 796), fill=GRAY)
     t(L+112, 778, 'Gray: doesn’t', 74, 720, SEC)
-    t(xa+26, 616, 'April 28', 66, 760)
-    t(xa+26+wide('April 28 ', 66, 760)+10, 616, 'A researcher who writes about AI safety gives Dreher the maximum.', 58, 500, SEC, width=RR-xa-330)
+    t(xa+26, 616, 'Dreher', 66, 760)
+    t(xa+26+wide('Dreher ', 66, 760)+10, 616, 'A researcher who writes about AI safety gave the maximum.', 58, 500, SEC, width=RR-xa-330)
     t(xa+26, 692, 'That nod “uncorked about 50 donations within a week from folks working at Anthropic,', 58, 500, SEC, width=RR-xa-30)
-    t(xa+26, 768, 'OpenAI and firms in the AI food chain”, wrote Post Alley of Seattle. L is the researcher.', 58, 500, SEC, width=RR-xa-30)
+    t(xa+26, 768, 'OpenAI and firms in the AI food chain”, wrote Post Alley of Seattle.', 58, 500, SEC, width=RR-xa-30)
     for k in DAYS:
         cx = left[k]+pad+cols[k]*pitch/2
         name = ('April ' if k[6] == '4' else 'May ')+str(int(k[8:]))
@@ -178,9 +177,9 @@ def draw():
     t(x, y0+244, '$7,000 from each of these ten on that one day:', 58, 500, SEC, width=RR-x)
     for m, r in enumerate(sorted(O10, key=lambda r: r['person'])):
         dot(x+54+m*128, y0+344, 54, r['person'], is7(r))
-    for m, (z, ww, c) in enumerate(((f'L asked readers for $7,000 that day, and {n7} people gave it.', 640, INK), ('C and D followed in March and April. Bores lost in June 2026.', 500, SEC))):
+    for m, (z, ww, c) in enumerate(((f'A blog asked readers for $7,000 that day, and {n7} people gave it.', 640, INK), ('C and D followed in March and April. Bores lost in June 2026.', 500, SEC))):
         t(x, y0+474+m*72, z, 58, ww, c, width=RR-x)
-    for m, (z, ww, c) in enumerate((('Politico names two people who organize gifts', 740, INK), ('from donors worried about AI: L and one more, who gave', 500, SEC), ('to all three here before the seven did, too. The article', 500, SEC), ('doesn’t mention the three candidates.', 500, SEC))):
+    for m, (z, ww, c) in enumerate((('Politico names two people who organize gifts', 740, INK), ('from donors worried about AI. The article doesn’t', 500, SEC), ('mention the three candidates here.', 500, SEC))):
         t(x, y0+660+(0 if not m else 6)+m*68, z, 66 if not m else 58, ww, c, width=RR-x)
     y = max(yy+30, y0+666+3*68+44)
     d.line((L, y, RR, y), fill=INK, width=4)
@@ -206,7 +205,7 @@ def draw():
     U = {r['what']: float(r['dollars']) for r in table('siffert_until_primary_day')}
     pct = round(100*U['of it from the seven who list Anthropic']/U['people, all gifts entered by name until June 23, 2026'])
     t(L, y1+126+h+78, f'The seven gave {pct} percent of what people gave Siffert', 62, 640, width=cw)
-    t(L, y1+126+h+152, 'by primary day. No paper says that it decided the race.', 62, 640, width=cw)
+    t(L, y1+126+h+152, 'by primary day. No record says that it decided the race.', 62, 640, width=cw)
     x = mid+35
     t(x, y1+92, 'Siffert and the AI law', 78, 760)
     t(x+wide('Siffert and the AI law ', 78, 760), y1+92, 'The Village View, Aug. 1, 2026', 50, 500, SEC, width=RR-x-wide('Siffert and the AI law ', 78, 760))

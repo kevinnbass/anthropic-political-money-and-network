@@ -1,0 +1,43 @@
+day	person	employer_as_printed	receiver	dollars	report
+2026-08-21	B	Anthropic	Phil Weiser	1400.00	TRACER 20255047944
+2026-08-21	C	Anthropic	Phil Weiser	1450.00	TRACER 20255047944
+2026-08-21	D	Anthropic	Phil Weiser	1400.00	TRACER 20255047944
+2026-08-21	E	Anthropic PBC	Phil Weiser	1450.00	TRACER 20255047944
+2026-08-21	G	Anthropic	Michael Moore	1000.00	OCPF 14776
+2026-08-21	L	Anthropic	Michael Moore	642.86	OCPF 14776
+2026-08-21	N	Anthropic	Michael Moore	1000.00	OCPF 14776
+2026-08-21	Q	Anthropic	Michael Moore	642.86	OCPF 14776
+2026-08-22	F	Anthropic	Phil Weiser	1400.00	TRACER 20255047944
+2026-08-22	G	Anthropic PBC	Phil Weiser	1450.00	TRACER 20255047944
+2026-08-22	H	Anthropic	Phil Weiser	1450.00	TRACER 20255047944
+2026-08-22	I	Anthropic	Phil Weiser	1400.00	TRACER 20255047944
+2026-08-26	J	Anthropic	Phil Weiser	1400.00	TRACER 20255047944
+2026-08-26	K	Anthropic	Phil Weiser	1450.00	TRACER 20255047944
+2026-08-26	L	Anthropic	Phil Weiser	1400.00	TRACER 20255047944
+2026-08-26	M	Anthropic	Phil Weiser	1450.00	TRACER 20255047944
+2026-08-26	C	Anthropic	Lori Trahan	5000.00	2026957
+2026-08-26	J	Not employed	Lori Trahan	5000.00	2026957
+2026-08-26	K	Anthropic	Lori Trahan	5000.00	2026957
+2026-08-26	D	Anthropic PBC	Tricia Farley-Bouvier	642.86	OCPF 15376
+2026-08-26	G	Anthropic PBC	Tricia Farley-Bouvier	1000.00	OCPF 15376
+2026-08-26	L	Anthropic PBC	Tricia Farley-Bouvier	642.86	OCPF 15376
+2026-08-26	N	Anthropic PBC	Tricia Farley-Bouvier	1000.00	OCPF 15376
+2026-08-26	Q	Anthropic PBC	Tricia Farley-Bouvier	642.86	OCPF 15376
+2026-08-27	N	Anthropic	Phil Weiser	1450.00	TRACER 20255047944
+2026-08-27	E	Anthropic PBC	Rebecca Cooke	3500.00	2027874
+2026-08-28	O	Anthropic	Phil Weiser	1400.00	TRACER 20255047944
+2026-08-29	C	Anthropic	Jennifer Gong-Gershowitz	7300.00	ISBE 34008
+2026-08-29	G	Anthropic	Jennifer Gong-Gershowitz	7300.00	ISBE 34008
+2026-08-29	H	Anthropic	Jennifer Gong-Gershowitz	3100.00	ISBE 34008
+2026-08-29	P	Anthropic PBC	Rebecca Cooke	3500.00	2027874
+2026-08-30	S	OpenAI	Phil Weiser	500.00	TRACER 20255047944
+2026-08-30	R	Anthropic	Lori Trahan	5000.00	2026957
+2026-08-31	B	Anthropic	Lori Trahan	5000.00	2026957
+2026-08-31	J	Anthropic	Russell Fry	7000.00	2023512
+2026-09-01	J	Anthropic	Brett Guthrie	3500.00	2027623
+2026-09-01	P	Anthropic	Brett Guthrie	3500.00	2027623
+2026-09-02	E	Anthropic	Lori Trahan	5000.00	2026957
+2026-09-03	P	Anthropic	Phil Weiser	600.00	TRACER 20255047944
+2026-09-03	Q	Anthropic	Phil Weiser	1450.00	TRACER 20255047944
+2026-09-03	R	Anthropic	Phil Weiser	1400.00	TRACER 20255047944
+2026-09-03	P	Anthropic	Russell Fry	7000.00	2023512

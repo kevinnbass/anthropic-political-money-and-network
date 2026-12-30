@@ -1,5 +1,11 @@
 # Three people at Anthropic. The same five Republicans. $7,000 each time.
 
+![Four people, the same six Republicans, $7,000 each. Three list Anthropic. One row a politician, one letter a person, one dot a gift, by day.](map/CARD.png)
+
+**Four people, the same six Republicans, $7,000 each. Three list Anthropic.** The three, and a fourth person who doesn't list Anthropic and gave to the same six Republicans. Persons who stand on this page already keep their letters. [The map with every gift, its tables and its limits](map/README.md).
+
+Tables that came with the map: [every gift to the six from the 13 people who list Anthropic and nine who don't](tables/every_gift_to_the_six.tsv) · [how many of the six a person gave to, everybody](tables/how_many_of_the_six_a_person_gave_to.tsv).
+
 ![A time line with five rows, one for each lawmaker, lettered dots for the gifts from people who list Anthropic, a sixth row for Mike Rounds and three small charts.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
@@ -34,7 +40,7 @@ The reports of May 2026 list 973 people with a gift to at least one of the five.
 
 ## The days
 
-| 2026 | What | Paper |
+| 2026 | What | Source |
 | --- | --- | --- |
 | December 18, 2025 | Mast files a House bill on AI chips (AI OVERWATCH Act) | [record](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6875.xml) |
 | January 21 | Mast’s committee votes for it, 42 to 2 | [record](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6875.xml) |
@@ -58,7 +64,7 @@ The reports of May 2026 list 973 people with a gift to at least one of the five.
 5. **Many Republicans hold a gavel.** On the House Clerk’s list of December 22, 2026 [78 of the 221 members who sit with the House Republicans](https://clerk.house.gov/xml/lists/MemberData.xml) chair a committee or a subcommittee, 21 of them a full committee. The Senate isn’t counted here.
 6. **“In May” matters.** From April to June a fifth person gave to all five. That person lists another company.
 7. **May 11 is a chosen end.** The three gave to other Republicans, too, before and after these 11 days. By June 1 all three had given to Mike Rounds, so the list of five becomes a list of six. One of the three gave Senator Jim Banks $7,000 on April 9.
-8. **Money from people at Anthropic came before May 1, too.** In mid-April three others gave Capito $7,000 each, and on April 29 one gave Mast $7,000. No paper ties a gift to an act.
+8. **Money from people at Anthropic came before May 1, too.** In mid-April three others gave Capito $7,000 each, and on April 29 one gave Mast $7,000. No record ties a gift to an act.
 9. **Capito’s row has no act of its own, and neither has Guthrie’s.** The acts on this time line belong to Ricketts, Mast and Obernolte.
 
 ## How to check it

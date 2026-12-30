@@ -195,7 +195,7 @@ def draw():
     other = {r['what']: r['number'] for r in table('what_else_the_17_gave')}
     some = next(v for k, v in other.items() if k.startswith('with a gift'))
     xc = next(q for q in P if q['employer'] == 'Xcel Energy')['people with gifts of any size, busiest 14 days']
-    for i, r in enumerate(('Each gift is personal. No paper found says who asked for them or ties them to the rules. Weiser was heavily favored to win.',
+    for i, r in enumerate(('Each gift is personal. No record found says who asked for them or ties them to the rules. Weiser was heavily favored to win.',
                            'The office was to weigh all comments made by October 26 for the final rules, not only those made by September 4.',
                            f'In the same days at least {some} of the 17 gave to others, too, {x8} of the 17 to AI lawmakers in Massachusetts or Illinois.',
                            f'With small gifts counted, Xcel Energy had {xc} people. The State of Colorado and the University of Colorado also had more than 17.')):

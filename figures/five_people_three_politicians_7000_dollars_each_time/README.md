@@ -1,5 +1,9 @@
 # Five people. Three politicians. $7,000 each time.
 
+![Five people. Three politicians. $7,000 each time. One row a politician, one letter a person, one dot a gift, by day.](map/CARD.png)
+
+**Five people. Three politicians. $7,000 each time.** The same five people with the employer each one lists, one row a politician. The letters are those of this page. [The map with every gift, its tables and its limits](map/README.md).
+
 ![A time line of October 8 to 23, 2025 with three rows, Frank Pallone, Alex Bores and Scott Wiener. Fifteen dots with the letters A to E, each one $7,000. All five give to Pallone from October 8 to 13, to Bores on October 20, the day Bores announces for Congress, and to Wiener from October 21 to 23, around the announcement of October 22. Below, all 50 people whom Pallone’s campaign names for that quarter, two passages from Pallone, one before the gifts and one after, and Pallone’s word for a moratorium on AI data centers.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
@@ -62,7 +66,7 @@ On June 24, 2026, eight months after them, on data centers: ["That is why I am i
 9. **For Pallone it’s a small part.** The campaign took in $279,350 that quarter, more of it from PACs than from people.
 10. **Others gave Pallone $7,000 in other quarters:** two people in July to September 2025, eight in January to March 2026. None of them lists Anthropic.
 11. **The chair and the hearing came later.** When the five gave, both were more than a year away.
-12. **No paper says who asked the five, or if anybody did.**
+12. **No record says who asked the five, or if anybody did.**
 
 ## Beside our other pages
 

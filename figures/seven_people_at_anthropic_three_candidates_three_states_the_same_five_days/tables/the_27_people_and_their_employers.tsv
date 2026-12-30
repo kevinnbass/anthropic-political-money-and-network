@@ -1,0 +1,56 @@
+day	person	employer_as_printed	to	dollars
+2026-04-29	A	Anthropic	Amish Shah	3500.00
+2026-04-29	L	an AI safety group	Amish Shah	1000.00
+2026-04-29	M	Facebook	Amish Shah	3500.00
+2026-04-30	B	Anthropic	Amish Shah	3500.00
+2026-04-30	C	Anthropic	Amish Shah	3500.00
+2026-04-30	D	Anthropic	Amish Shah	3500.00
+2026-04-30	E	Anthropic	Amish Shah	3500.00
+2026-04-30	F	Anthropic	Amish Shah	3500.00
+2026-04-30	H	Google	Amish Shah	3500.00
+2026-04-30	I	own name	Amish Shah	3500.00
+2026-04-30	J	AI Futures Project	Amish Shah	3500.00
+2026-04-30	K	Coefficient Giving	Amish Shah	3500.00
+2026-04-30	N	OpenAI	Amish Shah	3500.00
+2026-05-01	G	Anthropic	Amish Shah	3500.00
+2026-04-29	A	Anthropic	David Siffert	3000.00
+2026-04-29	L	an AI safety group	David Siffert	500.00
+2026-04-30	B	Anthropic	David Siffert	3000.00
+2026-04-30	C	Anthropic	David Siffert	3000.00
+2026-04-30	D	Anthropic	David Siffert	3000.00
+2026-04-30	E	Anthropic	David Siffert	3000.00
+2026-04-30	F	Anthropic	David Siffert	3000.00
+2026-04-30	H	Google	David Siffert	3000.00
+2026-04-30	I	Self Employed	David Siffert	3000.00
+2026-04-30	J	AI Futures Project	David Siffert	3000.00
+2026-05-01	K	Coefficient Giving	David Siffert	3000.00
+2026-05-03	G	Anthropic	David Siffert	3000.00
+2026-04-28	L	an AI safety group	Will Dreher	2400.00
+2026-04-28	O	Self	Will Dreher	1200.00
+2026-04-29	A	Anthropic	Will Dreher	2400.00
+2026-04-29	B	Anthropic	Will Dreher	2400.00
+2026-04-29	E	Anthropic	Will Dreher	2400.00
+2026-04-29	G	Anthropic	Will Dreher	2400.00
+2026-04-29	H	Google	Will Dreher	2400.00
+2026-04-29	M	Anthropic	Will Dreher	2400.00
+2026-04-29	P	another employer	Will Dreher	2400.00
+2026-04-29	Q	Anthropic PBC	Will Dreher	2400.00
+2026-04-30	R	Anthropic, PBC	Will Dreher	2400.00
+2026-05-02	AA	Not Employed	Will Dreher	1200.00
+2026-05-02	C	Anthropic	Will Dreher	2400.00
+2026-05-02	D	Anthropic	Will Dreher	2400.00
+2026-05-02	F	Anthropic	Will Dreher	1200.00
+2026-05-02	I	own name	Will Dreher	2400.00
+2026-05-02	J	AI Futures Project	Will Dreher	2400.00
+2026-05-02	K	Coefficient Giving	Will Dreher	2400.00
+2026-05-02	N	OpenAI	Will Dreher	2400.00
+2026-05-02	S	Academia.edu	Will Dreher	2400.00
+2026-05-02	T	Anthropic	Will Dreher	2400.00
+2026-05-02	U	Coefficient Giving	Will Dreher	2400.00
+2026-05-02	V	METR	Will Dreher	2400.00
+2026-05-02	W	own name	Will Dreher	2400.00
+2026-05-02	X	DeepMind	Will Dreher	2400.00
+2026-05-02	Y	Redwood	Will Dreher	2400.00
+2026-05-02	Z	Not Employed	Will Dreher	2400.00
+2026-04-28 to 2026-05-03	24 other people	not in this table	Will Dreher	19948.83
+	51 people are named as giving Dreher in these days: 11 list Anthropic, 9 list Google, DeepMind, OpenAI, METR, Redwood, the AI Futures Project, Coefficient Giving or another AI safety group			

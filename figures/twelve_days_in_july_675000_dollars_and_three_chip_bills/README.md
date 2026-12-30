@@ -1,5 +1,11 @@
 # Anthropic's people gave Republican senators and their party $675,000 in 12 days.
 
+![20 people at Anthropic, four more. Three chip bills. Twelve days. One row a politician, one letter a person, one dot a gift, by day.](map/CARD.png)
+
+**20 people at Anthropic, four more. Three chip bills. Twelve days.** The 20 people who list Anthropic, and four who don't and gave to three of the same senators in the same twelve days. The letters are the map's own. [The map with every gift, its tables and its limits](map/README.md).
+
+Tables that came with the map: [the five who don't list Anthropic, gift by gift, with everybody else at the same receiver (four are on the map, the fifth gave to the party's shared fund)](tables/the_five_from_elsewhere.tsv) · [the 18 people at Anthropic who gave through the party's shared fund, and the senators their money went to](tables/the_18_and_the_senators_they_picked.tsv).
+
 ![Each rust dot is one of 49 gifts from people at Anthropic, placed by day and by the fund that received it first. Larger dots mean more dollars. Below are 57 twelve-day blocks, 12 destinations, two chairmen, three comparisons and two Congressional Record excerpts.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
@@ -14,7 +20,7 @@ We counted gifts to the senators’ committees, the senators’ joint funds and 
 
 The $735,000 includes **$56,500** that Jim Banks's campaign and joint fund got in April and June 2026. The first version of their reports prints Anthropic for these gifts. The corrected version of September prints "Information Requested". [Both versions side by side](https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/jim_banks_donor_report_named_anthropic_13_times_then_zero).
 
-The first **$156,500** came in on July 13. [One Team Senate Majority](https://docquery.fec.gov/dcdev/posted/2024256.fec) took in $114,000 and [Tim Scott Victory Fund](https://docquery.fec.gov/dcdev/posted/2026545.fec) took in $42,500. Roger Wicker filed the amendment on July 14. No paper we found says who asked for the money or connects the gifts to the bills.
+The first **$156,500** came in on July 13. [One Team Senate Majority](https://docquery.fec.gov/dcdev/posted/2024256.fec) took in $114,000 and [Tim Scott Victory Fund](https://docquery.fec.gov/dcdev/posted/2026545.fec) took in $42,500. Roger Wicker filed the amendment on July 14. No record we found says who asked for the money or connects the gifts to the bills.
 
 ## 1. The biggest 12 days since January 2025
 
@@ -102,7 +108,7 @@ Of the [18 direct gifts from individuals](tables/wickers_campaign_july_to_septem
 | Myelin Strategy | 1 | 2 | $7,000 |
 | **July 23** | **6** | **11** | **$36,000** |
 
-The seven gifts from people listing Anthropic are the same $22,000 counted in the timeline’s Wicker row. The other $14,000 on July 23 came from two people. One had previously listed Horizon Institute for Public Service, which [places fellows in congressional offices](https://horizonpublicservice.org/programs/). The other gave to PACs including those of Americans for Responsible Innovation and the AI Policy Network.
+The seven gifts from people listing Anthropic are the same $22,000 counted in the timeline’s Wicker row. The other $14,000 on July 23 came from two people. One listed the Horizon Institute for Public Service in March 2025 and still listed Horizon on [May 28, 2026](https://docquery.fec.gov/dcdev/posted/1997215.fec). It [places fellows in congressional offices](https://horizonpublicservice.org/programs/). The other gave to PACs including those of Americans for Responsible Innovation and the AI Policy Network.
 
 In the rest of the quarter, **all other people gave it $15,250 directly**. Two traders accounted for $14,000 on July 16. On September 28, **$9,500 more** came to the campaign from Wicker’s joint fund. That transfer sits outside the dots.
 

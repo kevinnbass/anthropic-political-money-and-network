@@ -239,7 +239,7 @@ def draw():
             zz += 122
     y = max(yy, zz)-4
     d.line((L, y, RR, y), fill=INK, width=4)
-    for k, line in enumerate(('No report says who picked the five, or if anybody did. Maybe they just talked to each other. It’s legal, and no paper ties a gift to an act.',
+    for k, line in enumerate(('No report says who picked the five, or if anybody did. Maybe they just talked to each other. It’s legal, and no record ties a gift to an act.',
                               '$7,000 is the most one person may give a candidate for a primary and a general election. Four of the five had a primary by June 2, Mast on August 18.',
                               'Counted here: gifts to the campaigns and to the lawmakers’ own joint funds, by people who list Anthropic as their employer.')):
         t(L, y+70+k*64, line, 52, 500, SEC, width=RR-L)

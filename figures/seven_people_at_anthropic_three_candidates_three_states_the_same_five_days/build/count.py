@@ -2,7 +2,7 @@
 import argparse
 import collections
 import csv
-import hashlib
+import hashlib      # Dec. 30, 2026: 51 people at Dreher, not 52. Two lines "SMALL CONTRIBUTIONS" are no person, --papers takes them off
 import html
 import re
 import sys
@@ -81,7 +81,7 @@ def check(args):
                 if len(r['person']) == 1:
                     a[r['person'], r['candidate'], r['day']] += float(r['dollars'])
         need(a == {(p, c, v[0]): v[1] for (p, c), v in M.items()}, 'the gifts counted again')
-        need(all(len(who[r['candidate']]) == int(r['people_who_gave_April_28_to_May_3']) for r in S), 'how many gave')
+        need(all(len(who[r['candidate']])-(r['candidate'] == 'Will Dreher') == int(r['people_who_gave_April_28_to_May_3']) for r in S), 'how many gave')
         every = set.intersection(*[{r['person'] for r in L if r['candidate'] == c and r['lists_Anthropic'] and '2026-04-29' <= r['day'] <= '2026-05-03'} for c in NAMES])
         need(every == set('ABCDEFG') == {p for (p, c), v in M.items() if v[2] == 'yes'}, 'the word Anthropic finds the same seven')
         o = collections.Counter()

@@ -5,9 +5,9 @@ Table, other counts	tables/other_counts.tsv	other_counts.tsv	2026-12-29	dfb571f8
 Table, siffert until primary day	tables/siffert_until_primary_day.tsv	siffert_until_primary_day.tsv	2026-12-29	925c7b5ae2d143982df40e5ad7870315a3f4c3a8785eb6a925835698e0a8faa0
 Table, the 36 gifts	tables/the_36_gifts.tsv	the_36_gifts.tsv	2026-12-29	acfcb2bfe6619d8ee8f4d72067f812dfaabc18e56be1ef9f0e1a7f7fcb889ef0
 Table, the employer test	tables/the_employer_test.tsv	the_employer_test.tsv	2026-12-29	8dbf0041f76ee7299962ffb46d2686a0a9790d73f4b310b0e62477f6f1b75096
-Table, the sums	tables/the_sums.tsv	the_sums.tsv	2026-12-29	5fba44ce3605d71fc153c76ddb5674d69275b7e45db7afa5fa7dc271fb346c52
+Table, the sums	tables/the_sums.tsv	the_sums.tsv	2026-12-29	3bbd0a62f05304f4bcb05bf4e89eb019eeb2c384f8905a7248e6c6dcca3593bd
 Table, the three candidates	tables/the_three_candidates.tsv	the_three_candidates.tsv	2026-12-29	20321695263cf05b1dd15880f278f74ceb3b019c58d58b2260a9c131ce47b131
-Table, the words	tables/the_words.tsv	the_words.tsv	2026-12-29	d6065f23d1bd900697aeb354ecef695d23806084077adecbeb14b62939a19dfa
+Table, the words	tables/the_words.tsv	the_words.tsv	2026-12-29	835b7d6f43b7ba48e8e573eb86390fabb65182450de6f1479e24c8fd359ac55b
 Table, the words left out	tables/the_words_left_out.tsv	the_words_left_out.tsv	2026-12-29	078596122cb6fe66576512f8f2989df750ee9cfb8d0ec8cc26dd046cf722dd61
 PoliticsNY	https://politicsny.com/2026/05/27/campaign-insiders-a-qa-with-ad-66-candidate-david-siffert/	politicsny_20260527.html	2026-05-27	fbb840bd0607343834e7bc7b13aa455492ed7a1f90cfa8e56b8382834e824d34
 City & State	https://www.cityandstateny.com/personality/2026/07/david-siffert-talks-nonbinary-identity-and-bill-drafting/414883/	cityandstate_20260720.html	2026-07-20	0966e6ced868a6e7ae28e9445e4da18660fa11fb790be5c998bd7d435c182149
@@ -32,3 +32,4 @@ The employer test, first way	tables/the_employer_test.tsv	employer_test_named_wa
 The employer test, second way	tables/the_employer_test.tsv	employer_test_named_way2.txt	2026-12-29	563fac1f1de0683e6f43cb793d40b1829c292d344dc34b49f7bd35ea349dcf19
 The employer test, people without an employer	tables/the_words_left_out.tsv	employer_test_no_job.txt	2026-12-29	7ebba61778b534ce3cc12558a32ad6cb4cfa0957b38ce77ffd99b6b81306b30e
 New York lobbying register, two reports	https://data.ny.gov/d/t9kf-dqbc	lobby_reports_naming_siffert.tsv	2026-12-29	fa5602cdf070a5c7d96c3c0b4c3ecb7224c075748b5ee34966eb845449f167e2
+Table, the 27 people and their employers	tables/the_27_people_and_their_employers.tsv	the_27_people_and_their_employers.tsv	2026-12-30	9ea29929563c584840de3a6be04bd78061c5da5b5fd08421a1ce42bc8f85d75e

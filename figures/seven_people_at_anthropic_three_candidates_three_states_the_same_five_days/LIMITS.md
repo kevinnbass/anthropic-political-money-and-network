@@ -1,8 +1,8 @@
 # What this page does not show
 
-**That somebody told these people to give to all three.** For Dreher a paper names the nod that came first. It doesn’t quote a request to the seven. For Siffert and Shah we didn’t find who started it.
+**That somebody told these people to give to all three.** For Dreher a news site names the nod that came first. It doesn’t quote a request to the seven. For Siffert and Shah we didn’t find who started it.
 
-**That the gifts decided a race.** No paper says so. Two of the three won and one lost.
+**That the gifts decided a race.** No record says so. Two of the three won and one lost.
 
 **That Anthropic had a part in it.** These are personal gifts. “At Anthropic” means that the giver’s line in the report prints Anthropic as the employer.
 
@@ -18,7 +18,7 @@
 
 **Who is one person.** People are matched by last name, first name and employer in three registers. Two of the seven have a different address in one of them. The first and last names, the employer and the days agree. In the test two people of one name count as one.
 
-**The names.** The reports print them, and the press names the researcher of April 28 and the second organizer. We leave them out. The letters are a courtesy, not anonymity.
+**The names.** The reports print them, and the press names the researcher whose gift to Dreher came first and two people who organize gifts. We leave them out. The letters are a courtesy, not anonymity.
 
 **Exact days.** The days are those in the campaigns’ reports.
 
@@ -27,3 +27,5 @@
 **When Siffert’s gifts could first be seen.** New York’s register lists them in the campaign’s 32-day pre-primary report, marked as amended. We don’t know the day on which it was first public.
 
 **Arizona’s official count.** The state’s own page couldn’t be opened by us. The votes come from Wikipedia’s table, whose summary box prints 185,513 for Shah instead of 185,813. The percentages fit 185,813. The Clerk of the House confirms that Shah was elected.
+
+The map of December 30, 2026 has [limits of its own](map/LIMITS.md).

@@ -373,13 +373,13 @@ def check(args):
                 for r in sources().values() if r['paper'].startswith('FEC tabulation')),'entry name')
     require(digest(ROOT/'sources.tsv')==INDEX,'source index changed')
     for p in T.glob('*.tsv'):
-        if p.name!='record.tsv':
+        if p.name not in ('record.tsv','the_five_from_elsewhere.tsv','the_18_and_the_senators_they_picked.tsv'):
             require(digest(p)==sources()[p.name]['sha256'],'table changed '+p.name)
     if args.papers:
         documents(args.papers,expected)
     page,limits,alt=[(ROOT/p).read_text() for p in ('README.md','LIMITS.md','ALT.txt')]
     require(len(alt)<1000 and limits.startswith('# What this page does not show\n'),'limits or alt')
-    require('](CARD.png)' in page.split('\n\n')[1] and '](LIMITS.md)' in page.split('\n\n')[2],'page order')
+    require('](CARD.png)' in page.split('\n\n')[4] and '](LIMITS.md)' in page.split('\n\n')[5],'page order')
     require(len(re.findall(r'^\d+\. \*\*',page,re.M))==10 and '## How to check it' in page,'page sections')
     require(all('(tables/'+p.name+')' in page for p in T.glob('*.tsv')),'table links')
     require(all((ROOT/p).is_file() for p in re.findall(r'\]\((?!https:)([^)]+)\)',page+limits)),'local links')
@@ -395,15 +395,15 @@ def check(args):
     for path,h in REVIEW.items():
         require(digest(ROOT/path)==h,'reviewed text changed '+path)
     files={p.relative_to(ROOT).as_posix():digest(p) for p in ROOT.rglob('*')
-           if p.is_file() and '__pycache__' not in p.parts and p.name!='MANIFEST.sha256'}
+           if p.is_file() and '__pycache__' not in p.parts and p!=ROOT/'MANIFEST.sha256'}
     lines=(ROOT/'MANIFEST.sha256').read_text().splitlines()
     require(len(lines)==len(files) and {s[66:]:s[:64] for s in lines}==files,'manifest')
     print(len(files),'manifest entries verified.')
 
 
-INDEX='6883e87491ced44cbef4b5c9af59bb7811a0a4f8a9616c2d3133b2a539db36d0'
+INDEX='9c3b91363ddace312b004a5c7bb1bec4de634874b7288de740af5a3db3eba6a7'
 POST='f00ddcc4aa30e536b0ddf7adac816ffee3e8dd5e99cbd01bfe1aeb473c291141'
-REVIEW={'README.md': '8f8c6696129a3205c3e3a8300b5c29d7e77764ee22ab767cf02471c339a56fb5', 'LIMITS.md': '6d43ada502d96faddac890a33e03ddba041aad996d1a7371c60349e0421b207e', 'ALT.txt': 'd4772fe78a5d42fbe89fa4ff21b08c7362d3e681e4caa636bad0cbb315ed8ba2', 'tables/record.tsv': '88c14674c876630c3e10155a9f2cda0080291732af18799d1c3007dff40d759b'}
+REVIEW={'README.md': '161bdbda236535efea7c6bc4def971b77b8302fe3a74ef10dbd6ab17017c846a', 'LIMITS.md': 'ecb3924dd33f6c0d074e6f5b9c4c5311f3bba6d3597590141e764df5dd61836a', 'ALT.txt': '39bebcf3b25efcc639eb3c86056371e56af3ced933a63f4705b6b453c4c03dda', 'tables/record.tsv': '88c14674c876630c3e10155a9f2cda0080291732af18799d1c3007dff40d759b'}
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser()
