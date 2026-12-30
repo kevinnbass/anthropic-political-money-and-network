@@ -1,0 +1,36 @@
+file	what it is	address	sha256
+wiki_gov.html	Wikipedia, 2026 elections for governor	https://en.wikipedia.org/wiki/2026_United_States_gubernatorial_elections	7878500c200983c84a4ab97bebdf6a930310362ccd17991104ffee75ddea0d40
+wiki_ag.html	Wikipedia, 2026 elections for attorney general	https://en.wikipedia.org/wiki/2026_United_States_attorney_general_elections	663bcfa03be940fac7a577291cb33103d8dbee668024596bd9e2b26a71e7a70a
+ak_inaug.html	Alaska Public Media and KCAW, December 7, 2026	https://alaskapublic.org/news/politics/2026-12-07/gov-jonathan-kreiss-tomkins-takes-office-promising-today-we-are-changing-course	a0c5632e0326b1c504836bb26f034de46a445adb2c6099c57e4664731a4fc29b
+wiki_2026_Texas_House_of_Representatives_election.html	Wikipedia, 2026 election of the Texas House	https://en.wikipedia.org/wiki/2026_Texas_House_of_Representatives_election	040de88e47d54e294116ab2d9d1891e8049ec1d306413e0834eead29d2737fef
+wiki_Dustin_Burrows.html	Wikipedia, Dustin Burrows	https://en.wikipedia.org/wiki/Dustin_Burrows	7a590e156c5932d163de2d00c048956627257ac8d2878dc221c236a109561093
+wiki_Chris_Welch.html	Wikipedia, Chris Welch	https://en.wikipedia.org/wiki/Chris_Welch_(politician)	95a8422e5409c5248021cc81959de82c8154c528b033149151e108b79d73d63e
+wiki_Don_Harmon.html	Wikipedia, Don Harmon	https://en.wikipedia.org/wiki/Don_Harmon	29f843b4e004379887368b9842df9f78d2d0cce4e5eb6e990e51acc25b386d9a
+wiki_Daniel_Didech.html	Wikipedia, Daniel Didech	https://en.wikipedia.org/wiki/Daniel_Didech	7236a85df259d0f054cb28e91d63143ad7c509b4fd5e5b0945fa6c16d4e56960
+ak_press.html	Anchorage Press, interview with Jonathan Kreiss-Tomkins, August 3, 2026	https://anchoragepress.com/an-alaska-candidate-for-governor-sparked-a-backlash-by-taking-ai-employees-money-but-he-says-hes-the-opposite-of-an-ai-candidate/	4ee8c43b121daa58efa184d96ac37f5788c607bf0593cb08d4bd28f0b1388a62
+ca_becerra_notice_beside_full_report.tsv	California, the lines of filing 3161043 beside filing 3181365, without names	https://campaignfinance.cdn.sos.ca.gov/dbwebexport.zip	6f1a19e325b92de356ffde95297319b572dac9badf2e0a7ad884e1dca08ac4eb
+state_lines.tsv	the lines taken from the state files below, without names		db9a1d2828078fe0202379b160cf8f45e131c7ba2a2026aaee1e1df5cab4f6f0
+	Alaska, campaign reports to the state	https://aws.state.ak.us/ApocReports/CampaignDisclosure/CDTransactions.aspx	
+	Arizona, campaign reports to the state	https://seethemoney.az.gov/	
+	California, campaign reports to the state	https://campaignfinance.cdn.sos.ca.gov/dbwebexport.zip	
+	Colorado, campaign reports to the state	https://tracer.sos.colorado.gov/	
+	Connecticut, campaign reports to the state	https://seec.ct.gov/ecrisreporting/	
+	Georgia, campaign reports to the state	https://peachfile.ethics.ga.gov/	
+	Illinois, campaign reports to the state	https://www.elections.il.gov/campaigndisclosuredatafiles/Receipts.txt	
+	Maine, campaign reports to the state	https://www.mainecampaignfinancedisclosure.com/public/activities	
+	Maryland, campaign reports to the state	https://campaignfinance.maryland.gov/	
+	Massachusetts, campaign reports to the state	https://www.ocpf.us/	
+	Michigan, campaign reports to the state	https://mi-boe.entellitrak.com/	
+	Minnesota, campaign reports to the state	https://cfb.mn.gov/reports-and-data/self-help/data-downloads/campaign-finance/	
+	Missouri, campaign reports to the state	https://www.mec.mo.gov/	
+	New Jersey, campaign reports to the state	https://www.njelecefilesearch.com/	
+	New Mexico, campaign reports to the state	https://login.cfis.sos.state.nm.us/	
+	New York, campaign reports to the state	https://data.ny.gov/d/e9ss-239a	
+	North Carolina, campaign reports to the state	https://cf.ncsbe.gov/	
+	Oregon, campaign reports to the state	https://secure.sos.state.or.us/orestar/	
+	Pennsylvania, campaign reports to the state	https://www.pa.gov/agencies/dos/resources/voting-and-elections-resources/campaign-finance-data	
+	Rhode Island, campaign reports to the state	https://www.ricampaignfinance.com/	
+	Tennessee, campaign reports to the state	https://apps.tn.gov/tncamp/public/cesearch.htm	
+	Texas, campaign reports to the state	https://prd.tecprd.ethicsefile.com/public/cf/public/TEC_CF_CSV.zip	
+	Virginia, campaign reports to the state	https://cfreports.elections.virginia.gov/	
+	Washington, campaign reports to the state	https://data.wa.gov/d/kv7h-kjye	

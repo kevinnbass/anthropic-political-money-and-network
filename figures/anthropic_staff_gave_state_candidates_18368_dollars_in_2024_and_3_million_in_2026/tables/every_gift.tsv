@@ -1,0 +1,650 @@
+day	state	receiver as the report prints it	kind of receiver	candidate for state office	person	dollars	number of the line in the state file	where from
+2021-12-28	CA	Bilal Mahmood for Assembly 2022	legislature	yes	P001	4900.00	INC515	state file, December 2026
+2022-03-27	CO	RUBY FOR COLORADO	candidate, other state office	yes	P002	400.00	6081559	state file, December 2026
+2022-03-31	CT	Tim Gavin 2022	legislature	yes	P002	290.00	C1379643	state file, December 2026
+2022-05-09	CO	RUBY FOR COLORADO	candidate, other state office	yes	P003	400.00	6184502	state file, December 2026
+2022-09-29	CA	Buffy Wicks for Assembly 2022	legislature	yes	P001	500.00	15485063	state file, December 2026
+2023-07-15	CO	MANNY FOR COLORADO	candidate, other state office	yes	P004	450.00	6601541	state file, December 2026
+2023-10-05	CA	Re-Elect Scott Wiener for State Senate 2024	legislature	yes	P005	1000.00	INC6140	state file, December 2026
+2023-10-09	NC	JOSH STEIN FOR NORTH CAROLINA	governor	yes	P006	1000.00	20866316	state file, December 2026
+2024-02-06	AZ	Swing Left Arizona State Fund	other PAC	no	P005	300.00		state file, December 2026
+2024-06-19	OR	Polity PAC	other PAC	no	P007	3219.52	4937138	state file, December 2026
+2024-07-15	AZ	Lorena for Arizona	candidate, other state office	yes	P008	100.00		state file, December 2026
+2024-07-22	CA	Michael Tubbs for Lieutenant Governor 2026	other statewide office	yes	P009	9100.00	INC870	state file, December 2026
+2024-08-20	AZ	Matias Rosales for LD23	candidate, other state office	yes	P010	50.00		state file, December 2026
+2024-09-03	AZ	Gonzales For AZ	candidate, other state office	yes	P011	681.82		state file, December 2026
+2024-09-04	AZ	Chris4Arizona	candidate, other state office	yes	P011	681.82		state file, December 2026
+2024-09-04	AZ	Judy for AZ	candidate, other state office	yes	P011	681.82		state file, December 2026
+2024-09-04	MI	KIMBERLY THOMAS FOR MICHIGAN SUPREME COURT	state supreme court	yes	P011	681.82	24666095	state file, December 2026
+2024-09-04	NC	RIGGS FOR OUR COURTS	state supreme court	yes	P011	681.82	20515590	state file, December 2026
+2024-09-04	PA	FRIENDS OF JIM HADDOCK	candidate, other state office	yes	P011	661.33	contrib_2024.txt line 566437 slot 1	state file, December 2026
+2024-09-11	PA	FRIENDS OF BRIAN MUNROE	candidate, other state office	yes	P011	681.81	contrib_2024.txt line 565874 slot 1	state file, December 2026
+2024-09-12	AZ	Seaman4AZ	candidate, other state office	yes	P011	681.82		state file, December 2026
+2024-09-17	AZ	Brandy for AZ	candidate, other state office	yes	P010	12.50		state file, December 2026
+2024-09-17	AZ	Matias Rosales for LD23	candidate, other state office	yes	P010	12.50		state file, December 2026
+2024-09-21	CA	Patrick Ahrens for Assembly 2024	legislature	yes	P012	1000.00	IDT1161	state file, December 2026
+2024-10-03	AZ	Kelli Butler for Arizona	candidate, other state office	yes	P010	10.00		state file, December 2026
+2024-10-20	AZ	Gonzales For AZ	candidate, other state office	yes	P013	10.00		state file, December 2026
+2024-10-20	AZ	Judy for AZ	candidate, other state office	yes	P013	10.00		state file, December 2026
+2024-10-20	AZ	Karen Gresham for Arizona	candidate, other state office	yes	P013	10.00		state file, December 2026
+2024-10-20	AZ	Lorena for Arizona	candidate, other state office	yes	P013	10.00		state file, December 2026
+2024-10-20	AZ	McLean for Arizona	candidate, other state office	yes	P013	10.00		state file, December 2026
+2024-10-23	AZ	Joshua For Arizona	candidate, other state office	yes	P011	428.57		state file, December 2026
+2024-10-23	AZ	Karen Gresham for Arizona	candidate, other state office	yes	P011	428.57		state file, December 2026
+2024-10-23	GA	Laura Murvartian	candidate, other state office	yes	P011	428.57		state file, December 2026
+2024-10-23	NC	COMMITTEE TO ELECT LORENZA WILKINS	legislature	yes	P011	428.57	20290123	state file, December 2026
+2024-10-23	NC	RIGGS FOR OUR COURTS	state supreme court	yes	P011	428.57	21495814	state file, December 2026
+2024-10-23	PA	Nicole for PA	candidate, other state office	yes	P011	428.57	contrib_2024.txt line 618541 slot 1	state file, December 2026
+2024-10-25	AZ	Joshua For Arizona	candidate, other state office	yes	P014	8.34		state file, December 2026
+2024-10-25	AZ	Karen Gresham for Arizona	candidate, other state office	yes	P014	8.34		state file, December 2026
+2024-10-25	AZ	Karen Gresham for Arizona	candidate, other state office	yes	P014	4.55		state file, December 2026
+2024-10-25	AZ	Kelli Butler for Arizona	candidate, other state office	yes	P015	6.67		state file, December 2026
+2024-10-30	AZ	The PAC for America's Future - AZ	other PAC	no	P016	100.00		state file, December 2026
+2024-10-30	TX	The PAC for America's Future -TX	other PAC	no	P016	100.00	144602853	state file, December 2026
+2024-11-01	TX	Rideshare 2 Vote	other PAC	no	P013	100.00	144594039	state file, December 2026
+2025-03-06	CA	Josh Fryday for Lt. Governor 2026	other statewide office	yes	P017	500.00	6729701	state file, December 2026
+2025-05-11	CA	Michael Tubbs for Lieutenant Governor 2026	other statewide office	yes	P018	500.00	INC4686	state file, December 2026
+2025-06-03	CA	CALIFORNIANS FOR RESPONSIBLE ARTIFICIAL INTELLIGENCE, SPONSORED BY ENCODE AI CORPORATION	other PAC	no	P019	9800.00	INC20	state file, December 2026
+2025-06-18	AZ	Blattman for AZ	candidate, other state office	yes	P020	166.67		state file, December 2026
+2025-06-18	AZ	Kevin Volk for Arizona	candidate, other state office	yes	P020	166.67		state file, December 2026
+2025-06-18	AZ	Lorena for Arizona	candidate, other state office	yes	P020	166.67		state file, December 2026
+2025-06-18	AZ	Simacek for AZ	candidate, other state office	yes	P020	166.66		state file, December 2026
+2025-06-18	NC	COMMITTEE TO ELECT BRYAN COHN	legislature	yes	P020	166.66	21350897	state file, December 2026
+2025-06-22	AZ	DLCC Victory Fund	caucus fund or leadership PAC	no	P021	7.00		state file, December 2026
+2025-06-30	CO	MATT BALL FOR COLORADO	candidate, other state office	yes	P018	450.00	7029626	state file, December 2026
+2025-07-02	CO	BENNET FOR GOVERNOR	governor	yes	P022	1450.00	7081184	state file, December 2026
+2025-07-10	CA	California YIMBY Victory Fund	other PAC	no	P018	79.00	IDT1430	state file, December 2026
+2025-07-18	CA	CALIFORNIANS FOR RESPONSIBLE ARTIFICIAL INTELLIGENCE, SPONSORED BY ENCODE AI CORPORATION	other PAC	no	P023	4000.00	INC51	state file, December 2026
+2025-07-27	CO	BENNET FOR GOVERNOR	governor	yes	P022	1450.00	7081185	state file, December 2026
+2025-08-01	AZ	Elect Katie Hobbs	governor	yes	P020	62.50		state file, December 2026
+2025-08-03	AZ	DLCC Victory Fund	caucus fund or leadership PAC	no	P021	7.00		state file, December 2026
+2025-08-07	CO	BENNET FOR GOVERNOR	governor	yes	P022	-1450.00	7089371	state file, December 2026
+2025-08-10	CA	California YIMBY Victory Fund	other PAC	no	P018	79.00	IDT1476	state file, December 2026
+2025-08-21	AZ	Elect Katie Hobbs	governor	yes	P020	83.34		state file, December 2026
+2025-08-21	VA	Dougherty for Delegate	legislature	yes	P020	83.33	12016560	state file, December 2026
+2025-09-10	CA	California YIMBY Victory Fund	other PAC	no	P018	79.00	IDT1518	state file, December 2026
+2025-09-16	MD	Post, Matt Friends of	legislature	yes	P024	6000.00	3465117	state file, December 2026
+2025-09-16	MD	Post, Matt Friends of	legislature	yes	P025	6000.00	3465119	state file, December 2026
+2025-09-17	MD	Post, Matt Friends of	legislature	yes	P026	6000.00	3465120	state file, December 2026
+2025-09-17	MD	Post, Matt Friends of	legislature	yes	P027	500.00	3465122	state file, December 2026
+2025-09-19	CA	Yes on 50, The Election Rigging Response Act, Governor Newsom’s Ballot Measure Committee	ballot measure	no	P008	1000.00	10988761	state file, December 2026
+2025-09-21	MD	Post, Matt Friends of	legislature	yes	P028	6000.00	3465203	state file, December 2026
+2025-09-27	NJ	SHERRILL, MIKIE (GOVERNOR, 2025 GENERAL)	governor	yes	P023	5800.00	2546994	state file, December 2026
+2025-09-30	CA	Yes on 50, The Election Rigging Response Act, Governor Newsom’s Ballot Measure Committee	ballot measure	no	P029	100.00	11185067	state file, December 2026
+2025-10-10	CA	California YIMBY Victory Fund	other PAC	no	P018	79.00	IDT1558	state file, December 2026
+2025-10-16	NY	Raj Goyle for New York	other statewide office	yes	P030	250.00	510612F9-E7F4-42E9-9CC3-B92C452BE81B	state file, December 2026
+2025-10-18	MO	People Not Politicians [C253606]	ballot measure	no	P020	100.00		state file, December 2026
+2025-11-06	CA	Rob Bonta for CA Attorney General 2026	attorney general	yes	P031	250.00	IDT26688	state file, December 2026
+2025-11-10	CA	California YIMBY Victory Fund	other PAC	no	P018	79.00	IDT1594	state file, December 2026
+2025-11-10	CA	Rob Bonta for CA Attorney General 2026	attorney general	yes	P009	803.02	NON2735	state file, December 2026
+2025-11-16	MD	Post, Matt Friends of	legislature	yes	P032	1000.00	3465438	state file, December 2026
+2025-11-19	NY	Drew Warshaw for New York	other statewide office	yes	P033	250.00	1285	state file, December 2026
+2025-11-24	TN	BLACKBURN, MARSHA	governor	yes	P023	5300.00		state file, December 2026
+2025-11-24	TN	BLACKBURN, MARSHA	governor	yes	P023	4300.00		state file, December 2026
+2025-12-06	MI	Abbas Alawieh for State Senate	legislature	yes	P034	100.00	26-324532	state file, December 2026
+2025-12-10	CA	California YIMBY Victory Fund	other PAC	no	P018	79.00	IDT1646	state file, December 2026
+2025-12-19	NY	Eli for NY	candidate, other state office	yes	P035	500.00	573FDB46-FCD2-44DE-8748-0327731C5CBB	state file, December 2026
+2025-12-24	CA	California YIMBY Victory Fund	other PAC	no	P036	1000.00	IDT1668	state file, December 2026
+2025-12-28	CA	CALIFORNIANS FOR RESPONSIBLE ARTIFICIAL INTELLIGENCE, SPONSORED BY ENCODE AI CORPORATION	other PAC	no	P028	9800.00	INC90	state file, December 2026
+2025-12-29	NY	DELGADO FOR NEW YORK 2026	governor	yes	P037	1000.00	9251669Cont	state file, December 2026
+2025-12-30	CA	Michael Tubbs for Lieutenant Governor 2026	other statewide office	yes	P038	250.00	INC7753	state file, December 2026
+2026-01-01	ME	Marcus Mrowka	legislature	yes	P039	100.00	a_01kme0g7ycedpa62de3pd7tf17	state file, December 2026
+2026-01-04	NY	Eon Huntley 2026	candidate, other state office	yes	P040	1000.00	92199565-858E-473E-B0D7-13A5392DC7A0	state file, December 2026
+2026-01-10	CA	California YIMBY Victory Fund	other PAC	no	P018	79.00	IDT1690	state file, December 2026
+2026-01-17	AZ	Kris Mayes for Arizona	attorney general	yes	P041	66.66		state file, December 2026
+2026-01-17	NC	EARLS FOR JUSTICE	state supreme court	yes	P041	66.66	22246760	state file, December 2026
+2026-01-22	CO	IRIS4COLORADO	candidate, other state office	yes	P042	100.00	7257808	state file, December 2026
+2026-01-29	CA	Mahan for Governor 2026	governor	yes	P043	500.00	INC111	state file, December 2026
+2026-02-01	CA	Michael Tubbs for Lieutenant Governor 2026	other statewide office	yes	P023	9800.00	INC8172	state file, December 2026
+2026-02-03	AK	Jonathan Kreiss-Tomkins	governor	yes	P025	32000.00	82551	state file, December 2026
+2026-02-04	AK	Jonathan Kreiss-Tomkins	governor	yes	P028	70000.00	82557	state file, December 2026
+2026-02-04	AK	Jonathan Kreiss-Tomkins	governor	yes	P026	50000.00	82564	state file, December 2026
+2026-02-04	AK	Jonathan Kreiss-Tomkins	governor	yes	P019	50000.00	82565	state file, December 2026
+2026-02-04	CO	PHIL WEISER FOR COLORADO	governor	yes	P044	500.00	7295757	state file, December 2026
+2026-02-10	CA	California YIMBY Victory Fund	other PAC	no	P018	79.00	IDT1732	state file, December 2026
+2026-02-10	IL	Friends of Edgar Gonzalez Jr	legislature	yes	P026	1500.00	6577660	state file, December 2026
+2026-02-10	IL	Friends of Edgar Gonzalez Jr	legislature	yes	P028	1500.00	6577661	state file, December 2026
+2026-02-11	IL	Daniel Didech Campaign Committee	legislature	yes	P026	2500.00	6591495	state file, December 2026
+2026-02-11	IL	Daniel Didech Campaign Committee	legislature	yes	P028	2500.00	6591496	state file, December 2026
+2026-02-16	CO	ROCKY MOUNTAIN WAY	other PAC	no	P045	2000.00	7288480	state file, December 2026
+2026-02-17	IL	Friends of Jaime M Andrade Jr	legislature	yes	P028	1000.00	6593476	state file, December 2026
+2026-02-17	IL	Friends of Jaime M Andrade Jr	legislature	yes	P026	1000.00	6593479	state file, December 2026
+2026-02-19	MA	Azeem Committee	legislature	yes	P046	1000.00	18082743	state file, December 2026
+2026-02-27	IL	Citizens for Hammond	legislature	yes	P028	1000.00	6603240	state file, December 2026
+2026-03-05	IL	People for Laura Faver Dias	legislature	yes	P026	1000.00	6607023	state file, December 2026
+2026-03-05	IL	People for Laura Faver Dias	legislature	yes	P028	1000.00	6607024	state file, December 2026
+2026-03-07	IL	Friends for Jennifer	legislature	yes	P026	1000.00	6569894	state file, December 2026
+2026-03-07	IL	Friends for Jennifer	legislature	yes	P028	1000.00	6569895	state file, December 2026
+2026-03-10	CA	California YIMBY Victory Fund	other PAC	no	P018	79.00	IDT1783	state file, December 2026
+2026-03-10	NY	Adem for New York	other statewide office	yes	P047	100.00	14159098Cont	state file, December 2026
+2026-03-16	CA	CALIFORNIANS FOR RESPONSIBLE ARTIFICIAL INTELLIGENCE, SPONSORED BY ENCODE AI CORPORATION	other PAC	no	P048	9800.00	INC107	state file, December 2026
+2026-03-19	CA	CALIFORNIANS FOR RESPONSIBLE ARTIFICIAL INTELLIGENCE, SPONSORED BY ENCODE AI CORPORATION	other PAC	no	P026	9800.00	INC110	state file, December 2026
+2026-03-26	CA	CALIFORNIANS FOR RESPONSIBLE ARTIFICIAL INTELLIGENCE, SPONSORED BY ENCODE AI CORPORATION	other PAC	no	P049	9800.00	INC114	state file, December 2026
+2026-03-27	AK	Jonathan Kreiss-Tomkins	governor	yes	P049	70000.00	82571	state file, December 2026
+2026-03-27	TX	Texans for Chip Roy	attorney general	yes	P048	123.00	149573845	state file, December 2026
+2026-03-29	IL	Friends for State Rep Anthony DeLuca	legislature	yes	P028	1000.00	6583710	state file, December 2026
+2026-03-29	IL	Friends for State Rep Anthony DeLuca	legislature	yes	P026	1000.00	6583711	state file, December 2026
+2026-03-30	TX	Texans for Chip Roy	attorney general	yes	P048	49877.00	149573846	state file, December 2026
+2026-04-01	GA	Jennifer Jordan	state supreme court	yes	P050	100.00		state file, December 2026
+2026-04-02	IL	Friends of Michelle Mussman	legislature	yes	P026	1000.00	6647456	state file, December 2026
+2026-04-02	IL	Friends of Michelle Mussman	legislature	yes	P028	1000.00	6647457	state file, December 2026
+2026-04-07	MN	Klobuchar, Amy Gov Committee	governor	yes	P051	4000.00		state file, December 2026
+2026-04-07	MN	Klobuchar, Amy Gov Committee	governor	yes	P008	2000.00		state file, December 2026
+2026-04-07	MN	Klobuchar, Amy Gov Committee	governor	yes	P052	4000.00		state file, December 2026
+2026-04-07	MN	Klobuchar, Amy Gov Committee	governor	yes	P053	4000.00		state file, December 2026
+2026-04-07	MN	Klobuchar, Amy Gov Committee	governor	yes	P054	4000.00		state file, December 2026
+2026-04-10	CA	California YIMBY Victory Fund	other PAC	no	P018	79.00	IDT1828	state file, December 2026
+2026-04-15	CA	Becerra for Governor 2026	governor	yes	P055	100.00	6186908	state file, December 2026
+2026-04-21	CA	CALIFORNIANS FOR RESPONSIBLE ARTIFICIAL INTELLIGENCE, SPONSORED BY ENCODE AI CORPORATION	other PAC	no	P028	9800.00	INC133	state file, December 2026
+2026-04-29	NY	Siffert for Assembly	legislature	yes	P019	3000.00	4B670A48-4D01-43E0-99D3-140D2FE02171	state file, December 2026
+2026-04-29	WA	William Dreher (Will Dreher)	legislature	yes	P049	1200.00	21036685	state file, December 2026
+2026-04-29	WA	William Dreher (Will Dreher)	legislature	yes	P049	1200.00	21036686	state file, December 2026
+2026-04-29	WA	William Dreher (Will Dreher)	legislature	yes	P028	1200.00	21036687	state file, December 2026
+2026-04-29	WA	William Dreher (Will Dreher)	legislature	yes	P028	1200.00	21036688	state file, December 2026
+2026-04-29	WA	William Dreher (Will Dreher)	legislature	yes	P054	1200.00	21036689	state file, December 2026
+2026-04-29	WA	William Dreher (Will Dreher)	legislature	yes	P054	1200.00	21036690	state file, December 2026
+2026-04-29	WA	William Dreher (Will Dreher)	legislature	yes	P019	1200.00	21036693	state file, December 2026
+2026-04-29	WA	William Dreher (Will Dreher)	legislature	yes	P019	1200.00	21036694	state file, December 2026
+2026-04-29	WA	William Dreher (Will Dreher)	legislature	yes	P011	1200.00	21036698	state file, December 2026
+2026-04-29	WA	William Dreher (Will Dreher)	legislature	yes	P011	1200.00	21036699	state file, December 2026
+2026-04-29	WA	William Dreher (Will Dreher)	legislature	yes	P025	1200.00	21036703	state file, December 2026
+2026-04-29	WA	William Dreher (Will Dreher)	legislature	yes	P025	1200.00	21036704	state file, December 2026
+2026-04-30	NY	Siffert for Assembly	legislature	yes	P011	3000.00	1F46F1C4-29A2-4CEE-9574-18C1A90E16F5	state file, December 2026
+2026-04-30	NY	Siffert for Assembly	legislature	yes	P056	3000.00	2E8F07D7-CEE5-4EDD-8B84-7665F95AD390	state file, December 2026
+2026-04-30	NY	Siffert for Assembly	legislature	yes	P049	3000.00	BB4E0902-1063-475D-9D3F-5B276AE041A7	state file, December 2026
+2026-04-30	NY	Siffert for Assembly	legislature	yes	P026	3000.00	C9844B05-7574-42E0-9516-644E67EA1DAF	state file, December 2026
+2026-04-30	NY	Siffert for Assembly	legislature	yes	P005	3000.00	DC477688-483D-417B-89D1-E7AD481FE34E	state file, December 2026
+2026-04-30	WA	William Dreher (Will Dreher)	legislature	yes	P057	1200.00	21036674	state file, December 2026
+2026-04-30	WA	William Dreher (Will Dreher)	legislature	yes	P057	1200.00	21036675	state file, December 2026
+2026-05-01	PA	Shapiro for Pennsylvania	governor	yes	P028	50000.00	contrib_2026.txt line 718935 slot 1	state file, December 2026
+2026-05-02	WA	William Dreher (Will Dreher)	legislature	yes	P026	1200.00	21553557	state file, December 2026
+2026-05-02	WA	William Dreher (Will Dreher)	legislature	yes	P056	1200.00	21553558	state file, December 2026
+2026-05-02	WA	William Dreher (Will Dreher)	legislature	yes	P056	1200.00	21553559	state file, December 2026
+2026-05-02	WA	William Dreher (Will Dreher)	legislature	yes	P005	1200.00	21553562	state file, December 2026
+2026-05-02	WA	William Dreher (Will Dreher)	legislature	yes	P005	1200.00	21553563	state file, December 2026
+2026-05-02	WA	William Dreher (Will Dreher)	legislature	yes	P058	1200.00	21553587	state file, December 2026
+2026-05-02	WA	William Dreher (Will Dreher)	legislature	yes	P058	1200.00	21553588	state file, December 2026
+2026-05-03	NY	Siffert for Assembly	legislature	yes	P025	3000.00	AB254942-EC22-4075-9A62-E1AC6A328C92	state file, December 2026
+2026-05-04	WA	William Dreher (Will Dreher)	legislature	yes	P048	1200.00	21134393	state file, December 2026
+2026-05-04	WA	William Dreher (Will Dreher)	legislature	yes	P048	1200.00	21134394	state file, December 2026
+2026-05-05	CA	CALIFORNIANS FOR RESPONSIBLE ARTIFICIAL INTELLIGENCE, SPONSORED BY ENCODE AI CORPORATION	other PAC	no	P045	9800.00	INC137	state file, December 2026
+2026-05-07	AK	Jonathan Kreiss-Tomkins	governor	yes	P024	100000.00	82910	state file, December 2026
+2026-05-07	CA	Zennon Ulyate-Crow for State Senate 2026	legislature	yes	P059	124.00	INC499	state file, December 2026
+2026-05-10	CA	California YIMBY Victory Fund	other PAC	no	P018	79.00	IDT1871	state file, December 2026
+2026-05-12	CA	Katie Porter for Governor 2026	governor	yes	P048	39200.00	INC2844	state file, December 2026
+2026-05-12	CA	Katie Porter for Governor 2026	governor	yes	P048	39200.00	INC2845	state file, December 2026
+2026-05-14	CO	AMERICAN DREAM FOR ALL PAC	other PAC	no	P025	725.00	7417624	state file, December 2026
+2026-05-14	CO	AMERICAN DREAM FOR ALL PAC	other PAC	no	P060	150.00	7417626	state file, December 2026
+2026-05-17	CA	CALIFORNIANS FOR RESPONSIBLE ARTIFICIAL INTELLIGENCE, SPONSORED BY ENCODE AI CORPORATION	other PAC	no	P052	9800.00	INC151	state file, December 2026
+2026-05-18	NY	Eli for NY	candidate, other state office	yes	P035	500.00	01A5B586-F9F9-45D8-A68D-1BFC34DAEE94	state file, December 2026
+2026-05-19	IL	Citizens for Lightford	legislature	yes	P026	1500.00	6647592	state file, December 2026
+2026-05-19	IL	Citizens for Lightford	legislature	yes	P028	1500.00	6647593	state file, December 2026
+2026-05-20	CA	Becerra for Governor 2026	governor	yes	P025	39200.00	6312426	state file, December 2026
+2026-05-20	CA	Becerra for Governor 2026	governor	yes	P026	39200.00	6312427	state file, December 2026
+2026-05-20	CA	Becerra for Governor 2026	governor	yes	P054	39200.00	6312428	state file, December 2026
+2026-05-20	WA	William Dreher (Will Dreher)	legislature	yes	P023	1200.00	21134488	state file, December 2026
+2026-05-22	CA	Becerra for Governor 2026	governor	yes	P024	14200.00	6314225	state file, December 2026
+2026-05-22	CA	Becerra for Governor 2026	governor	yes	P024	25000.00	6316281	state file, December 2026
+2026-05-24	CA	Rob Bonta for CA Attorney General 2026	attorney general	yes	P026	9800.00	IDT36537	state file, December 2026
+2026-05-24	CA	Rob Bonta for CA Attorney General 2026	attorney general	yes	P026	9800.00	IDT36538	state file, December 2026
+2026-05-26	CA	Becerra for Governor 2026	governor	yes	P011	13200.00	6318765	state file, December 2026
+2026-05-26	CA	Becerra for Governor 2026	governor	yes	P011	13000.00	6318766	state file, December 2026
+2026-05-26	CA	Becerra for Governor 2026	governor	yes	P011	13000.00	6318767	state file, December 2026
+2026-05-26	CA	Rob Bonta for CA Attorney General 2026	attorney general	yes	P056	9800.00	IDT36543	state file, December 2026
+2026-05-26	CA	Rob Bonta for CA Attorney General 2026	attorney general	yes	P056	9800.00	IDT36544	state file, December 2026
+2026-05-26	WA	William Dreher (Will Dreher)	legislature	yes	P061	1200.00	21155594	state file, December 2026
+2026-05-26	WA	William Dreher (Will Dreher)	legislature	yes	P061	1200.00	21155595	state file, December 2026
+2026-05-27	WA	William Dreher (Will Dreher)	legislature	yes	P062	1200.00	21155605	state file, December 2026
+2026-05-27	WA	William Dreher (Will Dreher)	legislature	yes	P062	1200.00	21155606	state file, December 2026
+2026-05-28	CA	Becerra for Governor 2026	governor	yes	P048	39200.00	6321722	state file, December 2026
+2026-05-28	CA	Becerra for Governor 2026	governor	yes	P023	17000.00	6323355	state file, December 2026
+2026-05-28	CA	Becerra for Governor 2026	governor	yes	P023	8000.00	6323358	state file, December 2026
+2026-05-28	MN	Subrahmanian, Dr. Krishnan Senate Committee	legislature	yes	P063	1000.00		state file, December 2026
+2026-05-29	CA	Becerra for Governor 2026	governor	yes	P057	39200.00	6342051	state file, December 2026
+2026-05-30	WA	William Dreher (Will Dreher)	legislature	yes	P064	1200.00	21165560	state file, December 2026
+2026-05-30	WA	William Dreher (Will Dreher)	legislature	yes	P064	1200.00	21165561	state file, December 2026
+2026-05-30	WA	William Dreher (Will Dreher)	legislature	yes	P052	1200.00	21165562	state file, December 2026
+2026-05-30	WA	William Dreher (Will Dreher)	legislature	yes	P052	1200.00	21165563	state file, December 2026
+2026-05-31	WA	William Dreher (Will Dreher)	legislature	yes	P065	1200.00	21165572	state file, December 2026
+2026-05-31	WA	William Dreher (Will Dreher)	legislature	yes	P065	1200.00	21165573	state file, December 2026
+2026-06-01	CA	Becerra for Governor 2026	governor	yes	P066	39200.00	6327731	state file, December 2026
+2026-06-01	CA	Becerra for Governor 2026	governor	yes	P065	39200.00	6329817	state file, December 2026
+2026-06-01	CA	Becerra for Governor 2026	governor	yes	P058	39200.00	6329879	state file, December 2026
+2026-06-01	CA	Becerra for Governor 2026	governor	yes	P052	39200.00	6330063	state file, December 2026
+2026-06-01	CA	Becerra for Governor 2026	governor	yes	P023	14200.00	6330436	state file, December 2026
+2026-06-01	CA	Buffy Wicks for Assembly 2026	legislature	yes	P049	5900.00	19862104	state file, December 2026
+2026-06-01	CA	Buffy Wicks for Assembly 2026	legislature	yes	P049	5900.00	19862105	state file, December 2026
+2026-06-01	CA	Catherine Blakespear for Senate 2026	legislature	yes	P049	5900.00	INC1406	state file, December 2026
+2026-06-01	CA	Catherine Blakespear for Senate 2026	legislature	yes	P049	5900.00	INC1407	state file, December 2026
+2026-06-01	CA	Christopher Cabaldon for Senate 2028	legislature	yes	P049	5900.00	INC733	state file, December 2026
+2026-06-01	CA	Christopher Cabaldon for Senate 2028	legislature	yes	P049	5900.00	INC734	state file, December 2026
+2026-06-01	CA	Diane Dixon Assembly 2024 Officeholder Account	legislature	yes	P049	11800.00	INC3	state file, December 2026
+2026-06-01	CA	Diane Dixon Assembly 2024 Officeholder Account	legislature	yes	P049	-6900.00	INC4	state file, December 2026
+2026-06-01	CA	Eloise Reyes for Attorney General 2030	attorney general	yes	P049	9800.00	INC80	state file, December 2026
+2026-06-01	CA	Eloise Reyes for Attorney General 2030	attorney general	yes	P049	2000.00	INC81	state file, December 2026
+2026-06-01	CA	Jeff Gonzalez for Assembly 2026	legislature	yes	P049	5900.00	A-1447	state file, December 2026
+2026-06-01	CA	Johnson for Assembly 2026	legislature	yes	P049	5900.00	INC256	state file, December 2026
+2026-06-01	CA	Johnson for Assembly 2026	legislature	yes	P049	5900.00	INC257	state file, December 2026
+2026-06-01	CA	Limon for State Controller 2030	other statewide office	yes	P049	9800.00	IDT74	state file, December 2026
+2026-06-01	CA	Limon for State Controller 2030	other statewide office	yes	P049	2000.00	IDT75	state file, December 2026
+2026-06-01	CA	Menjivar for Senate 2026	legislature	yes	P049	5900.00	INC1710	state file, December 2026
+2026-06-01	CA	Menjivar for Senate 2026	legislature	yes	P049	5900.00	INC1711	state file, December 2026
+2026-06-01	CA	Rebecca Bauer-Kahan for Assembly 2026	legislature	yes	P049	5900.00	INC465	state file, December 2026
+2026-06-01	CA	Rebecca Bauer-Kahan for Assembly 2026	legislature	yes	P049	5900.00	INC466	state file, December 2026
+2026-06-01	CA	Rob Bonta for CA Attorney General 2026	attorney general	yes	P049	9800.00	IDT37236	state file, December 2026
+2026-06-01	CA	Rob Bonta for CA Attorney General 2026	attorney general	yes	P049	9800.00	IDT37237	state file, December 2026
+2026-06-01	CA	Robert Rivas for Assembly 2026	legislature	yes	P049	5900.00	INC1285	state file, December 2026
+2026-06-01	CA	Robert Rivas for Assembly 2026	legislature	yes	P049	5900.00	INC1286	state file, December 2026
+2026-06-01	CA	Sabrina Cervantes for Secretary of State 2030	other statewide office	yes	P049	9800.00	INC291	state file, December 2026
+2026-06-01	CA	Sabrina Cervantes for Secretary of State 2030	other statewide office	yes	P049	2000.00	INC292	state file, December 2026
+2026-06-01	CA	Sanchez for Assembly 2026	legislature	yes	P049	5900.00	A-2518	state file, December 2026
+2026-06-01	CA	Susan Rubio for Senate 2026	legislature	yes	P049	5900.00	INC2287	state file, December 2026
+2026-06-01	CA	Susan Rubio for Senate 2026	legislature	yes	P049	5900.00	INC2288	state file, December 2026
+2026-06-01	CA	Valley Families for Melissa Hurtado for Senate 2026	legislature	yes	P049	5900.00	INC1400	state file, December 2026
+2026-06-01	CA	Valley Families for Melissa Hurtado for Senate 2026	legislature	yes	P049	5900.00	INC1401	state file, December 2026
+2026-06-03	MA	Azeem Committee	legislature	yes	P011	1000.00	18320530	state file, December 2026
+2026-06-03	MA	Azeem Committee	legislature	yes	P065	1000.00	18320536	state file, December 2026
+2026-06-03	MA	Azeem Committee	legislature	yes	P026	1000.00	18320537	state file, December 2026
+2026-06-09	MA	Azeem Committee	legislature	yes	P049	1000.00	18320547	state file, December 2026
+2026-06-09	MA	Azeem Committee	legislature	yes	P028	1000.00	18320553	state file, December 2026
+2026-06-09	MN	Klobuchar, Amy Gov Committee	governor	yes	P023	4000.00		state file, December 2026
+2026-06-10	CA	California YIMBY Victory Fund	other PAC	no	P018	79.00	IDT1927	state file, December 2026
+2026-06-10	MA	Azeem Committee	legislature	yes	P067	1000.00	18320565	state file, December 2026
+2026-06-10	MN	Klobuchar, Amy Gov Committee	governor	yes	P026	4000.00		state file, December 2026
+2026-06-12	MA	Azeem Committee	legislature	yes	P008	1000.00	18321115	state file, December 2026
+2026-06-14	RI	ANNAJANE E YOLKEN	candidate, other state office	yes	P068	2000.00	1080931	state file, December 2026
+2026-06-15	CO	AMERICAN DREAM FOR ALL PAC	other PAC	no	P005	725.00	7486995	state file, December 2026
+2026-06-15	MN	Klobuchar, Amy Gov Committee	governor	yes	P048	4000.00		state file, December 2026
+2026-06-15	NY	David for Queens 2026	candidate, other state office	yes	P069	1000.00	EBBBF95B-D4C9-47C0-A0B3-E0FFBFCCD27D	state file, December 2026
+2026-06-18	CO	AMERICAN DREAM FOR ALL PAC	other PAC	no	P048	600.00	7487002	state file, December 2026
+2026-06-19	MN	Klobuchar, Amy Gov Committee	governor	yes	P070	4000.00		state file, December 2026
+2026-06-23	CA	CALIFORNIANS FOR RESPONSIBLE ARTIFICIAL INTELLIGENCE, SPONSORED BY ENCODE AI CORPORATION	other PAC	no	P025	9800.00	INC162	state file, December 2026
+2026-06-23	CA	Katie Porter for Governor 2026	governor	yes	P048	-39200.00	EXP3189	state file, December 2026
+2026-06-23	TN	BLACKBURN, MARSHA	governor	yes	P071	5300.00		state file, December 2026
+2026-06-23	TN	BLACKBURN, MARSHA	governor	yes	P028	5300.00		state file, December 2026
+2026-06-23	TN	BLACKBURN, MARSHA	governor	yes	P028	5300.00		state file, December 2026
+2026-06-24	TN	BLACKBURN, MARSHA	governor	yes	P049	5300.00		state file, December 2026
+2026-06-24	TN	BLACKBURN, MARSHA	governor	yes	P049	5300.00		state file, December 2026
+2026-06-25	TN	BLACKBURN, MARSHA	governor	yes	P025	5300.00		state file, December 2026
+2026-06-25	TN	BLACKBURN, MARSHA	governor	yes	P025	5300.00		state file, December 2026
+2026-06-25	TN	BLACKBURN, MARSHA	governor	yes	P048	5300.00		state file, December 2026
+2026-06-25	TN	BLACKBURN, MARSHA	governor	yes	P048	5300.00		state file, December 2026
+2026-06-27	TN	BLACKBURN, MARSHA	governor	yes	P008	5300.00		state file, December 2026
+2026-06-29	IL	Friends of Sue Rezin	legislature	yes	P028	2000.00	6645231	state file, December 2026
+2026-06-29	WA	William Dreher (Will Dreher)	legislature	yes	P070	1200.00	21279021	state file, December 2026
+2026-06-29	WA	William Dreher (Will Dreher)	legislature	yes	P070	1200.00	21279022	state file, December 2026
+2026-06-30	CA	Becerra for Governor 2026	governor	yes	P009	39200.00	6359582	state file, December 2026
+2026-07-01	NY	Andrew Gounardes for State Senate 2026	legislature	yes	P072	250.00	12785788Cont	state file, December 2026
+2026-07-01	TN	BLACKBURN, MARSHA	governor	yes	P008	5300.00		state file, December 2026
+2026-07-02	CA	Becerra for Governor 2026	governor	yes	P054	39200.00	6361903	state file, December 2026
+2026-07-02	IL	Friends for Anna Moeller	legislature	yes	P028	1000.00	6703052	state file, December 2026
+2026-07-02	IL	Friends for Anna Moeller	legislature	yes	P026	1000.00	6703053	state file, December 2026
+2026-07-03	CA	Becerra for Governor 2026	governor	yes	P026	39200.00	6361943	state file, December 2026
+2026-07-06	CA	Becerra for Governor 2026	governor	yes	P025	19900.00	6366833	state file, December 2026
+2026-07-06	MD	Moore, Wes For Maryland	governor	yes	P028	6000.00	4812413	state file, December 2026
+2026-07-07	MD	Moore, Wes For Maryland	governor	yes	P019	6000.00	4805040	state file, December 2026
+2026-07-08	CA	Becerra for Governor 2026	governor	yes	P023	25000.00	6366848	state file, December 2026
+2026-07-08	CA	Becerra for Governor 2026	governor	yes	P023	14200.00	6366849	state file, December 2026
+2026-07-10	CA	Becerra for Governor 2026	governor	yes	P028	39200.00	6366856	state file, December 2026
+2026-07-10	CA	California YIMBY Victory Fund	other PAC	no	P018	79.00	IDT1970	state file, December 2026
+2026-07-10	IL	Daniel Didech Campaign Committee	legislature	yes	P025	7300.00	6685778	state file, December 2026
+2026-07-10	IL	Daniel Didech Campaign Committee	legislature	yes	P023	7300.00	6685779	state file, December 2026
+2026-07-11	IL	Daniel Didech Campaign Committee	legislature	yes	P048	7300.00	6685780	state file, December 2026
+2026-07-13	CA	Becerra for Governor 2026	governor	yes	P025	19300.00	6373178	state file, December 2026
+2026-07-13	CA	Becerra for Governor 2026	governor	yes	P048	39200.00	6373179	state file, December 2026
+2026-07-13	CA	Becerra for Governor 2026	governor	yes	P011	19600.00	6374164	state file, December 2026
+2026-07-13	CA	Becerra for Governor 2026	governor	yes	P056	39200.00	6375525	state file, December 2026
+2026-07-13	IL	Daniel Didech Campaign Committee	legislature	yes	P056	7300.00	6685782	state file, December 2026
+2026-07-13	NC	EARLS FOR JUSTICE	state supreme court	yes	P070	6800.00	22903217	state file, December 2026
+2026-07-13	PA	FRIENDS OF SARA AGERTON	candidate, other state office	yes	P070	7500.00	contrib_2026.txt line 317734 slot 1	state file, December 2026
+2026-07-14	CA	Becerra for Governor 2026	governor	yes	P011	19600.00	6374165	state file, December 2026
+2026-07-15	MN	Klobuchar, Amy Gov Committee	governor	yes	P061	4000.00		state file, December 2026
+2026-07-16	CA	Becerra for Governor 2026	governor	yes	P051	5000.00	6374178	state file, December 2026
+2026-07-22	IL	Committee to Elect Meg Loughran Cappel	legislature	yes	P028	1000.00	6695692	state file, December 2026
+2026-07-22	IL	Committee to Elect Meg Loughran Cappel	legislature	yes	P026	1000.00	6695693	state file, December 2026
+2026-07-22	IL	Raoul for Illinois	attorney general	yes	P026	2500.00	6704090	state file, December 2026
+2026-07-22	IL	Raoul for Illinois	attorney general	yes	P028	2500.00	6704163	state file, December 2026
+2026-07-23	GA	Keisha for Governor	governor	yes	P070	7500.00	443664	state file, December 2026
+2026-07-23	PA	FRIEND OF EILEEN ALBILLAR	candidate, other state office	yes	P070	7500.00	contrib_2026.txt line 786940 slot 1	state file, December 2026
+2026-07-24	MA	Abundant Housing Massachusetts Independent Expenditure Political Action Committee	other PAC	no	P056	100000.00	18392570	state file, December 2026
+2026-07-25	IL	Friends for Jennifer	legislature	yes	P048	7300.00	6679654	state file, December 2026
+2026-07-25	IL	Friends for Jennifer	legislature	yes	P025	7300.00	6679656	state file, December 2026
+2026-07-25	IL	Friends for Jennifer	legislature	yes	P023	7300.00	6679657	state file, December 2026
+2026-07-26	CA	Katherine Koehlmoos for State Senate 2028	legislature	yes	P073	5900.00	P1-3	state file, December 2026
+2026-07-26	IL	Friends for Jennifer	legislature	yes	P056	7300.00	6679659	state file, December 2026
+2026-07-26	MN	Subrahmanian, Dr. Krishnan Senate Committee	legislature	yes	P074	500.00		state file, December 2026
+2026-07-27	MA	Azeem Committee	legislature	yes	P048	1000.00	18439265	state file, December 2026
+2026-07-27	MA	Azeem Committee	legislature	yes	P056	1000.00	18439267	state file, December 2026
+2026-07-27	MA	Azeem Committee	legislature	yes	P054	1000.00	18439268	state file, December 2026
+2026-07-31	IL	Friends of Bob Morgan	legislature	yes	P026	1000.00	6687744	state file, December 2026
+2026-07-31	IL	Friends of Bob Morgan	legislature	yes	P028	1000.00	6687811	state file, December 2026
+2026-08-03	MA	Azeem Committee	legislature	yes	P064	1000.00	18445388	state file, December 2026
+2026-08-05	IL	Daniel Didech Campaign Committee	legislature	yes	P061	7300.00	6685794	state file, December 2026
+2026-08-05	IL	Daniel Didech Campaign Committee	legislature	yes	P011	3100.00	6685795	state file, December 2026
+2026-08-07	MA	Healey Committee	governor	yes	P051	1000.00	18392440	state file, December 2026
+2026-08-07	MA	Healey Committee	governor	yes	P028	1000.00	18392487	state file, December 2026
+2026-08-07	MA	Healey Committee	governor	yes	P075	1000.00	18392489	state file, December 2026
+2026-08-08	AZ	Katie Hobbs Victory Fund	joint fund	no	P076	1000.00		state file, December 2026
+2026-08-10	CA	California YIMBY Victory Fund	other PAC	no	P018	79.00	IDT2017	state file, December 2026
+2026-08-10	MA	Democratic State Committee	party	no	P026	5000.00	18435414	state file, December 2026
+2026-08-10	MA	Democratic State Committee	party	no	P051	5000.00	18435418	state file, December 2026
+2026-08-10	MA	Democratic State Committee	party	no	P075	5000.00	18435420	state file, December 2026
+2026-08-10	MA	Democratic State Committee	party	no	P028	5000.00	18435425	state file, December 2026
+2026-08-10	MA	Democratic State Committee	party	no	P061	5000.00	18435433	state file, December 2026
+2026-08-10	MA	Driscoll Committee	other statewide office	yes	P061	1000.00	18516699	state file, December 2026
+2026-08-10	MA	Driscoll Committee	other statewide office	yes	P075	1000.00	18516706	state file, December 2026
+2026-08-10	MA	Driscoll Committee	other statewide office	yes	P051	1000.00	18516713	state file, December 2026
+2026-08-10	MA	Driscoll Committee	other statewide office	yes	P028	1000.00	18516733	state file, December 2026
+2026-08-10	MA	Driscoll Committee	other statewide office	yes	P026	1000.00	18516734	state file, December 2026
+2026-08-10	MA	Healey Committee	governor	yes	P026	1000.00	18397890	state file, December 2026
+2026-08-10	MA	Healey Committee	governor	yes	P061	1000.00	18397898	state file, December 2026
+2026-08-11	AZ	Katie Hobbs Victory Fund	joint fund	no	P077	19500.00		state file, December 2026
+2026-08-11	PA	Shapiro for Pennsylvania	governor	yes	P061	25000.00	contrib_2026.txt line 719155 slot 1	state file, December 2026
+2026-08-12	GA	Keisha for Governor	governor	yes	P023	8400.00	702778	state file, December 2026
+2026-08-12	IL	Daniel Didech Campaign Committee	legislature	yes	P019	7300.00	6685802	state file, December 2026
+2026-08-12	MA	Brownsberger Committee	legislature	yes	P032	642.85	18404775	state file, December 2026
+2026-08-12	MA	Brownsberger Committee	legislature	yes	P061	1000.00	18404776	state file, December 2026
+2026-08-12	MA	Brownsberger Committee	legislature	yes	P062	642.85	18404777	state file, December 2026
+2026-08-12	MA	Brownsberger Committee	legislature	yes	P026	1000.00	18404799	state file, December 2026
+2026-08-12	MA	Brownsberger Committee	legislature	yes	P025	642.85	18404804	state file, December 2026
+2026-08-12	MA	Brownsberger Committee	legislature	yes	P075	1000.00	18404806	state file, December 2026
+2026-08-12	MA	Brownsberger Committee	legislature	yes	P008	1000.00	18404812	state file, December 2026
+2026-08-12	MA	Collins Committee	legislature	yes	P062	642.85	18459641	state file, December 2026
+2026-08-12	MA	Collins Committee	legislature	yes	P025	642.85	18459645	state file, December 2026
+2026-08-12	MA	Collins Committee	legislature	yes	P075	1000.00	18459646	state file, December 2026
+2026-08-12	MA	Collins Committee	legislature	yes	P061	1000.00	18459647	state file, December 2026
+2026-08-12	MA	Collins Committee	legislature	yes	P026	1000.00	18459649	state file, December 2026
+2026-08-12	MA	Collins Committee	legislature	yes	P032	642.85	18459650	state file, December 2026
+2026-08-12	MA	Committee for a Democratic Senate Pol Action Comm.	caucus fund or leadership PAC	no	P008	500.00	18404246	state file, December 2026
+2026-08-12	MA	Committee for a Democratic Senate Pol Action Comm.	caucus fund or leadership PAC	no	P075	500.00	18404247	state file, December 2026
+2026-08-12	MA	Committee for a Democratic Senate Pol Action Comm.	caucus fund or leadership PAC	no	P026	500.00	18404248	state file, December 2026
+2026-08-12	MA	Committee for a Democratic Senate Pol Action Comm.	caucus fund or leadership PAC	no	P023	500.00	18404249	state file, December 2026
+2026-08-12	MA	Committee for a Democratic Senate Pol Action Comm.	caucus fund or leadership PAC	no	P032	500.00	18404250	state file, December 2026
+2026-08-12	MA	Committee for a Democratic Senate Pol Action Comm.	caucus fund or leadership PAC	no	P061	500.00	18404251	state file, December 2026
+2026-08-12	MA	Committee for a Democratic Senate Pol Action Comm.	caucus fund or leadership PAC	no	P025	500.00	18404252	state file, December 2026
+2026-08-12	MA	Committee for a Democratic Senate Pol Action Comm.	caucus fund or leadership PAC	no	P070	500.00	18404253	state file, December 2026
+2026-08-12	MA	Committee for a Democratic Senate Pol Action Comm.	caucus fund or leadership PAC	no	P078	500.00	18404254	state file, December 2026
+2026-08-12	MA	Committee for a Democratic Senate Pol Action Comm.	caucus fund or leadership PAC	no	P062	500.00	18404255	state file, December 2026
+2026-08-12	MA	Cusack Committee	legislature	yes	P008	1000.00	18404344	state file, December 2026
+2026-08-12	MA	Cusack Committee	legislature	yes	P061	1000.00	18404345	state file, December 2026
+2026-08-12	MA	Cusack Committee	legislature	yes	P032	642.85	18404346	state file, December 2026
+2026-08-12	MA	Cusack Committee	legislature	yes	P025	642.85	18404347	state file, December 2026
+2026-08-12	MA	Cusack Committee	legislature	yes	P062	642.85	18404348	state file, December 2026
+2026-08-12	MA	Cusack Committee	legislature	yes	P075	1000.00	18404349	state file, December 2026
+2026-08-12	MA	Cusack Committee	legislature	yes	P026	1000.00	18404350	state file, December 2026
+2026-08-12	MA	Finegold Committee	legislature	yes	P026	1000.00	18404228	state file, December 2026
+2026-08-12	MA	Finegold Committee	legislature	yes	P061	1000.00	18404229	state file, December 2026
+2026-08-12	MA	Finegold Committee	legislature	yes	P008	1000.00	18404230	state file, December 2026
+2026-08-12	MA	Finegold Committee	legislature	yes	P075	1000.00	18404231	state file, December 2026
+2026-08-12	MA	Finegold Committee	legislature	yes	P070	1000.00	18404232	state file, December 2026
+2026-08-12	MA	Finegold Committee	legislature	yes	P062	642.86	18404233	state file, December 2026
+2026-08-12	MA	Finegold Committee	legislature	yes	P025	642.86	18404234	state file, December 2026
+2026-08-12	MA	Finegold Committee	legislature	yes	P078	1000.00	18404235	state file, December 2026
+2026-08-12	MA	Finegold Committee	legislature	yes	P023	1000.00	18404236	state file, December 2026
+2026-08-12	MA	Finegold Committee	legislature	yes	P032	642.86	18404237	state file, December 2026
+2026-08-12	MA	House Victory Fund Political Action Committee	caucus fund or leadership PAC	no	P026	500.00	18472220	state file, December 2026
+2026-08-12	MA	House Victory Fund Political Action Committee	caucus fund or leadership PAC	no	P078	500.00	18472221	state file, December 2026
+2026-08-12	MA	House Victory Fund Political Action Committee	caucus fund or leadership PAC	no	P070	500.00	18472222	state file, December 2026
+2026-08-12	MA	House Victory Fund Political Action Committee	caucus fund or leadership PAC	no	P061	500.00	18472223	state file, December 2026
+2026-08-12	MA	House Victory Fund Political Action Committee	caucus fund or leadership PAC	no	P008	500.00	18472224	state file, December 2026
+2026-08-12	MA	House Victory Fund Political Action Committee	caucus fund or leadership PAC	no	P062	500.00	18472225	state file, December 2026
+2026-08-12	MA	House Victory Fund Political Action Committee	caucus fund or leadership PAC	no	P025	500.00	18472226	state file, December 2026
+2026-08-12	MA	House Victory Fund Political Action Committee	caucus fund or leadership PAC	no	P023	500.00	18472227	state file, December 2026
+2026-08-12	MA	House Victory Fund Political Action Committee	caucus fund or leadership PAC	no	P032	500.00	18472228	state file, December 2026
+2026-08-12	MA	House Victory Fund Political Action Committee	caucus fund or leadership PAC	no	P075	500.00	18472229	state file, December 2026
+2026-08-12	MA	Lawn Committee	legislature	yes	P032	642.86	18432877	state file, December 2026
+2026-08-12	MA	Lawn Committee	legislature	yes	P026	1000.00	18432878	state file, December 2026
+2026-08-12	MA	Lawn Committee	legislature	yes	P061	1000.00	18432880	state file, December 2026
+2026-08-12	MA	Lawn Committee	legislature	yes	P075	1000.00	18432881	state file, December 2026
+2026-08-12	MA	Lawn Committee	legislature	yes	P025	642.86	18432882	state file, December 2026
+2026-08-12	MA	Lawn Committee	legislature	yes	P062	642.86	18432884	state file, December 2026
+2026-08-12	MA	Mariano Committee	legislature	yes	P075	1000.00	18404270	state file, December 2026
+2026-08-12	MA	Mariano Committee	legislature	yes	P032	642.86	18404271	state file, December 2026
+2026-08-12	MA	Mariano Committee	legislature	yes	P061	1000.00	18404272	state file, December 2026
+2026-08-12	MA	Mariano Committee	legislature	yes	P078	1000.00	18404273	state file, December 2026
+2026-08-12	MA	Mariano Committee	legislature	yes	P070	1000.00	18404274	state file, December 2026
+2026-08-12	MA	Mariano Committee	legislature	yes	P025	642.86	18404275	state file, December 2026
+2026-08-12	MA	Mariano Committee	legislature	yes	P008	1000.00	18404276	state file, December 2026
+2026-08-12	MA	Mariano Committee	legislature	yes	P023	1000.00	18404277	state file, December 2026
+2026-08-12	MA	Mariano Committee	legislature	yes	P062	642.86	18404278	state file, December 2026
+2026-08-12	MA	Mariano Committee	legislature	yes	P026	1000.00	18404279	state file, December 2026
+2026-08-12	MA	Michlewitz Committee	legislature	yes	P026	1000.00	18438331	state file, December 2026
+2026-08-12	MA	Michlewitz Committee	legislature	yes	P070	1000.00	18438332	state file, December 2026
+2026-08-12	MA	Michlewitz Committee	legislature	yes	P032	642.86	18438333	state file, December 2026
+2026-08-12	MA	Michlewitz Committee	legislature	yes	P025	642.86	18438334	state file, December 2026
+2026-08-12	MA	Michlewitz Committee	legislature	yes	P078	1000.00	18438335	state file, December 2026
+2026-08-12	MA	Michlewitz Committee	legislature	yes	P061	1000.00	18438336	state file, December 2026
+2026-08-12	MA	Michlewitz Committee	legislature	yes	P075	1000.00	18438337	state file, December 2026
+2026-08-12	MA	Michlewitz Committee	legislature	yes	P023	1000.00	18438338	state file, December 2026
+2026-08-12	MA	Michlewitz Committee	legislature	yes	P062	642.86	18438339	state file, December 2026
+2026-08-12	MA	Michlewitz Committee	legislature	yes	P008	1000.00	18438340	state file, December 2026
+2026-08-12	MA	Rush Committee	legislature	yes	P026	1000.00	18404133	state file, December 2026
+2026-08-12	MA	Rush Committee	legislature	yes	P075	1000.00	18404137	state file, December 2026
+2026-08-12	MA	Rush Committee	legislature	yes	P025	642.85	18404140	state file, December 2026
+2026-08-12	MA	Rush Committee	legislature	yes	P062	642.85	18404141	state file, December 2026
+2026-08-12	MA	Rush Committee	legislature	yes	P032	642.85	18404142	state file, December 2026
+2026-08-12	MA	Rush Committee	legislature	yes	P008	1000.00	18404143	state file, December 2026
+2026-08-12	MA	Rush Committee	legislature	yes	P061	1000.00	18404144	state file, December 2026
+2026-08-12	MA	Spilka Committee	legislature	yes	P026	1000.00	18404032	state file, December 2026
+2026-08-12	MA	Spilka Committee	legislature	yes	P070	1000.00	18404033	state file, December 2026
+2026-08-12	MA	Spilka Committee	legislature	yes	P032	642.86	18404034	state file, December 2026
+2026-08-12	MA	Spilka Committee	legislature	yes	P062	642.86	18404035	state file, December 2026
+2026-08-12	MA	Spilka Committee	legislature	yes	P061	1000.00	18404036	state file, December 2026
+2026-08-12	MA	Spilka Committee	legislature	yes	P025	642.86	18404037	state file, December 2026
+2026-08-12	MA	Spilka Committee	legislature	yes	P023	1000.00	18404039	state file, December 2026
+2026-08-12	MA	Spilka Committee	legislature	yes	P008	1000.00	18404040	state file, December 2026
+2026-08-12	MA	Spilka Committee	legislature	yes	P078	1000.00	18404041	state file, December 2026
+2026-08-12	MA	Spilka Committee	legislature	yes	P075	1000.00	18404042	state file, December 2026
+2026-08-14	PA	Shapiro for Pennsylvania	governor	yes	P079	25000.00	contrib_2026.txt line 717116 slot 1	state file, December 2026
+2026-08-15	PA	Shapiro for Pennsylvania	governor	yes	P026	25000.00	contrib_2026.txt line 231894 slot 1	state file, December 2026
+2026-08-17	MD	Post, Matt Friends of	legislature	yes	P058	6000.00	4860591	state file, December 2026
+2026-08-17	PA	Shapiro for Pennsylvania	governor	yes	P019	25000.00	contrib_2026.txt line 224772 slot 1	state file, December 2026
+2026-08-17	TX	#PROJECTREDTX	other PAC	no	P080	25000.00	153299759	state file, December 2026
+2026-08-18	MA	Finn Committee	legislature	yes	P062	642.86	18425571	state file, December 2026
+2026-08-18	MA	Finn Committee	legislature	yes	P025	642.86	18425572	state file, December 2026
+2026-08-18	MA	Finn Committee	legislature	yes	P075	1000.00	18425573	state file, December 2026
+2026-08-18	MA	Finn Committee	legislature	yes	P061	1000.00	18425574	state file, December 2026
+2026-08-18	MA	Finn Committee	legislature	yes	P026	1000.00	18425575	state file, December 2026
+2026-08-18	MA	Finn Committee	legislature	yes	P032	642.86	18425576	state file, December 2026
+2026-08-18	MA	Finn Committee	legislature	yes	P008	1000.00	18425577	state file, December 2026
+2026-08-19	MA	Brownsberger Committee	legislature	yes	P028	1000.00	18427664	state file, December 2026
+2026-08-19	MA	Collins Committee	legislature	yes	P028	1000.00	18433384	state file, December 2026
+2026-08-19	MA	Committee for a Democratic Senate Pol Action Comm.	caucus fund or leadership PAC	no	P028	500.00	18427307	state file, December 2026
+2026-08-19	MA	Cusack Committee	legislature	yes	P028	1000.00	18427210	state file, December 2026
+2026-08-19	MA	Finegold Committee	legislature	yes	P028	1000.00	18428862	state file, December 2026
+2026-08-19	MA	House Victory Fund Political Action Committee	caucus fund or leadership PAC	no	P028	500.00	18472231	state file, December 2026
+2026-08-19	MA	Lawn Committee	legislature	yes	P028	1000.00	18609845	state file, December 2026
+2026-08-19	MA	Mariano Committee	legislature	yes	P028	1000.00	18427357	state file, December 2026
+2026-08-19	MA	Michlewitz Committee	legislature	yes	P028	1000.00	18556293	state file, December 2026
+2026-08-19	MA	Rush Committee	legislature	yes	P028	1000.00	18427915	state file, December 2026
+2026-08-19	MA	Spilka Committee	legislature	yes	P028	1000.00	18428857	state file, December 2026
+2026-08-21	CO	PHIL WEISER FOR COLORADO	governor	yes	P081	1400.00	7531435	state file, December 2026
+2026-08-21	CO	PHIL WEISER FOR COLORADO	governor	yes	P019	1450.00	7531823	state file, December 2026
+2026-08-21	CO	PHIL WEISER FOR COLORADO	governor	yes	P062	1400.00	7532307	state file, December 2026
+2026-08-21	CO	PHIL WEISER FOR COLORADO	governor	yes	P023	1450.00	7532535	state file, December 2026
+2026-08-21	MA	Moore Committee	legislature	yes	P062	642.86	18436212	state file, December 2026
+2026-08-21	MA	Moore Committee	legislature	yes	P025	642.86	18436213	state file, December 2026
+2026-08-21	MA	Moore Committee	legislature	yes	P075	1000.00	18436214	state file, December 2026
+2026-08-21	MA	Moore Committee	legislature	yes	P061	1000.00	18436215	state file, December 2026
+2026-08-21	MA	Moore Committee	legislature	yes	P026	1000.00	18436216	state file, December 2026
+2026-08-21	MA	Moore Committee	legislature	yes	P032	642.86	18436217	state file, December 2026
+2026-08-22	CO	PHIL WEISER FOR COLORADO	governor	yes	P079	1400.00	7530166	state file, December 2026
+2026-08-22	CO	PHIL WEISER FOR COLORADO	governor	yes	P061	1450.00	7530495	state file, December 2026
+2026-08-22	CO	PHIL WEISER FOR COLORADO	governor	yes	P011	1450.00	7532593	state file, December 2026
+2026-08-22	CO	PHIL WEISER FOR COLORADO	governor	yes	P082	1400.00	7534125	state file, December 2026
+2026-08-26	CO	PHIL WEISER FOR COLORADO	governor	yes	P071	1400.00	7531053	state file, December 2026
+2026-08-26	CO	PHIL WEISER FOR COLORADO	governor	yes	P052	1450.00	7531188	state file, December 2026
+2026-08-26	CO	PHIL WEISER FOR COLORADO	governor	yes	P025	1400.00	7532369	state file, December 2026
+2026-08-26	CO	PHIL WEISER FOR COLORADO	governor	yes	P083	1450.00	7533408	state file, December 2026
+2026-08-26	MA	Farley-Bouvier Committee	legislature	yes	P062	642.86	18440950	state file, December 2026
+2026-08-26	MA	Farley-Bouvier Committee	legislature	yes	P025	642.86	18440951	state file, December 2026
+2026-08-26	MA	Farley-Bouvier Committee	legislature	yes	P075	1000.00	18440952	state file, December 2026
+2026-08-26	MA	Farley-Bouvier Committee	legislature	yes	P061	1000.00	18440953	state file, December 2026
+2026-08-26	MA	Farley-Bouvier Committee	legislature	yes	P026	1000.00	18440954	state file, December 2026
+2026-08-26	MA	Farley-Bouvier Committee	legislature	yes	P032	642.86	18440955	state file, December 2026
+2026-08-26	MA	Farley-Bouvier Committee	legislature	yes	P028	1000.00	18458951	state file, December 2026
+2026-08-26	MA	Moore Committee	legislature	yes	P028	1000.00	18445280	state file, December 2026
+2026-08-27	CO	PHIL WEISER FOR COLORADO	governor	yes	P075	1450.00	7531525	state file, December 2026
+2026-08-28	CO	PHIL WEISER FOR COLORADO	governor	yes	P008	1400.00	7530582	state file, December 2026
+2026-08-29	IL	Friends for Jennifer	legislature	yes	P019	7300.00	6679669	state file, December 2026
+2026-08-29	IL	Friends for Jennifer	legislature	yes	P011	3100.00	6679670	state file, December 2026
+2026-08-29	IL	Friends for Jennifer	legislature	yes	P061	7300.00	6679671	state file, December 2026
+2026-08-29	WA	William Dreher (Will Dreher)	legislature	yes	P026	1200.00	21553661	state file, December 2026
+2026-09-01	RI	KEITH HOFFMANN	attorney general	yes	P056	2000.00	1096205	state file, December 2026
+2026-09-02	MA	Brownsberger Committee	legislature	yes	P052	312.50	18458583	state file, December 2026
+2026-09-02	MA	Collins Committee	legislature	yes	P052	312.50	18528049	state file, December 2026
+2026-09-02	MA	Committee for a Democratic Senate Pol Action Comm.	caucus fund or leadership PAC	no	P052	312.50	18454120	state file, December 2026
+2026-09-02	MA	Cusack Committee	legislature	yes	P052	312.50	18453117	state file, December 2026
+2026-09-02	MA	Finegold Committee	legislature	yes	P052	312.50	18452874	state file, December 2026
+2026-09-02	MA	House Victory Fund Political Action Committee	caucus fund or leadership PAC	no	P052	312.50	18559491	state file, December 2026
+2026-09-02	MA	Lawn Committee	legislature	yes	P052	312.50	18609905	state file, December 2026
+2026-09-02	MA	Mariano Committee	legislature	yes	P052	312.50	18454128	state file, December 2026
+2026-09-02	MA	Michlewitz Committee	legislature	yes	P052	312.50	18556375	state file, December 2026
+2026-09-02	MA	Rush Committee	legislature	yes	P052	312.50	18456515	state file, December 2026
+2026-09-02	MA	Spilka Committee	legislature	yes	P052	312.50	18456609	state file, December 2026
+2026-09-03	CO	PHIL WEISER FOR COLORADO	governor	yes	P048	600.00	7563017	state file, December 2026
+2026-09-03	CO	PHIL WEISER FOR COLORADO	governor	yes	P032	1450.00	7563223	state file, December 2026
+2026-09-03	CO	PHIL WEISER FOR COLORADO	governor	yes	P058	1400.00	7563471	state file, December 2026
+2026-09-05	CA	Ben Allen for Insurance Commissioner 2026	other statewide office	yes	P023	9800.00	INC2147	state file, December 2026
+2026-09-07	TN	BLACKBURN, MARSHA	governor	yes	P080	5300.00		state file, December 2026
+2026-09-08	MA	Finn Committee	legislature	yes	P052	312.50	18468267	state file, December 2026
+2026-09-08	MA	Finn Committee	legislature	yes	P028	1000.00	18468269	state file, December 2026
+2026-09-09	MA	Committee for a Democratic Senate Pol Action Comm.	caucus fund or leadership PAC	no	P064	500.00	18471511	state file, December 2026
+2026-09-09	MA	Democratic State Committee	party	no	P019	5000.00	18546041	state file, December 2026
+2026-09-10	CA	California YIMBY Victory Fund	other PAC	no	P018	79.00	IDT2055	state file, December 2026
+2026-09-10	MA	Brownsberger Committee	legislature	yes	P064	1000.00	18471422	state file, December 2026
+2026-09-10	MA	Cusack Committee	legislature	yes	P064	1000.00	18471294	state file, December 2026
+2026-09-10	MA	Finegold Committee	legislature	yes	P064	1000.00	18475016	state file, December 2026
+2026-09-10	MA	House Victory Fund Political Action Committee	caucus fund or leadership PAC	no	P064	500.00	18559496	state file, December 2026
+2026-09-10	MA	Mariano Committee	legislature	yes	P064	1000.00	18471518	state file, December 2026
+2026-09-10	MA	Michlewitz Committee	legislature	yes	P064	1000.00	18556419	state file, December 2026
+2026-09-10	MA	Moore Committee	legislature	yes	P052	312.50	18549819	state file, December 2026
+2026-09-10	MA	Rush Committee	legislature	yes	P064	1000.00	18475251	state file, December 2026
+2026-09-10	MA	Spilka Committee	legislature	yes	P064	1000.00	18475245	state file, December 2026
+2026-09-11	MA	Healey Committee	governor	yes	P019	1000.00	18611554	state file, December 2026
+2026-09-13	AZ	Fontes for AZ	other statewide office	yes	P070	5500.00		state file, December 2026
+2026-09-13	AZ	Fontes for AZ	other statewide office	yes	P070	5500.00		state file, December 2026
+2026-09-13	CA	Becerra for Governor 2026	governor	yes	P058	15000.00	6425789	state file, December 2026
+2026-09-13	MI	Garlin Gilchrist for Michigan	other statewide office	yes	P070	5000.00	26-1612685	state file, December 2026
+2026-09-13	MI	Garlin Gilchrist for Michigan	other statewide office	yes	P070	5500.00	26-1612761	state file, December 2026
+2026-09-13	MI	Garlin Gilchrist for Michigan	other statewide office	yes	P070	-5500.00	26-1613362	state file, December 2026
+2026-09-13	MI	JOCELYN BENSON FOR GOVERNOR	governor	yes	P070	4000.00	26-2029206	state file, December 2026
+2026-09-14	CA	Becerra for Governor 2026	governor	yes	P084	1000.00	6426446	state file, December 2026
+2026-09-14	MA	Democratic State Committee	party	no	P009	5000.00	18546061	state file, December 2026
+2026-09-14	MA	Driscoll Committee	other statewide office	yes	P019	1000.00	18475212	state file, December 2026
+2026-09-14	MA	Driscoll Committee	other statewide office	yes	P009	1000.00	18475228	state file, December 2026
+2026-09-14	MA	Rodrigues Committee	legislature	yes	P052	312.50	18543554	state file, December 2026
+2026-09-14	MA	Rodrigues Committee	legislature	yes	P064	1000.00	18543561	state file, December 2026
+2026-09-15	GA	Committee to Elect Penny Brown Reynolds	other statewide office	yes	P070	8400.00	817182	state file, December 2026
+2026-09-16	MA	Brownsberger Committee	legislature	yes	P019	1000.00	18529457	state file, December 2026
+2026-09-16	MA	Collins Committee	legislature	yes	P019	1000.00	18518457	state file, December 2026
+2026-09-16	MA	Committee for a Democratic Senate Pol Action Comm.	caucus fund or leadership PAC	no	P057	500.00	18479023	state file, December 2026
+2026-09-16	MA	Committee for a Democratic Senate Pol Action Comm.	caucus fund or leadership PAC	no	P019	500.00	18479024	state file, December 2026
+2026-09-16	MA	Cusack Committee	legislature	yes	P019	1000.00	18479083	state file, December 2026
+2026-09-16	MA	Finegold Committee	legislature	yes	P019	1000.00	18479132	state file, December 2026
+2026-09-16	MA	Finegold Committee	legislature	yes	P057	1000.00	18479133	state file, December 2026
+2026-09-16	MA	Healey Committee	governor	yes	P009	1000.00	18529155	state file, December 2026
+2026-09-16	MA	House Victory Fund Political Action Committee	caucus fund or leadership PAC	no	P019	500.00	18559498	state file, December 2026
+2026-09-16	MA	House Victory Fund Political Action Committee	caucus fund or leadership PAC	no	P057	500.00	18559499	state file, December 2026
+2026-09-16	MA	Lawn Committee	legislature	yes	P019	1000.00	18609912	state file, December 2026
+2026-09-16	MA	Mariano Committee	legislature	yes	P057	1000.00	18479038	state file, December 2026
+2026-09-16	MA	Mariano Committee	legislature	yes	P019	1000.00	18479039	state file, December 2026
+2026-09-16	MA	Michlewitz Committee	legislature	yes	P057	1000.00	18556430	state file, December 2026
+2026-09-16	MA	Michlewitz Committee	legislature	yes	P019	1000.00	18556438	state file, December 2026
+2026-09-16	MA	Rush Committee	legislature	yes	P019	1000.00	18478887	state file, December 2026
+2026-09-16	MA	Spilka Committee	legislature	yes	P057	1000.00	18478880	state file, December 2026
+2026-09-16	MA	Spilka Committee	legislature	yes	P019	1000.00	18478881	state file, December 2026
+2026-09-17	MD	Miller, Aruna Friends of	other statewide office	yes	P028	6000.00	4923519	state file, December 2026
+2026-09-17	MD	Moore, Wes For Maryland	governor	yes	P056	6000.00	4944568	state file, December 2026
+2026-09-19	AZ	Dr. Amelia Gallitano for Arizona	candidate, other state office	yes	P070	5000.00		state file, December 2026
+2026-09-19	AZ	Elect Aaron Lieberman	legislature	yes	P070	5000.00		state file, December 2026
+2026-09-19	AZ	Vote Emilia Cortez Campaign	candidate, other state office	yes	P070	3000.00		state file, December 2026
+2026-09-20	MD	Moore, Wes For Maryland	governor	yes	P049	6000.00	4934461	state file, December 2026
+2026-09-20	MD	Moore, Wes For Maryland	governor	yes	P026	6000.00	4947698	state file, December 2026
+2026-09-20	MD	Post, Matt Friends of	legislature	yes	P056	6000.00	5016986	state file, December 2026
+2026-09-20	MD	Post, Matt Friends of	legislature	yes	P049	6000.00	5020002	state file, December 2026
+2026-09-21	MA	Democratic State Committee	party	no	P023	5000.00	18546144	state file, December 2026
+2026-09-21	MA	Driscoll Committee	other statewide office	yes	P023	1000.00	18514540	state file, December 2026
+2026-09-21	MA	Farley-Bouvier Committee	legislature	yes	P052	312.50	18514503	state file, December 2026
+2026-09-21	MA	Rodrigues Committee	legislature	yes	P062	642.86	18515616	state file, December 2026
+2026-09-21	MA	Rodrigues Committee	legislature	yes	P025	642.86	18515617	state file, December 2026
+2026-09-21	MA	Rodrigues Committee	legislature	yes	P075	1000.00	18515618	state file, December 2026
+2026-09-21	MA	Rodrigues Committee	legislature	yes	P061	1000.00	18515619	state file, December 2026
+2026-09-21	MA	Rodrigues Committee	legislature	yes	P026	1000.00	18515620	state file, December 2026
+2026-09-21	MA	Rodrigues Committee	legislature	yes	P032	642.86	18515632	state file, December 2026
+2026-09-21	MA	Rodrigues Committee	legislature	yes	P008	1000.00	18515633	state file, December 2026
+2026-09-21	MA	Rodrigues Committee	legislature	yes	P028	1000.00	18515657	state file, December 2026
+2026-09-22	AZ	Fontes for AZ	other statewide office	yes	P070	-5500.00		state file, December 2026
+2026-09-22	MA	Farley-Bouvier Committee	legislature	yes	P019	1000.00	18516041	state file, December 2026
+2026-09-22	NC	EARLS FOR JUSTICE	state supreme court	yes	P085	1000.00	22907445	state file, December 2026
+2026-09-22	TX	Anthropic PBC Political Action Committee - Texas	Anthropic's own Texas PAC	no	P086	500000.00	153253681	state file, December 2026
+2026-09-23	MA	Healey Committee	governor	yes	P023	1000.00	18570585	state file, December 2026
+2026-09-23	MD	Moore, Wes For Maryland	governor	yes	P008	4000.00	4930184	state file, December 2026
+2026-09-24	MD	Post, Matt Friends of	legislature	yes	P054	6000.00	5020003	state file, December 2026
+2026-09-24	MD	Post, Matt Friends of	legislature	yes	P048	6000.00	5020004	state file, December 2026
+2026-09-25	CA	CALIFORNIANS FOR RESPONSIBLE ARTIFICIAL INTELLIGENCE, SPONSORED BY ENCODE AI CORPORATION	other PAC	no	P032	9800.00	INC200	state file, December 2026
+2026-09-25	CA	CALIFORNIANS FOR RESPONSIBLE ARTIFICIAL INTELLIGENCE, SPONSORED BY ENCODE AI CORPORATION	other PAC	no	P075	9800.00	INC201	state file, December 2026
+2026-09-25	MD	Post, Matt Friends of	legislature	yes	P011	6000.00	5020006	state file, December 2026
+2026-09-28	AZ	Dr. Amelia Gallitano for Arizona	candidate, other state office	yes	P070	500.00		state file, December 2026
+2026-09-28	MA	Finn Committee	legislature	yes	P064	1000.00	18527809	state file, December 2026
+2026-09-28	MA	Finn Committee	legislature	yes	P019	1000.00	18527811	state file, December 2026
+2026-09-28	MI	Eli Savit for Attorney General	attorney general	yes	P070	2000.00	26-1622333	state file, December 2026
+2026-09-28	MI	Garlin Gilchrist for Michigan	other statewide office	yes	P070	3325.00	26-1946475	state file, December 2026
+2026-09-28	PA	FRIENDS OF SARA AGERTON	candidate, other state office	yes	P070	5000.00	contrib_2026.txt line 317737 slot 1	state file, December 2026
+2026-09-28	TX	Anthropic PBC Political Action Committee - Texas	Anthropic's own Texas PAC	no	P087	500000.00	156366862	state file, December 2026
+2026-10-01	TX	Anthropic PBC Political Action Committee - Texas	Anthropic's own Texas PAC	no	P088	5000.00	156366863	state file, December 2026
+2026-10-05	MA	Moore Committee	legislature	yes	P019	1000.00	18602611	state file, December 2026
+2026-10-06	TX	Burrows, Dustin R. (The Honorable)	legislature	yes	P080	100000.00	155541786	state file, December 2026
+2026-10-06	TX	Texans for Greg Abbott	governor	yes	P080	300000.00	155560102	state file, December 2026
+2026-10-07	NY	Catalina for New York	candidate, other state office	yes	P026	3000.00	20232009Cont	state file, December 2026
+2026-10-09	MI	MICHIGAN SENATE DEMOCRATIC FUND	caucus fund or leadership PAC	no	P018	192.31	26-2428895	state file, December 2026
+2026-10-10	CA	California YIMBY Victory Fund	other PAC	no	P018	79.00	IDT2119	state file, December 2026
+2026-10-10	NY	James for NY 2026	attorney general	yes	P056	9000.00	25845349Cont	state file, December 2026
+2026-10-10	NY	James for NY 2026	attorney general	yes	P048	9000.00	25845355Cont	state file, December 2026
+2026-10-12	NY	Catalina for New York	candidate, other state office	yes	P061	3000.00	20259559Cont	state file, December 2026
+2026-10-12	NY	James for NY 2026	attorney general	yes	P049	5000.00	25894422Cont	state file, December 2026
+2026-10-13	AZ	The PAC for America's Future - AZ	other PAC	no	P089	50.00		state file, December 2026
+2026-10-13	IL	People for Emanuel Chris Welch	legislature	yes	P048	75123.00	6685321	state file, December 2026
+2026-10-13	TX	The PAC for America's Future -TX	other PAC	no	P089	50.00	155119976	state file, December 2026
+2026-10-14	IL	Citizens for Castro	legislature	yes	P056	7300.00	6687718	state file, December 2026
+2026-10-14	IL	Friends of Don Harmon for State Senate	legislature	yes	P056	73000.00	6697620	state file, December 2026
+2026-10-15	CO	GIDDY UP PAC	other PAC	no	P011	725.00	7623725	state file, December 2026
+2026-10-15	IL	Friends of John Curran	legislature	yes	P028	13500.00	6703611	state file, December 2026
+2026-10-15	IL	Raoul for Illinois	attorney general	yes	P056	16500.00	6718161	state file, December 2026
+2026-10-15	MI	JOCELYN BENSON FOR GOVERNOR	governor	yes	P048	8325.00	26-2036617	state file, December 2026
+2026-10-15	NY	Catalina for New York	candidate, other state office	yes	P057	3000.00	20275697Cont	state file, December 2026
+2026-10-15	NY	Catalina for New York	candidate, other state office	yes	P023	3000.00	20284365Cont	state file, December 2026
+2026-10-15	NY	James for NY 2026	attorney general	yes	P023	9000.00	25894102Cont	state file, December 2026
+2026-10-15	TX	Anthropic PBC Political Action Committee - Texas	Anthropic's own Texas PAC	no	P090	1000.00	156366864	state file, December 2026
+2026-10-15	TX	Rosenthal, Jon E. (The Honorable)	legislature	yes	P091	25.00	155531245	state file, December 2026
+2026-10-16	MI	Garlin Gilchrist for Michigan	other statewide office	yes	P048	8325.00	26-1944541	state file, December 2026
+2026-10-16	MI	Garlin Gilchrist for Michigan	other statewide office	yes	P028	8325.00	26-1947907	state file, December 2026
+2026-10-16	MI	JOCELYN BENSON FOR GOVERNOR	governor	yes	P028	8325.00	26-2052176	state file, December 2026
+2026-10-16	NY	Catalina for New York	candidate, other state office	yes	P008	3000.00	20293819Cont	state file, December 2026
+2026-10-16	TX	Anthropic PBC Political Action Committee - Texas	Anthropic's own Texas PAC	no	P008	10000.00	156366865	state file, December 2026
+2026-10-16	TX	Anthropic PBC Political Action Committee - Texas	Anthropic's own Texas PAC	no	P064	5000.00	156366866	state file, December 2026
+2026-10-16	WA	KENNEDY FUND	caucus fund or leadership PAC	no	P028	7300.00	21737401	state file, December 2026
+2026-10-17	MI	Garlin Gilchrist for Michigan	other statewide office	yes	P056	8325.00	26-1944427	state file, December 2026
+2026-10-17	TN	CAM PAC	caucus fund or leadership PAC	no	P092	10000.00		state file, December 2026
+2026-10-19	WA	KENNEDY FUND	caucus fund or leadership PAC	no	P056	2700.00	21741410	state file, December 2026
+2026-10-20	IL	Raoul for Illinois	attorney general	yes	P028	20000.00	6719226	state file, December 2026
+2026-10-20	NY	Catalina for New York	candidate, other state office	yes	P048	3000.00	20310226Cont	state file, December 2026
+2026-10-21	CA	Rob Bonta for CA Attorney General 2026	attorney general	yes	P093	2500.00	IDT44278	state file, December 2026
+2026-10-21	MI	JOCELYN BENSON FOR GOVERNOR	governor	yes	P056	8325.00	26-2939097	state file, December 2026
+2026-10-21	NM	Brian Egolf Speaker Fund	caucus fund or leadership PAC	no	P056	6200.00	3241147	state file, December 2026
+2026-10-21	NM	Brian Egolf Speaker Fund	caucus fund or leadership PAC	no	P028	6200.00	3241148	state file, December 2026
+2026-10-23	WA	HARRY TRUMAN FUND	caucus fund or leadership PAC	no	P056	2700.00	21750322	state file, December 2026
+2026-10-23	WA	HARRY TRUMAN FUND	caucus fund or leadership PAC	no	P028	7300.00	21750323	state file, December 2026
+2026-10-25	NY	Catalina for New York	candidate, other state office	yes	P005	3000.00	20326231Cont	state file, December 2026
+2026-10-26	NY	Catalina for New York	candidate, other state office	yes	P028	3000.00	20334900Cont	state file, December 2026
+2026-10-26	TX	Anthropic PBC Political Action Committee - Texas	Anthropic's own Texas PAC	no	P094	1000.00	156385848	state file, December 2026
+2026-10-26	TX	Anthropic PBC Political Action Committee - Texas	Anthropic's own Texas PAC	no	P011	5000.00	156385849	state file, December 2026
+2026-10-26	WA	The Leadership Council	caucus fund or leadership PAC	no	P048	5000.00	21755467	state file, December 2026
+2026-10-27	NM	Democratic Party of New Mexico	party	no	P054	31000.00	3274886	state file, December 2026
+2026-10-30	WA	Evergreen Leadership Fund	caucus fund or leadership PAC	no	P048	5000.00	21814178	state file, December 2026
+2026-11-04	MA	Fiola Committee	legislature	yes	P026	1000.00	18661879	state file, December 2026
+2026-11-04	MA	Fiola Committee	legislature	yes	P028	1000.00	18661880	state file, December 2026
+2026-11-14	MA	Rodrigues Committee	legislature	yes	P019	1000.00	18675956	state file, December 2026
+2026-11-16	MA	Fiola Committee	legislature	yes	P075	1000.00	18662260	state file, December 2026
+2026-11-16	MA	Fiola Committee	legislature	yes	P048	1000.00	18662262	state file, December 2026
+2026-12-16	MA	Spilka Committee	legislature	yes	P025	1000.00	18725829	state file, December 30, 2026
