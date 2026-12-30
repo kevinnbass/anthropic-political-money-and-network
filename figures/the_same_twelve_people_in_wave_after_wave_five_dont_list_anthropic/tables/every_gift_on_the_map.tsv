@@ -1,0 +1,103 @@
+day	person	employer_as_printed	receiver	dollars	report
+2025-01-27	F	Anthropic	Manny Rutinel, 2025	6600	1886793
+2025-01-27	J	Jane Street	Manny Rutinel, 2025	6600	1886793
+2025-01-28	C	Anthropic	Manny Rutinel, 2025	500	1886793
+2025-01-28	H	Model Evaluation Threat Research	Manny Rutinel, 2025	6600	1886793
+2025-01-29	C	Anthropic	Manny Rutinel, 2025	6100	1886793
+2025-10-20	B	Anthropic	Alex Bores	7000	1958064
+2025-10-20	C	Anthropic	Alex Bores	7000	1958064
+2025-10-20	D	Anthropic PBC	Alex Bores	7000	1958064
+2025-10-20	E	Anthropic	Alex Bores	7000	1958064
+2025-10-20	F	Anthropic	Alex Bores	7000	1958064
+2025-10-20	G	Anthropic	Alex Bores	7000	1958064
+2025-10-20	H	[the giver's own name]	Alex Bores	7000	1958064
+2025-10-20	I	XYZ Venture Capital	Alex Bores	7000	1958064
+2025-10-20	J	Jane Street	Alex Bores	7000	1958064
+2025-10-20	K	AI Futures Project	Alex Bores	7000	1958064
+2025-10-20	L	Google	Alex Bores	7000	1958064
+2025-10-22	B	Anthropic	Scott Wiener	7000	2045906
+2025-10-22	C	Anthropic	Scott Wiener	7000	2045906
+2025-10-22	D	Anthropic PBC	Scott Wiener	7000	2045906
+2025-10-22	F	Anthropic	Scott Wiener	7000	2045906
+2025-10-22	G	Anthropic	Scott Wiener	7000	2045906
+2025-10-22	H	Model Evaluation Threat Research	Scott Wiener	7000	2045906
+2025-10-22	I	Age Bold	Scott Wiener	7000	2045906
+2025-10-22	J	Jane Street	Scott Wiener	7000	2045906
+2025-10-22	K	AI Futures Project	Scott Wiener	7000	2045906
+2025-10-22	L	Google	Scott Wiener	7000	2045906
+2026-03-29	K	AI Futures Project	Manny Rutinel, March	3500	1966670
+2026-03-31	A	Anthropic	Manny Rutinel, March	3500	1966670
+2026-03-31	G	Anthropic	Manny Rutinel, March	3500	1966670
+2026-04-29	F	Anthropic	Amish Shah	3500	1989705
+2026-04-30	A	Anthropic	Amish Shah	3500	1989705
+2026-04-30	B	Anthropic	Amish Shah	3500	1989705
+2026-04-30	G	Anthropic	Amish Shah	3500	1989705
+2026-04-30	H	[the giver's own name]	Amish Shah	3500	1989705
+2026-04-30	K	AI Futures Project	Amish Shah	3500	1989705
+2026-04-30	L	Google	Amish Shah	3500	1989705
+2026-05-01	E	Anthropic	Amish Shah	3500	1989705
+2026-06-07	A	Anthropic	Manny Rutinel, June	3500	1985081
+2026-06-10	C	Anthropic	Celeste Maloy	3500	1993380
+2026-06-10	D	Anthropic PBC	Celeste Maloy	3500	1993380
+2026-06-18	E	Anthropic	Celeste Maloy	3500	1993380
+2026-06-18	G	Anthropic	Celeste Maloy	3500	1993380
+2026-06-18	H	Trajectory Labs (METR in 2025)	Celeste Maloy	3500	1993380
+2026-06-23	K	AI Futures Project	Celeste Maloy	3500	1993380
+2026-07-10	E	Anthropic	Didech, Gong-Gershowitz	7300	1025269
+2026-07-10	H	Trajectory Labs (METR in 2025)	Didech, Gong-Gershowitz	7300	1025269
+2026-07-11	C	Anthropic	Didech, Gong-Gershowitz	7300	1025269
+2026-07-13	A	Anthropic	Didech, Gong-Gershowitz	7300	1025269
+2026-07-14	I	Not Employed	Didech, Gong-Gershowitz	7300	1025269
+2026-07-22	A	Anthropic	Eric Chung	3500	2027394
+2026-07-22	J	Jane Street	Eric Chung	3500	2027394
+2026-07-23	B	Anthropic	Eric Chung	2500	2027394
+2026-07-23	F	Anthropic	Eric Chung	3500	2027394
+2026-07-23	H	Trajectory Labs (METR in 2025)	Eric Chung	3500	2027394
+2026-07-23	I	Not Employed	Eric Chung	3500	2027394
+2026-07-23	L	Google	Eric Chung	3500	2027394
+2026-07-24	E	Anthropic	Eric Chung	3500	2027394
+2026-07-25	C	Anthropic	Didech, Gong-Gershowitz	7300	1024240
+2026-07-25	E	Anthropic	Didech, Gong-Gershowitz	7300	1024240
+2026-07-25	H	Trajectory Labs (METR in 2025)	Didech, Gong-Gershowitz	7300	1024240
+2026-07-26	A	Anthropic	Didech, Gong-Gershowitz	7300	1024240
+2026-07-26	I	Not Employed	Didech, Gong-Gershowitz	7300	1024240
+2026-08-07	D	Anthropic PBC	Zinc Collective PAC	5000	2013337
+2026-08-08	B	Anthropic	Zinc Collective PAC	5000	2013337
+2026-08-08	I	Not Employed	Zinc Collective PAC	5000	2013337
+2026-08-09	C	Anthropic	Zinc Collective PAC	5000	2013337
+2026-08-10	A	Anthropic	Fish Family Freedom Fund	7000	2026722
+2026-08-10	D	Anthropic PBC	Fish Family Freedom Fund	7000	2026722
+2026-08-10	J	Jane Street	Fish Family Freedom Fund	7000	2026722
+2026-08-11	J	Jane Street	Zinc Collective PAC	5000	2013337
+2026-08-12	F	Anthropic	Didech, Gong-Gershowitz	7300	1025269
+2026-08-12	H	Trajectory Labs (METR in 2025)	Zinc Collective PAC	5000	2013337
+2026-08-12	L	Google	Zinc Collective PAC	2666.66	2013337
+2026-08-12	H	Trajectory Labs (METR in 2025)	Fish Family Freedom Fund	7000	2026722
+2026-08-13	A	Anthropic	Zinc Collective PAC	5000	2013337
+2026-08-13	B	Anthropic	Fish Family Freedom Fund	7000	2026722
+2026-08-14	I	Not Employed	Fish Family Freedom Fund	7000	2026722
+2026-08-21	A	Anthropic	Greg Casar	3500	2022695
+2026-08-21	B	Anthropic	Greg Casar	3500	2022695
+2026-08-21	D	Anthropic PBC	Greg Casar	3500	2022695
+2026-08-21	E	Anthropic	Greg Casar	3500	2022695
+2026-08-21	G	Anthropic	Greg Casar	3500	2022695
+2026-08-21	I	Not Employed	Greg Casar	3500	2022695
+2026-08-21	J	Jane Street	Greg Casar	3500	2022695
+2026-08-21	K	AI Futures Project	Greg Casar	3500	2022695
+2026-08-22	H	Trajectory Labs (METR in 2025)	Greg Casar	3500	2022695
+2026-08-22	L	Google	Greg Casar	3500	2022695
+2026-08-23	C	Anthropic	Greg Casar	3500	2022695
+2026-08-28	B	Anthropic	Frost, Vasquez, Cooke	10500	2023176+2027885+2027874
+2026-08-29	F	Anthropic	Didech, Gong-Gershowitz	7300	1024240
+2026-08-29	A	Anthropic	Frost, Vasquez, Cooke	10500	2023176+2027885+2027874
+2026-08-29	C	Anthropic	Frost, Vasquez, Cooke	10500	2023176+2027885+2027874
+2026-08-30	H	Trajectory Labs (METR in 2025)	Frost, Vasquez, Cooke	6000	2023176+2027885+2027874
+2026-09-01	I	Not Employed	Frost, Vasquez, Cooke	10500	2023176+2027885+2027874
+2026-09-01	A	Anthropic	Turek, Jackson, Schiff	10500	2027547+2026344+2026014
+2026-09-01	H	Trajectory Labs (METR in 2025)	Turek, Jackson, Schiff	10500	2027547+2026344+2026014
+2026-09-02	B	Anthropic	Turek, Jackson, Schiff	10500	2027547+2026344+2026014
+2026-09-02	I	Not Employed	Turek, Jackson, Schiff	10500	2027547+2026344+2026014
+2026-09-02	J	Jane Street	Turek, Jackson, Schiff	10500	2027547+2026344+2026014
+2026-09-03	D	Anthropic PBC	Frost, Vasquez, Cooke	10500	2023176+2027885+2027874
+2026-09-03	D	Anthropic PBC	Turek, Jackson, Schiff	10500	2027547+2026344+2026014
+2026-09-03	E	Anthropic	Turek, Jackson, Schiff	10500	2027547+2026344+2026014

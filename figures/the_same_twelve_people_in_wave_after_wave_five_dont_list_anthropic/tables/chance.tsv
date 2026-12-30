@@ -1,0 +1,29 @@
+variant	measure	seen	by_chance_mean	range_95	max_of_all_draws	p
+month lines gifts 3802 people 427 draws 2000	most clusters one person	11	7.4	6-10	12	0.0035
+month lines gifts 3802 people 427 draws 2000	people in 4+	18	8.8	5-12	15	0.0005
+month lines gifts 3802 people 427 draws 2000	5+	12	4.8	3-7	9	0.0005
+month lines gifts 3802 people 427 draws 2000	6+	10	2.7	1-5	6	0.0005
+month lines gifts 3802 people 427 draws 2000	8+	5	0.5	0-2	3	0.0005
+month lines gifts 3802 people 427 draws 2000	people in any	149	159.1	149-169	175	0.9775
+month lines gifts 3802 people 427 draws 2000	shared people summed over pairs	423	168.3	136-204	228	0.0005
+party lines gifts 3802 people 427 draws 2000	most clusters one person	11	6.9	5-9	11	0.0015
+party lines gifts 3802 people 427 draws 2000	people in 4+	18	8.8	6-12	15	0.0005
+party lines gifts 3802 people 427 draws 2000	5+	12	4.6	2-7	9	0.0005
+party lines gifts 3802 people 427 draws 2000	6+	10	2.2	0-4	6	0.0005
+party lines gifts 3802 people 427 draws 2000	8+	5	0.2	0-1	2	0.0005
+party lines gifts 3802 people 427 draws 2000	people in any	149	160.6	151-170	175	0.9980
+party lines gifts 3802 people 427 draws 2000	shared people summed over pairs	423	162.3	134-192	222	0.0005
+party noJ gifts 2969 people 364 draws 2000	most clusters one person	11	7.3	6-9	11	0.0030
+party noJ gifts 2969 people 364 draws 2000	people in 4+	17	9.1	6-13	15	0.0005
+party noJ gifts 2969 people 364 draws 2000	5+	11	4.7	2-7	10	0.0005
+party noJ gifts 2969 people 364 draws 2000	6+	9	2.6	1-5	6	0.0005
+party noJ gifts 2969 people 364 draws 2000	8+	4	0.4	0-2	3	0.0005
+party noJ gifts 2969 people 364 draws 2000	people in any	145	148.7	140-157	162	0.8441
+party noJ gifts 2969 people 364 draws 2000	shared people summed over pairs	394	171.7	143-204	236	0.0005
+party step gifts 4153 people 443 draws 1000	most clusters one person	11	6.9	5-9	11	0.0020
+party step gifts 4153 people 443 draws 1000	people in 4+	20	10.0	6-14	15	0.0010
+party step gifts 4153 people 443 draws 1000	5+	14	5.1	2-8	10	0.0010
+party step gifts 4153 people 443 draws 1000	6+	11	2.5	0-5	6	0.0010
+party step gifts 4153 people 443 draws 1000	8+	6	0.2	0-1	2	0.0010
+party step gifts 4153 people 443 draws 1000	people in any	160	171.6	162-182	187	0.9930
+party step gifts 4153 people 443 draws 1000	shared people summed over pairs	471	183.2	153-215	235	0.0010
