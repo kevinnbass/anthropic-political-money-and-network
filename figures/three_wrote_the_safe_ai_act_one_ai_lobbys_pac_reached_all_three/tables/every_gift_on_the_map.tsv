@@ -1,0 +1,51 @@
+day	person	employer_as_printed	receiver	dollars	report
+2025-08-15	Q	Machine Intelligence Research Institute	Don Beyer	2500	1919884
+2025-08-16	R	Machine Intelligence Research Institute	Don Beyer	2500	1919884
+2025-08-16	S	AI Lab Watch	Don Beyer	7000	1919884
+2025-10-25	P	Machine Intelligence Research Institute	Don Beyer	3500	1941937
+2025-11-07	T	Center for AI Safety Action Fund	Don Beyer	500	1941937
+2025-12-11	A	Anthropic	Don Beyer	7000	1941937
+2025-12-11	P	Machine Intelligence Research Institute	AI Policy Network's PAC	5000	1943945
+2025-12-11	Q	Machine Intelligence Research Institute	AI Policy Network's PAC	5000	1943945
+2025-12-11	R	Machine Intelligence Research Institute	AI Policy Network's PAC	5000	1943945
+2025-12-12	A	Anthropic	AI Policy Network's PAC	5000	1943945
+2025-12-15	F	Anthropic (MIT at Beyer)	AI Policy Network's PAC	5000	1943945
+2025-12-16	G	Anthropic	AI Policy Network's PAC	5000	1943945
+2026-01-05	U	AI Policy Network	AI Policy Network's PAC	5000	1949519
+2026-03-01	B	Anthropic	Don Beyer	7000	1964737
+2026-03-03	AA	own name	Don Beyer	7000	1964737
+2026-03-09	F	Anthropic (MIT at Beyer)	Don Beyer	7000	1964737
+2026-03-10	L	Anthropic	AI Policy Network's PAC	5000	1970381
+2026-05-03	C	Anthropic	Don Beyer	7000	1994264
+2026-05-16	D	Anthropic	Don Beyer	7000	1994264
+2026-06-01	E	Anthropic	Don Beyer	7000	1994264
+2026-06-10	AB	Myelin Strategy	Celeste Maloy	3500	1993380
+2026-06-10	F	Anthropic (MIT at Beyer)	Celeste Maloy	3500	1993380
+2026-06-10	G	Anthropic	Celeste Maloy	3500	1993380
+2026-06-10	I	Anthropic	Celeste Maloy	3500	1993380
+2026-06-17	AC	UC Berkeley	AI Policy Network's PAC	5000	2000570
+2026-06-18	D	Anthropic	Celeste Maloy	3500	1993380
+2026-06-18	H	Anthropic	Celeste Maloy	3500	1993380
+2026-06-18	J	Anthropic	Celeste Maloy	3500	1993380
+2026-06-18	K	Anthropic	Celeste Maloy	3500	1993380
+2026-06-18	L	Anthropic	Celeste Maloy	3500	1993380
+2026-06-18	M	Anthropic	Celeste Maloy	3500	1993380
+2026-06-18	N	Anthropic	Celeste Maloy	3500	1993380
+2026-06-18	P	Machine Intelligence Research Institute	Celeste Maloy	3500	1993380
+2026-06-18	U	AI Policy Network	Celeste Maloy	1000	1993380
+2026-06-18	V	Redwood Research	Celeste Maloy	3500	1993380
+2026-06-18	W	Trajectory Labs (METR in 2025)	Celeste Maloy	3500	1993380
+2026-06-18	Z	Longview Philanthropy	Celeste Maloy	1000	1993380
+2026-06-23	AC	UC Berkeley	Celeste Maloy	7000	1993380
+2026-06-23	AD	none (METR in May 2026)	Celeste Maloy	3500	1993380
+2026-06-23	AG	Tarbell Center for AI Journalism	Celeste Maloy	3500	1993380
+2026-06-23	X	AI Futures Project	Celeste Maloy	3500	1993380
+2026-06-30	B	Anthropic	AI Policy Network's PAC	5000	2000570
+2026-07-02	V	Redwood Research	AI Policy Network's PAC	5000	2006889
+2026-08-18	Y	Rethink Priorities	AI Policy Network's PAC	5000	2014565
+2026-09-03	W	Trajectory Labs (METR in 2025)	Celeste Maloy	2500	2023947
+2026-10-05	Y	Rethink Priorities	Celeste Maloy	3500	2035155
+2026-11-13	AF	none	Sara Jacobs's PAC	83000	2053516
+2026-11-13	O	Anthropic	Sara Jacobs's PAC	581000	2053516
+2026-11-13	W	Trajectory Labs (METR in 2025)	Sara Jacobs's PAC	83000	2053516
+2026-11-16	AE	Jane Street Capital	Sara Jacobs's PAC	83000	2053516
