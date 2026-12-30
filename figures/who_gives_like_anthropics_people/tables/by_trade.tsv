@@ -1,0 +1,134 @@
+trade	employer	people_who_gave_1000_or_more	politicians_and_funds	democrats	republicans	clusters	people_in_4_or_more	dollars	politicians_from_500_up
+AI	Anthropic	108	15	11	2	20	14	1084219	15
+AI	OpenAI	57	2	2	0	2	0	81000	2
+Big tech	Google	451	11	8	3	14	0	319606	16
+Big tech	Microsoft	238	7	7	0	12	0	125097	10
+Big tech	Meta	158	0	0	0	0	0	0	2
+Big tech	Amazon	214	1	1	0	1	0	7300	4
+Big tech	Apple	133	1	1	0	1	0	32000	3
+Big tech	Nvidia	70	0	0	0	0	0	0	2
+Big tech	Salesforce	46	0	0	0	0	0	0	0
+Big tech	Oracle	69	1	1	0	1	0	25500	1
+Big tech	Netflix	43	0	0	0	0	0	0	0
+Big tech	Palantir	48	1	1	0	1	0	16500	1
+Big tech	Stripe	18	0	0	0	0	0	0	0
+Banks	Goldman Sachs	133	2	1	1	2	0	52500	2
+Banks	JPMorgan Chase	168	2	1	1	4	0	42665	4
+Banks	Morgan Stanley	135	1	0	1	1	0	29573	1
+Banks	Bank of America	162	0	0	0	0	0	0	0
+Banks	Citi	63	0	0	0	0	0	0	0
+Banks	Wells Fargo	115	2	0	2	2	0	39400	2
+Banks	UBS	81	0	0	0	0	0	0	0
+Banks	Capital One	37	0	0	0	0	0	0	0
+Banks	Us Bancorp	3	0	0	0	0	0	0	0
+Private equity	Blackstone	196	8	1	7	9	0	231102	9
+Private equity	Apollo Global Management	180	9	2	7	10	1	178269	10
+Private equity	KKR	72	4	2	1	4	0	270000	4
+Private equity	Carlyle	23	0	0	0	0	0	0	0
+Private equity	Welsh Carson	28	5	1	4	8	11	164498	6
+Private equity	TPG	21	0	0	0	0	0	0	0
+Private equity	Bain Capital	37	0	0	0	0	0	0	0
+Private equity	Warburg Pincus	15	0	0	0	0	0	0	0
+Hedge funds and trading	Citadel	29	0	0	0	0	0	0	0
+Hedge funds and trading	Jane Street	52	1	1	0	1	0	18500	1
+Hedge funds and trading	Millennium Management	19	0	0	0	0	0	0	0
+Hedge funds and trading	Elliott Management	19	0	0	0	0	0	0	0
+Hedge funds and trading	Two Sigma	12	0	0	0	0	0	0	0
+Hedge funds and trading	Susquehanna International	11	0	0	0	0	0	0	0
+Hedge funds and trading	Point72	8	0	0	0	0	0	0	0
+Other money managers	Capital Group	115	6	2	4	8	0	247705	6
+Other money managers	Fidelity Investments	86	6	3	3	7	0	54500	8
+Other money managers	BlackRock	52	1	1	0	1	0	12500	1
+Other money managers	Robinhood	28	4	0	4	5	1	118951	5
+Other money managers	Edward Jones	55	2	0	2	2	0	37000	2
+Defense	Lockheed Martin	114	4	2	2	15	5	112000	4
+Defense	General Dynamics	56	5	1	4	7	3	68328	5
+Defense	RTX	55	0	0	0	0	0	0	0
+Defense	Northrop Grumman	41	1	1	0	1	0	9000	2
+Defense	Boeing	53	0	0	0	0	0	0	4
+Defense	L3Harris	21	2	2	0	2	0	28500	2
+Defense	General Atomics	25	0	0	0	0	0	0	0
+Defense	Leidos	37	6	3	3	6	3	39041	7
+Defense	Anduril	21	0	0	0	0	0	0	0
+Defense	Radiance Technologies	32	3	0	2	6	0	98428	6
+Defense	Bae Systems	29	2	1	1	2	0	13500	2
+Defense	Bell Textron	3	0	0	0	0	0	0	0
+Oil and power	NextEra Energy	97	6	1	5	12	5	150848	6
+Oil and power	Chevron	22	0	0	0	0	0	0	0
+Oil and power	ExxonMobil	26	0	0	0	0	0	0	0
+Oil and power	Koch	10	0	0	0	0	0	0	0
+Oil and power	Duke Energy	23	2	0	2	2	0	17041	2
+Oil and power	Southern Company	59	1	0	1	1	0	12184	1
+Oil and power	Exelon	30	2	2	0	2	0	20500	2
+Oil and power	Dominion Energy	27	1	1	0	1	0	8750	2
+Oil and power	Energy Transfer	20	0	0	0	0	0	0	2
+Oil and power	Constellation Energy	27	2	0	2	3	0	18623	3
+Drug makers	Pfizer	29	0	0	0	0	0	0	0
+Drug makers	Merck	12	0	0	0	0	0	0	0
+Drug makers	Eli Lilly	31	1	1	0	1	0	10000	1
+Drug makers	Amgen	24	1	1	0	1	0	13500	1
+Drug makers	Genentech	27	0	0	0	0	0	0	1
+Drug makers	Johnson And Johnson	25	0	0	0	0	0	0	0
+Doctors and hospitals	New York Cancer & Blood Specialists	47	9	1	7	18	21	280618	9
+Doctors and hospitals	Tennessee Oncology	9	0	0	0	0	0	0	1
+Doctors and hospitals	Texas Oncology	16	0	0	0	0	0	0	0
+Doctors and hospitals	HCA Healthcare	66	0	0	0	0	0	0	0
+Doctors and hospitals	UnitedHealth/Optum	101	2	1	1	5	0	157600	2
+Doctors and hospitals	Mayo Clinic	92	1	1	0	1	0	14500	1
+Doctors and hospitals	Kaiser Permanente	75	0	0	0	0	0	0	0
+Big law firms	WilmerHale	110	10	10	0	12	7	147750	11
+Big law firms	Kirkland & Ellis	214	3	3	0	6	0	388000	5
+Big law firms	Covington & Burling	115	2	2	0	4	0	44000	4
+Big law firms	Latham & Watkins	99	0	0	0	0	0	0	0
+Big law firms	Sullivan And Cromwell	86	2	1	1	2	0	28500	2
+Big law firms	Paul Weiss	73	0	0	0	0	0	0	1
+Big law firms	Willkie Farr	62	3	2	1	3	0	52900	3
+Big law firms	Sidley Austin	92	0	0	0	0	0	0	0
+Big law firms	Hogan Lovells	93	2	1	1	5	0	38049	2
+Big law firms	Young Conaway	43	3	2	0	7	0	194800	3
+Lobbying firms	BGR Group	67	9	4	5	9	3	101000	23
+Lobbying firms	Brownstein Hyatt	91	6	4	2	8	1	82049	30
+Lobbying firms	Akin Gump	102	2	2	0	2	0	10000	9
+Lobbying firms	Miller Strategies	14	8	0	7	8	8	236400	13
+Lobbying firms	Ballard Partners	33	0	0	0	0	0	0	1
+Lobbying firms	Invariant	56	0	0	0	0	0	0	4
+Lobbying firms	Cornerstone Government Affairs	117	0	0	0	0	0	0	16
+Lobbying firms	Holland & Knight	132	0	0	0	0	0	0	2
+Lobbying firms	HB Strategies	18	0	0	0	0	0	0	0
+Lobbying firms	Forbes Tate Partners	25	0	0	0	0	0	0	1
+Lobbying firms	DCI Group	26	3	0	2	3	0	50500	4
+Lobbying firms	Thorn Run Partners	27	0	0	0	0	0	0	0
+Trial lawyers	Motley Rice	46	8	7	0	8	6	172500	9
+Trial lawyers	Simmons Hanly Conroy	27	4	4	0	6	2	94500	4
+Trial lawyers	Morgan & Morgan	83	4	3	1	5	0	173000	4
+Trial lawyers	Lieff Cabraser	19	2	2	0	2	0	35000	3
+Trial lawyers	Cotchett Pitre And Mccarthy	14	2	2	0	2	0	23000	3
+Trial lawyers	Kessler Topaz Meltzer And Check	16	2	2	0	3	0	52400	2
+Casinos and betting	MGM Resorts	20	2	1	1	2	0	24000	2
+Casinos and betting	Caesars	3	0	0	0	0	0	0	0
+Casinos and betting	Station Casinos	7	0	0	0	0	0	0	0
+Casinos and betting	DraftKings	21	1	1	0	1	0	20000	1
+Casinos and betting	FanDuel	6	0	0	0	0	0	0	0
+Casinos and betting	Boyd Gaming	5	0	0	0	0	0	0	0
+Real estate	CBRE	59	0	0	0	0	0	0	0
+Real estate	JLL	37	0	0	0	0	0	0	0
+Real estate	Newmark	28	1	1	0	1	0	9000	1
+Real estate	Equity Residential	6	0	0	0	0	0	0	0
+Real estate	Marcus And Millichap	5	0	0	0	0	0	0	0
+Real estate	Coldwell Banker	40	0	0	0	0	0	0	0
+Real estate	Compass	64	0	0	0	0	0	0	0
+Real estate	UDR	1	0	0	0	0	0	0	0
+Crypto	Coinbase	31	0	0	0	0	0	0	0
+Crypto	Ripple	5	0	0	0	0	0	0	0
+Crypto	Kraken	13	0	0	0	0	0	0	0
+Crypto	Andreessen Horowitz	13	0	0	0	0	0	0	0
+Cable, phone, airlines, builders	Comcast	140	6	4	1	7	0	71948	11
+Cable, phone, airlines, builders	Charter Communications	30	5	2	3	5	2	90750	5
+Cable, phone, airlines, builders	Cox Enterprises	65	4	2	2	9	11	136000	4
+Cable, phone, airlines, builders	AT&T	84	4	1	3	8	0	111123	4
+Cable, phone, airlines, builders	Verizon	51	2	1	1	3	0	26500	2
+Cable, phone, airlines, builders	American Airlines	68	2	1	1	4	0	27500	4
+Cable, phone, airlines, builders	Delta Air Lines	78	2	1	1	5	0	65500	2
+Cable, phone, airlines, builders	Southwest Airlines	67	3	2	1	5	0	41000	4
+Cable, phone, airlines, builders	Herzog	16	7	0	7	7	12	255500	7
+Cable, phone, airlines, builders	UCOR	34	2	0	2	3	0	41000	2

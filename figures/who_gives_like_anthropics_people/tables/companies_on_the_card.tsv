@@ -1,0 +1,25 @@
+group	company	trade	politicians_and_funds	democrats	republicans	joint_funds	clusters	people_in_the_clusters	people_in_4_or_more	dollars	people_who_gave_1000_or_more
+Anthropic	Anthropic	AI	15	11	2	2	20	52	14	1084219	108
+ten closest	Google	big tech	11	8	3	0	14	68	0	319606	451
+ten closest	WilmerHale	law firm	10	10	0	0	12	41	7	147750	110
+ten closest	New York Cancer & Blood	cancer doctors	9	1	7	1	18	42	21	280618	47
+ten closest	Apollo	private equity	9	2	7	0	10	41	1	178269	180
+ten closest	BGR Group	lobbyists	9	4	5	0	9	32	3	101000	67
+ten closest	Miller Strategies	lobbyists	8	0	7	1	8	11	8	236400	14
+ten closest	Blackstone	private equity	8	1	7	0	9	47	0	231102	196
+ten closest	Motley Rice	trial lawyers	8	7	0	1	8	29	6	172500	46
+ten closest	Herzog	railroad builder	7	0	7	0	7	14	12	255500	16
+ten closest	Microsoft	big tech	7	7	0	0	12	55	0	125097	238
+chosen because readers ask	Goldman Sachs	bank	2	1	1	0	2	10	0	52500	133
+chosen because readers ask	JPMorgan Chase	bank	2	1	1	0	4	22	0	42665	168
+chosen because readers ask	Wells Fargo	bank	2	0	2	0	2	11	0	39400	115
+chosen because readers ask	Morgan Stanley	bank	1	0	1	0	1	7	0	29573	135
+chosen because readers ask	Bank of America	bank	0	0	0	0	0	0	0	0	162
+chosen because readers ask	Citi	bank	0	0	0	0	0	0	0	0	63
+chosen because readers ask	UBS	bank	0	0	0	0	0	0	0	0	81
+chosen because readers ask	Citadel	hedge fund	0	0	0	0	0	0	0	0	29
+chosen because readers ask	OpenAI	AI	2	2	0	0	2	9	0	81000	57
+chosen because readers ask	Apple	big tech	1	1	0	0	1	6	0	32000	133
+chosen because readers ask	Amazon	big tech	1	1	0	0	1	5	0	7300	214
+chosen because readers ask	Meta	big tech	0	0	0	0	0	0	0	0	158
+chosen because readers ask	Nvidia	chips	0	0	0	0	0	0	0	0	70
