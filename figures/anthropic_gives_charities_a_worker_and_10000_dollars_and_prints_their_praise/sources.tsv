@@ -1,0 +1,10 @@
+paper	address	file	day	sha256
+Table, the 16 charities	tables/the_16_charities.tsv	the_16_charities.tsv	2026-12-30	dfc6c48824f20ed50a5aa98f8202abfb4d012d913cbe07e7e1435150da73c50c
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	ff8dab395275b6926d5952f20fd4f1af37dcc08a9dc87748829967b86c51ef8f
+Table, words counted	tables/words_counted.tsv	words_counted.tsv	2026-12-30	d4892bced68dfab82a0b544582f1646692aceac034b8ab913adb3c8c54013d18
+Anthropic, "Introducing Claude Corps"	https://www.anthropic.com/news/claude-corps	news__claude-corps.txt	read 2026-12-30	24b9f80c12c785a5685790157f2b157ca2979ee89e11ad1ed2da048617089018
+Anthropic, "Introducing Claude Corps", saved page	https://www.anthropic.com/news/claude-corps	news__claude-corps.html	read 2026-12-30	3e5bc530021880a94e27cb7b6c7412edf128ededa5bd7843958dbc173522c84c
+Anthropic, Claude Corps, page for host organizations	https://www.anthropic.com/claude-corps/host	claude-corps__host.txt	read 2026-12-30	5710bac3d584a23852abf93bdd26b87febeb508cb0cd25c243cbca08cd07c664
+Anthropic, Claude Corps, page for host organizations, saved page	https://www.anthropic.com/claude-corps/host	claude-corps__host.html	read 2026-12-30	266cd6019e556ce069471888b6298144ca6c47fe3ad7cb61db1fb43da9b3b637
+Anthropic, job ad, Policy Communications Manager, DC	https://job-boards.greenhouse.io/anthropic/jobs/5499471008	ad_5499471008.txt	read 2026-12-30	0fd2f8f612028c3a2c4b701af5eb2367fae9748e28870c74a484eff50d08597b
+The NonProfit Times, June 15, 2026	https://thenonprofittimes.com/npt_articles/anthropic-launches-claude-corps-with-150m-pledge/	nonprofittimes.txt	read 2026-12-30	6ca4e05875562cdab08664c78578778aca74b3fb043df5656aeed86696f69316
