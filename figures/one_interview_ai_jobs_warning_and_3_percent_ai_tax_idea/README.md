@@ -1,5 +1,37 @@
 # One interview: an AI jobs warning and a 3% AI tax idea.
 
+## The card with the post, Dec. 30, 2026
+
+![One interview: an AI jobs warning and a 3% AI tax idea](card_dec30/CARD.png)
+
+In May 2025 Dario Amodei, the CEO of Anthropic, told Axios that unemployment could reach 10 to 20 percent in one to five years. The rate was 4.3 percent then and 4.0 percent in November 2026. Eight members of Congress have used the warning at least 15 times since. The same interview has the idea of a "token tax", perhaps 3 percent of revenue. A bill of Aug. 6, 2026 has a tax of 3 percent.
+
+- [card_dec30/EVIDENCE.tsv](card_dec30/EVIDENCE.tsv): every word and number on this card, the exact words of its source, the address and the place.
+- [card_dec30/tables/the_15_uses.tsv](card_dec30/tables/the_15_uses.tsv): the 15 uses by members of Congress, with day, paper and exact words
+- [card_dec30/tables/unemployment_monthly.tsv](card_dec30/tables/unemployment_monthly.tsv): the unemployment rate, month by month, as Congress's own monthly prints it
+- [card_dec30/tables/unemployment_forecast_and_now.tsv](card_dec30/tables/unemployment_forecast_and_now.tsv): the warning beside the rate
+- [card_dec30/tables/the_words.tsv](card_dec30/tables/the_words.tsv): the words of the interview, the bill and Anthropic's economists
+- [card_dec30/tables/musk_and_gates_in_hearings_speeches_and_bills.tsv](card_dec30/tables/musk_and_gates_in_hearings_speeches_and_bills.tsv): the forecasts of Musk and Gates in the same kinds of papers, for comparison
+
+**What stands against it**
+
+- The warning is for May 2026 to May 2030. A low rate now doesn't disprove it.
+- No paper says that the bill's 3 percent comes from Amodei. Bill Gates called for a token tax, too.
+- The tax would cost Anthropic money, and Amodei said so in the interview.
+- Anthropic's economists can't measure first-time workers, and junior jobs fell more where AI is used most.
+- 15 is a floor: it counts hearings, speeches and bills, not X or television. Those same papers have the forecasts of Musk and Gates about as often.
+- The bill's rate is the higher of 3 percent of AI revenue and 2 percent of the tokens' value, and it rises when unemployment by the wider U-4 measure is above 5 percent.
+
+**Sources of this card**
+
+- The interview as printed in the House record, hearing 119-60730, pages 160 to 169: https://www.govinfo.gov/content/pkg/CHRG-119hhrg60730/pdf/CHRG-119hhrg60730.pdf
+- Economic Indicators, May and November 2026, page 12: https://www.govinfo.gov/content/pkg/ECONI-2026-05/pdf/ECONI-2026-05.pdf
+- The 15 uses, the bill and the economists' page: in the column "address" of the tables
+
+**Make it again.** `make_table.py`, `draw.py` and `check.py` in card_dec30/code, with the papers named in the tables saved into a folder `papers/`.
+
+The earlier card of this page stays below as `CARD.png`.
+
 ![At the top the sentence of Axios of May 28, 2025 with the warning of Dario Amodei, the CEO of Anthropic, and a list of 15 uses of it by eight members of Congress, each with day, name, paper and words; four are yellow, because the wording moved. Below, the token tax out of the same interview beside a tax bill with 3 percent. At the bottom, what is behind the half, and what Anthropic’s own economists wrote in December 2026, with unemployment at 4.0 percent beside the warning of 10 to 20 percent.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
