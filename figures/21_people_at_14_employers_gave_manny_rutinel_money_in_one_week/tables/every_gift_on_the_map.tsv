@@ -1,0 +1,63 @@
+day	person	employer_as_printed	receiver	dollars	report
+2025-10-20	A	Secure AI Project	Alex Bores	7000.00	1958064
+2025-10-20	B	Horizon Institute For Public Service	Alex Bores	3500.00	1958064
+2025-10-20	C	Open Philanthropy	Alex Bores	7000.00	1958064
+2025-10-20	D	Machine Intelligence Research Institut	Alex Bores	7000.00	1958064
+2025-10-20	E	Anthropic	Alex Bores	7000.00	1958064
+2025-10-20	G	AI Futures Project	Alex Bores	7000.00	1958064
+2025-10-20	H	MATS	Alex Bores	7000.00	1958064
+2025-10-20	I	Golden Gate Institute For AI	Alex Bores	7000.00	1958064
+2025-10-20	K	Centre For Effective Altruism	Alex Bores	7000.00	1958064
+2025-10-20	L	Safe SuperIntelligence	Alex Bores	7000.00	1958064
+2025-10-20	M	CEA	Alex Bores	7000.00	1958064
+2025-10-20	N	Anthropic	Alex Bores	1000.00	1958064
+2025-10-20	O	Anthropic	Alex Bores	7000.00	1958064
+2025-10-20	R	Anthropic	Alex Bores	7000.00	1958064
+2025-10-20	S	METR	Alex Bores	7000.00	1958064
+2025-10-20	T	Deepmind	Alex Bores	7000.00	1958064
+2025-10-22	B	Encode Ai	Scott Wiener	2500.00	2010862
+2025-10-22	C	Open Philanthropy	Scott Wiener	7000.00	2010862
+2025-10-22	E	Anthropic	Scott Wiener	7000.00	2010862
+2025-10-22	G	Ai Futures Project	Scott Wiener	7000.00	2010862
+2025-10-22	K	Centre For Effective Altruism	Scott Wiener	7000.00	2010862
+2025-10-22	L	Safe SuperIntelligence	Scott Wiener	7000.00	2010862
+2025-10-22	M	California Earthquake Authority	Scott Wiener	7000.00	2010862
+2025-10-22	N	Google DeepMind	Scott Wiener	7000.00	2010862
+2025-10-22	R	Anthropic	Scott Wiener	7000.00	2010862
+2025-10-22	S	Metr	Scott Wiener	7000.00	2010862
+2025-10-22	T	DeepMind	Scott Wiener	7000.00	2010862
+2025-10-23	H	Mats Research, Inc	Scott Wiener	7000.00	2010862
+2025-11-08	Q	Open Philanthropy,	Alex Bores	3500.00	1958064
+2025-12-06	O	Anthropic	Scott Wiener	7000.00	2010862
+2025-12-22	A	Secure Ai Project	Scott Wiener	7000.00	2010862
+2025-12-23	J	OpenAI	Scott Wiener	7000.00	2010862
+2025-12-27	F	Open AI	Alex Bores	7000.00	1958064
+2025-12-31	I	Ai Futures Project	Scott Wiener	7000.00	2010862
+2026-01-28	Q	Open Philanthropy,	Alex Bores	3500.00	1967248
+2026-02-18	D	Machine Intelligence Research Institut	Scott Wiener	1000.00	2010863
+2026-03-25	A	Secure AI Project	Manny Rutinel	7000.00	1966670
+2026-03-26	B	Encode AI	Manny Rutinel	1000.00	1966670
+2026-03-27	U	OpenAI	Alex Bores	7000.00	1967248
+2026-03-27	C	Open Philanthropy	Manny Rutinel	7000.00	1966670
+2026-03-27	D	Machine Intelligence Research Institut	Manny Rutinel	500.00	1966670
+2026-03-29	U	OpenAI	Scott Wiener	7000.00	2010863
+2026-03-29	E	Anthropic	Manny Rutinel	3500.00	1966670
+2026-03-29	F	Anthropic	Manny Rutinel	7000.00	1966670
+2026-03-29	G	AI Futures Project	Manny Rutinel	3500.00	1966670
+2026-03-29	H	METR	Manny Rutinel	2000.00	1966670
+2026-03-30	Q	80,000 Hours	Scott Wiener	3500.00	2010863
+2026-03-30	I	AI Futures Project	Manny Rutinel	3500.00	1966670
+2026-03-30	J	OpenAI	Manny Rutinel	7000.00	1966670
+2026-03-30	K	Centre for Effective Altruism	Manny Rutinel	3500.00	1966670
+2026-03-30	L	Safe Superintelligence	Manny Rutinel	3500.00	1966670
+2026-03-30	M	Effective Ventures US	Manny Rutinel	7000.00	1966670
+2026-03-31	P	Anthropic	Alex Bores	7000.00	1967248
+2026-03-31	P	Anthropic	Scott Wiener	7000.00	2010863
+2026-03-31	N	Google DeepMind	Manny Rutinel	7000.00	1966670
+2026-03-31	O	Anthropic	Manny Rutinel	7000.00	1966670
+2026-03-31	P	Anthropic	Manny Rutinel	3500.00	1966670
+2026-03-31	Q	80000 Hours	Manny Rutinel	3631.25	1966670
+2026-03-31	R	Anthropic	Manny Rutinel	3500.00	1966670
+2026-03-31	S	Trajectory Labs PBC	Manny Rutinel	7000.00	1966670
+2026-03-31	T	Deepmind	Manny Rutinel	3500.00	1966670
+2026-03-31	U	OpenAI	Manny Rutinel	7000.00	1966670
