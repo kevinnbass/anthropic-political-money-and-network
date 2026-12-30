@@ -379,7 +379,7 @@ def check(args):
         documents(args.papers,expected)
     page,limits,alt=[(ROOT/p).read_text() for p in ('README.md','LIMITS.md','ALT.txt')]
     require(len(alt)<1000 and limits.startswith('# What this page does not show\n'),'limits or alt')
-    require('](CARD.png)' in page.split('\n\n')[4] and '](LIMITS.md)' in page.split('\n\n')[5],'page order')
+    require('](CARD.png)' in page.split('\n\n')[6] and '](LIMITS.md)' in page.split('\n\n')[7],'page order')
     require(len(re.findall(r'^\d+\. \*\*',page,re.M))==10 and '## How to check it' in page,'page sections')
     require(all('(tables/'+p.name+')' in page for p in T.glob('*.tsv')),'table links')
     require(all((ROOT/p).is_file() for p in re.findall(r'\]\((?!https:)([^)]+)\)',page+limits)),'local links')
@@ -403,7 +403,7 @@ def check(args):
 
 INDEX='9c3b91363ddace312b004a5c7bb1bec4de634874b7288de740af5a3db3eba6a7'
 POST='f00ddcc4aa30e536b0ddf7adac816ffee3e8dd5e99cbd01bfe1aeb473c291141'
-REVIEW={'README.md': '161bdbda236535efea7c6bc4def971b77b8302fe3a74ef10dbd6ab17017c846a', 'LIMITS.md': 'ecb3924dd33f6c0d074e6f5b9c4c5311f3bba6d3597590141e764df5dd61836a', 'ALT.txt': '39bebcf3b25efcc639eb3c86056371e56af3ced933a63f4705b6b453c4c03dda', 'tables/record.tsv': '88c14674c876630c3e10155a9f2cda0080291732af18799d1c3007dff40d759b'}
+REVIEW={'README.md': '9115da08d1eaea917a0c62990a6e14212a5f81b91a515805fb50f9668e464351', 'LIMITS.md': 'ecb3924dd33f6c0d074e6f5b9c4c5311f3bba6d3597590141e764df5dd61836a', 'ALT.txt': '39bebcf3b25efcc639eb3c86056371e56af3ced933a63f4705b6b453c4c03dda', 'tables/record.tsv': '88c14674c876630c3e10155a9f2cda0080291732af18799d1c3007dff40d759b'}
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser()

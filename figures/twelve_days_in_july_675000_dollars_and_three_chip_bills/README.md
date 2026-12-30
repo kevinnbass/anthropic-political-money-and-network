@@ -1,5 +1,9 @@
 # Anthropic's people gave Republican senators and their party $675,000 in 12 days.
 
+![18 months: $735,000. Then 12 days: $675,000. 57 bars of twelve days each, one of them far above the rest.](spike/CARD.png)
+
+**In 18 months, $735,000. Then, in 12 days, $675,000.** Donations from people who list Anthropic to Republican senators and their party, twelve days a bar, with the two chairmen over the chip bills below. [The picture, its numbers and its count](spike/README.md). Behind it: the map of who gave to whom, and the first card with every gift.
+
 ![20 people at Anthropic, four more. Three chip bills. Twelve days. One row a politician, one letter a person, one dot a gift, by day.](map/CARD.png)
 
 **20 people at Anthropic, four more. Three chip bills. Twelve days.** The 20 people who list Anthropic, and four who don't and gave to three of the same senators in the same twelve days. The letters are the map's own. [The map with every gift, its tables and its limits](map/README.md).
