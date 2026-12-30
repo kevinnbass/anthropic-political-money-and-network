@@ -1,0 +1,61 @@
+day	person	employer_as_printed	receiver	dollars	report
+2026-08-07	A	Anthropic Pbc	James Talarico	3500.00	2013337
+2026-08-07	A	Anthropic Pbc	Roy Cooper	3500.00	2013337
+2026-08-07	A	Anthropic Pbc	Chris Pappas	3500.00	2013337
+2026-08-07	A	Anthropic Pbc	New Hampshire nominee	3500.00	2013337
+2026-08-07	A	Anthropic Pbc	New Jersey Democrats	10000.00	2013337
+2026-08-07	A	Anthropic Pbc	Zinc Collective itself	5000.00	2013337
+2026-08-08	B	Anthropic	James Talarico	3500.00	2013337
+2026-08-08	C	Anthropic	James Talarico	3500.00	2013337
+2026-08-08	L	Not-Employed	James Talarico	3500.00	2013337
+2026-08-08	B	Anthropic	Roy Cooper	3500.00	2013337
+2026-08-08	C	Anthropic	Roy Cooper	3500.00	2013337
+2026-08-08	L	Not-Employed	Roy Cooper	3500.00	2013337
+2026-08-08	B	Anthropic	Chris Pappas	3500.00	2013337
+2026-08-08	C	Anthropic	Chris Pappas	3500.00	2013337
+2026-08-08	L	Not-Employed	Chris Pappas	3500.00	2013337
+2026-08-08	B	Anthropic	New Hampshire nominee	3500.00	2013337
+2026-08-08	C	Anthropic	New Hampshire nominee	3500.00	2013337
+2026-08-08	L	Not-Employed	New Hampshire nominee	3500.00	2013337
+2026-08-08	B	Anthropic	New Jersey Democrats	10000.00	2013337
+2026-08-08	C	Anthropic	New Jersey Democrats	10000.00	2013337
+2026-08-08	L	Not-Employed	New Jersey Democrats	10000.00	2013337
+2026-08-08	C	Anthropic	Senate Democrats' committee	40000.00	2013337
+2026-08-08	B	Anthropic	Zinc Collective itself	5000.00	2013337
+2026-08-08	L	Not-Employed	Zinc Collective itself	5000.00	2013337
+2026-08-09	E	Anthropic	James Talarico	3500.00	2013337
+2026-08-09	E	Anthropic	Roy Cooper	3500.00	2013337
+2026-08-09	E	Anthropic	Chris Pappas	3500.00	2013337
+2026-08-09	E	Anthropic	New Hampshire nominee	3500.00	2013337
+2026-08-09	D	Anthropic	Zinc Collective itself	5000.00	2013337
+2026-08-09	E	Anthropic	Zinc Collective itself	5000.00	2013337
+2026-08-10	D	Anthropic	James Talarico	3500.00	2013337
+2026-08-10	D	Anthropic	Roy Cooper	3500.00	2013337
+2026-08-11	M	Adobe	James Talarico	3500.00	2013337
+2026-08-11	N	Jane Street Capital	James Talarico	3500.00	2013337
+2026-08-11	M	Adobe	Roy Cooper	3500.00	2013337
+2026-08-11	N	Jane Street Capital	Roy Cooper	3500.00	2013337
+2026-08-11	F	Anthropic	Manny Rutinel	3500.00	2013337
+2026-08-11	M	Adobe	Zinc Collective itself	5000.00	2013337
+2026-08-11	N	Jane Street Capital	Zinc Collective itself	5000.00	2013337
+2026-08-12	O	Trajectory Labs (METR in 2025)	James Talarico	3500.00	2013337
+2026-08-12	P	Google	James Talarico	2666.67	2013337
+2026-08-12	O	Trajectory Labs (METR in 2025)	Roy Cooper	3500.00	2013337
+2026-08-12	P	Google	Roy Cooper	2666.67	2013337
+2026-08-12	O	Trajectory Labs (METR in 2025)	Zinc Collective itself	5000.00	2013337
+2026-08-12	P	Google	Zinc Collective itself	2666.66	2013337
+2026-08-13	G	Anthropic	Manny Rutinel	3500.00	2013337
+2026-08-13	C	Anthropic	Zinc Collective itself	5000.00	2013337
+2026-08-16	H	Anthropic	James Talarico	3500.00	2013337
+2026-08-16	H	Anthropic	Roy Cooper	3500.00	2013337
+2026-08-16	H	Anthropic	Zinc Collective itself	5000.00	2013337
+2026-08-17	J	Anthropic	James Talarico	3500.00	2013337
+2026-08-17	J	Anthropic	Roy Cooper	3500.00	2013337
+2026-08-17	J	Anthropic	Chris Pappas	3500.00	2013337
+2026-08-17	J	Anthropic	New Hampshire nominee	1500.00	2013337
+2026-08-17	I	Anthropic	Manny Rutinel	3500.00	2013337
+2026-08-17	J	Anthropic	Zinc Collective itself	5000.00	2013337
+2026-08-20	M	Adobe	Manny Rutinel	3500.00	2013337
+2026-08-20	Q	Rethink Priorities	Manny Rutinel	3500.00	2013337
+2026-08-21	K	Anthropic	Manny Rutinel	3500.00	2013337
+2026-08-26	R	Coefficient Giving	Manny Rutinel	3500.00	2013337
