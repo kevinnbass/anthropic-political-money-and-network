@@ -1,0 +1,3 @@
+Title: Anthropic's people passed Google's in gifts to state candidates. In one year.
+
+A chart with seven lines from 2021 to 2026: gifts to the campaigns of candidates for state office in ten states, from people who list each company as their employer. The red line of Anthropic lies on the floor until 2025 ($6,736) and then shoots up to $2,282,231 in 2026. Google, in black, had $309,939 in 2025 and ends at $602,730. Five gray lines stay low: Nvidia $120,439, Meta $111,780, OpenAI $69,349, Microsoft $68,730, Andreessen Horowitz $0. In 2022 and in 2026, nine of the ten states elected a governor. Below, two bars for 2026: Anthropic $2,282,231, the six others together $973,028. Not counted: parties, PACs and outside groups, where Google's people gave far more.
