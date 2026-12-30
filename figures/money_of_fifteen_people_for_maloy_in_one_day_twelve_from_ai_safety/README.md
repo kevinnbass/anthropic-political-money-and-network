@@ -47,7 +47,7 @@ The employer on each person's latest gifts. What every single gift prints stands
 
 ## What speaks against a big reading
 
-1. **Over the whole campaign Utah gave far more:** $361,830 from January 2025 to primary day, against $75,500 from this circle.
+1. **Over the whole campaign Utah gave far more:** $294,830 straight to the campaign from January 2025 to primary day, against $75,500 from this circle. The campaign booked $17,500 more from Utah as shares of a joint fund.
 2. **An attack brings friends in.** On June 15 a PAC put $300,000 into ads against Maloy.
 3. **At least four of the twenty gave before the debate of June 16.** The twelve of June 18 seem to have come through an online processor, Democracy Engine, which got a fee of $2,150 from the campaign on that day (report 1993380, line 138). A processor pays out in batches, so some of the twelve may have given before the debate, too.
 4. **PACs gave $129,000 in those days.**
