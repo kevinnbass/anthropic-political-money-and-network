@@ -1,0 +1,34 @@
+paper	address	file	day	sha256
+Colorado Secretary of State, contributions 2025, saved Dec. 12, 2026	https://tracer.sos.colorado.gov/PublicSite/Docs/BulkDataDownloads/2025_ContributionData.csv.zip		2026-12-12	f42736f1ab3fc38f023af838083bb8f238fd7531fa454d8d8a769bf1cd078840
+Colorado Secretary of State, contributions 2026, saved Dec. 12, 2026	https://tracer.sos.colorado.gov/PublicSite/Docs/BulkDataDownloads/2026_ContributionData.csv.zip		2026-12-12	18d1e71c60b645446f4f4b88932233f132a051ff83b1543490fbea5323749414
+Massachusetts, campaign reports 2026, saved Dec. 28, 2026	https://ocpf2.blob.core.windows.net/downloads/data2/ocpf-2026-reports.zip		2026-12-28	5d6884689814586ee3c168af20f4822ddab09c0857fb9602c90f9a1ce42963ca
+Illinois State Board of Elections, receipts	https://www.elections.il.gov/campaigndisclosuredatafiles/Receipts.txt		2026-12-12	488eb1f94726b0f358ec00c5af88c693f7c319d67602c09025d8da6367a5a056
+Colorado Department of Law, letter with the final rules	https://coag.gov/app/uploads/2026/12/2026.12.11-ADMT-Chatbot-Cover-Letter_.pdf	final_cover.pdf	2026-12-11	799378bf2ffd6784fa6e4543ee95df01be4e403434ebf257a7a5dac11d43c198
+The same, text		final_cover.txt	2026-12-11	176c384a10df289f26a3c5d3ea67f79969aa45eeae29c3eb541cd7e2a3149a79
+Massachusetts, S.2630, text	https://malegislature.gov/Bills/194/S2630	ma_s2630.txt	2025-10-16	f7daea54f0da5505a395a15b9bf976320ca8fed2a9c7f9627836824d6c777e79
+Massachusetts, the committee and its chairs	https://malegislature.gov/Committees/Detail/J33	ma_committee_J33.html	2026-12-28	0f5b517670dec7c37295013ea6196cda5084702c933a2cdf9e0b6883cda39bfa
+The same, text		ma_committee_J33.txt	2026-12-28	eb401ece85a991b604d5b258708dcba39e83984eb2d287620d26040d63a2dd93
+Capitol News Illinois on the AI bills	https://capitolnewsillinois.com/news/behind-the-scenes-of-illinois-ai-regulatory-negotiations/	capitol_news_illinois.txt	2026-05-14	a8b4c52d8d164e8f4a24cb107c7f4c735ceaffea6a794c6893109ff8f65db6ff
+Colorado Department of Law, notice of rulemaking	https://coag.gov/app/uploads/2026/08/2026.08.11-Notice-of-Hearing.docx	notice.docx	2026-08-11	6d57ad1ede125d007a16e29261e34717c9f00b321a74fd8296a46467cceed711
+The same, text		notice.txt	2026-08-11	e089d04a5efd984b68396b2fb33715f04f25a23c864538beac49f88c1c63ed61
+Colorado Department of Law, page on the AI rules	https://coag.gov/ai/	coag_ai.html	2026-12-29	debf31c9084a65250e81b5d721c5078e6d3d4c4f1de31ca46e33de59a3a926cb
+The same, text		coag_ai.txt	2026-12-29	0a1b451dcd0924a27af10ceae9b0d0e234748210f64370eb03f3141e0dc39515
+Colorado Department of Law, cover letter to the draft of Oct. 6	https://coag.gov/app/uploads/2026/10/2026.09.28-Interim-Rules-Cover-Letter_updated-v2.docx	interim_cover_letter.docx	2026-10-06	e9ada5bf8196a10e9a92f085275c3d4dff5074c47dabeb88e0bd07d98b99d992
+The same, text		interim_cover_letter.txt	2026-10-06	f381e96636b84776f99cac1a5bc3a6ffb4411bf3e99f74f637764d02d7aeebdc
+Senate Bill 26-189	https://leg.colorado.gov/bill_files/116189/download	co_sb26-189_act.pdf	2026-05-14	55a96c2e59c43665e240c83ba80befefb94344cf7a9b8805c2776e42c047fcde
+The same, text		co_sb26-189_act.txt	2026-05-14	8cffb0be7d354f5b1b6db1fd5b4ccc7782cec2d02107a006b79c6ffccd60ac72
+The Gazette, Weiser on the priorities	https://gazette.com/2026/12/29/gov-elect-phil-weiser-outlines-priorities-ahead-of-swearing-in/	gazette_elect.html	2026-12-29	99ba806810b335f253fd8852bb2b1d22c82d20476e885d587d5c5849f8440e16
+The same, text		gazette_elect.txt	2026-12-29	d0979986728942351a6392357b7f08bf6fa7811ff107be28675360fe631bbddc
+KSUT and CPR News, primary election	https://www.ksut.org/government-politics/2026-06-30/colorado-democratic-gubernatorial-primary-election-results-weiser-defeats-bennet	ksut.html	2026-06-30	a8fc9d2f17d39301a64c09095d770dfec1f70837647ae3af0425ff67ff886d7d
+The same, text		ksut.txt	2026-06-30	fd6a296b809bc1bebcefd8166679652178480974a7db73efd1a97260ff3d3c5e
+Colorado Politics, election	https://www.coloradopolitics.com/2026/11/03/phil-weiser-victor-marx-colorado-governor-election-results/	elected.html	2026-11-03	8de48918ce72f5bfc41e1d42266e0ed4fed653da9b84c15081cbfda390012a90
+The same, text		elected.txt	2026-11-03	d303a6970642380d84336d473d18528da119865173e71e42ebaff3d5cf2eeab1
+Colorado hearing decision on another campaign, with the $1,450 limit	https://www.coloradopolitics.com/wp-content/uploads/2026/10/20261002InitialDecisionMarx2026AHO21.pdf	limit_decision.pdf	2026-10-02	3a2cc8b53b9fca584432936ef54e3adcb18e0f2aaf748ac1ff2eef0ba4f59092
+The same, text		limit_decision.txt	2026-10-02	84f75037c9fc01c8a136bd1d9a3d4beb62f73fc39c9f873c6cca039d88a88fe3
+Table, californians in the two weeks	tables/californians_in_the_two_weeks.tsv	californians_in_the_two_weeks.tsv	2026-12-29	0db653487b0bd9f531944c693bde9645ded50da8978b2116cf671b43979d2aa0
+Table, events	tables/events.tsv	events.tsv	2026-12-29	cc74c51c0471cdd957af9e771aff4440016a7f0a92244b0ed4820705d568cb40
+Table, gifts to ai lawmakers in two other states	tables/gifts_to_ai_lawmakers_in_two_other_states.tsv	gifts_to_ai_lawmakers_in_two_other_states.tsv	2026-12-29	d031ccc33f4675385e41a18c17762b6836f135b0f0f7a0ef211d875f4fc14150
+Table, people of one employer in 14 days	tables/people_of_one_employer_in_14_days.tsv	people_of_one_employer_in_14_days.tsv	2026-12-29	6163e7d4238448e018c4b72a0aae0985670e63bbf63b02bd1c295b94b67a739b
+Table, the 18 gifts	tables/the_18_gifts.tsv	the_18_gifts.tsv	2026-12-29	6f097a245f17ec21ceda8d0d2f2ca969537c9a2e23e060d95467033ce1b9a2e2
+Table, the whole campaign	tables/the_whole_campaign.tsv	the_whole_campaign.tsv	2026-12-29	dfffa371939b63f5b6ae88ffd6d92db5d59ee235e0705a5a8246bb59b73a1e87
+Table, what else the 17 gave	tables/what_else_the_17_gave.tsv	what_else_the_17_gave.tsv	2026-12-29	18446081ea0b8bab9b4bd6e4f3ee373d9d3f316adcb412d7da133a2dc2ff6f00
