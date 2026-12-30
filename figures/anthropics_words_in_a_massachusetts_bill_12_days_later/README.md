@@ -1,6 +1,6 @@
 # Anthropic’s words. A Massachusetts bill. 12 days apart.
 
-![Four pairs of printed passages side by side, on the left Anthropic’s framework of June 10, 2026, on the right the Massachusetts bill H.5527 of June 22, 2026, with the matching words marked. Below, shared passages by bill: 0 in the older Massachusetts bill, 16 in H.5527, 7 in the Senate’s version, 15 in a Missouri bill. Then six days from June 10 to July 30.](CARD.png)
+![Four pairs of printed passages side by side, on the left Anthropic’s framework of June 10, 2026, on the right the Massachusetts bill H.5527 of June 22, 2026, with the matching words marked. Below, passages that were new in Anthropic’s paper, by bill: none in the older Massachusetts bill, 16 in H.5527, 7 in the Senate’s version, 15 in a Missouri bill. Then six days from June 10 to July 30.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
@@ -34,6 +34,8 @@ On June 10, 2026 Anthropic published [its framework for AI laws](https://www-cdn
 ## The count
 
 A program took every run of six words or more that Anthropic’s framework shares with a bill, and left out each run that also stands in one of [ten older texts](tables/the_ten_older_texts.tsv): the AI laws or bills of California, Illinois, Nebraska, Utah, Louisiana and Tennessee, the older Massachusetts bill, and Anthropic’s own paper of July 2025.
+
+Without that rule Anthropic’s framework and H.5527 share 23 runs. Seven of them are older: they are definitions and one line on redactions, all seven stand in California’s law SB 53 of September 2025 and in the older Massachusetts bill S.2630. So the 0 of S.2630 below means none of the new ones, and it does share those seven. The other 16 stand in none of the ten older texts. We then looked for the 16 in 13,378 AI bills and papers and found nothing older.
 
 | Bill | Day | Passages | Longest |
 | --- | --- | ---: | ---: |

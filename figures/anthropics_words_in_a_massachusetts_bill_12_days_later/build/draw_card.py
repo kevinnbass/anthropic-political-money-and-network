@@ -75,7 +75,7 @@ def draw():
 
     t(L, 190, 'Anthropic’s words. A Massachusetts bill.', 196, 600, serif=True, width=RR-L)
     t(L, 384, '12 days apart.', 196, 600, RUST, serif=True)
-    t(1420, 384, '16 passages stand in both, and in nothing older among 13,378 AI bills and papers.', 60, 500, SEC, width=RR-1420)
+    t(1420, 384, '16 passages are in both and in nothing older among 13,378 AI bills and papers.', 60, 500, SEC, width=RR-1420)
     d.line((L, 440, RR, 440), fill=INK, width=4)
     half, x2 = 1640, L+1640+120
     t(L, 526, 'Anthropic, “Advanced AI Framework”', 64, 780)
@@ -92,7 +92,7 @@ def draw():
         y += 112+h+30
     d.line((L, y, RR, y), fill=INK, width=4)
     y += 86
-    t(L, y, '5  Anthropic’s passages, bill by bill', 64, 780)
+    t(L, y, '5  New in Anthropic’s paper, bill by bill', 64, 780)
     t(x2, y, '6  What happened', 64, 780)
     LAB = (('Oct. 16, 2025', 'the older bill, S.2630'), ('June 22, 2026', 'House bill, H.5527'), ('July 24, 2026', 'Senate bill, S.3228'), ('Dec. 14, 2026', 'Missouri, HB 539'))
     for k, (r, (day, nm)) in enumerate(zip(B, LAB)):
@@ -103,7 +103,7 @@ def draw():
         x = L+960
         if runs[k]:
             d.rectangle((x, yy-46, x+runs[k]*34, yy+12), fill=RUST if k == 1 else '#d08a6c')
-        t(x+runs[k]*34+20, yy+4, str(runs[k]), 64, 800, RUST)
+        t(x+runs[k]*34+20, yy+4, str(runs[k]) if runs[k] else 'none of it', 64, 800, RUST)
     EV = (('June 10', 'Anthropic publishes its paper'), ('June 22', 'a committee backs a bill with the words, 18 to 0'), ('June 26', 'Anthropic endorses the bill'), ('July 8', 'the House passes its bill without the AI rules'), ('July 23', 'the Senate puts the testers back, reworded'), ('July 30', 'six negotiators; open until Jan. 5, 2027'))
     for k, (day, s) in enumerate(EV):
         yy = y+88+k*70
@@ -112,7 +112,7 @@ def draw():
     y += 480
     d.line((L, y, RR, y), fill=INK, width=4)
     for s, wt, c in (('No paper found says who put the words into the bill. Anthropic’s paper is public and asks policymakers to tailor it, and a third text that both took them from is possible.', 480, SEC),
-                     ('The rules would bind Anthropic, too. Much of the rest goes back to the older bill and to Illinois’s law. The bill isn’t law. A passage is six words or more. The marks are ours.', 480, SEC),
+                     ('The rules would bind Anthropic, too. New: six words or more, in no older text. 7 older passages are in both, too, from California’s law of 2025. The bill isn’t law. The marks are ours.', 480, SEC),
                      ('Sources   Anthropic, Advanced AI Framework; malegislature.gov, H.5527, S.2630, S.3228; Missouri HB 539; Boston Globe, June 26, 2026.', 450, MUTE)):
         y += 66
         t(L, y, s, 48, wt, c, width=RR-L)
