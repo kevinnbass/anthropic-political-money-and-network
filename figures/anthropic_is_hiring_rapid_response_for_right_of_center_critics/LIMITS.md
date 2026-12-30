@@ -1,0 +1,15 @@
+# What this page does not show
+
+**That somebody was hired for it.** The ad was open on December 29, 2026.
+
+**That a "third-party voice" was prepared or paid,** or who it would be, or whether such a person would say who asked. The ad says nothing on that.
+
+**That Anthropic keeps a list of critics,** or does anything against them. The task is to have answers ready.
+
+**That Anthropic never looked for somebody for critics on the left.** We searched the 736 ads that were open on one evening. Older ads are not in it.
+
+**That only Anthropic does this.** OpenAI and Google have jobs of a similar kind.
+
+**That the five jobs work as one team.** They are five ads on one board. Reading them together is ours.
+
+One job can be advertised for several places, so 736 ads are fewer than 736 jobs.
