@@ -1,0 +1,16 @@
+document	address	file	day	sha256
+The plan, first file	https://colinallred.com/wp-content/uploads/2026/02/Allred-Policy-Statement-on-AI-and-Emerging-Technologies-2.pdf	allred_plan_20260218.pdf	2026-02-18	221ab6e3c30e010e3a14c6196ccd8ada57370ef0dbad2ebd29b1f7a66661495f
+The plan, second file	https://colinallred.com/wp-content/uploads/2026/02/Allred-Policy-Statement-on-AI-and-Emerging-Technologies-3.pdf	allred_plan_20260224.pdf	2026-02-24	2052c46e5bf3ebe43a223f0c70d3e5808d0ab2a09c067bee9eb7193dc1a03965
+The server's answer for the first file	the same address	file_1_header.txt	2026-12-29	c82a6cda9166993f92fe08abb1037d148f2d35b2ebb4b8f4f2770b63d9cc5bbb
+The server's answer for the second file	the same address	file_2_header.txt	2026-12-29	a7346e791c7c02bc85f19704685d629ec8bccf2e308d236e430eb24a45720c55
+The campaign's address for the plan	https://colinallred.com/ai/	ai_address_header.txt	2026-12-29	dadede2f877e738870dce2291f2841ada686f344676ccaaacd1e4fed22b75e97
+The website's list of the two files	https://colinallred.com/wp-json/wp/v2/media?search=Emerging%20Technologies&_fields=date,date_gmt,modified,slug,source_url	campaign_media_list.json	2026-12-29	e4debed03d5f248c9f7ba4e49ffa2b19b6df3dd55a027ffa79817c4bf551d0c1
+FEC, independent expenditures 2026, the PAC's lines for Allred	https://www.fec.gov/files/bulk-downloads/2026/independent_expenditure_2026.csv	fec_rows.csv	2026-12-29	6c32f39642887a38510a001e8d2ae224bfb6d470cb757b492532c503e2dbbe6c
+Google's record of the two films, as a table	https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/blob/main/figures/the_same_ad_overhaul_ice_and_abolish_ice/tables/the_two_films.tsv	google_films.tsv	2026-12-30	724edb9a898dc252e885d49d643a3081b8c47ae6b97f4b041fb2f53e32f55730
+Public First Action, questionnaire	https://publicfirstaction.us/s/Candidate-Questionnaire-Public-First-Action.pdf	questionnaire.pdf	2026-12-30	c37bd1a72ebdb6543b822de45dfa7ee4d15ac71094408063786fe001f5ec4cea
+Public First Action, issues page	https://publicfirstaction.us/issues	group_issues.html	2026-12-30	508c74df12d8864421347a4c0bdc46de4da4976ec2197e41b79e635bfe949abe
+Public First Action, release	https://publicfirstaction.us/news/pro-safeguards-candidates-win-in-both-parties-as-voters-reject-big-techs-bid-to-buy-congress	group_release_nov4.html	2026-11-04	7f87ee390a914f8cf30cd66500114571d9b04aacdd41398e09c6324d34367cf1
+Jobs and Democracy PAC, website	https://www.jobsanddemocracy.us	jobs_and_democracy_pac.html	2026-12-29	ab65fe315e3c36b33b4457b9144b9e30b22a812b93fe036d227a3833a71e6cc7
+Anthropic, second gift	https://www.anthropic.com/news/donation-public-first-action	anthropic_july21.html	2026-07-21	2a363d0559764755b028e830d9a9a80e39fcdea1a5eb17b0ef26eee111c8579c
+Transformer	https://www.transformernews.ai/p/what-the-first-ai-elections-tell-texas-north-carolina-leading-future-public-first	transformer_first_elections.html	2026-03-06	6e7b4452affd57f93b1b7986cdbcc7a3dd703936ae80f3eb66354b08d18d5893
+The Texas Tribune	https://www.texastribune.org/2026/04/01/texas-congress-ai-super-pacs-artificial-intelligence-regulation-2026-midterms/	texas_tribune_apr1.html	2026-04-01	ea3850592f02bfea06d728add4e083fa4ccad5215871628ef52b655dff29ea83
