@@ -36,6 +36,6 @@ for u in re.findall(r'\]\((\S+?)\)(?=[\s,.:;"|)]|$)',A,re.M):
 pic=[l for l in R.split('\n') if l.startswith('![')]
 if len(pic)!=1 or not pic[0].endswith('](CARD.png)'): bad('the picture line')
 need('The recording is 117 minutes and 50 seconds long.')
-for w in ('Two pairs of large quotation marks.',q['Q4']['words'].split('where ')[1],'for his own money in Anthropic, is empty'): need(w,' '.join(pic))
+for w in ('Three companies in a table.','the box for what he left out is empty','$30 million','his own money since May 2021','a ruler of 118 minutes'): need(w,' '.join(pic))
 if s(q['Q5']['minute'])>117*60+50 or round((117*60+50)/60)!=118: bad('the length of the recording')
 print(f"{len(Q)} passages, {len(W)} counted words, {len(T)} days, {len(S)} sources"); [print(x) for x in F]; print('count:','FAIL' if F else 'PASS'); sys.exit(1 if F else 0)

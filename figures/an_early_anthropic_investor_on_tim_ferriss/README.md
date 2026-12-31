@@ -1,6 +1,6 @@
 # An early Anthropic investor told Tim Ferriss's listeners that OpenAI and Anthropic are "doing responsible things". The investment in Anthropic didn't come up, the one in meatless burgers did
 
-![Two pairs of large quotation marks. The first holds what Moskovitz said about the foundation's money in a veggie burger company: "the foundation has actually taken an investment". The second, for his own money in Anthropic, is empty.](CARD.png)
+![Three companies in a table. On the burgers Moskovitz told listeners of the investment, and the box for what he left out is empty. On OpenAI it holds his foundation's $30 million, on Anthropic his own money since May 2021. Below, the show as a ruler of 118 minutes.](CARD.png)
 
 Dustin Moskovitz, a co-founder of Facebook, was a guest on [The Tim Ferriss Show](https://tim.blog/2023/08/10/dustin-moskovitz-2-transcript/) on August 10, 2023. The show prints every talk. In this one, of 19,659 words, Moskovitz speaks well of OpenAI and Anthropic, says that the foundation has an investment in Impossible Foods, and says that a board member of Asana also sits on the board of OpenAI. That Moskovitz had put money into Anthropic, in May 2021, is not in it.
 
@@ -80,4 +80,8 @@ python3 -m pip install -r build/requirements.txt
 python3 -IB build/draw_card.py
 ```
 
-It draws the card into `build/CARD.png`, or into the file that you name with `--out`. The words of the card stand in the program, and it needs only the fonts in `build/fonts`, no other folder and no network. With pillow 12.1.1 the file is the same as `CARD.png` of this page, byte for byte. With another version of pillow the picture may differ by a few pixels. The empty pair of quotation marks is a drawing of ours and no quotation: it means that Moskovitz doesn't say in the talk that he has money in Anthropic. About Anthropic itself he does speak, and he says "closely involved with them". How large the investment in Impossible Foods was isn't said in the talk either. The words of the talk are the show's print, set in our type, and the line breaks are ours.
+It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. The burger and the speech bubbles are drawings of ours. The empty box means that this tie was told. How large the investment was isn't said in the talk either. The words of the talk are the show's print, set in our type, and the line breaks are ours. The bar is the recording, 117 minutes and 50 seconds with its ads, and a mark stands at the minute of the table.
+
+## Another version of the card
+
+[CARD_v2.png](CARD_v2.png) makes the same point as a drawing, with its words in [ALT_v2.txt](ALT_v2.txt). It has no data of its own. The program is [build/draw_card_v2.py](build/draw_card_v2.py).
