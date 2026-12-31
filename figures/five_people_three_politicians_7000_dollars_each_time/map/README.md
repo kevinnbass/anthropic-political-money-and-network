@@ -4,6 +4,8 @@
 
 [The picture in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
+The picture is of December 30, 2026. The rank that it gives Pallone on the committee is the one of 2025, when the gifts came.
+
 In 16 days of October 2025 the same five people gave $7,000 each to Frank Pallone, Alex Bores and Scott Wiener. Three of the five list Anthropic, one lists Academia.edu, and one is self-employed.
 
 **On the map: 5 people, 3 of them list Anthropic, 15 gifts, $105,000.** Each letter is one person with that person's own money. A company may not give to a campaign for Congress, and an employer line says where a person works, not who paid.
@@ -12,7 +14,7 @@ In 16 days of October 2025 the same five people gave $7,000 each to Frank Pallon
 
 | Who | What matters | From these people | Gifts | People | Days | Everybody else, same days |
 | --- | --- | ---: | ---: | ---: | --- | --- |
-| Frank Pallone | top Democrat, House Energy and Commerce | $35,000 | 5 | 5 | October 8 to October 13, 2025 | 2 people, $750 |
+| Frank Pallone | in 2025 top Democrat, House Energy and Commerce | $35,000 | 5 | 5 | October 8 to October 13, 2025 | 2 people, $750 |
 | Alex Bores | sponsored New York's AI bill | $35,000 | 5 | 5 | October 20, 2025 | 386 people, $1,435,472 |
 | Scott Wiener | wrote California's AI law | $35,000 | 5 | 5 | October 21 to October 23, 2025 | 281 people, $737,222 |
 
@@ -40,7 +42,7 @@ The employer on each person's latest gifts. What every single gift prints stands
 ## What speaks against a big reading
 
 1. **For Bores and Wiener somebody had asked in public for $7,000.**
-2. **$7,000 is the most the law allows** for a primary and a general election.
+2. **$7,000 was the most the law allowed** for a primary and a general election in 2025 and 2026.
 3. **It is legal, and it is their own money.**
 
 ## The tables and the reports

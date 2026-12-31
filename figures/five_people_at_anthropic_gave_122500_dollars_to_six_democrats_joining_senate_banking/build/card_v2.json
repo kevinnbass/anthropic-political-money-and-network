@@ -1,0 +1,68 @@
+{
+ "title": "Ten people gave $362,500 to 12 Democratic Senate winners. *Five list Anthropic.*",
+ "sub": "The 12 won in November 2026. In December six of them were picked for the committee that handles AI chip exports.",
+ "bars": {
+  "head": "What each of the ten gave from April 30 to October 13, 2026, by employer",
+  "rows": [
+   {
+    "name": "Anthropic",
+    "value": 45500,
+    "label": "$45,500",
+    "red": true
+   },
+   {
+    "name": "Anthropic",
+    "value": 45500,
+    "label": "$45,500",
+    "red": true
+   },
+   {
+    "name": "Anthropic",
+    "value": 45500,
+    "label": "$45,500",
+    "red": true
+   },
+   {
+    "name": "Anthropic",
+    "value": 42000,
+    "label": "$42,000",
+    "red": true
+   },
+   {
+    "name": "Trajectory Labs",
+    "value": 40500,
+    "label": "$40,500"
+   },
+   {
+    "name": "Anthropic",
+    "value": 38500,
+    "label": "$38,500",
+    "red": true
+   },
+   {
+    "name": "Jane Street",
+    "value": 38500,
+    "label": "$38,500"
+   },
+   {
+    "name": "No employer",
+    "value": 35000,
+    "label": "$35,000"
+   },
+   {
+    "name": "OpenAI",
+    "value": 17500,
+    "label": "$17,500"
+   },
+   {
+    "name": "Rethink Priorities",
+    "value": 14000,
+    "label": "$14,000"
+   }
+  ]
+ },
+ "foot": [
+  "One bar is one person's own money, not the employer's. Thousands of others gave to the same campaigns on the same days. Nothing here says that a seat came from a gift.",
+  "Sources: Federal Election Commission, reports of the 12 campaigns; Senate Democrats, December 29, 2026."
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "title": "*Anthropic's people gave $114,000* to the heads of its tester's budget panel",
+ "sub": "Jerry Moran and Chris Van Hollen headed that Senate panel in 2026. A government office tests Anthropic's AI before it comes out.",
+ "bars": {
+  "head": "What the people of each company gave the two, January 2025 to September 2026",
+  "rows": [
+   {
+    "name": "Anthropic",
+    "value": 114000,
+    "label": "$114,000",
+    "red": true
+   },
+   {
+    "name": "Southwest Airlines",
+    "value": 63250,
+    "label": "$63,250"
+   },
+   {
+    "name": "Oracle",
+    "value": 18500,
+    "label": "$18,500"
+   },
+   {
+    "name": "AMD",
+    "value": 15000,
+    "label": "$15,000"
+   },
+   {
+    "name": "Apple",
+    "value": 8750,
+    "label": "$8,750"
+   },
+   {
+    "name": "Amazon",
+    "value": 6000,
+    "label": "$6,000"
+   },
+   {
+    "name": "Meta",
+    "value": 3500,
+    "label": "$3,500"
+   },
+   {
+    "name": "Microsoft",
+    "value": 1500,
+    "label": "$1,500"
+   },
+   {
+    "name": "Google",
+    "value": 750,
+    "label": "$750"
+   }
+  ]
+ },
+ "foot": [
+  "Southwest is number two of all companies, the others are big tech companies. It's the givers' own money. Nothing here shows that a gift had to do with the budget. The White House asked for more money for the office than the panel's draft.",
+  "Source: 63 reports to the Federal Election Commission."
+ ]
+}

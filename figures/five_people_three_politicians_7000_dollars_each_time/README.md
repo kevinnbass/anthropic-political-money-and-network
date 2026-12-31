@@ -4,6 +4,14 @@
 
 **Five people. Three politicians. $7,000 each time.** The same five people with the employer each one lists, one row a politician. The letters are those of this page. [The map with every gift, its tables and its limits](map/README.md).
 
+**A newer card, one point only:**
+
+![Pallone's top five givers of late 2025 also funded Bores and Wiener](CARD__v2.png)
+
+[That card in words](ALT_V2.txt) · [390 px](preview390_V2.png) · [1000 px](preview1000_V2.png). To draw it again: `mkdir new && python3 -B build/bigcard.py build/card_v2.json new/CARD.png`.
+
+The older pictures are of December 2026. The rank that they give Pallone on the committee is the one of 2025, when the gifts came.
+
 ![A time line of October 8 to 23, 2025 with three rows, Frank Pallone, Alex Bores and Scott Wiener. Fifteen dots with the letters A to E, each one $7,000. All five give to Pallone from October 8 to 13, to Bores on October 20, the day Bores announces for Congress, and to Wiener from October 21 to 23, around the announcement of October 22. Below, all 50 people whom Pallone’s campaign names for that quarter, two passages from Pallone, one before the gifts and one after, and Pallone’s word for a moratorium on AI data centers.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
@@ -22,7 +30,7 @@ In 16 days of October 2025 the same five people each gave $7,000 to Frank Pallon
 
 ## The three politicians and AI law
 
-- **Frank Pallone**, New Jersey, is the top Democrat on the House Energy and Commerce Committee. On December 9, 2026, 14 months after the gifts, House Democrats [elected Pallone chairman](https://democrats-energycommerce.house.gov/media/press-releases/house-democrats-elect-pallone-chairman-energy-and-commerce-committee) for the next Congress. On December 29 Pallone [announced a hearing](https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos) with the CEOs of five AI companies for February 9, 2027, Anthropic’s Dario Amodei among them.
+- **Frank Pallone**, New Jersey, was the top Democrat on the House Energy and Commerce Committee when the gifts came. On December 9, 2026, 14 months after the gifts, House Democrats [elected Pallone chairman](https://democrats-energycommerce.house.gov/media/press-releases/house-democrats-elect-pallone-chairman-energy-and-commerce-committee) for the 120th Congress. On December 29 Pallone [announced a hearing](https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos) with the CEOs of five AI companies for February 9, 2027, Anthropic’s Dario Amodei among them.
 - **Alex Bores** sponsored [New York’s RAISE Act](https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A06453&term=2025&Summary=Y&Actions=Y) in the Assembly. It passed on June 12, 2025, went to the governor on December 9 and was signed on December 19.
 - **Scott Wiener** wrote [California’s SB 53](https://sd11.senate.ca.gov/news/governor-newsom-signs-senator-wieners-landmark-ai-law-set-commonsense-guardrails-boost), signed on September 29, 2025.
 
@@ -60,7 +68,7 @@ On June 24, 2026, eight months after them, on data centers: ["That is why I am i
 | Alex Bores | 467 | 197 | 22 | $136,000 |
 | Scott Wiener | 320 | 78 | 11 | $58,450 |
 
-6. **$7,000 is the legal limit,** [$3,500 for each election](https://www.fec.gov/help-candidates-and-committees/candidate-taking-receipts/contribution-limits/), and people who can often give it. The equal sums prove nothing alone.
+6. **$7,000 was the legal limit in 2025 and 2026,** [$3,500 for each election](https://www.fec.gov/help-candidates-and-committees/candidate-taking-receipts/contribution-limits/), and people who can often give it. The equal sums prove nothing alone.
 7. **It is the givers’ own money.** Two of the five don’t list Anthropic.
 8. **Part of it went back, because the rules say so.** A candidate who loses the primary [must refund or reassign](https://www.fec.gov/help-candidates-and-committees/candidate-taking-receipts/contribution-limits/) what was given for the general election within 60 days. Bores lost on June 23, 2026, and on August 6 the $3,500 of each of the five went back. $87,500 of the $105,000 stayed.
 9. **For Pallone it’s a small part.** The campaign took in $279,350 that quarter, more of it from PACs than from people.

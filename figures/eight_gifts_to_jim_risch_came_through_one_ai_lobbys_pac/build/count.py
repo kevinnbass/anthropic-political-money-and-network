@@ -34,4 +34,7 @@ if '--no-picture' not in sys.argv:
         if o.is_file():
             r=subprocess.run([sys.executable,'-IB',str(o),d+'/y.png'],capture_output=True,text=True)
             if r.returncode or ImageChops.difference(Image.open(d+'/y.png').convert('RGB'),Image.open(E/'CARD.png').convert('RGB')).getbbox(): stop('the first picture is another one')
+sys.dont_write_bytecode=True; sys.path.insert(0,str(E/'build')); import count_v2      # the newer card
+try: count_v2.check()
+except (ValueError,KeyError) as x: stop(str(x))
 print(len(G),'gifts,',len(P),'people,','$'+t); print('count: PASS')

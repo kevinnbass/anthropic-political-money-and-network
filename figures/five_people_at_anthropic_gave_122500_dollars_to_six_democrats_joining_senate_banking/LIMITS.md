@@ -2,13 +2,13 @@
 
 **That a seat came from a gift.** Nothing here says that. The release gives no reasons, and the last of these gifts is of October 9, 2026, the list of December 29.
 
-**That the five gave because of Banking.** They gave $94,500 to six new Democrats who go to other committees.
+**That the five gave because of Banking.** They gave $94,500 to six new Democrats who were picked for other committees.
 
 **That anybody asked them or that they agreed on it.** No report says so. Ten gifts in four days is what the reports show, and nothing on why.
 
 **That Anthropic or Nvidia gave.** These are gifts of people who name the company as their employer.
 
-**That the seats are final.** The list is the Democrats' own, for the Congress that begins on January 3, 2027, and the Senate appoints committees by resolution.
+**That the seats are final.** The list was the Democrats' own, of December 29, 2026, for the 120th Congress, and the Senate appoints committees by resolution.
 
 **The Republican side.** The list covers only the Democrats.
 

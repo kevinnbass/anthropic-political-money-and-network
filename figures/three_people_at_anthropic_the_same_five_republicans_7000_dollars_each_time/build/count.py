@@ -156,6 +156,8 @@ def check(args):
         a, n = line.split('  ', 1)
         need(digest(ROOT/n) == a, n)
     print('24 fields of the grid, both cards, previews and manifest match.')
+    import count_v2
+    count_v2.check()
     print('count: PASS')
 
 

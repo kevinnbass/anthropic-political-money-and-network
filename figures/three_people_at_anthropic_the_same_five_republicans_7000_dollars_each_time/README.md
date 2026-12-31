@@ -4,6 +4,14 @@
 
 **Only four people gave to all six Republicans. Three list Anthropic.** From April 10 to June 1, 2026 the reports name 1,594 people who gave to at least one of these six, and 1,560 of them gave to only one. We picked the six after we had seen the gifts, so the count shows how rare the match is and doesn't show who chose. [What the grid leaves out](LIMITS.md).
 
+**A newer card, one point only:**
+
+![Of 1,594 givers only four picked all six Republicans. Three list Anthropic.](CARD__v2.png)
+
+[That card in words](ALT_V2.txt) · [390 px](preview390_V2.png) · [1000 px](preview1000_V2.png). To draw it again: `mkdir new && python3 -B build/bigcard.py build/card_v2.json new/CARD.png`.
+
+The older pictures and the tables are of December 2026. Where they say that somebody chairs a committee, that is what the committee lists of 2026 have.
+
 ## The map with the other givers
 
 ![Four people, the same six Republicans, $7,000 each. Three list Anthropic. One row a politician, one letter a person, one dot a gift, by day.](map/CARD.png)
@@ -26,7 +34,7 @@ From May 1 to 11, 2026 three people who list Anthropic as their employer each ga
 
 ## The five
 
-| Lawmaker | State | Chairs | From people who list Anthropic, January 2025 to November 23, 2026 |
+| Lawmaker | State | Chaired in 2026 | From people who list Anthropic, January 2025 to November 23, 2026 |
 | --- | --- | --- | ---: |
 | Brett Guthrie | Kentucky | [Committee on Energy and Commerce](https://clerk.house.gov/xml/lists/MemberData.xml) | $122,913 |
 | Shelley Moore Capito | West Virginia | [Committee on Environment and Public Works](https://www.senate.gov/general/committee_membership/committee_memberships_SSEV.xml) | $104,000 |
@@ -66,10 +74,10 @@ The reports of May 2026 list 973 people with a gift to at least one of the five.
 ## What speaks against a big reading
 
 1. **The primaries explain the days.** Capito and Ricketts had theirs on May 12, Guthrie on May 19 and Obernolte on June 2. A gift for a primary comes before it. Mast’s primary was on August 18.
-2. **$7,000 is the usual top sum.** One person may give a candidate [$3,500 for each election](https://www.fec.gov/help-candidates-and-committees/candidate-taking-receipts/contribution-limits/), so $7,000 for a primary and a general election. Equal sums prove little. The equal names are the find.
+2. **$7,000 is the usual top sum.** In 2025 and 2026 one person could give a candidate [$3,500 for each election](https://www.fec.gov/help-candidates-and-committees/candidate-taking-receipts/contribution-limits/), so $7,000 for a primary and a general election. Equal sums prove little. The equal names are the find.
 3. **Colleagues talk to each other.** That needs no organizer.
 4. **Others at Anthropic gave Democrats more.** From May 1 to 11 twelve other people who list Anthropic gave $160,000 to [17 Democratic committees](tables/democratic_committees_may_1_to_11.tsv). The five got $136,000 in the same days. None of the $160,000 came from A, B, C or D.
-5. **Many Republicans hold a gavel.** On the House Clerk’s list of December 22, 2026 [78 of the 221 members who sit with the House Republicans](https://clerk.house.gov/xml/lists/MemberData.xml) chair a committee or a subcommittee, 21 of them a full committee. The Senate isn’t counted here.
+5. **Many Republicans hold a gavel.** On the House Clerk’s list of December 22, 2026 [78 of the 221 members who sit with the House Republicans](https://clerk.house.gov/xml/lists/MemberData.xml) chaired a committee or a subcommittee, 21 of them a full committee. The Senate isn’t counted here.
 6. **“In May” matters.** From April to June a fifth person gave to all five. That person lists another company.
 7. **May 11 is a chosen end.** The three gave to other Republicans, too, before and after these 11 days. By June 1 all three had given to Mike Rounds, so the list of five becomes a list of six. One of the three gave Senator Jim Banks $7,000 on April 9.
 8. **Money from people at Anthropic came before May 1, too.** In mid-April three others gave Capito $7,000 each, and on April 29 one gave Mast $7,000. No record ties a gift to an act.

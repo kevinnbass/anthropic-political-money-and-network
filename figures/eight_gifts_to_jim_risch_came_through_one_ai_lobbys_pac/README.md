@@ -4,6 +4,14 @@
 
 [The picture in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
+**A newer card, one point only:**
+
+![Seven people at Anthropic gave $59,500 to Senator Jim Risch's joint fund](CARD__v2.png)
+
+[That card in words](ALT_V2.txt) · [390 px](preview390_V2.png) · [1000 px](preview1000_V2.png). To draw it again: `mkdir new && python3 -B build/bigcard.py build/card_v2.json new/CARD.png`.
+
+The older pictures and the tables are of December 2026. Where they say that Risch or Jordan chairs a committee, that is as it was in 2026.
+
 From October 14 to 20, 2026 eight people gave Senator Jim Risch of Idaho $3,500 each. All eight gifts went through the PAC of the AI Policy Network, a lobby for AI rules. None of the eight lists Anthropic. They list Redwood Research, Rethink Priorities, Adobe, Aurora Innovation and UC Berkeley, work for themselves or have no job.
 
 In the two months before that, eight people who list Anthropic and one at Jane Street had given Risch's campaign and joint fund $71,500. Four of the eight who came through the lobby's PAC also gave $5,000 each to the PAC of Jim Jordan, on one day.
@@ -20,9 +28,9 @@ What the note in the report means: "earmarked" says that a giver named the polit
 
 | Who | What matters | From these people | Gifts | People | Days | Everybody else, first to last day |
 | --- | --- | ---: | ---: | ---: | --- | --- |
-| Jim Risch | chairs Senate Foreign Relations | $99,500 | 17 | 17 | August 7 to October 20, 2026 | 606 people, $235,980 |
+| Jim Risch | chaired Senate Foreign Relations in 2026 | $99,500 | 17 | 17 | August 7 to October 20, 2026 | 606 people, $235,980 |
 | Jim Jordan's PAC | Jordan is its sponsor | $35,000 | 7 | 7 | August 26 to October 31, 2026 | 544 people, $200,634 |
-| Jim Jordan's campaign | chairs House Judiciary | $28,000 | 8 | 8 | August 26 to November 3, 2026 | 1,131 people, $240,258 |
+| Jim Jordan's campaign | Jordan chaired House Judiciary in 2026 | $28,000 | 8 | 8 | August 26 to November 3, 2026 | 1,131 people, $240,258 |
 
 ## Where they work
 
@@ -45,7 +53,7 @@ A to I gave Risch directly or through the joint fund. J to Q are the eight whose
 - **People at Anthropic came before the eight.** Eight of them had given Risch's campaign and joint fund $63,000 by October 2: seven gave the joint fund $8,500 each, one gave the campaign $3,500. The first gift through the lobby's PAC is of October 14. The gift from Jane Street isn't on the lines of the first picture, it's in the bar below them ([the table](tables/the_joint_fund_july_to_october_14.tsv)).
 - **Jordan's PAC, October 14:** four of the eight gave $5,000 each. One other person gave the same that day.
 - **Jordan's campaign, October 1 to 14:** three of these four and a person at the AI Futures Project gave $3,500 each. Three other people gave the campaign $3,000 or more in those 14 days.
-- **Risch and Jordan each chair a committee:** Risch Foreign Relations in the Senate, Jordan the Judiciary in the House.
+- **In 2026 Risch and Jordan each chaired a committee:** Risch Foreign Relations in the Senate, Jordan the Judiciary in the House.
 
 ## What happened when
 
@@ -59,9 +67,9 @@ A to I gave Risch directly or through the joint fund. J to Q are the eight whose
 3. **Passing gifts on is common.** From July to November 23 AIPAC's PAC passed on 50 gifts with $113,391 to Risch's campaign, the AI lobby's PAC eight with $28,000.
 4. **The four didn't use the lobby's PAC for Jordan.** Those gifts came through Democracy Engine, a payment service.
 5. **Risch gets many gifts of $3,500.** 32 other people gave the campaign $3,000 or more from July to September.
-6. **People who care about AI and China have a reason of their own to like Risch.** Risch helped introduce the MATCH Act in April, half a year before. Anthropic backs that bill in public ([a post of November 22, 2026](https://x.com/i/status/2124299523094954480) by Sarah Heck of Anthropic). Risch was also up for election on November 3.
+6. **People who care about AI and China have a reason of their own to like Risch.** Risch helped introduce the MATCH Act in April, half a year before. Anthropic backed that bill in public ([a post of November 22, 2026](https://x.com/i/status/2124299523094954480) by Sarah Heck of Anthropic). Risch was also up for election on November 3.
 7. **Republicans had been pointed to this lobby.** On July 22, 2026 the blogger Ozy Brennan [advised Republicans who worry about AI safety](https://thingofthings.substack.com/p/donation-recommendations-for-effective-774) to ask the AI Policy Network for names of candidates. The post names neither Risch nor Jordan.
-8. **The sums are equal because the law caps them** at $3,500 for one election and $5,000 a year for such a PAC.
+8. **The sums are equal because the law capped them** in 2026 at $3,500 for one election and $5,000 a year for such a PAC.
 
 ## The tables and the reports
 

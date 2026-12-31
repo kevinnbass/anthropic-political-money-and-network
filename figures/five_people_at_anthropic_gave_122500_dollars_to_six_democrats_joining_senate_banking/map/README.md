@@ -4,7 +4,9 @@
 
 [The picture in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
-Ten people gave twelve incoming Democratic senators $362,500 from April 30 to October 13, 2026. Five of the ten list Anthropic. The others list Trajectory Labs, Jane Street, OpenAI, Rethink Priorities, or no employer. Six of the twelve senators are picked for the Banking Committee, six for other committees.
+The picture is of December 30, 2026. An "incoming senator" on it is somebody who was elected in November 2026.
+
+Ten people gave twelve Democrats who won Senate seats in November 2026 $362,500 from April 30 to October 13, 2026. Five of the ten list Anthropic. The others list Trajectory Labs, Jane Street, OpenAI, Rethink Priorities, or no employer. Six of the twelve were picked for the Banking Committee, six for other committees.
 
 **On the map: 10 people, 5 of them list Anthropic, 86 gifts, $362,500.** Each letter is one person with that person's own money. A company may not give to a campaign for Congress, and an employer line says where a person works, not who paid.
 

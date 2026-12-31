@@ -13,7 +13,7 @@ sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import draw_card
 ROOT = Path(__file__).resolve().parent.parent
-TITLE = "Five people at Anthropic gave $122,500 to six Democrats joining Senate Banking."
+TITLE = "Five people at Anthropic gave $122,500 to six Democrats picked for Senate Banking in December 2026."
 NEW = ['Chris Pappas', 'Peggy Flanagan', 'Abdul El-Sayed', 'Troy Jackson', 'James Talarico', 'Sherrod Brown']
 # El-Sayed's three reports of Dec. 23, 2026 have the same lines for both companies as the versions before them.
 SAME = {'2062202': '2058153', '2062215': '2058267', '2062217': '2059205'}
@@ -158,6 +158,7 @@ def check(args):
     # every dollar figure on the page has to come out of a table
     known = {draw_card.usd(float(v)) for n in ('the_13_democrats', 'new_democrats_on_other_committees', 'joint_funds', 'who_gave_to_how_many_of_the_six', 'what_two_campaigns_took_in') for r in draw_card.table(n) for c, v in r.items() if 'dollars' in c}
     known |= {'$122,500', '$94,500', '$288,300', '$213,834', '$480,300', '$221,988', '$35,000', '$21,000', '$3,500', '$2,500', draw_card.usd(sum(float(m[draw_card.FIVE]) for m in M))}
+    known.add(draw_card.usd(sum(float(r['dollars']) for r in draw_card.table('the_ten_people_and_their_gifts'))))   # the newer card
     for n, body in (('README.md', page), ('LIMITS.md', limits), ('ALT.txt', alt)):
         for s in re.findall(r'\$\d[\d,]*\d', body):
             need(s in known, n+': a sum from no table: '+s)
@@ -205,6 +206,8 @@ def check(args):
         a, n = line.split('  ', 1)
         need(digest(ROOT/n) == a, n)
     print('Card, previews and manifest match.')
+    import count_v2
+    count_v2.check()
     print('count: PASS')
 
 

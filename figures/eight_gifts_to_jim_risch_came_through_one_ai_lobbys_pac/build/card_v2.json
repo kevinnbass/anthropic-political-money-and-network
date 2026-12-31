@@ -1,0 +1,29 @@
+{
+ "title": "*Seven people at Anthropic* gave $59,500 to Senator Jim Risch's joint fund",
+ "sub": "Risch, a Republican from Idaho, chaired the Senate Foreign Relations Committee when the money came.",
+ "bars": {
+  "head": "What people gave the fund from July 1 to October 14, 2026",
+  "rows": [
+   {
+    "name": "Seven at Anthropic",
+    "value": 59500,
+    "label": "$59,500",
+    "red": true
+   },
+   {
+    "name": "One at Jane Street",
+    "value": 8500,
+    "label": "$8,500"
+   },
+   {
+    "name": "511 others",
+    "value": 12373,
+    "label": "$12,373"
+   }
+  ]
+ },
+ "foot": [
+  "An eighth person at Anthropic gave Risch's campaign $3,500. The fund collects money for Risch's campaign and PAC. By November 23 its reports showed no money going on to either. It's their own money, and legal. No record ties a gift to a bill.",
+  "Source: Friends of Jim Risch, reports to the Federal Election Commission."
+ ]
+}

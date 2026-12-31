@@ -38,7 +38,7 @@
 
 **Money paid back.** $287.11 that C gave Obernolte above the $7,000 was paid back on May 11, and $143.56 of S on September 10. Both are taken off.
 
-**Who held a gavel on May 1.** The committee lists linked here were saved in December 2026. A copy of the committee lists loaded on April 16, 2026 has the same five as chairs. Ricketts chairs a second subcommittee, on fisheries, water and wildlife. In the April copy Capito also chairs a subcommittee of Appropriations.
+**Who held a gavel on May 1.** The committee lists linked here were saved in December 2026. A copy of the committee lists loaded on April 16, 2026 has the same five as chairs. Ricketts chaired a second subcommittee, on fisheries, water and wildlife. In the April copy Capito also chairs a subcommittee of Appropriations.
 
 **The other gifts of the 11 days.** The 17 Democratic committees come from the Federal Election Commission’s bulk file, by the party that the committee itself is filed under. Their own reports give the same $160,000. A fund without a party label isn’t in it. That A, B and C gave to no other candidate from May 1 to 11 rests on the bulk file: a gift whose report doesn’t print the employer or the same name can be missed.
 
