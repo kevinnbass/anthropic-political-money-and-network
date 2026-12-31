@@ -29,7 +29,7 @@ def seats_table(seats):
 def main():
     seats, old = T('all_535_seats.tsv'), T('the_congress_of_january_2025.tsv')
     ok('seats, each once', (len(seats), len({r['seat'] for r in seats})), (535, 535))
-    ok('members in January 2025', tally(old), (534, 262, 272, 434, 100))
+    ok('members in January 2025', tally(old), (533, 262, 271, 434, 99))
     # every kind of tie again from its own lines
     people, days, one = collections.Counter(), {}, collections.defaultdict(set)
     for g in T('gifts_of_people.tsv'):
@@ -55,8 +55,8 @@ def main():
     ok('by a former aide', tally([by[s] for s in aide]), (15, 6, 9, 10, 5))
     ok('at least one', tally([by[s] for s in ties]), (292, 219, 73, 219, 73))
     ok('all seats', tally(seats), (535, 316, 219, 435, 100))
-    ok('only through one person', len(solo), 26)
-    ok('without that person', len(ties)-len(solo), 266)
+    ok('only through one person', len(solo), 27)
+    ok('without that person', len(ties)-len(solo), 265)
     for name, s in (('districts with at least one of three', ties), ('the same without that person', ties-solo)):
         ok(name, sum(r['chamber'] == 'House' and any(t['seat'] in s for t in seats if t['seat'] == r['seat'] or (t['chamber'] == 'Senate' and t['seat'][:2] == r['seat'][:2])) for r in seats), 431)
     ok('seats with a gift of that person', sum('yes' in v for v in one.values()), 80)
@@ -65,7 +65,7 @@ def main():
     before = {g['member'] for g in T('gifts_of_people_2023_2024.tsv') if '2023' <= g['day'] < '2025'}
     ok('January 2025, with a tie', (tally([r for r in old if r['tie'] == 'yes']), before == {r['member'] for r in old if r['tie'] == 'yes'}), ((14, 14, 0, 10, 4), True))
     m = T('eight_companies_by_member.tsv')
-    want = {'Anthropic': (9, 224), 'Google': (331, 321), 'Lockheed Martin': (357, 311), 'Microsoft': (272, 282), 'JPMorgan': (251, 231), 'Meta': (170, 200), 'Nvidia': (58, 123), 'OpenAI': (19, 99)}
+    want = {'Anthropic': (9, 224), 'Google': (331, 321), 'Lockheed Martin': (356, 311), 'Microsoft': (272, 282), 'JPMorgan': (251, 231), 'Meta': (170, 200), 'Nvidia': (58, 123), 'OpenAI': (19, 99)}
     text = (ROOT/'README.md').read_text(encoding='utf8')
     for r in T('eight_companies.tsv'):
         c = r['company']

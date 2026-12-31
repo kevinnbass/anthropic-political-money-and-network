@@ -1,6 +1,6 @@
 # Anthropic had ties to 14 members of Congress in January 2025. In the new Congress it's 292 of 535 seats.
 
-![Two fields of small squares, one square a seat, under the title: Anthropic's ties to Congress in two years: 14 seats to 292. Left, January 2025: 14 of 262 Democrats and 0 of 272 Republicans are colored. Right, the new Congress: 219 of 316 Democrats and 73 of 219 Republicans are colored, 26 of the Democrats in a lighter color, because one person's gifts of a single day are their only tie.](CARD.png)
+![Two fields of small squares, one square a seat, under the title: Anthropic's ties to Congress in two years: 14 seats to 292. Left, January 2025: 14 of 262 Democrats and 0 of 271 Republicans are colored. Right, the new Congress: 219 of 316 Democrats and 73 of 219 Republicans are colored, 27 of the Democrats in a lighter color, because one person's gifts of a single day are their only tie.](CARD.png)
 
 The new Congress is the one that opens on January 3, 2027. The count runs to November 23, 2026, the last day in the newest campaign reports. It counts only three kinds of ties:
 
@@ -21,7 +21,7 @@ Two independents are counted with the Democrats. The four who led Congress in 20
 
 ## "More than half" hangs on one person
 
-A majority of the 535 seats is 268. On November 13, 2026, ten days after the election, one person who lists Anthropic gave $7,000 each to 83 House Democrats, 80 of them with a vote in the new House. For 26 of the 80 that is the only tie. **Without that one person it's 266, two short of a majority.** On the card the 26 are the lighter squares.
+A majority of the 535 seats is 268. On November 13, 2026, ten days after the election, one person who lists Anthropic gave $7,000 each to 83 House Democrats, 80 of them with a vote in the new House. For 27 of the 80 that is the only tie. **Without that one person it's 265, three short of a majority.** On the card the 27 are the lighter squares.
 
 A district has three members of Congress, one in the House and two in the Senate. In 431 of the 435 districts at least one of the three has a tie, with or without that one person.
 
@@ -45,7 +45,7 @@ Members with a gift from people who list the company, or from the company's PAC 
 | Company | 2023-24: people | PAC | Either | 2025-26: people | PAC | Either |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Google | 235 | 209 | **331** | 244 | 165 | **321** |
-| Lockheed Martin | 104 | 299 | **357** | 114 | 243 | **311** |
+| Lockheed Martin | 103 | 298 | **356** | 114 | 243 | **311** |
 | Microsoft | 177 | 154 | **272** | 210 | 126 | **282** |
 | JPMorgan | 136 | 154 | **251** | 144 | 121 | **231** |
 | Anthropic | 9 | 0 | **9** | 196 | 74 | **224** |
@@ -66,7 +66,7 @@ The rest is in [LIMITS.md](LIMITS.md).
 
 ## How it was counted
 
-- **The seats:** the [list of the Clerk of the House](https://clerk.house.gov/xml/lists/unofficial-120-member-elect-data.xml) of December 17, 2026, and the 100 senators of the opening day. January 2025 is everybody who sat on January 3, 2025: 534, one seat was empty.
+- **The seats:** the [list of the Clerk of the House](https://clerk.house.gov/xml/lists/unofficial-120-member-elect-data.xml) of December 17, 2026, and the 100 senators of the opening day. January 2025 is everybody who sat on January 3, 2025: 533. Two seats were empty, Florida's 1st district and one of West Virginia's in the Senate, whose new senator began on January 14.
 - **The people:** each gift line in the reports to the election commission, with refunds taken off. Where a report has employer and job in each other's columns, the line counts, too. A gift to a joint fund counts only where the report shows the member's share.
 - **Both elections alike:** any gift counts, however small. In 2023-24 that makes 14 members, four of them with $50 or less.
 - **The PAC:** its reports line by line. Three members whose gifts were voided stand as no PAC gift.
@@ -411,7 +411,7 @@ By state, House first by district number, S1 to S3 are the Senate seats by class
 | NH-S2 | Chris Pappas | D | yes | 2026-04-04 |  |  |
 | NH-S3 | Maggie Hassan | D | yes | 2025-06-07 |  |  |
 | NJ01 | Donald Norcross | D | no |  |  |  |
-| NJ02 | Zack Mullock | D | yes | 2026-11-13 |  |  |
+| NJ02 | Zack Mullock | D | yes | 2026-11-13 (one person only) |  |  |
 | NJ03 | Herbert C. Conaway, Jr. | D | yes |  | yes |  |
 | NJ04 | Christopher H. Smith | R | no |  |  |  |
 | NJ05 | Josh Gottheimer | D | yes | 2026-01-27 |  |  |

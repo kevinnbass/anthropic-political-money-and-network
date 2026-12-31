@@ -64,8 +64,8 @@ def main(out):
     d.text((L+66, y), f'{solo} seats where one person\u2019s gifts of a single day are the only tie.', font=font(66, 550), fill=INK)
     y += 104
     for s in ('A tie is contact, not a vote. The people\u2019s gifts are their own money.',
-              'Two independents count with the Democrats. One seat was empty in January 2025.',
-              'Counted by November 23, 2026. Sources: FEC, lobbying reports, Anthropic.'):
+              'Two independents count with the Democrats. Two seats were empty on January 3, 2025.',
+              'Counted through November 23, 2026. Sources: FEC, lobbying reports, Anthropic.'):
         d.text((L, y), s, font=font(64, 450), fill=SEC)
         assert L+d.textlength(s, font=font(64, 450)) <= R, s
         y += 84
