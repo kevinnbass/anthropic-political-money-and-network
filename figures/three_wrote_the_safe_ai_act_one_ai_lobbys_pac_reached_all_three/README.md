@@ -10,6 +10,12 @@ The group isn't Anthropic. 27 people paid $140,000 into its PAC, and nine of the
 
 **On the map: 33 people, 15 of them list Anthropic, 50 gifts, $1,029,500.** Each letter is one person with that person's own money. A company may not give to a campaign, and an employer line says where a person works, not who paid.
 
+## The three in one picture
+
+![They wrote the AI bill. One AI lobby's PAC reached all three: Don Beyer, $21,000 through the PAC; Celeste Maloy, $5,000 from the PAC; Sara Jacobs, $10,000 from the PAC. Under them the page of their press release with the words of the lobby's president.](CARD__v2.png)
+
+[This picture in words](ALT_V2.txt) · [390 px](preview390_V2.png) · [1000 px](preview1000_V2.png). It shows only the money of the lobby's PAC, not the gifts of single people on the map above. The $21,000 to Beyer went through the PAC, and the PAC gave Beyer nothing of its own. The reports don't say what a gift was for, and the PAC gave to 20 others, too: [the money](tables/v2_the_money.tsv) · [the 20 others](tables/v2_the_20_others.tsv) · [who paid the PAC](tables/v2_who_paid_the_pac.tsv) · [where its money went](tables/v2_where_the_140000_went.tsv) · [the words](tables/v2_the_words.tsv). The release is a page of the House, [beyer.house.gov](https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9319).
+
 ## Who got it
 
 | Who | What matters | From these people | Gifts | People | Days | Everybody else, same days |
@@ -33,7 +39,7 @@ The employer as the gift's own line prints it.
 ## What stands out
 
 - **Beyer:** three people who list Anthropic gave $7,000 each, and the money went through the lobby's PAC. The PAC gave Beyer nothing of its own.
-- **Maloy:** the PAC gave $5,000 on June 16, 2026, a week before the primary. Two days later the campaign booked $1,000 from the president of the group.
+- **Maloy:** the PAC gave $5,000 on June 16, 2026, a week before the primary. On June 18 the campaign booked $1,000 from the president of the group.
 - **Jacobs:** the PAC gave $5,000 to the campaign, which paid $1,500 back, and $5,000 to PAC for Good, the PAC that Jacobs runs.
 - **12 people from the AI safety world gave Beyer $65,000** since the summer of 2025. Five of them list Anthropic there, and a sixth lists it at Maloy. **21 gave Maloy $74,500**, ten list Anthropic. Three of these people gave to both.
 - **In California and Washington State 14 people gave Beyer $2,500 or more** from July 2025 to November 3, 2026. Nine of them are from this circle.
@@ -86,7 +92,8 @@ Python 3.11 or later with [Pillow](build/requirements.txt), from this folder:
 
 ```sh
 python3 -IB build/count.py --check
+python3 -IB build/count_v2.py
 sha256sum -c MANIFEST.sha256
 ```
 
-The first line adds up every dot, compares the sums with the tables and this page, and draws the picture again. To check a gift, open the report by its number and look for the receiver, the day and the sum.
+The first line adds up every dot, compares the sums with the tables and this page, and draws the picture again. The second does the same for the second picture. To check a gift, open the report by its number and look for the receiver, the day and the sum.
