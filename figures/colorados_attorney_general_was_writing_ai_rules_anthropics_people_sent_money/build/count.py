@@ -44,28 +44,57 @@ def again(folder):
             if line.startswith('"20255047944"'):
                 c = line.strip().strip('"').split('","')
                 v.append((c[2][:10], float(c[1]), c[3].upper(), (c[4].upper().split() or [''])[0], line))
+    given = [q for q in v if '","Other Receipts","' not in q[4]]  # a voided refund check comes back as 'Other Receipts': no gift
     anth = [q for q in v if re.search(r'"ANTHROPIC(,? PBC)?"', q[4])]
     equal(Counter((q[0], int(q[1])) for q in anth), Counter((r['day'], int(r['dollars'])) for r in table('the_18_gifts')), 'gifts in the state file')
     equal(len({q[2:4] for q in anth}), 18, 'different people')
     for r in table('people_of_one_employer_in_14_days'):
         # the employer is the first field after the candidate's name, five fields before the end
-        e = [q for q in v if q[1] > 0 and re.match(SPELL.get(r['employer'], r['employer'].upper()), q[4].strip().split('","')[22].strip().upper()+'"') and '","Individual"' in q[4]]
+        e = [q for q in given if q[1] > 0 and re.match(SPELL.get(r['employer'], r['employer'].upper()), q[4].strip().split('","')[22].strip().upper()+'"') and '","Individual"' in q[4]]
         for floor, col in ((500, 'people with $500 or more'), (0, 'people with gifts of any size, busiest 14 days')):
             w = [q for q in e if q[1] >= floor]
             most = max((len({q[2:4] for q in w if a <= q[0] <= str(dt.date.fromisoformat(a)+dt.timedelta(13))}) for a in {q[0] for q in w}), default=0)
             equal(most, int(r[col]), 'employer '+r['employer']+', '+col)
-    two = [q for q in v if '2026-08-21' <= q[0] <= '2026-09-03' and q[1] > 0 and '","CA","' in q[4] and '","Individual"' in q[4]]
+    two = [q for q in given if '2026-08-21' <= q[0] <= '2026-09-03' and q[1] > 0 and '","CA","' in q[4] and '","Individual"' in q[4]]
     for r in table('californians_in_the_two_weeks'):
         w = [q for q in two if q[1] >= int(r['gifts from this many dollars up'])]
         equal((len({q[2:4] for q in w}), len({q[2:4] for q in w if '"ANTHROPIC' in q[4]})), (int(r['people with an address in California']), int(r['of them list Anthropic'])), 'California')
-    w = [q for q in v if '2026-08-21' <= q[0] <= '2026-09-03' and q[1] >= 1400 and '","Individual"' in q[4]]
+    w = [q for q in given if '2026-08-21' <= q[0] <= '2026-09-03' and q[1] >= 1400 and '","Individual"' in q[4]]
     equal((len(w), sum('"ANTHROPIC' in q[4] for q in w)), (67, 16), 'gifts of $1,400 or more')
     m = {r['what']: r['number'] for r in table('the_whole_campaign')}
-    equal((len(v), max(q[0] for q in v), f'{sum(q[1] for q in v if q[1] > 0):.2f}'), (int(m['entries in the file for this campaign']), m['last day with an entry in the file'], m['all money in, Jan. 2, 2025 to Dec. 3, 2026, before returns']), 'the whole campaign')
-    w = [q for q in v if '2026-08-21' <= q[0] <= '2026-09-03' and q[1] > 0 and '","Individual"' in q[4]]
+    equal((len(v), max(q[0] for q in v), f'{sum(q[1] for q in given if q[1] > 0):.2f}'), (int(m['entries in the file for this campaign']), m['last day with an entry in the file'], m['all money in, Jan. 2, 2025 to Dec. 3, 2026, before returns']), 'the whole campaign')
+    w = [q for q in given if '2026-08-21' <= q[0] <= '2026-09-03' and q[1] > 0 and '","Individual"' in q[4]]
     equal((len(w), f'{sum(q[1] for q in w):.2f}'), (int(m['gifts of individuals, Aug. 21 to Sept. 3, 2026']), m['their dollars']), 'the 14 days')
+    void = [q for q in v if '","Other Receipts","' in q[4]]
+    equal((len(void), all('VOIDED REFUND' in q[4] for q in void), f'{sum(q[1] for q in void):.2f}'), (20, True, m['dollars of all 20 voided refunds of the campaign, not counted as money in']), 'voided refunds')
+    w = [q for q in void if '2026-08-21' <= q[0] <= '2026-09-03']
+    equal((len(w), {q[0] for q in w}, f'{sum(q[1] for q in w):.2f}'), (int(m['voided refund checks of Sept. 3, 2026, not counted as gifts']), {'2026-09-03'}, m['dollars of these five checks']), 'voided refunds of Sept. 3')
+    others(given)
     print(f"The state's files, {len(v):,} lines of this campaign, give the same gifts, people, employers and Californians.")
     return {q[2:4] for q in anth if '2026-08-21' <= q[0] <= '2026-09-03'}
+
+
+def others(given):
+    """everybody else at Weiser on the map: a refund up to Sept. 20 is taken off that person's newest gifts first"""
+    left, first = defaultdict(list), Counter()
+    for q in sorted((q for q in given if '","Individual"' in q[4] and not re.search(r'"(ANTHROPIC|OPEN ?AI)', q[4].upper())), key=lambda q: (q[0], q[1] < 0)):
+        if q[1] > 0:
+            left[q[2:4]].append([q[1], q[0]])
+            if '2026-08-21' <= q[0] <= '2026-09-03':
+                first[q[2:4]] += q[1]
+        elif q[0] <= '2026-09-20':
+            back = -q[1]
+            for g in reversed(left[q[2:4]]):
+                t = min(back, g[0])
+                g[0], back = g[0]-t, back-t
+    rest = {k: sum(g[0] for g in x if '2026-08-21' <= g[1] <= '2026-09-03') for k, x in left.items()}
+    kept = [x for x in rest.values() if x > .005]
+    with open(ROOT/'map/tables/who_got_it.tsv', encoding='utf-8', newline='') as f:
+        r = next(csv.DictReader(f, delimiter='\t'))
+    equal((r['receiver'], len(kept), round(sum(kept))), ('Phil Weiser', int(r['other_people_same_days']), int(r['their_dollars'])), 'everybody else on the map')
+    says = (ROOT/'map/LIMITS.md').read_text(encoding='utf-8')
+    for s in (f'{len(first):,} other people gave ${sum(first.values()):,.0f}', f'${sum(first.values())-sum(kept):,.0f} of it was paid back', f'leaves {len(kept):,} people and ${sum(kept):,.0f}'):
+        equal(s in says, True, 'limits of the map: '+s)
 
 
 def two_states(people, ma, il):
@@ -110,11 +139,15 @@ def check(args):
     equal([n for n in p if int(p[n]['people with gifts of any size, busiest 14 days']) > 17], ['Xcel Energy', 'University of Colorado', 'State of Colorado'], 'more than 17 with small gifts')
     equal(p['Xcel Energy']['people with gifts of any size, busiest 14 days'], '36', 'Xcel, any size')
     c = {r['gifts from this many dollars up']: list(r.values())[1:] for r in table('californians_in_the_two_weeks')}
-    equal((c['500'], c['1']), (['17', '14'], ['35', '14']), 'California')
+    equal((c['500'], c['1']), (['17', '14'], ['34', '14']), 'California')
     equal([r['people of the 17'] for r in table('gifts_to_ai_lawmakers_in_two_other_states')], ['4', '5', '1', '3', '8'], 'two other states')
     m = {r['what']: r['number'] for r in table('the_whole_campaign')}
-    equal((m['their dollars'], m['of it from the 17'], m['gifts of individuals, Aug. 21 to Sept. 3, 2026']), ('273819.80', '23400', '1470'), 'the 14 days')
+    equal((m['their dollars'], m['of it from the 17'], m['gifts of individuals, Aug. 21 to Sept. 3, 2026']), ('272534.80', '23400', '1465'), 'the 14 days')
     equal([r['number'] for r in table('what_else_the_17_gave')], ['17', '14', '1', '50'], 'fourteen of the 17')
+    page = (ROOT/'README.md').read_text(encoding='utf-8')
+    for s in (f"14 of {c['1'][0]}.", f"Individuals gave ${float(m['their dollars']):,.0f} in those 14 days, in {int(m['gifts of individuals, Aug. 21 to Sept. 3, 2026']):,} gifts"):
+        equal(s in page, True, 'the page: '+s)
+    equal(f"9% of ${float(m['their dollars']):,.0f}" in (ROOT/'ALT.txt').read_text(encoding='utf-8'), True, 'the card in words')
     print('18 people, 17 of them in 14 days, $23,400.')
     n = 0
     if args.papers:

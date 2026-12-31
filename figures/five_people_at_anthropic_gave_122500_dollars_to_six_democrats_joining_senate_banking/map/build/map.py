@@ -19,7 +19,7 @@ GROUPS = {'Anthropic': (RUST, '#fff', 'Anthropic'), 'AI safety group': ('#1d4e6b
           'grant giver': ('#e0a82e', INK, 'Grant giver'), 'other or none': (INK, '#fff', 'Other or none')}
 COLS = {'people': ['letter', 'group', 'employer_printed', 'job_printed', 'city_state'], 'rows': ['row', 'role', 'party', 'total_from_circle', 'others_same_days'],
         'gifts': ['row', 'day', 'letter', 'dollars', 'report', 'line'], 'events': ['day', 'text', 'source_address'], 'words': ['key', 'text']}
-KEYS = {'title_1', 'title_2', 'subtitle', 'foot_1', 'foot_2', 'foot_3', 'foot_4', 'sources', 'breaks', 'before_1', 'before_2', 'key_note', 'shade'}
+KEYS = {'title_1', 'title_2', 'subtitle', 'foot_1', 'foot_2', 'foot_3', 'foot_4', 'foot_5', 'sources', 'breaks', 'before_1', 'before_2', 'key_note', 'shade'}
 MON = ['Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.']
 NUM = 'no one two three four five six seven eight nine ten'.split()
 GRID_OVER, MAXROWS, RMIN = 30, 14, 24
@@ -549,7 +549,7 @@ def row_heights(D, B, r, sz, s, t):
     H = []
     for q in D['rows']:
         lab = [tw(label_of(p), sz, 600) for b in B for c in b['cols'] for _, p in c['piles'][q['row']]]; deep = max([len(p) for b in B for c in b['cols'] for _, p in c['piles'][q['row']]] or [1])
-        up = 10 + ((max(lab or [0]) + .5 * sz) * .7071 + 1.12 * r); H.append((max(up + (deep - 1) * 2.2 * r + r + 16, left_height(q, t)), up, deep))
+        up = 10 + ((max(lab or [0]) + .5 * sz) * .7071 + 1.12 * r); H.append((max(up + (deep - 1) * 2.2 * r + r + 11, left_height(q, t)), up, deep))
     return H
 
 
@@ -634,7 +634,7 @@ def key_height(D, K):
 
 
 def foot_height(D):
-    n = sum(1 for k in ('foot_2', 'foot_3', 'foot_4') if D['words'].get(k)); return 46 + (84 if D['words'].get('foot_1') else 14) + 62 * n + 66
+    n = sum(1 for k in ('foot_2', 'foot_3', 'foot_4', 'foot_5') if D['words'].get(k)); return 46 + (84 if D['words'].get('foot_1') else 14) + 62 * n + 66
 
 
 def tops(D, B, mode):
@@ -670,10 +670,10 @@ def draw_foot(S, D, y):
         y += 84; S.text(L, y, w['foot_1'], 66, 700, width=RR - L, least=50, what='foot_1')
     else:
         y += 14
-    for k in ('foot_2', 'foot_3', 'foot_4'):
+    for k in ('foot_2', 'foot_3', 'foot_4', 'foot_5'):
         if w.get(k):
             y += 62; S.text(L, y + 12, w[k], 50, 500, SEC, width=RR - L, least=43, what=k)
-    y += 66; S.text(L, y + 12, 'Sources   ' + w['sources'], 46, 450, MUTE, width=RR - L, least=39, what='sources'); return y + 46
+    y += 66; S.text(L, y + 12, 'Sources   ' + w['sources'], 46, 450, MUTE, width=RR - L, least=39, what='sources'); return y + 39
 
 
 def draw_top(S, D, B, lines, mode, bot):
@@ -703,7 +703,7 @@ def left_sizes(D, t, box=1000):
         zn = fit(row_name, int(56 * t), 680, room, 40); zr = fit(lambda q: q['role'], int(42 * t), 560, room, 34)
         if zn >= min(50, int(56 * t)) and zr >= min(38, int(42 * t)) and all(tw(row_name(q), zn, 680) <= room and tw(q['role'], zr, 560) <= room for q in R):
             break
-    zo = fit(others_text, int(40 * t), 500, box, 34)
+    zo = fit(others_text, int(40 * t), 500, min(box, 915), 34)
     zo = min(zo, max(zr, 36)); zn = min(zn, max(50, int(1.5 * zr)))
     need = max([max(tw(row_name(q), zn, 680), tw(q['role'], zr, 560)) + sw + 40 for q in R] + [tw(others_text(q), zo, 500) for q in R] + [tw(D['words'].get(k, ''), z, w) for k, z, w in (('before_1', 52, 560), ('before_2', 56, 740))])
     return zs, sw, zn, zr, zo, need
@@ -716,7 +716,7 @@ def row_name(q):
 def others_text(q):
     if q['others'] == (0, 0):
         return 'no other giver listed in these days'
-    return f'others, same days: {q["others"][0]:,} {"person" if q["others"][0] == 1 else "people"}, {money(q["others"][1])}' if q['others'] else ''
+    return f"others' direct gifts, same days: {q["others"][0]:,} {"person" if q["others"][0] == 1 else "people"}, {money(q["others"][1])}" if q['others'] else ''
 
 
 def draw_left(S, D, tops_, H, t):
@@ -750,7 +750,7 @@ def draw_dots(D):
                 d = q['days'][0]; S.text((q['a'] + q['b']) / 2, head + 122, day_text(d) if d.month != b['days'][0].month else str(d.day), 46, 600, RUST if q.get('shade') or b['shade'] else SEC, 'm', what='day')
         for q in b['cols']:
             for (h, up, deep), y0, row in zip(H, ys, D['rows']):
-                y1 = y0 + h - 16 - r - (deep - 1) * 2.2 * r
+                y1 = y0 + h - 11 - r - (deep - 1) * 2.2 * r
                 for n, pile in q['piles'][row['row']]:
                     x = q['x0'] + (n + .5) * geo['pitch']
                     for j, g in enumerate(pile):

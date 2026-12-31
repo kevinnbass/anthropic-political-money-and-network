@@ -62,11 +62,11 @@ One letter is one person. We print no names.
 
 ## 14 of 17 Californians
 
-17 people with an address in California gave Weiser $500 or more from August 21 to September 3. **14 of them list Anthropic.** The floor of $500 matters: with gifts of any size it is 14 of 35.
+17 people with an address in California gave Weiser $500 or more from August 21 to September 3. **14 of them list Anthropic.** The floor of $500 matters: with gifts of any size it is 14 of 34.
 
 | Gifts from | People in California | Of them list Anthropic |
 | --- | --- | --- |
-| $1 | 35 | 14 |
+| $1 | 34 | 14 |
 | $250 | 19 | 14 |
 | $300 | 17 | 14 |
 | $500 | 17 | 14 |
@@ -112,7 +112,7 @@ For each employer, the 14 days with the most people who gave Weiser $500 or more
 1. **The state’s file doesn’t tie the gifts to the rules,** or say that anybody asked for them.
 2. **Whether Anthropic commented on the rules isn’t on record here.** The state’s comment site isn’t part of this page.
 3. **Weiser promises to be tougher.** After the election Weiser spoke of a different approach from the outgoing governor, Jared Polis, and [told The Gazette](https://gazette.com/2026/12/29/gov-elect-phil-weiser-outlines-priorities-ahead-of-swearing-in/): “I want to crack down on Big Tech on abuses like the social media concerns I have or AI concerns like surveillance pricing,” and “We’re going to be much more aggressive and hold them accountable.”
-4. **It is a small part of the money.** Individuals gave $273,820 in those 14 days, in 1,470 gifts. The 17 are 9% of it, and 0.2% of the $9.8 million that the campaign took in before returns.
+4. **It is a small part of the money.** Individuals gave $272,535 in those 14 days, in 1,465 gifts. The 17 are 9% of it, and 0.2% of the $9.8 million that the campaign took in before returns. Five entries of September 3, $1,285 together, are voided refund checks and don’t count as gifts.
 5. **There is an ordinary reason.** Weiser had won the primary on June 30 and was [“heavily favored to win”](https://www.ksut.org/government-politics/2026-06-30/colorado-democratic-gubernatorial-primary-election-results-weiser-defeats-bennet). People give to the likely winner.
 6. **These people give widely.** In the same 14 days at least 14 of the 17 [also gave to others](tables/what_else_the_17_gave.tsv), to between 1 and 50 other receivers.
 7. **Comments stayed open until October 26.** The office wrote that for the final rules it would consider all of them. September 4 counted for the draft in between. The office got [“over sixty”](https://coag.gov/app/uploads/2026/10/2026.09.28-Interim-Rules-Cover-Letter_updated-v2.docx) comments from August 11 to September 4, and speaks of [“more than 300 written stakeholder comments”](https://coag.gov/app/uploads/2026/12/2026.12.11-ADMT-Chatbot-Cover-Letter_.pdf) in the end.

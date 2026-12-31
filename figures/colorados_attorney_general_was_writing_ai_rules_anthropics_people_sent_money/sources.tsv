@@ -25,10 +25,10 @@ Colorado Politics, election	https://www.coloradopolitics.com/2026/11/03/phil-wei
 The same, text		elected.txt	2026-11-03	d303a6970642380d84336d473d18528da119865173e71e42ebaff3d5cf2eeab1
 Colorado hearing decision on another campaign, with the $1,450 limit	https://www.coloradopolitics.com/wp-content/uploads/2026/10/20261002InitialDecisionMarx2026AHO21.pdf	limit_decision.pdf	2026-10-02	3a2cc8b53b9fca584432936ef54e3adcb18e0f2aaf748ac1ff2eef0ba4f59092
 The same, text		limit_decision.txt	2026-10-02	84f75037c9fc01c8a136bd1d9a3d4beb62f73fc39c9f873c6cca039d88a88fe3
-Table, californians in the two weeks	tables/californians_in_the_two_weeks.tsv	californians_in_the_two_weeks.tsv	2026-12-29	0db653487b0bd9f531944c693bde9645ded50da8978b2116cf671b43979d2aa0
+Table, californians in the two weeks	tables/californians_in_the_two_weeks.tsv	californians_in_the_two_weeks.tsv	2026-12-31	828c60992fbcb034623d96a7340ab21d1f126e8bc97a1aa290da495d85f95e96
 Table, events	tables/events.tsv	events.tsv	2026-12-29	cc74c51c0471cdd957af9e771aff4440016a7f0a92244b0ed4820705d568cb40
 Table, gifts to ai lawmakers in two other states	tables/gifts_to_ai_lawmakers_in_two_other_states.tsv	gifts_to_ai_lawmakers_in_two_other_states.tsv	2026-12-29	d031ccc33f4675385e41a18c17762b6836f135b0f0f7a0ef211d875f4fc14150
 Table, people of one employer in 14 days	tables/people_of_one_employer_in_14_days.tsv	people_of_one_employer_in_14_days.tsv	2026-12-29	6163e7d4238448e018c4b72a0aae0985670e63bbf63b02bd1c295b94b67a739b
 Table, the 18 gifts	tables/the_18_gifts.tsv	the_18_gifts.tsv	2026-12-29	6f097a245f17ec21ceda8d0d2f2ca969537c9a2e23e060d95467033ce1b9a2e2
-Table, the whole campaign	tables/the_whole_campaign.tsv	the_whole_campaign.tsv	2026-12-29	dfffa371939b63f5b6ae88ffd6d92db5d59ee235e0705a5a8246bb59b73a1e87
+Table, the whole campaign	tables/the_whole_campaign.tsv	the_whole_campaign.tsv	2026-12-31	06d5cfc8b61a5edfbdd70758c146cde30c77a1f4ed0cdb02450c9b9883f6ac5a
 Table, what else the 17 gave	tables/what_else_the_17_gave.tsv	what_else_the_17_gave.tsv	2026-12-29	18446081ea0b8bab9b4bd6e4f3ee373d9d3f316adcb412d7da133a2dc2ff6f00

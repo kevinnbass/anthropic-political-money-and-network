@@ -14,7 +14,7 @@ Anthropic makes the AI Claude. This page puts seven finds of ours side by side. 
 
 14 members had a tie in January 2025, 292 of 535 seats have one in the new Congress. In 431 of 435 districts at least one of the three members has a tie.
 
-**Against it:** One person's gifts of a single day are the only tie of 26 seats; without them it is 266. People's gifts are their own money, and size doesn't count. Google, Lockheed Martin, Microsoft and JPMorgan reach more members by one rule for all.
+**Against it:** One person's gifts of a single day are the only tie of 27 seats; without them it is 265. People's gifts are their own money, and size doesn't count. Google, Lockheed Martin, Microsoft and JPMorgan reach more members by one rule for all.
 
 [the 535 seats](tables/the_535_seats.tsv) · [members of january 2025 with a tie](tables/members_of_january_2025_with_a_tie.tsv) · [the page of this find](https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/anthropics_ties_to_congress_in_two_years_14_seats_to_292)
 

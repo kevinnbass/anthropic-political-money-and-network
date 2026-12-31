@@ -12,7 +12,7 @@ From August 21 to September 3, 2026 seventeen people who list Anthropic gave $23
 
 | Who | What matters | From these people | Gifts | People | Days | Everybody else, from the first to the last of these days |
 | --- | --- | ---: | ---: | ---: | --- | --- |
-| Phil Weiser | wrote AI rules, ran for governor | $23,900 | 18 | 18 | August 21 to September 3, 2026 | 1329 people, $236,442 |
+| Phil Weiser | wrote AI rules, ran for governor | $23,900 | 18 | 18 | August 21 to September 3, 2026 | 1324 people, $235,434 |
 | Lori Trahan | leadership PAC, House Energy and Commerce | $30,000 | 6 | 6 | August 26 to September 2, 2026 | 0 people, $0 |
 | Jennifer Gong-Gershowitz | leads AI working group, Illinois | $17,700 | 3 | 3 | August 29, 2026 | 0 people, $0 |
 | Russell Fry | House Energy and Commerce | $14,000 | 2 | 2 | August 31 to September 3, 2026 | 2 people, $14,000 |
@@ -45,7 +45,7 @@ The employer on each person's latest gifts. What every single gift prints stands
 
 ## What speaks against a big reading
 
-1. **Weiser was heavily favored to win**, and 1,329 other people gave in these two weeks.
+1. **Weiser was heavily favored to win**, and 1,324 other people gave in these two weeks.
 2. **Outside Anthropic almost nobody of this circle gave to Weiser**, one gift of $500 lists OpenAI.
 3. **It is legal, and it is their own money.**
 

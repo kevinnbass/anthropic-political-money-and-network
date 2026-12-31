@@ -4,7 +4,7 @@
 
 [The picture in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
-The picture is of December 30, 2026. An "incoming senator" on it is somebody who was elected in November 2026.
+The picture is of December 30, 2026, and its small print of December 31. An "incoming senator" on it is somebody who was elected in November 2026.
 
 Ten people gave twelve Democrats who won Senate seats in November 2026 $362,500 from April 30 to October 13, 2026. Five of the ten list Anthropic. The others list Trajectory Labs, Jane Street, OpenAI, Rethink Priorities, or no employer. Six of the twelve were picked for the Banking Committee, six for other committees.
 
@@ -12,7 +12,7 @@ Ten people gave twelve Democrats who won Senate seats in November 2026 $362,500 
 
 ## Who got it
 
-| Who | What matters | From these people | Gifts | People | Days | Everybody else, same days |
+| Who | What matters | From these people | Gifts | People | Days | Others' direct gifts, same days |
 | --- | --- | ---: | ---: | ---: | --- | --- |
 | Peggy Flanagan | Banking, Minnesota | $52,500 | 12 | 9 | July 23 to September 24, 2026 | 690 people, $155,171 |
 | Chris Pappas | Banking, New Hampshire | $42,000 | 9 | 9 | April 30 to September 28, 2026 | 1768 people, $453,198 |
@@ -41,7 +41,7 @@ The employer on each person's latest gifts. What every single gift prints stands
 ## What stands out
 
 - **Persons F, G and H move with A, C and D.** Each of the three gave $3,500 or more to the same politician on the same day as one of the five at Anthropic, on at least three separate dates.
-- **We compared 5,640 people** who don't list Anthropic and gave at least three of the twelve $1,000 or more. Nobody but these three matched the five on more than two dates.
+- **We compared 5,640 people** who don't list Anthropic and gave at least three of the twelve $1,000 or more. Nobody but these three matched the five on more than two dates. A match is $3,500 or more to the same campaign on the same day, and the dates are more than four days apart.
 - **On September 1 and 2 five people each gave $3,500 to Peggy Flanagan, Troy Jackson and Josh Turek on a single day.** Nobody else did that on those two days. All five are on this map, and four of them don't list Anthropic.
 - **22 of the gifts, $75,500, went through one PAC, Zinc Collective.** They were marked for Talarico, Cooper, Pappas and Andrews.
 
