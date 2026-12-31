@@ -1,4 +1,4 @@
-# Out of every $100 of Anthropic's revenue this year, $5 to $7 came from customers who broke its rules. That's its own estimate, for its investors, and it covers January to September 2026
+# Out of every $100 of Anthropic's revenue, $5 to $7 came from customers who broke its rules. That's its own estimate, for its investors, and it covers January to September 2026
 
 ![The title says, This is how much of Anthropic's revenue came from customers who broke its rules, by its own estimate. Below it, very large, a range out of every hundred dollars, for the first nine months of the year. Under that stand a hundred equal fields in five rows. Five are full, two more are hatched, and the others are gray. Below them is the sentence with the estimate as a print of the prospectus, with the share marked in yellow. The small print says that it counts all the revenue from these customers, that Anthropic found out afterward, that it calls this common in its industry, and that it expects the share to go down](CARD.png)
 
