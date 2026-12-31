@@ -54,7 +54,7 @@ The employer on each person's gift to Bores. What every single gift prints stand
 3. **For Bores and Wiener a public blog had asked its readers for gifts** on the same days.
 4. **Asking old donors to help the next candidate is legal and common.**
 5. **Politico has told who raised the money.** It says that Shooster sought to help Rutinel "in part via bundling", and that much of Bores's first day came from the bundling of Shooster and Eric Neyman. What is new here is only the count.
-6. **Posts on the EA Forum have urged support for Rutinel, too,** the [San Francisco Standard](https://sfstandard.com/2026/09/24/ai-safety-movement-campaign-donations/) reported. It gives no day, and the forum was closed to us.
+6. **Posts on the EA Forum have urged support for Rutinel, too,** the [San Francisco Standard](https://sfstandard.com/2026/09/24/ai-safety-movement-campaign-donations/) reported. It gives no day, and the posts themselves aren't on this page.
 
 ## The tables and the reports
 

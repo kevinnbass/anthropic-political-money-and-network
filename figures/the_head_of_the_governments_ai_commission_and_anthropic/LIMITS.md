@@ -5,7 +5,7 @@
 - **Whether he told the commission or the government about Anthropic.** The papers here don't say it, one way or the other.
 - **That he wrote a law for Anthropic.** The drafts he spoke of came with the commission's report and are about the whole field of AI.
 - **That he hid anything.** The form was kept back by the government, under a law that covers everybody's form.
-- **What stands on the 38 pages.** Nobody outside the government has them, as far as we know.
+- **What stands on the 38 pages.** They aren't on record here.
 - **That he still owns the shares.** Quartz writes that it's uncertain if he has sold any.
 - **How many shares he has.** "About 1 percent" is Bloomberg's number. The sum here is 1 percent of all shares outstanding after the sale, times the price of one day.
 - **That Washington spent the $32 billion.** It didn't, by the think tank that looked back in 2025.

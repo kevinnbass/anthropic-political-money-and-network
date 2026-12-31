@@ -34,7 +34,7 @@ J=sorted(int(g['day'][8:]) for g in G if g['to']=='Letitia James')
 if J[-1]-J[0]+1!=6: bad('the six days')
 need('all came within six days'); need('William Saunders, an AI researcher at Anthropic,'); need('Her office wrote on [November 17, 2026]('); need('by Daniel Ziegler on March 12, 2026, is filed',X)
 if [(g['day'],g['giver'],g['to'],c(g)) for g in G if g['day']<'2026']!=[('2025-11-06','Catherine Olsson','Rob Bonta',25000),('2025-11-10','Michel Krieger','Rob Bonta',80302)]: bad('the two gifts of 2025')
-need('$9,800 came and went back'); need('| nothing found |'); need("no line of the law that we found says that this office has to tell the attorney general")
+need('$9,800 came and went back'); need('| nothing found |'); need("no line of the law on this page says that this office has to tell the attorney general")
 B=[f"| {v['state']} | {v['who_gets_the_report']} | {v['how_fast']} | {v['kept_from_records_requests']} | {v['first_summary_without_names']} |" for v in V]
 if [l for l in R.split('\n') if re.match(r'\| (California|New York|Illinois) \|',l)]!=B: bad('the table of the reports')
 if [(v['state'],v['in_force_from'],v['who_can_sue_for_the_penalty'],v['how_fast'],'attorney general' in v['who_gets_the_report'],v['kept_from_records_requests'],v['first_summary_without_names'][-4:]) for v in V]!=[('California','January 1, 2026','the attorney general','15 days',False,'yes','2027'),('New York','January 1, 2027','the attorney general','72 hours',False,'yes','2028'),('Illinois','January 1, 2027','the attorney general','72 hours',True,'yes','2029')]: bad('the three laws')

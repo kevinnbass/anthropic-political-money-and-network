@@ -12,7 +12,7 @@
 - A family is no group here. Marquis Management, seven people with two last names, reached 11 politicians in 2026 and was faster than Anthropic.
 - Records before 1995 were not counted.
 - Reports filed to December 27, 2026. Later ones can add groups.
-- The old reports were not opened one by one; the numbers come from the commission's files.
+- The numbers come from the commission's files, not from the old reports one by one.
 - The test was chosen after the gifts of Anthropic's people were known.
 
 - Of the 15 at Anthropic, some had public appeals behind them: the San Francisco Standard names forum posts for Wiener, Bores and Rutinel, and Eric Neyman asked for gifts to Bores on October 20, 2025.

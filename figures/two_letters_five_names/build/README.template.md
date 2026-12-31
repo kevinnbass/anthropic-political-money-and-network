@@ -39,7 +39,7 @@ Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and an
 
 ## The same quarter, two papers
 
-On the March letter stands "{q:M8}". The [lobbying report for January to March 2026]({a:L2}), filed on April 13, 2026, has a list with the heading "{q:L2}". Three names stand on it, and one row says: "{q:L3}". The issue on it: "{q:L4}" The client, AI Policy Network, paid the firm $45,000 for the quarter. We know of no rule that says a signer has to put such work on a letter.
+On the March letter stands "{q:M8}". The [lobbying report for January to March 2026]({a:L2}), filed on April 13, 2026, has a list with the heading "{q:L2}". Three names stand on it, and one row says: "{q:L3}". The issue on it: "{q:L4}" The client, AI Policy Network, paid the firm $45,000 for the quarter. Nothing here says that a signer has to put such work on a letter.
 
 ![Three cuts under one another: Chris Stewart's signature on the letter of March 5, 2026, as former congressman, line 18 of a lobbying report for the same quarter with Chris Stewart's name in the list of lobbyists, and what the lobbying was about by that report](CARD_CLAIM.png)
 

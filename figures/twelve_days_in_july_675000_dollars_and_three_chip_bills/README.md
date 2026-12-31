@@ -48,7 +48,7 @@ We picked the dates after counting. For the ranking, we moved the start one day 
 | Tom Cotton | $25,500 | campaign and own PAC | [2025400](https://docquery.fec.gov/dcdev/posted/2025400.fec) · [2030243](https://docquery.fec.gov/dcdev/posted/2030243.fec) |
 | Roger F. Wicker | $37,000 | campaign and own PAC | [2025759](https://docquery.fec.gov/dcdev/posted/2025759.fec) · [2025716](https://docquery.fec.gov/dcdev/posted/2025716.fec) |
 | Ted Cruz | $7,000 | campaign | [2025655](https://docquery.fec.gov/dcdev/posted/2025655.fec) |
-| Tim Scott | $59,500 | own joint fund. No report to Nov. 23, 2026 that we read shows where these gifts went on | [2026545](https://docquery.fec.gov/dcdev/posted/2026545.fec) |
+| Tim Scott | $59,500 | own joint fund. No report here to Nov. 23, 2026 shows where these gifts went on | [2026545](https://docquery.fec.gov/dcdev/posted/2026545.fec) |
 | the party's Senate committee (NRSC) | $210,393 | $194,893 through One Team Senate Majority, $8,500 through Cotton Majority Committee, $7,000 through Sullivan Victory. This includes $93,712 for its legal account | [2032982](https://docquery.fec.gov/dcdev/posted/2032982.fec) · [2008793](https://docquery.fec.gov/dcdev/posted/2008793.fec) |
 | America One, a PAC | $16,000 | through Cotton Majority Committee | [2021271](https://docquery.fec.gov/dcdev/posted/2021271.fec) |
 | Last Frontier PAC | $15,000 | through Sullivan Victory | [2024217](https://docquery.fec.gov/dcdev/posted/2024217.fec) |

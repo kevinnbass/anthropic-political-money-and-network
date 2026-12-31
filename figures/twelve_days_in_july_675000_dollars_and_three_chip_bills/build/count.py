@@ -401,9 +401,9 @@ def check(args):
     print(len(files),'manifest entries verified.')
 
 
-INDEX='9c3b91363ddace312b004a5c7bb1bec4de634874b7288de740af5a3db3eba6a7'
+INDEX='8b26d522029d776395cecdc95a80ee053901855620094cad7327cba2be00448a'
 POST='f00ddcc4aa30e536b0ddf7adac816ffee3e8dd5e99cbd01bfe1aeb473c291141'
-REVIEW={'README.md': 'dec90e39ffbebe68ddf966421d98976dd5abcf1dd0993771d20b991fb73b6bcd', 'LIMITS.md': 'ecb3924dd33f6c0d074e6f5b9c4c5311f3bba6d3597590141e764df5dd61836a', 'ALT.txt': '85248d4a1baff73d59f42552186a4597d81ed3cfb0d71ee0a889848339b26dd4', 'tables/record.tsv': '88c14674c876630c3e10155a9f2cda0080291732af18799d1c3007dff40d759b'}
+REVIEW={'README.md': 'a500b644f170a76ea034c87d134a56bd36b28177abcbec80f9068954caefa058', 'LIMITS.md': 'ecb3924dd33f6c0d074e6f5b9c4c5311f3bba6d3597590141e764df5dd61836a', 'ALT.txt': '85248d4a1baff73d59f42552186a4597d81ed3cfb0d71ee0a889848339b26dd4', 'tables/record.tsv': '88c14674c876630c3e10155a9f2cda0080291732af18799d1c3007dff40d759b'}
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser()
