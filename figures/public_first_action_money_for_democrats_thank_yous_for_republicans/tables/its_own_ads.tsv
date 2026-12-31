@@ -1,0 +1,173 @@
+id	member_named	seat	party	on_a_2026_ballot	where_the_row_comes_from	station	first_day	last_day	dollars_low	dollars_high	address
+X001	Mike Rogers	AL-03	R	yes	TV	SPECTRUM REACH Alabama regions as printed: BRAN BRGD/Gadsden BRPD BRTL	2026-08-05	2026-08-25	42554.00	42554.00	https://files.fcc.gov/download/3475a3ad-7b84-4ce3-a6df-2eebfac6f2f7.pdf
+X002	Mike Rogers	AL-03	R	yes	TV	WLTZ COLUMBUS GA	2026-08-05	2026-08-11	0.00	2000.00	https://files.fcc.gov/download/8faca248-723d-4fb2-8c44-7cddf92a640e.pdf
+X003	Mike Rogers	AL-03	R	yes	TV	WRBL COLUMBUS GA	2026-08-05	2026-08-18	0.00	2500.00	https://files.fcc.gov/download/ced8d71e-5d1f-48cc-8c13-cdfad873f1cb.pdf
+X004	Mike Rogers	AL-03	R	yes	TV	WTVM COLUMBUS GA	2026-08-12	2026-08-18	0.00	1200.00	https://files.fcc.gov/download/81dce2fd-e76c-4d82-9c85-5f67b9f79136.pdf
+X005	Tom Cotton	AR-S2	R	yes	TV	KARK-TV LITTLE ROCK	2026-07-11	2026-07-24	82200.00	82200.00	https://files.fcc.gov/download/997103a2-e69e-4403-8620-87079bdb0bd5.pdf
+X006	Tom Cotton	AR-S2	R	yes	TV	KASN PINE BLUFF	2026-07-11	2026-07-24	2045.00	2045.00	https://files.fcc.gov/download/c673df16-f157-4cfe-a50c-9d89336cd6f2.pdf
+X007	Tom Cotton	AR-S2	R	yes	TV	KATV LITTLE ROCK	2026-07-11	2026-07-24	121500.00	121500.00	https://files.fcc.gov/download/488fd3ee-b1ce-43d9-8360-6059b4708d1a.pdf
+X008	Tom Cotton	AR-S2	R	yes	TV	KFSM-TV FORT SMITH	2026-07-11	2026-07-24	84090.00	84090.00	https://files.fcc.gov/download/fe15f8e4-aabd-4678-80a7-ae43230c2b5b.pdf
+X009	Tom Cotton	AR-S2	R	yes	TV	KFTA-TV FORT SMITH	2026-07-11	2026-07-24	29500.00	29500.00	https://files.fcc.gov/download/57c50746-c706-4938-8199-9c08bf0eb146.pdf
+X010	Tom Cotton	AR-S2	R	yes	TV	KHBS;KHOG-TV FAYETTEVILLE;FORT SMITH	2026-07-11	2026-07-24	35450.00	35450.00	https://files.fcc.gov/download/9ad07079-d7ca-4b2c-a73e-acb67a5773e3.pdf
+X011	Tom Cotton	AR-S2	R	yes	TV	KLRT-TV LITTLE ROCK	2026-07-11	2026-07-24	50280.00	50280.00	https://files.fcc.gov/download/daed7803-3aa1-499b-81e8-1506aa161c89.pdf
+X012	Tom Cotton	AR-S2	R	yes	TV	KNWA-TV ROGERS	2026-07-11	2026-07-24	30420.00	30420.00	https://files.fcc.gov/download/35b2923b-e80b-470f-830b-e832c37a2a97.pdf
+X013	Tom Cotton	AR-S2	R	yes	TV	KTHV LITTLE ROCK	2026-07-11	2026-07-24	111530.00	111530.00	https://files.fcc.gov/download/b813300b-9fb2-4d52-946c-70a66ac47930.pdf
+X014	Tom Cotton	AR-S2	R	yes	TV	KXNW EUREKA SPRINGS	2026-07-11	2026-07-24	5520.00	5520.00	https://files.fcc.gov/download/52be4c65-a3c4-4418-bb55-edc42cefcef9.pdf
+X015	Abraham J. Hamadeh	AZ-08	R	yes	TV	KNXV PHOENIX	2026-08-09	2026-08-09	0.00	2900.00	https://files.fcc.gov/download/aa7b34dc-b891-4bd9-8134-306358b9c5f0.pdf
+X016	Abraham J. Hamadeh	AZ-08	R	yes	TV	KPHO PHOENIX	2026-08-12	2026-08-18	0.00	1700.00	https://files.fcc.gov/download/65f48c88-9181-47d2-92a2-e381bfa162b6.pdf
+X017	Abraham J. Hamadeh	AZ-08	R	yes	TV	KPNX MESA	2026-08-05	2026-08-11	800.00	800.00	https://files.fcc.gov/download/7fb61451-94db-4854-a621-46be9c8d0faf.pdf
+X018	Abraham J. Hamadeh	AZ-08	R	yes	TV	KSAZ PHOENIX	2026-08-05	2026-08-18	1500.00	1500.00	https://files.fcc.gov/download/bc5792e3-36a6-4ee2-8508-142bc1b03c6d.pdf
+X019	Abraham J. Hamadeh	AZ-08	R	yes	TV	not printed (zone North Phoenix) North Phoenix	2026-08-06	2026-08-25	51100.00	51100.00	https://files.fcc.gov/download/e995c583-c9b6-496f-b1c7-b26ee17fd963.pdf
+X020	Brian J. Mast	FL-21	R	yes	TV	WFLX WEST PALM BEACH	2026-08-26	2026-09-01	0.00	250.00	https://files.fcc.gov/download/0da11bcf-431f-4f9c-9683-dfdd3918f7ce.pdf
+X021	Brian J. Mast	FL-21	R	yes	TV	WPBF TEQUESTA	2026-08-19	2026-09-01	1575.00	1575.00	https://files.fcc.gov/download/70ac30b0-3a66-4c71-966e-ea586b0094ac.pdf
+X022	Brian J. Mast	FL-21	R	yes	TV	WPEC WEST PALM BEACH	2026-08-30	2026-08-30	0.00	900.00	https://files.fcc.gov/download/602b407c-e31d-4822-a8ec-71076c826e09.pdf
+X023	Brian J. Mast	FL-21	R	yes	TV	WPTV-TV WEST PALM BEACH	2026-08-23	2026-08-23	0.00	1600.00	https://files.fcc.gov/download/333cee1f-01a5-4379-9637-85f4528950d2.pdf
+X024	Brian J. Mast	FL-21	R	yes	TV	WTVX FORT PIERCE	2026-08-29	2026-08-29	3000.00	3000.00	https://files.fcc.gov/download/f0e850a5-9585-4e84-bcc3-4ca455a94646.pdf
+X025	Byron Donalds	FL-19	R	yes, for governor	TV	WESH DAYTONA BEACH	2026-07-11	2026-07-24	236300.00	236300.00	https://files.fcc.gov/download/bfb426d6-16c7-40f0-8005-7a19e3762c76.pdf
+X026	Byron Donalds	FL-19	R	yes, for governor	TV	WFLA TAMPA	2026-07-11	2026-07-24	0.00	194700.00	https://files.fcc.gov/download/12b0c1c1-d923-4bd5-8773-883bccab5a44.pdf
+X027	Byron Donalds	FL-19	R	yes, for governor	TV	WFOR-TV MIAMI	2026-07-11	2026-07-24	95350.00	95350.00	https://files.fcc.gov/download/f5b1904d-1624-4f2a-bbe6-9807e6dd67be.pdf
+X028	Byron Donalds	FL-19	R	yes, for governor	TV	WFTS TAMPA	2026-07-11	2026-07-24	0.00	96600.00	https://files.fcc.gov/download/03b14f5f-6744-461a-a1b5-0fe77d2da9d7.pdf
+X029	Byron Donalds	FL-19	R	yes, for governor	TV	WFTV-TV ORLANDO	2026-07-11	2026-07-24	0.00	264550.00	https://files.fcc.gov/download/3adf30da-fcd7-4e52-85d5-efc21e3e19a7.pdf
+X030	Byron Donalds	FL-19	R	yes, for governor	TV	WJXT JACKSONVILLE	2026-07-11	2026-07-24	66700.00	66700.00	https://files.fcc.gov/download/0057989e-494a-4a45-993a-6b6cb1569c7f.pdf
+X031	Byron Donalds	FL-19	R	yes, for governor	TV	WJXX ORANGE PARK	2026-07-11	2026-07-24	0.00	10100.00	https://files.fcc.gov/download/03cd6d73-c973-4125-b5f0-32a4bbc26636.pdf
+X032	Byron Donalds	FL-19	R	yes, for governor	TV	WKCF CLERMONT	2026-07-11	2026-07-24	35700.00	35700.00	https://files.fcc.gov/download/30307fb2-5dc8-40e7-aa93-0fd3255babcf.pdf
+X033	Byron Donalds	FL-19	R	yes, for governor	TV	WKMG ORLANDO	2026-07-11	2026-07-24	118575.00	118575.00	https://files.fcc.gov/download/ce362c7b-1191-43c1-88be-2489a720bfa7.pdf
+X034	Byron Donalds	FL-19	R	yes, for governor	TV	WMOR LAKELAND	2026-07-11	2026-07-24	9750.00	9750.00	https://files.fcc.gov/download/b97df492-fae1-43f1-8f9b-c516d443eb2b.pdf
+X035	Byron Donalds	FL-19	R	yes, for governor	TV	WOFL ORLANDO	2026-07-13	2026-07-24	0.00	96385.00	https://files.fcc.gov/download/120b84b3-8235-45df-845d-8c4b7ef32bb4.pdf
+X036	Byron Donalds	FL-19	R	yes, for governor	TV	WPLG MIAMI	2026-07-11	2026-07-24	0.00	170200.00	https://files.fcc.gov/download/8ad54409-cb2b-4e3e-a6a2-e95991e37080.pdf
+X037	Byron Donalds	FL-19	R	yes, for governor	TV	WRDQ-TV ORLANDO	2026-07-11	2026-07-24	14100.00	14100.00	https://files.fcc.gov/download/779fbdd1-cab8-4d0e-818f-17598325a8a8.pdf
+X038	Byron Donalds	FL-19	R	yes, for governor	TV	WTLV JACKSONVILLE	2026-07-11	2026-07-24	0.00	50250.00	https://files.fcc.gov/download/bb7f5fc6-572a-413b-a123-3672539b38f8.pdf
+X039	Byron Donalds	FL-19	R	yes, for governor	TV	WTSP ST. PETERSBURG	2026-07-11	2026-07-24	131000.00	131000.00	https://files.fcc.gov/download/89c0095e-d185-4607-9451-87d23b294782.pdf
+X040	Byron Donalds	FL-19	R	yes, for governor	TV	WTVJ MIAMI	2026-07-11	2026-07-24	0.00	125350.00	https://files.fcc.gov/download/b0444533-6818-45f8-8fba-67ac5a4a58ba.pdf
+X041	Byron Donalds	FL-19	R	yes, for governor	TV	WTVT TAMPA	2026-07-11	2026-07-24	215700.00	215700.00	https://files.fcc.gov/download/810c4c59-02cf-4220-b33f-1a35f9a14ca3.pdf
+X042	Ashley Moody	FL-S3	R	yes	TV	ASVN MIAMI	2026-08-20	2026-09-01	44900.00	44900.00	https://files.fcc.gov/download/4329defe-2fb1-4432-aa67-577212445a31.pdf
+X043	Ashley Moody	FL-S3	R	yes	TV	WBFS-TV MIAMI	2026-08-19	2026-09-01	30000.00	30000.00	https://files.fcc.gov/download/4df99291-84eb-4215-815f-9af2c68a8b10.pdf
+X044	Ashley Moody	FL-S3	R	yes	TV	WCWJ JACKSONVILLE	2026-08-19	2026-09-01	3750.00	3750.00	https://files.fcc.gov/download/375268ae-d7f9-4573-b106-52cc9922e538.pdf
+X045	Ashley Moody	FL-S3	R	yes	TV	WESH DAYTONA BEACH	2026-08-19	2026-09-01	231300.00	231300.00	https://files.fcc.gov/download/168c47b8-c8dc-4b0d-8628-f45fee4746cd.pdf
+X046	Ashley Moody	FL-S3	R	yes	TV	WFLA TAMPA	2026-08-19	2026-09-01	0.00	262600.00	https://files.fcc.gov/download/125508de-f366-44e3-a376-af60c32fbc51.pdf
+X047	Ashley Moody	FL-S3	R	yes	TV	WFOR-TV MIAMI	2026-08-19	2026-09-01	175950.00	175950.00	https://files.fcc.gov/download/39f7f23c-56f1-41cf-98c3-f7e40200b30b.pdf
+X048	Ashley Moody	FL-S3	R	yes	TV	WFTS TAMPA	2026-08-19	2026-09-01	0.00	85720.00	https://files.fcc.gov/download/1512b97d-894f-4ff3-9b8a-2009c0025d70.pdf
+X049	Ashley Moody	FL-S3	R	yes	TV	WFTV-TV ORLANDO	2026-08-19	2026-09-01	239300.00	239300.00	https://files.fcc.gov/download/4e1ac5e1-f3f1-473a-b1d8-1fa0b5edb318.pdf
+X050	Ashley Moody	FL-S3	R	yes	TV	WJXT JACKSONVILLE	2026-08-19	2026-09-01	61250.00	61250.00	https://files.fcc.gov/download/6f69f34d-aba1-4319-8841-ac7476abab70.pdf
+X051	Ashley Moody	FL-S3	R	yes	TV	WJXX ORANGE PARK	2026-08-19	2026-09-01	0.00	13190.00	https://files.fcc.gov/download/5a5fe5e4-670e-40b5-9642-742421d458d5.pdf
+X052	Ashley Moody	FL-S3	R	yes	TV	WKCF CLERMONT	2026-08-19	2026-09-01	62000.00	62000.00	https://files.fcc.gov/download/52ebcfac-f472-4ac4-a29b-fc8aa907df10.pdf
+X053	Ashley Moody	FL-S3	R	yes	TV	WKMG ORLANDO	2026-08-19	2026-09-01	114475.00	114475.00	https://files.fcc.gov/download/113ba4db-10ab-47e4-8cd8-fbe07135eba3.pdf
+X054	Ashley Moody	FL-S3	R	yes	TV	WMOR LAKELAND	2026-08-19	2026-09-01	10400.00	10400.00	https://files.fcc.gov/download/986eda65-0aab-4142-ac27-84a9d0506c0f.pdf
+X055	Ashley Moody	FL-S3	R	yes	TV	WOFL ORLANDO	2026-08-19	2026-09-01	55510.00	55510.00	https://files.fcc.gov/download/5b6e4397-a708-4ca5-8f81-faa46cd1f7bc.pdf
+X056	Ashley Moody	FL-S3	R	yes	TV	WPLG MIAMI	2026-08-19	2026-09-01	0.00	180600.00	https://files.fcc.gov/download/8095c81f-0051-455e-b05d-747d2233b305.pdf
+X057	Ashley Moody	FL-S3	R	yes	TV	WRDQ-TV ORLANDO	2026-08-19	2026-09-01	0.00	10150.00	https://files.fcc.gov/download/ff0d21a0-1ce5-42ce-a49f-fc091bbafcfb.pdf
+X058	Ashley Moody	FL-S3	R	yes	TV	WSVN MIAMI	2026-08-19	2026-09-01	147675.00	147675.00	https://files.fcc.gov/download/1a57a943-9af1-4fd3-8cbb-9bd90935799c.pdf
+X059	Ashley Moody	FL-S3	R	yes	TV	WTLV JACKSONVILLE	2026-08-19	2026-09-01	0.00	64800.00	https://files.fcc.gov/download/7f9eb139-ef0d-4882-a800-5e28f1e98345.pdf
+X060	Ashley Moody	FL-S3	R	yes	TV	WTSP ST. PETERSBURG	2026-08-19	2026-09-01	0.00	116700.00	https://files.fcc.gov/download/1bf417a5-6128-4b2b-8114-63fcee8993b1.pdf
+X061	Ashley Moody	FL-S3	R	yes	TV	WTTA ST. PETERSBURG	2026-08-19	2026-09-01	0.00	22000.00	https://files.fcc.gov/download/340f5349-5e3b-4876-843c-0209f63b76b9.pdf
+X062	Ashley Moody	FL-S3	R	yes	TV	WTVJ MIAMI	2026-08-19	2026-09-01	132307.00	132307.00	https://files.fcc.gov/download/7000b0fa-364c-4d9f-8485-91b6173b07ca.pdf
+X063	Ashley Moody	FL-S3	R	yes	TV	WTVT TAMPA	2026-08-19	2026-09-01	246200.00	246200.00	https://files.fcc.gov/download/3fe2314f-dffb-4023-a3e8-70197752ee98.pdf
+X064	James R. Baird	IN-04	R	yes	TV	WTHR INDIANAPOLIS	2026-08-05	2026-08-25	0.00	60100.00	https://files.fcc.gov/download/39215ca9-0a69-48c7-8b10-d4781187bc47.pdf
+X065	James R. Baird	IN-04	R	yes	TV	WTTV KOKOMO	2026-08-05	2026-08-25	0.00	22850.00	https://files.fcc.gov/download/53c14351-7f78-49dd-90d1-f03dfd3079a3.pdf
+X066	James R. Baird	IN-04	R	yes	TV	WXIN INDIANAPOLIS	2026-08-05	2026-08-25	0.00	25625.00	https://files.fcc.gov/download/85f0b271-0d68-4d61-b8c0-a7d53d99eeca.pdf
+X067	Jim Banks	IN-S1	R	no	TV	EPTA FORT WAYNE	2026-09-30	2026-10-27	0.00	20000.00	https://files.fcc.gov/download/f3ed4ad2-c908-42ee-b443-50e24a4700de.pdf
+X068	Jim Banks	IN-S1	R	no	TV	WFFT FORT WAYNE	2026-10-07	2026-10-27	9450.00	9450.00	https://files.fcc.gov/download/a1c6d83b-9727-47e1-9be5-b27a11005b74.pdf
+X069	Jim Banks	IN-S1	R	no	TV	WPTA FORT WAYNE	2026-09-30	2026-10-27	0.00	37700.00	https://files.fcc.gov/download/7b66908f-8777-4654-b0d3-80ad0c5df4b9.pdf
+X070	Jim Banks	IN-S1	R	no	TV	WTHR INDIANAPOLIS	2026-09-30	2026-10-27	0.00	79550.00	https://files.fcc.gov/download/ac40bc0b-d169-42f1-99fb-92ac528cbc2d.pdf
+X071	Jim Banks	IN-S1	R	no	TV	WTTV KOKOMO	2026-09-30	2026-10-27	0.00	30685.00	https://files.fcc.gov/download/19ae8e08-8cc5-488e-bb11-1622bd2e3347.pdf
+X072	Jim Banks	IN-S1	R	no	TV	WXIN INDIANAPOLIS	2026-09-30	2026-10-27	0.00	74100.00	https://files.fcc.gov/download/59c28f5f-803d-47ab-8bb3-3e4d9a444caa.pdf
+X073	John R. Moolenaar	MI-02	R	yes	TV	WOOD HOLLAND	2026-08-05	2026-08-18	0.00	3000.00	https://files.fcc.gov/download/c546a4f1-e67b-441a-b057-5a2580f6b031.pdf
+X074	John R. Moolenaar	MI-02	R	yes	TV	WOTV BATTLE CREEK	2026-08-05	2026-08-18	0.00	250.00	https://files.fcc.gov/download/77711c54-c6b5-4448-8cf2-f546363c5933.pdf
+X075	John R. Moolenaar	MI-02	R	yes	TV	WXMI GRAND RAPIDS	2026-08-05	2026-08-18	0.00	410.00	https://files.fcc.gov/download/bf82ef91-b8bf-4635-a2ca-ae5aa95f2f60.pdf
+X076	John R. Moolenaar	MI-02	R	yes	TV	WZZM Grand Rapids, MI (form)	2026-08-12	2026-08-19	0.00	0.00	https://files.fcc.gov/download/9823c680-d223-4019-bf35-ebe65e3447d8.pdf
+X077	John R. Moolenaar	MI-02	R	yes	TV	WZZM GRAND RAPIDS	2026-08-12	2026-08-18	1250.00	1250.00	https://files.fcc.gov/download/565b64f0-fc28-4963-9376-61a4f6a03e76.pdf
+X078	Christopher H. Smith	NJ-04	R	yes	TV	AMP - NEW YORK INTERCONNECT (Comcast) New York market; Monmouth zones	2026-08-05	2026-08-25	58349.00	58349.00	https://files.fcc.gov/download/326a9fd1-d8fa-4611-883c-eaa46f382699.pdf
+X079	Christopher H. Smith	NJ-04	R	yes	TV	AMP - NEW YORK INTERCONNECT (Comcast) New York market; Monmouth zones	2026-08-06	2026-08-25	18278.00	18278.00	https://files.fcc.gov/download/c4b155ad-4c42-4645-80ba-506faf9fe21d.pdf
+X080	Christopher H. Smith	NJ-04	R	yes	TV	WABC NEW YORK NY	2026-08-09	2026-08-09	5000.00	5000.00	https://files.fcc.gov/download/63c486f2-fb4f-4e23-a34b-377074ea9d6c.pdf
+X081	Christopher H. Smith	NJ-04	R	yes	TV	WCBS-TV NEW YORK NY	2026-08-05	2026-08-11	4000.00	4000.00	https://files.fcc.gov/download/62eabc5f-dda6-4deb-bd78-e84598ca8db0.pdf
+X082	Christopher H. Smith	NJ-04	R	yes	TV	WNBC NEW YORK NY	2026-08-05	2026-08-18	0.00	6000.00	https://files.fcc.gov/download/f131941e-95bc-41e9-9e72-7c58c5798131.pdf
+X083	Andrew R. Garbarino	NY-02	R	yes	TV	WABC NEW YORK NY	2026-08-16	2026-08-16	5000.00	5000.00	https://files.fcc.gov/download/1406de26-e291-4a0d-814f-4362e19e79a6.pdf
+X084	Andrew R. Garbarino	NY-02	R	yes	TV	WCBS-TV NEW YORK NY	2026-08-12	2026-08-18	4000.00	4000.00	https://files.fcc.gov/download/abb9a632-7893-4e6a-b789-38e405903663.pdf
+X085	Andrew R. Garbarino	NY-02	R	yes	TV	WNBC NEW YORK NY	2026-08-05	2026-08-18	0.00	6000.00	https://files.fcc.gov/download/8a9ca59d-4ccc-4b1b-9a0a-2ee02396976f.pdf
+X086	Warren Davidson	OH-08	R	yes	TV	WCPO CINCINNATI OH	2026-08-05	2026-08-18	0.00	2560.00	https://files.fcc.gov/download/71cec1f5-b053-45e6-a73b-c9882a43689a.pdf
+X087	Warren Davidson	OH-08	R	yes	TV	WXIX NEWPORT KY (index); Cincinnati OH (printed)	2026-08-05	2026-08-11	1500.00	1500.00	https://files.fcc.gov/download/a71ca1b1-60ef-40be-9db9-626abef80942.pdf
+X088	Sheri Biggs	SC-03	R	yes	TV	WHNS GREENVILLE SC	2026-08-05	2026-08-18	750.00	750.00	https://files.fcc.gov/download/fadc77aa-2ae6-4a04-859a-1dd66f06a3c7.pdf
+X089	Sheri Biggs	SC-03	R	yes	TV	WLOS ASHEVILLE NC (index); Greenville-Spartanburg market	2026-08-05	2026-08-18	0.00	3600.00	https://files.fcc.gov/download/ae5a32dd-c7e6-4d59-9aa1-9015dd1f9958.pdf
+X090	Sheri Biggs	SC-03	R	yes	TV	WYFF GREENVILLE SC	2026-08-05	2026-08-18	3000.00	3000.00	https://files.fcc.gov/download/a5cc6d88-c143-458d-885c-605ec5d24746.pdf
+X091	Sheri Biggs	SC-03	R	yes	TV	WYFF CBS (WYFFC) GREENVILLE SC	2026-08-05	2026-08-18	0.00	775.00	https://files.fcc.gov/download/d190f492-7634-4cc5-8a3f-3d0f846de897.pdf
+X092	Nathaniel Moran	TX-01	R	yes	TV	KETK-TV;KFXK-TV JACKSONVILLE;LONGVIEW	2026-07-11	2026-07-24	33150.00	33150.00	https://files.fcc.gov/download/fcb92f2c-b43d-47e5-b970-506bb702cbd5.pdf
+X093	Nathaniel Moran	TX-01	R	yes	TV	KFXK-TV LONGVIEW	2026-07-11	2026-07-24	0.00	1375.00	https://files.fcc.gov/download/1b89a564-c965-4bd4-b97f-f603f79d745b.pdf
+X094	Nathaniel Moran	TX-01	R	yes	TV	KLTV;KTRE LUFKIN;TYLER	2026-07-11	2026-07-24	123420.00	123420.00	https://files.fcc.gov/download/6040f8d7-27b8-4803-9bad-1a98bd1c780d.pdf
+X095	Nathaniel Moran	TX-01	R	yes	TV	KMSS-TV SHREVEPORT	2026-07-11	2026-07-24	1240.00	1240.00	https://files.fcc.gov/download/e5b2e2c2-6e86-44d2-a42c-a94fcf723a89.pdf
+X096	Nathaniel Moran	TX-01	R	yes	TV	KSLA SHREVEPORT	2026-07-11	2026-07-24	43930.00	43930.00	https://files.fcc.gov/download/6ddad3af-a098-4818-8650-991883313bc9.pdf
+X097	Nathaniel Moran	TX-01	R	yes	TV	KTAL-TV TEXARKANA	2026-07-11	2026-07-24	38900.00	38900.00	https://files.fcc.gov/download/7c0cf0f3-8099-4d68-82ac-be34918a6afb.pdf
+X098	Nathaniel Moran	TX-01	R	yes	TV	KYTX BEEVILLE	2026-07-11	2026-07-24	0.00	29520.00	https://files.fcc.gov/download/0b77b5fe-afff-4be7-a0cd-aebfab0a3a05.pdf
+X099	Mike Kennedy	UT-03	R	yes	TV	KJZZ SALT LAKE CITY	2026-08-06	2026-08-24	0.00	9240.00	https://files.fcc.gov/download/255218c3-fd05-4c4f-bcd6-1cb836970aef.pdf
+X100	Mike Kennedy	UT-03	R	yes	TV	KSL-TV SALT LAKE CITY	2026-08-05	2026-08-25	24850.00	24850.00	https://files.fcc.gov/download/fc33572e-2ebf-4894-aedc-3428406046d6.pdf
+X101	Mike Kennedy	UT-03	R	yes	TV	KSTU SALT LAKE CITY	2026-08-05	2026-08-25	0.00	9180.00	https://files.fcc.gov/download/2aaf4e0b-a365-4b0e-a899-f3e7c61998d7.pdf
+X102	Mike Kennedy	UT-03	R	yes	TV	KTVX SALT LAKE CITY	2026-08-05	2026-08-25	30600.00	30600.00	https://files.fcc.gov/download/3e98a92d-da3d-4bb1-9837-807aeaf9ca7f.pdf
+X103	Mike Kennedy	UT-03	R	yes	TV	KUTV SALT LAKE CITY	2026-08-05	2026-08-25	0.00	30000.00	https://files.fcc.gov/download/11a0761d-da8b-4f26-8699-170ffc9a5679.pdf
+X104	Byron Donalds	FL-19	R	yes, for governor	TV	ASVN MIAMI	2026-07-11	2026-07-24	0.00	44200.00	https://files.fcc.gov/download/e771bcc1-6b49-4087-9ab3-e18155e73824.pdf
+X105	Ashley Moody	FL-S3	R	yes	TV	WFTV ORLANDO			0.00	0.00	https://files.fcc.gov/download/24f5ff36-620e-44ab-85a9-2e0d12a85b39.pdf
+X106	Ashley Moody	FL-S3	R	yes	TV	WRDQ ORLANDO			0.00	0.00	https://files.fcc.gov/download/71ae0fab-24ba-42e6-8d1e-5fa9c157860b.pdf
+X107	Byron Donalds	FL-19	R	yes, for governor	TV	WSVN MIAMI	2026-07-11	2026-07-24	0.00	339900.00	https://files.fcc.gov/download/288fc280-8d2d-42e0-badb-d2d9a39a448f.pdf
+X108	Josh Hawley	MO-S1	R	no	TV	KCTV Kansas City	2026-07-11	2026-07-24	57625.00	57625.00	https://publicfiles.fcc.gov/api/manager/download/0039e3bb-d55d-25fc-9aa3-be078cf35d51/60377468-b785-46dc-b3de-96fcfb4e863b.pdf
+X109	Josh Hawley	MO-S1	R	no	TV	KCWE Kansas City	2026-07-11	2026-07-24	9200.00	9200.00	https://publicfiles.fcc.gov/api/manager/download/e11760c3-0050-2fe8-3b4c-ad98ab7b07cf/6dccfe89-52fc-471a-a012-e689ff0df9ae.pdf
+X110	Josh Hawley	MO-S1	R	no	TV	KDNL St. Louis	2026-07-11	2026-07-24	0.00	8080.00	https://publicfiles.fcc.gov/api/manager/download/6d71bc71-62a1-2dfe-9fe6-b985c7221a20/24760a28-aa1e-4903-ae36-66dd9d69e18a.pdf
+X111	Josh Hawley	MO-S1	R	no	TV	KMBC Kansas City	2026-07-11	2026-07-24	102800.00	102800.00	https://publicfiles.fcc.gov/api/manager/download/a0c09d7d-9794-ea1e-ebc2-b1ec45b314e4/1813c1d3-2614-4349-bb5c-faebd2da2fa3.pdf
+X112	Josh Hawley	MO-S1	R	no	TV	KMIZ Columbia–Jefferson City	2026-07-11	2026-07-24	52625.00	52625.00	https://publicfiles.fcc.gov/api/manager/download/a0678aae-7347-bffa-5c05-6d0b58b9be50/a444833e-e64d-4fa8-9d8c-6f8f0ef6898b.pdf
+X113	Josh Hawley	MO-S1	R	no	TV	KMOV St. Louis	2026-07-11	2026-07-24	98900.00	98900.00	https://publicfiles.fcc.gov/api/manager/download/fc3090fe-d80b-92d7-b9ad-04e1fd26bb57/56a6be04-372a-43ef-8e3c-dfe2f37e60a4.pdf
+X114	Josh Hawley	MO-S1	R	no	TV	KOLR Springfield, MO	2026-07-11	2026-07-24	8130.00	8130.00	https://publicfiles.fcc.gov/api/manager/download/f016e709-3dc1-a733-ad76-1aeec33a11b3/97ac80ec-5541-4e98-a3a0-c5a8889e1127.pdf
+X115	Josh Hawley	MO-S1	R	no	TV	KOMU Columbia–Jefferson City	2026-07-11	2026-07-24	0.00	66400.00	https://publicfiles.fcc.gov/api/manager/download/07a79480-1f58-4683-c0fd-626580a984cb/657396e1-47d1-497a-8a36-e89619201432.pdf
+X116	Josh Hawley	MO-S1	R	no	TV	KOZL Springfield, MO	2026-07-11	2026-07-24	1780.00	1780.00	https://publicfiles.fcc.gov/api/manager/download/acc4e844-166a-a550-4f7d-d4d3974b680d/56136288-2102-43bb-9fb4-35c4135e854b.pdf
+X117	Josh Hawley	MO-S1	R	no	TV	KPLR St. Louis	2026-07-11	2026-07-24	0.00	5810.00	https://publicfiles.fcc.gov/api/manager/download/1f886fd5-71fe-0f0f-6adf-77e5a8291b19/9ee80674-646c-4755-a132-8da40b27fa3b.pdf
+X118	Josh Hawley	MO-S1	R	no	TV	KQFX Columbia–Jefferson City	2026-07-11	2026-07-24	27900.00	27900.00	https://publicfiles.fcc.gov/api/manager/download/a0678aae-7347-bffa-5c05-6d0b58b9be50/3b6e77a2-5ca2-4928-924e-c547b485291d.pdf
+X119	Josh Hawley	MO-S1	R	no	TV	KRBK Springfield, MO	2026-07-11	2026-07-24	21040.00	21040.00	https://publicfiles.fcc.gov/api/manager/download/b0dbcc22-1e32-f1d8-564a-452d256aa293/811e0c81-319a-4ec6-b34e-f94a69944ff1.pdf
+X120	Josh Hawley	MO-S1	R	no	TV	KRCG Columbia–Jefferson City	2026-07-11	2026-07-24	24465.00	24465.00	https://publicfiles.fcc.gov/api/manager/download/34fda1a3-76e1-ccb1-e71d-1ab9841e09a8/39e165be-8925-4ed6-b162-63987c18e4d5.pdf
+X121	Josh Hawley	MO-S1	R	no	TV	KRCG Columbia–Jefferson City	2026-07-11	2026-07-24	21875.00	21875.00	https://publicfiles.fcc.gov/api/manager/download/34fda1a3-76e1-ccb1-e71d-1ab9841e09a8/e246e5e4-271e-444c-bf23-732a4d930ac9.pdf
+X122	Josh Hawley	MO-S1	R	no	TV	KRCG Columbia–Jefferson City	2026-07-11	2026-07-24	4990.00	4990.00	https://publicfiles.fcc.gov/api/manager/download/34fda1a3-76e1-ccb1-e71d-1ab9841e09a8/efea8cf0-2354-46c5-bfd4-89cd9654ffe8.pdf
+X123	Josh Hawley	MO-S1	R	no	TV	KSDK St. Louis	2026-07-11	2026-07-24	59600.00	59600.00	https://publicfiles.fcc.gov/api/manager/download/6a048ad3-f863-99b5-e900-c7b93402e203/438a830d-1fd5-4256-b81c-b4c7710007e8.pdf
+X124	Josh Hawley	MO-S1	R	no	TV	KSHB Kansas City	2026-07-11	2026-07-24	0.00	27690.00	https://publicfiles.fcc.gov/api/manager/download/f9b5c38b-85e4-4493-0360-6245997345f8/08f95e39-fc33-464c-b437-01378392fdac.pdf
+X125	Josh Hawley	MO-S1	R	no	TV	KTVI St. Louis	2026-07-11	2026-07-24	0.00	128800.00	https://publicfiles.fcc.gov/api/manager/download/b26d86be-d49f-4909-b29c-6015900ba4f3/396819f2-92d4-4b0e-b693-618a0df25703.pdf
+X126	Josh Hawley	MO-S1	R	no	TV	KYTV Springfield, MO	2026-07-11	2026-07-24	90630.00	90630.00	https://publicfiles.fcc.gov/api/manager/download/5e059d74-2d33-7379-2000-bae4ef170671/4727bfef-f5eb-4ee7-8c15-e9a4fa333410.pdf
+X127	Josh Hawley	MO-S1	R	no	TV	OOMU Columbia–Jefferson City	2026-07-11	2026-07-24	0.00	1900.00	https://publicfiles.fcc.gov/api/manager/download/07a79480-1f58-4683-c0fd-626580a984cb/b8df637a-3f94-4439-8d9f-7e5c8649e17c.pdf
+X128	Josh Hawley	MO-S1	R	no	TV	WDAF Kansas City	2026-07-11	2026-07-24	0.00	143125.00	https://publicfiles.fcc.gov/api/manager/download/964a69f9-21d3-4e1b-2b1d-7e0b52f598b5/96f2bf58-8eac-430d-853d-ee0c99cc78ff.pdf
+X129	Mike Kennedy	UT-03	R	yes	Google		2026-08-05	2026-08-26	20000.00	25000.00	https://adstransparency.google.com/advertiser/AR09462075813676449793/creative/CR12755446153449832449?political=&region=US
+X130	Jefferson Shreve	IN-06	R	yes	Google		2026-08-05	2026-08-26	20000.00	25000.00	https://adstransparency.google.com/advertiser/AR09462075813676449793/creative/CR12183489000773779457?political=&region=US
+X131	Nathaniel Moran	TX-01	R	yes	Google		2026-07-14	2026-07-25	30000.00	35000.00	https://adstransparency.google.com/advertiser/AR09462075813676449793/creative/CR07220343128455118849?political=&region=US
+X132	Brian J. Mast	FL-21	R	yes	Google		2026-08-19	2026-09-02	20000.00	25000.00	https://adstransparency.google.com/advertiser/AR09462075813676449793/creative/CR08230337604738875393?political=&region=US
+X133	James R. Baird	IN-04	R	yes	Google		2026-08-05	2026-08-26	20000.00	25000.00	https://adstransparency.google.com/advertiser/AR09462075813676449793/creative/CR02354382814037671937?political=&region=US
+X134	Mike Rogers	AL-03	R	yes	Google		2026-08-05	2026-08-26	20000.00	25000.00	https://adstransparency.google.com/advertiser/AR09462075813676449793/creative/CR03979056379611578369?political=&region=US
+X135	Sheri Biggs	SC-03	R	yes	Google		2026-08-05	2026-08-26	15000.00	20000.00	https://adstransparency.google.com/advertiser/AR09462075813676449793/creative/CR10759014512385327105?political=&region=US
+X136	Byron Donalds	FL-19	R	yes, for governor	Google		2026-07-11	2026-07-14	10000.00	15000.00	https://adstransparency.google.com/advertiser/AR09462075813676449793/creative/CR07353634724067147777?political=&region=US
+X137	Ashley Moody	FL-S3	R	yes	Google		2026-08-19	2026-09-02	60000.00	70000.00	https://adstransparency.google.com/advertiser/AR09462075813676449793/creative/CR14482996349110321153?political=&region=US
+X138	Nathaniel Moran	TX-01	R	yes	Google		2026-07-11	2026-07-14	7000.00	8000.00	https://adstransparency.google.com/advertiser/AR09462075813676449793/creative/CR09401646654613880833?political=&region=US
+X139	Josh Hawley	MO-S1	R	no	Google		2026-07-14	2026-07-25	50000.00	60000.00	https://adstransparency.google.com/advertiser/AR09462075813676449793/creative/CR15783937819900116993?political=&region=US
+X140	Warren Davidson	OH-08	R	yes	Google		2026-08-05	2026-08-19	20000.00	25000.00	https://adstransparency.google.com/advertiser/AR09462075813676449793/creative/CR04879776305085677569?political=&region=US
+X141	John R. Moolenaar	MI-02	R	yes	Google		2026-08-05	2026-08-25	25000.00	30000.00	https://adstransparency.google.com/advertiser/AR09462075813676449793/creative/CR04292619503667249153?political=&region=US
+X142	Tom Cotton	AR-S2	R	yes	Google		2026-07-11	2026-07-14	10000.00	15000.00	https://adstransparency.google.com/advertiser/AR09462075813676449793/creative/CR14558268227953098753?political=&region=US
+X143	Abraham J. Hamadeh	AZ-08	R	yes	Google		2026-08-05	2026-08-19	20000.00	25000.00	https://adstransparency.google.com/advertiser/AR09462075813676449793/creative/CR10270373952815628289?political=&region=US
+X144	Josh Hawley	MO-S1	R	no	Google		2026-07-11	2026-07-14	15000.00	20000.00	https://adstransparency.google.com/advertiser/AR09462075813676449793/creative/CR02139592255478956033?political=&region=US
+X145	Andrew R. Garbarino	NY-02	R	yes	Google		2026-08-05	2026-08-26	20000.00	25000.00	https://adstransparency.google.com/advertiser/AR09462075813676449793/creative/CR03577110112868761601?political=&region=US
+X146	Tom Cotton	AR-S2	R	yes	Google		2026-07-14	2026-07-25	45000.00	50000.00	https://adstransparency.google.com/advertiser/AR09462075813676449793/creative/CR09902799656507670529?political=&region=US
+X147	Christopher H. Smith	NJ-04	R	yes	Google		2026-08-05	2026-08-25	15000.00	20000.00	https://adstransparency.google.com/advertiser/AR09462075813676449793/creative/CR08609601221478580225?political=&region=US
+X148	Byron Donalds	FL-19	R	yes, for governor	Google		2026-07-14	2026-07-25	45000.00	50000.00	https://adstransparency.google.com/advertiser/AR09462075813676449793/creative/CR08489232323466756097?political=&region=US
+X149					Meta		2026-09-11	2026-10-06	15000.00	20000.00	https://www.facebook.com/ads/library/?id=27933264033040655
+X150	Nikki Budzinski	IL-13	D	yes	Meta		2026-03-07	2026-03-22	15000.00	20000.00	https://www.facebook.com/ads/library/?id=1920744645313696
+X151					Meta		2026-09-10	2026-10-06	3500.00	4000.00	https://www.facebook.com/ads/library/?id=1664201028611196
+X152					Meta		2026-10-06	2026-10-16	3000.00	3500.00	https://www.facebook.com/ads/library/?id=3627025684140736
+X153					Meta		2026-09-03	2026-09-08	1500.00	2000.00	https://www.facebook.com/ads/library/?id=1613064363667399
+X154					Meta		2026-10-05	2026-10-15	1000.00	1500.00	https://www.facebook.com/ads/library/?id=1130559466589867
+X155	Josh Gottheimer	NJ-05	D	yes	Meta		2026-03-04	2026-03-06	1000.00	1500.00	https://www.facebook.com/ads/library/?id=951606201165933
+X156	Josh Gottheimer	NJ-05	D	yes	Meta		2026-03-04	2026-03-06	1000.00	1500.00	https://www.facebook.com/ads/library/?id=1632805037968337
+X157					Meta		2026-09-15	2026-09-30	2000.00	2500.00	https://www.facebook.com/ads/library/?id=1339011641410952
+X158					Meta		2026-10-05	2026-10-16	2000.00	2500.00	https://www.facebook.com/ads/library/?id=950837864752831
+X159					Meta		2026-10-05	2026-10-17	1500.00	2000.00	https://www.facebook.com/ads/library/?id=2306324810199057
+X160					Meta		2026-10-06	2026-10-16	500.00	599.00	https://www.facebook.com/ads/library/?id=1382083664003428
+X161					Meta		2026-09-03	2026-09-08	500.00	599.00	https://www.facebook.com/ads/library/?id=1673622057717094
+X162					Meta		2026-09-15	2026-09-30	300.00	399.00	https://www.facebook.com/ads/library/?id=2106863979906176
+X163					Meta		2026-09-03	2026-09-30	300.00	399.00	https://www.facebook.com/ads/library/?id=913337634768721
+X164					Meta		2026-09-10	2026-10-05	100.00	199.00	https://www.facebook.com/ads/library/?id=1700191251072303
+X165					Meta		2026-10-05	2026-10-16	400.00	499.00	https://www.facebook.com/ads/library/?id=4511026265852612
+X166					Meta		2026-09-03	2026-09-09	0.00	100.00	https://www.facebook.com/ads/library/?id=1390271275855022
+X167					Meta		2026-09-11	2026-09-30	300.00	399.00	https://www.facebook.com/ads/library/?id=1766663887715214
+X168					Meta		2026-09-15	2026-09-30	300.00	399.00	https://www.facebook.com/ads/library/?id=1393952592947277
+X169					Meta		2026-09-11	2026-09-14	0.00	100.00	https://www.facebook.com/ads/library/?id=1626412135612078
+X170	Nikki Budzinski	IL-13	D	yes	notice to the FEC		2026-03-09	2026-03-21	104964.75	104964.75	https://docquery.fec.gov/dcdev/posted/1952561.fec
+X171	Josh Gottheimer	NJ-05	D	yes	press only		2026-02-19		119000.00	300000.00	https://www.nytimes.com/2026/02/23/technology/ai-pac-ad-blitz.html
+X172	Marsha Blackburn	TN	R	yes, for governor	its own release, no sum		2026-02-12		0.00	0.00	https://publicfirstaction.us/news/public-first-action-and-defending-our-values-pac-launch-first-ads-supporting-responsible-ai-regulation

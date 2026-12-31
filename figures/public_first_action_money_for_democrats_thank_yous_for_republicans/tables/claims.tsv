@@ -1,0 +1,37 @@
+claim_in_the_text	what_the_paper_says	number	paper_or_table	words
+calls itself bipartisan	release of July 17, 2026		pfa_0717.txt	Public First Action is a bipartisan 501(c)(4) organization
+Brad Carson, a Democrat, and Chris Stewart, a Republican, founded it	the same release		pfa_0717.txt	founded by former Rep. Brad Carson (D-OK) and former Rep. Chris Stewart (R-UT)
+$31 million to political committees	sum of 26 gifts, December 2025 to Nov. 23, 2026	30909052.67	tables/gifts_to_committees.tsv	
+71 cents of every dollar to the Democratic side	$21,973,985.04 of the $30,909,052.67	0.7109	tables/gifts_to_committees.tsv	
+97 cents of every dollar of its own ads that stands in a paper	lowest sums of the ads with a paper of a station, a platform or the FEC: $4,606,483 of $4,728,448	0.9742	tables/its_own_ads.tsv	
+$20 million on Feb. 12, 2026	Anthropic		anthropic_0212.txt	Anthropic is donating $20 million to Public First Action
+another $20 million on July 21; the money can't be used to influence elections	Anthropic		anthropic_0721.txt	cannot be used to influence the election of any candidate for federal, state, or local office
+$15.4 million to Jobs and Democracy PAC, all of it by the end of June	ten gifts, the last on June 30	15398985.04	tables/gifts_to_committees.tsv	
+$7.9 million to Defending Our Values PAC	seven gifts	7935067.63	tables/gifts_to_committees.tsv	
+$6.6 million to five committees outside its network, all on the Democratic side	eight gifts	6575000.00	tables/gifts_to_committees.tsv	
+Latino Victory Fund got $2 million and spent $2 million in Colorado	lines SE of report 2000860: $1,000,000 for Rutinel, $1,000,000 against Bird	2000000.00	2000860.fec	
+$50,000 for UnidosUS Action PAC a week before the election	gift of Oct. 27, 2026	50000.00	tables/gifts_to_committees.tsv	
+The first plan was about two Democrats	Inside Political Money, October 9, 2026		ipm_1009.txt	to defend two outspoken advocates of strong AI oversight in competitive congressional primary races, Scott Wiener in CA-11 and Alex Bores in NY-12
+he hoped to raise $5 million	the same interview		ipm_1009.txt	The goal was to only raise $5 million. That was the hope.
+$19 million to Bryson Gillette	all payments less $1,037,128.33 of refunds	19068111.49	tables/the_ad_firm.tsv	
+most of it for ads for Bores	lines SE of the five reports	15034048.24	tables/the_ad_firm.tsv	
+Bill Burton leads the firm	release of February 12, 2026		pfa_0212.txt	Bryson Gillette is led by Bill Burton, spokesperson for Barack Obama's first presidential campaign and first term in the White House
+The Money Wheel keeps the books	Form 990-EZ for 2025		public_first_action_990ez_2025.xml	THE MONEY WHEEL
+85 committees, 21 Democratic, 0 Republican, most name no party	FEC list of all committees	85	tables/committees_of_the_two_treasurers.tsv	
+83 cents of every dollar given to Americans for Responsible Innovation in 2024 and 2025	$12,729,600 of $15,347,083	0.8294	tables/the_funds_gifts.tsv	
+Dustin Moskovitz is on the board of the fund	Form 990 for 2025		fund_990_2025.xml	DUSTIN MOSKOVITZ
+an early investor in Anthropic	Anthropic, May 28, 2021		anthropic_2021.txt	The round included participation from James McClave, Dustin Moskovitz
+$48.7 million to political nonprofits on the Democratic side, nearly all to one for criminal justice	six tax returns, 2020 to 2025; Accountable Justice Action Fund $46,150,000	48731143	tables/the_funds_gifts.tsv	
+the Republican super PAC pays a Republican polling firm	release of February 12, 2026; $460,967.74 in the reports of Defending Our Values PAC		pfa_0212.txt	Republican consulting and polling firm
+"John Cowan ""will stand with President Trump"""	film of June 2026, Defending Our Values PAC		super_pac_films.tsv	John Cowan will stand with President Trump
+"Bores will ""stand up to Donald Trump"""	film of June 2026, Jobs and Democracy PAC		super_pac_films.tsv	stand up to Donald Trump
+$15 million for the Conservative AI Consensus Project	release of July 17, 2026		pfa_0717.txt	a $15 million effort to elevate the broad and growing support among Republican and conservative Americans
+"""Thank Josh Hawley for putting Americans first"""	film of July 9, 2026		the_groups_films.tsv	Thank Josh Hawley for putting Americans first.
+Florida was told to call Byron Donalds	film of July 2026		the_groups_films.tsv	So call Congressman Donalds
+its ads named 20 members of Congress, 18 Republicans	20 names in the rows of the ads	20	tables/its_own_ads.tsv	
+"""public education and policy mission"""	Anthropic, July 21, 2026		anthropic_0721.txt	public education and policy mission
+the plan was to defend two outspoken advocates of strong AI oversight	Inside Political Money, October 9, 2026		ipm_1009.txt	two outspoken advocates of strong AI oversight
+The group told Bellingcat whom it endorses	Bellingcat, November 2, 2026		bellingcat_1102.txt	We endorse officials who support regulating AI
+nearly all of its Democratic super PAC's ads ran in primaries	lines SE of the five reports, less one refund: $17,817,616.49 of $18,417,061.49	0.9675	tables/its_democratic_super_pac_by_race.tsv	
+17 of the 18 Republicans have a film, and each film praises the member	the closing words of the films	17	tables/what_its_ads_ask.tsv	
+$4.9 million for the Republican super PAC before the Hawley ad ran on July 11	gifts up to June 30	4935067.63	tables/gifts_to_committees.tsv	
