@@ -1,0 +1,16 @@
+Title: 60 of 100 senators in 2026 had money from people at Anthropic
+
+Under it: $2.3 million from about 60 people. Ten of them gave more than half. Gifts since January 2025 from people who list Anthropic as their employer, to Senate campaigns and leadership PACs. It is their own money, not the company's.
+
+The picture has one tile for each of the 60 senators, with last name, state and dollars. The more money, the darker the tile. Below, in gray, are the 40 senators with none of this money, with last name and state.
+
+Left, Republicans: 30 of 52, $1,088,600 in all.
+Rounds SD $161,600, Moody FL $113,000, Sullivan AK $110,000, Ricketts NE $101,500, McCormick PA $91,000, Cotton AR $81,500, Capito WV $67,500, Fischer NE $60,000, Budd NC $55,500, Wicker MS $42,000, Moran KS $30,000, Thune SD $20,000, Banks IN $15,000, Britt AL $15,000, Marshall KS $14,000, Lee UT $13,000, Cruz TX $12,000, Schmitt MO $12,000, Grassley IA $10,000, Graham SC $8,500, Hern OK $8,500, Barrasso WY $7,000, Cornyn TX $7,000, Cramer ND $7,000, Hagerty TN $7,000, Hawley MO $7,000, Cassidy LA $3,500, Risch ID $3,500, Lankford OK $3,000, Sheehy MT $2,000, Blackburn TN $0, Boozman AR $0, Collins ME $0, Crapo ID $0, Curtis UT $0, Daines MT $0, Ernst IA $0, Hoeven ND $0, Hyde-Smith MS $0, Johnson WI $0, Justice WV $0, Kennedy LA $0, Lummis WY $0, McConnell KY $0, Moreno OH $0, Murkowski AK $0, Paul KY $0, Scott FL $0, Scott SC $0, Tillis NC $0, Tuberville AL $0, Young IN $0.
+
+Right, Democrats: 29 of 46, $1,212,750 in all, and two independents, Angus King with $5,000 and Bernie Sanders.
+Blumenthal CT $100,000, Warner VA $96,000, Hickenlooper CO $91,000, Ossoff GA $86,500, Van Hollen MD $84,000, Schiff CA $80,500, Luján NM $76,000, Hassan NH $64,500, Schatz HI $62,500, Gillibrand NY $55,000, Reed RI $52,000, Murray WA $49,500, Booker NJ $48,000, Warnock GA $40,000, Wyden OR $39,000, Markey MA $36,000, Padilla CA $30,000, Coons DE $25,000, Brown OH $20,250, Kelly AZ $19,000, Rosen NV $12,000, Cortez Masto NV $10,000, Baldwin WI $7,500, Heinrich NM $7,500, Slotkin MI $5,500, Blunt Rochester DE $5,000, Duckworth IL $5,000, King ME $5,000, Welch VT $5,000, Kim NJ $500, Alsobrooks MD $0, Bennet CO $0, Cantwell WA $0, Durbin IL $0, Fetterman PA $0, Gallego AZ $0, Hirono HI $0, Kaine VA $0, Klobuchar MN $0, Merkley OR $0, Murphy CT $0, Peters MI $0, Sanders VT $0, Schumer NY $0, Shaheen NH $0, Smith MN $0, Warren MA $0, Whitehouse RI $0.
+
+Not in the count, marked with a star on the card: Marsha Blackburn $73,200, Amy Klobuchar $34,000, Michael Bennet $1,450, Tim Scott $75,000, Mike Lee $38,500, Angela Alsobrooks $36,000, Bernie Moreno $16,000, Bernie Sanders $10, Jim Banks $45,500.
+
+Below: Refunds are taken off. Of a gift to a joint fund, only the senator's listed part counts; without joint funds it is 45 senators. PAC money and ads are not in it. Nothing here ties a gift to a vote.
+Source: reports to the Federal Election Commission received by December 9, 2026; many end on September 30.

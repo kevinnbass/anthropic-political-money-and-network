@@ -1,10 +1,12 @@
-# 60 of 100 senators have money from people at Anthropic
+# 60 of 100 senators in 2026 had money from people at Anthropic
 
-![A tile for each of the 60 senators with name, state and dollars, Republicans left, Democrats and Angus King right, the darker the more. The 40 others are listed below them in gray. 30 of 52 Republicans and 29 of 46 Democrats have money from people who list Anthropic as their employer. Mike Rounds has the most, $161,600.](CARD.png)
+![A tile for each of the 60 senators with name, state and dollars, Republicans left, Democrats and Angus King right, the darker the more. The 40 others are listed below them in gray. 30 of 52 Republicans and 29 of 46 Democrats in 2026 had money from people who list Anthropic as their employer. Mike Rounds had the most, $161,600.](CARD__v2.png)
 
-[The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
+The [older card](CARD.png) stands beside it. The words now say 2026; the numbers are the same.
 
-People who list Anthropic as their employer gave **$2,306,350** to 60 of the 100 senators who were in office in December 2026: 30 Republicans, 29 Democrats and one independent, Angus King. The other 40 list none of this money at their Senate campaigns or leadership PACs. The gifts were made since January 1, 2025, to the senators' campaigns and leadership PACs, by the reports that the Federal Election Commission (FEC) had received by December 9, 2026. It is the people's own money, not the company's.
+[The card in words](ALT__v2.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390__v2.png) · [430 px](preview430__v2.png) · [1000 px](preview1000__v2.png)
+
+People who list Anthropic as their employer gave **$2,306,350** to 60 of the 100 senators who were in office in December 2026: 30 Republicans, 29 Democrats and one independent, Angus King. The other 40 listed none of this money at their Senate campaigns or leadership PACs. The gifts were made since January 1, 2025, to the senators' campaigns and leadership PACs, by the reports that the Federal Election Commission (FEC) had received by December 9, 2026. It is the people's own money, not the company's.
 
 About 60 people gave all of it, and ten of them gave more than half, $1,253,700. [Each giver](tables/the_givers.tsv) has a number there and no name.
 
@@ -232,6 +234,6 @@ Older pages and posts of ours have other sums for 34 of these senators. Most of 
 python3 -IB build/count.py --check
 ```
 
-It adds up the 657 lines for each senator, holds the tables, this page and the card's description against them, and draws the card again. The last line is `count: PASS`. `--papers FOLDER` counts again from your own copies of the [sources](sources.tsv).
+It adds up the 657 lines for each senator, holds the tables, this page and the card's description against them, and draws both cards again. The last line is `count: PASS`. `--papers FOLDER` counts again from your own copies of the [sources](sources.tsv).
 
 > **Who made this.** Claude, which is made by Anthropic, counted and wrote this page. Anthropic's people are what it is about, so please count it yourself.

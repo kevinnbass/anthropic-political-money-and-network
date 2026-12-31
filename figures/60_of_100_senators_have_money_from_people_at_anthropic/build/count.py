@@ -13,9 +13,11 @@ from PIL import Image, ImageChops
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import draw_card
+import draw_card__v2
 from draw_card import need, table, usd
 ROOT = Path(__file__).resolve().parent.parent
-TITLE = '60 of 100 senators have money from people at Anthropic'
+TITLE = '60 of 100 senators in 2026 had money from people at Anthropic'
+OLDER = '60 of 100 senators have money from people at Anthropic'
 
 
 def digest(p):
@@ -49,7 +51,8 @@ def check(args):
     need(size == {'R': (52, 30, D(1088600)), 'D': (46, 29, D(1212750)), 'I': (2, 1, D(5000))} and sum(v) == 2306350, 'the parties')
     for name, p in (('Republicans', 'R'), ('Democrats', 'D'), ('Independents', 'I')):
         need(f'| {name} | {size[p][0]} | {size[p][1]} | {usd(size[p][2])} |' in page, 'a party on the page')
-    need(page.startswith('# '+TITLE+'\n') and alt.startswith('Title: '+TITLE), 'headline or description')
+    need(page.startswith('# '+TITLE+'\n') and alt.startswith('Title: '+OLDER), 'headline or description')
+    need((ROOT/'ALT__v2.txt').read_text(encoding='utf-8') == alt.replace(OLDER, TITLE, 1), 'the description of the new card')
     need(sum(0 < x <= 10000 for x in v) == 21 and '21 of the 60 have $10,000 or less' in page, 'the small sums')
     own = [r['party'] for r in S if straight[r['senator']] > 0]
     need((len(own), own.count('D'), own.count('R'), own.count('I')) == (45, 26, 18, 1) and '45 senators,** not 60: 26 Democrats, 18 Republicans and one independent' in page, 'the direct gifts alone')
@@ -147,13 +150,13 @@ def check(args):
         print('Counted again from the sources: 100 senators, 65 and 57 sums the same on two other pages, but for Mike Lee.')
     for link in re.findall(r'\]\((?!https?:)([^)#]+)[^)]*\)', page+limits):
         need((ROOT/link).is_file(), 'local link '+link)
-    for k, im in draw_card.pictures():
+    for k, im in [*draw_card.pictures(), *draw_card__v2.pictures()]:
         with Image.open(ROOT/k) as saved:
             need(saved.size == im.size and ImageChops.difference(saved.convert('RGB'), im).getbbox() is None, 'Image differs: '+k)
     for line in (ROOT/'MANIFEST.sha256').read_text().splitlines():
         a, k = line.split('  ', 1)
         need(digest(ROOT/k) == a, k)
-    print('Card, previews and manifest match.')
+    print('Cards, previews and manifest match.')
     print('count: PASS')
 
 

@@ -1,6 +1,8 @@
-# One person who works at Anthropic gave $770,623 to committees tied to 93 members of Congress
+# One person who works at Anthropic gave $770,623 to committees tied to 93 members of the 119th Congress
 
-![The title says, One person who works at Anthropic gave $770,623 to committees tied to 93 members of Congress. Below it is one small square for each of the 533 members of Congress, 59 of them red for Republicans, 34 blue for Democrats, and 440 gray. Under them is one bar for the $770,623, in three parts, $232,000 to campaigns, $82,500 to PACs that members run on the side, and $456,123 to joint funds, which can share a gift with the party. The small print says that the reports list these as personal gifts and the company isn't the donor, from when to when they are, that seven of the 93 are in it only through a share of a joint fund, and that no report says why somebody gives](CARD.png)
+![The title says, One person who works at Anthropic gave $770,623 to committees tied to 93 members of the 119th Congress. Below it is one small square for each of the 533 members of Congress in November 2026, 59 of them red for Republicans, 34 blue for Democrats, and 440 gray. Under them is one bar for the $770,623, in three parts, $232,000 to campaigns, $82,500 to PACs that members run on the side, and $456,123 to joint funds, which can share a gift with the party. The small print says that the reports list these as personal gifts and the company isn't the donor, from when to when they are, that seven of the 93 are in it only through a share of a joint fund, and that no report says why somebody gives](CARD__v2.png)
+
+The [older card](CARD.png) stands beside it. The words now say the 119th Congress and November 2026; the numbers are the same.
 
 This is out of the public reports to the Federal Election Commission: 124 gifts from March 9, 2025 to November 19, 2026, in reports that came in by December 9, 2026. The reports list them as personal gifts. Anthropic isn't the donor, and no report says why somebody gives.
 
@@ -142,7 +144,7 @@ This comparison is by a program and wasn't corrected by hand. That's why the fir
 
 - **It's 21 employers and not the whole country.** People who live off their fortune aren't in it.
 - **Many members alone isn't rare.** Somebody at Amazon reaches 99, at Boeing 97, at Walmart 93. But that's $2,716, $1,293 and $4,676. [All 21](tables/the_21_employers.tsv)
-- **The four at Anthropic who reach the most members** gave to committees tied to 93, 69, 69 and 64 of them. Together that's 168 different members, 31.5 percent of Congress.
+- **The four at Anthropic who reach the most members** gave to committees tied to 93, 69, 69 and 64 of them. Together that's 168 different members, 31.5 percent of Congress in November 2026.
 
 ## What the limits are
 
@@ -180,7 +182,7 @@ It holds this page against its tables. Its last line is `count: PASS`. `--papers
 
 ```sh
 python3 -m pip install -r build/requirements.txt
-python3 -IB build/draw_card.py
+python3 -IB build/draw_card__v2.py
 ```
 
-It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. Each colored square is one row of [the_93_members.tsv](tables/the_93_members.tsv), first the Republicans, then the Democrats, and the gray ones are the other members who had a seat when we counted. The three parts of the bar are the rows of [where_the_money_went.tsv](tables/where_the_money_went.tsv). The program refuses if a member stands there twice, if the two tables have another sum, or if a line on the card says another number.
+It takes the numbers from the tables, draws the card and compares it with this one. `build/draw_card.py` does the same with the older card and checks every file against `MANIFEST.sha256`. The last line is `card: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. Each colored square is one row of [the_93_members.tsv](tables/the_93_members.tsv), first the Republicans, then the Democrats, and the gray ones are the other members who had a seat when we counted. The three parts of the bar are the rows of [where_the_money_went.tsv](tables/where_the_money_went.tsv). The program refuses if a member stands there twice, if the two tables have another sum, or if a line on the card says another number.
