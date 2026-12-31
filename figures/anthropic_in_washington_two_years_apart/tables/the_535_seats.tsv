@@ -1,0 +1,536 @@
+seat	chamber	member	party	tie	first_gift_of_its_people	gift_of_its_pac	former_aide	only_through_one_person
+AK00	House	Nicholas J. Begich III	R	no				
+AK-S2	Senate	Mary Peltola	D	yes	2026-07-23			
+AK-S3	Senate	Lisa Murkowski	R	no				
+AL01	House	Jerry L. Carl	R	no				
+AL02	House	Shomari Figures	D	yes	2026-08-31			
+AL03	House	Mike Rogers	R	yes	2026-05-18	yes		
+AL04	House	Robert B. Aderholt	R	no				
+AL05	House	Dale W. Strong	R	no				
+AL06	House	Gary J. Palmer	R	no				
+AL07	House	Terri A. Sewell	D	no				
+AL-S2	Senate	Barry Moore	R	yes	2026-10-21			
+AL-S3	Senate	Katie Britt	R	yes	2026-07-02	yes		
+AR01	House	"Eric A. ""Rick"" Crawford"	R	yes	2025-09-11	yes		
+AR02	House	J. French Hill	R	yes	2026-09-10	yes	lobbyist for Anthropic	
+AR03	House	Steve Womack	R	no				
+AR04	House	Bruce Westerman	R	no				
+AR-S2	Senate	Tom Cotton	R	yes	2025-10-25	yes		
+AR-S3	Senate	John Boozman	R	no				
+AZ01	House	Amish Shah	D	yes	2026-01-29			
+AZ02	House	Elijah Crane	R	no				
+AZ03	House	Yassamin Ansari	D	yes	2026-10-25			
+AZ04	House	Greg Stanton	D	yes	2025-10-06			
+AZ05	House	Mark Lamb	R	no				
+AZ06	House	JoAnna Mendoza	D	yes	2026-08-27			
+AZ07	House	Adelita S. Grijalva	D	yes	2026-11-13			yes
+AZ08	House	Abraham J. Hamadeh	R	no				
+AZ09	House	Paul A. Gosar	R	no				
+AZ-S1	Senate	Ruben Gallego	D	no				
+AZ-S3	Senate	Mark Kelly	D	yes	2025-12-03	yes		
+CA01	House	Mike McGuire	D	yes	2026-05-31			
+CA02	House	Jared Huffman	D	no				
+CA03	House	Ami Bera	D	yes		yes		
+CA04	House	Eric Jones	D	yes	2025-09-01			
+CA05	House	Tom McClintock	R	no				
+CA06	House	Richard J. Pan	D	yes	2026-08-29			
+CA07	House	Doris O. Matsui	D	yes	2026-01-27			
+CA08	House	John Garamendi	D	no				
+CA09	House	Josh Harder	D	yes	2026-08-09			
+CA10	House	Mark DeSaulnier	D	no				
+CA11	House	Scott Wiener	D	yes	2025-10-21			
+CA12	House	Lateefah Simon	D	yes	2026-03-16			
+CA13	House	Adam Gray	D	yes	2025-04-23			
+CA14	House	Aisha Wahab	D	yes	2026-07-27			
+CA15	House	Kevin Mullin	D	yes	2026-02-07	yes		
+CA16	House	Sam T. Liccardo	D	yes	2026-05-06	yes		
+CA17	House	Ro Khanna	D	yes	2025-03-05			
+CA18	House	Zoe Lofgren	D	yes	2026-02-07	yes		
+CA19	House	Jimmy Panetta	D	yes	2026-09-30	yes		
+CA20	House	Vince Fong	R	yes	2026-06-28	yes		
+CA21	House	Jim Costa	D	no				
+CA22	House	Randy Villegas	D	yes	2026-01-29			
+CA23	House	Jay Obernolte	R	yes	2025-11-03	yes		
+CA24	House	Salud O. Carbajal	D	no				
+CA25	House	Raul Ruiz	D	yes		yes		
+CA26	House	Jacqui V. Irwin	D	yes	2026-10-09			
+CA27	House	George Whitesides	D	yes	2026-06-23			
+CA28	House	Judy Chu	D	no				
+CA29	House	Luz M. Rivas	D	no				
+CA30	House	Laura Friedman	D	no				
+CA31	House	Gilbert Ray Cisneros, Jr.	D	no				
+CA32	House	Brad Sherman	D	no				
+CA33	House	Pete Aguilar	D	yes	2026-02-24	yes		
+CA34	House	Angela Gonzales-Torres	D	yes	2026-11-13			yes
+CA35	House	Norma J. Torres	D	no				
+CA36	House	Ted Lieu	D	yes	2025-06-13	yes		
+CA37	House	Sydney Kamlager-Dove	D	no				
+CA38	House	Hilda L. Solis	D	yes	2026-11-13			yes
+CA39	House	Mark Takano	D	yes			lobbyist for Anthropic	
+CA40	House	Ken Calvert	R	no				
+CA41	House	Linda T. Sánchez	D	no				
+CA42	House	Robert Garcia	D	no				
+CA43	House	Maxine Waters	D	no				
+CA44	House	Nanette Diaz Barragán	D	no				
+CA45	House	Derek Tran	D	yes	2025-04-23	yes	lobbyist for Anthropic	
+CA46	House	J. Luis Correa	D	yes	2026-06-04			
+CA47	House	Dave Min	D	no				
+CA48	House	Marni von Wilpert	D	yes	2026-01-29			
+CA49	House	Mike Levin	D	no				
+CA50	House	Scott H. Peters	D	yes	2026-09-30			
+CA51	House	Sara Jacobs	D	no				
+CA52	House	Juan Vargas	D	no				
+CA-S1	Senate	Adam Schiff	D	yes	2025-11-24	yes		
+CA-S3	Senate	Alex Padilla	D	yes	2025-06-13	yes		
+CO01	House	Melat Kiros	D	yes	2026-10-26			
+CO02	House	Joe Neguse	D	no				
+CO03	House	Jeff Hurd	R	no				
+CO04	House	Eileen Laubacher	D	yes	2025-09-28			
+CO05	House	Jessica Killin	D	yes	2026-08-21			
+CO06	House	Jason Crow	D	no				
+CO07	House	Brittany Pettersen	D	no				
+CO08	House	Manny Rutinel	D	yes	2025-01-27			
+CO-S2	Senate	John Hickenlooper	D	yes	2025-10-24			
+CO-S3	Senate	Michael Bennet	D	no				
+CT01	House	Luke Bronin	D	yes	2026-03-24			
+CT02	House	Joe Courtney	D	no				
+CT03	House	Rosa L. DeLauro	D	no				
+CT04	House	James A. Himes	D	yes	2025-08-28	yes		
+CT05	House	Jahana Hayes	D	yes	2026-10-20			
+CT-S1	Senate	Chris Murphy	D	no				
+CT-S3	Senate	Richard Blumenthal	D	yes	2025-10-25	yes		
+DE00	House	Sarah McBride	D	yes	2025-06-29			
+DE-S1	Senate	Lisa Blunt Rochester	D	yes	2026-02-17			
+DE-S2	Senate	Chris Coons	D	yes	2025-11-18	yes		
+FL01	House	Jimmy Patronis	R	no				
+FL02	House	Austin J. Rogers	R	no				
+FL03	House	Kat Cammack	R	no				
+FL04	House	Aaron Bean	R	no				
+FL05	House	John H. Rutherford	R	no				
+FL06	House	Randy Fine	R	no				
+FL07	House	Ryan Elijah	R	no				
+FL08	House	Mike Haridopolos	R	no				
+FL09	House	Darren Soto	D	yes	2026-08-02			
+FL10	House	Maxwell Frost	D	yes	2026-08-28			
+FL11	House	Joe Strada	R	no				
+FL12	House	Gus M. Bilirakis	R	yes		yes	lobbyist for Anthropic	
+FL13	House	Anna Paulina Luna	R	yes	2026-05-04			
+FL14	House	Kathy Castor	D	yes	2026-02-07			
+FL15	House	Laurel M. Lee	R	yes	2025-03-21	yes	lobbyist for Anthropic	
+FL16	House	Sydney Gruters	R	no				
+FL17	House	W. Gregory Steube	R	yes	2026-09-07			
+FL18	House	Scott Franklin	R	yes		yes		
+FL19	House	Jim Schwartzel	R	no				
+FL20	House	Debbie Wasserman Schultz	D	no				
+FL21	House	Brian J. Mast	R	yes	2025-10-06	yes		
+FL22	House	Pia P. Dandiya	D	yes	2026-08-27			
+FL23	House	Lois Frankel	D	no				
+FL24	House	Oliver G. Gilbert III	D	yes	2026-11-13			yes
+FL25	House	Jared Moskowitz	D	yes	2026-08-29			
+FL26	House	Mario Diaz-Balart	R	no				
+FL27	House	Maria Elvira Salazar	R	yes	2026-05-04			
+FL28	House	Carlos A. Gimenez	R	no				
+FL-S1	Senate	Rick Scott	R	yes		yes		
+FL-S3	Senate	Ashley Moody	R	yes	2026-03-11	yes		
+GA01	House	Jim Kingston	R	no				
+GA02	House	Sanford D. Bishop, Jr.	D	no				
+GA03	House	Brian Jack	R	no				
+GA04	House	"Henry C. ""Hank"" Johnson, Jr."	D	no				
+GA05	House	Nikema Williams	D	no				
+GA06	House	Lucy McBath	D	no				
+GA07	House	Richard McCormick	R	no				
+GA08	House	Austin Scott	R	no				
+GA09	House	Andrew S. Clyde	R	no				
+GA10	House	Houston Gaines	R	no				
+GA11	House	John A. Cowan, Jr.	R	no				
+GA12	House	Rick W. Allen	R	no				
+GA13	House	Jasmine Clark	D	yes	2026-11-13			yes
+GA14	House	Clay Fuller	R	no				
+GA-S2	Senate	Jon Ossoff	D	yes	2025-12-28			
+GA-S3	Senate	Raphael Warnock	D	yes	2026-10-06	yes		
+HI01	House	Ed Case	D	no				
+HI02	House	Jill N. Tokuda	D	yes	2025-08-28			
+HI-S1	Senate	Mazie Hirono	D	no				
+HI-S3	Senate	Brian Schatz	D	yes	2025-08-28	yes		
+IA01	House	Christina Bohannan	D	yes	2026-01-29			
+IA02	House	Lindsay James	D	yes	2026-01-29			
+IA03	House	Sarah Trone Garriott	D	yes	2026-06-16			
+IA04	House	Chris McGowan	R	no				
+IA-S2	Senate	Josh Turek	D	yes	2026-01-17			
+IA-S3	Senate	Chuck Grassley	R	yes	2025-07-12			
+ID01	House	Russ Fulcher	R	no				
+ID02	House	Michael K. Simpson	R	no				
+ID-S2	Senate	Jim Risch	R	yes	2026-09-28	yes	lobbyist for Anthropic	
+ID-S3	Senate	Mike Crapo	R	no				
+IL01	House	Jonathan L. Jackson	D	no				
+IL02	House	Donna Black Miller	D	yes	2026-11-13			yes
+IL03	House	Delia C. Ramirez	D	yes	2026-10-13			
+IL04	House	Patty García	D	yes	2026-11-13			yes
+IL05	House	Mike Quigley	D	no				
+IL06	House	Sean Casten	D	no				
+IL07	House	La Shawn K. Ford	D	yes	2026-11-13			yes
+IL08	House	Melissa L. Bean	D	yes	2026-11-13			yes
+IL09	House	Daniel Biss	D	yes	2026-08-13			
+IL10	House	Bradley Scott Schneider	D	no				
+IL11	House	Bill Foster	D	yes	2026-02-26			
+IL12	House	Mike Bost	R	no				
+IL13	House	Nikki Budzinski	D	no				
+IL14	House	Lauren Underwood	D	no				
+IL15	House	Mary E. Miller	R	no				
+IL16	House	Darin LaHood	R	yes	2026-07-16	yes		
+IL17	House	Eric Sorensen	D	no				
+IL-S2	Senate	Juliana Stratton	D	no				
+IL-S3	Senate	Tammy Duckworth	D	yes	2026-02-17			
+IN01	House	Frank J. Mrvan	D	yes	2026-10-20			
+IN02	House	Rudy Yakym III	R	yes	2026-06-29	yes		
+IN03	House	Marlin A. Stutzman	R	no				
+IN04	House	James R. Baird	R	no				
+IN05	House	J. D. Ford	D	yes	2026-11-13			yes
+IN06	House	Jefferson Shreve	R	yes	2026-09-25			
+IN07	House	André Carson	D	no				
+IN08	House	Mark B. Messmer	R	no				
+IN09	House	Erin Houchin	R	yes	2026-09-03	yes		
+IN-S1	Senate	Jim Banks	R	yes	2025-09-04	yes		
+IN-S3	Senate	Todd Young	R	no				
+KS01	House	Tracey Mann	R	no				
+KS02	House	Derek Schmidt	R	no				
+KS03	House	Sharice Davids	D	no				
+KS04	House	Ron Estes	R	no				
+KS-S2	Senate	Adam Hamilton	D	yes	2026-09-02			
+KS-S3	Senate	Jerry Moran	R	yes	2026-04-15			
+KY01	House	James Comer	R	no				
+KY02	House	Brett Guthrie	R	yes	2025-12-08	yes		
+KY03	House	Morgan McGarvey	D	no				
+KY04	House	Ed Gallrein	R	no				
+KY05	House	Harold Rogers	R	no				
+KY06	House	Zach Dembo	D	yes	2026-01-29			
+KY-S2	Senate	Andy Barr	R	no				
+KY-S3	Senate	Rand Paul	R	no				
+LA01	House	Steve Scalise	R	no				
+LA02	House	Troy A. Carter	D	yes	2026-08-13	yes		
+LA03	House	Clay Higgins	R	no				
+LA04	House	Mike Johnson	R	yes	2025-10-21		on its advisory council	
+LA05	House	Gabe Firment	R	no				
+LA06	House	Blake Miguez	R	no				
+LA-S2	Senate	Julia Letlow	R	yes	2026-10-01	yes		
+LA-S3	Senate	John Kennedy	R	no				
+MA01	House	Richard E. Neal	D	no				
+MA02	House	James P. McGovern	D	no				
+MA03	House	Lori Trahan	D	yes	2026-02-07	yes		
+MA04	House	Jake Auchincloss	D	yes	2026-02-07			
+MA05	House	Katherine M. Clark	D	yes	2026-05-31			
+MA06	House	Dan Arrigg Koh	D	yes	2026-10-26			
+MA07	House	Ayanna Pressley	D	yes	2026-10-13			
+MA08	House	Stephen F. Lynch	D	no				
+MA09	House	William R. Keating	D	no				
+MA-S1	Senate	Elizabeth Warren	D	no				
+MA-S2	Senate	Ed Markey	D	yes	2026-03-08			
+MD01	House	Andy Harris	R	yes	2026-08-10			
+MD02	House	Johnny Olszewski, Jr.	D	no				
+MD03	House	Sarah Elfreth	D	no				
+MD04	House	Glenn Ivey	D	no				
+MD05	House	Adrian Boafo	D	yes	2026-11-13			yes
+MD06	House	April McClain Delaney	D	yes	2026-06-24			
+MD07	House	Kweisi Mfume	D	no				
+MD08	House	Jamie Raskin	D	yes	2026-10-22			
+MD-S1	Senate	Angela Alsobrooks	D	no				
+MD-S3	Senate	Chris Van Hollen	D	yes	2026-08-24			
+ME01	House	Chellie Pingree	D	no				
+ME02	House	Paul R. LePage	R	no				
+ME-S1	Senate	Angus King	I	yes	2026-02-18			
+ME-S2	Senate	Troy Jackson	D	yes	2026-08-10			
+MI01	House	Jack Bergman	R	no				
+MI02	House	John R. Moolenaar	R	yes	2025-09-29			
+MI03	House	Hillary J. Scholten	D	no				
+MI04	House	Sean McCann	D	yes	2026-01-22			
+MI05	House	Tim Walberg	R	no				
+MI06	House	Debbie Dingell	D	yes	2026-09-16			
+MI07	House	William Lawrence	D	yes	2026-01-29			
+MI08	House	Kristen McDonald Rivet	D	yes	2026-02-23	yes		
+MI09	House	Lisa C. McClain	R	yes	2025-03-29	yes		
+MI10	House	Christina Hines	D	yes	2026-01-29			
+MI11	House	Jeremy Moss	D	yes	2026-11-13			yes
+MI12	House	Rashida Tlaib	D	yes	2026-10-13			
+MI13	House	Donavan McKinney	D	yes	2026-11-13			yes
+MI-S1	Senate	Elissa Slotkin	D	yes	2026-02-13			
+MI-S2	Senate	Abdul El-Sayed	D	yes	2025-09-28			
+MN01	House	Jake Johnson	D	yes	2026-08-30			
+MN02	House	Matt Little	D	yes	2026-08-06			
+MN03	House	Kelly Morrison	D	no				
+MN04	House	Betty McCollum	D	no				
+MN05	House	Ilhan Omar	D	yes	2025-01-29			
+MN06	House	Tom Emmer	R	yes	2026-06-15	yes		
+MN07	House	Michelle Fischbach	R	no				
+MN08	House	Pete Stauber	R	no				
+MN-S1	Senate	Amy Klobuchar	D	no				
+MN-S2	Senate	Peggy Flanagan	D	yes	2026-07-23			
+MO01	House	Wesley Bell	D	no				
+MO02	House	Fred Wellman	D	yes	2026-01-29			
+MO03	House	Robert F. Onder, Jr.	R	yes		yes		
+MO04	House	Mark Alford	R	yes			lobbyist for Anthropic	
+MO05	House	Emanuel Cleaver	D	yes	2026-08-29			
+MO06	House	Chris Stigall	R	no				
+MO07	House	Eric Burlison	R	no				
+MO08	House	Jason Smith	R	yes			lobbyist for Anthropic	
+MO-S1	Senate	Josh Hawley	R	yes	2025-03-19			
+MO-S3	Senate	Eric Schmitt	R	yes	2026-09-23	yes		
+MS01	House	Trent Kelly	R	no				
+MS02	House	Bennie G. Thompson	D	no				
+MS03	House	Michael Guest	R	no				
+MS04	House	Mike Ezell	R	no				
+MS-S1	Senate	Roger Wicker	R	yes	2026-07-23			
+MS-S2	Senate	Scott Colom	D	yes	2026-11-04			
+MT01	House	Sam Forstag	D	yes	2026-01-22			
+MT02	House	Troy Downing	R	no				
+MT-S1	Senate	Tim Sheehy	R	yes	2025-07-16	yes		
+MT-S2	Senate	Kurt Alme	R	no				
+NC01	House	Donald G. Davis	D	yes	2025-04-23	yes		
+NC02	House	Deborah K. Ross	D	yes	2026-09-28			
+NC03	House	Raymond E. Smith, Jr.	D	yes	2026-11-13			yes
+NC04	House	Valerie P. Foushee	D	yes	2026-01-27			
+NC05	House	Chuck Hubbard	D	yes	2026-11-13			yes
+NC06	House	Cyril Jefferson	D	yes	2026-11-13			yes
+NC07	House	David Rouzer	R	no				
+NC08	House	Mark Harris	R	no				
+NC09	House	Richard Ojeda II	D	yes	2026-11-13			yes
+NC10	House	Pat Harrigan	R	yes	2026-05-18	yes		
+NC11	House	Jamie Ager	D	yes	2026-01-22			
+NC12	House	Alma S. Adams	D	no				
+NC13	House	Paul Barringer	D	yes	2026-11-13			yes
+NC14	House	LaKesha Womack	D	yes	2026-11-13			yes
+NC-S2	Senate	Roy Cooper	D	yes	2026-08-07			
+NC-S3	Senate	Ted Budd	R	yes	2026-06-01	yes		
+ND00	House	Julie Fedorchak	R	no				
+ND-S1	Senate	Kevin Cramer	R	yes	2025-06-27	yes		
+ND-S3	Senate	John Hoeven	R	no				
+NE01	House	Mike Flood	R	no				
+NE02	House	Denise Powell	D	yes	2026-01-29			
+NE03	House	Adrian Smith	R	no				
+NE-S1	Senate	Deb Fischer	R	yes	2026-09-09			
+NE-S2	Senate	Pete Ricketts	R	yes	2026-05-01	yes		
+NH01	House	Stefany Shaheen	D	yes	2026-08-09			
+NH02	House	Maggie Goodlander	D	yes	2026-06-07			
+NH-S2	Senate	Chris Pappas	D	yes	2026-04-04			
+NH-S3	Senate	Maggie Hassan	D	yes	2025-06-07			
+NJ01	House	Donald Norcross	D	no				
+NJ02	House	Zack Mullock	D	yes	2026-11-13			
+NJ03	House	Herbert C. Conaway, Jr.	D	yes		yes		
+NJ04	House	Christopher H. Smith	R	no				
+NJ05	House	Josh Gottheimer	D	yes	2026-01-27			
+NJ06	House	Frank Pallone, Jr.	D	yes	2025-10-09	yes		
+NJ07	House	Rebecca A. Bennett	D	yes	2026-01-29			
+NJ08	House	Robert Menendez	D	yes		yes		
+NJ09	House	Nellie Pou	D	yes	2026-10-20			
+NJ10	House	LaMonica McIver	D	no				
+NJ11	House	Analilia Mejia	D	no				
+NJ12	House	Adam Hamawy	D	yes	2026-11-13			yes
+NJ-S1	Senate	Andy Kim	D	yes	2026-06-08			
+NJ-S2	Senate	Cory Booker	D	yes	2025-04-01			
+NM01	House	Melanie A. Stansbury	D	no				
+NM02	House	Gabe Vasquez	D	yes	2026-01-19			
+NM03	House	Teresa Leger Fernandez	D	no				
+NM-S1	Senate	Martin Heinrich	D	yes	2025-07-26	yes		
+NM-S2	Senate	Ben Ray Luján	D	yes	2026-08-27	yes		
+NV01	House	Dina Titus	D	no				
+NV02	House	Teresa Benitez-Thompson	D	yes	2026-08-31			
+NV03	House	Susie Lee	D	yes	2025-04-23	yes		
+NV04	House	Steven Horsford	D	yes	2026-01-19			
+NV-S1	Senate	Jacky Rosen	D	yes	2026-02-17			
+NV-S3	Senate	Catherine Cortez Masto	D	yes	2026-02-17			
+NY01	House	Nick LaLota	R	yes	2026-05-02			
+NY02	House	Andrew R. Garbarino	R	yes	2026-06-24			
+NY03	House	Thomas R. Suozzi	D	yes	2026-10-20			
+NY04	House	Laura Gillen	D	yes	2026-01-19			
+NY05	House	Gregory W. Meeks	D	yes	2025-10-10	yes		
+NY06	House	Grace Meng	D	yes	2025-03-11			
+NY07	House	Claire Valdez	D	yes	2026-03-31			
+NY08	House	Hakeem S. Jeffries	D	yes	2025-12-12			
+NY09	House	Yvette D. Clarke	D	yes	2026-01-27			
+NY10	House	Brad Lander	D	yes	2025-12-19			
+NY11	House	Nicole Malliotakis	R	no				
+NY12	House	Micah Lasher	D	yes	2026-11-13			yes
+NY13	House	Darializa Avila Chevalier	D	yes	2026-11-13			yes
+NY14	House	Alexandria Ocasio-Cortez	D	yes	2025-01-28			
+NY15	House	Ritchie Torres	D	no				
+NY16	House	George Latimer	D	no				
+NY17	House	Cait Conley	D	yes	2026-08-09			
+NY18	House	Patrick Ryan	D	yes	2025-10-06			
+NY19	House	Josh Riley	D	yes	2026-01-19			
+NY20	House	Paul Tonko	D	yes	2026-03-20			
+NY21	House	Anthony Thomas Constantino	R	no				
+NY22	House	John W. Mannion	D	no				
+NY23	House	Nicholas A. Langworthy	R	no				
+NY24	House	Claudia Tenney	R	no				
+NY25	House	Joseph D. Morelle	D	yes	2025-10-31			
+NY26	House	Timothy M. Kennedy	D	no				
+NY-S1	Senate	Kirsten Gillibrand	D	yes	2026-09-27			
+NY-S3	Senate	Chuck Schumer	D	yes		yes	on its advisory council	
+OH01	House	Greg Landsman	D	yes	2026-01-19			
+OH02	House	David J. Taylor	R	no				
+OH03	House	Joyce Beatty	D	no				
+OH04	House	Jim Jordan	R	yes	2026-05-26			
+OH05	House	Robert E. Latta	R	no				
+OH06	House	Michael A. Rulli	R	no				
+OH07	House	Brian Poindexter	D	yes	2026-01-29			
+OH08	House	Warren Davidson	R	no				
+OH09	House	Marcy Kaptur	D	yes	2026-08-11	yes		
+OH10	House	Kristina Knickerbocker	D	yes	2026-01-29			
+OH11	House	Shontel M. Brown	D	no				
+OH12	House	Troy Balderson	R	yes	2026-09-23	yes		
+OH13	House	Emilia Strong Sykes	D	yes	2026-09-02			
+OH14	House	David P. Joyce	R	no				
+OH15	House	Don R. Leonard	D	yes	2026-01-29			
+OH-S1	Senate	Bernie Moreno	R	yes		yes		
+OH-S3	Senate	Sherrod Brown	D	yes	2026-06-14			
+OK01	House	Mark Tedford	R	no				
+OK02	House	Josh Brecheen	R	no				
+OK03	House	Frank D. Lucas	R	no				
+OK04	House	Tom Cole	R	no				
+OK05	House	Stephanie I. Bice	R	no				
+OK-S2	Senate	Kevin Hern	R	yes	2026-09-09	yes		
+OK-S3	Senate	James Lankford	R	yes	2026-03-25			
+OR01	House	Suzanne Bonamici	D	no				
+OR02	House	Cliff Bentz	R	no				
+OR03	House	Maxine Dexter	D	no				
+OR04	House	Val T. Hoyle	D	no				
+OR05	House	Janelle S. Bynum	D	yes	2026-10-15			
+OR06	House	Andrea Salinas	D	yes	2026-09-11			
+OR-S2	Senate	Jeff Merkley	D	no				
+OR-S3	Senate	Ron Wyden	D	yes	2026-07-16			
+PA01	House	Bob Harvie	D	yes	2026-01-22			
+PA02	House	Brendan F. Boyle	D	no				
+PA03	House	Christopher M. Rabb	D	yes	2026-11-13			yes
+PA04	House	Madeleine Dean	D	yes	2026-08-05			
+PA05	House	Mary Gay Scanlon	D	no				
+PA06	House	Chrissy Houlahan	D	yes	2026-07-23			
+PA07	House	Robert R. Brooks	D	yes	2026-01-22			
+PA08	House	Paige G. Cognetti	D	yes	2026-01-29			
+PA09	House	Daniel Meuser	R	no				
+PA10	House	Janelle Stelson	D	yes	2026-01-29			
+PA11	House	Lloyd Smucker	R	no				
+PA12	House	Summer L. Lee	D	yes	2026-10-13			
+PA13	House	John Joyce	R	no				
+PA14	House	Guy Reschenthaler	R	yes	2025-10-23	yes		
+PA15	House	Glenn Thompson	R	no				
+PA16	House	Mike Kelly	R	no				
+PA17	House	Christopher R. Deluzio	D	yes	2026-02-07			
+PA-S1	Senate	Dave McCormick	R	yes	2026-06-16	yes		
+PA-S3	Senate	John Fetterman	D	no				
+RI01	House	Gabe Amo	D	yes	2026-03-04	yes		
+RI02	House	Seth Magaziner	D	yes	2026-09-02			
+RI-S1	Senate	Sheldon Whitehouse	D	no				
+RI-S2	Senate	Jack Reed	D	yes	2026-02-17	yes		
+SC01	House	Nancy Lacore	D	yes	2026-09-02			
+SC02	House	Joe Wilson	R	no				
+SC03	House	Sheri Biggs	R	no				
+SC04	House	William R. Timmons IV	R	no				
+SC05	House	Wes Climer	R	no				
+SC06	House	James E. Clyburn	D	yes	2026-10-18			
+SC07	House	Russell Fry	R	yes	2026-08-31	yes		
+SC-S2	Senate	Annie Andrews	D	yes	2025-06-06			
+SC-S3	Senate	Tim Scott	R	no				
+SD00	House	Marty J. Jackley	R	no				
+SD-S2	Senate	Mike Rounds	R	yes	2025-07-26	yes		
+SD-S3	Senate	John Thune	R	yes	2026-03-01		lobbyist for Anthropic	
+TN01	House	Diana Harshbarger	R	no				
+TN02	House	Tim Burchett	R	no				
+TN03	House	"Charles J. ""Chuck"" Fleischmann"	R	yes	2026-06-09			
+TN04	House	Victoria Broderick	D	yes	2026-11-13			yes
+TN05	House	Charlie Hatcher	R	no				
+TN06	House	Johnny Garrett	R	no				
+TN07	House	Matt Van Epps	R	no				
+TN08	House	David Kustoff	R	no				
+TN09	House	Brent Taylor	R	no				
+TN-S1	Senate	Marsha Blackburn	R	no				
+TN-S2	Senate	Bill Hagerty	R	yes	2025-06-27	yes		
+TX01	House	Nathaniel Moran	R	yes	2026-05-07	yes		
+TX02	House	Steve Toth	R	no				
+TX03	House	Keith Self	R	no				
+TX04	House	Pat Fallon	R	yes	2026-05-13		lobbyist for Anthropic	
+TX05	House	Lance Gooden	R	yes	2026-09-17	yes		
+TX06	House	Jake Ellzey	R	no				
+TX07	House	Lizzie Fletcher	D	yes	2026-03-10			
+TX08	House	Jessica Steinmann	R	no				
+TX09	House	Leticia Gutierrez	D	yes	2026-11-13			yes
+TX10	House	Chris Gober	R	no				
+TX11	House	August Pfluger	R	yes	2025-11-19	yes		
+TX12	House	Craig Goldman	R	no				
+TX13	House	Ronny Jackson	R	no				
+TX14	House	Randy K. Weber, Sr.	R	no				
+TX15	House	Bobby Pulido	D	yes	2025-12-31			
+TX16	House	Veronica Escobar	D	no				
+TX17	House	Pete Sessions	R	no				
+TX18	House	Christian D. Menefee	D	no				
+TX19	House	Tom Sell	R	no				
+TX20	House	Joaquin Castro	D	no				
+TX21	House	Mark Teixeira	R	no				
+TX22	House	Trever J. Nehls	R	no				
+TX23	House	Katy Padilla Stout	D	yes	2026-08-21			
+TX24	House	Beth Van Duyne	R	no				
+TX25	House	Roger Williams	R	no				
+TX26	House	Brandon Gill	R	no				
+TX27	House	Michael Cloud	R	no				
+TX28	House	Henry Cuellar	D	yes	2026-08-25	yes		
+TX29	House	Sylvia R. Garcia	D	no				
+TX30	House	Frederick Douglas Haynes III	D	yes	2026-11-13			yes
+TX31	House	John R. Carter	R	no				
+TX32	House	Jace Yarbrough	R	no				
+TX33	House	Colin Z. Allred	D	yes	2026-05-21			
+TX34	House	Vicente Gonzalez	D	yes	2026-08-25	yes		
+TX35	House	Johnny C. Garcia	D	yes	2026-01-17			
+TX36	House	Brian Babin	R	no				
+TX37	House	Greg Casar	D	yes	2026-08-17			
+TX38	House	Jon Bonck	R	no				
+TX-S1	Senate	Ted Cruz	R	yes	2026-07-16			
+TX-S2	Senate	James Talarico	D	yes	2025-09-24			
+UT01	House	Ben McAdams	D	yes	2025-12-31			
+UT02	House	Blake D. Moore	R	yes		yes		
+UT03	House	Celeste Maloy	R	yes	2026-06-10			
+UT04	House	Mike Kennedy	R	yes	2026-02-26			
+UT-S1	Senate	John Curtis	R	no				
+UT-S3	Senate	Mike Lee	R	yes	2026-11-16			
+VA01	House	Shannon L. Taylor	D	yes	2026-01-29			
+VA02	House	Elaine G. Luria	D	yes	2026-01-29			
+VA03	House	"Robert C. ""Bobby"" Scott"	D	no				
+VA04	House	Jennifer L. McClellan	D	yes	2026-08-04			
+VA05	House	John J. McGuire III	R	no				
+VA06	House	Ben Cline	R	yes	2026-09-10			
+VA07	House	Eugene Simon Vindman	D	yes	2026-01-19			
+VA08	House	Donald S. Beyer, Jr.	D	yes	2025-12-11			
+VA09	House	H. Morgan Griffith	R	yes	2026-09-25			
+VA10	House	Suhas Subramanyam	D	no				
+VA11	House	James R. Walkinshaw	D	no				
+VA-S1	Senate	Tim Kaine	D	no				
+VA-S2	Senate	Mark Warner	D	yes	2025-10-10	yes		
+VT00	House	Becca Balint	D	yes	2026-08-10			
+VT-S1	Senate	Bernie Sanders	I	yes	2026-05-05			
+VT-S3	Senate	Peter Welch	D	yes	2026-03-06			
+WA01	House	Suzan K. DelBene	D	yes	2026-09-03			
+WA02	House	Rick Larsen	D	no				
+WA03	House	Marie Gluesenkamp Perez	D	yes	2026-01-19			
+WA04	House	Amanda McKinney	R	no				
+WA05	House	Michael Baumgartner	R	yes		yes		
+WA06	House	Emily Randall	D	no				
+WA07	House	Pramila Jayapal	D	yes	2026-07-30			
+WA08	House	Kim Schrier	D	yes	2026-10-01			
+WA09	House	Adam Smith	D	yes	2026-02-07	yes		
+WA10	House	Marilyn Strickland	D	yes	2026-09-13			
+WA-S1	Senate	Maria Cantwell	D	yes		yes		
+WA-S3	Senate	Patty Murray	D	yes	2025-12-12	yes	lobbyist for Anthropic	
+WI01	House	Mitchell Berman	D	yes	2026-01-29			
+WI02	House	Mark Pocan	D	yes			lobbyist for Anthropic	
+WI03	House	Rebecca J. Cooke	D	yes	2025-12-31			
+WI04	House	Gwen Moore	D	no				
+WI05	House	Scott Fitzgerald	R	yes	2026-09-02			
+WI06	House	Glenn Grothman	R	no				
+WI07	House	Michael Alfonso	R	no				
+WI08	House	Tony Wied	R	no				
+WI-S1	Senate	Tammy Baldwin	D	yes	2026-02-07		lobbyist for Anthropic	
+WI-S3	Senate	Ron Johnson	R	no				
+WV01	House	Carol D. Miller	R	no				
+WV02	House	Riley M. Moore	R	no				
+WV-S1	Senate	Jim Justice	R	no				
+WV-S2	Senate	Shelley Moore Capito	R	yes	2026-04-13	yes		
+WY00	House	Chuck Gray	R	no				
+WY-S1	Senate	John Barrasso	R	yes	2025-10-17			
+WY-S2	Senate	Harriet Hageman	R	no				

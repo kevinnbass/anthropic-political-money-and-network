@@ -16,7 +16,7 @@ This is v13. Its money card replaces v12's. v12 still counted $91,000 in gifts t
 
 ## Single findings
 
-li Anthropic had ties to 14 members of Congress in January 2025. In the new Congress it's 292 of 535 seats.
+### Anthropic had ties to 14 members of Congress in January 2025. In the new Congress it's 292 of 535 seats.
 
 ![Two fields of small squares, one square a seat, under the title: Anthropic's ties to Congress in two years: 14 seats to 292. Left, January 2025: 14 of 262 Democrats and 0 of 272 Republicans are colored. Right, the new Congress: 219 of 316 Democrats and 73 of 219 Republicans are colored, 26 of the Democrats in a lighter color, because one person's gifts of a single day are their only tie.](figures/anthropics_ties_to_congress_in_two_years_14_seats_to_292/CARD.png)
 
@@ -26,6 +26,7 @@ Folder: [figures/anthropics_ties_to_congress_in_two_years_14_seats_to_292/](figu
 
 One page each, with its card, its tables and a check of its own. They are not part of `build.py`.
 
+- [In two years Anthropic went from ties to 14 members of Congress to 292 of 535 seats, and from 5 lobbyists to 42](figures/anthropic_in_washington_two_years_apart/) · Seven finds on one page: ties to 14 members of Congress two years ago and to 292 of 535 seats in the new Congress, 5 lobbyists and then 42, lobbying from $470,000 to $5.6 million in nine months, 20 of 20 Senate committees, the AI hearings of 2023, the states, the tester, and the law that its CEO asks for. The seats, the lobbyists and the dollars on one time line. Against it: gifts and lobbying are legal, people's gifts are their own money, Google reaches more members and spends more on lobbying, without joint funds it is 12 of 20 committees, the donor of the witnesses is another body, and no paper ties a gift to a vote.
 - [The group that Anthropic funds pays to elect mostly Democrats, and it thanks mostly Republicans](figures/public_first_action_money_for_democrats_thank_yous_for_republicans/) · Every gift of Public First Action to a political committee, 71 cents of every dollar to the Democratic side, beside the ads that it ran in its own name, 97 cents of every traced dollar on Republicans in office. Against it: the group also has a Republican super PAC with $7.9 million, and it says that it endorses whoever supports rules for AI.
 - [A candidate's AI plan changed. Super PAC ads came two days later.](figures/a_candidates_ai_plan_changed_super_pac_ads_came_two_days_later/) · Two dated versions of Colin Allred's plan for AI, the one paragraph that changed, and the first ads for Allred by Jobs and Democracy PAC two days later. Against it: no document shows that anybody asked for the change, and the ads came in the last week before the primary.
 - [Anthropic is hiring its own pollster, for up to $265,000 a year](figures/anthropic_is_hiring_its_own_pollster/) · Anthropic is hiring an in-house pollster for $230,000 to $265,000 a year, to test its messages, policy proposals and campaign themes on the public. The job description says poll or polling 13 times and safe or safety three times. The passages on polling of four ads, Anthropic's two, Google's and OpenAI's, side by side. Against it: polling is ordinary, and the ad asks for alignment with the company's safety mission.

@@ -1,0 +1,9 @@
+who	day	words	address	file
+METR	2026-12-22	used tokens on the order of $100M at public API prices during our investigation	https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/	metr_report_20261222.html
+METR	2026-12-22	METR did not request or receive compensation for this assessment.	https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/	metr_report_20261222.html
+METR, tax return for 2025	2025-12-31	<CYTotalExpensesAmt>13267251</CYTotalExpensesAmt>	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202613159349303791_public.xml	metr_return_2025.xml
+Dario Amodei	2026-11-30	The government should have the ability to block both commercial model releases and internal frontier training/deployments if they present an unacceptable risk to the public, although such decisions should be subject to a well-defined administrative process to avoid arbitrary, secretive judgement calls.	https://darioamodei.com/post/we-must-pace-the-frontier-part-2	ceo_essay_nov_30_2026.txt
+Anthropic, safety policy 1.0	2023-09-19	We commit to pause training before a model's capability level outstrips the Containment Measures we have implemented.	https://assets.claude.com/1adf000c8f675958c2ee23805d91aaade1cd4613.pdf	safety_policy_1.0.txt
+Anthropic, safety policy 3.0	2026-02-24	But we cannot commit to following them unilaterally	https://anthropic.com/responsible-scaling-policy/rsp-v3-0	safety_policy_3.0.txt
+Anthropic	2026-12-18	we support laws that would apply to every frontier developer, including us	https://www.anthropic.com/news/expanding-safeguards-ai-research	anthropic_2026-12-18_expanding_safeguards.html
+Anthropic	2021-05-28	The round included participation from James McClave, Dustin Moskovitz, the Center for Emerging Risk Research, Eric Schmidt, and others.	https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems	anthropic_20210528.html
