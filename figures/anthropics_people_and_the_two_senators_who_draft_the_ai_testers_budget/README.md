@@ -8,6 +8,12 @@
 
 [That card in words](ALT_V2.txt) · [390 px](preview390_V2.png) · [1000 px](preview1000_V2.png). To draw it again: `mkdir new && python3 -B build/bigcard.py build/card_v2.json new/CARD.png`.
 
+**The third card, how the money came in over time:**
+
+![Eight people at Anthropic gave two senators $114,000](CARD__v3.png)
+
+[That card in words](ALT_V3.txt) · [every gift behind the lines, by day and without names](build/card_v3/chart_rows.tsv) · [the 15 tribes in its foot](build/card_v3/indian_tribe.tsv). To draw it again: `python3 -IB build/card_v3/draw.py new`. It speaks of December 2026: who leads the panel can change with the Congress that begins on January 3, 2027.
+
 The first card is of December 2026 and speaks of that month. What it says about the chair from January was an expectation of those weeks, and the draft wasn't a law then.
 
 The Commerce Department has a small office that tests new AI models, also [Anthropic's](https://www.anthropic.com/policy). It was called CAISI until September 2026, now it's CAISSI. One panel in the Senate [drafts its budget](https://www.meritalk.com/articles/senators-press-for-more-funding-for-nists-ai-testing-center/). [Jerry Moran](https://www.appropriations.senate.gov/subcommittees/commerce-justice-science-and-related-agencies), a Republican from Kansas, chaired that panel in 2026, and Chris Van Hollen of Maryland was the top Democrat on it.
