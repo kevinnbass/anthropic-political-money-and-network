@@ -2,6 +2,8 @@
 
 ![The same ten people, race after race. Four don't list Anthropic. One row a politician, one letter a person, one dot a gift, by day.](CARD.png)
 
+*The foot of this map is out of date: more than 13,000 others gave, and one of them gave to six of the ten. [Corrected on December 31, 2026](LIMITS.md).*
+
 **A second card, one point only:**
 
 ![The same ten people gave ten Democrats $533,500, race after race](CARD__v2.png)
@@ -44,7 +46,7 @@ The employer on each person's latest gifts. What every single gift prints stands
 
 ## What stands out
 
-- **Ten people, and no other person in those days.** From March 20 to September 7 about 11,900 other people gave $1,000 or more to at least one of the ten Democrats. None of them gave that much to six. Each of these ten gave to [six, seven, eight or nine](tables/who_gave_to_whom.tsv).
+- **Ten people, and one other person in those days.** From March 20 to September 7 more than 13,000 other people gave $1,000 or more to at least one of the ten Democrats. One of them gave that much to six. Each of these ten gave to [six, seven, eight or nine](tables/who_gave_to_whom.tsv).
 - **The weekend of the $20,000 gifts:** from May 15 to 18 seven of the ten gave $20,000 each to Jon Ossoff's joint fund, and an eighth gave $19,000. In the same four days five of the ten gave to Brad Lander.
 - **First the one, then the rival, in three Senate races.** Iowa: all six who had given to Wahls gave to Turek after Turek had won the primary. Michigan: six gave to El-Sayed within nine days after McMorrow had quit. Minnesota: three gave to Craig and then to Flanagan while both were still running.
 - **It isn't one fixed list.** McMorrow, Lander and Flanagan got money from all ten, Ossoff and Chung from nine, Turek from eight, Wahls and El-Sayed from six, Roath from four, Craig from three.
@@ -67,7 +69,7 @@ The employer on each person's latest gifts. What every single gift prints stands
 5. **Everywhere but at Patrick Roath this money is a small part** of what people gave from the first to the last of these days: less than one dollar in seven.
 6. **Others gave more to Ossoff's joint fund.** From May 15 to July 23 seventeen other people gave it more than $20,000 each, up to $59,300.
 7. **These six aren't the only ones who list Anthropic.** Others who list it gave to seven of the ten Democrats in the same weeks, $3,500 or more each.
-8. **About eight other people gave $1,000 or more to five of the ten.** One of them lists Anthropic. From March 1 to September 30 one other person reached six.
+8. **One other person gave $1,000 or more to six of the ten, and at least eight others to five.** One of the eight lists Anthropic.
 9. **A primary is a deadline.** A donor may give [$3,500 for each election](https://www.fec.gov/help-candidates-and-committees/candidate-taking-receipts/contribution-limits/), so who waits until after the primary can usually give only half.
 10. **It is legal, and it is their own money.**
 
