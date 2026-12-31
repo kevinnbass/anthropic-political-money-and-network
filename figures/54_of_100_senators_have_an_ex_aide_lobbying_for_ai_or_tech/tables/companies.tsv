@@ -44,12 +44,12 @@ tech	xAI	42	30000	sum of its lobbying firms		no	no
 tech	Hugging Face	43	0	sum of its lobbying firms		no	no	
 drug	Pfizer	1	3600000	own report	43	yes	no	7
 drug	Amgen	2	3150000	own report	112	yes	no	13
-drug	Bristol Myers Squibb	3	3050000	own report	49	yes	no	10
+drug	Bristol Myers Squibb	3	3050000	own report	49	yes	no	11
 drug	Roche (Genentech)	4	2980000	own report	91	yes	no	8
 drug	Eli Lilly	5	2590000	own report	67	yes	no	10
 drug	Merck	6	2390000	own report	45	yes	no	4
 drug	Gilead	7	2320000	own report	65	yes	no	5
-drug	Johnson & Johnson	8	2220000	own report	75	yes	no	8
+drug	Johnson & Johnson	8	2220000	own report	75	yes	no	7
 drug	Novo Nordisk	9	2010000	own report	60	yes	no	8
 drug	Bayer	10	1710000	own report	48	yes	no	5
 drug	GSK	11	1530000	own report	39	yes	no	11

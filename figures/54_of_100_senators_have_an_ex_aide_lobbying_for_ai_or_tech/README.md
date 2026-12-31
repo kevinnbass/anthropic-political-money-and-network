@@ -9,7 +9,7 @@ In the Senate of December 2026, 54 of 100 senators have at least one former aide
 ## How to read the card
 
 1. **Both senators in 15 states.** The [December roster](tables/the_100_senators.tsv) runs down each column by postal abbreviation. A rust circle gives the number of former aides who lobbied for AI or tech. An open zero means no match in these records. The 54 include 30 Republicans, 23 Democrats and one independent, Bernie Sanders. The [Senate list and dates](sources.tsv) identify the roster. [Dates on the card](tables/dates.tsv) refer to the reporting quarter and the roster date.
-2. **Google leads with 19 former aides.** Each bar counts a person once per client. Read down each industry’s left column first. The [company counts](tables/by_company.tsv) use [former jobs and clients](tables/aides.tsv), excluding committee rows. The existing [company ranking](tables/companies.tsv) has a separate column for senators. For Google that number is 16. HPE means Hewlett Packard Enterprise. TikTok includes ByteDance and Roche includes Genentech under the original grouping.
+2. **Google leads with 19 former aides.** Each bar counts a person once per client. Read down each industry’s left column first. The [company counts](tables/by_company.tsv) use [former jobs and clients](tables/aides.tsv), excluding committee rows. The existing [company ranking](tables/companies.tsv) has a separate column for senators. For Google that number is 16. HPE means Hewlett Packard Enterprise. TikTok and ByteDance count as one group, and Roche includes Genentech.
 3. **54 of 100 senators for AI and tech, 43 of 100 for drugmakers.** The [comparison](tables/comparison.tsv) counts each person once within a group. The starred firms are the subset marked in the original company table. Together they account for 42 senators. No seven of the 20 drugmakers reach more than 35 senators, by every combination in [the table of former aides](tables/aides.tsv). Thirteen of the 20 reach all 43. The best seven of the 20 AI and tech companies would reach 50. They are included in the full AI and tech count.
 4. **Two former jobs.** The [transcribed passages](tables/passages.tsv) appear on the [Oracle report](https://lda.gov/filings/public/filing/3f899f14-b56c-4489-a4b1-ffd26eafdd82/print/) and the [OpenAI report](https://lda.gov/filings/public/filing/5134c182-7a89-41db-805e-afe6f927adbd/print/), both posted October 20, 2026. Yellow marks the senator and years. The reports name past employers and give no evidence of contact with them.
 
@@ -17,9 +17,9 @@ In the Senate of December 2026, 54 of 100 senators have at least one former aide
 | --- | ---: | ---: |
 | 20 AI and tech companies | 54 | 112 |
 | 7 starred companies alone | 42 | 66 |
-| 20 drugmakers | 43 | 63 |
+| 20 drugmakers | 43 | 62 |
 
-The 112 former aides in tech account for 124 senator–aide pairs and 152 company–aide pairs. Drugmakers account for 148 company–aide pairs. The two industries share 21 former aides. Adding the rows would count people more than once.
+The 112 former aides in tech account for 124 senator–aide pairs and 152 company–aide pairs. Drugmakers account for 147 company–aide pairs. The two industries share 21 former aides. Adding the rows would count people more than once.
 
 ## Who has the most
 
@@ -27,7 +27,7 @@ The 112 former aides in tech account for 124 senator–aide pairs and 152 compan
 
 ## The one rule for a company
 
-A company counts as AI or tech when its own main business is AI models, chips, computers, software or online services. Subsidiaries count with their owner. Then the 20 that reported the most lobbying money for the quarter are taken. The same goes for makers of medicines.
+A company counts as AI or tech when its own main business is AI models, chips, computers, software or online services. Subsidiaries count with their owner. Then the 20 that reported the most lobbying money for the quarter are taken. The same goes for makers of medicines. TikTok’s American joint venture and ByteDance count as one group, although ByteDance keeps only 19.9% of the venture (S6). Counted as two companies they’d make it [53 senators](LIMITS.md).
 
 - **AI and tech**  ·  Meta, Amazon, Google, Apple, Oracle, Microsoft, Nvidia, TikTok (ByteDance), Palantir, Anthropic, OpenAI, Dell, Qualcomm, Salesforce, Cisco, Intel, Hewlett Packard Enterprise, HP, AMD and Samsung.
 - **Drugmakers**  ·  Pfizer, Amgen, Bristol Myers Squibb, Roche (Genentech), Eli Lilly, Merck, Gilead, Johnson & Johnson, Novo Nordisk, Bayer, GSK, Takeda, Sanofi, Vertex, AbbVie, Boehringer Ingelheim, Alkermes, Neurocrine, Biogen and Novartis.
@@ -47,7 +47,7 @@ Where the current report omits a former job, the study also uses earlier reports
 
 [Source list with saved-file hashes](sources.tsv) · [Filings by client](tables/reports.tsv) · [Excluded matches](tables/left_out.tsv)
 
-The Senate list is S3. S1 contains the quarter’s filings. S2 and S4 supply additional employment records. The report links in the original aide table can point to another client of the same firm. For example, the Schumer director entry links to another filing for the old job. The same words appear on Oracle’s own filing, checked directly.
+The Senate list is S3. S1 contains the quarter’s filings. S2, S4 and S5 supply additional employment records. S6 is the TikTok venture’s own notice. The report links in the original aide table can point to another client of the same firm. For example, the Schumer director entry links to another filing for the old job. The same words appear on Oracle’s own filing, checked directly.
 
 ## How to check it
 
@@ -58,6 +58,6 @@ python3 -IB build/count.py --check
 sha256sum -c MANIFEST.sha256
 ```
 
-To check all roster entries, job matches, client links, filing details and quotations against the original saved files, append `--papers FOLDER` to the Python command. The four files in [sources.tsv](sources.tsv) must be in that folder. The default check works offline with the entry alone. Both compare rebuilt tables and every pixel of all three images. Success ends with `count: PASS`.
+To check all roster entries, job matches, client links, filing details and quotations against the original saved files, append `--papers FOLDER` to the Python command. The six files in [sources.tsv](sources.tsv) must be in that folder. The default check works offline with the entry alone. Both compare rebuilt tables and every pixel of all three images. Success ends with `count: PASS`.
 
 To regenerate the derived tables and images after an intentional change, run `python3 -IB build/make_tables.py --write` and then `python3 -IB build/draw_card.py --write`. Refresh the manifest after review.

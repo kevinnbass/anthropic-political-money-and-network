@@ -52,6 +52,36 @@ page = '\n'.join((O / n).read_text(encoding='utf-8') for n in ('README.md', 'LIM
 for t in (f"{N['tech']} of 100 senators have an ex-aide lobbying for AI or tech", f"{N['seven']} senators", f"{N['drug']} of 100", f"{N['aides']} former aides",
           f"{N['R']} Republicans, {N['D']} Democrats and one independent", f"{N['techall']} senators for AI and tech and {N['drugall']} for drugs", f"{len(top['Charles E. Schumer'])} for Chuck Schumer"):
     ok(t in page, 'the page does not say: ' + t)
+# the drugmakers' numbers on the page, and what LIMITS.md says about TikTok, the shared job and any seven drugmakers
+pairs = lambda rows: len({(r['lobbyist'], c) for r in rows for c in r['companies'].split(', ')})
+people = lambda rows: len({r['lobbyist'] for r in rows})
+for t in (f"| 20 drugmakers | {N['drug']} | {people(drug)} |", f"| 20 AI and tech companies | {N['tech']} | {N['aides']} |", f"| 7 starred companies alone | {N['seven']} | {people(seven)} |",
+          f"{pairs(tech)} company–aide pairs. Drugmakers account for {pairs(drug)} company–aide pairs", f"share {len({r['lobbyist'] for r in tech} & {r['lobbyist'] for r in drug})} former aides",
+          f"Drugmakers have {people(drug)} former aides of {N['drug']} senators", 'TikTok and ByteDance count as one group'):
+    ok(t in page, 'the page does not say: ' + t)
+usd = {r['filed_by']: int(float(r['expenses'])) for r in R if r['company'] == 'TikTok (ByteDance)' and r['expenses']}
+ok(sorted(usd.values()) == [910000, 1210000] and min(usd.values()) > int(next(c for c in C if c['company'] == 'Samsung')['lobbying_dollars_reported']), 'TikTok and ByteDance apart')
+apart = [r for r in tech if set(r['companies'].split(', ')) - {'Samsung'}]
+P3 = [sum(party[m] == k for m in who(apart)) for k in 'RDI']
+ok(f"{len(who(apart))} senators ({P3[0]} Republicans, {P3[1]} Democrats and Bernie Sanders) and {people(apart)} former aides" in page and P3[2] == 1, 'the count with TikTok apart')
+def best_seven(rows):
+    from itertools import combinations
+    seat = {m: 1 << i for i, m in enumerate(sorted(who(rows)))}
+    mask = {c['company']: 0 for c in C if c['industry'] == 'drug' and c['counted'] == 'yes'}
+    for r in rows:
+        for c in r['companies'].split(', '):
+            mask[c] |= seat[r['senator']]
+    return max((a | b | c | d | e | f | g).bit_count() for a, b, c, d, e, f, g in combinations(mask.values(), 7))
+shared = drug + [r for r in A if r['industry'] == 'drug' and r['office'] == 'committee' and 'shared staff' in r['former_jobs_as_filed']]
+ok(len(shared) == len(drug) + 1 and f"{people(shared)} former aides for the drugmakers, still {len(who(shared))} senators, and any seven of them would reach {best_seven(shared)} senators at most instead of {best_seven(drug)}" in page, 'the shared job')
+# no intern, no fellow, no committee job among the counted: every entry that names the senator is read, and the four that hold a job of each kind are named here
+READ = {('Michael F. Bennet', 'Jorge Rueda'), ('Cory A. Booker', 'Daniel Smith'), ('Jeanne Shaheen', 'Peter Fise'), ('Ron Wyden', 'Alexander Perkins')}
+JOB = r'staff|asst|assist|aide|counsel|advis|adv\b|corr|chief|director|manager'
+for r in own:
+    last = r['senator'].split(',')[0].split()[-1].lower()
+    parts = [p for p in re.split(r';|\||//', r['former_jobs_as_filed']) if last in p.lower()]
+    ok(not parts or any(not re.search(r'\bint(e)?rn\b|fellow', p, re.I) or re.search(JOB, p, re.I) for p in parts), 'an intern or a fellow: ' + r['lobbyist'])
+    ok(r['office'] == 'leadership' or (r['senator'], r['lobbyist']) in READ or not parts or any(not re.search(r'committee|cmte|subcom|\bcomm\b', p, re.I) for p in parts), 'a committee job: ' + r['lobbyist'])
 ok(not re.search(r'/(?:home|mnt|tmp|root)/', page + ''.join(p.read_text(encoding='utf-8') for p in (O / 'tables').glob('*.tsv'))), 'a path of a computer')
 if '--papers' in sys.argv:
     P = Path(sys.argv[sys.argv.index('--papers') + 1])
@@ -73,6 +103,7 @@ if '--papers' in sys.argv:
             hit = [l for a in d['lobbying_activities'] for l in a['lobbyists'] if last in letters(l['lobbyist']['last_name'])]
             ok(hit and (not job or any(letters(r['former_jobs_as_filed'])[:60] in letters(l['covered_position'] or '') for l in hit)), f"{r['senator']}: not in {r[col]}")
     print(len(D), 'saved reports read')
+    ok('ByteDance%20retains%2019.9%25%20of%20the%20Joint%20Venture' in (P / 'tiktok_usds_venture_20260123.html').read_text(encoding='utf-8'), 'the share of ByteDance')
 senate = {m.upper() for m in re.findall(r'<last_name>(.*?)</last_name>', (P / 'senators_20261215.xml').read_text(encoding='utf-8'))} if '--papers' in sys.argv else set()
 ok(not senate or {r['senator'].split(',')[0].split()[-1].upper() for r in S} == {m.split()[-1] for m in senate}, "the Senate's own list")
 # Rebuild all derived tables without writing to the entry.

@@ -126,7 +126,7 @@ def draw():
     # All four company columns share exactly the same linear scale.
     first = firms[0]
     section(M,2580,2,f"{first['label']} leads with {first['former_aides']} former aides",1200)
-    put(END,2580,'An aide can appear under several senators or companies.','label',500,SEC,1590,True)
+    put(END,2580,'An aide can appear several times. TikTok and ByteDance count as one group.','label',500,SEC,1690,True)
     for x,edge,group,color,word in ((M,1256,tech,TECH,'AI and tech'),(1324,END,drug,DRUG,'Drugmakers')):
         put(x,2655,f"{word}  ·  {group['former_aides']} former aides",'sub',690,color)
         rule(2677,x,edge,color,4)

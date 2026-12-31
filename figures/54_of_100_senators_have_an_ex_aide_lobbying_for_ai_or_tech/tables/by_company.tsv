@@ -20,16 +20,16 @@ tech	Hewlett Packard Enterprise	HPE	no	3	3
 tech	HP	HP	no	3	3
 tech	TikTok (ByteDance)	TikTok	no	3	4
 drug	Amgen	Amgen	no	15	13
-drug	GSK	GSK	no	12	11
 drug	Vertex	Vertex	no	12	10
-drug	Bristol Myers Squibb	Bristol Myers Squibb	no	10	10
+drug	Bristol Myers Squibb	Bristol Myers Squibb	no	11	11
+drug	GSK	GSK	no	11	11
 drug	AbbVie	AbbVie	no	9	9
 drug	Eli Lilly	Eli Lilly	no	9	10
 drug	Pfizer	Pfizer	no	9	7
-drug	Johnson & Johnson	Johnson & Johnson	no	8	8
 drug	Novartis	Novartis	no	8	10
 drug	Novo Nordisk	Novo Nordisk	no	8	8
 drug	Roche (Genentech)	Roche	no	8	8
+drug	Johnson & Johnson	Johnson & Johnson	no	7	7
 drug	Sanofi	Sanofi	no	7	7
 drug	Neurocrine	Neurocrine	no	6	6
 drug	Alkermes	Alkermes	no	5	4
