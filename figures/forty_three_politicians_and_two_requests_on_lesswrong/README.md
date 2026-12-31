@@ -2,11 +2,7 @@
 
 ![43 politicians got waves of gifts. Two were asked for on LessWrong. Above, what was said in public on the forum LessWrong, below, 55 waves of gifts by month, one dot a wave.](CARD.png)
 
-**A second card, one point only:**
-
-![AI donors backed 43 politicians. Their forum asked for two of them](CARD__v2.png)
-
-[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+[The second card](CARD__v2.png) ([in words](ALT__v2.txt)) left out two words, "by name". The third card, below, has them. A post of September 24, 2024 passed on a donation page, and the article it links names two of the other 41 (see [LIMITS.md](LIMITS.md)).
 
 [The picture in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
@@ -14,7 +10,9 @@
 
 **The test:** we counted every wave of gifts from these people to one federal politician since January 2025. Then we searched all 207,864 public posts and comments on LessWrong, the forum where that world talks, for a request to give to the same politician.
 
-**The answer:** 43 politicians got 55 waves. Money was asked for on LessWrong for two of them, Alex Bores in New York and Scott Wiener in California. For the other 41 the search shows no request there, and 24 of the 41 weren't even named there before their first wave. An adviser wrote on LessWrong that for most recommendations "we only need to tell a small set of donors".
+**The answer:** 43 politicians got 55 waves. Money was asked for by name on LessWrong for two of them, Alex Bores in New York and Scott Wiener in California. For the other 41 the search shows no request by name there, and 24 of the 41 weren't even named there before their first wave. An adviser wrote on LessWrong that for most recommendations "we only need to tell a small set of donors".
+
+**A new card with one point only:** [AI donors backed 43 politicians. Their forum asked for two by name](CARD__v3.png). [That card in words](ALT__v3.txt). Draw it again: `python build/bigcard.py build/card_v3.json CARD__v3.png`.
 
 ## The picture in words
 
@@ -38,7 +36,7 @@ Above stands what was said in public on LessWrong, by day: blue where somebody a
 ## What stands out
 
 - **The two public requests drew the two largest waves.** Around the days of the posts 112 people gave to Bores and 64 to Wiener. Both were also the first days of the campaigns.
-- **In 2026, 45 of 48 waves went to politicians nobody asked for there.**
+- **In 2026, 45 of 48 waves went to politicians nobody asked for there by name.**
 - **In small races it is nearly everybody.** Celeste Maloy, a Republican in Utah, is one: the campaign booked $37,000 from 12 of these people on June 18, 2026, and its report names 15 people for that day.
 - **The advisers say how it works.** Zach Stein-Perlman, March 28, 2026: "usually we have a fundraising target after which we no longer recommend it". Eric Neyman, October 20, 2025, on other chances to give: "most of those opportunities are sensitive".
 - **A group stands behind some of the advice.** The blogger Jeff Kaufman [writes](https://www.jefftk.com/p/coming-around-to-political-donations) that Neyman in the fall of 2025 was putting together a group "to identify and rank political donation opportunities". Neyman's new group, Citizens for Safe AI, "advises its members on political giving".

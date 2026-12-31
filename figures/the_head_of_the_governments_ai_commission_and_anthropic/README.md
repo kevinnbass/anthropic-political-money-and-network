@@ -120,8 +120,8 @@ It had 15 members. [EPIC's list](https://epic.org/documents/epic-v-ai-commission
 
 | Member | Job in 2019 | What came later |
 |---|---|---|
-| Andy Jassy | chief executive officer of Amazon Web Services | CEO of Amazon, which holds 14.6 percent of Anthropic ([source](https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-2025-letter-to-shareholders)) |
-| Andrew Moore | head of Google Cloud AI | his company of then, Google, holds 13.4 percent of Anthropic ([source](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)) |
+| Andy Jassy | chief executive officer of Amazon Web Services | CEO of Amazon, which held more than 14 percent of Anthropic after its stock sale of November 2026 ([source](https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-2025-letter-to-shareholders)) |
+| Andrew Moore | head of Google Cloud AI | his company of then, Google, held more than 13 percent of Anthropic after that sale ([source](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)) |
 | Jason Matheny | director of the Center for Security and Emerging Technology | became one of the first trustees of Anthropic in 2023 ([source](https://www.anthropic.com/news/the-long-term-benefit-trust)) |
 
 [The prospectus](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm), page 22, says what Amazon and Google hold after the sale:
