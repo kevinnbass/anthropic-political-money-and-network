@@ -11,7 +11,7 @@ On December 25, 2026 somebody on X asked why people hate Anthropic and gave a lo
 | 3 | One share that belongs to the founders has more votes than 7.7 billion others put together. | The prospectus | [the full page](https://github.com/kevinnbass/anthropic-prospectus-record/tree/main/figures/one_share_has_more_votes_than_7_billion_others) |
 | 4 | Its CEO wants a government office to have the power to block AI models. The first director of the office he named works for him now. | An essay and a page on the director | [the full page](https://github.com/kevinnbass/ai-evaluator-ties/tree/main/figures/who_tests_the_ai_companies) |
 | 5 | It lobbies Congress on a bill that you can't look up. | The lobbying report | [the full page](https://github.com/kevinnbass/anthropic-outside-lobbying-firms/tree/main/the_ai_bill_without_a_number) |
-| 6 | It swore to a federal court that the GAIN Act is a safety bill. The word "safety" isn't in it once. | The oath and the bill | [the full page](https://github.com/kevinnbass/chip-rules-record/tree/main/figures/the_safety_bill_without_the_word_safety) |
+| 6 | It told a federal court that the GAIN Act is a safety bill. The word "safety" isn't in it once. | The statement and the bill | [the full page](https://github.com/kevinnbass/chip-rules-record/tree/main/figures/the_safety_bill_without_the_word_safety) |
 | 7 | It picked a company to check if its AI is safe, it's going to pay for it, and the two of them are in business together. | Two announcements | [the full page](https://github.com/kevinnbass/ai-evaluator-ties/tree/main/figures/the_checker_that_anthropic_will_pay_is_its_business_partner) |
 | 8 | Claude's rules told it to go by the evidence even when the government says otherwise. In the new version that sentence is gone. | Both versions of the rules | [the full page](https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/tree/main/figures/the_sentence_on_official_bodies_that_left_claudes_constitution) |
 | 9 | Its CEO wrote that "We must slow the pace". Two months later it told its investors that this "does not describe our own model development or release timelines". | An essay and the prospectus | [the full page](https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/we_must_slow_the_pace_and_what_the_prospectus_tells_the_investors) |
@@ -91,7 +91,7 @@ It has no number, and a search for it among the titles of the bills of this Cong
 
 **For Anthropic:** it may be a draft, companies lobby on those, too, and that's legal. Or it's another name for a bill that has a number. [The full page](https://github.com/kevinnbass/anthropic-outside-lobbying-firms/tree/main/the_ai_bill_without_a_number)
 
-## 6. The oath
+## 6. The statement to the court
 
 Sarah Heck, Head of Policy at Anthropic, [under penalty of perjury, March 9, 2026](https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.6.2.pdf):
 

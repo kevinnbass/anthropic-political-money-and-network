@@ -1,16 +1,16 @@
-# Anthropic's CEO told the staff why the Trump administration doesn't like the company, and called some people on Twitter "morons". Ten days later the company told a court under oath how it supports the administration
+# Anthropic's CEO told the staff why the Trump administration doesn't like the company, and called some people on Twitter "morons". Ten days later the company told a court under penalty of perjury how it supports the administration
 
-![Three prints from two court papers. On February 27, 2026 the memo tells the staff about some people on Twitter, with the insult marked, and why the Trump administration does not like the company, no gifts to Trump and support for AI rules that go against its agenda. Ten days later the company tells the court under oath of its public support for the administration's efforts. Both can be true, and Dario Amodei apologized for the tone](CARD.png)
+![Three prints from two court papers. On February 27, 2026 the memo tells the staff about some people on Twitter, with the insult marked, and why the Trump administration does not like the company, no gifts to Trump and support for AI rules that go against its agenda. Ten days later the company tells the court under penalty of perjury of its public support for the administration's efforts. Both can be true, and Dario Amodei apologized for the tone](CARD.png)
 
-On February 27, 2026 the Pentagon said that it would sever ties with Anthropic, and hours later OpenAI announced a deal with the Pentagon. Dario Amodei, Anthropic's CEO, wrote a memo of 1,600 words to the staff. It leaked, and today it is part of a court record: the government put it into its file in Anthropic's own lawsuit. This page has the sentences of the memo beside the sentences that Anthropic's Head of Policy swore to in the same lawsuit, with the days and with the apology.
+On February 27, 2026 the Pentagon said that it would sever ties with Anthropic, and hours later OpenAI announced a deal with the Pentagon. Dario Amodei, Anthropic's CEO, wrote a memo of 1,600 words to the staff. It leaked, and today it is part of a court record: the government put it into its file in Anthropic's own lawsuit. This page has the sentences of the memo beside the sentences that Anthropic's Head of Policy declared under penalty of perjury in the same lawsuit, with the days and with the apology.
 
-**Both can be true, and nothing here says that the oath is false.** A company can support one plan of an administration and work against another. Amodei apologized for the tone a day after the leak and wrote that the memo "does not reflect my careful or considered views".
+**Both can be true, and nothing here says that the declaration is false.** A company can support one plan of an administration and work against another. Amodei apologized for the tone a day after the leak and wrote that the memo "does not reflect my careful or considered views".
 
 - **The tables:** [every passage quoted](tables/quotations.tsv), [the days](tables/the_days.tsv).
 - **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256.
 - **What this page does not show:** [LIMITS.md](LIMITS.md).
 
-> **Who read it.** The two court papers were read by Claude, which is made by Anthropic, the company in this story. So please open them yourself: [the government's record, the memo is on pages 205 to 208](https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.232.0.pdf), [the sworn declaration](https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.6.2.pdf), [the apology](https://www.anthropic.com/news/where-stand-department-war).
+> **Who read it.** The two court papers were read by Claude, which is made by Anthropic, the company in this story. So please open them yourself: [the government's record, the memo is on pages 205 to 208](https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.232.0.pdf), [the declaration](https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.6.2.pdf), [the apology](https://www.anthropic.com/news/where-stand-department-war).
 
 ## To the staff, February 27
 
