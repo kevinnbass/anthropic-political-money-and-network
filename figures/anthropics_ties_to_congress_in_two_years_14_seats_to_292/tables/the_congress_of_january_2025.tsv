@@ -1,0 +1,535 @@
+seat	chamber	member	party	tie
+AK01	House	BEGICH, Nicholas J., III	R	no
+AK-S	Senate	Dan Sullivan	R	no
+AK-S	Senate	Lisa Murkowski	R	no
+AL01	House	MOORE, Barry	R	no
+AL02	House	FIGURES, Shomari	D	no
+AL03	House	ROGERS, Mike Dennis	R	no
+AL04	House	ADERHOLT, Robert	R	no
+AL05	House	STRONG, Dale	R	no
+AL06	House	PALMER, Gary James	R	no
+AL07	House	SEWELL, Terri	D	no
+AL-S	Senate	Katie Boyd Britt	R	no
+AL-S	Senate	Tommy Tuberville	R	no
+AR01	House	CRAWFORD, Rick	R	no
+AR02	House	HILL, French	R	no
+AR03	House	WOMACK, Steve	R	no
+AR04	House	WESTERMAN, Bruce Eugene	R	no
+AR-S	Senate	John Boozman	R	no
+AR-S	Senate	Tom Cotton	R	no
+AZ01	House	SCHWEIKERT, David	R	no
+AZ02	House	CRANE, Eli	R	no
+AZ03	House	ANSARI, Yassamin	D	no
+AZ04	House	STANTON, Greg	D	no
+AZ05	House	BIGGS, Andrew S.	R	no
+AZ06	House	CISCOMANI, Juan	R	no
+AZ07	House	GRIJALVA, Raúl M.	D	no
+AZ08	House	HAMADEH, Abraham J.	R	no
+AZ09	House	GOSAR, Paul	R	no
+AZ-S	Senate	Mark Kelly	D	no
+AZ-S	Senate	Ruben Gallego	D	yes
+CA01	House	LaMALFA, Doug	R	no
+CA02	House	HUFFMAN, Jared	D	no
+CA03	House	KILEY, Kevin	R	no
+CA04	House	THOMPSON, Michael	D	no
+CA05	House	McCLINTOCK, Tom	R	no
+CA06	House	BERA, Ami	D	no
+CA07	House	MATSUI, Doris	D	no
+CA08	House	GARAMENDI, John	D	no
+CA09	House	HARDER, Josh	D	no
+CA10	House	DESAULNIER, Mark James	D	no
+CA11	House	PELOSI, Nancy	D	no
+CA12	House	SIMON, Lateefah	D	yes
+CA13	House	GRAY, Adam	D	yes
+CA14	House	SWALWELL, Eric	D	no
+CA15	House	MULLIN, Kevin	D	no
+CA16	House	LICCARDO, Sam T.	D	no
+CA17	House	KHANNA, Rohit	D	no
+CA18	House	LOFGREN, Zoe	D	no
+CA19	House	PANETTA, James Varni	D	no
+CA20	House	FONG, Vince	R	no
+CA21	House	COSTA, Jim	D	no
+CA22	House	VALADAO, David G.	R	no
+CA23	House	OBERNOLTE, Jay	R	no
+CA24	House	CARBAJAL, Salud	D	no
+CA25	House	RUIZ, Raul	D	no
+CA26	House	BROWNLEY, Julia	D	no
+CA27	House	WHITESIDES, George	D	yes
+CA28	House	CHU, Judy	D	no
+CA29	House	RIVAS, Luz M.	D	no
+CA30	House	FRIEDMAN, Laura	D	no
+CA31	House	CISNEROS, Gil	D	no
+CA32	House	SHERMAN, Brad	D	no
+CA33	House	AGUILAR, Peter Rey	D	no
+CA34	House	GOMEZ, Jimmy	D	no
+CA35	House	TORRES, Norma Judith	D	no
+CA36	House	LIEU, Ted	D	no
+CA37	House	KAMLAGER-DOVE, Sydney	D	no
+CA38	House	SÁNCHEZ, Linda T.	D	no
+CA39	House	TAKANO, Mark	D	no
+CA40	House	KIM, Young	R	no
+CA41	House	CALVERT, Ken	R	no
+CA42	House	GARCIA, Robert	D	no
+CA43	House	WATERS, Maxine	D	no
+CA44	House	BARRAGÁN, Nanette Diaz	D	no
+CA45	House	TRAN, Derek	D	yes
+CA46	House	CORREA, Jose Luis	D	no
+CA47	House	MIN, Dave	D	yes
+CA48	House	ISSA, Darrell	R	no
+CA49	House	LEVIN, Mike	D	no
+CA50	House	PETERS, Scott	D	no
+CA51	House	JACOBS, Sara	D	no
+CA52	House	VARGAS, Juan	D	no
+CA-S	Senate	Adam B. Schiff	D	no
+CA-S	Senate	Alex Padilla	D	no
+CO01	House	DeGETTE, Diana	D	no
+CO02	House	NEGUSE, Joseph	D	no
+CO03	House	HURD, Jeff	R	no
+CO04	House	BOEBERT, Lauren	R	no
+CO05	House	CRANK, Jeff	R	no
+CO06	House	CROW, Jason	D	no
+CO07	House	PETTERSEN, Brittany	D	no
+CO08	House	EVANS, Gabe	R	no
+CO-S	Senate	John W. Hickenlooper	D	no
+CO-S	Senate	Michael F. Bennet	D	no
+CT01	House	LARSON, John B.	D	no
+CT02	House	COURTNEY, Joe	D	no
+CT03	House	DeLAURO, Rosa L.	D	no
+CT04	House	HIMES, James A.	D	no
+CT05	House	HAYES, Jahana	D	no
+CT-S	Senate	Christopher Murphy	D	no
+CT-S	Senate	Richard Blumenthal	D	no
+DE01	House	MCBRIDE, Sarah	D	no
+DE-S	Senate	Christopher A. Coons	D	no
+DE-S	Senate	Lisa Blunt Rochester	D	no
+FL02	House	DUNN, Neal Patrick	R	no
+FL03	House	CAMMACK, Kat	R	no
+FL04	House	BEAN, Aaron	R	no
+FL05	House	RUTHERFORD, John Henry	R	no
+FL06	House	WALTZ, Michael	R	no
+FL07	House	MILLS, Cory	R	no
+FL08	House	HARIDOPOLOS, Mike	R	no
+FL09	House	SOTO, Darren Michael	D	no
+FL10	House	FROST, Maxwell	D	no
+FL11	House	WEBSTER, Daniel A.	R	no
+FL12	House	BILIRAKIS, Gus	R	no
+FL13	House	LUNA, Anna	R	no
+FL14	House	CASTOR, Kathy	D	no
+FL15	House	LEE, Laurel	R	no
+FL16	House	BUCHANAN, Vernon G.	R	no
+FL17	House	STEUBE, William	R	no
+FL18	House	FRANKLIN, C. Scott	R	no
+FL19	House	DONALDS, Byron	R	no
+FL20	House	CHERFILUS-MCCORMICK, Sheila	D	no
+FL21	House	MAST, Brian Jeffery	R	no
+FL22	House	FRANKEL, Lois	D	no
+FL23	House	MOSKOWITZ, Jared	D	no
+FL24	House	WILSON, Frederica	D	no
+FL25	House	WASSERMAN SCHULTZ, Debbie	D	no
+FL26	House	DIAZ-BALART, Mario	R	no
+FL27	House	SALAZAR, Maria Elvira	R	no
+FL28	House	GIMENEZ, Carlos A.	R	no
+FL-S	Senate	Marco Rubio	R	no
+FL-S	Senate	Rick Scott	R	no
+GA01	House	CARTER, Buddy	R	no
+GA02	House	BISHOP, Sanford Dixon, Jr.	D	no
+GA03	House	JACK, Brian	R	no
+GA04	House	JOHNSON, Hank	D	no
+GA05	House	WILLIAMS, Nikema	D	no
+GA06	House	McBATH, Lucy	D	no
+GA07	House	MCCORMICK, Rich	R	no
+GA08	House	SCOTT, Austin	R	no
+GA09	House	CLYDE, Andrew S.	R	no
+GA10	House	COLLINS, Mike	R	no
+GA11	House	LOUDERMILK, Barry D.	R	no
+GA12	House	ALLEN, Rick W.	R	no
+GA13	House	SCOTT, David	D	no
+GA14	House	GREENE, Marjorie Taylor	R	no
+GA-S	Senate	Jon Ossoff	D	no
+GA-S	Senate	Raphael G. Warnock	D	no
+HI01	House	CASE, Ed	D	no
+HI02	House	TOKUDA, Jill	D	no
+HI-S	Senate	Brian Schatz	D	no
+HI-S	Senate	Mazie K. Hirono	D	no
+IA01	House	MILLER-MEEKS, Mariannette	R	no
+IA02	House	HINSON, Ashley	R	no
+IA03	House	NUNN, Zach	R	no
+IA04	House	FEENSTRA, Randy	R	no
+IA-S	Senate	Chuck Grassley	R	no
+IA-S	Senate	Joni Ernst	R	no
+ID01	House	FULCHER, Russell	R	no
+ID02	House	SIMPSON, Michael K.	R	no
+ID-S	Senate	James E. Risch	R	no
+ID-S	Senate	Mike Crapo	R	no
+IL01	House	JACKSON, Jonathan	D	no
+IL02	House	KELLY, Robin L.	D	no
+IL03	House	RAMIREZ, Delia	D	no
+IL04	House	GARCÍA, Jesús	D	no
+IL05	House	QUIGLEY, Mike	D	no
+IL06	House	CASTEN, Sean	D	no
+IL07	House	DAVIS, Danny K.	D	no
+IL08	House	KRISHNAMOORTHI, S. Raja	D	no
+IL09	House	SCHAKOWSKY, Janice D.	D	no
+IL10	House	SCHNEIDER, Brad	D	no
+IL11	House	FOSTER, Bill	D	no
+IL12	House	BOST, Mike	R	no
+IL13	House	BUDZINSKI, Nikki	D	no
+IL14	House	UNDERWOOD, Lauren	D	no
+IL15	House	MILLER, Mary E.	R	no
+IL16	House	LaHOOD, Darin	R	no
+IL17	House	SORENSEN, Eric	D	no
+IL-S	Senate	Richard J. Durbin	D	no
+IL-S	Senate	Tammy Duckworth	D	no
+IN01	House	MRVAN, Frank J.	D	no
+IN02	House	YAKYM, Rudy, III	R	no
+IN03	House	STUTZMAN, Marlin	R	no
+IN04	House	BAIRD, James	R	no
+IN05	House	SPARTZ, Victoria	R	no
+IN06	House	SHREVE, Jefferson	R	no
+IN07	House	CARSON, André	D	no
+IN08	House	MESSMER, Mark B.	R	no
+IN09	House	HOUCHIN, Erin	R	no
+IN-S	Senate	Jim Banks	R	no
+IN-S	Senate	Todd Young	R	no
+KS01	House	MANN, Tracey	R	no
+KS02	House	SCHMIDT, Derek	R	no
+KS03	House	DAVIDS, Sharice	D	no
+KS04	House	ESTES, Ron	R	no
+KS-S	Senate	Jerry Moran	R	no
+KS-S	Senate	Roger Marshall	R	no
+KY01	House	COMER, James	R	no
+KY02	House	GUTHRIE, Brett	R	no
+KY03	House	MCGARVEY, Morgan	D	no
+KY04	House	MASSIE, Thomas	R	no
+KY05	House	ROGERS, Harold Dallas (Hal)	R	no
+KY06	House	BARR, Garland H. (Andy) IV	R	no
+KY-S	Senate	Mitch McConnell	R	no
+KY-S	Senate	Rand Paul	R	no
+LA01	House	SCALISE, Steve	R	no
+LA02	House	CARTER, Troy	D	no
+LA03	House	HIGGINS, Clay	R	no
+LA04	House	JOHNSON, Mike	R	no
+LA05	House	LETLOW, Julia	R	no
+LA06	House	FIELDS, Cleo	D	no
+LA-S	Senate	Bill Cassidy	R	no
+LA-S	Senate	John Kennedy	R	no
+MA01	House	NEAL, Richard Edmund	D	no
+MA02	House	McGOVERN, James P.	D	no
+MA03	House	TRAHAN, Lori	D	no
+MA04	House	AUCHINCLOSS, Jake	D	no
+MA05	House	CLARK, Katherine M.	D	no
+MA06	House	MOULTON, Seth	D	no
+MA07	House	PRESSLEY, Ayanna	D	no
+MA08	House	LYNCH, Stephen F.	D	no
+MA09	House	KEATING, William R.	D	no
+MA-S	Senate	Edward J. Markey	D	no
+MA-S	Senate	Elizabeth Warren	D	no
+MD01	House	HARRIS, Andy	R	no
+MD02	House	OLSZEWSKI, Johnny, Jr.	D	no
+MD03	House	ELFRETH, Sarah	D	no
+MD04	House	IVEY, Glenn	D	no
+MD05	House	HOYER, Steny Hamilton	D	no
+MD06	House	MCCLAIN DELANEY, April	D	no
+MD07	House	MFUME, Kweisi	D	no
+MD08	House	RASKIN, Jamie Ben	D	no
+MD-S	Senate	Angela D. Alsobrooks	D	yes
+MD-S	Senate	Chris Van Hollen	D	no
+ME01	House	PINGREE, Chellie	D	no
+ME02	House	GOLDEN, Jared	D	no
+ME-S	Senate	Angus S., Jr. King	I	no
+ME-S	Senate	Susan M. Collins	R	no
+MI01	House	BERGMAN, John	R	no
+MI02	House	MOOLENAAR, John	R	no
+MI03	House	SCHOLTEN, Hillary	D	no
+MI04	House	HUIZENGA, Bill	R	no
+MI05	House	WALBERG, Tim	R	no
+MI06	House	DINGELL, Debbie	D	no
+MI07	House	BARRETT, Tom	R	no
+MI08	House	MCDONALD RIVET, Kristen	D	no
+MI09	House	MCCLAIN, Lisa C.	R	no
+MI10	House	JAMES, John	R	no
+MI11	House	STEVENS, Haley	D	no
+MI12	House	TLAIB, Rashida	D	no
+MI13	House	THANEDAR, Shri	D	no
+MI-S	Senate	Elissa Slotkin	D	yes
+MI-S	Senate	Gary C. Peters	D	no
+MN01	House	FINSTAD, Brad	R	no
+MN02	House	CRAIG, Angela	D	no
+MN03	House	MORRISON, Kelly	D	no
+MN04	House	McCOLLUM, Betty	D	no
+MN05	House	OMAR, Ilhan	D	no
+MN06	House	EMMER, Thomas Earl II	R	no
+MN07	House	FISCHBACH, Michelle	R	no
+MN08	House	STAUBER, Peter	R	no
+MN-S	Senate	Amy Klobuchar	D	no
+MN-S	Senate	Tina Smith	D	no
+MO01	House	BELL, Wesley	D	no
+MO02	House	WAGNER, Ann	R	no
+MO03	House	ONDER, Robert F., Jr.	R	no
+MO04	House	ALFORD, Mark	R	no
+MO05	House	CLEAVER, Emanuel, II	D	no
+MO06	House	GRAVES, Samuel	R	no
+MO07	House	BURLISON, Eric	R	no
+MO08	House	SMITH, Jason	R	no
+MO-S	Senate	Eric Schmitt	R	no
+MO-S	Senate	Josh Hawley	R	no
+MS01	House	KELLY, Trent	R	no
+MS02	House	THOMPSON, Bennie	D	no
+MS03	House	GUEST, Michael	R	no
+MS04	House	EZELL, Mike	R	no
+MS-S	Senate	Cindy Hyde-Smith	R	no
+MS-S	Senate	Roger F. Wicker	R	no
+MT01	House	ZINKE, Ryan	R	no
+MT02	House	DOWNING, Troy	R	no
+MT-S	Senate	Steve Daines	R	no
+MT-S	Senate	Tim Sheehy	R	no
+NC01	House	DAVIS, Don	D	yes
+NC02	House	ROSS, Deborah K.	D	no
+NC03	House	MURPHY, Gregory Francis	R	no
+NC04	House	FOUSHEE, Valerie	D	no
+NC05	House	FOXX, Virginia Ann	R	no
+NC06	House	MCDOWELL, Addison P.	R	no
+NC07	House	ROUZER, David	R	no
+NC08	House	HARRIS, Mark	R	no
+NC09	House	HUDSON, Richard	R	no
+NC10	House	HARRIGAN, Pat	R	no
+NC11	House	EDWARDS, Chuck	R	no
+NC12	House	ADAMS, Alma	D	no
+NC13	House	KNOTT, Brad	R	no
+NC14	House	MOORE, Tim	R	no
+NC-S	Senate	Ted Budd	R	no
+NC-S	Senate	Thom Tillis	R	no
+ND01	House	FEDORCHAK, Julie	R	no
+ND-S	Senate	John Hoeven	R	no
+ND-S	Senate	Kevin Cramer	R	no
+NE01	House	FLOOD, Mike	R	no
+NE02	House	BACON, Donald J.	R	no
+NE03	House	SMITH, Adrian	R	no
+NE-S	Senate	Deb Fischer	R	no
+NE-S	Senate	Pete Ricketts	R	no
+NH01	House	PAPPAS, Chris	D	no
+NH02	House	GOODLANDER, Maggie	D	yes
+NH-S	Senate	Jeanne Shaheen	D	no
+NH-S	Senate	Margaret Wood Hassan	D	no
+NJ01	House	NORCROSS, Donald	D	no
+NJ02	House	VAN DREW, Jefferson	R	no
+NJ03	House	CONAWAY, Herbert C., Jr.	D	no
+NJ04	House	SMITH, Christopher Henry	R	no
+NJ05	House	GOTTHEIMER, Josh S.	D	no
+NJ06	House	PALLONE, Frank, Jr.	D	no
+NJ07	House	KEAN, Thomas	R	no
+NJ08	House	MENENDEZ, Robert	D	no
+NJ09	House	POU, Nellie	D	no
+NJ10	House	MCIVER, LaMonica	D	no
+NJ11	House	SHERRILL, Mikie	D	no
+NJ12	House	WATSON COLEMAN, Bonnie	D	no
+NJ-S	Senate	Andy Kim	D	no
+NJ-S	Senate	Cory A. Booker	D	no
+NM01	House	STANSBURY, Melanie Ann	D	no
+NM02	House	VASQUEZ, Gabriel	D	no
+NM03	House	LEGER FERNANDEZ, Teresa	D	no
+NM-S	Senate	Ben Ray Luján	D	no
+NM-S	Senate	Martin Heinrich	D	no
+NV01	House	TITUS, Alice (Dina)	D	no
+NV02	House	AMODEI, Mark E.	R	no
+NV03	House	LEE, Susie	D	no
+NV04	House	HORSFORD, Steven	D	no
+NV-S	Senate	Catherine Cortez Masto	D	no
+NV-S	Senate	Jacky Rosen	D	yes
+NY01	House	LALOTA, Nicholas	R	no
+NY02	House	GARBARINO, Andrew R.	R	no
+NY03	House	SUOZZI, Thomas	D	yes
+NY04	House	GILLEN, Laura	D	no
+NY05	House	MEEKS, Gregory W.	D	no
+NY06	House	MENG, Grace	D	no
+NY07	House	VELÁZQUEZ, Nydia M.	D	no
+NY08	House	JEFFRIES, Hakeem	D	no
+NY09	House	CLARKE, Yvette Diane	D	no
+NY10	House	GOLDMAN, Daniel	D	no
+NY11	House	MALLIOTAKIS, Nicole	R	no
+NY12	House	NADLER, Jerrold Lewis	D	no
+NY13	House	ESPAILLAT, Adriano J.	D	no
+NY14	House	OCASIO-CORTEZ, Alexandria	D	no
+NY15	House	TORRES, Ritchie	D	no
+NY16	House	LATIMER, George	D	no
+NY17	House	LAWLER, Michael	R	no
+NY18	House	RYAN, Patrick	D	no
+NY19	House	RILEY, Josh	D	no
+NY20	House	TONKO, Paul	D	no
+NY21	House	STEFANIK, Elise M	R	no
+NY22	House	MANNION, John W.	D	no
+NY23	House	LANGWORTHY, Nick	R	no
+NY24	House	TENNEY, Claudia	R	no
+NY25	House	MORELLE, Joseph D.	D	no
+NY26	House	KENNEDY, Timothy M.	D	no
+NY-S	Senate	Charles E. Schumer	D	no
+NY-S	Senate	Kirsten E. Gillibrand	D	no
+OH01	House	LANDSMAN, Greg	D	no
+OH02	House	TAYLOR, David J.	R	no
+OH03	House	BEATTY, Joyce	D	no
+OH04	House	JORDAN, Jim	R	no
+OH05	House	LATTA, Robert E.	R	no
+OH06	House	RULLI, Michael A.	R	no
+OH07	House	MILLER, Max	R	no
+OH08	House	DAVIDSON, Warren	R	no
+OH09	House	KAPTUR, Marcia Carolyn (Marcy)	D	no
+OH10	House	TURNER, Michael R.	R	no
+OH11	House	BROWN, Shontel  M.	D	no
+OH12	House	BALDERSON, Troy	R	no
+OH13	House	SYKES, Emilia	D	no
+OH14	House	JOYCE, David	R	no
+OH15	House	CAREY, Mike	R	no
+OH-S	Senate	Bernie Moreno	R	no
+OH-S	Senate	JD Vance	R	no
+OK01	House	HERN, Kevin	R	no
+OK02	House	BRECHEEN, Josh	R	no
+OK03	House	LUCAS, Frank D.	R	no
+OK04	House	COLE, Tom	R	no
+OK05	House	BICE, Stephanie I.	R	no
+OK-S	Senate	James Lankford	R	no
+OK-S	Senate	Markwayne Mullin	R	no
+OR01	House	BONAMICI, Suzanne	D	no
+OR02	House	BENTZ, Cliff	R	no
+OR03	House	DEXTER, Maxine	D	no
+OR04	House	HOYLE, Val	D	no
+OR05	House	BYNUM, Janelle S.	D	no
+OR06	House	SALINAS, Andrea	D	no
+OR-S	Senate	Jeff Merkley	D	no
+OR-S	Senate	Ron Wyden	D	no
+PA01	House	FITZPATRICK, Brian K.	R	no
+PA02	House	BOYLE, Brendan Francis	D	no
+PA03	House	EVANS, Dwight	D	no
+PA04	House	DEAN, Madeleine	D	no
+PA05	House	SCANLON, Mary Gay	D	no
+PA06	House	HOULAHAN, Christina	D	no
+PA07	House	MACKENZIE, Ryan	R	no
+PA08	House	BRESNAHAN, Robert P., Jr.	R	no
+PA09	House	MEUSER, Dan	R	no
+PA10	House	PERRY, Scott	R	no
+PA11	House	SMUCKER, Lloyd K.	R	no
+PA12	House	LEE, Summer	D	no
+PA13	House	JOYCE, John	R	no
+PA14	House	RESCHENTHALER, Guy	R	no
+PA15	House	THOMPSON, Glenn	R	no
+PA16	House	KELLY, Mike	R	no
+PA17	House	DELUZIO, Chris	D	no
+PA-S	Senate	David McCormick	R	no
+PA-S	Senate	John Fetterman	D	no
+RI01	House	AMO, Gabe	D	yes
+RI02	House	MAGAZINER, Seth	D	no
+RI-S	Senate	Jack Reed	D	no
+RI-S	Senate	Sheldon Whitehouse	D	no
+SC01	House	MACE, Nancy	R	no
+SC02	House	WILSON, Addison Graves (Joe)	R	no
+SC03	House	BIGGS, Sheri	R	no
+SC04	House	TIMMONS, William	R	no
+SC05	House	NORMAN, Ralph	R	no
+SC06	House	CLYBURN, James Enos	D	no
+SC07	House	FRY, Russell	R	no
+SC-S	Senate	Lindsey Graham	R	no
+SC-S	Senate	Tim Scott	R	no
+SD01	House	JOHNSON, Dustin	R	no
+SD-S	Senate	John Thune	R	no
+SD-S	Senate	Mike Rounds	R	no
+TN01	House	HARSHBARGER, Diana	R	no
+TN02	House	BURCHETT, Timothy	R	no
+TN03	House	FLEISCHMANN, Chuck	R	no
+TN04	House	DESJARLAIS, Scott	R	no
+TN05	House	OGLES, Andy	R	no
+TN06	House	ROSE, John	R	no
+TN07	House	GREEN, Mark	R	no
+TN08	House	KUSTOFF, David	R	no
+TN09	House	COHEN, Stephen	D	no
+TN-S	Senate	Bill Hagerty	R	no
+TN-S	Senate	Marsha Blackburn	R	no
+TX01	House	MORAN, Nathaniel	R	no
+TX02	House	CRENSHAW, Daniel	R	no
+TX03	House	SELF, Keith	R	no
+TX04	House	FALLON, Pat	R	no
+TX05	House	GOODEN, Lance	R	no
+TX06	House	ELLZEY, Jake	R	no
+TX07	House	FLETCHER, Elizabeth	D	no
+TX08	House	LUTTRELL, Morgan	R	no
+TX09	House	GREEN, Al	D	no
+TX10	House	McCAUL, Michael T.	R	no
+TX11	House	PFLUGER, August	R	no
+TX12	House	GOLDMAN, Craig A.	R	no
+TX13	House	JACKSON, Ronny	R	no
+TX14	House	WEBER, Randy	R	no
+TX15	House	DE LA CRUZ, Monica	R	no
+TX16	House	ESCOBAR, Veronica	D	no
+TX17	House	SESSIONS, Pete	R	no
+TX18	House	TURNER, Sylvester	D	no
+TX19	House	ARRINGTON, Jodey Cook	R	no
+TX20	House	CASTRO, Joaquin	D	no
+TX21	House	ROY, Charles	R	no
+TX22	House	NEHLS, Troy E.	R	no
+TX23	House	GONZALES, Tony	R	no
+TX24	House	VAN DUYNE, Beth	R	no
+TX25	House	WILLIAMS, Roger	R	no
+TX26	House	GILL, Brandon	R	no
+TX27	House	CLOUD, Michael	R	no
+TX28	House	CUELLAR, Henry	D	no
+TX29	House	GARCIA, Sylvia	D	no
+TX30	House	CROCKETT, Jasmine	D	no
+TX31	House	CARTER, John R.	R	no
+TX32	House	JOHNSON, Julie	D	no
+TX33	House	VEASEY, Marc	D	no
+TX34	House	GONZALEZ, Vicente Jr.	D	no
+TX35	House	CASAR, Greg	D	no
+TX36	House	BABIN, Brian	R	no
+TX37	House	DOGGETT, Lloyd Alton, II	D	no
+TX38	House	HUNT, Wesley	R	no
+TX-S	Senate	John Cornyn	R	no
+TX-S	Senate	Ted Cruz	R	no
+UT01	House	MOORE, Blake D.	R	no
+UT02	House	MALOY, Celeste	R	no
+UT03	House	KENNEDY, Mike	R	no
+UT04	House	OWENS, Burgess	R	no
+UT-S	Senate	John R. Curtis	R	no
+UT-S	Senate	Mike Lee	R	no
+VA01	House	WITTMAN, Robert J.	R	no
+VA02	House	KIGGANS, Jennifer	R	no
+VA03	House	SCOTT, Robert C.	D	no
+VA04	House	MCCLELLAN, Jennifer	D	no
+VA05	House	MCGUIRE, John J., III	R	no
+VA06	House	CLINE, Benjamin	R	no
+VA07	House	VINDMAN, Eugene Simon	D	yes
+VA08	House	BEYER, Donald Sternoff Jr.	D	no
+VA09	House	GRIFFITH, H. Morgan	R	no
+VA10	House	SUBRAMANYAM, Suhas	D	no
+VA11	House	CONNOLLY, Gerald E. (Gerry)	D	no
+VA-S	Senate	Mark R. Warner	D	no
+VA-S	Senate	Tim Kaine	D	no
+VT01	House	BALINT, Becca	D	no
+VT-S	Senate	Bernard Sanders	I	no
+VT-S	Senate	Peter Welch	D	no
+WA01	House	DelBENE, Suzan K.	D	no
+WA02	House	LARSEN, Richard Ray (Rick)	D	no
+WA03	House	PEREZ, Marie Gluesenkamp	D	no
+WA04	House	NEWHOUSE, Daniel Milton	R	no
+WA05	House	BAUMGARTNER, Michael	R	no
+WA06	House	RANDALL, Emily	D	no
+WA07	House	JAYAPAL, Pramila	D	no
+WA08	House	SCHRIER, Kim	D	no
+WA09	House	SMITH, Adam	D	no
+WA10	House	STRICKLAND, Marilyn	D	no
+WA-S	Senate	Maria Cantwell	D	no
+WA-S	Senate	Patty Murray	D	no
+WI01	House	STEIL, Bryan	R	no
+WI02	House	POCAN, Mark	D	no
+WI03	House	VAN ORDEN, Derrick	R	no
+WI04	House	MOORE, Gwendolynne S. (Gwen)	D	no
+WI05	House	FITZGERALD, Scott	R	no
+WI06	House	GROTHMAN, Glenn	R	no
+WI07	House	TIFFANY, Thomas P.	R	no
+WI08	House	WIED, Tony	R	no
+WI-S	Senate	Ron Johnson	R	no
+WI-S	Senate	Tammy Baldwin	D	no
+WV01	House	MILLER, Carol	R	no
+WV02	House	MOORE, Riley M.	R	no
+WV-S	Senate	James C. Justice	R	no
+WV-S	Senate	Shelley Moore Capito	R	no
+WY01	House	HAGEMAN, Harriet	R	no
+WY-S	Senate	Cynthia M. Lummis	R	no
+WY-S	Senate	John Barrasso	R	no

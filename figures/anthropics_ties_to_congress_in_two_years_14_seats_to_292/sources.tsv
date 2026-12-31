@@ -1,0 +1,15 @@
+source_id	what	address	saved	sha256_of_the_saved_file
+S1	Clerk of the House, members-elect of the 120th Congress, December 17, 2026	https://clerk.house.gov/xml/lists/unofficial-120-member-elect-data.xml	2026-12-31	98479e3e8899a7bbe22b59d5b78cdaf1d559f824ce7fe2b1fa77a119d95104b1
+S2	Clerk of the House, members of the 119th Congress	https://clerk.house.gov/xml/lists/MemberData.xml	2026-12-31	ddc5fa361c988a48e82844f9f79b841b8b337639d90f9419ed99fccc509a65c4
+S3	PAC for Good, post-general report, the gifts of November 13, 2026	https://docquery.fec.gov/dcdev/posted/2053516.fec	2026-12-26	261e605f204fb51aa6fa9f9f81dc15b8dd536c18f39f2e3b6192be8b60cc2cda
+S4	Anthropic PBC Political Action Committee, post-general report, with the voided gifts	https://docquery.fec.gov/dcdev/posted/2055736.fec	2026-12-26	35667b3e198d5247f732025b46d3a21a798029eaf03b0594efeb16ec5b1955fd
+S5	Anthropic, National Security and Public Sector Advisory Council	https://www.anthropic.com/national-security-and-public-sector-advisory-council	2026-12-31	fffc7a501dff69b7532a61e605b75924482db5c4f449ea3caf45d298a4c687ea
+S6	Federal Election Commission, gifts of individuals, bulk file 2025-26, state of December 20, 2026	https://www.fec.gov/files/bulk-downloads/2026/indiv26.zip	2026-12-20	
+S7	Federal Election Commission, gifts of individuals, bulk file 2023-24	https://www.fec.gov/files/bulk-downloads/2024/indiv24.zip	2026-10	
+S8	Federal Election Commission, gifts of PACs to candidates, bulk file 2025-26, state of December 27, 2026	https://www.fec.gov/files/bulk-downloads/2026/pas226.zip	2026-12-27	
+S9	Federal Election Commission, gifts of PACs to candidates, bulk file 2023-24	https://www.fec.gov/files/bulk-downloads/2024/pas224.zip	2026	
+S10	Every gift of people who list Anthropic before and since 2025, tables of another page of ours	https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/anthropics_people_gave_republicans_nothing_before_2025_and_4_2_million_since	2026-12-31	
+S11	Shares of joint funds, table of another page of ours	https://github.com/kevinnbass/members-claims-checked/blob/main/LD1/LINES_TOP_COMPANIES.tsv	2026-12-31	
+S12	Former aides who lobby for Anthropic or advise it, table of another page of ours	https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/three_of_congresss_four_leaders_have_a_former_aide_working_with_anthropic	2026-12-31	
+S13	Anthropic, own lobbying report for July to September 2024	https://lda.gov/filings/public/filing/7faf57ef-0e44-46c9-811e-072803e04924/print/	2026-12-26	
+S14	Anthropic, own lobbying report for July to September 2026	https://lda.gov/filings/public/filing/d0b9f104-2212-4fcc-8304-5c978c366768/print/	2026-12-26	

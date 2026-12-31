@@ -16,6 +16,14 @@ This is v13. Its money card replaces v12's. v12 still counted $91,000 in gifts t
 
 ## Single findings
 
+li Anthropic had ties to 14 members of Congress in January 2025. In the new Congress it's 292 of 535 seats.
+
+![Two fields of small squares, one square a seat, under the title: Anthropic's ties to Congress in two years: 14 seats to 292. Left, January 2025: 14 of 262 Democrats and 0 of 272 Republicans are colored. Right, the new Congress: 219 of 316 Democrats and 73 of 219 Republicans are colored, 26 of the Democrats in a lighter color, because one person's gifts of a single day are their only tie.](figures/anthropics_ties_to_congress_in_two_years_14_seats_to_292/CARD.png)
+
+All 535 seats of the new Congress with every tie to Anthropic of three kinds (campaign money from people who list it as their employer, money from its PAC, a former aide who lobbies for it or advises it): 292, against 14 in January 2025. What speaks against a big reading: people's gifts carry 275 of the 292, for 26 seats one person's gifts of a single day are the only tie, Google's people and PAC still reach more members, and a tie is contact, not a vote.
+
+Folder: [figures/anthropics_ties_to_congress_in_two_years_14_seats_to_292/](figures/anthropics_ties_to_congress_in_two_years_14_seats_to_292/) · [LIMITS](figures/anthropics_ties_to_congress_in_two_years_14_seats_to_292/LIMITS.md)
+
 One page each, with its card, its tables and a check of its own. They are not part of `build.py`.
 
 - [The group that Anthropic funds pays to elect mostly Democrats, and it thanks mostly Republicans](figures/public_first_action_money_for_democrats_thank_yous_for_republicans/) · Every gift of Public First Action to a political committee, 71 cents of every dollar to the Democratic side, beside the ads that it ran in its own name, 97 cents of every traced dollar on Republicans in office. Against it: the group also has a Republican super PAC with $7.9 million, and it says that it endorses whoever supports rules for AI.
