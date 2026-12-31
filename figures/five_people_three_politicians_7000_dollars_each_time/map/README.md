@@ -4,7 +4,7 @@
 
 [The picture in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
-The picture is of December 30, 2026. The rank that it gives Pallone on the committee is the one of 2025, when the gifts came.
+The picture and the tables are of December 30, 2026. The rank that they give Pallone on the committee is the one of 2025, when the gifts came.
 
 In 16 days of October 2025 the same five people gave $7,000 each to Frank Pallone, Alex Bores and Scott Wiener. Three of the five list Anthropic, one lists Academia.edu, and one is self-employed.
 

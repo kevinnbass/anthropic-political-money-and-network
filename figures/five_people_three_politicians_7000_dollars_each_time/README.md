@@ -10,7 +10,7 @@
 
 [That card in words](ALT_V2.txt) · [390 px](preview390_V2.png) · [1000 px](preview1000_V2.png). To draw it again: `mkdir new && python3 -B build/bigcard.py build/card_v2.json new/CARD.png`.
 
-The older pictures are of December 2026. The rank that they give Pallone on the committee is the one of 2025, when the gifts came.
+The older pictures and the tables are of December 2026. The rank that they give Pallone on the committee is the one of 2025, when the gifts came.
 
 ![A time line of October 8 to 23, 2025 with three rows, Frank Pallone, Alex Bores and Scott Wiener. Fifteen dots with the letters A to E, each one $7,000. All five give to Pallone from October 8 to 13, to Bores on October 20, the day Bores announces for Congress, and to Wiener from October 21 to 23, around the announcement of October 22. Below, all 50 people whom Pallone’s campaign names for that quarter, two passages from Pallone, one before the gifts and one after, and Pallone’s word for a moratorium on AI data centers.](CARD.png)
 

@@ -4,7 +4,7 @@
 
 [The picture in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
-The picture is of December 30, 2026. Where it says that somebody chairs a committee, that is what the committee lists of 2026 have.
+The picture and the tables are of December 30, 2026. Where they say that somebody chairs a committee, that is what the committee lists of 2026 have.
 
 From April 10 to June 1, 2026 four people gave $7,000 each to the same six Republicans in Congress. Three list Anthropic, and the fourth, W on the map, lists Anrok. The map also shows ten more people who list Anthropic and eight who list somebody else and gave to one or more of the six.
 

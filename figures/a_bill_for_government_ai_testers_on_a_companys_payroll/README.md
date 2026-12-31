@@ -1,8 +1,10 @@
-# In April the White House pushed out the new head of the government's AI testing office over his ties to Anthropic, the press wrote. Now a Senate bill would let AI companies lend their own people to that agency to test AI, and keep paying them
+# In April 2026 the White House pushed out the new head of the government's AI testing office over his ties to Anthropic, the press wrote. A Senate bill of December 2026 would let AI companies lend their own people to that agency to test AI, and keep paying them
 
-![The title says, A Senate bill would let AI companies lend the government AI testers and keep paying them. An old ban on seeing a rival's trade secrets isn't in it. Below it is a print of section 3 of the bill. A tester whom a company sends, marked in yellow, may continue to receive pay and benefits from the private sector entity. Then five rows ask if the people on loan may see a rival's trade secrets. 2002, computer experts at all agencies, may not have access to any trade secrets. 2016, the Pentagon, shall not have access to any trade secrets. 2019, the spy agencies, nothing on it. 2024, the spy agencies, now Congress puts it in, and Mark Warner runs the Senate's intelligence committee. 2026, the AI testers, the new bill by Mark Warner and Mike Rounds, it isn't in it. Two bars show gifts since January 2025 from people who list Anthropic as their employer, $161,600 for Rounds, $61,600 of it direct, and $96,000 for Warner, $61,000 of it direct. The small print says that the bill forbids the testers to use what they learn, and that the reports don't tie the gifts to the bill](CARD.png)
+![The title says, A 2026 Senate bill would let AI companies lend the government AI testers and keep paying them. An old ban on seeing a rival's trade secrets isn't in it. Below it is a print of section 3 of the bill. A tester whom a company sends, marked in yellow, may continue to receive pay and benefits from the private sector entity. Then five rows ask if the people on loan may see a rival's trade secrets. 2002, computer experts at all agencies, may not have access to any trade secrets. 2016, the Pentagon, shall not have access to any trade secrets. 2019, the spy agencies, nothing on it. 2024, the spy agencies, now Congress puts it in, and Mark Warner runs the Senate's intelligence committee. 2026, the AI testers, the bill by Mark Warner and Mike Rounds, it isn't in it. Two bars show gifts since January 2025 from people who list Anthropic as their employer, $161,600 for Rounds, $61,600 of it direct, and $96,000 for Warner, $61,000 of it direct. The small print says that the 2026 bill forbids the testers to use what they learn, and that the reports don't tie the gifts to the bill](CARD__v2.png)
 
-The bill is [S. 5932](https://www.govinfo.gov/content/pkg/BILLS-119s5932is/html/BILLS-119s5932is.htm), the NIST Nest of AI Expertise Act. Mike Rounds, a Republican, and Mark Warner, a Democrat, brought it in on December 11, 2026. NIST is the part of the Commerce Department that has the government's AI testing office, CAISSI, called CAISI until this year. The bill says NIST and doesn't name the office. If nobody passes it, it dies with this Congress on January 3, 2027.
+[The card in words](ALT__v2.txt). The [older card](CARD.png) stands beside this one. The words now say 2026; the numbers are the same.
+
+The bill is [S. 5932](https://www.govinfo.gov/content/pkg/BILLS-119s5932is/html/BILLS-119s5932is.htm), the NIST Nest of AI Expertise Act. Mike Rounds, a Republican, and Mark Warner, a Democrat, brought it in on December 11, 2026. NIST is the part of the Commerce Department that has the government's AI testing office, CAISSI, called CAISI until 2026. The bill says NIST and doesn't name the office. It was brought in for the 119th Congress, the one until January 3, 2027, and a bill that nobody passes dies with its Congress.
 
 ## What the bill allows
 
@@ -24,7 +26,7 @@ Congress has allowed loans like that before. In all of them the person can stay 
 | [2016](https://www.govinfo.gov/content/pkg/USCODE-2024-title10/html/USCODE-2024-title10-subtitleA-partII-chap81-sec1599g.htm) | the Pentagon | "shall not have access to any trade secrets" | 4 years |
 | [2019](https://www.govinfo.gov/content/pkg/PLAW-116publ92/html/PLAW-116publ92.htm) | the spy agencies | nothing on it | 3 years |
 | [2024](https://www.govinfo.gov/content/pkg/PLAW-118publ159/html/PLAW-118publ159.htm) | the spy agencies, the same law changed | "shall not have access to any trade secrets" | 5 years |
-| [2026](https://www.govinfo.gov/content/pkg/BILLS-119s5932is/html/BILLS-119s5932is.htm) | AI testers at NIST, the new bill | nothing on it | "temporary", no number |
+| [2026](https://www.govinfo.gov/content/pkg/BILLS-119s5932is/html/BILLS-119s5932is.htm) | AI testers at NIST, the bill of 2026 | nothing on it | "temporary", no number |
 
 2002, [for computer experts](https://www.govinfo.gov/content/pkg/USCODE-2024-title5/html/USCODE-2024-title5-partIII-subpartB-chap37-sec3704.htm):
 
@@ -38,7 +40,7 @@ In December 2019 Congress made such a law [for the spy agencies](https://www.gov
 
 > by adding at the end the following: (7) shall not have access to any trade secrets or proprietary information which is of commercial value or competitive advantage to the private-sector organization from which such employee is detailed.
 
-The new bill has other sentences of these laws nearly word for word, on the pay and on the costs. It doesn't have this one.
+The bill of 2026 has other sentences of these laws nearly word for word, on the pay and on the costs. It doesn't have this one.
 
 | Words in the bill | Times |
 |---|---:|
@@ -86,7 +88,7 @@ Two laws stand behind that. [Section 208](https://www.govinfo.gov/content/pkg/US
 
 > Fall's selection for the role comes a week after the Washington Post reported that Collin Burns was asked to resign from role of CAISI director. Burns was removed after the White House realized he had previously worked for Anthropic, according to the Post.
 
-[The Next Web](https://thenextweb.com/news/chris-fall-caisi-director-resigns), on July 21, 2026, writes that he "was pushed out after four days over his ties to Anthropic". The new bill is about testers and not about the head of the office. But he had left Anthropic, and the people on loan would still be paid by their company.
+[The Next Web](https://thenextweb.com/news/chris-fall-caisi-director-resigns), on July 21, 2026, writes that he "was pushed out after four days over his ties to Anthropic". The bill of 2026 is about testers and not about the head of the office. But he had left Anthropic, and the people on loan would still be paid by their company.
 
 These are press reports. By a search engine's summary, one story has the Commerce Department saying that he was still being taken on.
 
@@ -98,7 +100,7 @@ Paul Christiano is a technical adviser at the testing office, "working as a spec
 
 So he stays out of the tests of all companies, and not only of OpenAI's. The sentence is quoted from [our page on that office](https://github.com/kevinnbass/ai-evaluator-ties/tree/main/figures/who_tests_the_ai_companies), because OpenAI's site doesn't let programs in.
 
-## Guests at NIST today
+## Guests at NIST
 
 Companies can send people to NIST already. Its Engineering Laboratory [writes](https://www.nist.gov/el/about-el/research-opportunities): "The originating organization normally pays the researcher's salary." And on its agreements for guests: "Such agreements cannot protect proprietary information". [NIST's page on such posts](https://www.nist.gov/careers/associate-positions) says:
 
@@ -142,7 +144,8 @@ The first program holds this page against its tables. Its last line is `count: P
 
 ```sh
 python3 -m pip install -r build/requirements.txt
+python3 -IB build/draw_card__v2.py
 python3 -IB build/draw_card.py
 ```
 
-It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. The large print is section 3(b)(1) of the bill, the three small ones are the first words of the ban in the laws of 2002, 2016 and 2024. Nothing is set anew, the yellow is ours, and "[...]" stands where a sentence goes on. The program looks for the words "trade secret" in each law itself: it finds them in 2002, 2016 and 2024, and neither in section 5306 of the law of 2019 nor in the bill. The bars are drawn from [the_money.tsv](tables/the_money.tsv) on one scale. The `.json` beside each print has its source, its hash and its places.
+The first program draws the card above, the second one the older card. Each checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws its card and compares it with the one in this folder. The last line is `card: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. The large print is section 3(b)(1) of the bill, the three small ones are the first words of the ban in the laws of 2002, 2016 and 2024. Nothing is set anew, the yellow is ours, and "[...]" stands where a sentence goes on. The program looks for the words "trade secret" in each law itself: it finds them in 2002, 2016 and 2024, and neither in section 5306 of the law of 2019 nor in the bill. The bars are drawn from [the_money.tsv](tables/the_money.tsv) on one scale. The `.json` beside each print has its source, its hash and its places.

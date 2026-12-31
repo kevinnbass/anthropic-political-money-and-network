@@ -1,6 +1,8 @@
-# Dario Amodei urged Congress to pass three bills by name, all on chips. The bill that makes sellers of DNA check their orders wasn't one of them. In June he had signed a letter for such a law
+# Dario Amodei urged Congress to pass three bills by name, all on chips. The bill that makes sellers of DNA check their orders wasn't one of them. In June 2026 he had signed a letter for such a law
 
-![The title says, Anthropic's CEO urged Congress to pass three bills by name. All three are about chips. The one against bioweapons wasn't one of them. Below it is his sentence from the essay of November 30, 2026 as a print, with the names of the three bills in yellow. Then two bills on one scale, from the start of 2026 to January 3, 2027, the end of this Congress. The DNA bill has a long dark bar. It was introduced on January 29, 2026, Dario Amodei signed a letter for such a law on June 4, 2026, and the bill got through its committee on November 18, 2026. It has had no vote since. The chip bill has a thin black line near the end. It was introduced on December 20, 2026, and went through the Senate on the same day and through the House on the next one, 331 to 0. At the bottom are two rows of seven quarters, from the first of 2025 to the third of 2026. Anthropic's lobbying reports name chips in all seven, and DNA or biology only in the last one](CARD.png)
+![The title says, Anthropic's CEO urged Congress to pass three bills by name. All three are about chips. The one against bioweapons wasn't one of them. Below it is his sentence from the essay of November 30, 2026 as a print, with the names of the three bills in yellow. Then two bills on one scale, from the start of 2026 to January 3, 2027, the end of the 119th Congress. The DNA bill has a long dark bar. It was introduced on January 29, 2026, Dario Amodei signed a letter for such a law on June 4, 2026, and the bill got through its committee on November 18, 2026. It had no floor vote by Christmas. The chip bill has a thin black line near the end. It was introduced on December 20, 2026, and went through the Senate on the same day and through the House on the next one, 331 to 0. At the bottom are two rows of seven quarters, from the first of 2025 to the third of 2026. Anthropic's lobbying reports name chips in all seven, and DNA or biology only in the last one](CARD__v2.png)
+
+[The card in words](ALT__v2.txt). The [older card](CARD.png) stands beside this one. The words now name the 119th Congress and Christmas; the numbers are the same.
 
 Two of the things that Anthropic's CEO wants from Congress, side by side: tighter rules for the export of chips, and a check on who orders DNA and what for. He has asked for both. This page shows what he asked for by name, what Anthropic's lobbying reports name, and what Congress did.
 
@@ -20,7 +22,7 @@ Two of the things that Anthropic's CEO wants from Congress, side by side: tighte
 | December 20, 2026 | A chip bill is introduced in the Senate and passes it on the same day, S. 6088 | [S10](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml) |
 | December 21, 2026 | The House passes S. 6088, 331 to 0 | [S10](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml) |
 
-**What comes next:** S. 3741 hasn't had a vote since the committee. [The government's status file](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3741.xml), last changed on December 1, 2026, shows none, and the index of the Congressional Record from December 1 to 21, [sixteen issues](tables/the_record.tsv), doesn't list the bill at all. The chip bill is in two of them. This Congress ends on January 3, 2027, and a bill that hasn't passed by then ends with it.
+**What came next:** By December 21, 2026 S. 3741 hadn't had a vote since the committee. [The government's status file](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3741.xml), last changed on December 1, 2026, shows none, and the index of the Congressional Record from December 1 to 21, [sixteen issues](tables/the_record.tsv), doesn't list the bill at all. The chip bill is in two of them. A bill of the 119th Congress that isn't passed by January 3, 2027 ends with that Congress.
 
 ## What he said about DNA
 
@@ -32,7 +34,7 @@ In [June](https://www.thefai.org/posts/in-support-of-mandatory-nucleic-acid-synt
 
 ## The bill
 
-[S. 3741](https://www.govinfo.gov/content/pkg/BILLS-119s3741rs/html/BILLS-119s3741rs.htm), the Biosecurity Modernization and Innovation Act, is by Senators Tom Cotton (R) and Amy Klobuchar (D). Five Republicans and five Democrats are on it: Cotton, Budd, McCormick, Banks and Young, and Klobuchar, Coons, Hickenlooper, Hassan and Slotkin. A bill of the same name is in the House, [H.R. 10197](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10197.xml), with two of each.
+[S. 3741](https://www.govinfo.gov/content/pkg/BILLS-119s3741rs/html/BILLS-119s3741rs.htm), the Biosecurity Modernization and Innovation Act, is by Tom Cotton (R) and Amy Klobuchar (D), senators in the 119th Congress. Five Republicans and five Democrats were on it: Cotton, Budd, McCormick, Banks and Young, and Klobuchar, Coons, Hickenlooper, Hassan and Slotkin. A bill of the same name was in the House, [H.R. 10197](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10197.xml), with two of each.
 
 The sellers would have to do two things above all:
 
@@ -41,7 +43,7 @@ The sellers would have to do two things above all:
 
 A "covered sequence" is one that could be dangerous. The Secretary of Commerce keeps the list.
 
-**Anthropic is for it.** The [release of the bill's sponsors](https://www.cotton.senate.gov/news/press-releases/cotton-klobuchar-bill-to-establish-biosecurity-requirements-passes-senate-commerce-committee/) lists as supporters, among others, "OpenAI, Microsoft, Google DeepMind, and Anthropic". That was on the day of the committee's vote.
+**Anthropic was for it.** The [release of the bill's sponsors](https://www.cotton.senate.gov/news/press-releases/cotton-klobuchar-bill-to-establish-biosecurity-requirements-passes-senate-commerce-committee/) lists as supporters, among others, "OpenAI, Microsoft, Google DeepMind, and Anthropic". That was on the day of the committee's vote.
 
 ## What he asked for by name
 
@@ -131,7 +133,8 @@ It holds this page against its tables. Its last line is `count: PASS`. `--papers
 
 ```sh
 python3 -m pip install -r build/requirements.txt
+python3 -IB build/draw_card__v2.py
 python3 -IB build/draw_card.py
 ```
 
-It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. The two bills stand on one scale, 2,740 dots for 367 days, and the program refuses if one of the days isn't in [the_days.tsv](tables/the_days.tsv). A quarter is dark when at least one of its reports in [the_reports.tsv](tables/the_reports.tsv) has the subject. The lower row says DNA or biology and not the bill, because the bill only came in January 2026. The print is the whole sentence as a browser shows the saved page. The yellow is ours, the underlined words are the essay's own links. The `.json` beside the print has its source, its hash and its place.
+The first program draws the card above, the second one the older card. Each checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws its card and compares it with the one in this folder. The last line is `card: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. The two bills stand on one scale, 2,740 dots for 367 days, and the program refuses if one of the days isn't in [the_days.tsv](tables/the_days.tsv). A quarter is dark when at least one of its reports in [the_reports.tsv](tables/the_reports.tsv) has the subject. The lower row says DNA or biology and not the bill, because the bill only came in January 2026. The print is the whole sentence as a browser shows the saved page. The yellow is ours, the underlined words are the essay's own links. The `.json` beside the print has its source, its hash and its place.
