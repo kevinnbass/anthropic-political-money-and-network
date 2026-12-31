@@ -18,12 +18,14 @@ The group isn't Anthropic. 27 people paid $140,000 into its PAC, and nine of the
 
 ## Who got it
 
-| Who | What matters | From these people | Gifts | People | Days | Everybody else, same days |
+| Who | What matters | From these people | Gifts | People | First and last day | Everybody else, on the days of these gifts |
 | --- | --- | ---: | ---: | ---: | --- | --- |
-| Don Beyer | author of the bill | $65,000 | 12 | 12 | August 15, 2025 to June 1, 2026 | 31 people, $35,315 |
-| Celeste Maloy | author of the bill | $74,500 | 22 | 21 | June 10 to October 5, 2026 | 16 people, $22,500 |
-| Sara Jacobs's PAC | author, passed on to 83 Democrats | $830,000 | 4 | 4 | November 13 to November 16, 2026 | 0 people, $0 |
+| Don Beyer | author of the bill | $65,000 | 12 | 12 | August 15, 2025 to June 1, 2026 | on 11 days: 31 people, $35,315 |
+| Celeste Maloy | author of the bill | $74,500 | 22 | 21 | June 10 to October 5, 2026 | on 5 days: 9 people, $15,000 |
+| Sara Jacobs's PAC | author, passed on to 83 Democrats | $830,000 | 4 | 4 | November 13 to November 16, 2026 | nobody |
 | AI Policy Network's PAC | its group praised the bill | $60,000 | 12 | 12 | December 11, 2025 to August 18, 2026 | not counted |
+
+The last column counts only the days on which these people gave. In the whole time from the first to the last day, many more gave: at least 518 others gave Beyer $789,470, and 57 others gave Maloy $64,990, by the campaigns' own reports.
 
 ## Where they work
 

@@ -279,6 +279,7 @@ def load(folder):
         why.append('gifts.tsv has no gift')
     for r in rows:
         s = sum(v for n, _, _, v in G if n == r['row'])
+        r['days'] = len({d for n, d, _, _ in G if n == r['row']})
         if r['total'] is not None and abs(s - r['total']) > .004:
             why.append(f'{r["row"]}: rows.tsv says {money(r["total"])}, the dots add up to {money(s)}')
     for l in P:
@@ -716,7 +717,7 @@ def row_name(q):
 def others_text(q):
     if q['others'] == (0, 0):
         return 'no other giver listed in these days'
-    return f'others, same days: {q["others"][0]:,} {"person" if q["others"][0] == 1 else "people"}, {money(q["others"][1])}' if q['others'] else ''
+    return f'others on {"that day" if q["days"] == 1 else "these %d days" % q["days"]}: {q["others"][0]:,} {"person" if q["others"][0] == 1 else "people"}, {money(q["others"][1])}' if q['others'] else ''
 
 
 def draw_left(S, D, tops_, H, t):

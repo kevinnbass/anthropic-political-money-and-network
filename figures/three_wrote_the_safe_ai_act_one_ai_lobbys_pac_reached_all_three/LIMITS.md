@@ -8,6 +8,7 @@
 - One person's $7,000 to Beyer of July 2025 was paid back and given again. It is counted once.
 - The bill is a discussion draft without a number.
 - The map puts many days into one block. Every gift has its day in the table.
+- "Others on these days" counts only the days on which the people on the map gave: 11 days for Beyer, 5 for Maloy. From the first to the last of these days at least 518 others gave Beyer $789,470, and 57 others gave Maloy $64,990. Counted are people with a line of their own in the campaigns' reports.
 - If there was a public appeal to give to these three, it isn't on record here.
 - Person F lists Anthropic at Maloy and MIT at Beyer.
 - One more person gave Beyer $6,000 and Jacobs's PAC $1,000 in August 2025. No employer line ties that person to AI safety, so the map leaves it out.
