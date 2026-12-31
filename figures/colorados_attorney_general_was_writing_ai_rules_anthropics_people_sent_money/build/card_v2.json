@@ -1,0 +1,28 @@
+{
+ "title": "As Colorado's attorney general wrote AI rules, *Anthropic's people sent $23,400*",
+ "sub": "Phil Weiser was also running for governor. The office filed the draft rules on August 11, 2026.",
+ "bars": {
+  "head": "What people who list Anthropic as their employer gave Weiser's campaign since January 2025",
+  "rows": [
+   {
+    "name": "Until August 20, 2026",
+    "value": 500,
+    "label": "$500"
+   },
+   {
+    "name": "August 21 to September 3",
+    "value": 23400,
+    "label": "$23,400",
+    "red": true
+   },
+   {
+    "name": "September 4 to December 3",
+    "value": 0,
+    "label": "$0"
+   }
+  ]
+ },
+ "foot": [
+  "17 people gave the $23,400, one person the $500. Each gift is personal. Nothing here ties them to the rules, or says that anybody asked for them. The rules cover chatbots, and AI in decisions on people. The $23,400 is 9% of what individuals gave in those 14 days. Weiser was heavily favored to win, and at least 14 of the 17 gave to others, too. Source: Colorado's contribution files, December 2026."
+ ]
+}

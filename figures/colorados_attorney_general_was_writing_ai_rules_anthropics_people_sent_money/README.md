@@ -2,6 +2,12 @@
 
 ![17 people at Anthropic. One attorney general who was writing AI rules. One row a politician, one letter a person, one dot a gift, by day.](map/CARD.png)
 
+**A second card, one point only:**
+
+![As Colorado's attorney general wrote AI rules, Anthropic's people sent $23,400](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 **17 people at Anthropic. One attorney general who was writing AI rules.** The same 17 people, and where else they gave in the same two weeks. The letters are those of this page. [The map with every gift, its tables and its limits](map/README.md).
 
 ![A time line. Between two upright lines, August 11, when the draft rules were filed, and September 4, the last day for comments that count for the next draft, stand 17 dots, one for each gift, from August 21 to September 3, 2026. Before them one dot, after them none. Below: the marked sentence of the state’s notice, a ranking of employers, the Californians who gave in those two weeks, the share of the money, the law’s words on who enforces it, and what Weiser says about Big Tech.](CARD.png)

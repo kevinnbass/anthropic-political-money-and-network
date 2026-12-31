@@ -2,6 +2,12 @@
 
 ![43 politicians got waves of gifts. Two were asked for on LessWrong. Above, what was said in public on the forum LessWrong, below, 55 waves of gifts by month, one dot a wave.](CARD.png)
 
+**A second card, one point only:**
+
+![AI donors backed 43 politicians. Their forum asked for two of them](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The picture in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
 **The question:** who tells donors at Anthropic and in the AI safety world around it which politicians to give to?

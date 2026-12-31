@@ -2,6 +2,12 @@
 
 ![Who asked, and who answered, at the U.S.-China Commission's hearing on India of February 17, 2026. Mike Kuiken asks, vice chair of the commission, lines 9 to 11 of page 158 of the record, one sentence marked: how to think about open source AI. In orange beside the name: on Anthropic's advisory council, not in the record of the hearing. Tarun Chhabra answers, introduced as a fellow of the Hoover Institution, lines 5 to 7 of page 159, one sentence marked: the risks of using China's AI models. In orange: then Anthropic's head of national security, not in the record of the hearing. Below, the paragraph from page 685 of the commission's report, two sentences marked: who has to recuse, and that nobody did.](CARD.png)
 
+**A second card, one point only:**
+
+![An Anthropic official warned of China's AI. The hearing never named Anthropic.](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 On February 17, 2026 the U.S.-China Economic and Security Review Commission heard witnesses on India. Its vice chair, Mike Kuiken, asked about open AI models from China. Kuiken is on Anthropic's advisory council. Tarun Chhabra answered, who was Anthropic's head of national security then. Nobody in [the 173 pages of the transcript](https://www.uscc.gov/sites/default/files/2026-03/February_17_2026_Hearing_Transcript.pdf) says the word Anthropic. In November the commission asked Congress to restrict such models, and on page 685 of [its report](https://www.uscc.gov/sites/default/files/2026-11/2026_Annual_Report_to_Congress.pdf) it writes that no member stepped aside.
 
 - **The tables:** [the exchange](tables/the_exchange.tsv), [every passage quoted, with its page](tables/quotations.tsv), [the word counts](tables/word_counts.tsv).

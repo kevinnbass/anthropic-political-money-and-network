@@ -1,0 +1,18 @@
+{
+ "title": "Anthropic gives charities a worker and $10,000, *and prints their praise*",
+ "sub": "Claude Corps, Anthropic's program for charities. The first workers were due in October 2026.",
+ "passage": [
+  {
+   "label": "Anthropic's page of June 11, 2026: a food bank in Texas, one of 16 charities",
+   "text": "Claude Corps applies AI talent where it ==makes an immediate difference== [...]"
+  },
+  {
+   "label": "Another page of Anthropic's. The one with the praise has no word about the $10,000.",
+   "text": "Every host organization receives ==a one-time $10,000 Host Implementation Grant,== [...] to cover the operational and administrative costs of hosting"
+  }
+ ],
+ "foot": [
+  "No document here shows a payment for praise, or that the food bank has received the $10,000. It's the rule for every host. The page with the praise does say that Anthropic funds the program and that each worker gets $85,000 a year.",
+  "Both pages read on Dec. 30, 2026. Set in our type. The yellow is ours."
+ ]
+}

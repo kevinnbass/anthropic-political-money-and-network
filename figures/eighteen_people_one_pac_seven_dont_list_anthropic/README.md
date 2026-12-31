@@ -2,6 +2,12 @@
 
 ![18 people used one PAC. Seven don't list Anthropic. One row a politician, one letter a person, one dot a gift, by day.](CARD.png)
 
+**A second card, one point only:**
+
+![18 people put $396,500 into one Democratic PAC. Eleven list Anthropic.](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The picture in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
 In August 2026 eighteen people put $396,500 into one Democratic PAC, Zinc Collective. Eleven of them list Anthropic. The seven others list Google, Jane Street, Adobe, Trajectory Labs, Rethink Priorities and Coefficient Giving, or are listed as not employed.

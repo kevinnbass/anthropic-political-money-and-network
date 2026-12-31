@@ -2,6 +2,12 @@
 
 ![The same ten people, race after race. Four don't list Anthropic. One row a politician, one letter a person, one dot a gift, by day.](CARD.png)
 
+**A second card, one point only:**
+
+![The same ten people gave ten Democrats $533,500, race after race](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The picture in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
 From March 20 to September 7, 2026 the same ten people gave $533,500 to ten Democrats or their funds, one race after the other. Six of the ten list Anthropic. The four others list Google, the trading firm Jane Street, Trajectory Labs, a company that tests AI models, and no employer.

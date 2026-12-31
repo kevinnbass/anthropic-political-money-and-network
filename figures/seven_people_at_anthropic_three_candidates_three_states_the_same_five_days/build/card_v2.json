@@ -1,0 +1,29 @@
+{
+ "title": "Seven people at Anthropic backed *the same three candidates in five days*",
+ "sub": "David Siffert in New York, Amish Shah in Arizona, Will Dreher in Washington State. April 29 to May 3, 2026",
+ "bars": {
+  "head": "The most people from one employer who gave to the same three candidates in three states within five days",
+  "rows": [
+   {
+    "name": "Anthropic",
+    "value": 7,
+    "label": "7",
+    "red": true
+   },
+   {
+    "name": "Five others, Google among them",
+    "value": 3,
+    "label": "3 each"
+   },
+   {
+    "name": "The rest of 154,888 named employers",
+    "value": 2,
+    "label": "2 or fewer"
+   }
+  ]
+ },
+ "foot": [
+  "People who list no job do it often, up to 159 at once, and aren't in the bars. One donation page with all three names could explain the seven. The gifts are legal and the givers' own. Five more people who don't list Anthropic gave to all three, too.",
+  "Gifts of $500 and more in 2026, federal file and 17 states. We ran the test after we had seen the seven."
+ ]
+}

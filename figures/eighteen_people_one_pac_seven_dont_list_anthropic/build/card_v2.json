@@ -1,0 +1,54 @@
+{
+ "title": "18 people put $396,500 into one Democratic PAC. *Eleven list Anthropic.*",
+ "sub": "Zinc Collective, August 2026. In the 19 months before, its reports show no giver who lists Anthropic.",
+ "bars": {
+  "head": "Where the 18 people work, as the PAC's report prints it",
+  "rows": [
+   {
+    "name": "Anthropic",
+    "value": 11,
+    "label": "11",
+    "red": true
+   },
+   {
+    "name": "Google",
+    "value": 1,
+    "label": "1"
+   },
+   {
+    "name": "Adobe",
+    "value": 1,
+    "label": "1"
+   },
+   {
+    "name": "Jane Street",
+    "value": 1,
+    "label": "1"
+   },
+   {
+    "name": "Trajectory Labs",
+    "value": 1,
+    "label": "1"
+   },
+   {
+    "name": "Rethink Priorities",
+    "value": 1,
+    "label": "1"
+   },
+   {
+    "name": "Coefficient Giving",
+    "value": 1,
+    "label": "1"
+   },
+   {
+    "name": "Not employed",
+    "value": 1,
+    "label": "1"
+   }
+  ]
+ },
+ "foot": [
+  "It is their own money, not their employers', and it is legal. No report says who told them about this PAC, or that anybody did. One donation site could explain it.",
+  "Source: the PAC's report for August 2026 to the Federal Election Commission."
+ ]
+}

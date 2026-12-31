@@ -1,0 +1,26 @@
+{
+ "title": "Ed Markey wanted dark money banned. *Then $500,000 of it helped him*",
+ "sub": "The senator's own primary in Massachusetts, 2026. No filing says whose money it was.",
+ "passage": [
+  {
+   "label": "June 17, 2025: Markey and seven other senators, in a letter",
+   "text": "Super PAC money and ==dark money must be banned== from Democratic primaries."
+  },
+  {
+   "label": "Aug. 3, 2026: the biggest gift to the super PAC on his side, from a nonprofit that won't tell you whose money it was",
+   "crop": "crops_v2/sum.png",
+   "yellow": [
+    [
+     835,
+     160,
+     1158,
+     222
+    ]
+   ],
+   "says": "Amount of Each Receipt this Period ==500000.00=="
+  }
+ ],
+ "foot": [
+  "Markey can't take such money himself or steer the super PAC. The side of his opponent, Seth Moulton, had dark money first, and more money in all, $5.6 million against $2.2 million. In May both signed on to asking such groups for names. The letter is set in our type, the sum is cut out of the FEC report. The yellow is ours."
+ ]
+}

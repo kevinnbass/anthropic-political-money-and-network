@@ -2,6 +2,12 @@
 
 ![The title says, Senator Ed Markey said that dark money must be banned from Democratic primaries. Then $500,000 came in for his side in his own primary. No filing says whose money it was. Three days follow. June 17, 2025, Ed Markey and seven other senators, in a letter to the leaders of their party, say that Super PAC money and, marked in yellow, dark money must be banned from Democratic primaries. July 22, 2026, his campaign, in the middle of his own primary, has a headline on his opponent, Seth Moulton is quietly signaling the, marked in yellow, dark-money super PACs he claims to oppose. 12 days later, August 3, 2026, comes the biggest gift to the super PAC on his side, and its report to the election commission has, marked in yellow, Public First Action Inc. and 500000.00. Below is the way of the money. An empty yellow box with a question mark asks whose money it was, and says that no filing says. An arrow goes to Public First Action, a nonprofit that wants rules for AI, and an arrow with $500,000 goes on to the super PAC for Markey, which spent $2.2 million against Moulton. The small print says that Markey can't take such money himself or steer the super PAC, that Moulton's side had more, $5.6 million, that dark money was there first, $580,000 of it from one nonprofit in the end, that in May both signed on to asking such groups for names, and that Anthropic announced $20 million for Public First Action on February 12, 2026 and another $20 million on July 21, and says that its money can't be used to influence elections](CARD.png)
 
+**A second card, one point only:**
+
+![Ed Markey wanted dark money banned. Then $500,000 of it helped him](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 Dark money is money for elections that comes without the name of the person who gave it. Ed Markey is a Democratic senator from Massachusetts. In 2026 Congressman Seth Moulton ran against him in the primary, and Markey won.
 
 | Day | What | In the words of the paper |

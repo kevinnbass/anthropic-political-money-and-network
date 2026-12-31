@@ -2,6 +2,12 @@
 
 ![Title: Anthropic gives charities a worker and $10,000, and prints their praise. Left, a sentence of a Texas food bank cut out of Anthropic's page of June 11, 2026: Claude Corps applies AI talent where it makes an immediate difference. Below it, $85,000 a year for each worker, which that page says. Right, three sentences of Anthropic's page for charities that apply: every one receives a one-time $10,000 grant, each must be a customer, and Anthropic looks above all for genuine enthusiasm. A count: the page with the praise has "$10,000" 0 times and "customer" 0 times. Below, all 16 charities with words of theirs. The foot: the page says that Anthropic funds the program and links to the rules, the grant is for the costs of hosting, what the worker builds belongs to the charity, and no document here shows a payment for praise.](CARD.png)
 
+**A second card, one point only:**
+
+![Anthropic gives charities a worker and $10,000, and prints their praise](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
 Anthropic pays for a program called Claude Corps. It places a worker in a charity for a year. [The page that announced it](https://www.anthropic.com/news/claude-corps), on June 11, 2026, prints praise from 16 charities. It says that Anthropic funds the program and that each worker gets $85,000 a year. It doesn't say that every charity in the program gets a $10,000 grant, or that a charity has to be Anthropic's customer to get in.

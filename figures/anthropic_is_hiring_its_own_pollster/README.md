@@ -2,6 +2,12 @@
 
 ![Four sentences cut out of Anthropic's job ad "Policy Advocacy - Political Research", with yellow marks on "policy positions, messages, and campaigns", "will directly feed into high-visibility campaigns", "test core messages, policy proposals, and campaign themes" and "rapid-response polling". Beside them how often the ad says poll (13), message (7), campaign (7) and safe (3), the pay in this ad and in the one before it, and what Anthropic wrote in 2023 about sounding the alarm.](CARD.png)
 
+**A second card, one point only:**
+
+![Anthropic is hiring a pollster. The answers go straight into its campaigns](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
 [Anthropic's job ad](https://job-boards.greenhouse.io/anthropic/jobs/5435471008), posted on September 29, 2026 and open on December 30, is for somebody who polls. It pays $230,000 to $265,000 a year. The job is to find out how people, "from policymakers and third-party groups to the general public", respond to Anthropic's "policy positions, messages, and campaigns". The results "will directly feed into high-visibility campaigns".

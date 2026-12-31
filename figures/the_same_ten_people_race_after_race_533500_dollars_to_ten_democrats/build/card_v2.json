@@ -1,0 +1,73 @@
+{
+ "title": "*The same ten people* gave ten Democrats $533,500, race after race",
+ "sub": "March 20 to September 7, 2026. Six of the ten people list Anthropic as their employer, and four don't.",
+ "bars": {
+  "head": "How many of the ten people gave to each Democrat, and how much together",
+  "rows": [
+   {
+    "name": "Mallory McMorrow",
+    "value": 10,
+    "label": "10 people, $70,000",
+    "red": true
+   },
+   {
+    "name": "Peggy Flanagan",
+    "value": 10,
+    "label": "10 people, $64,000",
+    "red": true
+   },
+   {
+    "name": "Brad Lander",
+    "value": 10,
+    "label": "10 people, $38,500",
+    "red": true
+   },
+   {
+    "name": "Jon Ossoff's joint fund",
+    "value": 9,
+    "label": "9 people, $172,000",
+    "red": false
+   },
+   {
+    "name": "Eric Chung",
+    "value": 9,
+    "label": "9 people, $35,000",
+    "red": false
+   },
+   {
+    "name": "Josh Turek",
+    "value": 8,
+    "label": "8 people, $28,000",
+    "red": false
+   },
+   {
+    "name": "Zach Wahls",
+    "value": 6,
+    "label": "6 people, $42,000",
+    "red": false
+   },
+   {
+    "name": "Abdul El-Sayed",
+    "value": 6,
+    "label": "6 people, $42,000",
+    "red": false
+   },
+   {
+    "name": "Patrick Roath",
+    "value": 4,
+    "label": "4 people, $21,000",
+    "red": false
+   },
+   {
+    "name": "Angie Craig",
+    "value": 3,
+    "label": "3 people, $21,000",
+    "red": false
+   }
+  ]
+ },
+ "foot": [
+  "We chose these ten Democrats because this group had given to them. It's the people's own money, not their employers'. Ossoff's joint fund shares with other committees. Four campaigns paid $70,000 back. No report says who picked the names.",
+  "Source: reports to the Federal Election Commission."
+ ]
+}

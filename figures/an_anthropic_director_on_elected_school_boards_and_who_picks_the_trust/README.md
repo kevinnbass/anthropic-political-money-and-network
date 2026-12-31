@@ -2,6 +2,12 @@
 
 ![The title says, A co-founder of Netflix praised schools without an elected school board. Now he's on the board of Anthropic, picked by a trust that picks its own next members. Below it are four rows with their dates. March 2014, Reed Hastings on the schools of New Orleans, that they get better every year because they have stable governance, marked in yellow, they don't have an elected school board. May 2017, Los Angeles elects its school board, with three large numbers, $1 million from him to a committee of the charter schools a week before the vote, about $3 million that it spent on one of the two seats, and 965 votes that its candidate won by. May 2025, a trust picks him for the board of Anthropic. July 2026, Anthropic's own sentence that new trustees are, marked, selected by the existing ones, in consultation with the company. The small print has his reason, the millions of the unions in the same election, and that stockholders vote on three of Anthropic's seven seats](CARD.png)
 
+**A second card, one point only:**
+
+![Netflix's co-founder, now at Anthropic, praised schools without an elected board](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 | Day | What | In the words of the paper |
 |---|---|---|
 | March 4, 2014 | Reed Hastings to a conference of charter schools | ["they don't have an elected school board"](https://www.edweek.org/policy-politics/opinion-why-do-corporate-reformers-hate-democracy/2014/03) |
