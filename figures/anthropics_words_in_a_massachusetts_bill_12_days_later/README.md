@@ -61,8 +61,8 @@ What people who work at Anthropic gave to politicians in Massachusetts is on [an
 
 ## What speaks against a big reading
 
-1. **No paper found says who put the words into the bill.** Staff of a committee can take them from a public paper, and that is ordinary.
-2. **A third text is possible** that both took them from. We don’t have one, and none of the 13,378 texts is one. Anthropic’s own Responsible Scaling Policy, version 3.1 of April 2, 2026, already had the tester’s list in other words: is the information adequate, how rigorous is the analysis, does the reviewer disagree with a key claim, what was redacted.
+1. **Nothing here says who put the words into the bill.** Staff of a committee can take them from a public paper, and that is ordinary.
+2. **A third text is possible** that both took them from. None of the 13,378 texts is one. Anthropic’s own Responsible Scaling Policy, version 3.1 of April 2, 2026, already had the tester’s list in other words: is the information adequate, how rigorous is the analysis, does the reviewer disagree with a key claim, what was redacted.
 3. **Much of the chapter comes from elsewhere:** from S.2630 and from Illinois’s law.
 4. **The rules would bind Anthropic itself,** and cost it money. The bill asks for more than the framework: an outside test at least every 180 days. In places it asks for less: it lets the company pay its tester if no other money has been set up, and it has no power to block a model.
 5. **It isn’t law.**

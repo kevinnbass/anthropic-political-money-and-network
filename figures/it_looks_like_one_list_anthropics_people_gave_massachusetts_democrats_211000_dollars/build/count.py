@@ -193,7 +193,7 @@ def check(args):
     import draw_card
     import draw_list
     equal(page.splitlines()[0], '# ' + ' '.join(draw_card.title), 'headline')
-    require('It looks coordinated' in page and 'No record found says who made a list' in page, 'the conclusion and its limit')
+    require('It looks coordinated' in page and 'Nothing here says who made a list' in page, 'the conclusion and its limit')
     require(len((ROOT/'ALT.txt').read_text(encoding='utf-8')) < 1800 and limits.startswith('# What this page does not show\n'), 'ALT or limits')
     require('leading part in the rules | 20 | **12** |' in page and '| 146 | 3 |' in page and '55 gifts, $49,000' in page, 'the two shares and the newcomers on the page')
     for link in re.findall(r'\]\((?!https:)([^)#]+)[^)]*\)', page + limits):

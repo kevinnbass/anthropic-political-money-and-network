@@ -128,7 +128,7 @@ def draw():
         text(x, y+278, f'{n[k]:,}', serif(138), c)
         text(x, y+378, w, sans(84, 650 if k == '6' else 450), c if k == '6' else SECOND)
     rule(H-318)
-    text(L, H-200, "Their own money, not the employers'. We found no record of who chose.", sans(82, 650))
+    text(L, H-200, "Their own money, not the employers'. Who chose isn't on record here.", sans(82, 650))
     text(L, H-84, 'We picked these six after seeing the gifts. Source: FEC reports.', sans(82), MUTED)
     return im.resize((W, H), Image.LANCZOS)
 

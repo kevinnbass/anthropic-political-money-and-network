@@ -144,7 +144,7 @@ ok(len(AL)<1000 and Q[0]['words'] in flat(AL) and art.ALSO in AL and '232' in AL
 for state in C:
     ok(state in Y.split('<details>')[1].split('</details>')[0], 'state in description: ' + state)
 for x in ("\"Helped pass\" is Anthropic's own account.", "**Anthropic wasn't alone.**", "**Authorship remains unproved.**",
-          'We found no paper on Anthropic and that law, neither for nor against.', "**Connecticut's law does less.**",
+          'Anthropic\'s sentence doesn\'t say whether the company was for or against it.', "**Connecticut's law does less.**",
           '**No fifth state in this count.**'):
     ok(x in Y, 'a sentence of fairness: ' + x)
 for x in ('That Anthropic wrote a law.', 'That Anthropic had no part in Connecticut.', "That the revenue line was Anthropic's idea.", 'Every bill.'):

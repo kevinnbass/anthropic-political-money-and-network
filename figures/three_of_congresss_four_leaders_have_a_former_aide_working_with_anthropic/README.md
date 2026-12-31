@@ -48,7 +48,7 @@ A leader counts when a paper names the leader as the old boss: a lobbying report
 | Google | 0 | none | none |
 | Nvidia | 0 | none | none |
 
-By lobbyists alone Anthropic reaches one of the four, and OpenAI, Amazon and Meta reach two. We know of no council like Anthropic's at the other companies, but we didn't search all of them.
+By lobbyists alone Anthropic reaches one of the four, and OpenAI, Amazon and Meta reach two. The other companies may have councils like Anthropic's that aren't counted here.
 
 ## Tables, sources, limits
 

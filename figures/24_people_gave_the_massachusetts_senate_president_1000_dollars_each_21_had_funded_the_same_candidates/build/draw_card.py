@@ -141,7 +141,7 @@ def draw():
     t(L, y+470, f'January to July: {first} gifts, none from anybody who had given that much to one of the three', 66, 740, INK, width=xx-L-40)
     y = base+100
     d.line((L, y, RR, y), fill=INK, width=4)
-    t(L, y+66, 'The three campaigns, Rutinel with the joint fund: gifts after refunds, to November 23, 2026. No record found says who asked for these gifts. $1,000 is the most one person may give there in a year.', 46, 500, SEC, width=RR-L)
+    t(L, y+66, 'The three campaigns, Rutinel with the joint fund: gifts after refunds, to November 23, 2026. Nothing here says who asked for these gifts. $1,000 is the most one person may give there in a year.', 46, 500, SEC, width=RR-L)
     t(L, y+124, 'Ten of the 11 gifts of August 12 came from people at Anthropic, on another page. A deposit gathers about a week of card gifts. One of the 24 lists Anthropic.', 46, 500, SEC, width=RR-L)
     t(L, y+182, 'Sources   Massachusetts campaign finance office (OCPF), to December 28, 2026; Federal Election Commission; Massachusetts legislature.', 44, 450, MUTE, width=RR-L)
     return im.crop((0, 0, W, int(y+222)))

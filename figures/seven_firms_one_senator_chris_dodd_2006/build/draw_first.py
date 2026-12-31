@@ -41,6 +41,6 @@ for f,q,h,hot in ys:
             cx=x0+cw*i+8+r+pit*(n%per); cy=q+h-34-r-pit*(n//per); d.ellipse((cx-r,cy-r,cx+r,cy+r),fill=RUST if hot else NEW)
 d.line((L,y,RR,y),fill=INK,width=5)
 o={r['what']:r['count'] for r in rows('the_two_periods.tsv')}; T=[int(o[k]) for k in('people','dollars','people_2003_04','dollars_2003_04')]
-for s,z,w,c in((f'{T[0]} people from seven firms, ${T[1]:,}, in eight weeks.',112,720,INK),(f'In all of 2003 and 2004 it was {T[2]} people and ${T[3]:,}.',96,560,INK),('The AIG email: "Senator Dodd has asked us for our support."',96,640,RUST),('Who asked at the other six, no record found says. Dodd was about to run for president.',84,500,SEC),('Sources: FEC files 2003 to 2006, by employer; Washington Times, March 30, 2009.',78,480,MUTE)):
+for s,z,w,c in((f'{T[0]} people from seven firms, ${T[1]:,}, in eight weeks.',112,720,INK),(f'In all of 2003 and 2004 it was {T[2]} people and ${T[3]:,}.',96,560,INK),('The AIG email: "Senator Dodd has asked us for our support."',96,640,RUST),('Nothing here says who asked at the other six. Dodd was about to run for president.',84,500,SEC),('Sources: FEC files 2003 to 2006, by employer; Washington Times, March 30, 2009.',78,480,MUTE)):
     y+=z+38; t(L,y,s,z,w,c)
 save(y+60)

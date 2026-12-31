@@ -162,7 +162,7 @@ def draw():
         zz += 52
     y = max(yy, zz)-6
     d.line((L, y, RR, y), fill=INK, width=4)
-    t(L, y+64, 'No paper found says who asked the seven, or if anybody did. We came to the three politicians through these gifts. Cotton with joint funds. E’s gift of July 4 went there.', 46, 500, SEC, width=RR-L)
+    t(L, y+64, 'Nothing here says who asked the seven, or that anybody did. We came to the three politicians through these gifts. Cotton with joint funds. E’s gift of July 4 went there.', 46, 500, SEC, width=RR-L)
     t(L, y+124, 'Sources   Federal Election Commission, reports to November 23, 2026; Tennessee Registry of Election Finance, gifts to October 24, 2026; Public First Action.', 44, 450, MUTE, width=RR-L)
     return im.crop((0, 0, W, int(y+164)))
 

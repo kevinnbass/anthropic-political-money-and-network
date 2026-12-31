@@ -15,7 +15,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 from evidence import ROOT,T,BILL,DETAIL,amount,at_company,digest,dt,extract,require,rows,table
 
 INDEX='2ee04022b2f7f9a25f623874fe024ee97b3c7e61cd3dadd9e739eb6fdfd3c878'
-REVIEW={'README.md':'b4b6706fb5bcc5d7e9b5b7ee2457939b724a9f7edeb9b8e5f84b93a3ba17c7d8',
+REVIEW={'README.md':'1a2310d2a39e0b981c43bdfa7ac90c2463c5580ce15be73d7e81acdc0b7daf5b',
         'LIMITS.md':'081126cddeeb5305e56d72c4423a672cec804c9902bb6e43446fe7177145327e',
         'ALT.txt':'9aa9f1b59eb23e7bad6006e6b98963caf25b551ff79ecf1e54476442bedcc658'}
 START,END=dt('2025-01-01'),dt('2026-11-23')

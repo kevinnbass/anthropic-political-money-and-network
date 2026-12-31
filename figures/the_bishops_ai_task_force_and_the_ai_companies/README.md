@@ -61,9 +61,9 @@ The names were announced on [October 16, 2026](https://www.catholic.edu/all-stor
 
 ## What comes next
 
-In November the bishops were reported to be "launching a nationwide lobbying campaign to press for stricter artificial intelligence regulations", in Washington and in the state capitals. Bishop Cantú: "We’re thinking about a possible strategy to create a groundswell" ([Archynewsy](https://www.archynewsy.com/us-catholic-bishops-plan-nationwide-lobbying-push-for-ai-regulation/), after an interview by POLITICO, whose own page is closed to programs like us)
+In November the bishops were reported to be "launching a nationwide lobbying campaign to press for stricter artificial intelligence regulations", in Washington and in the state capitals. Bishop Cantú: "We’re thinking about a possible strategy to create a groundswell" ([Archynewsy](https://www.archynewsy.com/us-catholic-bishops-plan-nationwide-lobbying-push-for-ai-regulation/), after an interview by POLITICO)
 
-Anthropic has a bill of its own for rules on AI, a draft of 37 pages. We have [a page of its own](https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/what_the_37_pages_of_anthropics_own_ai_bill_say) on it. We found no word of the bishops about that bill.
+Anthropic has a bill of its own for rules on AI, a draft of 37 pages. We have [a page of its own](https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/what_the_37_pages_of_anthropics_own_ai_bill_say) on it. This page doesn't say that the bishops back it.
 
 - **The tables:** [the eleven](tables/the_eleven.tsv), [the days](tables/the_days.tsv), [every quotation](tables/quotations.tsv).
 - **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256.

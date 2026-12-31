@@ -12,7 +12,7 @@ KICK = "THE WEEK BEFORE ANTHROPIC'S ANSWER WAS DUE"
 HEAD = ('Casar wanted Anthropic investigated.', 'Eight of its people maxed out to Casar.')
 SUB = '$3,500 each, the most the law allows for one election, August 17 to 23, 2026.'
 DAYS = (('Aug. 10', 'Rep. Greg Casar writes to Anthropic: "a full investigation"'), ('Aug. 21', 'eleven gifts of $3,500 start coming in, one after the other'), ('Aug. 24', "Anthropic's answer is due"), ('Sept. 3', 'Casar and Bernie Sanders announce a bill that would ban superintelligence'))
-FOOT = ("What is fair: it's their own money, and it's legal. A company can't give to a campaign. No paper that we have says that anybody was asked to give or knew of the bill. Nine of the 14 gave to Daniel Biss of Illinois "
+FOOT = ("What is fair: it's their own money, and it's legal. A company can't give to a campaign. Nothing here says that anybody was asked to give or knew of the bill. Nine of the 14 gave to Daniel Biss of Illinois "
         "just before. On Sept. 2 Casar wrote to Anthropic again: \"Your response was insufficient.\" OpenAI got a letter, too. AI safety world: people who have worked at Anthropic or one of the field's groups, or paid one of its PACs. "
         "An hour: by the numbers that ActBlue gives its gifts, at that day's average pace.")
 SOURCES = "Sources: Casar's report 2022695 and ActBlue's report 2034271 to the Federal Election Commission; the letters of Aug. 10, 2026; Sanders, Sept. 3, 2026."

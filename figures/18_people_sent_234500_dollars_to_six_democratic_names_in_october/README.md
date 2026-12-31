@@ -41,7 +41,7 @@ The employer on each person's latest gifts. What every single gift prints stands
 
 - **Five people, one order.** Five of the 18 gave to two or more of Shaheen, Luján, Raskin and Ansari on one day. By the running numbers in ActBlue's report all five did it in [the same order](tables/the_order_of_the_four.tsv). Two of them gave to all four, one to three and two to two.
 - **The New Hampshire party:** eight people gave $10,000 each on October 15 to 17. 43 other people gave $1,930 in those days.
-- **Clyburn:** nine of the 18 gave $30,000 on October 16 to 18, and 52 others gave $4,312. In the federal file from January 2025 on we found no earlier gift of $500 or more to Clyburn's campaign from anybody who lists one of these employers.
+- **Clyburn:** nine of the 18 gave $30,000 on October 16 to 18, and 52 others gave $4,312. The federal file from January 2025 on has no earlier gift of $500 or more to Clyburn's campaign from anybody who lists one of these employers.
 - **One person, A, who lists Anthropic, gave to all six.**
 - **Outside the 18 one person gave $1,000 or more to two of the six**, and nobody to three, in the campaigns' own reports for those twelve days.
 

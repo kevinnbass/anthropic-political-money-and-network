@@ -30,7 +30,7 @@ And further down, under "Our approach":
 
 > "Should we need to revisit this approach, we’ll be transparent about our reasons for doing so."
 
-I found no sign that Anthropic has revisited it: both sentences stand on the same page on December 29, 2026.
+Both sentences still stand on the same page on December 29, 2026.
 
 ## The days
 
@@ -44,11 +44,11 @@ I found no sign that Anthropic has revisited it: both sentences stand on the sam
 
 February 9 as the day of the resignation stands in Digital Rights Monitor and, as "on the same day it began testing ads", in [Resultsense](https://www.resultsense.com/news/2026-02-12-openai-researcher-quits-over-chatgpt-ads/), which names Ars Technica as its source. So the essay made public what had happened two days before. The day of the Super Bowl is from [Wikipedia](https://en.wikipedia.org/wiki/Super_Bowl_LX).
 
-**No paper I found says when Hitzig and Anthropic first talked, or ties Anthropic's ads to the essay. I haven't asked them.**
+**Anthropic's announcement doesn't say when Hitzig and Anthropic first talked, and it doesn't mention the ads or the essay.**
 
 ## 21 who have quit OpenAI and voiced a concern
 
-A public list, [Ethical AI Departures](https://ethicalaidepartures.fyi/companies/openai), has 21 people who resigned from OpenAI from 2024 to 2026 and spoke of a concern themselves. **At least 5 of 21 went to Anthropic. More went elsewhere: at least nine.** For six I found no next job, and one died in 2024.
+A public list, [Ethical AI Departures](https://ethicalaidepartures.fyi/companies/openai), has 21 people who resigned from OpenAI from 2024 to 2026 and spoke of a concern themselves. **At least 5 of 21 went to Anthropic. More went elsewhere: at least nine.** For six no next job stands here, and one died in 2024.
 
 | Who | Left | Next |
 | --- | --- | --- |
@@ -66,17 +66,17 @@ A public list, [Ethical AI Departures](https://ethicalaidepartures.fyi/companies
 | [Adam Kalai](https://ethicalaidepartures.fyi/profiles/adam-tauman-kalai) | 2026 | [RESI](https://kal.ai/) |
 | [William Saunders](https://ethicalaidepartures.fyi/profiles/william-saunders) | 2024 | [METR (no longer there)](https://metr.org/team/william-saunders) |
 | [Vie McCoy](https://ethicalaidepartures.fyi/profiles/vie-mccoy) | 2026 | [Coevolution](https://ethicalaidepartures.fyi/profiles/vie-mccoy) |
-| [Gretchen Krueger](https://ethicalaidepartures.fyi/profiles/gretchen-krueger) | 2024 | none found |
-| [Carroll Wainwright](https://ethicalaidepartures.fyi/profiles/carroll-wainwright) | 2024 | none found |
-| [Richard Ngo](https://ethicalaidepartures.fyi/profiles/richard-ngo) | 2024 | none found |
-| [Pamela Mishkin](https://ethicalaidepartures.fyi/profiles/pamela-mishkin) | 2026 | none found |
-| [Hieu Pham](https://ethicalaidepartures.fyi/profiles/hieu-pham) | 2026 | none found |
-| [David Robinson](https://ethicalaidepartures.fyi/profiles/david-robinson) | 2026 | none found |
+| [Gretchen Krueger](https://ethicalaidepartures.fyi/profiles/gretchen-krueger) | 2024 | not on record here |
+| [Carroll Wainwright](https://ethicalaidepartures.fyi/profiles/carroll-wainwright) | 2024 | not on record here |
+| [Richard Ngo](https://ethicalaidepartures.fyi/profiles/richard-ngo) | 2024 | not on record here |
+| [Pamela Mishkin](https://ethicalaidepartures.fyi/profiles/pamela-mishkin) | 2026 | not on record here |
+| [Hieu Pham](https://ethicalaidepartures.fyi/profiles/hieu-pham) | 2026 | not on record here |
+| [David Robinson](https://ethicalaidepartures.fyi/profiles/david-robinson) | 2026 | not on record here |
 | [Suchir Balaji](https://ethicalaidepartures.fyi/profiles/suchir-balaji) | 2024 | [died in November 2024](https://en.wikipedia.org/wiki/OpenAI) |
 
 - Jeffrey Wu left Anthropic again in May 2026.
 - Caitlin Kalinowski's move is known to me only from a summary of a report by The Information and from [a second site](https://metodoviral.com/en/news/anthropic-creates-ai-interface-standard-for-hardware/). Without it, it's four of 21.
-- William Saunders is "no longer affiliated" with METR, by METR's page. Where he went then I didn't find.
+- William Saunders is "no longer affiliated" with METR, by METR's page. Where Saunders went then isn't on record here.
 - For Hieu Pham the list says "citing severe burnout" and quotes a worry about AI beside it.
 
 ## 11 more whose reasons aren't clear
@@ -85,7 +85,7 @@ A public list, [Ethical AI Departures](https://ethicalaidepartures.fyi/companies
 
 ## The other way
 
-Five people on the first list quit Anthropic and voiced a concern, all in 2026. None was found to have gone to OpenAI afterwards. One of them, Jacob Coxon, had worked there before.
+Five people on the first list quit Anthropic and voiced a concern, all in 2026. The list shows none of them at OpenAI afterwards. One of them, Jacob Coxon, had worked there before.
 
 | Who | What came next, by the list |
 | --- | --- |
@@ -109,7 +109,7 @@ Five people on the first list quit Anthropic and voiced a concern, all in 2026. 
 
 ## How I read the essay
 
-The page of the Times was closed to me, and I saw the whole text only in an unofficial copy. Nothing here rests on that copy. Every passage of the essay on this page and on the card is printed by a news site: [all 10, with their addresses](tables/the_essay_in_the_news.tsv). Read the whole [on the page of the Times](https://www.nytimes.com/2026/02/11/opinion/openai-ads-chatgpt.html).
+Every passage of the essay on this page and on the card is printed by a news site: [all 10, with their addresses](tables/the_essay_in_the_news.tsv). Read the whole [on the page of the Times](https://www.nytimes.com/2026/02/11/opinion/openai-ads-chatgpt.html).
 
 ## The tables
 

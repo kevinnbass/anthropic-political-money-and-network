@@ -148,7 +148,7 @@ class Page:
                 self.plotted.append((s,b['bill'],st))
             if top and i<len(L)-1: self.rule(y+63)
             if s==OTHER:
-                self.text(880,y+14,f'No paper found on {A}’s role.',59,520,SECOND)
+                self.text(880,y+14,f'{A}’s sentence doesn’t name it.',59,520,SECOND)
                 self.rule(y+57)
         self.history()
     def history(self):

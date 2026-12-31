@@ -2,7 +2,7 @@
 
 **That Anthropic wrote the bill** or gave anybody its words. The two papers show the same words, and which came first. They don’t show the way between them.
 
-**Who put them in.** The committee knows. No paper that we found says it.
+**Who put them in.** The committee knows. The bill doesn’t say it.
 
 **That a gift had to do with it.** People who work at Anthropic gave to the lawmakers who handled the bill from August on, after it came out. No paper ties the two together.
 

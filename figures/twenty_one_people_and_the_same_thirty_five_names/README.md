@@ -58,7 +58,7 @@ Of the 35, 28 are politicians, five are PACs and two are Democratic parties. All
 | New Hampshire Democrats | state party | Democrat | 10 | 10 | $100,000 | 8, Oct. 15 to 17, 2026 | none found |
 | Ben Ray Luján | Senator, New Mexico | Democrat | 11 | 14 | $61,000 | 8, Oct. 20 to 22, 2026 | none found |
 
-"None found" means in the places we could search. The Effective Altruism Forum, X and private messages were closed to us.
+"None found" covers the places searched. The Effective Altruism Forum, X and private messages aren't among them.
 
 ## Three names, the same twelve people
 
@@ -109,7 +109,7 @@ In the main test every gift stays in its week and with its party, and only the g
 10. **They gave to many others, too.** Our first count has 1,739 gifts of the 21 since January 2025, $16.1 million to 424 receivers, 77 of them Republican. Tom Cotton got money from eight of the 21, more than any other Republican. The 35 are the names that at least ten of them share.
 11. **It is legal, and it is their own money.** The 13 who list Anthropic gave $2,132,329 of the $3,757,729. An employer line says where a person works, not who paid.
 
-I haven't found a record that says who chose the names.
+Nothing here says who chose the names, or that anybody did.
 
 ## The tables
 

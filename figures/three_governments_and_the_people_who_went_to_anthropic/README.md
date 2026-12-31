@@ -42,7 +42,7 @@ In January 2026 Cuéllar became [a trustee of Anthropic](https://www.anthropic.c
 
 ## Who had it before
 
-[Reuters](https://wmbdradio.com/2026/08/04/anthropic-names-global-affairs-chief-to-tackle-ai-policy-as-trump-tensions-persist/) wrote on the day of the hiring: "A 2025 study co-led by Cuéllar also informed the passage of SB 53". [Mission Local](https://missionlocal.org/2026/09/mariano-florentino-cuellar-supreme-court-carnegie-anthropic-ai/) wrote in September 2026: "The report shaped Wiener's weaker, compromise AI-safety law, SB 53". We found no story that has the panel of November 2024 with what became of the two.
+[Reuters](https://wmbdradio.com/2026/08/04/anthropic-names-global-affairs-chief-to-tackle-ai-policy-as-trump-tensions-persist/) wrote on the day of the hiring: "A 2025 study co-led by Cuéllar also informed the passage of SB 53". [Mission Local](https://missionlocal.org/2026/09/mariano-florentino-cuellar-supreme-court-carnegie-anthropic-ai/) wrote in September 2026: "The report shaped Wiener's weaker, compromise AI-safety law, SB 53". Other stories may have the panel of November 2024 with what became of the two.
 
 ## Check it
 

@@ -137,7 +137,7 @@ The same nine months at four companies:
 
 - **GOPAC.** Four gifts of $1,135,000 to this Republican group are printed under the name Anthropic, with a town in Florida. All of the company's other gifts to the national groups are printed with San Francisco. They are most likely the company's, and we left them out.
 - **The people who work there.** What they give is their own money.
-- **The company's federal PAC.** We didn't count what it gave.
+- **The company's federal PAC.** What it gave isn't in the sum.
 
 [Every line that we left out](tables/left_out.tsv).
 

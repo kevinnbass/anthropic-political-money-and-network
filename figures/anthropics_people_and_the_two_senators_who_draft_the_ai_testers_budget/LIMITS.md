@@ -3,7 +3,7 @@
 - **That a gift had to do with the budget.** We only show who gave, who sits where and what the reports say.
 - **That the two senators did something for the money.** The White House had asked for more than their draft gives.
 - **That the panel decides alone.** It has 17 members, the House writes its own bill, and both have to agree.
-- **That the office tests Anthropic more gently.** We found nothing like that.
+- **That the office tests Anthropic more gently.**
 - **That Anthropic gave to a senator.** Eight people who list it as their employer gave their own money.
 - **What the lobbyists said, or to whom.** The reports name the Senate, but no senator and no office.
 - **Who the givers are.** We leave the names out. They stand in the reports, by the line that the table names.

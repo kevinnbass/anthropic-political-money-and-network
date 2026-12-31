@@ -2,8 +2,8 @@
  "card": {
   "foot": [
    "Clark wasn’t against all rules. If AI keeps growing like this, Clark wrote in the same",
-   "newsletter, “it may be necessary to take significant regulatory actions.” We found",
-   "nothing where Clark asks for the power to block. Amodei wants limits on it, too, so that",
+   "newsletter, “it may be necessary to take significant regulatory actions.” Nothing",
+   "here shows Clark asking for the power to block. Amodei wants limits on it, too, so that",
    "it isn’t misused. CAISSI is a government office that tests AI models."
   ],
   "high": 2580,
@@ -93,19 +93,19 @@
    "box": [
     130,
     2303,
-    2810,
+    2781,
     2371
    ],
-   "text": "nothing where Clark asks for the power to block. Amodei wants limits on it, too, so that"
+   "text": "here shows Clark asking for the power to block. Amodei wants limits on it, too, so that"
   },
   {
    "box": [
     130,
     2210,
-    2630,
+    2575,
     2277
    ],
-   "text": "newsletter, “it may be necessary to take significant regulatory actions.” We found"
+   "text": "newsletter, “it may be necessary to take significant regulatory actions.” Nothing"
   },
   {
    "box": [

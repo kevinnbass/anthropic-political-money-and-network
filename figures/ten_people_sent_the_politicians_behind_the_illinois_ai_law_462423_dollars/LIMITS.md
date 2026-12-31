@@ -16,11 +16,11 @@ The file ends with receipts up to December 14, 2026. Reports for October to Dece
 
 ## What "tied to the law" means
 
-Seven of the nine stand on the bill's list of sponsors, six of them by the day of the vote. Cristina Castro was added on May 30, 2026, after both chambers had passed the bill. Don Harmon filed SB 315 on January 24, 2025. It was a one-line change to a loan law then, and the AI text came in May 2026 from Mary Edly-Allen. We found no paper with Harmon's own vote on it. The office of Attorney General Kwame Raoul signed in as "Proponent" on May 13, and [section 25](https://github.com/kevinnbass/nvidia-doj-letter-network/blob/main/figures/SM1-illinois-ai-safety-act-and-anthropics-money-in-illinois-politics/pages/ilga_public_act_104_0538_pdf_page_22.pdf) lets only the Attorney General sue for the law's penalties.
+Seven of the nine stand on the bill's list of sponsors, six of them by the day of the vote. Cristina Castro was added on May 30, 2026, after both chambers had passed the bill. Don Harmon filed SB 315 on January 24, 2025. It was a one-line change to a loan law then, and the AI text came in May 2026 from Mary Edly-Allen. Harmon's own vote on it isn't on record here. The office of Attorney General Kwame Raoul signed in as "Proponent" on May 13, and [section 25](https://github.com/kevinnbass/nvidia-doj-letter-network/blob/main/figures/SM1-illinois-ai-safety-act-and-anthropics-money-in-illinois-politics/pages/ilga_public_act_104_0538_pdf_page_22.pdf) lets only the Attorney General sue for the law's penalties.
 
 ## What the days show
 
-A day is the day on which the campaign says it received the gift. Every gift came after the governor's signature. No paper found reports a request, a promise or a talk about the gifts, or ties one of them to the law.
+A day is the day on which the campaign says it received the gift. Every gift came after the governor's signature. Nothing here reports a request, a promise or a talk about the gifts, or ties one of them to the law.
 
 ## What the fundraising entries show
 

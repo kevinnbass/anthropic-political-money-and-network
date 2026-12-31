@@ -37,7 +37,7 @@ Before there was a bill, the exemption was handed in twice as an amendment to th
 | When there is no exemption | if one of the two "determines that the non-Federal entities are not acting in good faith or are otherwise unreasonably engaging in anticompetitive acts" | if the Attorney General "determines" it, the same words | these words are gone. In the government's own lawsuit there is none if the companies "do not satisfy the burden of proof" or if the Attorney General "demonstrates that, notwithstanding the covered artificial intelligence security purpose, the actions are reasonably likely to result in an overall increase in covered artificial intelligence security risks" |
 | The public | "withheld, without discretion, from the public" | the same words | the same words |
 
-- **Between June 23 and July 13** nothing else changed but the names. The Federal Trade Commission went out everywhere. No paper that we have says why, or who asked for it.
+- **Between June 23 and July 13** nothing else changed but the names. The Federal Trade Commission went out everywhere. The status file of the Senate's defense bill doesn't say why, or who asked for it.
 - **What fell out in the bill,** with nothing in its place: "unreasonably engaging in anticompetitive acts".
 - **Three changes go the other way.** In the bill's list of dangers "national economic security" is gone, "a reasonable risk" became "a substantial risk", and the government has a new reason to stop a deal, when it makes the danger bigger.
 - **The same in all three:** the companies have to prove their case, and only a court can stop the deal itself.

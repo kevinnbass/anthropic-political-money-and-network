@@ -126,7 +126,7 @@
   ],
   "foot": [
    "The trust helps to choose Anthropic’s board. Christiano gave up the seat when he took",
-   "the job. We found no paper on whether the government knew of it, and none on why",
+   "the job. Whether the government knew of it isn’t on record here, nor is why",
    "the sentence is gone. Three others’ reasons went, too. One is still there, for a trustee",
    "who left to join Anthropic itself. Christiano’s office tested Claude and OpenAI’s o1."
   ],
@@ -192,10 +192,10 @@
    "box": [
     130,
     2310,
-    2748,
+    2445,
     2377
    ],
-   "text": "the job. We found no paper on whether the government knew of it, and none on why"
+   "text": "the job. Whether the government knew of it isn’t on record here, nor is why"
   },
   {
    "box": [

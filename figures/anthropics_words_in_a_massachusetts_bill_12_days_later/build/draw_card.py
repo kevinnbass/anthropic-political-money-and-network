@@ -111,7 +111,7 @@ def draw():
         t(x2+260, yy, s, 52, 500, width=RR-x2-260)
     y += 480
     d.line((L, y, RR, y), fill=INK, width=4)
-    for s, wt, c in (('No paper found says who put the words into the bill. Anthropic’s paper is public and asks policymakers to tailor it, and a third text that both took them from is possible.', 480, SEC),
+    for s, wt, c in (('Nothing here says who put the words into the bill. Anthropic’s paper is public and asks policymakers to tailor it, and a third text that both took them from is possible.', 480, SEC),
                      ('The rules would bind Anthropic, too. New: six words or more, in no older text. 7 older passages are in both, too, from California’s law of 2025. The bill isn’t law. The marks are ours.', 480, SEC),
                      ('Sources   Anthropic, Advanced AI Framework; malegislature.gov, H.5527, S.2630, S.3228; Missouri HB 539; Boston Globe, June 26, 2026.', 450, MUTE)):
         y += 66

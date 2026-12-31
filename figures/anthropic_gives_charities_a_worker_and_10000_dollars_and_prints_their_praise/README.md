@@ -88,9 +88,9 @@ A charity can have up to four workers. Four salaries of $85,000 are $340,000 a y
 3. **The charities choose the work themselves.** "You define the project", the page for charities says.
 4. **The praise came before the workers and the grant.** It was printed on June 11, 2026, and the first workers were due on October 19.
 5. **The grant has a purpose.** It is there "to cover the operational and administrative costs of hosting", such as a laptop. A nonprofit called Social Finance administers it.
-6. **We show a rule, not a payment.** The page says that every host gets the grant, and Anthropic calls the 16 "our hosts". We have no document on a payment to one of the 16.
+6. **We show a rule, not a payment.** The page says that every host gets the grant, and Anthropic calls the 16 "our hosts". Whether one of the 16 has received it isn't on record here.
 7. **The $10,000 was no secret.** [The NonProfit Times](https://thenonprofittimes.com/npt_articles/anthropic-launches-claude-corps-with-150m-pledge/) reported it on June 15, 2026.
-8. **Enthusiasm isn't the only test.** Anthropic also looks at place, field, a clear plan and readiness for AI. And the 16 were on the page on the day when applications opened, so we don't know how they were chosen.
+8. **Enthusiasm isn't the only test.** Anthropic also looks at place, field, a clear plan and readiness for AI. And the 16 were on the page on the day when applications opened. How they were chosen isn't on record here.
 9. **The worker may stay.** Anthropic encourages the charities to hire their workers after the year.
 10. **The job ad is half a year younger.** [Anthropic's ad](https://job-boards.greenhouse.io/anthropic/jobs/5499471008) for somebody to find "credible third-party voices" is of December 4, 2026. Nothing ties the 16 charities to it.
 

@@ -8,7 +8,7 @@ People from Anthropic and the AI safety world, gifts to Banks's campaign and joi
 
 **From April 9 to 23, nine people sent $59,500 straight to Banks for Senate.** Five people at Anthropic accounted for $31,500. On April 30, a week after the last gift, Senator Jim Banks introduced [S. 4456, the AI OVERWATCH Act](https://www.govinfo.gov/content/pkg/BILLS-119s4456is/html/BILLS-119s4456is.htm).
 
-Elizabeth Warren and Jim Banks had [announced the plan on February 10](https://fgsglobal.com/insights/newsletters/ai-policy-newsletter/ai-policy-newsletter-february-13-2026), nearly two months before the first April gift. The [first GAIN AI filing](https://www.govinfo.gov/content/pkg/CREC-2025-08-01/html/CREC-2025-08-01-pt1-PgS5293-2.htm) also came before the August gifts. No paper found says that anybody asked for the money or links a gift to a bill.
+Elizabeth Warren and Jim Banks had [announced the plan on February 10](https://fgsglobal.com/insights/newsletters/ai-policy-newsletter/ai-policy-newsletter-february-13-2026), nearly two months before the first April gift. The [first GAIN AI filing](https://www.govinfo.gov/content/pkg/CREC-2025-08-01/html/CREC-2025-08-01-pt1-PgS5293-2.htm) also came before the August gifts. Nothing here says that anybody asked for the money, or links a gift to a bill.
 
 ## 1. Nearly nine of ten dollars came in three short stretches
 

@@ -2,11 +2,11 @@
 
 **That the tax bill came out of the interview.** No paper says so. The interview has "perhaps 3%" of revenue in May 2025, the bill has 3 percent of revenue in August 2026. The page puts them in the order of time.
 
-**That the jobs warning or the tax idea began in this interview.** We didn't look for an earlier day of either. Economists have written about taxes on tokens, too.
+**That the jobs warning or the tax idea began in this interview.** Either may be older. Economists have written about taxes on tokens, too.
 
 **That every one of the 15 goes back to this one interview.** McClellan, Crane, the Sanders report and Warren's letter (footnote 15) point to it. The two data center bills quote the essay of January 2026, which repeats the forecast. Others give no source. Hawley has "One CEO" for the half and then "experts" for the unemployment, without a name.
 
-**How often the forecast was used.** 15 is a floor. X and TV weren't searched. Sam Liccardo's release has the forecast, too, but sets itself against it, so it isn't counted.
+**How often the forecast was used.** 15 is a floor. X and TV aren't covered here. Sam Liccardo's release has the forecast, too, but sets itself against it, so it isn't counted.
 
 **That those who used it believe it.** Crane was retelling an article. The two bills list it among warnings.
 

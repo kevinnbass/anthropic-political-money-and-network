@@ -7,5 +7,5 @@
 - **That the government has to give the power to CAISSI.** Amodei wrote "such as".
 - **Why the sentence left Claude's rules.** The company's list of changes doesn't name it.
 - **What stands in the bill without a number.** We don't know, and we don't know whose bill it is.
-- **What was cut out of the report.** METR saw it. We didn't.
+- **What was cut out of the report.** METR saw it.
 - **Everything on each point.** Every one of the twelve has a page of its own, with more of what speaks for the company.

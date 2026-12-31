@@ -53,7 +53,7 @@ Sam Altman, the CEO of OpenAI, wrote on the day of the essay: "I agree with Dari
 | December 11, 2026 | [GPT-6.3 Astra](https://en.wikipedia.org/wiki/GPT-6.3) |
 | December 21, 2026 | [GPT-Ada](https://github.blog/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/) |
 
-OpenAI's own site is closed to programs like us, so these days are from Wikipedia and GitHub. These are names. We can't say which of them are the same model underneath, as with Fable and Mythos. Some of them came as previews for few customers at first, GPT-Ada, too. Models only for cybersecurity, biology or writing code aren't in this table. With them there are more in both stretches, and still more after the essay than before it.
+These days are from Wikipedia and GitHub, not from OpenAI's own site. These are names. We can't say which of them are the same model underneath, as with Fable and Mythos. Some of them came as previews for few customers at first, GPT-Ada, too. Models only for cybersecurity, biology or writing code aren't in this table. With them there are more in both stretches, and still more after the essay than before it.
 
 - **The tables:** [all launches of Anthropic since June 2024](tables/launches.tsv), [OpenAI](tables/openai.tsv), [every quotation](tables/quotations.tsv).
 - **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256.

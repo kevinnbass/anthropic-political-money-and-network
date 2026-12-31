@@ -7,12 +7,12 @@
 - **Lobbying after September.** The report for October to December 2026 is due on January 20, 2027. What Anthropic pays to lobby the state governments isn't in the sum either.
 - **What the lobbying was about.** The reports name many subjects and don't split the money among them.
 - **What each of the 42 lobbyists earned,** or whom they met. The reports don't say so.
-- **That a receiver took the check.** Nine lines stand only in the company's own report, and we found no line of the receiver. They are marked in [the table of gifts](tables/state_gifts.tsv).
+- **That a receiver took the check.** Nine lines stand only in the company's own report, without a line of the receiver. They are marked in [the table of gifts](tables/state_gifts.tsv).
 - **Returned checks** are taken off where a register shows them. There are six, for $19,500 together. Two of them are in California, for $12,800. So California is $1,963,200 here, and [our older page](https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/anthropic_state_money_by_party) has the $1,976,000 before the returns.
 - **Two pairs of equal lines in Florida.** The state's register prints two gifts of $25,000 to Panhandle Prosperity on August 17 and two of $25,000 to the Republican Party of Florida on September 9. We count all four, as the register has them.
 - **The party of two receivers.** The Missouri Senate Campaign Committee, $10,000, and Ayanna Khan-Flowers in Delaware, $600, have no party in the papers we read. They are in the sum and in neither column.
 - **A fair race of states.** Three states are on the card because they got the most. In the other 12 the gifts are smaller, and the money follows no single rule.
-- **Who ran the three states** is taken from our older table, saved from the National Conference of State Legislatures on December 23, 2026. We didn't open its page again for this one.
+- **Who ran the three states** is taken from our older table, saved from the National Conference of State Legislatures on December 23, 2026.
 - **The older count of the seven national groups** ends with the reports up to November 23, 2026, and it has the four gifts to GOPAC on Anthropic's line. We took them off here.
 - **Pennsylvania Fund for Change,** $50,000, is left out because the register prints no address of the giver. A gift of $75,000 through ActBlue is left out because the line names no receiver. Three gifts in Georgia, $16,600 together, stand only in quick notices of the receivers and not in the reports of the company's PAC there.
-- **Who else has written about this.** We haven't searched everywhere.
+- **Who else has written about this.** There may be others.

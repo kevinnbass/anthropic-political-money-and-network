@@ -1,12 +1,12 @@
 # What this page does not show
 
-**Who picked the three senators.** No paper found says so, or if anybody did. The four may have talked, may have had the same advice, or may have come to it alone.
+**Who picked the three senators.** Nothing here says so, or that anybody did. The four may have talked, may have had the same advice, or may have come to it alone.
 
 **Why somebody gave.** No line in the reports gives a reason.
 
 **That a senator knew of the gifts,** asked for them or did something for them. The gifts and the words stand side by side.
 
-**What is in Van Hollen’s bill.** No text is public that we know of. That Van Hollen is writing one is Nextgov’s report of a hearing, not a quotation.
+**What is in Van Hollen’s bill.** Its text isn’t on record here. That Van Hollen is writing one is Nextgov’s report of a hearing, not a quotation.
 
 **Everybody who gave.** Reports name a person once the gifts of a year pass $200. The 4,222 are those named.
 

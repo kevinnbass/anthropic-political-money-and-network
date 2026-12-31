@@ -118,7 +118,7 @@ Most of these steps have been reported. We took this from the pages that we read
 - **The pay as a problem:** Nat Purser of AVERI, [on October 17]({adr('R07')}), asked to {qq('R07')}.
 - **Weaker or stronger:** Zvi Mowshowitz, [on October 17]({adr('R01')}): {qq('R01')}
 
-In these pages we did not find three things: the yellow mark on page {Q['D07']['page']}, that an order also ends while the judge is still deciding on the renewal (step 8), and that a breach of the draft's own rules is no ground to stop a model (step 10). Others may have written about them elsewhere.
+Three things aren't in these pages: the yellow mark on page {Q['D07']['page']}, that an order also ends while the judge is still deciding on the renewal (step 8), and that a breach of the draft's own rules is no ground to stop a model (step 10). Others may have written about them elsewhere.
 
 ## How it got out
 
@@ -150,7 +150,7 @@ On what comes next Amodei wrote: {qq('M03')}. And on why a court should decide:
 - **For the emergency** there is an order for up to {N[SEV]} days before the company is heard. {qq('D35')} ({ref('D35')}).
 - **After {ORD} days the order ends,** if it is not renewed: {qq('D37')} ({ref('D37')}).
 - **For the renewal** the government has to file {FILE} days before the end and prove each point again: {qq('D41')} ({ref('D41')}). {qq('D39')} ({ref('D39')}).
-- **If the company asks to end the order,** the government has {N[ANS]} days to answer and the judge then has {N[JUD]}: {qq('D40')} ({ref('D40')}). For the government's application and for a renewal, we found no day by which the judge has to decide.
+- **If the company asks to end the order,** the government has {N[ANS]} days to answer and the judge then has {N[JUD]}: {qq('D40')} ({ref('D40')}). For the government's application and for a renewal, the draft as we read it sets no day by which the judge has to decide.
 
 The {ORD}, {FILE}, {ANS} and {JUD} stand in brackets in the draft, so they are open. The {N[SEV]} does not.
 
@@ -190,7 +190,7 @@ The draft was read by Claude, an AI model made by Anthropic, the company this pa
 '''
 LIMITS=f'''# What speaks against a big reading, and what this page does not show
 
-- **It is a draft and a proposal, no law.** Nobody in Congress has introduced it, as far as we found. The second section, for findings, is empty, and many numbers stand in brackets or are blank. Anthropic said two days after the report that {qq('A02')} Dario Amodei wrote on {day(Q['M03']['day'])}: {qq('M03')}.
+- **It is a draft and a proposal, no law.** Nothing here says that anybody in Congress has introduced it. The second section, for findings, is empty, and many numbers stand in brackets or are blank. Anthropic said two days after the report that {qq('A02')} Dario Amodei wrote on {day(Q['M03']['day'])}: {qq('M03')}.
 - **It takes no power away from the government.** The limit is on stopping a model "under this Act", and the next sentence reads: "Nothing in this section affects authority under any provision of law other than this Act." ({ref('D23')}). Politico says that in the summer of 2026 {qq('P05')}. That way would stay open.
 - **It adds a power.** California's and New York's laws have none to stop a dangerous model. The court could also stop the use inside the company. The FRONTIER Act would close other federal ways for this danger, also for the president ({Q['F10']['section']}). This draft does not.
 - **The evaluator does not decide.** A statement that declines to judge is enough to file, the government may disagree with the assessment, and it may hire its own evaluator. The evaluator {qq('D11')} ({ref('D11')}). An assessment {qq('D09')} ({ref('D09')}), though {qq('D34')} ({ref('D34')}).
@@ -207,9 +207,9 @@ LIMITS=f'''# What speaks against a big reading, and what this page does not show
 - **The number of renewals has no limit in the text.** The government can also ask for a new order. The {N[SEV]}-day order without the company is possible once for the same model and the same danger.
 - **The draft has parts that go further than the two state laws:** an outside evaluator for each large company, and court orders that can also stop the use inside the company. It protects people who speak up, as California's law does. Charlie Bullock wrote: {qq('R02')}
 - **Dario Amodei gives a reason for the court.** It stands in the [README](README.md) in full: those who have to justify what they decide are stricter in the end. This page does not judge that.
-- **The copy is the one linked on the page of Zvi Mowshowitz.** We have not compared it with Politico's own file. It fits what Politico describes. The draft names no author.
+- **The copy is the one linked on the page of Zvi Mowshowitz.** It may differ from Politico's own file. It fits what Politico describes. The draft names no author.
 - **Some quotations come at second hand.** Anthony Cimino's answer is quoted from the page of Zvi Mowshowitz, Politico's article from Yahoo. The text of Dario Amodei's post is our saved text of December 8, 2026. California's law was read in a library's copy.
-- **The words "not found" mean** that we read the law or the paper and did not see such a rule. The two state laws don't have the words "suspend", "halt" or "immunity".
+- **The words "not found" mean** that by our reading the law or the paper has no such rule. The two state laws don't have the words "suspend", "halt" or "immunity".
 - **Read by Claude, a model made by Anthropic.** This page is about Anthropic. Every passage has its section and page so that anybody can check it.
 - **This page says nothing** about why the draft was written so, what any office in Congress did with it, or whether any evaluator would judge differently for the pay.
 '''

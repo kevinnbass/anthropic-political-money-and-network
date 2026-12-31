@@ -12,7 +12,7 @@ Six lawmakers have been negotiating the AI law of Massachusetts since July 30, 2
 
 From July 31 to December 28 it was **219 gifts, $211,357.14, 18 people, 21 recipients,** all Democrats and their party's funds. **17 of the 18 gave in whole blocks of one list of 19 names.**
 
-"It looks coordinated" is a conclusion from this pattern. **No record found says who made a list, or that anybody organized the gifts.** Anthropic told the [Boston Globe](https://www.bostonglobe.com/2026/08/28/newsletters/anthropic-campaign-donations-legislature-the-scrum/) that the gifts "are personal and not company-directed."
+"It looks coordinated" is a conclusion from this pattern. **Nothing here says who made a list, or that anybody organized the gifts.** Anthropic told the [Boston Globe](https://www.bostonglobe.com/2026/08/28/newsletters/anthropic-campaign-donations-legislature-the-scrum/) that the gifts "are personal and not company-directed."
 
 ## August 12
 
@@ -47,7 +47,7 @@ By then it was open if the state gets AI safety rules at all. They had been in t
 | August 10 | Governor, lieutenant governor and state party | 12 |
 | August 12 | Eleven campaigns and funds | **93** |
 
-The dates stand side by side. No paper found says that one led to the other. The bill's history shows no step after July 30, so the later deposits of August and September follow no step that we know of.
+The dates stand side by side. Nothing here says that one led to the other. The bill's history shows no step after July 30, so the later deposits of August and September follow no step in it.
 
 **It was election season, too.** The state's primary was on September 1. The [Globe](https://www.bostonglobe.com/2026/08/28/newsletters/anthropic-campaign-donations-legislature-the-scrum/) names four of the 19 with a challenger: Rush, Brownsberger, Lawn and Collins. They got $32,964.23 of the $206,357.14 that went to the 19, 16 percent. Of the $206,357.14, $64,928.58 was deposited after the primary.
 
@@ -114,9 +114,9 @@ We went through every workplace printed in the state's 446,950 gifts from indivi
 
 **Four blocks and 17 people make 68 choices. In 67 of them the person took the whole block or nothing of it.** Once, one name of five is missing. The blocks are read off the same gifts, so this number describes the pattern and is no odds against chance.
 
-**The last block is an ordinary package.** Since July 1, 46 people in the state's file gave the state party $4,000 or more and the governor and the lieutenant governor $1,000 each. Eight of the 46 are among our 17. In all of 2026 it was 127 people. That counts a person by last name and the first three letters of the first name. If the ZIP code has to agree, too, it is 40 and 104. So the last block says little by itself, and two of the 17, L and P, gave nothing else on the list. Without it, 15 people and three blocks make 45 choices, and 44 of them are the whole block or nothing. For the first 16 names we found no such package: nobody else reached more than five.
+**The last block is an ordinary package.** Since July 1, 46 people in the state's file gave the state party $4,000 or more and the governor and the lieutenant governor $1,000 each. Eight of the 46 are among our 17. In all of 2026 it was 127 people. That counts a person by last name and the first three letters of the first name. If the ZIP code has to agree, too, it is 40 and 104. So the last block says little by itself, and two of the 17, L and P, gave nothing else on the list. Without it, 15 people and three blocks make 45 choices, and 44 of them are the whole block or nothing. For the first 16 names there's no such package here: nobody else reached more than five.
 
-[The list, person by person](tables/the_list.tsv) has a code for each person and no names. The order of the blocks is ours, read off the gifts. On card 3 the party money stands on top, so the first block and the last block are in two pieces there. Nobody's printed list was found.
+[The list, person by person](tables/the_list.tsv) has a code for each person and no names. The order of the blocks is ours, read off the gifts. On card 3 the party money stands on top, so the first block and the last block are in two pieces there. Nobody's printed list is on record here.
 
 **The arithmetic.** $5,000 over 16 names is $312.50 each. $10,000 over 16 names would be $625 each, but [chapter 55, section 7A](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVIII/Chapter55/Section7A) allows a person only $500 a year to a committee such as the two funds. With $500 for each fund, $9,000 is left for 14 lawmakers. In whole cents that is ten times $642.86 and four times $642.85, and that is what the two people gave.
 

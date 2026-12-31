@@ -24,7 +24,7 @@ Randy Manner is on this list only because of the two letters. The proof for each
 - Kevin Bass wrote on X on Dec. 7, 2026 that Brad Carson and Chris Stewart founded Public First Action and signed the November letter: [first post](https://x.com/kevinnbass/status/2130116261656871112), [second post](https://x.com/kevinnbass/status/2130133683352838518), with [a repository](https://github.com/kevinnbass/nvidia-doj-letter-network).
 - The Deseret News wrote on [Nov. 12, 2026](https://www.deseret.com/politics/2026/11/12/democrats-in-congress-prepare-to-investigate-tech-ceos-with-ties-to-president-trump/) about Chris Stewart, the $20 million and a letter that asks the Justice Department to investigate a chip maker, all in one article.
 - NBC News wrote on [March 3, 2026](https://www.nbcnews.com/tech/tech-news/openai-alters-deal-pentagon-critics-sound-alarm-surveillance-rcna261357), two days before the first letter: "Carson recently founded an AI-focused super PAC that has received $20 million from OpenAI rival Anthropic." Anthropic itself names Public First Action, which is a non-profit.
-- We found nobody who had written that five people signed both letters. We made seven searches. X could not be searched.
+- Others may have written that five people signed both letters.
 
 ## The four days
 
@@ -42,7 +42,7 @@ Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and an
 - **Brad Carson and Chris Stewart, Public First Action.** The group's release of [Feb. 12, 2026](https://publicfirstaction.us/news/public-first-action-and-defending-our-values-pac-launch-first-ads-supporting-responsible-ai-regulation): "Led by former U.S. Representatives Chris Stewart (R-UT) and Brad Carson (D-OK), Public First Action is a non-profit". Its release of [June 30, 2026](https://publicfirstaction.us/news/public-first-action-and-defending-our-values-pac-launch-first-ads-supporting-responsible-ai-regulation-cgpew) says that it "was founded by former Rep. Brad Carson (D-OK) and former Rep. Chris Stewart (R-UT)".
 - **Chris Stewart, AI Policy Network.** The firm Skyline Capitol lobbies for AI Policy Network, and Chris Stewart stands as a lobbyist on all 7 papers of [the public register](https://lda.gov/api/v1/filings/?registrant_name=skyline+capitol&client_name=ai+policy+network&page_size=25), from April 21, 2025 to Oct. 15, 2026. One of them is the report for the first quarter of 2026, the quarter of the March letter. The reports describe the work so: "Issues regarding the awareness of the opportunities and risks of transformative AI, including extreme risks to public safety from uncontrolled superintelligence."
 - **Morgan Plummer, Americans for Responsible Innovation.** The group's statement of [March 5, 2026](https://ari.us/pentagon-designates-anthropic-a-supply-chain-risk/), the day of the first letter, quotes "Morgan Plummer, Vice President of Policy at Americans for Responsible Innovation". The same statement says: "a bipartisan group of former defense and intelligence officials, including ARI President Brad Carson and Morgan Plummer, sent a letter to Congress". The November letter prints the role.
-- **Samuel Hammond, Americans for Responsible Innovation.** Samuel Hammond is one of six people under "Advisors" on [the group's team page](https://ari.us/team/), in a copy saved on Nov. 25, 2026. We have no copy from March, so the table does not say it for March.
+- **Samuel Hammond, Americans for Responsible Innovation.** Samuel Hammond is one of six people under "Advisors" on [the group's team page](https://ari.us/team/), in a copy saved on Nov. 25, 2026. It doesn't show the page of March, so the table does not say it for March.
 
 ## The same quarter, two papers
 
@@ -97,7 +97,7 @@ One rule for everybody. **A role:** the signer has a post at Public First Action
 | of these, both | 1 | 3 |
 | **Signatures** | 35 | 15 |
 
-"None found" means that we found none in the places we searched. Money from these people and groups is not money from Anthropic. Some of it has quite other purposes, among them global health, energy permits and biodefense.
+"None found" means that this page has none, not that there is none. Money from these people and groups is not money from Anthropic. Some of it has quite other purposes, among them global health, energy permits and biodefense.
 
 ### No tie found: 22 in March, 5 in November
 
@@ -161,11 +161,11 @@ One rule for everybody. **A role:** the signer has a post at Public First Action
 
 ## What became of both letters
 
-**March.** We found no public answer from the committees. The dispute went to court. A federal judge in California [decided for Anthropic on Aug. 27, 2026](https://natlawreview.com/article/national-security-not-blank-check-ai-model-retaliation-ruling-and-designation-it). An appeals court in Washington [upheld a second decision of the Pentagon on Sept. 25, 2026](https://abcnews.com/Business/anthropic-appeals-court-declines-block-pentagon-blacklisting/story?id=136755690), by 2 to 1. Anthropic [asked for a new hearing on Oct. 13](https://www.aichatdaily.com/ai-security/justice-department-appeals-ruling-lifted-federal-ban-anthropic).
+**March.** A public answer from the committees isn't on record here. The dispute went to court. A federal judge in California [decided for Anthropic on Aug. 27, 2026](https://natlawreview.com/article/national-security-not-blank-check-ai-model-retaliation-ruling-and-designation-it). An appeals court in Washington [upheld a second decision of the Pentagon on Sept. 25, 2026](https://abcnews.com/Business/anthropic-appeals-court-declines-block-pentagon-blacklisting/story?id=136755690), by 2 to 1. Anthropic [asked for a new hearing on Oct. 13](https://www.aichatdaily.com/ai-security/justice-department-appeals-ruling-lifted-federal-ban-anthropic).
 
 **November.** The Justice Department told [NBC News](https://www.nbcnews.com/tech/tech-news/doj-urged-investigate-nvidia-china-chip-smuggling-rcna609879): "As a general policy, the Department doesn't discuss the details or existence of ongoing investigations". Nvidia "did not respond to a request for comment" from NBC News. On [Dec. 2, 2026](https://abcnews.com/Politics/nvidia-subpoenaed-justice-department-part-investigation-alleged-china/story?id=138602407), ABC News wrote that Nvidia had received subpoenas "as a witness". Nvidia told ABC News: "We cooperate with all government requests for information".
 
-Nothing we found ties any of this to either letter.
+That this came after the letters doesn't show that either letter led to it.
 
 ## Check it
 

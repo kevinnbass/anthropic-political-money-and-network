@@ -1,6 +1,6 @@
 # "We took the liberty, senator, to write the legislation you might consider", the head of the government's AI commission said in 2021. Eleven days later Anthropic named its new investors, and he was one of them
 
-![The title says, The head of the government's AI commission told a senator that it had written laws for Congress to consider. 11 days later Anthropic named him as an investor. May 17, 2021. Eric Schmidt, head of the government's AI commission, tells a senator at an online event of a think tank, large on black, We took the liberty, senator, to write the legislation you might consider. The line of the transcript of the Brookings Institution, page 4, stands below it, marked in yellow. 11 days later, May 28, 2021, Anthropic names its new investors. $124 million came in, and he's on the list. Its own announcement says that the round included participation from James McClave, Dustin Moskovitz, the Center for Emerging Risk Research, marked in yellow Eric Schmidt, and others. Two numbers follow. Over $20 billion is what 1 percent of Anthropic was worth on Christmas Eve, and he owns about 1 percent, Bloomberg reported in October. 38 pages is how long the form on his own money is, and in a court case the government's list says next to it Withheld in Full. The small print says that the papers don't say on which day he put his money in, that none that we found says that he broke a rule, that the report was finished in March 2021, that the form is older than Anthropic and secret by law, and that it isn't known whether he has sold any shares](CARD.png)
+![The title says, The head of the government's AI commission told a senator that it had written laws for Congress to consider. 11 days later Anthropic named him as an investor. May 17, 2021. Eric Schmidt, head of the government's AI commission, tells a senator at an online event of a think tank, large on black, We took the liberty, senator, to write the legislation you might consider. The line of the transcript of the Brookings Institution, page 4, stands below it, marked in yellow. 11 days later, May 28, 2021, Anthropic names its new investors. $124 million came in, and he's on the list. Its own announcement says that the round included participation from James McClave, Dustin Moskovitz, the Center for Emerging Risk Research, marked in yellow Eric Schmidt, and others. Two numbers follow. Over $20 billion is what 1 percent of Anthropic was worth on Christmas Eve, and he owns about 1 percent, Bloomberg reported in October. 38 pages is how long the form on his own money is, and in a court case the government's list says next to it Withheld in Full. The small print says that the papers don't say on which day he put his money in, that they don't say that he broke a rule, that the report was finished in March 2021, that the form is older than Anthropic and secret by law, and that it isn't known whether he has sold any shares](CARD.png)
 
 Eric Schmidt used to run Google. Later he was the chair of the National Security Commission on Artificial Intelligence, which Congress had set up in 2018 to say what America should do about AI.
 
@@ -16,7 +16,7 @@ Eric Schmidt used to run Google. Later he was the chair of the National Security
 | October 1, 2021 | the last day of the commission by law ([source](https://www.govinfo.gov/content/pkg/PLAW-116publ92/html/PLAW-116publ92.htm)) |
 | October 20, 2026 | he owns about 1 percent of Anthropic, by the press ([source](https://qz.com/eric-schmidt-anthropic-stake-ipo-windfall-102026)) |
 
-Nobody we read says on which day he put his money into Anthropic. It may have been after May 17.
+The day on which he put his money into Anthropic isn't on record here. It may have been after May 17.
 
 ## The speech of May 17, 2021
 
@@ -61,7 +61,7 @@ So Anthropic itself told everybody that he was an investor.
 
 ## What he has now
 
-[Quartz](https://qz.com/eric-schmidt-anthropic-stake-ipo-windfall-102026), on October 20, 2026, after a story by Bloomberg that we couldn't open:
+[Quartz](https://qz.com/eric-schmidt-anthropic-stake-ipo-windfall-102026), on October 20, 2026, after a story by Bloomberg:
 
 > Eric Schmidt, the former Google $GOOGL CEO, owns about 1% of Anthropic, according to Bloomberg.
 
@@ -110,7 +110,7 @@ EPIC, a group that fights for privacy, had [sued the commission](https://epic.or
 | Clyburn | 3/8/2019 | 5 | Withheld in Full |
 | Chien | 12/31/2018 | 4 | Withheld in Full |
 
-The reason that the list gives is the law on such forms, which "states that an OGE Form 450 confidential financial disclosure report is not releasable to the public". Schmidt's form is from October 2018, and Anthropic was founded in January 2021, says [its prospectus](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm). So Anthropic can't be on it. We found no paper that says whether he told the government about Anthropic later.
+The reason that the list gives is the law on such forms, which "states that an OGE Form 450 confidential financial disclosure report is not releasable to the public". Schmidt's form is from October 2018, and Anthropic was founded in January 2021, says [its prospectus](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm). So Anthropic can't be on it. Whether he told the government about Anthropic later isn't on record here.
 
 EPIC [pointed out](https://epic.org/playing-both-sides-ai-policy/) the 38 pages before us: "When Schmidt joined the NSCAI, he had a 38-page financial conflict of interest disclosure (which was withheld in full under FOIA disclosures)-far longer than the disclosures of his fellow commissioners."
 

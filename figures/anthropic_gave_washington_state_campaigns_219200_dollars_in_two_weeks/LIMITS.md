@@ -1,7 +1,7 @@
 # What this page does not show
 
 - It does not show why Anthropic gave, and it does not say that a check was for a vote, a bill or a talk.
-- It does not say whether any gift kept to the law or didn't. The commission's page gives the limit for political committees; the law itself, RCW 29B.40.070, was not opened, because the legislature's site is closed to our tool. The commission's page on "11th hour" gifts names candidates only.
+- It does not say whether any gift kept to the law or didn't. The limit for political committees stands here by the commission's page, not by the law itself, RCW 29B.40.070. The commission's page on "11th hour" gifts names candidates only.
 - The count of late gifts goes by donor and fund, by the day of receipt, with refunds taken off. Private persons are left out. A donor under two names counts twice.
 - The "$0" means: no gift from the company under any spelling of its name, or from its address, before October 20, 2026 in the state's file of contributions, and no lobbyist's registration of its own before August 6, 2026. The lobbyist cost $7,000 a month from September. That isn't in the $219,200.
 - Gifts of people who work at Anthropic aren't counted here.

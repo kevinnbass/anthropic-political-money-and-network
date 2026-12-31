@@ -47,7 +47,7 @@ One dot on the card is one gift. One person at Bear Stearns gave on two days.
 2. **The seven firms are a part of it:** 18% of the people and 18% of the dollars. In all, 1,491 people gave Dodd $2,097,289 in these weeks.
 3. **Dodd was getting ready to run for president** and announced it on January 11, 2007. That alone brings many gifts in December.
 4. **Dodd had raised little from anybody before October 2006:** 98 gifts in 21 months. So "had not given before" is true of most givers.
-5. **Only one email is known.** Nothing found says who asked at the other six firms, or that anybody did.
+5. **Only one email is known.** Nothing here says who asked at the other six firms, or that anybody did.
 6. **A boss may ask.** Under federal rules a company's leaders may ask executives and managers to give. It may not threaten them.
 
 ## By week, with every employer that has 20 or more people

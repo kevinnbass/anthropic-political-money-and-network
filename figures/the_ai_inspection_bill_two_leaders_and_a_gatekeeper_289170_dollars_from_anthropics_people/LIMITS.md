@@ -1,6 +1,6 @@
 # What this page does not show
 
-**Why somebody gave.** No line in the reports gives a reason, and no paper found says who asked for the gifts, or if anybody did.
+**Why somebody gave.** No line in the reports gives a reason, and nothing here says who asked for the gifts, or if anybody did.
 
 **That a gift was for the bill,** that one of the three knew of the gifts, or did something for them. The gifts and the days of the bill stand side by side.
 

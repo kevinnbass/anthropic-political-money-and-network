@@ -4,6 +4,6 @@ In Clark’s own newsletter, on giving governments power over AI: That means wha
 November 2026, Dario Amodei, the CEO of Anthropic.
 In an essay, on two ways to pace AI by law, (a) and (b): To implement (b), legislation could direct a qualified agency (such as CAISSI ) to implement a set of capability thresholds and safety/security requirements, and block the training or deployment of models which don’t meet these requirements.
 Clark wasn’t against all rules. If AI keeps growing like this, Clark wrote in the same
-newsletter, “it may be necessary to take significant regulatory actions.” We found
-nothing where Clark asks for the power to block. Amodei wants limits on it, too, so that
+newsletter, “it may be necessary to take significant regulatory actions.” Nothing
+here shows Clark asking for the power to block. Amodei wants limits on it, too, so that
 it isn’t misused. CAISSI is a government office that tests AI models.

@@ -1,6 +1,6 @@
 # What this page does not show
 
-**That a gift was for a law,** or that one of the three did something for it. No paper found says that.
+**That a gift was for a law,** or that one of the three did something for it. Nothing here says that.
 
 **That the givers followed the posts.** The day, the sum and the people fit. No report says who read a post or used a link. Politico writes that much of the money of Bores’s first day was bundled by Neyman and Jay Shooster, and doesn’t say whose gifts these were.
 

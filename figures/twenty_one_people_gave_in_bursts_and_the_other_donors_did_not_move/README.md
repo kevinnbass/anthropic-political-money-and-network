@@ -4,7 +4,7 @@
 
 [The picture in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
-**The question:** [21 donors from the AI world](../twenty_one_people_and_the_same_thirty_five_names/README.md) gave $3,757,729 to the same 35 politicians, parties and PACs, often within three days of each other. Do they simply read the same news, or do recommendations go out to them? **The answer:** ordinary news is the weakest explanation. Recommendations do go out in this community, but the records can't tell them from friends who talk, an event or a shared donation page. I haven't found a record that says who chose these 25 names.
+**The question:** [21 donors from the AI world](../twenty_one_people_and_the_same_thirty_five_names/README.md) gave $3,757,729 to the same 35 politicians, parties and PACs, often within three days of each other. Do they simply read the same news, or do recommendations go out to them? **The answer:** ordinary news is the weakest explanation. Recommendations do go out in this community, but the records can't tell them from friends who talk, an event or a shared donation page. Who chose these 25 names isn't on record here.
 
 **The number:** at 25 campaigns, PACs and parties, 17 of the 21 gave 157 times in the busiest three days of the group. Their usual number is 3 or 4. Donors outside the AI world gave 1,121 times. Their average for three days is 1,337, and their median is 1,070. A person counts once at each name.
 
@@ -14,7 +14,7 @@
 
 Twelve of the 21 gave Greg Casar $42,000 from Aug. 21 to 23, 2026. [The campaign's report](https://docquery.fec.gov/dcdev/posted/2022695.fec) shows no gift of $500 or more on those days from anybody outside the AI world. One more person from the wider AI circle gave $3,500. The campaign usually gets about one such gift from outsiders in three days, so this case alone proves little.
 
-Nine of the twelve gave on Friday, August 21. That evening [EAGxBerkeley](https://www.effectivealtruism.org/ea-global/events/eagxberkeley-2026) opened, a conference of the effective altruism movement in Berkeley, California, and it ran until August 23. No record found says that any of them was there.
+Nine of the twelve gave on Friday, August 21. That evening [EAGxBerkeley](https://www.effectivealtruism.org/ea-global/events/eagxberkeley-2026) opened, a conference of the effective altruism movement in Berkeley, California, and it ran until August 23. Nothing here says that any of them was there.
 
 ## Who came when somebody asked
 
@@ -93,7 +93,7 @@ Seven of the 35 names have only state reports. There we can't count the others.
 
 - **AI news on the name** came in the two weeks before 2 of the 35 bursts: Greg Casar and Mallory McMorrow. Before 175 days drawn by lot it was 13. That is 6 against 7 percent.
 - **AI news seldom moves other donors of $500 or more.** On 14 days with AI news about eight of these politicians, they never came in their busiest tenth. So their silence can't rule out AI news. On all 14 together, one of the 694 donors around the AI world gave to that campaign within three days, but on most days nobody from that circle gives, so this proves little.
-- **The outlet.** At least 22 of the 35 names had not come up in Zvi Mowshowitz's AI newsletter (all 620 posts since May 2024) or in LessWrong's own search for the name before their burst. Other outlets were closed or only partly open to us.
+- **The outlet.** At least 22 of the 35 names had not come up in Zvi Mowshowitz's AI newsletter (all 620 posts since May 2024) or in LessWrong's own search for the name before their burst. Other outlets aren't part of this count.
 - **Campaign starts move everybody:** 4 of 4. Won primaries and nominations did it at 2 of 5.
 - **The ads of the AI lobby** say nothing here. 31 of the 50 politicians in the ads of Leading the Future got nothing from the 21, but the ads were for 49 of the 50. Nobody would expect donors who want AI rules to pay for them.
 - **Small donors** didn't jump either, with two exceptions. ActBlue's reports show gifts of every size at 21 of the names. Only Mallory McMorrow and American Dream for All PAC had one of their busiest tenth of days.

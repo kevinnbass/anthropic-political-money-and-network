@@ -5,6 +5,6 @@ Sept. 16, 2026. Anthropic’s website says where he went. On the page about its 
 Dec. 25, 2026. The same page, without that sentence. Only his name and the month are left. Previous Trustees, with the dates they stepped down, are Jason Matheny (December 2023), Paul Christiano (April 2024), [...]
 where he went: gone
 The trust helps to choose Anthropic’s board. Christiano gave up the seat when he took
-the job. We found no paper on whether the government knew of it, and none on why
+the job. Whether the government knew of it isn’t on record here, nor is why
 the sentence is gone. Three others’ reasons went, too. One is still there, for a trustee
 who left to join Anthropic itself. Christiano’s office tested Claude and OpenAI’s o1.

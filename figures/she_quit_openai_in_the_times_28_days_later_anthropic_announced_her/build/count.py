@@ -49,7 +49,7 @@ def check(args):
     need(s in page.lower(), 'the sum of 21')
     s = f"at least {near} of {len(Q)}"
     need(s in page.lower(), 'the sum of 11')
-    need(all(x in page for x in ('at least nine.** For six I found no next job, and one died in 2024.', '28 days after the essay', '27%, against 24%')) and (round(100*near/len(Q)), round(100*c['Anthropic']/len(T))) == (27, 24), 'a number on the page')
+    need(all(x in page for x in ('at least nine.** For six no next job stands here, and one died in 2024.', '28 days after the essay', '27%, against 24%')) and (round(100*near/len(Q)), round(100*c['Anthropic']/len(T))) == (27, 24), 'a number on the page')
     mine = ''.join(f.read_text(encoding='utf-8') for f in ROOT.rglob('*') if f.suffix in ('.md', '.txt', '.tsv') and 'fonts' not in f.parts)
     need(not re.search(r'blog'+'spot|never run'+' ads on Claude|not to'+' Claude', mine), 'words that have no news paper')
     with (ROOT/'sources.tsv').open(encoding='utf-8', newline='') as f:

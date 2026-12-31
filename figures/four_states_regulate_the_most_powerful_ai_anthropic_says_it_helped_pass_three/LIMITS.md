@@ -3,8 +3,8 @@
 - **What Anthropic did for each law.** The report says "worked with lawmakers to strengthen and pass". It doesn't say which words or votes that changed.
 - **That Anthropic wrote a law.** Nothing here says so.
 - **That the laws passed because of Anthropic.** Many groups and lawmakers worked on them, and OpenAI says it supported the same three.
-- **That Anthropic had no part in Connecticut.** The original search found no paper. It covered the names on the 49 written statements for the hearing of March 4, 2026, the bill's page, the committee's report, the state's list of lobbyists, which ends in September 2025, Anthropic's report and its page on policy, three stories of the CT Mirror, one of CT News Junkie, a note by the Future of Privacy Forum and two web searches. The state's newer filings on lobbyists don't open for a program.
-- **That the revenue line was Anthropic's idea.** No paper that we read says who proposed it.
+- **That Anthropic had no part in Connecticut.** Anthropic's sentence doesn't name Connecticut, and that doesn't show that the company did nothing there. These papers have nothing on a part of Anthropic's in that law: the names on the 49 written statements for the hearing of March 4, 2026, the bill's page, the committee's report, the state's list of lobbyists, which ends in September 2025, Anthropic's report and its page on policy, three stories of the CT Mirror, one of CT News Junkie and a note by the Future of Privacy Forum. The state's newer filings on lobbyists aren't part of this page.
+- **That the revenue line was Anthropic's idea.** Who proposed it isn't on record here.
 - **Every bill.** The count rests on saved texts. For 232 state bills on our list no text was saved, and other bills may use words that the rule doesn't look for.
 - **California's law at the state's own page.** That page refuses programs. The words are from the Legislature's bulk file.
 

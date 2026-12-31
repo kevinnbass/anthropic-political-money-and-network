@@ -42,7 +42,7 @@ On the money, the same release: "In all, RAISE US aims to raise $1 billion in mu
 
 > RAISE US today announced new backing from Apple, AT&T, the Bezos family, Google, and Walmart, bringing total commitments to date to over $735 million toward the organization's goal of raising $1 billion in multi-year funding.
 
-"Backing" is the group's own word. How much each one gives isn't printed on the pages that we read.
+"Backing" is the group's own word. How much each one gives isn't on record here.
 
 The names from the two releases and from the list "Founding Partners" on [the page About](https://www.raiseus.ai/about), as saved on December 25, 2026:
 

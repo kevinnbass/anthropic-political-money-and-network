@@ -77,7 +77,7 @@ foot=(f"These are gifts of people who list {company} as their employer, their ow
       f"{cash(party)} landed at the party's Senate committee (NRSC), "
       f"{cash(pacs)} at {number[sum('PAC' in k for k in sums)]} other PACs in senators' joint funds. Every dollar is in the table. "
       f"Straight to a senator's campaign or PAC came only {cash(direct)}. "
-      "No paper found says who asked for the money or links it to the bills.")
+      "Nothing here says who asked for the money or links it to the bills.")
 usual_count=list(usual[0])[1].split('_')[3]
 @lru_cache(None)
 def font(sz,w,ser=False):

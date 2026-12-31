@@ -43,7 +43,7 @@ The employer on each person's latest gifts. H and I printed others before, [see 
 ## What stands out
 
 - **Eleven of the twelve gave Alex Bores $7,000 each on October 20, 2025**, and ten of them did it again two days later for Scott Wiener. That week a blog asked its readers for it in public, too. On August 6, 2026 Bores's campaign paid each of the eleven [$3,500 back](https://docquery.fec.gov/dcdev/posted/2024825.fec).
-- **In 2026 it went on.** Eight of the twelve gave $3,500 each to Amish Shah within three days, eleven gave the same to Greg Casar within three days. For those two no public appeal was found.
+- **In 2026 it went on.** Eight of the twelve gave $3,500 each to Amish Shah within three days, eleven gave the same to Greg Casar within three days. Nothing here shows a public appeal for those two.
 - **Luck alone doesn't do this.** A computer dealt out the same 3,802 gifts of 427 people again [2,000 times](tables/chance.tsv), in the same months and on the same side. In the 13 federal waves ten people are in six or more, person I left out. By chance it was 2.2 on average and never more than six in those rounds.
 - **Other companies, counted the same way:** the [13 weeks in which each group stood out most](tables/groups_own_13_weeks.tsv), one a receiver, each a week in which six or more of its people gave to the same campaign or PAC. People in six or more: this circle eight, Brownstein Hyatt seven, BGR six, Akin Gump four, Microsoft two, Google none. The first three of those companies are lobbying firms.
 

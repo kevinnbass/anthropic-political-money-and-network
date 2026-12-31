@@ -12,7 +12,7 @@ Tables that came with the map: [every gift of the 24 to the four, by day](tables
 
 Karen Spilka is the president of the Massachusetts Senate. On December 16, 2026 Spilka's campaign deposited **24 gifts of $1,000,** the most that one person may give a candidate there [in a year](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVIII/Chapter55/Section7A). **21 of the 24 people had already given to at least two of three candidates for Congress in other states.** Seventeen had given to all three.
 
-**No record found says who asked for these gifts, or that anybody did.** Personal gifts are allowed, and every one of these stands in a public report.
+**Nothing here says who asked for these gifts, or that anybody did.** Personal gifts are allowed, and every one of these stands in a public report.
 
 ## The three candidates
 
@@ -48,11 +48,11 @@ On July 24 the Senate passed a bill on the economy with [rules for the biggest A
 
 ## What speaks against a big reading
 
-1. **People who care about AI safety give to the same few politicians.** That needs no organizer. [Bores](https://www.lesswrong.com/posts/TbsdA7wG9TvMQYMZj/consider-donating-to-alex-bores-author-of-the-raise-act-1) and [Wiener](https://www.lesswrong.com/posts/n6Rsb2jDpYSfzsbns/consider-donating-to-ai-safety-champion-scott-wiener) were recommended on LessWrong in October 2025. We found no such text on Spilka.
+1. **People who care about AI safety give to the same few politicians.** That needs no organizer. [Bores](https://www.lesswrong.com/posts/TbsdA7wG9TvMQYMZj/consider-donating-to-alex-bores-author-of-the-raise-act-1) and [Wiener](https://www.lesswrong.com/posts/n6Rsb2jDpYSfzsbns/consider-donating-to-ai-safety-champion-scott-wiener) were recommended on LessWrong in October 2025. If there was such a text on Spilka, it isn't on record here.
 2. **The Senate had already voted for the AI rules.** The money went to the leader of the side that is for them.
 3. **A deposit isn't a day of giving.** ActBlue pays out about once a week, so the 24 can have given on different days.
 4. **Spilka gets money from very many people.** The $24,000 is a part of it.
-5. **Three of the 24** had no gift to any of the three that we could find.
+5. **Three of the 24** have no gift to any of the three in the 27 reports.
 
 ## An older page
 

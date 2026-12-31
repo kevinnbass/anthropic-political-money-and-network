@@ -127,7 +127,7 @@ def draw():
     y = low+10
     d.line((L, y, RR, y), fill=INK, width=4)
     for k, line in enumerate(('118 of the 120 PACs belong to 116 members of Congress at the time. They got $1,767,381 of it. Reports to November 23, 2026, with joint funds’ shares.',
-                              'People who list no employer or “retired” gave far more in all. It’s personal money, the PACs are legal, and no paper found says why somebody gave.')):
+                              'People who list no employer or “retired” gave far more in all. It’s personal money, the PACs are legal, and nothing here says why somebody gave.')):
         t(L, y+66+k*60, line, 48, 500, SEC, width=RR-L)
     t(L, y+196, 'Sources   Federal Election Commission, 8,349 reports of 915 leadership PACs and its list of their sponsors; the Clerk of the House, committee lists of December 2026.', 44, 450, MUTE, width=RR-L)
     return im.crop((0, 0, W, int(y+236)))

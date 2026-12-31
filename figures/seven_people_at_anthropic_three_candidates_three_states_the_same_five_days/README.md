@@ -48,7 +48,7 @@ By primary day people had given Siffert’s campaign $175,340. The seven are 12 
 
 [Politico, printed by Yahoo News](https://www.yahoo.com/news/politics/articles/ai-doomers-won-2026-100000274.html) names two people who “started to bundle hard-dollar donations” from “a much broader network of people in Silicon Valley worried about risks from AI development.” One of them gave to all three candidates, too, to Siffert and Shah before the seven did. Politico’s article doesn’t mention Siffert, Shah or Dreher.
 
-For Siffert and Shah we didn’t find who started it. On April 29, the first day of these gifts to Shah, the PAC of Manny Rutinel, who ran for Congress in Colorado, gave Shah $3,500, too. [Ten of the twelve gave that PAC $5,000 each by the end of June](map/tables/rutinels_pac_by_letter.tsv), two of them by April 29. No record found says why it picked Shah.
+For Siffert and Shah it’s open who started it. On April 29, the first day of these gifts to Shah, the PAC of Manny Rutinel, who ran for Congress in Colorado, gave Shah $3,500, too. [Ten of the twelve gave that PAC $5,000 each by the end of June](map/tables/rutinels_pac_by_letter.tsv), two of them by April 29. Nothing here says why it picked Shah.
 
 ## The test
 

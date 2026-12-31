@@ -213,7 +213,7 @@ def render():
     label(860, gy+300, 'With 14 days instead of one: eight workplaces, at most seven names in common.', 46, 600, INK)
     cut = gy+324
     rule(cut)
-    label(L, cut+56, 'No record found says who made a list. Anthropic told the Boston Globe that the gifts "'+I['statement']+'".', 49, 640, width=R-L)
+    label(L, cut+56, 'Nothing here says who made a list. Anthropic told the Boston Globe that the gifts "'+I['statement']+'".', 49, 640, width=R-L)
     other = sum(D(g['dollars']) for g in G)-sum(D(g['dollars']) for g in on_list)
     label(L, cut+108, f'"Coordinated" is our reading of the pattern, no finding of an authority. {len(G)-len(on_list)} more gifts, {cash(other)}, went to two other Democrats. The Globe had August 12 first.', 46, 505, SEC, width=R-L)
     label(L, cut+158, 'Sources   Massachusetts campaign finance office (OCPF), reports of 2026 as of December 28; Legislature; Boston Globe, August 28, 2026.', 44, 490, MUTE, width=R-L)

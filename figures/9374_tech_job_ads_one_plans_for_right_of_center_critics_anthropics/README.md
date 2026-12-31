@@ -86,7 +86,7 @@ Google and Amazon are not in the 9,374. There we could only use the company's ow
 
 1. **Waymo and Google name a political side in job ads, too.** Waymo's ad for a lobbyist names House Democrats, an older one named Congressional Republicans. Google's of 2016 named conservative and libertarian groups. An ad of OpenAI's names civil rights groups first in a longer list. Those ads are for people who talk with a side.
 2. **Google and Amazon were asked by their own search, not ad by ad.** A search of theirs can miss an ad.
-3. **Microsoft and Apple aren't in the count.** We couldn't read Microsoft's board by program, and Apple's search also finds ads without the word.
+3. **Microsoft and Apple aren't in the count.** Microsoft's board couldn't be read by program, and Apple's search also finds ads without the word.
 4. **The word critics was searched, and other words could mean the same.** Two ads of OpenAI want to "reduce risk of opposition" where it builds, and one of Meta's wants somebody to respond through "local opposition". So other companies plan for people who are against them, too. None of those three ads names a political side.
 5. **OpenAI's ad comes close.** It has "rapid-response moments", and it wants to earn the trust of groups that may be "skeptical of OpenAI".
 6. **Anthropic's ad wants more than one side.** Its stated focus is "building credibility across the political spectrum". The critics are one item in one of its tasks, beside politics and the White House. The relationships with media on the right are a wish, not a duty.

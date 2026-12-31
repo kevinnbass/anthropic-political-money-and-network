@@ -92,7 +92,7 @@ A gift to a joint fund is split among a campaign and party committees. Only the 
 3. **About 270 people gave like the five,** most of them without an employer.
 4. **Elizabeth Warren, picked as chair, shows no gift from Anthropic's people in reports through September.** Neither do Ruben Gallego and Angela Alsobrooks.
 5. **It is a small part.** Talarico's campaign reports $164,056,940 in contributions for this election, El-Sayed's $64,144,666. [The two sums](tables/what_two_campaigns_took_in.tsv).
-6. **No paper says that a seat came from a gift.** The gifts went to candidates in an election year, at least eleven weeks before the list.
+6. **Nothing here says that a seat came from a gift.** The gifts went to candidates in an election year, at least eleven weeks before the list.
 7. **The money is the givers' own.** The employer is what a giver told the campaign.
 8. **The Senate hasn't adopted the list yet, and Sherrod Brown is a former chair.**
 

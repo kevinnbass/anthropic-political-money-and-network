@@ -62,7 +62,7 @@ The employer as the gift to Becerra prints it, or the gift to Porter or Bonta wh
 1. **Becerra led the polls by then**, and the primary was two weeks away. Big gifts go to a front-runner at such a time: twelve people outside the circle gave the maximum in the same 15 days.
 2. **Porter was falling behind.** The four may have left for that reason alone. Two others of the circle gave Porter money until May 24 and gave Becerra nothing.
 3. **Becerra had [a plan for AI](https://www.xavierbecerra2026.com/priorities/ai/) before these gifts.** It came out on May 4 and promised "firm guardrails around real harms", also where AI "operates beyond human oversight". Asked in September about a mandatory kill switch, the campaign [didn't say yes or no](https://calmatters.org/politics/2026/09/california-governor-race-ai-safety/).
-4. **The other side of the AI fight paid, too.** Google gave Becerra $39,200 on October 12 and Microsoft $15,000 on August 17. We found no gift by the company Anthropic in Becerra's reports to October 17.
+4. **The other side of the AI fight paid, too.** Google gave Becerra $39,200 on October 12 and Microsoft $15,000 on August 17. Becerra's reports to October 17 show no gift by the company Anthropic.
 5. **The circle is a rule of ours.** It picks people of one field, and people of one field know each other.
 6. **It is their own money, it is legal, and it stands in public reports.**
 

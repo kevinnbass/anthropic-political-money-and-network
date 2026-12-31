@@ -63,7 +63,7 @@ foot=(f"These are gifts of people, their own money, and legal. The giver counts 
       f"or an AI safety group as employer, or when the person had given {cash(info['pac_minimum'])} or more to a PAC of that field by then. "
       f"All other people who gave {cash(min_gift)} or more sent {last}'s campaign and joint fund about ${other/1e6:.2f} million in the same time. "
       f"{last} had filed the {measure(bills[0])} on {pretty(first_bill)}, {first_bill.year}, before the {first_bill:%B} gifts. "
-      "No paper found says that anybody asked for the money or that it was for a bill.")
+      "Nothing here says that anybody asked for the money or that it was for a bill.")
 @lru_cache(None)
 def font(sz,w,ser=False):
     f=ImageFont.truetype(str(BUILD/'fonts'/FONTS[ser]),sz)

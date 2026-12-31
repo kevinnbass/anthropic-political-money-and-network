@@ -6,7 +6,7 @@
 
 Eight chip control bills of this Congress stand by number in the lobbying reports for Anthropic. Seven Republicans filed them. In 2026 **21 people who list Anthropic as their employer gave six of the seven $342,250.** The first gift came on April 9. From January 1 to April 8 it was $0.
 
-**No paper found says who asked for these gifts, and none ties a gift to a bill.** They are the givers’ own money and they are legal.
+**Nothing here says who asked for these gifts, or that anybody did, or ties a gift to a bill.** They are the givers’ own money and they are legal.
 
 ## The eight bills
 
@@ -37,7 +37,7 @@ In November 2026 Anthropic’s chief executive Dario Amodei [wrote](https://dari
 
 [Every gift](tables/every_gift_2026.tsv), by day and by letter, without names. Three more gifts to joint funds, $130,000, all went on to the party and another PAC and [aren’t counted](LIMITS.md). The sums come out of the [reports to the Federal Election Commission](tables/the_reports.tsv), in the newest version of each, to November 23, 2026.
 
-**Ads.** On February 13, 2026 Defending Our Values PAC [spent $262,625 on ads for Pete Ricketts](https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/tree/main/figures/public_first_ads_16_candidates). Most of its money came from Public First Action. That nonprofit itself [ran ads that praise](https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/main/figures/PF2-public-first-actions-ads-the-days-and-the-reporting-rule) Cotton in July and Mast and Moolenaar in August, and from September 30 an ad that names Banks, whose words we haven’t found. Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21. It says that this money can't be used to influence elections. No filing says whose money paid for the ads. We found no such ad for Huizenga or Baumgartner.
+**Ads.** On February 13, 2026 Defending Our Values PAC [spent $262,625 on ads for Pete Ricketts](https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/tree/main/figures/public_first_ads_16_candidates). Most of its money came from Public First Action. That nonprofit itself [ran ads that praise](https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/main/figures/PF2-public-first-actions-ads-the-days-and-the-reporting-rule) Cotton in July and Mast and Moolenaar in August, and from September 30 an ad that names Banks, whose words aren’t on record here. Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21. It says that this money can't be used to influence elections. No filing says whose money paid for the ads. No such ad for Huizenga or Baumgartner is on record here.
 
 **The same people.** A and B each gave to all six. In 15 days of May three people, A, B and G, each gave $7,000 to Huizenga, $7,000 to Moolenaar and $3,500 to Cotton.
 

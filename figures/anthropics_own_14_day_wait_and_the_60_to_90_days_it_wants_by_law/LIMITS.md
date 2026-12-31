@@ -12,5 +12,5 @@
 - **It is a first try, and Anthropic says so.** "This policy is an early iteration, and we don't claim that AI regulation which distinguishes between capability and safety work should necessarily use the same guidelines." ([the policy](https://www.anthropic.com/document/model-8-waiting-period-policy), page 2).
 - **We don't know which model Model 8 is.** The policy says that the names of the models were replaced.
 - **The public copy of the policy has gaps.** "This is a redacted copy of our internal policy as of December 16, 2026, the final day of the waiting period. We have since lifted the rule against training on Model 8's math and science results from that period and the policy's other limits on using its work products. We've omitted case-by-case rulings, replaced model codenames with "Model 7" and "Model 8", and removed internal links. Square brackets mark all other changes." What is missing could change how a passage reads.
-- **We have not looked at how long other AI companies wait.** No paper here says that another one does.
+- **How long other AI companies wait isn't on this page.** No paper here says that another one does.
 - **Curly quotation marks** are written as straight ones here. A long dash with spaces around it is written without them.

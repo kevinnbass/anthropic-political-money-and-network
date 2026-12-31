@@ -83,7 +83,7 @@ y=2490; rule(y); text(100,y+105,"The same promise on Dreher's platform",84,740)
 text(100,y+230,'May 13, saved copy:',66,740,SEC); y=words(y+345,[('"'+old+'"',False)],112,124)
 text(100,y+25,'May 21, quoted in the post. The added words in red:',66,740,RUST); y=words(y+140,[('"... '+old[0].lower()+old[1:-1]+',',False),(add[2:]+'"',True)],112,124)
 y-=40; rule(y); text(100,y+92,f'From the AI world: {a0} of {a1} named donors up to April 27, then {b0} of {b1} in six days.',72,720)
-for i,t in enumerate(("Each person's own money, not the employer's. No record I found shows that anybody asked for the added words. AI was",
-  "already the platform's first point on May 13. No copy I found shows it before these gifts. I made the AI world rule after",
-  'I saw the gifts. An earlier post may stand where I could not search. Sources: state gift file, Internet Archive, LessWrong.')): text(100,y+178+i*74,t,60,470,SEC)
+for i,t in enumerate(("Each person's own money, not the employer's. Whether anybody asked for the added words isn't on record here. AI was",
+  "already the platform's first point on May 13. The first gifts came before that first copy. I made the AI world rule after",
+  'I saw the gifts. An earlier post may stand elsewhere. Sources: state gift file, Internet Archive, LessWrong.')): text(100,y+178+i*74,t,60,470,SEC)
 save(y+375)

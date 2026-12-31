@@ -69,7 +69,7 @@ def check(args):
         one[r['person'], r['day']].add(r['campaign'])
     equal((len(one['E', '2026-09-11']), len(one['A', '2026-09-03'])), (11, 10), 'one day')
     equal(page.splitlines()[0], '# New week, new Democrats, the same nine people. Six list Anthropic.', 'headline')
-    equal((limits.startswith('# What this page does not show\n'), len(alt) < 1000, 'No paper found says who picked the names, or if anybody did.' in page), (True, True, True), 'limits, alt')
+    equal((limits.startswith('# What this page does not show\n'), len(alt) < 1000, 'Nothing here says who picked the names, or if anybody did.' in page), (True, True, True), 'limits, alt')
     for r in rows_of(ROOT/'sources.tsv'):
         if r['address'].startswith('tables/'):
             equal(digest(ROOT/r['address']), r['sha256'], r['file'])

@@ -4,7 +4,7 @@
 
 The three states are California, New York and Illinois. In its [report for 2026](https://assets.claude.com/a9ceec76a54d28d27affffcdab6faf7c142cd587.pdf) Anthropic writes: "In 2025 and 2026, we worked with lawmakers to strengthen and pass California's SB 53, New York's RAISE Act, and Illinois's SB 315." The page has the sentence of each law that says who can sue, every gift with its day and its line in the state's file, and who gets to hear about an accident: in California and New York that report goes to another office and not to the attorney general, and in all three states it is kept from public records requests.
 
-**No paper that we found ties any of this money to a decision.** Gifts of employees are their own gifts and not the company's. What speaks against a big reading comes [right after the table of the money](#what-speaks-against-a-big-reading).
+**The states' files show who gave what and when, not that the money had to do with a decision.** Gifts of employees are their own gifts and not the company's. What speaks against a big reading comes [right after the table of the money](#what-speaks-against-a-big-reading).
 
 - **The tables:** [every gift](tables/gifts.tsv), [the three laws](tables/the_three_laws.tsv), [every quotation](tables/quotations.tsv).
 - **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256.

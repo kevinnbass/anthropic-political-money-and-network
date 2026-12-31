@@ -1,6 +1,6 @@
 # What this page does not show
 
-**Why somebody gave.** No line in the reports gives a reason, and no paper found says who picked the PACs, or if anybody did.
+**Why somebody gave.** No line in the reports gives a reason, and nothing here says who picked the PACs, or if anybody did.
 
 **That a gift was for a bill,** or that a politician did something for it.
 

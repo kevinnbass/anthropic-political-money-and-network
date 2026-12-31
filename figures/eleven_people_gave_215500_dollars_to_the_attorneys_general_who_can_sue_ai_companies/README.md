@@ -41,7 +41,7 @@ A to K are the eleven who gave to Bonta, James or Raoul. L to Z gave to Weiser o
 - **In the same six days, October 10 to 15, six people gave Letitia James $50,000.** Five gave $9,000 each and one gave $5,000. No other person gave James more than $5,000 in those days.
 - **Two people gave to all three** since January 2025, [of everybody named in the three campaigns' reports](tables/everybody_in_the_three_campaigns.tsv). Both are on this map: A, who lists Anthropic, and H, who lists no employer.
 - **Three people gave $2,000 or more to two of the three within a week.** All three are on this map, and two of them, H and J, are on it because of their giving. We chose that test after we had seen the gifts. With a floor of $1,000 there is a fourth, who isn't.
-- **Encode's committee gave Rob Bonta $19,600, too.** Four of the five who gave Bonta that sum had paid $9,800 each [into that committee](tables/encodes_committee.tsv) in March and April. Encode is an AI safety group. No record that we found says that Encode asked anybody to give to Bonta.
+- **Encode's committee gave Rob Bonta $19,600, too.** Four of the five who gave Bonta that sum had paid $9,800 each [into that committee](tables/encodes_committee.tsv) in March and April. Encode is an AI safety group. Nothing here says that Encode asked anybody to give to Bonta.
 
 ## What happened when
 

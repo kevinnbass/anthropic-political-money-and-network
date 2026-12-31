@@ -2,7 +2,7 @@
 
 **That Anthropic is the only company in tech that plans for its critics.** It is 22 companies, one day and one word. OpenAI and Meta have ads that speak of "opposition".
 
-**Every job ad in tech.** Microsoft, Apple and xAI are among those that weren't searched. Google and Amazon were asked through their own search only.
+**Every job ad in tech.** Microsoft, Apple and xAI are among those that aren't in the count. Google and Amazon were asked through their own search only.
 
 **Older or newer ads.** Boards change every day. Anthropic's had 736 ads on December 29, 2026 and 735 on December 30.
 

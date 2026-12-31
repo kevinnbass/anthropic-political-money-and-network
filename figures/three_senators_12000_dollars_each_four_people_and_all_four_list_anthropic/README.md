@@ -60,7 +60,7 @@ That’s $168,783 in all since January 2025, and half of it is the $84,000.
 
 The statements of all three are older than 14 of the 16 gifts. Van Hollen’s bill and the words of December 18 are younger. On November 12 Van Hollen [announced](https://www.vanhollen.senate.gov/news/press-releases/van-hollen-statement-on-running-for-majority-leader) a run for majority leader.
 
-**No paper found says who picked the three, or if anybody did, and none ties a gift to a senator’s words.**
+**Nothing here says who picked the three, or that anybody did, and nothing here ties a gift to a senator’s words.**
 
 ## What speaks against a big reading
 

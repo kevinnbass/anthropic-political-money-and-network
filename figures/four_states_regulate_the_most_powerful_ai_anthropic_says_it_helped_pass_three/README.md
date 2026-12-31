@@ -1,6 +1,6 @@
 # Four states regulate the strongest AI. Anthropic says it helped pass three.
 
-![Five signed bills in four states. Anthropic names California, New York and Illinois. We found no paper on its part in Connecticut.](CARD.png)
+![Five signed bills in four states. Anthropic names California, New York and Illinois. Its sentence doesn't name Connecticut.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
@@ -16,7 +16,7 @@
 
 Each of 55 bills on frontier AI in 19 states from 2024 through December 27, 2026 has a labelled mark. Green marks show five signed bills. Black stripes show California’s veto of SB 1047. The other 49 are gray. The count lacks texts for another 232 bills.
 
-Rust names the three states in Anthropic’s account. New York had 11 bills, California 9 and Illinois 8. Connecticut had 1. No paper was found on Anthropic’s role in Connecticut. New Jersey had 4 bills and Missouri 3. Arizona, Massachusetts, Minnesota, Pennsylvania, Rhode Island and Tennessee had 2 each. Colorado, Louisiana, Michigan, Nebraska, North Carolina, Texas and Utah had 1 each.
+Rust names the three states in Anthropic’s account. New York had 11 bills, California 9 and Illinois 8. Connecticut had 1. Anthropic’s sentence doesn’t name Connecticut. New Jersey had 4 bills and Missouri 3. Arizona, Massachusetts, Minnesota, Pennsylvania, Rhode Island and Tennessee had 2 each. Colorado, Louisiana, Michigan, Nebraska, North Carolina, Texas and Utah had 1 each.
 
 California vetoed SB 1047 on September 29, 2024. It signed SB 53 exactly a year later, requiring large frontier developers to publish safety plans. New York signed S 6953 on December 19, 2025. Its test used more than $100 million in computing costs. On March 27, 2026, New York signed S 8828 to replace that law with a version using revenue. Connecticut signed SB 5 on May 27, 2026, requiring anonymous reporting for employees. Illinois signed SB 315 on July 6, 2026, with annual outside audits from 2028.
 
@@ -34,7 +34,7 @@ OpenAI says it supported the same three. TechNet and CCIA opposed California’s
 
 On page 8 the report also says "We believe the practices described in this report should be backstopped by law." Its report describes support for binding rules. It gives no measure of its influence on passage.
 
-The fourth law is Connecticut's. We found no paper on Anthropic and that law, neither for nor against. Anthropic's [page on policy](https://www.anthropic.com/policy) names the same three U.S. state laws as the report.
+The fourth law is Connecticut's. Anthropic's sentence doesn't say whether the company was for or against it. Anthropic's [page on policy](https://www.anthropic.com/policy) names the same three U.S. state laws as the report.
 
 OpenAI says it backed the same three. Its statement includes the words "OpenAI has supported California's SB 53, New York's RAISE Act, Illinois's SB 315" ([September 9, 2026](https://openai.com/index/ai-policy-window/)).
 

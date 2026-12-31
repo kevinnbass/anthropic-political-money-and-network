@@ -50,7 +50,7 @@ def check(args):
     equal([round(100*float(T[k]['dollars'])/float(T[k]['dollars_from_all_named_people'])) for k in ('Jay Obernolte', 'Brett Guthrie', 'Lori Trahan')], [11, 5, 3], 'the shares')
     page, limits, alt = [(ROOT/x).read_text(encoding='utf-8') for x in ('README.md', 'LIMITS.md', 'ALT.txt')]
     equal(page.splitlines()[0], '# Anthropic’s people gave $289,170 to three who steer the AI inspection bill.', 'headline')
-    equal((limits.startswith('# What this page does not show\n'), len(alt) < 1000, 'No paper ties a gift to the bill.' in alt), (True,)*3, 'page, limits, alt')
+    equal((limits.startswith('# What this page does not show\n'), len(alt) < 1000, 'Nothing here ties a gift to the bill.' in alt), (True,)*3, 'page, limits, alt')
     for r in rows_of(ROOT/'sources.tsv'):
         if r['address'].startswith('tables/'):
             equal(digest(ROOT/r['address']), r['sha256'], r['file'])

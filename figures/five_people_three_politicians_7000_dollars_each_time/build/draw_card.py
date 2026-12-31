@@ -114,7 +114,8 @@ def draw():
                 d.ellipse((xm-r, base-r, xm+r, base+r), fill=RUST if g['person'] in ANT else NEW)
                 t(xm, base+2, g['person'], 64, 760, '#fff', 'm', an='m')
         if i == 0:
-            t(col[8][0]-6, y0+112, 'No public appeal for Pallone found.', 54, 640, INK, width=col[20][0]-50-col[8][0])
+            for j, s in enumerate(('Nothing here shows a public', 'appeal for Pallone.')):
+                t(col[8][0]-6, y0+78+j*62, s, 54, 640, INK, width=col[20][0]-50-col[8][0])
     d.line((L, bot, RR, bot), fill=RULE, width=3)
     y = bot+112
     xx = L

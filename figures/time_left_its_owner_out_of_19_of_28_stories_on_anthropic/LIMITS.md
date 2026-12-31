@@ -4,7 +4,7 @@
 
 **That TIME hid the tie.** It prints it in eight of the 28 stories, and in some others.
 
-**That TIME broke a rule.** It wrote in 2023 that it had disclosed such investments "where relevant". I found no rule that asks for a note in every story.
+**That TIME broke a rule.** It wrote in 2023 that it had disclosed such investments "where relevant". That doesn't promise a note in every story.
 
 **That TIME favors Anthropic.** It leaves out its own deal with OpenAI in 15 of 20 stories that name OpenAI ten times or more, and Salesforce has money in OpenAI, too.
 

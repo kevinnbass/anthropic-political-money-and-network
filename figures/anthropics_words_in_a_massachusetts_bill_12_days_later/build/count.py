@@ -71,7 +71,7 @@ def check(args):
     need(all(re.findall(r'\d{4}-\d\d-\d\d', r['every text of 13,378 that has it, by day'])[:2] == ['2026-06-10', '2026-06-22'] for r in store), 'Anthropic first, then the bill')
     page, limits = [(ROOT/n).read_text(encoding='utf-8') for n in ('README.md', 'LIMITS.md')]
     need(page.startswith('# Anthropic’s words. A Massachusetts bill. 12 days apart.\n') and len((ROOT/'ALT.txt').read_text(encoding='utf-8')) < 1000, 'headline or ALT')
-    for w in ('No paper found says who put the words into the bill', 'A third text is possible', 'It isn’t law'):
+    for w in ('Nothing here says who put the words into the bill', 'A third text is possible', 'It isn’t law'):
         need(w in page, w)
     for r in S:
         need(r['Anthropic, June 2026'] in page and r['Massachusetts H.5527, June 22, 2026'] in page, 'step '+r['step'])

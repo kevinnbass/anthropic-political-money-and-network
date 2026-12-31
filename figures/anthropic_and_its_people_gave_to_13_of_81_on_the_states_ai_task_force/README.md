@@ -13,12 +13,12 @@ Anthropic is also one of the 57 sponsors of the task force.
 **What speaks against a big reading:**
 
 - **It's legal, and the sums are small.** Without Bores the most is $17,700, and four of the twelve have less than $2,000.
-- **Others are sponsors, too, and give more.** Google, Amazon, Meta, Microsoft and OpenAI stand on the same list. In the three States that we counted Google gave these lawmakers more than twice as much as Anthropic. We found nothing from OpenAI there.
+- **Others are sponsors, too, and give more.** Google, Amazon, Meta, Microsoft and OpenAI stand on the same list. In the three States that we counted Google gave these lawmakers more than twice as much as Anthropic. The registers show nothing from OpenAI there.
 - **The day when Anthropic became a sponsor isn't printed.** It wasn't on [the list of August 8, 2024](https://web.archive.org/web/20240808015937/https://www.ncsl.org/in-dc/task-forces/task-force-on-artificial-intelligence-cybersecurity-and-privacy), and it was on [the list of January 3, 2026](https://web.archive.org/web/20260103050200/https://www.ncsl.org/in-dc/task-forces/task-force-on-artificial-intelligence-cybersecurity-and-privacy). Its own first gift to one of the 13 is of June 2, 2026.
 - **Anthropic's people gave to many others.** The two members from Massachusetts got the same sum from the same nine people. Those nine gave to 20 committees in Massachusetts, and 12 of them got something from all nine. So that's no pick of the task force.
 - **The conference says that sponsors don't decide.** It told the Financial Times that a sponsorship "does not dictate the policy discussions or recommendations of the task forces".
 - **The task force writes no State's law.** Every State does that for itself.
-- **No paper that we found says why they gave.**
+- **The registers don't say why they gave.**
 
 ## The thirteen
 
@@ -54,7 +54,7 @@ On November 13, 2026 there was a reception and dinner in Washington, "a chance t
 
 The program of November 18, 2025 in Washington lists somebody from Anthropic's public policy team as one of the two speakers of a session, "Smarter States: Harnessing Agentic AI for Public Good". The programs from November 2025 to July 2026 have speakers from Google, Microsoft and Amazon Web Services, too.
 
-A seat at the table can cost as little as $15,000, says Monique Priestley, who sits on the task force for Vermont, in [the Financial Times](https://www.tovima.com/financial-times/the-people-who-really-write-the-rules-on-ai/), and that's more than Priestley earns as a lawmaker. What the task force itself costs isn't printed anywhere that we found. The conference's foundation has [a price list](https://www.ncsl.org/resources/details/ncsl-foundation-for-state-legislatures-sponsor-list), and Anthropic stands there among the sponsors for $15,000.
+A seat at the table can cost as little as $15,000, says Monique Priestley, who sits on the task force for Vermont, in [the Financial Times](https://www.tovima.com/financial-times/the-people-who-really-write-the-rules-on-ai/), and that's more than Priestley earns as a lawmaker. What the task force itself costs isn't on record here. The conference's foundation has [a price list](https://www.ncsl.org/resources/details/ncsl-foundation-for-state-legislatures-sponsor-list), and Anthropic stands there among the sponsors for $15,000.
 
 Three groups of the AI safety field are sponsors as well, the Alliance for Secure AI, Encode AI and the Future of Life Institute. None of the three was on the list of August 8, 2024 or on the one of January 3, 2026.
 

@@ -41,7 +41,7 @@ for c,(nm,ro,v) in enumerate((('Tim Scott','Banking Committee',S0['Tim Scott']['
     xx=100+c*1740; d.text((xx,y+175),nm,font=f(116,600,True),fill=INK); d.text((xx,y+310),ro,font=f(64,500),fill=SEC)
     d.text((xx,y+410),'18 months: $0',font=f(80,620),fill=SEC); w=f(80,620).getlength('18 months: $0'); d.text((xx,y+510),f'12 days: ${float(v):,.0f}',font=f(100,760),fill=RUST)
 y+=670; d.line((100,y,3500,y),fill=INK,width=5)
-d.text((100,y+26),"I found no record that ties the money to the bills or says who asked for it.",font=f(70,700),fill=INK)
+d.text((100,y+26),"Nothing here ties the money to the bills or says who asked for it.",font=f(70,700),fill=INK)
 d.text((100,y+124),"Each person's own money, not Anthropic's. Most came through a fund that the party shares with its senators.",font=f(60,480),fill=SEC)
 d.text((100,y+208),'Scott and Wicker: their own funds. Sources: Federal Election Commission; Congressional Record.',font=f(56,460),fill=SEC)
 im.save(sys.argv[1] if len(sys.argv)>1 else E/"CARD.png")

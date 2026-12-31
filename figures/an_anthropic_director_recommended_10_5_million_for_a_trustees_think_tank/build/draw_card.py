@@ -10,7 +10,7 @@ mx = 110
 KICK = "ANTHROPIC'S BOARD, ANTHROPIC'S TRUST AND THE THINK TANK RAND"
 HEAD = ('An Anthropic director recommended', '$10.5 million. A trustee got to spend it.')
 SUB = "It was for RAND, the think tank that the trustee ran. The director: Luke Muehlhauser, whose day job was at the donor. The trustee: Jason Matheny. The donor: Open Philanthropy, today Coefficient Giving, the group of early Anthropic investor Dustin Moskovitz and Cari Tuna."
-FOOT = ("The money went to RAND, and it wasn't Anthropic's. The board chose the trustees, and no paper that we have says how Luke Muehlhauser voted. The first papers that we have are of April 17, 2023 for the seat and of July 17, 2023 for the trustee. Both seats came without shares. We found no answer to the senator.")
+FOOT = ("The money went to RAND, and it wasn't Anthropic's. The board chose the trustees, and Vox doesn't say how Luke Muehlhauser voted. The first papers here are of April 17, 2023 for the seat and of July 17, 2023 for the trustee. Both seats came without shares. Whether the senator got an answer isn't on record here.")
 SOURCES = "Sources: Coefficient Giving's list of grants and archive of award pages; Good Ventures Foundation, tax return to June 30, 2023; Vox, July 17, 2023; Anthropic, Sept. 19, 2023; Luke Muehlhauser, April 17, 2023 and June 12, 2024; Senator Ted Cruz to RAND, Sept. 13, 2024, page 3."
 QUOTES = (("The donor's page on the $10.5 million", ('Q1', 'Q2')), ("Anthropic on its first trustees", ('Q9',)), ("Vox on the seats that the trust was to fill", ('Q14',)))
 MARKS = {'Q1': 'at the discretion of RAND president and CEO Jason Matheny', 'Q2': 'recommended by Luke Muehlhauser,', 'Q9': 'The Anthropic board chose these initial Trustees', 'Q14': 'and Muehlhauser will transition to the trust'}
@@ -133,7 +133,7 @@ def draw():
     D.text((mx + 70, y), "recommended by Luke Muehlhauser, for RAND's president to spend", font=sans(52, 600), fill=ACCT)
     z = mx + 1880
     D.rectangle((z, y + 8, z + 48, y + 56), fill='#cfc9ba')
-    D.text((z + 70, y), "recommended by others, or no page with a name", font=sans(52, 600), fill=SEC)
+    D.text((z + 70, y), "by others, or the donor's older pages name nobody", font=sans(52, 600), fill=SEC)
     y += 92
     x0, k, rh, last = mx + 1620, 1330 / 16500000, 80, None
     for d, m, t, l in A:
@@ -166,7 +166,7 @@ def draw():
         D.text((mx, row(i) + 48), q, font=sans(48, 500), fill=SEC)
     f = sans(48, 700)
     D.rectangle((px('2023-04-17'), row(0), W - mx, row(0) + 84), fill=INK)
-    D.text((px('2023-04-17') + 26, row(0) + 13), 'by April 17, the first paper that we have, until May 2024', font=f, fill='#ffffff')
+    D.text((px('2023-04-17') + 26, row(0) + 13), 'by April 17, the first paper here, until May 2024', font=f, fill='#ffffff')
     D.rectangle((px('2023-04-06'), row(1), px('2023-06-30'), row(1) + 84), fill=ACCT)
     D.text((px('2023-04-06') + 22, row(1) + 13), 'paid by June 30: tax return', font=f, fill='#ffffff')
     q = px('2023-10-02')

@@ -1,7 +1,7 @@
 # What this page does not show
 
 - **Two names with ten or more of the 21 are not on the map: Ro Khanna (13 of the 21) and Anthropic's own PAC (11 of the 21).** Khanna isn't drawn here. The PAC is the company's, not a politician, a party or a PAC of others. So these are 35 names with ten or more, not all of them.
-- No record found says who chose the names. That does not mean that there is none.
+- Nothing here says who chose the names, or that anybody did.
 - The line at ten people is our choice. At least a dozen more names have nine of the 21.
 - We are sure of the group as a whole, and only fairly sure of who exactly belongs to it. With other settings some people at the edge move.
 - The group was found in the gifts, and the main test runs on the same gifts. It shows that chance doesn't explain them. It doesn't show a cause.
@@ -16,7 +16,7 @@
 - People are matched by name, place and employer. A gift of $39,200 to Becerra from a person with the same name as one of the 21, but with another employer, is left out.
 - In the table of gifts "CA", "MD", "AK" and "MA" point to the state's files, not to a single entry.
 - Later reports can add gifts. The federal reports go to November 23, 2026.
-- "None found" for a public appeal means the places we could search. The Effective Altruism Forum, X and private messages were closed to us. The San Francisco Standard and The Alaska Story are given as our other pages quote them.
+- "None found" for a public appeal covers the places searched. The Effective Altruism Forum, X and private messages aren't among them. The San Francisco Standard and The Alaska Story are given as our other pages quote them.
 - Nobody is accused of anything. Giving to the same names as others is legal.
 
 [Back to the page](README.md)

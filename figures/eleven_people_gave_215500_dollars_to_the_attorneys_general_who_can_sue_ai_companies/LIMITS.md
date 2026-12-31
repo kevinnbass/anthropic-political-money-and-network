@@ -11,7 +11,7 @@
 - Raoul's reports since October 1 list only gifts of $1,000 and more. The full report comes in January 2027, so the count of the others can grow.
 - The usual limits on gifts were off in Raoul's race, by [the state's list](https://github.com/kevinnbass/nvidia-doj-letter-network/blob/main/figures/SM1-illinois-ai-safety-act-and-anthropics-money-in-illinois-politics/pages/isbe_limits_off_list_2026_general_election.html).
 - Everybody else is counted by name and ZIP code. Two people with one name and one ZIP code count once. Refunds to others aren't taken off, $14,300 at Bonta in May.
-- Encode's committee is counted from six of its reports, May 2025 to October 2026. We couldn't open the San Francisco Standard's story again and quote it from our saved copy.
-- We searched for public appeals to give to these three: posts at LessWrong from July to December 2026 and web searches. We found none. The Effective Altruism Forum was closed to us.
+- Encode's committee is counted from six of its reports, May 2025 to October 2026. The San Francisco Standard's story is quoted from our saved copy.
+- If there was a public appeal to give to these three, on the Effective Altruism Forum or elsewhere on the web, it isn't on record here.
 - The letters are this page's own. On our other maps the same letter is another person.
 - An employer line stands for one person, never for the employer.

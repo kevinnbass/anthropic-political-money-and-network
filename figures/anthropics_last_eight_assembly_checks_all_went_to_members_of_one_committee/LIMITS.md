@@ -1,6 +1,6 @@
 # What this page does not show
 
-**Why these eight got a check.** No paper says it, and we don’t know of a word of the company about it.
+**Why these eight got a check.** The company’s notice to the state doesn’t say it.
 
 **That a check changed a vote.** The committee voted on SB 813 on July 1, the Assembly on August 30, the bill was signed on September 9, and the eight checks came on October 30. The first checks of seven of the eight came between the two votes. Two Republicans of the committee voted yes on the floor and got nothing.
 
@@ -18,7 +18,7 @@
 
 **How much room each had.** The limit of $5,900 holds for one election, and the primary and November are two. “Room” here means less than $5,900 from Anthropic in the whole year before October 30.
 
-**Who runs the Bay Area Legislative Leaders PAC.** Its reports name no officeholder in control. No paper we have says who decides on its money.
+**Who runs the Bay Area Legislative Leaders PAC.** Its reports name no officeholder in control. They don’t say who decides on its money.
 
 **How many AI bills there were.** Five on July 1 is a count of titles. Other bills on that list may touch AI, too.
 

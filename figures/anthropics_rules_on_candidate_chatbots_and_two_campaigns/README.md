@@ -1,6 +1,6 @@
 # In 2024 Anthropic's rules didn't let a candidate build a chatbot of himself. In November 2026 a new sentence came in that "does not prohibit clearly disclosed parody". In between, two campaigns had their bots on Claude
 
-![The title says, The man who wrote California's AI safety law apologized for his own campaign's AI. It was a chatbot that played his opponent, on Anthropic's Claude. Four rows with a date. February 2024, Anthropic on that year's elections, This means that we don't allow candidates to use Claude to build chatbots that can pretend to be them, it dropped the ban on campaigns in September 2025. April 2026, Colin Allred's campaign in Dallas has a chatbot on Claude, in the form of Allred's 6-month-old puppy, beside it a paw. August 2026, Scott Wiener's campaign puts up a chatbot on Claude, it plays his opponent Connie Chan, labeled as a parody, the site said, say no to anything you ask. Five boxes run from Monday, August 3, when it goes up, to Friday, August 7, when it's taken down. He told her at a debate on October 1, It was a terrible mistake. November 2026, a new sentence in Anthropic's rules, it stands right behind the ban on posing as somebody else, This does not prohibit clearly disclosed parody, satire, or fiction. The small print says that Anthropic had dropped the ban on campaigns before this bot went up, so nothing here says that it broke a rule, that Wiener's side says that users pushed it to say bad things, that we found nothing that ties the new sentence to the bot, and that fooling voters is still banned](CARD.png)
+![The title says, The man who wrote California's AI safety law apologized for his own campaign's AI. It was a chatbot that played his opponent, on Anthropic's Claude. Four rows with a date. February 2024, Anthropic on that year's elections, This means that we don't allow candidates to use Claude to build chatbots that can pretend to be them, it dropped the ban on campaigns in September 2025. April 2026, Colin Allred's campaign in Dallas has a chatbot on Claude, in the form of Allred's 6-month-old puppy, beside it a paw. August 2026, Scott Wiener's campaign puts up a chatbot on Claude, it plays his opponent Connie Chan, labeled as a parody, the site said, say no to anything you ask. Five boxes run from Monday, August 3, when it goes up, to Friday, August 7, when it's taken down. He told her at a debate on October 1, It was a terrible mistake. November 2026, a new sentence in Anthropic's rules, it stands right behind the ban on posing as somebody else, This does not prohibit clearly disclosed parody, satire, or fiction. The small print says that Anthropic had dropped the ban on campaigns before this bot went up, so nothing here says that it broke a rule, that Wiener's side says that users pushed it to say bad things, that the rules don't tie the new sentence to the bot, and that fooling voters is still banned](CARD.png)
 
 | Day | What | In the words of the paper |
 |---|---|---|
@@ -136,7 +136,7 @@ It doesn't mention the sentence on parody. Fooling voters is still banned.
 
 ## Who has written about it
 
-[The Fogline](https://www.foglinesf.com/p/scott-wiener-s-campaign-chatbot-failed-the-ai-safety-leadership-test), a newsletter from San Francisco, had the bot and the rule of 2024 on August 25, 2026. It also tells of a chatbot of the candidate Dean Phillips in January 2024, for which OpenAI threw out the company behind it. The new sentence and the puppy came later or aren't in it. [PPC Land](https://ppc.land/anthropic-bans-claude-built-fake-sites-aimed-at-gaming-ai-answers/), a trade paper on advertising, has the new sentence on parody and writes that "its impersonation rule gains a carve-out". It doesn't have the bot. We found no piece that has both.
+[The Fogline](https://www.foglinesf.com/p/scott-wiener-s-campaign-chatbot-failed-the-ai-safety-leadership-test), a newsletter from San Francisco, had the bot and the rule of 2024 on August 25, 2026. It also tells of a chatbot of the candidate Dean Phillips in January 2024, for which OpenAI threw out the company behind it. The new sentence and the puppy came later or aren't in it. [PPC Land](https://ppc.land/anthropic-bans-claude-built-fake-sites-aimed-at-gaming-ai-answers/), a trade paper on advertising, has the new sentence on parody and writes that "its impersonation rule gains a carve-out". It doesn't have the bot.
 
 ## What speaks for them
 
@@ -144,7 +144,7 @@ It doesn't mention the sentence on parody. Fooling voters is still banned.
 - **Chan's campaign had asked the bot about her accent.** That's how the answers came out.
 - **Anthropic dropped the old ban openly** and said why.
 - **A labeled parody was probably fine before November, too,** because the old sentence is about misleading people.
-- **Nothing shows that the new sentence has to do with the bot.**
+- **Nothing here says that the new sentence has to do with the bot.**
 - **His law is about the largest AI companies and about catastrophes,** not about bots in campaigns.
 
 ## What is in this folder

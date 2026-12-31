@@ -99,7 +99,7 @@ The appeals court in Washington read it differently. In [its opinion](https://ww
 
 > However, Anthropic retained contractual prohibitions on the use of Claude for "lethal autonomous warfare" and for "mass surveillance of Americans."
 
-For that it cites papers of Anthropic, among them a declaration of Kaplan's. The one that we read says "prepared to authorize", and that's less than a permission. Anthropic [has asked for a rehearing](https://www.lawfaremedia.org/article/why-anthropic-is-asking-for-a-rehearing-en-banc), and we found no ruling on that.
+For that it cites papers of Anthropic, among them a declaration of Kaplan's. The one quoted here says "prepared to authorize", and that's less than a permission. Anthropic [has asked for a rehearing](https://www.lawfaremedia.org/article/why-anthropic-is-asking-for-a-rehearing-en-banc), and a ruling on that isn't on record here.
 
 ## The page for governments
 
@@ -129,7 +129,7 @@ The press had them in July 2026. We read five pieces and looked for two phrases 
 
 ## What speaks for him
 
-- **It was an offer,** for one customer, and it never took effect as far as we found.
+- **It was an offer,** for one customer, and nothing here says that it ever took effect.
 - **A human was to supervise it.**
 - **The sentence of October may be right as it stands.** It's about the Usage Policy, and the policy says that a government can get its own terms.
 - **Anthropic told the court itself** that it was ready to go that far, and that regular users have never been allowed to.

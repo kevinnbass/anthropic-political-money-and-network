@@ -171,7 +171,7 @@ def draw():
     y = max(yy, zz)
     d.line((L, y, RR, y), fill=INK, width=4)
     for k, line in enumerate(('Gifts to campaigns and joint funds. Three more to joint funds, $130,000, all went on to the party and another PAC and aren’t shown. Each gift is personal.',
-                              'No paper found says who asked for them, and none ties a gift to a bill. On June 21-23 others in politics got $116,663 from Anthropic’s people.',
+                              'Nothing here says who asked for them, or that anybody did, or ties a gift to a bill. On June 21-23 others in politics got $116,663 from Anthropic’s people.',
                               'Banks’s corrected reports print “Information Requested” where the first ones printed Anthropic.')):
         t(L, y+64+k*58, line, 46, 500, SEC, width=RR-L)
     t(L, y+238, 'Sources   Federal Election Commission, reports to November 23, 2026; lobbying reports for Anthropic, October 2025 to June 2026; Congress, bill records; Congressional Record.', 44, 450, MUTE, width=RR-L)

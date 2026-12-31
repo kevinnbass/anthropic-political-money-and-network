@@ -57,7 +57,7 @@ The employer on each person's latest gifts. What every single gift prints stands
 1. **We picked the ten Democrats because this group had given to them**, and we set the line of six after we had seen the gifts.
 2. **Donors move when their candidate quits or loses.** By September Turek was the party's nominee.
 3. **Several of the ten Democrats had plans for AI.** A shared view explains a lot.
-4. **A newsletter recommended Turek in public.** For the ten names together no public appeal was found.
+4. **A newsletter recommended Turek in public.** For the ten names together no public appeal is on record here.
 5. **Everywhere but at Patrick Roath this money is a small part** of what people gave from the first to the last of these days: less than one dollar in seven.
 6. **Others gave more to Ossoff's joint fund.** From May 15 to July 23 seventeen other people gave it more than $20,000 each, up to $59,300.
 7. **These six aren't the only ones who list Anthropic.** Others who list it gave to seven of the ten Democrats in the same weeks, $3,500 or more each.

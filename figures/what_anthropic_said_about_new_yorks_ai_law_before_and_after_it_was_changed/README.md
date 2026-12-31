@@ -47,10 +47,10 @@ Bores also wrote that the bill covers only companies that spend more than $100 m
 | "It also appears multi-million dollar fines could be imposed for minor, technical violations" | up to $10 million, then up to $30 million | up to $1 million, then up to $3 million |
 | "Definition of ‘safety incident’ is extremely broad/unclear" | also a model that acts without being asked, the failure of any control, use without permission | four cases, most of them with death or injury |
 | "the turnaround time is v short (72 hours!)" | 72 hours | 72 hours |
-| "it’s not clear you’d get an opportunity to correct it before enforcement kicks in" | no such chance in it | none that we found |
+| "it’s not clear you’d get an opportunity to correct it before enforcement kicks in" | no such chance in it | none is shown here |
 | "Any state proposals should be narrowly focused on transparency and not overly prescriptive." | "A large developer shall not deploy a frontier model if doing so would create an unreasonable risk of critical harm." | that sentence isn't in it |
 
-So three of the five went the way Clark had asked for, and two didn't. **No paper that we have says why.** The bill's author told the City Council that "the companies" had argued against the fines, without a name ([transcript, page 368](https://legistar.council.nyc.gov/View.ashx?M=F&ID=16072068&GUID=9B847001-F259-4249-A1F5-164513F6E207)).
+So three of the five went the way Clark had asked for, and two didn't. **The reason isn't on record here.** The bill's author told the City Council that "the companies" had argued against the fines, without a name ([transcript, page 368](https://legistar.council.nyc.gov/View.ashx?M=F&ID=16072068&GUID=9B847001-F259-4249-A1F5-164513F6E207)).
 
 ## What Anthropic says today
 
@@ -75,7 +75,7 @@ So three of the five went the way Clark had asked for, and two didn't. **No pape
 - **Clark said it in public and with a name,** on the day after the vote.
 - **Anthropic backed the model for the new text.** New York's new text is built on California's SB 53, and Anthropic [endorsed that one](https://www.anthropic.com/news/anthropic-is-endorsing-sb-53) on September 8, 2025, three weeks before it was signed. Its witness told the Council that it was the only company on the panel to do so.
 - **"Strengthen" can have a meaning.** The governor opened the talks in December 2025 with California's words. The lawmakers got things back that go further, the 72 hours among them and an office of its own ([Route Fifty](https://www.route-fifty.com/artificial-intelligence/2025/12/hochul-signs-watered-down-ai-regs-new-york-lawmakers-still-got-some-wins/410333/)). Compared with California the new text is stronger, compared with the one of June 2025 it's weaker.
-- **Others pushed, too, and harder.** The two sponsors told the Council that OpenAI had opposed the bill. We found no paper that says who got which change.
+- **Others pushed, too, and harder.** The two sponsors told the Council that OpenAI had opposed the bill. Who got which change isn't on record here.
 - **Later Anthropic asked for more than New York has.** In June 2026 it proposed that the government should be able to block a dangerous model ([essay](https://darioamodei.com/post/policy-on-the-ai-exponential)).
 - **The bill's author quoted Anthropic for it.** The memo has Anthropic's words from [an article of October 31, 2024](https://www.anthropic.com/news/the-case-for-targeted-regulation), that such laws are urgent. So it wanted a law, and it says that it had concerns about this one.
 - **The accusation isn't new.** On November 18, 2026 the Center for AI Safety wrote that Anthropic "has lobbied to weaken" the RAISE Act and other laws ([release](https://safe.ai/news/anthropic-is-not-a-safe-ai-company)).

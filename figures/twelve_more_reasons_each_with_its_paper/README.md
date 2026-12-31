@@ -87,7 +87,7 @@ CAISSI is the government's office that tests AI models. Until June 2025 it was c
 
 > Artificial Intelligence National Security Safeguards Act; provisions related to Artificial Intelligence
 
-It has no number, and we didn't find it among the titles of the bills of this Congress or in the Congressional Record.
+It has no number, and a search for it among the titles of the bills of this Congress and in the Congressional Record came up empty.
 
 **For Anthropic:** it may be a draft, companies lobby on those, too, and that's legal. Or it's another name for a bill that has a number. [The full page](https://github.com/kevinnbass/anthropic-outside-lobbying-firms/tree/main/the_ai_bill_without_a_number)
 

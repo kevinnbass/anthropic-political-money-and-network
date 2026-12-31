@@ -24,6 +24,6 @@ for i,r in enumerate(S):
     d.text((X,y+8),n,font=f(s,680),fill=col); d.text((X,y+94),dist,font=f(44,560),fill=SEC)
     for j,c in enumerate((RUST,'#1d4e6b','#8a6a00',INK)): d.ellipse((X+190+j*50,y+100,X+226+j*50,y+136),fill=c)
 b=y0+21*h+20; d.line((100,b,3500,b),fill=INK,width=5)
-for k,t in enumerate(('Red: got AI laws through their states. The one new Democrat missing: Eric Jones, called Nov. 13.','An employer stands for one person and that person\'s own money. No record found says who made the list.','Sources: Federal Election Commission, report 2053516; Clerk of the House, December 17, 2026.')): 
+for k,t in enumerate(('Red: got AI laws through their states. The one new Democrat missing: Eric Jones, called Nov. 13.','An employer stands for one person and that person\'s own money. Nothing here says who made the list.','Sources: Federal Election Commission, report 2053516; Clerk of the House, December 17, 2026.')): 
     ft=f(62 if k<2 else 52,600 if k==0 else 500); assert ft.getlength(t)<3420,t; d.text((100,b+30+k*88),t,font=ft,fill=INK if k==0 else SEC)
 im.save(sys.argv[1])

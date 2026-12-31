@@ -2,7 +2,7 @@ Four states regulate the strongest AI. Anthropic says it helped pass three.
 
 55 bills in 19 states through Dec. 27, 2026. Five signed. New York’s March 2026 law replaced its December 2025 law. California vetoed SB 1047. Texts were missing for 232 bills.
 
-Anthropic’s 2026 report, pp. 8–9. “In 2025 and 2026, we worked with lawmakers to strengthen and pass California’s SB 53, New York’s RAISE Act, and Illinois’s SB 315.” No paper found on its role in Connecticut’s SB 5.
+Anthropic’s 2026 report, pp. 8–9. “In 2025 and 2026, we worked with lawmakers to strengthen and pass California’s SB 53, New York’s RAISE Act, and Illinois’s SB 315.” Its sentence doesn’t name Connecticut’s SB 5.
 
 The four laws use a revenue threshold of more than $500 million a year. Extra duties also depend on training above 10 to the 26th power operations. The Frontier Ledger reports $4.6 billion in 2025 revenue for Anthropic.
 

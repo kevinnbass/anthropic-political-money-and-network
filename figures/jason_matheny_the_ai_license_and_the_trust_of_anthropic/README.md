@@ -132,7 +132,7 @@ That's how it stood on [Anthropic's page](https://www.anthropic.com/news/the-lon
 
 ## The senator's letter
 
-On September 13, 2024 Senator Ted Cruz [wrote to him](https://permanent.fdlp.gov/gpo233961/2024.09.13Sen.CruzLtrtoRANDreAIRedacted.pdf). The letter leans on a report by Politico of December 2023 that we couldn't open:
+On September 13, 2024 Senator Ted Cruz [wrote to him](https://permanent.fdlp.gov/gpo233961/2024.09.13Sen.CruzLtrtoRANDreAIRedacted.pdf). The letter leans on a report by Politico of December 2023. In the senator's words:
 
 > RAND apparently had an outsized role in drafting the AI Executive Order—and Section 4, in particular.
 
@@ -144,12 +144,12 @@ On the trust he wrote "For instance, you are one of five members on Anthropic's 
 
 > Explain, in detail, RAND's role in drafting the AI Executive Order.
 
-We found no answer.
+An answer isn't on record here.
 
 ## What speaks for Matheny
 
 - **It was public.** Vox had printed his name two weeks before the nine pages, and Congress can read Vox.
-- **We don't know since when he was a trustee.** No paper that we have names the day. So the form can be right as it stands.
+- **We don't know since when he was a trustee.** Vox and Anthropic's page don't name the day. So the form can be right as it stands.
 - **The form asks for a "fiduciary".** Nobody has decided if a seat on this trust falls under it. The questions of August had nothing on other posts.
 - **RAND's footnote is about RAND.** "Mandatory disclosure" can mean that its people tell RAND, and a testimony isn't a research publication, it says there.
 - **He'd asked for licenses, the reports and the law in April 2023,** before Vox had his name.

@@ -151,7 +151,7 @@ def draw():
     d.line((x0, ax, x0+20*k, ax), fill=INK, width=4)
     t(x0, ax+70, 'US unemployment. The warning runs until May 2030.', 56, 480, SEC, width=RW)
     y = band(max(b-60, ax+70)+46)
-    for s, c in (('No paper shows that a bill came out of the interview. 15 is a floor: X and TV weren’t searched. The half is Axios’s sentence; Amodei said “Yes” to it on CBS.', SEC),
+    for s, c in (('No paper shows that a bill came out of the interview. 15 is a floor: X and TV aren’t covered here. The half is Axios’s sentence; Amodei said “Yes” to it on CBS.', SEC),
                  ('Hearings, floor speeches and bills have Elon Musk’s and Bill Gates’s forecasts as often as this one, in six papers each.', SEC),
                  ('The economists can’t measure first-time workers, and US junior jobs fell more where AI is used most. The warning can still come true.', SEC),
                  ('Sources: House hearing 119-60730; the 15 papers; Amodei’s essay; H.R. 10044; Anthropic Economic Index, Dec. 15, 2026; Fortune, Sept. 1, 2026.', MUTE)):

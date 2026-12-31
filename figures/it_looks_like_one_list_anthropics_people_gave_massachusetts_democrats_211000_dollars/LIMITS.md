@@ -2,7 +2,7 @@
 
 ## Who made a list
 
-No paper found names a list, an author of it, a form, an adviser or a request. We looked for a public page that names the 16 recipients together as people to give to: 116 web searches on December 29, 2026, party pages, newsletters, forums and donation forms. The closest were news reports on these same gifts and pages with a handful of the names for other reasons. **Not finding one proves nothing.** "It looks like one list" is a conclusion from the pattern of the gifts, and the reader can test it on [the table](tables/the_list.tsv).
+Nothing here names a list, an author of it, a form, an adviser or a request. If there was a public page that names the 16 recipients together as people to give to, it isn't on record here. The closest are news reports on these same gifts and pages with a handful of the names for other reasons. **That proves nothing.** "It looks like one list" is a conclusion from the pattern of the gifts, and the reader can test it on [the table](tables/the_list.tsv).
 
 The order of the names and the four blocks are ours. They follow from who gave to whom, and nobody printed them. A person who gives the legal maximum to a group of leaders may come to the same round sum as another person without knowing about it. What this can't explain easily is three sums split evenly over the same 16 names.
 
@@ -51,7 +51,7 @@ For everybody else, one person is the same last name and the same first three le
 
 ## What an employer entry can show
 
-An employer is what a campaign writes down. It doesn't show that the company knew of a gift, asked for it or paid for it. One entry prints "Anthropic Pmb" and two print "Athropic," and they count. The zero of the five other companies means that no gift to the six prints their names in this period. Spouses, lobbyists and clients weren't searched.
+An employer is what a campaign writes down. It doesn't show that the company knew of a gift, asked for it or paid for it. One entry prints "Anthropic Pmb" and two print "Athropic," and they count. The zero of the five other companies means that no gift to the six prints their names in this period. The count doesn't cover spouses, lobbyists and clients.
 
 ## What the days show
 
@@ -59,7 +59,7 @@ All days are days of deposit. They come from the reports of each campaign. A cam
 
 ## What the legal maximum shows
 
-The sums in [the table](tables/the_legal_maximum.tsv) are read from chapter 55, section 7A, for a person who isn't a lobbyist. They say what the law allows in a year. This page doesn't judge whether every single gift was within the limits, and no ruling on any of them was found.
+The sums in [the table](tables/the_legal_maximum.tsv) are read from chapter 55, section 7A, for a person who isn't a lobbyist. They say what the law allows in a year. This page doesn't judge whether every single gift was within the limits, and no ruling on any of them is on record here.
 
 ## What happened in the room
 

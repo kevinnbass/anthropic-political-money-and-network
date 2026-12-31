@@ -22,7 +22,7 @@
 
 **That a gift has to do with an act.** Gifts, acts and primaries stand side by side by day. No record ties one to the other, and none shows that a lawmaker knew of a gift when a bill was filed.
 
-**What a lawmaker’s campaign kept.** Many gifts went to joint funds. A joint fund splits a gift between the campaign and others. The six gifts of A, B and C to the joint funds of Guthrie and Ricketts reached the two campaigns in full, $3,500 for the primary and $3,500 for the general election each, by the campaigns’ own reports. For the bigger gifts we didn’t follow the split. The sums here are what campaigns and the lawmakers’ own joint funds took in. Leadership PACs, and funds of several politicians, aren’t counted.
+**What a lawmaker’s campaign kept.** Many gifts went to joint funds. A joint fund splits a gift between the campaign and others. The six gifts of A, B and C to the joint funds of Guthrie and Ricketts reached the two campaigns in full, $3,500 for the primary and $3,500 for the general election each, by the campaigns’ own reports. For the bigger gifts the split isn’t shown here. The sums here are what campaigns and the lawmakers’ own joint funds took in. Leadership PACs, and funds of several politicians, aren’t counted.
 
 **The exact day of every gift.** The days are those in the campaigns’ reports. Capito’s report has A and C on May 2, the report of WinRed, the site for Republican gifts, has both on May 1.
 

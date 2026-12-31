@@ -33,7 +33,7 @@ It would also keep the states out. "No State or political subdivision of a State
 
 On September 16 [The Record](https://therecord.media/frontier-act-ai-bill-house-brett-guthrie) wrote that the bill "has garnered support from OpenAI, Anthropic", and quoted Guthrie: "I'm not going to say that the bill is going to move," and: "It's really complicated, and I wouldn't want to do something in a lame duck session to do it quickly and not get it right." On November 19 Trahan [announced an updated version](https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3871).
 
-Anthropic itself hasn’t published a word on H.R. 9925 that we found. Its [lobbying report](https://lda.gov/filings/public/filing/d0b9f104-2212-4fcc-8304-5c978c366768/print/) for July to September 2026 names the bill and doesn’t say for or against.
+A word by Anthropic itself on H.R. 9925 isn’t on record here. Its [lobbying report](https://lda.gov/filings/public/filing/d0b9f104-2212-4fcc-8304-5c978c366768/print/) for July to September 2026 names the bill and doesn’t say for or against.
 
 ## Who gives to both?
 

@@ -28,7 +28,7 @@ for p in P:
 FACT={'Rishi Sunak':('to July 2024','October 2025'),'Matt Clifford':('from September 2023','September 2026'),'Nitarshan Rajkumar':('to August 2024','by February 2026'),'Liam Booth-Smith':('to May 2024','May 2025'),'Ian Hogarth':('from June 2023, still','2023'),'Paul Christiano':('from September 2023','to April 2024')}
 if {p['who']:(p['when'],p['since_or_until']) for p in P}!=FACT: bad('a year in the table')
 for w in ("# Three of the people who set up Britain's AI safety office went to work for Anthropic. One of them was the prime minister\n",'are Rishi Sunak, Matt Clifford and Nitarshan Rajkumar.','from October 9, 2025, registered October 29, 2025','has since May 28, 2025','on September 19, 2023, and his is one of them','from November 3, 2023 on','until May 2024. The','On December 15, 2026'): need(w)
-for w in ("We found no job of Hogarth's at Anthropic.",'Nothing here says that the trust brought the partnerships.','Three of six.','trustees get no shares','is not on the government\'s page','is not known. The government had announced','of February 16, 2026','to September 26, 2026','had seven members. For five of them'): need(w,X)
+for w in ("For Hogarth these papers show shares in Anthropic, sold since, and no job there.",'Nothing here says that the trust brought the partnerships.','Three of six.','trustees get no shares','is not on the government\'s page','is not known. The government had announced','of February 16, 2026','to September 26, 2026','had seven members. For five of them'): need(w,X)
 body='\n'.join(l for l in A.split('\n') if not l.startswith('![')); pool=[q['words'] for q in Q]
 for x in re.findall(r'(?<!\w)"([^"\n]+)"',body):
     if not any(x.strip('.') in w for w in pool): bad('a passage that is in no table: '+x[:80])

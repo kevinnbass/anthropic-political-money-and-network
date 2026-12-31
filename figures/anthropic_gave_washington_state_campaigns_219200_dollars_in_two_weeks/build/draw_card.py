@@ -79,7 +79,7 @@ d.line((M,3640,W-M,3640),fill=LINE,width=5)
 MS=[r for r in rows('four_companies_and_the_four_funds_2026') if r['company']=='Microsoft'][0]['everything_in_the_state_file_2026']
 for k,s in enumerate(('Companies may give in Washington State, and others give to both parties, too.',
  f'Microsoft gave far more there in 2026: ${float(MS)/1e6:.1f} million, most of it to one political committee.',
- 'No record we found says why a check was sent. The report doesn\'t say what the "AI Tax" is.',
+ 'The reports don\'t say why a check was sent. The report doesn\'t say what the "AI Tax" is.',
  'One lawmaker, who got no check, plans a tax on data centers and AI use.',
  'Two lawmakers\' campaigns later refunded the $1,200.')): t(M,3740+k*90,s,I(70,620 if k==0 else 480),INK if k==0 else GRAY)
 t(M,4225,'Source: Washington State Public Disclosure Commission, reports L3c 2074491 and 2077425, L2 2074578, Interpretation 26-01; data.wa.gov.',I(50,450),GRAY)

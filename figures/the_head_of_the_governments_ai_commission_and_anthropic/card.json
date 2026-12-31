@@ -53,7 +53,7 @@
    }
   ],
   "foot": [
-   "The papers don’t say on which day he put his money in, and none that we found says",
+   "The papers don’t say on which day he put his money in, and they don’t say",
    "that he broke a rule. His commission had finished its report in March 2021. The form is",
    "from 2018, Anthropic didn’t exist yet, and the law keeps everybody’s form secret.",
    "Whether he has sold any shares isn’t known."
@@ -145,10 +145,10 @@
    "box": [
     130,
     2471,
-    2770,
+    2441,
     2538
    ],
-   "text": "The papers don’t say on which day he put his money in, and none that we found says"
+   "text": "The papers don’t say on which day he put his money in, and they don’t say"
   },
   {
    "box": [

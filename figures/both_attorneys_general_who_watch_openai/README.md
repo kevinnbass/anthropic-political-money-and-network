@@ -4,7 +4,7 @@
 
 In October 2025 OpenAI, which began as a nonprofit, turned into more of a business. The attorneys general of California and Delaware both let it pass, for a list of promises on safety. Both offices watch over those promises, and both attorneys general ran for another term in 2026. This page puts the money, the days and the papers of both states side by side.
 
-**No paper that we found ties any of this money to a case.** Gifts of employees are their own gifts and not the company's. What speaks against a big reading comes [right after the table](#what-speaks-against-a-big-reading), what the page does not show stands in [LIMITS.md](LIMITS.md).
+**The reports show who gave what and when, not that the money had to do with a case.** Gifts of employees are their own gifts and not the company's. What speaks against a big reading comes [right after the table](#what-speaks-against-a-big-reading), what the page does not show stands in [LIMITS.md](LIMITS.md).
 
 ## Side by side
 
@@ -152,7 +152,7 @@ It adds up the gifts, the reports and the clubs again, and holds this page again
 
 The papers were read and counted by Claude, an AI model made by Anthropic, the company that this page is about. So please open the sources yourself. Parts of this were told before by [Sludge](https://readsludge.com/2026/07/17/ai-companies-are-funding-the-ags-investigating-them/) (the clubs, July 17), [the San Francisco Standard](https://sfstandard.com/2026/07/18/ai-s-new-political-donor-class-already-outspending-big-tech-s-last-one/) (July 18: "a handful of Anthropic employees maxed out to Rob Bonta, the incumbent attorney general."), [Spotlight Delaware](https://spotlightdelaware.org/2026/09/04/ai-money-floods-into-delawares-race-for-ag-just-as-states-ponder-new-rules/) and [The Lever](https://www.levernews.com/ais-dela-win/).
 
-Corrected on Dec. 24, 2026: until now the page counted a second gift of $1,200 to Jennings' campaign, of March 8, 2026, as one from somebody at Anthropic, and that was wrong. California's file prints Anthropic for that giver on June 1, 2026, the federal record prints another employer or none in May and in June, and no paper that we found says where the giver worked in March. So that gift is out, and the $1,200 from Peter Lofgren stays. The card and every other number are as they were.
+Corrected on Dec. 24, 2026: until now the page counted a second gift of $1,200 to Jennings' campaign, of March 8, 2026, as one from somebody at Anthropic, and that was wrong. California's file prints Anthropic for that giver on June 1, 2026, the federal record prints another employer or none in May and in June, and neither says where the giver worked in March. So that gift is out, and the $1,200 from Peter Lofgren stays. The card and every other number are as they were.
 
 ## Draw the card again
 

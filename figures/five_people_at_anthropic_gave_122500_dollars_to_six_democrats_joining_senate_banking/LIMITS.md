@@ -1,6 +1,6 @@
 # What this page does not show
 
-**That a seat came from a gift.** No paper says that. The release gives no reasons, and the last of these gifts is of October 9, 2026, the list of December 29.
+**That a seat came from a gift.** Nothing here says that. The release gives no reasons, and the last of these gifts is of October 9, 2026, the list of December 29.
 
 **That the five gave because of Banking.** They gave $94,500 to six new Democrats who go to other committees.
 

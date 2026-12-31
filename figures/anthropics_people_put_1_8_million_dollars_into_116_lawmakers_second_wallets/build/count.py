@@ -48,7 +48,7 @@ def check(args):
     equal((R[0]['of_them_from_people_who_list_Anthropic'], R[1]['their_dollars'], R[1]['dollars']), ('0', '35000', '66500'), 'Ross')
     page, limits, alt = [(ROOT/x).read_text(encoding='utf-8') for x in ('README.md', 'LIMITS.md', 'ALT.txt')]
     equal(page.splitlines()[0], '# Anthropic’s people put $1.8 million into 116 lawmakers’ second wallets.', 'headline')
-    equal((limits.startswith('# What this page does not show\n'), len(alt) < 1000, 'no paper found says why somebody gave' in alt), (True,)*3, 'page, limits, alt')
+    equal((limits.startswith('# What this page does not show\n'), len(alt) < 1000, 'nothing here says why somebody gave' in alt), (True,)*3, 'page, limits, alt')
     if args.papers:
         tree = XML.parse(args.papers/'MemberData_20261223.xml').getroot()
         d = {m.findtext('member-info/official-name') for m in tree.find('members') if m.findtext('member-info/party') == 'D'}

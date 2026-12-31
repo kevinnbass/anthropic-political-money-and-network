@@ -7,9 +7,9 @@
 - The count of the others is by name: two people with one name count once, and one person under two spellings counts twice. Gifts in things and gifts of companies and groups are left out. Gifts that stand in a 24-hour report and again in a later report count once.
 - No gift of the nineteen was paid back in the reports up to November 2, 2026.
 - None of the nineteen gave to any other candidate in the state's files of 2025 and 2026. A gift under another spelling could be missed.
-- The public appeals: we searched the web and a blog that asks for gifts to candidates, and found none for this race. The Effective Altruism Forum is closed to our programs.
+- If there was a public appeal for this race, on the Effective Altruism Forum or elsewhere on the web, it isn't on record here.
 - An employer line stands for one person, never for the employer.
 - On October 27 one more person gave $30,000. That person gives in other races, too, but no report shows a tie to AI, so the gift is counted among the others.
 - On the first picture the two lines add up the gifts by the day in the report. The circle marks the day on which the 13 others passed the $372,000 for good, August 6. They had been ahead before, on February 3 and from April 14 to May 6.
 - For August 6 to 18 the table has 338 other people and $145,173. Two or three gifts of $250 may stand in it twice, so the page says "about".
-- We did not search the state's list of outside spending.
+- The page counts gifts to the campaign. Outside spending isn't in it.

@@ -111,7 +111,7 @@ def draw():
     y = para(L, y+144, '“'+S['rule']+'”', 128, RR-L, 560, INK, 1.2, mark='where relevant.”')
     y -= 66
     d.line((L, y, RR, y), fill=INK, width=4)
-    y = para(L, y+98, 'Some of the 19 are hard on Anthropic, and six name it only once or twice. TIME does no better on its own deal with OpenAI: 5 of 20 stories that name OpenAI ten times or more tell you about it. No document I have shows that Benioff touched a story.', 80, RR-L, 580, INK, 1.24, serif=False)
+    y = para(L, y+98, 'Some of the 19 are hard on Anthropic, and six name it only once or twice. TIME does no better on its own deal with OpenAI: 5 of 20 stories that name OpenAI ten times or more tell you about it. Nothing here says that Benioff touched a story.', 80, RR-L, 580, INK, 1.24, serif=False)
     y = para(L, y+2, 'Sources: time.com, all 6,302 addresses from January 1 to December 30, 2026, pages read December 30; Salesforce Ventures. Lynne Benioff is co-owner.', 58, RR-L, 480, MUTE, 1.24, serif=False)
     return im.crop((0, 0, W, int(y+6)))
 

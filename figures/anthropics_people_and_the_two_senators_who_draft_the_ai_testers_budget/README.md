@@ -9,7 +9,7 @@ From January 2025 to September 2026 eight people who list Anthropic as their emp
 **What speaks against a big reading:**
 
 - **It's their own money, and it's legal.** Every gift is in a public report. Anthropic itself may not give to a campaign.
-- **Nothing here shows that a gift had to do with the budget.** The two didn't write that they wanted money for it, and we found no paper in which a giver speaks of it.
+- **Nothing here shows that a gift had to do with the budget.** The two didn't write that they wanted money for it, and the reports of the gifts don't say why anybody gave.
 - **Many want more money for this office.** The White House asked for $27 million, more than the panel's draft. [OpenAI wrote to the panel](https://www.nextgov.com/artificial-intelligence/2026/12/lawmakers-signal-aim-greater-frontier-ai-model-evaluation-funding-next-year/417878/) for more, too, and senators of both parties want it.
 - **The lobbying reports don't name the office.** The firm's reports say "artificial intelligence" and the budget bills. None of Anthropic's own three reports of 2026 names this office. [The first](https://lda.gov/filings/public/filing/90cc74f3-1bd5-40c1-bba0-8d6e00fbb200/print/) has a line on the budget with the Census Bureau, the Food and Drug Administration, the Bureau of Labor Statistics and an AI program of the Energy Department. [The second](https://lda.gov/filings/public/filing/812e5787-90df-48ef-a801-500468d63047/print/) has only that AI program in it, but it lists the Commerce Department, where the office sits, among those who were lobbied. [The third](https://lda.gov/filings/public/filing/d0b9f104-2212-4fcc-8304-5c978c366768/print/) has no line on the budget.
 - **The letter of 2025 isn't Anthropic's alone.** 24 groups signed it, it went to four senators, it's about the whole agency's work on AI, and it's eleven months older than the first gift.
@@ -50,7 +50,7 @@ The AI companies and the big tech companies, with Southwest Airlines as number t
 | OpenAI | 0 | $0 | $0 | $0 |
 | Nvidia | 0 | $0 | $0 | $0 |
 
-Companies also have PACs. In the same time those of Amazon gave the two $11,500, of Microsoft $7,500 and of Google $2,500. We found nothing from a PAC of Anthropic, OpenAI or Nvidia. The PACs of Southwest Airlines and of its pilots gave the two $26,000. Together with its people that's $89,250, still less than what came from the people at Anthropic.
+Companies also have PACs. In the same time those of Amazon gave the two $11,500, of Microsoft $7,500 and of Google $2,500. A PAC of Anthropic, OpenAI or Nvidia isn't among the givers. The PACs of Southwest Airlines and of its pilots gave the two $26,000. Together with its people that's $89,250, still less than what came from the people at Anthropic.
 
 ## The ten gifts from Anthropic
 

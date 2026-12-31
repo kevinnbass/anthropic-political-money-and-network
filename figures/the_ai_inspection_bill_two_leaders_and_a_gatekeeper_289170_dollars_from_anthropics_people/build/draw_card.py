@@ -170,7 +170,7 @@ def draw():
     y += 610
     d.line((L, y, RR, y), fill=INK, width=4)
     for k, line in enumerate(('28 people, each with their own money. Campaigns, own PACs and joint funds. A joint fund passes a part on to the party. Dots leave out refunds of $431.',
-                              'No paper found says who asked for the gifts, and none ties a gift to the bill. Some came before the draft of June 4.')):
+                              'Nothing here says who asked for the gifts, or ties a gift to the bill. Some came before the draft of June 4.')):
         t(L, y+66+k*60, line, 48, 560 if k else 500, INK if k else SEC, width=RR-L)
     t(L, y+196, 'Sources   Federal Election Commission, reports to November 23, 2026; H.R. 9925; The Record, September 16, 2026.', 44, 450, MUTE, width=RR-L)
     return im.crop((0, 0, W, int(y+236)))

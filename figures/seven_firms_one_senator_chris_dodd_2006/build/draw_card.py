@@ -55,7 +55,7 @@ t(RR,780,'January 2007: Dodd chairs the Senate Banking Committee',52,600,INK,'r'
 f=[z for z in R if z['kind']=='finance']; pe=sum(int(z['people']) for z in f); do=sum(int(z['dollars']) for z in f)
 d.line((L,y,RR,y),fill=INK,width=4); y+=80
 t(L,y,f"{pe} people at the seven firms, ${do:,}. Only the AIG email is known.",64,760,width=RR-L); y+=74
-t(L,y,'No record found says who asked at the other six. In 2003 and 2004 together 147 people at these firms had given to Dodd.',52,560,SEC,width=RR-L); y+=66
+t(L,y,'Nothing here says who asked at the other six. In 2003 and 2004 together 147 people at these firms had given to Dodd.',52,560,SEC,width=RR-L); y+=66
 t(L,y,"On January 11, 2007 Dodd announced a run for president. An employer line is one person's own money, not the employer's.",52,560,SEC,width=RR-L); y+=64
 t(L,y,'Sources   Federal Election Commission, gifts of 2003 to 2006; Hot Air and Sunlight Foundation, March 30, 2009, on the email; Senate Banking Committee.',46,500,MUTE,width=RR-L); y+=48
 im=im.crop((0,0,W,int(y))).resize((3000,round(y*3000/W)),Image.Resampling.LANCZOS); o=Path(sys.argv[1]) if len(sys.argv)>1 else B.parent/'CARD.png'; im.save(o)

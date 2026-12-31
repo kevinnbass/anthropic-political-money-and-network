@@ -2,7 +2,7 @@
 
 - **That Amodei or Anthropic is against the DNA bill.** They're for it.
 - **That he never asked Congress for DNA checks.** He did, in June. The three bills are the ones that he named in November.
-- **Why the bill isn't in his November essay.** He doesn't say. We found no later word of his or of Anthropic's for this bill by name, and we haven't seen everything.
+- **Why the bill isn't in his November essay.** He doesn't say. If there is a later word of his or of Anthropic's for this bill by name, it isn't on record here.
 - **What Anthropic's lobbyists talked about.** The reports name bills and subjects, nobody writes down the talks.
 - **That the chip bill took the DNA bill's place,** or that anybody blocked it.
 - **That the DNA bill would work.** We say nothing about that.

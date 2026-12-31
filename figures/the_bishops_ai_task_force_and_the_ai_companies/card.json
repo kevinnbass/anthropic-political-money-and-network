@@ -3,7 +3,7 @@
   "foot": [
    "Some of the eleven met with Google, Meta, Microsoft and OpenAI, too. The chairman",
    "says: “We do not endorse companies or their products.” Religion News Service doesn’t",
-   "name the four companies, and we found no page that says that a visit put anybody on",
+   "name the four companies, and a visit before doesn’t show that it put anybody on",
    "the list. Sources: Religion News Service, National Catholic Reporter, OSV News, SIR, the",
    "bishops’ conference, National Catholic Register, Archbishop Etienne’s blog."
   ],
@@ -78,7 +78,7 @@
     "A month later the bishops named eleven people for their AI task force.",
     "Five of them had visited Anthropic:"
    ],
-   "rest": "For the other six we found no visit:"
+   "rest": "For the other six no visit is shown:"
   },
   "prints": [
    {
@@ -175,10 +175,10 @@
    "box": [
     130,
     2720,
-    2797,
+    2624,
     2787
    ],
-   "text": "name the four companies, and we found no page that says that a visit put anybody on"
+   "text": "name the four companies, and a visit before doesn’t show that it put anybody on"
   },
   {
    "box": [
@@ -382,10 +382,10 @@
    "box": [
     130,
     2105,
-    1182,
+    1165,
     2158
    ],
-   "text": "For the other six we found no visit:"
+   "text": "For the other six no visit is shown:"
   },
   {
    "box": [

@@ -133,7 +133,7 @@ The revenue line was $100 million in July 2025, and the legislature’s analysis
 ## What speaks against a big reading
 
 1. **Most of the points were older.** 14 of the 15 stood in SB 1047, in the experts’ report or in both. The legislature’s analysis says: "This bill draws inspiration from SB 1047, EU AI Act, and the Working Group report". Nine of the 12 points of SB 1047 were in it before Anthropic’s letter.
-2. **One day between two papers proves nothing,** and neither do 27 days in 2024. A bill of that length is hardly written overnight. No paper found says who wrote which line, or that a line of the draft is in the law.
+2. **One day between two papers proves nothing,** and neither do 27 days in 2024. A bill of that length is hardly written overnight. Nothing here says who wrote which line, or that a line of the draft is in the law.
 3. **It was one input.** Amodei says "one of the inputs", and that the draft was stronger than the bill. We don’t have the draft.
 4. **The bill had announced it.** Its first version of January 7, 2025, six months before Anthropic’s list, promised "safeguards for the development of artificial intelligence (AI) frontier models".
 5. **The words are different.** Not one run of six words is the same in the 18 points and the law. The longest has five: "assess and mitigate catastrophic risks".
@@ -143,7 +143,7 @@ The revenue line was $100 million in July 2025, and the legislature’s analysis
 9. **Three points are missing:** a responsible manager, a confirmation before each launch, and 30 days to fix a violation. The 30 days were in the bill from July 17 to September 5, for a first violation without serious danger, and were taken out.
 10. **The law binds Anthropic itself, and Amodei says that Anthropic wanted more:** "We in fact argued for a stronger version of SB53 than was ultimately passed". Amodei also calls the things on that list "very costly to us commercially".
 11. **The law has more than the 18 points,** among them outside testers, the use of models inside the company, reports to the state and a public computing center.
-12. **Others may have asked for the same.** In 21 papers on SB 1047 that we read, nobody else asked for the plan online and the copies, but not all letters of 2024 were found.
+12. **Others may have asked for the same.** In the 21 papers on SB 1047 used here, nobody else asked for the plan online and the copies, but not all letters of 2024 are among them.
 
 ## How to check it
 

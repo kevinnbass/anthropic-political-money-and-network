@@ -10,7 +10,7 @@
 
 **The same way of counting in all years.** 2021 to 2025 is from a copy of all reports of April 2026. 2026 is from searches at lda.gov on December 29, 2026; we read 40 of its 870 reports ourselves. Reports can still be amended.
 
-**Who pays all the safety groups.** Three groups have rows from tax returns here. For the others we haven't opened a paper.
+**Who pays all the safety groups.** Three groups have rows from tax returns here. The others have none.
 
 **That the National PTA doesn't care about AI.** It has [a position statement on AI](https://www.pta.org/home/advocacy/ptas-positions/Individual-Position-Statements/position-statement-artificial-intelligence), "concerned about the impact AI technologies may have on the safety of children and youth". Its lobbying reports from 2023 to the summer of 2026 don't have the two words.
 

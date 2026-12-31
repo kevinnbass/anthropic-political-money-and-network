@@ -40,7 +40,7 @@ The American Prospect got to see the website first, and wrote on the day it star
 
 > I should note, as we have reported at the Prospect, that LTF is not the only AI PAC in the game at present. The other big one, Jobs and Democracy PAC, is associated with Anthropic, and since that company appears to be at least somewhat less evil, Demand Progress has decided to focus their limited resources on LTF.
 
-**Those are the words of the writer, Ryan Cooper.** He gives the group's reason. We found no place where the group itself says "less evil". LTF is Leading the Future.
+**Those are the words of the writer, Ryan Cooper.** He gives the group's reason. Nothing here says that the group itself said "less evil". LTF is Leading the Future.
 
 In the same article Colin McGlynn, an AI policy adviser at Demand Progress, says of the two sides: "You've never found two super PACs that hate each other more than these two".
 

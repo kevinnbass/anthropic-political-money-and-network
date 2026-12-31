@@ -165,7 +165,7 @@ def draw():
         zz += 62
     y = max(yy, zz)+4
     d.line((L, y, RR, y), fill=INK, width=4)
-    t(L, y+64, 'No paper found says who picked the names. It can be the PAC, and it can be Oath, a service that tells Democratic donors where to give and stands in the same reports.', 46, 500, SEC, width=RR-L)
+    t(L, y+64, 'Nothing here says who picked the names. It can be the PAC, and it can be Oath, a service that tells Democratic donors where to give and stands in the same reports.', 46, 500, SEC, width=RR-L)
     t(L, y+122, f'The $320,500: ${rust:,.0f} in the rust dots, ${paid-rust:,.0f} more for Pappas, Rutinel, Ossoff and three party committees. The first gift is of August 7, 2026. Each gift is personal.', 46, 500, SEC, width=RR-L)
     t(L, y+180, 'Sources   Zinc Collective PAC, until May 2026 DigiDems PAC: 27 federal reports, January 2025 to November 23, 2026; zinccollective.com; highergroundlabs.com.', 44, 450, MUTE, width=RR-L)
     return im.crop((0, 0, W, int(y+220)))

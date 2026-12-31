@@ -73,7 +73,7 @@ def card():
     P.d.line((L,y,RR,y),fill=INK,width=5)
     t(L,y+106,'At each of these 13, eight or more of the 21 gave within three days.',92,720,width=RR-L); y+=106
     for s in(f'In all they gave {money(TOTAL)} to 35 names, each of them backed by at least ten of the 21.',
-             "For Bores and Wiener a blog asked in public. I haven't found a record that says who chose the names.",
+             "For Bores and Wiener a blog asked in public. Nothing here says who chose the names, or that anybody did.",
              "People at some lobbying firms give together even more often. It's their own money, not the employer's."): y+=78; t(L,y,s,64,520,SEC,width=RR-L)
     y+=74; t(L,y,"Pale: gave to that name on other days. The employer is the one a person printed most often. Bores paid half back, and that is out. Ossoff: a joint fund.",50,450,MUTE,width=RR-L)
     y+=62; t(L,y,'Sources   Reports to the Federal Election Commission and to the campaign finance office of Massachusetts, 2025 and 2026.',50,450,MUTE,width=RR-L); y+=50
@@ -140,7 +140,7 @@ def whole():
         for l in ls: P.disc(x+28,y-20,28,COL[g],l); x+=62
         x+=14; x+=t(x,y,n_,58,620,COL[g])+56
     t(L,y+124,'At 13 of these names, eight or more of the 21 gave within three days.',110,720,width=RR-L); y+=124
-    for s in("For Bores and Wiener a blog asked in public. I haven't found a record that says who chose the names. People at some lobbying firms give together even more often.",
+    for s in("For Bores and Wiener a blog asked in public. Nothing here says who chose the names, or that anybody did. People at some lobbying firms give together even more often.",
              "It's their own money, and no employer pays it. The letter shows the employer that a person printed most often. Pale: fewer than three of them within three days."): y+=88; t(L,y,s,66,500,SEC,width=RR-L)
     y+=84; t(L,y,'Paid-back money is out. The sums of Ossoff, Schiff, Lieu, Flanagan and Pappas include joint funds, which share the money with others; $14,000 of Luján went to a PAC. Federal gifts of $500 or more, state gifts of $100 or more.',54,450,MUTE,width=RR-L)
     y+=72; t(L,y,'Sources   Federal Election Commission, reports to Nov. 23, 2026; campaign finance offices of Alaska, California, Maryland and Massachusetts.',54,450,MUTE,width=RR-L); y+=60

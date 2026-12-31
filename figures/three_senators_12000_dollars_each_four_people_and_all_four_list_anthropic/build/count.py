@@ -49,7 +49,7 @@ def check(args):
     equal((round(sum(float(r['from_people_in_all']) for r in Q)), [r['from_people_in_all'] for r in Q[3:6]]), (168783, ['0.00']*3), 'the quarters')
     page, limits, alt = [(ROOT/x).read_text(encoding='utf-8') for x in ('README.md', 'LIMITS.md', 'ALT.txt')]
     equal(page.splitlines()[0], '# Three senators, $12,000 each, four people. All four list Anthropic.', 'headline')
-    equal((limits.startswith('# What this page does not show\n'), len(alt) < 1000, 'none ties a gift to a senator’s words' in page), (True,)*3, 'page, limits, alt')
+    equal((limits.startswith('# What this page does not show\n'), len(alt) < 1000, 'nothing here ties a gift to a senator’s words' in page), (True,)*3, 'page, limits, alt')
     for r in rows_of(ROOT/'sources.tsv'):
         if r['address'].startswith('tables/'):
             equal(digest(ROOT/r['address']), r['sha256'], r['file'])

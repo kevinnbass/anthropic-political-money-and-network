@@ -1,12 +1,12 @@
 # What this page does not show
 
-**Why anybody gave.** The state’s file has a day, a sum and an employer, no reason. No record that we found links a gift to the rules, or says who asked for it.
+**Why anybody gave.** The state’s file has a day, a sum and an employer, no reason. It doesn’t link a gift to the rules, or say who asked for it.
 
 **That Anthropic gave.** These are personal gifts of people who list Anthropic as their employer. The company isn’t in the state’s files of 2025 and 2026 as a giver under its own name.
 
-**Whether Anthropic commented on the rules.** We could not read the state’s comment site with a program, so the page and the card can’t say.
+**Whether Anthropic commented on the rules.** The state’s comment site isn’t part of this page, so the page and the card can’t say.
 
-**That the gifts changed a rule.** The office called the changes in the draft of October 6 “significant, substantive”. We didn’t trace them to anybody.
+**That the gifts changed a rule.** The office called the changes in the draft of October 6 “significant, substantive”. Who asked for them, if anybody did, isn’t on record here.
 
 **People who list no employer or another one.** Somebody at Anthropic who writes something else isn’t counted. The same holds for every other company in the ranking. Spellings of one employer were joined where they were plain (“Anthropic, PBC”, “Xcel Energy Colorado”). Initials and nicknames of a firm can be missed, so an employer could be undercounted. We looked for any word that the names of nine or more givers share, and found no other employer. “Not employed” and “self-employed” aren’t ranked.
 

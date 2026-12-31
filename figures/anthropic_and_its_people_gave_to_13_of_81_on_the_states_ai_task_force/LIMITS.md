@@ -1,6 +1,6 @@
 # What this page does not show
 
-- **Why they gave.** No paper that we found says it.
+- **Why they gave.** The registers show who gave, when and how much, not why.
 - **That a lawmaker did anything for the money.** Nothing here says so.
 - **That the money has to do with the task force.** The company and its people gave to hundreds of campaigns and committees in the States.
 - **That Anthropic sat at one of these tables.** The programs name no company at the tables, and to stand on the list isn't to sit there. We only know of one speaker on a program, in November 2025.

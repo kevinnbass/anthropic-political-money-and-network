@@ -1,10 +1,10 @@
 # Anthropic gave $500,000 to the Democrats' group for state legislatures in 2026, and $1,335,000 to two Republican groups that want to win the same legislatures
 
-![The Democrats' group for the state legislatures, with its sentence on the MAGA agenda from its own page, and a blue bar of $500,000 from Anthropic. The two Republican groups, with the sentence of one of them on its goal of winning, and a red bar of $1,335,000 on the same scale, $1,135,000 for GOPAC and $200,000 for the RSLC. It's legal and common, and no paper we found ties a check to a law, a vote or a race](CARD.png)
+![The Democrats' group for the state legislatures, with its sentence on the MAGA agenda from its own page, and a blue bar of $500,000 from Anthropic. The two Republican groups, with the sentence of one of them on its goal of winning, and a red bar of $1,335,000 on the same scale, $1,135,000 for GOPAC and $200,000 for the RSLC. It's legal and common, and the reports don't tie a check to a law, a vote or a race](CARD.png)
 
 Three national groups fight over the state legislatures, one for the Democrats and two for the Republicans. In California, New York and Illinois these legislatures have passed laws on AI safety. In 2026 Anthropic gave money to all three, $1,835,000 together, by the groups' own reports to the IRS. In 2025 it isn't in the reports of any of them. This page has every check, what the groups say they are for, and the same count for other companies.
 
-**It's legal and it's common, and no paper that we found ties a check to a law, a vote or a race.** Google, Amazon, Meta and Oracle gave to both sides, too.
+**It's legal and it's common, and the reports don't tie a check to a law, a vote or a race.** Google, Amazon, Meta and Oracle gave to both sides, too.
 
 - **The tables:** [every check from Anthropic](tables/checks_from_anthropic.tsv), [the seven groups](tables/the_seven_groups.tsv), [nine companies side by side](tables/companies.tsv) and [all their lines](tables/company_lines.tsv), [the years since 2023](tables/by_year.tsv), [GOPAC's five biggest givers](tables/gopac_biggest_givers.tsv), [every quotation](tables/quotations.tsv).
 - **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256.
@@ -97,7 +97,7 @@ Anthropic's first check to any of them is of March 30, 2026.
 
 ## What the company says
 
-In its [report for 2026](https://assets.claude.com/a9ceec76a54d28d27affffcdab6faf7c142cd587.pdf) Anthropic writes: "In 2025 and 2026, we worked with lawmakers to strengthen and pass California's SB 53, New York's RAISE Act, and Illinois's SB 315." And to [Politico](https://www.yahoo.com/news/politics/articles/tech-giants-target-spending-florida-090000821.html), for a story on tech money in Florida, it said in a statement on October 23, 2026 that it "supports policymakers and organizations across the political spectrum who champion AI safety and sensible industry guardrails." We found no word from the company on the seven groups.
+In its [report for 2026](https://assets.claude.com/a9ceec76a54d28d27affffcdab6faf7c142cd587.pdf) Anthropic writes: "In 2025 and 2026, we worked with lawmakers to strengthen and pass California's SB 53, New York's RAISE Act, and Illinois's SB 315." And to [Politico](https://www.yahoo.com/news/politics/articles/tech-giants-target-spending-florida-090000821.html), for a story on tech money in Florida, it said in a statement on October 23, 2026 that it "supports policymakers and organizations across the political spectrum who champion AI safety and sensible industry guardrails." That sentence doesn't name the seven groups.
 
 Its gifts to politicians and parties in single states stand on [another page](../anthropic_state_money_by_party/).
 

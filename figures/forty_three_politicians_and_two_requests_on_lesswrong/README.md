@@ -8,7 +8,7 @@
 
 **The test:** we counted every wave of gifts from these people to one federal politician since January 2025. Then we searched all 207,864 public posts and comments on LessWrong, the forum where that world talks, for a request to give to the same politician.
 
-**The answer:** 43 politicians got 55 waves. Money was asked for on LessWrong for two of them, Alex Bores in New York and Scott Wiener in California. For the other 41 we found no request there, and 24 of the 41 weren't even named there before their first wave. An adviser wrote on LessWrong that for most recommendations "we only need to tell a small set of donors".
+**The answer:** 43 politicians got 55 waves. Money was asked for on LessWrong for two of them, Alex Bores in New York and Scott Wiener in California. For the other 41 the search shows no request there, and 24 of the 41 weren't even named there before their first wave. An adviser wrote on LessWrong that for most recommendations "we only need to tell a small set of donors".
 
 ## The picture in words
 
@@ -37,7 +37,7 @@ Above stands what was said in public on LessWrong, by day: blue where somebody a
 - **The advisers say how it works.** Zach Stein-Perlman, March 28, 2026: "usually we have a fundraising target after which we no longer recommend it". Eric Neyman, October 20, 2025, on other chances to give: "most of those opportunities are sensitive".
 - **A group stands behind some of the advice.** The blogger Jeff Kaufman [writes](https://www.jefftk.com/p/coming-around-to-political-donations) that Neyman in the fall of 2025 was putting together a group "to identify and rank political donation opportunities". Neyman's new group, Citizens for Safe AI, "advises its members on political giving".
 - **Much of the talk is elsewhere.** Politico writes that the AI safety world "does much of its thinking and operating via group chats on the messaging app Signal". The San Francisco Standard names happy hours and conferences in Berkeley.
-- **For two of the 41 the press has reported who helped.** [Politico](https://www.yahoo.com/news/politics/articles/ai-doomers-won-2026-100000274.html) writes that Jay Shooster gathered donations for Manny Rutinel, and that Shooster and Neyman organized many of Mallory McMorrow's meetings in San Francisco. For the other 39 we found no record of who recommended them to people in AI.
+- **For two of the 41 the press has reported who helped.** [Politico](https://www.yahoo.com/news/politics/articles/ai-doomers-won-2026-100000274.html) writes that Jay Shooster gathered donations for Manny Rutinel, and that Shooster and Neyman organized many of Mallory McMorrow's meetings in San Francisco. For the other 39 it's open who recommended them to people in AI.
 - **At least three of the 39 had been recommended to everybody.** The columnist Matthew Yglesias [asked readers in July 2026](https://www.slowboring.com/p/the-midterm-candidates-who-deserve) to give to Mary Peltola and Josh Turek, and in November 2025 to Turek and Rebecca Cooke, all before their waves. The reasons given are winning seats, not AI. Yglesias also wrote of "raising money for Wiener & Bores & Rutinel".
 
 ## What was said on LessWrong, day by day
@@ -70,9 +70,9 @@ The same lines stand in [a table](tables/what_was_said_on_lesswrong.tsv). A requ
 
 ## What speaks against a big reading
 
-1. **LessWrong is one place.** The Effective Altruism Forum, X and private messages were closed to us. The [San Francisco Standard](https://sfstandard.com/2026/09/24/ai-safety-movement-campaign-donations/) reports that posts on the Effective Altruism Forum urged members to support Wiener, Bores and Rutinel.
+1. **LessWrong is one place.** The search doesn't cover the Effective Altruism Forum, X and private messages. The [San Francisco Standard](https://sfstandard.com/2026/09/24/ai-safety-movement-campaign-donations/) reports that posts on the Effective Altruism Forum urged members to support Wiener, Bores and Rutinel.
 2. **In the big Senate races the waves are a handful among thousands.** Abdul El-Sayed: 8 of 13,114 people named for those days. Mark Kelly: 5 of 2,568. Chris Pappas: 7 of 2,032.
-3. **A wave needs no adviser.** Colleagues talk, a politician is in the news, a quarter ends. We found no record that says who recommended the 39 to people in AI, and none that says that Neyman, Stein-Perlman or Shooster did.
+3. **A wave needs no adviser.** Colleagues talk, a politician is in the news, a quarter ends. It's open who recommended the 39 to people in AI, and nothing here says that Neyman, Stein-Perlman or Shooster did.
 4. **For eight of the 39 a PAC stands in between.** In August and early September 2026, 43 of the 45 gifts in the waves to Roy Cooper, Mark Kelly, Annie Andrews, Rebecca Cooke, Maxwell Frost, Steven Horsford, Kristen McDonald Rivet and Gabe Vasquez went through one PAC, [Zinc Collective](../anthropics_people_paid_320500_dollars_for_tech_help_for_democrats/), as technology services. Who picked the names isn't on record. It can be that PAC.
 5. **Some waves can be chance.** Seven of the 55 aren't unusual for the politician in question, among them the only waves of Pappas and El-Sayed.
 6. **Not every wave is about AI.** When 12 of these people gave to Angie Craig, people from animal welfare groups gave in the same days.

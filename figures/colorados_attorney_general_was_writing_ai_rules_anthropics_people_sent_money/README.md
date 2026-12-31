@@ -103,8 +103,8 @@ For each employer, the 14 days with the most people who gave Weiser $500 or more
 
 ## What speaks against a big reading
 
-1. **No record that we found ties the gifts to the rules,** or says that anybody asked for them.
-2. **We don’t know whether Anthropic commented on the rules.** The state’s comment site opens only in a browser, and we could not read it.
+1. **The state’s file doesn’t tie the gifts to the rules,** or say that anybody asked for them.
+2. **Whether Anthropic commented on the rules isn’t on record here.** The state’s comment site isn’t part of this page.
 3. **Weiser promises to be tougher.** After the election Weiser spoke of a different approach from the outgoing governor, Jared Polis, and [told The Gazette](https://gazette.com/2026/12/29/gov-elect-phil-weiser-outlines-priorities-ahead-of-swearing-in/): “I want to crack down on Big Tech on abuses like the social media concerns I have or AI concerns like surveillance pricing,” and “We’re going to be much more aggressive and hold them accountable.”
 4. **It is a small part of the money.** Individuals gave $273,820 in those 14 days, in 1,470 gifts. The 17 are 9% of it, and 0.2% of the $9.8 million that the campaign took in before returns.
 5. **There is an ordinary reason.** Weiser had won the primary on June 30 and was [“heavily favored to win”](https://www.ksut.org/government-politics/2026-06-30/colorado-democratic-gubernatorial-primary-election-results-weiser-defeats-bennet). People give to the likely winner.

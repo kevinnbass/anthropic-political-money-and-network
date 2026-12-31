@@ -1,6 +1,6 @@
 # What this page does not show
 
-- No record found says who picked the names, and no record ties a gift to a bill.
+- Nothing here says who picked the names, or if anybody did, and no record ties a gift to a bill.
 - We chose the span. It runs from the first gift from Anrok to the last from A.
 - The gift of W to Brett Guthrie's joint fund is $7,231.40, and at Jay Obernolte $287.11 above the $7,000 was paid back to W and to C.
 - "Others" is everybody else whom a report of the campaign or of its own joint fund names from the first to the last day of these people's gifts to that politician, also on the days between two dots. Money that these reports show as paid back is taken off: $6,000 at Guthrie, $1,045.55 at Ricketts, $7,000 at Rounds.

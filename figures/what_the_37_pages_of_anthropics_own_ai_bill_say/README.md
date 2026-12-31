@@ -54,7 +54,7 @@ Most of these steps have been reported. We took this from the pages that we read
 - **The pay as a problem:** Nat Purser of AVERI, [on October 17](https://thezvi.substack.com/p/leaked-anthropic-draft-ai-regulatory), asked to "foster true auditor independence by not allowing auditors to be paid (or selected) by the labs they audit".
 - **Weaker or stronger:** Zvi Mowshowitz, [on October 17](https://thezvi.substack.com/p/leaked-anthropic-draft-ai-regulatory): "It is similar to the FRONTIER Act, with stronger preemption of state laws, stronger transparency provisions and weaker enforcement provisions."
 
-In these pages we did not find three things: the yellow mark on page 13, that an order also ends while the judge is still deciding on the renewal (step 8), and that a breach of the draft's own rules is no ground to stop a model (step 10). Others may have written about them elsewhere.
+Three things aren't in these pages: the yellow mark on page 13, that an order also ends while the judge is still deciding on the renewal (step 8), and that a breach of the draft's own rules is no ground to stop a model (step 10). Others may have written about them elsewhere.
 
 ## How it got out
 
@@ -90,7 +90,7 @@ On what comes next Amodei wrote: "I don't know if we'll draft new legislative la
 - **For the emergency** there is an order for up to seven days before the company is heard. "The court may enter a blocking order before the frontier developer has been heard only if the head of the Agency, without delegation, files an assessment made under section 8(i)" (section 12(d)(2), page 28).
 - **After 45 days the order ends,** if it is not renewed: "A blocking order expires [45] days after entry unless earlier dissolved or renewed. Expiration is automatic, requires no action by any party or the court, and is not stayed, tolled, or extended by the pendency of an application, a motion, or an appeal." (section 12(d)(3), page 29).
 - **For the renewal** the government has to file 21 days before the end and prove each point again: "the Agency bears the burden under paragraph (1) at every stage, including on renewal and on a motion to dissolve or modify" (section 12(c)(3), page 28). "if the court has not granted the application before the period in paragraph (3) lapses, the existing order expires" (section 12(d)(4), page 29).
-- **If the company asks to end the order,** the government has three days to answer and the judge then has five: "The Agency may respond not later than [3] days after the motion is filed, and the court shall decide the motion as promptly as justice requires and in any event not later than [5] days after the response is filed or the time for responding has expired." (section 12(d)(5), page 29). For the government's application and for a renewal, we found no day by which the judge has to decide.
+- **If the company asks to end the order,** the government has three days to answer and the judge then has five: "The Agency may respond not later than [3] days after the motion is filed, and the court shall decide the motion as promptly as justice requires and in any event not later than [5] days after the response is filed or the time for responding has expired." (section 12(d)(5), page 29). For the government's application and for a renewal, the draft as we read it sets no day by which the judge has to decide.
 
 The 45, 21, 3 and 5 stand in brackets in the draft, so they are open. The seven does not.
 

@@ -8,7 +8,7 @@
 - **A printed text of Brad Carson's sentence.** It stands in a transcript made by a machine, on the show's own page. A second machine heard the passage the same way. The show's list of chapters names "the case for a global pause".
 - **The New York Times page.** Dustin Moskovitz's statement was read in the part that a reader posted on the EA Forum. Moskovitz also called for slowing down on Bluesky on September 11, 2026.
 - **The BBC's own page.** Jaan Tallinn's sentence was read in The Financial Express, which printed the BBC's article.
-- **That the $40 million paid for these words.** No paper that we opened says how it was used.
+- **That the $40 million paid for these words.** Nothing here says how it was used.
 
 ## Reading the card
 

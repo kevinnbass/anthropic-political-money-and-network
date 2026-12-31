@@ -8,7 +8,7 @@ From July 20 to October 5, 2026 the reports of 41 campaigns for Congress name 16
 
 $3,500 is [the most that one person may give a candidate for one election](https://www.fec.gov/help-candidates-and-committees/candidate-taking-receipts/contribution-limits/).
 
-**No paper found says who picked the names, or if anybody did.**
+**Nothing here says who picked the names, or if anybody did.**
 
 ## The calendar
 

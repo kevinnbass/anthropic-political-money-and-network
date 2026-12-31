@@ -34,7 +34,7 @@ The [next copy of the page](https://web.archive.org/web/20260604135335/https://w
 | Check a new model before a company uses it even inside | "regulatory audits and controls that apply before even internal deployment of new models" | Apollo Research, a group that tests AI, in April 2025; McMorrow |
 | Make companies reveal the dangers their tests find | "required transparency by AI companies of risks flagged internally during safety testing" | California's law SB 53 of September 2025 covers risks from internal use; McMorrow |
 
-The demands are older than the campaign. No other page we read has Dreher's sentence. [Their words, with addresses](tables/the_three_demands_and_where_they_stood_earlier.tsv).
+The demands are older than the campaign. Those older pages don't have Dreher's sentence. [Their words, with addresses](tables/the_three_demands_and_where_they_stood_earlier.tsv).
 
 ## The same week, the same people, three states
 
@@ -92,17 +92,17 @@ The employer on each person's gift to Dreher. What every single gift prints stan
 ## What speaks against a big reading
 
 - **AI was no new topic for Dreher.** It was a reason to run on April 16, and it was the first point of the platform on May 13, with six promises.
-- **No copy we found shows the platform before the first of these gifts.** The sentence of May 13 can be older than the money. The site's own list of pages says that the platform page was changed on May 3 and on May 12, not what changed.
-- **No record we found shows that anybody asked for the added words**, who proposed them or why they were added.
+- **The first saved copy of the platform came after the first of these gifts.** The sentence of May 13 can be older than the money. The site's own list of pages says that the platform page was changed on May 3 and on May 12, not what changed.
+- **Whether anybody asked for the added words isn't on record here**, or who proposed them or why they were added.
 - **Another candidate published the same demands.** Mallory McMorrow, who ran for the U.S. Senate in Michigan, published all three in other words on May 28. The biggest wave of AI gifts there, $42,000 from six people, four of whom list Anthropic, came on June 2 and 3. Some people from the AI world had given before the plan, too: three who list Anthropic gave $21,000 on March 29.
 - **Dreher kept the demands.** The copy of November 11 still has all three.
-- **In the state's files we found no money from the political groups of Brad Carson**, a former congressman who backs candidates for AI rules, and nobody who lists one of them as an employer. They aren't in the state's list of who hires lobbyists, either.
+- **The state's files show no money from the political groups of Brad Carson**, a former congressman who backs candidates for AI rules, and nobody who lists one of them as an employer. They aren't in the state's list of who hires lobbyists, either.
 
 1. **The campaign itself was taking gifts from April 11 on.** We looked for posts by others.
 2. **The post of May 21 says itself that others had given before:** "A number of donors" worried about AI "have donated to him" already.
 3. **A Seattle news site told the story in June.** Post Alley wrote that the blogger who later wrote that post gave Dreher the maximum in late April "after they talked", and that this nod "uncorked about 50 donations within a week". By the state's file 50 people gave from April 28 to May 3, and 21 of them list an AI company, an AI safety group or a grant giver.
 4. **A donor told The Stranger how it went:** after a talk with Dreher the donor gave and encouraged friends at AI companies to give, too. That is word of mouth, and it is no secret.
-5. **An earlier public post may stand where we can't look.** The Effective Altruism Forum, X, Substack and mail lists are closed to our programs. One such post would change the title.
+5. **An earlier public post may stand elsewhere.** The search doesn't cover the Effective Altruism Forum, X, Substack and mail lists. One such post would change the title.
 6. **Dreher answered.** On the [campaign site](https://web.archive.org/web/20260807215529/https://willdreher.com/disinformation-responses/), about gifts from people who work at AI companies: "AI employees are often more concerned about the lack of regulation of their own companies than the general public is".
 7. **Dreher ran on rules for AI**, and that alone can bring such donors. Siffert had helped pass New York's AI safety law, and [Siffert's platform](https://web.archive.org/web/20260325042233/https://www.siffertforassembly.com/platform/) asked for safety audits on March 25, before these gifts.
 8. **It is legal, it is their own money, and every gift was reported.**

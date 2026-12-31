@@ -2,13 +2,13 @@
 
 **That the five acted together.** The days, the sums and the names in the reports agree. No report says why.
 
-**That a gift was for a law or for a vote.** No record found says that.
+**That a gift was for a law or for a vote.** Nothing here says that.
 
 **That the five belong to the network that Politico describes.** The article speaks of Bores and names none of them.
 
 **That the five read Eric Neyman’s posts.** No report says who read a post or used a link.
 
-**That nobody asked for Pallone.** We found no public appeal. A private one would leave no trace in these records, and private tips existed: in the post on Bores, Neyman invites big donors to write privately about other "good political donation opportunities". Pallone isn’t named there.
+**That nobody asked for Pallone.** Nothing here shows a public appeal. A private one would leave no trace in these records, and private tips existed: in the post on Bores, Neyman invites big donors to write privately about other "good political donation opportunities". Pallone isn’t named there.
 
 **That Anthropic gave or asked.** These are gifts of people. The employer is what a giver told the campaign. One of the five wrote "Self" at Pallone and the own name at the two others, and we call that self-employed.
 

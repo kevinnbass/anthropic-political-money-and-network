@@ -167,7 +167,7 @@ def draw():
     d.line((L, y, RR, y), fill=INK, width=4)
     t(L, y+60, 'The 41 are all campaigns with gifts of $500 or more from four or more people who list Anthropic: we set that list by them, then counted everybody. With shares of joint funds one more comes to 14.', 44, 500, SEC, width=RR-L)
     zc = sum(r['service'] == 'Zinc Collective' for r in G)
-    t(L, y+116, f'{zc} of the {len(G)} gifts, ${sum(int(r["dollars"]) for r in G if r["service"] == "Zinc Collective"):,}, came as tech help through one PAC, Zinc Collective. No paper found says who picked the names, or if anybody did. Each gift is personal.', 44, 500, SEC, width=RR-L)
+    t(L, y+116, f'{zc} of the {len(G)} gifts, ${sum(int(r["dollars"]) for r in G if r["service"] == "Zinc Collective"):,}, came as tech help through one PAC, Zinc Collective. Nothing here says who picked the names, or if anybody did. Each gift is personal.', 44, 500, SEC, width=RR-L)
     t(L, y+172, 'Sources   The 82 reports of the 41 campaigns for July 20 to October 5, 2026, and the reports of Zinc Collective and ActBlue, all to the Federal Election Commission.', 44, 450, MUTE, width=RR-L)
     return im.crop((0, 0, W, int(y+212)))
 

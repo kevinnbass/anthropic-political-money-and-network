@@ -1,6 +1,6 @@
 # What this page does not show
 
-- No record found ties the gifts to the rules or says who asked for them.
+- Nothing here ties the gifts to the rules, or says that anybody asked for them.
 - A gift of $500 in February isn't drawn.
 - One person prints "Not employed" on the gift to Trahan's committee and Anthropic on the others.
 - "Others" is everybody else whom a register lists from the first to the last day of these people's gifts to that politician. People only, without lines that lump small gifts together. Money paid back is taken off.

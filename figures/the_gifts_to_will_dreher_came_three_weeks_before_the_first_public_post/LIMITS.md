@@ -1,11 +1,11 @@
 # What this page does not show
 
 - The campaigns' reports don't say who told these people about Dreher, Shah or Siffert, or if anybody did. A news site and a donor said something about Dreher, see the front page.
-- For Shah and Siffert we found no post by the writer of May 21, on LessWrong or on the writer's own blog. The title is about Dreher only.
+- The post of May 21 asks for gifts to Dreher, not to Shah or Siffert. The title is about Dreher only.
 - Somebody counts by the employer that the gift to Dreher prints: an AI company, an AI safety group or a grant giver of that field. We set that rule after we had seen the gifts. People who list Google, a trading firm, their own name or no job are among the others, even if they gave to all three. One of the 105 people before April 28 leads a group that works on AI laws. That group is outside our rule.
 - The day is the day on which the campaign received the gift, by its own report. Some who gave to Shah on April 30 stand at Dreher under May 2, so a day can be off by one or two. That moves nobody past May 21.
 - One person on the map gave another $2,400 on May 25 and got it back. That gift isn't drawn. Another one gave $1,200 more on August 29. The six who gave for the first time from May 30 on aren't on the map, either. Three of them are in the first picture, which ends on May 31.
-- We found no other money paid back to these people, in Dreher's file, in Siffert's file or in Shah's reports until November 23, 2026.
+- Dreher's file, Siffert's file and Shah's reports until November 23, 2026 show no other money paid back to these people.
 - One person lists Anthropic at Dreher and Facebook on the gift to Shah.
 - Four small gifts to Shah from those days, $127.11, stand only in Shah's later report 2052440. They are in the count of the others.
 - "Others" are people with a name. Small gifts without names and lump lines aren't counted.
@@ -23,5 +23,5 @@
 - The second donation page is dated by a record inside the page and by its number. That is good to about a day, not to the hour, and it doesn't say if the page came before or after any gift.
 - McMorrow's wave is counted by a rule for clusters. Other gifts from the AI world came before and after it. By employer line about as much had come by May 28 as came after it.
 - The words like "catastrophic" were counted with a word list of ours. Another list gives other counts.
-- This page is about one case and shows no pattern. At the other candidates whose pages we could compare, no new AI safety demand stood in the first copy after their first such gifts. Two got such demands later, and so did rivals without such gifts. We read those pages only in part.
+- This page is about one case and shows no pattern. At the other candidates whose pages we could compare, no new AI safety demand stood in the first copy after their first such gifts. Two got such demands later, and so did rivals without such gifts. The comparison covers those pages only in part.
 - The 105 people by April 27 are those with a name. The same file has lines of small gifts without names, for up to 68 more people.

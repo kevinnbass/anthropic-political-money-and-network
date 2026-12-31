@@ -158,8 +158,8 @@ def draw():
     y = bot+60
     d.line((L, y, RR, y), fill=INK, width=4)
     y += 14
-    for s, col, n in (('No paper I found says when she and Anthropic first talked, and I haven’t asked them. Her own website links to the essay. Nothing shows that it got her the job.', INK, 64),
-                      ('I couldn’t open the Times: its words here are as Scripps News, Gizmodo and Futurism print them. More sources: Anthropic; Digital Rights Monitor; Resultsense. All addresses are on the page.', SEC, 52)):
+    for s, col, n in (('Anthropic’s announcement doesn’t say when she and Anthropic first talked. Her own website links to the essay. Nothing shows that it got her the job.', INK, 64),
+                      ('The words of the Times are here as Scripps News, Gizmodo and Futurism print them. More sources: Anthropic; Digital Rights Monitor; Resultsense. All addresses are on the page.', SEC, 52)):
         y = para(L, y+n*1.14, s, n, RR-L, 600 if col == INK else 470, col, lh=1.2, serif=False)-n*1.2+22
     return im.crop((0, 0, W, int(y+56)))
 

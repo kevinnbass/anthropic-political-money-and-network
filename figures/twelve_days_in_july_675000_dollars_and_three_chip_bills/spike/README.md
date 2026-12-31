@@ -10,6 +10,6 @@ From January 1, 2025 to July 12, 2026 Republican senators and the party's Senate
 - **The two chairmen:** [senator by senator](../tables/senators_before_and_in_the_12_days.tsv), the funds of each one. Tim Scott chairs the Banking Committee, where the three chip bills had been sent: $0 before, $59,500 in the 12 days. Roger Wicker chairs the Armed Services Committee, which writes the defense bill: $0 before, $37,000 in the 12 days.
 - **The bills:** [the amendments of June 24, July 13 and July 14, 2026](../tables/the_chip_amendments_to_the_defense_bill.tsv), with their pages in the Congressional Record.
 
-We picked the twelve days after counting. No record we found ties the gifts to the bills or says who asked for them. It is legal, and it is these people's own money.
+We picked the twelve days after counting. Nothing here ties the gifts to the bills or says who asked for them. It is legal, and it is these people's own money.
 
 `python3 -IB build/count.py --check` counts every number of the picture again and draws it a second time.

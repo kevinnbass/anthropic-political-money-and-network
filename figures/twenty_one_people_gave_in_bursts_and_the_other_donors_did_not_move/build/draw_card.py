@@ -49,7 +49,7 @@ y+=320; d.line((L,y,RR,y),fill=INK,width=5)
 for x,c,n,a,b in((L,RED,f'{T21}','times one of the 21 gave.','Usual: 3 or 4.'),(1640,BLUE,f'{OTH:,}','times somebody else gave.',f'Average: {USUAL:,.0f}. Median: 1,070.')):
     d.rectangle((x,y+48,x+14,y+232),fill=c); w=t(x+46,y+222,n,240,640,c,serif=True); t(x+46+w+40,y+124,a,78,680,width=RR-x-86-w); t(x+46+w+40,y+216,b,78,520,SEC)
 y+=325
-for s in("The days were picked because the 21 gave most then. Bores, Wiener and Rutinel aren't in the sums.","AI news seldom moves other big donors, so this doesn't rule it out. Friends or an event would look the same.","I haven't found a record that says who chose these names. It's their own money, and it's legal."): t(L,y,s,78,520,INK,width=RR-L); y+=96
+for s in("The days were picked because the 21 gave most then. Bores, Wiener and Rutinel aren't in the sums.","AI news seldom moves other big donors, so this doesn't rule it out. Friends or an event would look the same.","Who chose these names isn't on record here. It's their own money, and it's legal."): t(L,y,s,78,520,INK,width=RR-L); y+=96
 t(L,y+6,'Other donors: $500 or more, outside the AI world. Source: Federal Election Commission, reports to Nov. 23, 2026.',62,450,MUTE,width=RR-L); y+=60
 im=im.crop((0,0,W,min(4500,y))); print('CARD',im.size,round(im.height/im.width,3),'names',len(rows),'the 21',T21,'others',OTH,'usual',round(USUAL))
 out=Path(sys.argv[1]) if len(sys.argv)>1 else ROOT; im.save(out/'CARD.png',optimize=True)

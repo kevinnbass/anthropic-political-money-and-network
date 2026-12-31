@@ -1,6 +1,6 @@
 # In June 2024 Jack Clark, a co-founder of Anthropic, wrote about giving governments power over AI: "I guarantee we will not be able to take it back." In November 2026 Anthropic's CEO asked for a law that lets a government agency block AI models that don't meet its requirements
 
-![The title says, A co-founder of Anthropic on giving the government power over AI: I guarantee we will not be able to take it back. Upper half, June 2024, Jack Clark, a co-founder of Anthropic, in Clark's own newsletter. That whatever power we assign governments today is the floor of their power in the future, and marked in yellow, I guarantee we will not be able to take it back. Lower half, November 2026, Dario Amodei, the CEO of Anthropic, in an essay. That a law could direct a qualified agency to set requirements for AI models, and marked in yellow, block the training or deployment of those that don't meet them. The small print says that Clark wasn't against all rules, that we found nothing where Clark asks for the power to block, that Amodei wants limits on it, and what CAISSI is](CARD.png)
+![The title says, A co-founder of Anthropic on giving the government power over AI: I guarantee we will not be able to take it back. Upper half, June 2024, Jack Clark, a co-founder of Anthropic, in Clark's own newsletter. That whatever power we assign governments today is the floor of their power in the future, and marked in yellow, I guarantee we will not be able to take it back. Lower half, November 2026, Dario Amodei, the CEO of Anthropic, in an essay. That a law could direct a qualified agency to set requirements for AI models, and marked in yellow, block the training or deployment of those that don't meet them. The small print says that Clark wasn't against all rules, that nothing here shows Clark asking for the power to block, that Amodei wants limits on it, and what CAISSI is](CARD.png)
 
 Clark wrote it on June 3, 2024, in [the newsletter Import AI](https://jack-clark.net/2024/06/03/import-ai-375-gpt-2-five-years-later-decentralized-training-new-ways-of-thinking-about-consciousness-and-ai/). It was a look back at an older AI model, GPT-2, and at Clark's own part in the debate about it. [Fortune](https://fortune.com/2026/06/05/anthropic-ai-pause-development-recursive-self-improvement/) calls the writer "Anthropic cofounder Jack Clark".
 
@@ -20,7 +20,7 @@ Clark wrote it on June 3, 2024, in [the newsletter Import AI](https://jack-clark
 
 ## The list, next to what Anthropic asks for now
 
-"Nothing found" means that we found nothing like it in three papers: the article of June 2026, the CEO's essay of November 2026 and Anthropic's framework of June 2026.
+"Nothing found" means that nothing like it stands in three papers: the article of June 2026, the CEO's essay of November 2026 and Anthropic's framework of June 2026.
 
 | Idea on the list | Clark, June 3, 2024 | Anthropic or its CEO, 2026 | How near |
 |---|---|---|---|
@@ -70,7 +70,7 @@ This is about a pause that labs agree on. The article doesn't say that a governm
 - **Shakeel Hashim** answered the essay in [Transformer](https://www.transformernews.ai/p/the-only-ai-certainty-is-uncertainty) on June 12, 2024: "Clark is right that we should set a very high bar for granting governments new powers, especially when the risks are so uncertain and the proposed powers so far-reaching." "But I worry that Clark may have overcorrected."
 - **Neil Chilson** used the same word against Anthropic in the [Washington Examiner](https://www.washingtonexaminer.com/op-eds/4629734/anthropic-lost-a-battle-but-could-win-war/) on June 30, 2026: "It’s a familiar regulatory ratchet. First, the government seizes control in an emergency. Then industry incumbents ask it to formalize that control." The article doesn't mention Clark's essay.
 
-We found nobody who puts the list of 2024 next to what Anthropic asks for in 2026. We didn't look everywhere.
+Others may have put the list of 2024 next to what Anthropic asks for in 2026, too.
 
 - **The tables:** [the list and what Anthropic asks for now](tables/his_list_and_what_anthropic_asks_for_now.tsv), [every quotation](tables/quotations.tsv).
 - **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256.

@@ -6,7 +6,7 @@
 
 Tom Cotton is a senator from Arkansas. Celeste Maloy sits in the House for Utah. Marsha Blackburn, a senator, [won the race for governor](https://www.nga.org/governors/election-results) of Tennessee. In 2026 3,161 people gave $500 or more to at least one of the three. **[Seven gave to all three.](tables/how_many_people_gave_to_the_three.tsv)** Five of them list Anthropic as their employer. The other two list [Redwood Research](https://www.redwoodresearch.org/), "a nonprofit AI safety and security research organization", and the AI Futures Project, whose people wrote [AI 2027](https://ai-2027.com/about).
 
-**No paper found says who asked the seven, or if anybody did.** It is their own money, and it is legal.
+**Nothing here says who asked the seven, or that anybody did.** It is their own money, and it is legal.
 
 ## The seven
 

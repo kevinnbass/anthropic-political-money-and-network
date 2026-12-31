@@ -1,13 +1,13 @@
 # What this page does not show
 
-- No report says who asked for these gifts, or if anybody did. Encode also advises donors on candidates, the San Francisco Standard reported on September 24, 2026. We found no record that it asked anybody to give to Becerra.
-- We looked for a public page that asks for money for Becerra and found none. We could not search the Effective Altruism Forum, private chats or mail.
+- No report says who asked for these gifts, or if anybody did. Encode also advises donors on candidates, the San Francisco Standard reported on September 24, 2026. That doesn't show that it asked anybody to give to Becerra.
+- If there was an appeal for Becerra, on the Effective Altruism Forum, in private chats or in mail, it isn't on record here.
 - The San Francisco Standard of September 24, 2026 describes two people who rally donors for candidates who want AI rules. Their group was formed some weeks before that article, after these gifts. Both gave Becerra $1,000 on May 29. That is below the $5,000 of this map, so they aren't on it.
 - We chose the window from May 12 to June 1 for the comparison with Porter's givers after we had seen the gifts.
-- The circle may be bigger. One more person who gave $39,200 has the same name as a giver to Bores and Wiener with a New York address, and we could not prove that it is one person. Another gave to both only after May 12. Neither is counted.
+- The circle may be bigger. One more person who gave $39,200 has the same name as a giver to Bores and Wiener with a New York address, and the reports don't prove that it is one person. Another gave to both only after May 12. Neither is counted.
 - 12 list Anthropic in the regular report. A late report of May 29 names a 13th person at Anthropic with $39,200, and the regular report has person I with the same day and sum instead. We follow the regular report.
 - AF lists ZIP, Inc. here and Anthropic in federal reports.
-- Porter's campaign paid A $39,200 back on June 23. The map shows what was given. We found no refund to anybody else on the map.
+- Porter's campaign paid A $39,200 back on June 23. The map shows what was given. The reports show no refund to anybody else on the map.
 - The days are those of the campaigns' reports. ActBlue, which passes on most of the gifts, books many of them a day earlier. By ActBlue's day one of the 24, AD, gave on May 17.
 - Reports name only people who gave $100 or more in all. Smaller gifts aren't in the numbers of others.
 - The first picture adds up each person's gifts by the days in the campaign's reports and marks the day on which the sum reached $39,200. The table behind it has no names. It was counted in the state's file of December 15, 2026, from the same reports, and gives the same 22, 24 and 36 as the other tables.

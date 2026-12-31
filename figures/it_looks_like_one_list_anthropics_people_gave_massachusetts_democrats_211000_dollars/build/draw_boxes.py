@@ -64,7 +64,7 @@ def draw(MODE):
         d.line((L,y,RR,y),fill=INK,width=4)
         t(L,y+84,MONEY if MODE=='C' else LINE,66,700,width=RR-L); y+=160
         if more: t(L,y,more,50,500,SEC,width=RR-L); y+=62
-        t(L,y,'We set the parts after seeing the gifts. No record found says who made a list. Anthropic told the Boston Globe that the gifts "are personal and not company-directed".',50,500,SEC,width=RR-L)
+        t(L,y,'We set the parts after seeing the gifts. Nothing here says who made a list. Anthropic told the Boston Globe that the gifts "are personal and not company-directed".',50,500,SEC,width=RR-L)
         t(L,y+66,'Sources   Massachusetts campaign finance office (OCPF), to December 28, 2026, days of deposit; Legislature, '+('S.2630, H.5527, H.5562, H.5576, S.3224, S.3228' if MODE=='C' else 'bills, amendments and rosters')+'; Boston Globe.',46,450,MUTE,width=RR-L); return y+112
     def ev(z0,step,y0,bot):
         for i,(a,b) in enumerate((('June 22','a House bill has the AI safety rules, outside audits included'),('July 6-8','the House takes them out and passes its bill'),('July 23-24','the Senate votes for the rules, audits included'),('July 30','the House says no, six negotiators'))):

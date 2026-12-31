@@ -1,6 +1,6 @@
 # What this page does not show
 
-- No record found says who asked for the gifts, or if anybody did.
+- Nothing here says who asked for the gifts, or that anybody did.
 - The LessWrong post of December 6 asks nobody for money.
 - The map shows one day of deposit at Spilka. Other gifts of the same people to Spilka are not on it.
 - On August 12, 2026 eleven more gifts were deposited, nine from people who had given to one of the three. Ten of the eleven list Anthropic. They stand on [the page around this map](../README.md).

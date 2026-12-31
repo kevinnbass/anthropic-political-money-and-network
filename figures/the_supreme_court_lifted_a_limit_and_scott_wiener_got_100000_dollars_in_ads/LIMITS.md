@@ -1,12 +1,12 @@
 # What this page does not show
 
-**That a gift was meant for Wiener.** No line in the party’s reports says so. No paper found shows what one of the ten knew about the party’s plans.
+**That a gift was meant for Wiener.** No line in the party’s reports says so. Nothing here shows what one of the ten knew about the party’s plans.
 
 **Whose money paid for the ads.** The party’s money lies in one federal account, and it held more than the ads cost before the first of the ten gifts. In the eight weeks before the ads two thirds of what people gave came from others than the ten.
 
-**That somebody arranged the gifts.** No paper found says who asked for them, or if anybody did.
+**That somebody arranged the gifts.** Nothing here says who asked for them, or that anybody did.
 
-**That the ruling caused the payment.** June 30 and October 16 stand side by side. No paper found says why the party paid for the ads.
+**That the ruling caused the payment.** June 30 and October 16 stand side by side. Nothing here says why the party paid for the ads.
 
 **That $100,000 would have been forbidden before.** Before June 30 a state party and all its county committees shared one limit, and the national party could hand over its own in writing (11 CFR 109.32 and 109.33). So this page doesn’t say that $100,000 would have been forbidden.
 

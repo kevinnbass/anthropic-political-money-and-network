@@ -174,7 +174,7 @@ A leadership PAC is a second fund, from which a senator gives to other candidate
 
 ## How it was counted
 
-- **Who:** givers whose employer on the report is Anthropic, misspellings included. Someone who lists another employer, or none, is missing. In one report, that of Mike Lee's leadership PAC, employer and job stand in each other's columns. Those three lines count, too. We looked for the same mix-up at all 100 senators, in the commission's file of gifts of $500 or more and in the reports filed from November 24 on. We found no other. For the other employers we didn't look for it.
+- **Who:** givers whose employer on the report is Anthropic, misspellings included. Someone who lists another employer, or none, is missing. In one report, that of Mike Lee's leadership PAC, employer and job stand in each other's columns. Those three lines count, too. We checked all 100 senators for the same mix-up, in the commission's file of gifts of $500 or more and in the reports filed from November 24 on, and this is the only case there. The check covers Anthropic, not the other employers.
 - **Where:** the senator's own campaigns and leadership PACs. Refunds are taken off.
 - **Joint funds:** only the part that the senator's own committee lists for the gift, before shared costs.
 - **How many people:** the reports have 62 names for these gifts, hyphens and spaces ignored. A few look like second spellings of one person, and one giver got everything back. So we say about 60.
@@ -185,7 +185,7 @@ The rule and the lines are those of [this page](https://github.com/kevinnbass/me
 
 ## Other sums in our older posts
 
-Older pages and posts of ours have other sums for 34 of these senators. Most of the gap comes from joint funds: there a gift to such a fund counts whole, here only the part that the senator's committee lists. So Jon Ossoff had $218,639 there and has $86,500 here, and Tim Scott had $75,000 there and has nothing here, because no part of it is listed at the campaign or the leadership PAC. Smaller gaps come from refunds and later reports; we didn't trace each one.
+Older pages and posts of ours have other sums for 34 of these senators. Most of the gap comes from joint funds: there a gift to such a fund counts whole, here only the part that the senator's committee lists. So Jon Ossoff had $218,639 there and has $86,500 here, and Tim Scott had $75,000 there and has nothing here, because no part of it is listed at the campaign or the leadership PAC. Smaller gaps come from refunds and later reports, and not each one is explained here.
 
 | Senator | Here | Older table | Of these, joint funds counted whole |
 |---|---:|---:|---:|

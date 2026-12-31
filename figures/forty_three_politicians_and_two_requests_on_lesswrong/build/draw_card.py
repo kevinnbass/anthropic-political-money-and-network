@@ -92,7 +92,7 @@ for c,g in sorted(G.items()):
 for x in (690,1390,2460): d.line((x,vtop,x,vmid),fill=RULE,width=4); d.line((x,vlow,x,low),fill=RULE,width=4)
 y=low+36; d.line((L,y,R,y),fill=INK,width=5); y+=34
 put(L,y,'The donors are public. The recommendations mostly aren’t.',88,700,INK,right=R); y+=122
-for t in ('For 39 of these 43 I found no record of who recommended them to people in AI. Asking, advising and giving are legal.',
+for t in ('For 39 of these 43 it\'s open who recommended them to people in AI. Asking, advising and giving are legal.',
           'One wave: four or more people from the AI world within a week, some at Anthropic, $500 and up. Federal races only.',
           'AI world: they list an AI company, a safety group, a grant giver or Jane Street, on this gift or another. It’s their own money.'):
     put(L,y,t,54,450,SEC,right=R); y+=74

@@ -1,6 +1,6 @@
 # What this page does not show
 
-- No record found says who picked the names.
+- Nothing here says who picked the names, or that anybody did.
 - All of it came before anybody had a seat. The new Senate still has to approve the seats.
 - The test counts gifts of $3,500 or more on the same calendar day, and dates that are more than four days apart.
 - "Others" counts gifts straight to the campaign. Shares of joint funds are left out, though the dots include them. With them Cooper has 3,271 other people, not 1,002.

@@ -12,6 +12,6 @@
 
 **The last weeks of the year.** The federal reports run to November 23, 2026. The Tennessee register was saved in December, its last gift to Blackburn is of October 24.
 
-**What the ads cost.** Only the sum for Maloy stands here. For Blackburn’s ad we have no bill. For Cotton’s see the page behind the link.
+**What the ads cost.** Only the sum for Maloy stands here. The bill for Blackburn’s ad isn’t on record here. For Cotton’s see the page behind the link.
 
 **What these employers did.** An employer is what a giver typed. Nothing here says that Anthropic, Redwood Research or the AI Futures Project knew of a gift.

@@ -221,7 +221,7 @@ def draw():
             u += wide(w0, 76, 480, True)
     y = max(y1+126+h+152, y1+196+3*90)+56
     d.line((L, y, RR, y), fill=INK, width=4)
-    t(L, y+82, 'It’s the givers’ own money: legal, capped and public. For Siffert and Shah we didn’t find who started it.', 64, 560, INK, width=RR-L)
+    t(L, y+82, 'It’s the givers’ own money: legal, capped and public. For Siffert and Shah it’s open who started it.', 64, 560, INK, width=RR-L)
     t(L, y+160, 'The test: gifts of $500 and more in 2026, federal file and 17 states. We ran it because we had seen these seven.', 64, 560, INK, width=RR-L)
     t(L, y+240, 'Sources   Registers of New York, Washington State and the FEC; New York City and King County, results; Wikipedia (Arizona); Post Alley;', 46, 450, MUTE, width=RR-L)
     t(L, y+298, 'Politico; LessWrong; The Village View. The yellow is ours.', 46, 450, MUTE, width=RR-L)

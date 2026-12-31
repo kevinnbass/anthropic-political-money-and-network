@@ -9,7 +9,7 @@ W, H = 3600, 5400
 mx = 110
 KICK = 'BANKS FOR SENATE, REPORT FOR APRIL TO JUNE 2026, FIRST VERSION AND NEW VERSION'
 HEAD = ("Jim Banks's donor report named Anthropic", '13 times. The new one: zero')
-FOOT = ("The new version gives no reason, and we found no word from the campaign. Every change of this kind that we know of is in a report made with one filing program; fourteen other committees with the same program changed none of their Anthropic entries. "
+FOOT = ("The new version gives no reason, and the campaign's side is missing. Every change of this kind on record here is in a report made with one filing program; fourteen other committees with the same program changed none of their Anthropic entries. "
         "The July version is still on the FEC's site, and other reports still have the name. No paper shows whether these seven were asked. The gifts were legal.")
 SOURCES = "Sources: FEC reports 1994865 and 2011599, compared line by line; the FEC's file of contributions, December 20, 2026, gifts of $500 and more; the FEC's guide on best efforts."
 

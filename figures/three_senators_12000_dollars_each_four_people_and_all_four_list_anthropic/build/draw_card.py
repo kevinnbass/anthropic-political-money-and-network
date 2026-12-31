@@ -122,7 +122,7 @@ def draw():
             line += ' '+w
     y += 690
     d.line((L, y, RR, y), fill=INK, width=4)
-    t(L, y+84, 'No paper found says who picked the three, or if anybody did, and none ties a gift to a senator’s words.', 66, 700, INK, width=RR-L)
+    t(L, y+84, 'Nothing here says who picked the three, or that anybody did, and nothing here ties a gift to a senator’s words.', 66, 700, INK, width=RR-L)
     t(L, y+156, '$12,000 is an ordinary sum: $7,000 for a campaign and $5,000 for the senator’s own PAC. 39 other gifts to these joint funds have the same size.', 46, 500, SEC, width=RR-L)
     t(L, y+222, 'Sources   Reports of 21 funds to the Federal Election Commission; the senators’ own releases; Nextgov, December 17, 2026; DSCC, December 15, 2026; senate.gov.', 44, 450, MUTE, width=RR-L)
     return im.crop((0, 0, W, int(y+262)))

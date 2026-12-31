@@ -266,7 +266,7 @@ def copy_check(page,limits,alt,words):
         "The 12 days were picked after the gifts had been counted.",
         "$31,000 at two other PACs in senators' joint funds. Every dollar is in the table.",
         "Straight to a senator's campaign or PAC came only $44,000.",
-        "No paper found says who asked for the money or links it to the bills."]
+        "Nothing here says who asked for the money or links it to the bills."]
     require(all(x in limits for x in ('January 13, 2025','October 29','$5,000 July 15','$7,000 on October','entries totaling $8,500')),'limits evidence')
     require('$670,700' in limits and '$64,300' in limits,'date definitions')
     for line in required:require(line in words,'card wording '+line[:30])
@@ -298,7 +298,7 @@ def copy_check(page,limits,alt,words):
         'July 13–24 ($44,000)','on the day the first fund took the money in','31 percent','9.1 times',
         'What was public before July 14','June 17 letter','FDD Action','June 24 Daily Digest','procedural vote',
         'NRSC Chairman Tim Scott','Nov. 4, 2026','49 receipts','July 12–23 ranks second','entirely outside',
-        'no public document before July 14','§6040','Subtitle K, §6081 and following','§6243',
+        'None of these papers from before July 14','§6040','Subtitle K, §6081 and following','§6243',
         'all Democrats that was 1.6 times','no link beyond chance','the highest to that date',
         'Six of the nine senators','Twelve other Republican senators','No vote','September 29'):
         require(text.lower() in page.lower(),'page wording '+text)
@@ -403,7 +403,7 @@ def check(args):
 
 INDEX='9c3b91363ddace312b004a5c7bb1bec4de634874b7288de740af5a3db3eba6a7'
 POST='f00ddcc4aa30e536b0ddf7adac816ffee3e8dd5e99cbd01bfe1aeb473c291141'
-REVIEW={'README.md': '9115da08d1eaea917a0c62990a6e14212a5f81b91a515805fb50f9668e464351', 'LIMITS.md': 'ecb3924dd33f6c0d074e6f5b9c4c5311f3bba6d3597590141e764df5dd61836a', 'ALT.txt': '39bebcf3b25efcc639eb3c86056371e56af3ced933a63f4705b6b453c4c03dda', 'tables/record.tsv': '88c14674c876630c3e10155a9f2cda0080291732af18799d1c3007dff40d759b'}
+REVIEW={'README.md': 'dec90e39ffbebe68ddf966421d98976dd5abcf1dd0993771d20b991fb73b6bcd', 'LIMITS.md': 'ecb3924dd33f6c0d074e6f5b9c4c5311f3bba6d3597590141e764df5dd61836a', 'ALT.txt': '85248d4a1baff73d59f42552186a4597d81ed3cfb0d71ee0a889848339b26dd4', 'tables/record.tsv': '88c14674c876630c3e10155a9f2cda0080291732af18799d1c3007dff40d759b'}
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser()

@@ -1,11 +1,11 @@
 # What this page does not show
 
-- No record found says who recommended the 39 politicians to people in AI, and no such list was found. That doesn't mean that there is none.
-- Public advice for everybody wasn't searched as a whole. We know of one case: the columnist Matthew Yglesias had [recommended](https://www.slowboring.com/p/the-midterm-candidates-who-deserve) Mary Peltola, Josh Turek and Rebecca Cooke before their waves. Nothing shows whether these donors followed it.
+- It's open who recommended the 39 politicians to people in AI, if anybody did.
+- The search doesn't cover all public advice for everybody. We know of one case: the columnist Matthew Yglesias had [recommended](https://www.slowboring.com/p/the-midterm-candidates-who-deserve) Mary Peltola, Josh Turek and Rebecca Cooke before their waves. Nothing shows whether these donors followed it.
 - Nothing here says that Neyman, Stein-Perlman, Shooster or Citizens for Safe AI recommended any of the 39.
 - A post before a wave is a sequence, not a cause. The first wave to Bores begins on October 19, 2025, a day before the post on LessWrong.
 - LessWrong was searched as it was open to the public on December 30, 2026. Deleted posts, drafts and private messages are missing.
-- The Effective Altruism Forum, X, Signal and private messages weren't searched. A request may stand there for some of the 41.
+- The search doesn't cover the Effective Altruism Forum, X, Signal and private messages. A request may stand there for some of the 41.
 - A politician counts as named when the name stands in a post or comment. A program found the names, and an AI model read the lines and took out other people of the same name. A nickname or a misspelling can be missed.
 - On September 3, 2026 a weekly column on LessWrong passed on the words of the columnist Matthew Yglesias, "raising money for Wiener & Bores & Rutinel". It asks readers for nothing and is counted as a mention. All four waves to Rutinel are older.
 - On September 24, 2024 a post passed on a donation page for Democrats that names no candidate in the post. It is in the table, not on the card.

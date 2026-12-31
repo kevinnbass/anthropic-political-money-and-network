@@ -92,7 +92,7 @@ The nonprofits that gave $100,000 or more to one of the two super PACs, without 
 | NRDC Action Fund | Ed Markey | July 30, 2026 | $250,000.00 |
 | MA Progress Action | Seth Moulton | July 29, 2026, and August 17, 2026 | $580,000.00 |
 
-How the NRDC Action Fund tells the public about its donors we didn't check.
+How the NRDC Action Fund tells the public about its donors isn't on record here.
 
 ## What both of them signed in May
 
@@ -106,7 +106,7 @@ What Moulton said: "As a longtime champion of campaign finance reform and transp
 
 > it is perhaps not surprising that the only dark money 501c4 currently involved in this race is spending money on negative attack ads targeting him in an effort to bolster his opponent.
 
-That was before the $500,000. What they signed is a call to ask. Whether one of the two ever asked a nonprofit for its donors we don't know. We found no such request, and that proves nothing.
+That was before the $500,000. What they signed is a call to ask. Whether one of the two ever asked a nonprofit for its donors isn't on record here.
 
 ## The headline of July 22
 
@@ -140,7 +140,7 @@ His campaign didn't answer the paper. It's about the ads, and not about this gif
 - **The other side had more money in all.**
 - **The super PAC names its donors.** By [Sludge](https://readsludge.com/2026/08/27/private-equity-execs-bankroll-super-pac-backing-moulton-vs-markey/) labor unions gave more than a quarter.
 - **The group said why it gave.** Its spokesman told [TechEchelon](https://www.techechelon.com/post/anthropic-backed-pac-pours-500-000-into-massachusetts-senate-race-as-ai-dominates-democratic-primary) that Markey "has been unequivocal in his support for regulating AI".
-- **No paper that we read says that he knew of the gift** before the report came out on August 20.
+- **The report shows the gift, not that he knew of it** before the report came out on August 20.
 
 ## What is in this folder
 

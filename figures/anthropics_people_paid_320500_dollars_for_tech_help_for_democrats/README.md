@@ -10,7 +10,7 @@ Before August 7, 2026 the PAC’s reports, read from January 2025 on, show no gi
 
 The PAC’s reports print the same address for DigiDems LLC as for the PAC itself.
 
-**No paper found says who picked the names. It can be the PAC, and it can be Oath.**
+**Nothing here says who picked the names. It can be the PAC, and it can be Oath.**
 
 ## Oath
 
@@ -25,7 +25,7 @@ On four days the fee fits gifts of our 15 people to the PAC itself, at 3.7 perce
 | September 25 | $185.01 | $5,000 from M |
 | October 2 | $74.01 | $2,000 from O |
 
-The fees fit only gifts to the PAC itself. For the gifts marked for candidates we found no such fee. The largest one, $1,449.36 on August 13, doesn’t come out for the gifts of those days. So these reports don’t show that the two lists came through Oath.
+The fees fit only gifts to the PAC itself. No such fee in these reports fits the gifts marked for candidates. The largest one, $1,449.36 on August 13, doesn’t come out for the gifts of those days. So these reports don’t show that the two lists came through Oath.
 
 ## The two lists, as the reports print them
 
