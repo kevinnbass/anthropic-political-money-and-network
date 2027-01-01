@@ -19,7 +19,7 @@ def dots(x,y,n,c,cols,pitch,r):
     for i in range(n): a,o=(i%cols*pitch+r)*S,(i//cols*pitch+r)*S; e.ellipse((a-r*S,o-r*S,a+r*S,o+r*S),fill=c)
     im.paste(b.resize((cols*pitch,k*pitch),Image.LANCZOS),(x,y)); return y+(k-1)*pitch+2*r
 G=[g for g in table('every_gift_on_the_map.tsv') if g['receiver']=='Jim Clyburn']; w=next(r for r in table('who_got_it.tsv') if r['receiver']=='Jim Clyburn')
-n=len({g['person'] for g in G}); s=sum(float(g['dollars']) for g in G); a=sum(g['employer_on_this_gift'].startswith('Anthropic') if 'employer_on_this_gift' in g else next(v for k,v in g.items() if 'employer' in k).startswith('Anthropic') for g in G); o,t=int(w['other_people_same_days']),float(w['their_dollars'])
+n=len({g['person'] for g in G}); s=sum(float(g['dollars']) for g in G); a=sum(g['employer_on_this_gift'].startswith('Anthropic') if 'employer_on_this_gift' in g else next(v for k,v in g.items() if 'employer' in k).startswith('Anthropic') for g in G); o,t=int(w['other_people']),float(w['their_dollars'])
 assert (n,s,a,o,t)==(9,30000,5,52,4312) and s==float(w['dollars_from_these_people']) and (w['first_day'],w['last_day'])==('2026-10-16','2026-10-18')
 text(M,250,'July: Clyburn just learned what ChatGPT is.',141,680,INK,True)
 text(M,430,'October: nine people sent $30,000.',141,680,RUST,True)
@@ -33,7 +33,7 @@ x=text(M,1500,f'${s:,.0f}',300,680,RUST,True)+70
 text(x,1360,f'from {n} people',100,700); text(x,1480,'Five list Anthropic, one lists OpenAI',84,500,SEC)
 d.rectangle((M,1580,M+full,1700),fill=RUST); y=dots(M,1745,n,RUST,26,P,R)+90
 x=text(M,y+290,f'${t:,.0f}',300,680,MUTE,True)+70
-text(x,y+150,f'from {o} others through ActBlue',100,700); text(x,y+270,'a donation site for Democrats',84,500,SEC)
+text(x,y+150,f'from {o} others on these 3 days',100,700); text(x,y+270,'through ActBlue, a donation site for Democrats',84,500,SEC)
 d.rectangle((M,y+370,M+round(full*t/s),y+490),fill=GRAY); y=dots(M,y+535,o,GRAY,26,P,R)+90
 rule(y)
 text(M,y+125,'Before October the campaign had reported no gift of $500 or more',84,500)

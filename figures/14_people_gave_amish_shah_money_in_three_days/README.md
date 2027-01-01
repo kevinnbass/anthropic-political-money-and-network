@@ -18,12 +18,14 @@ The map shows the gifts of these 14 people until May 1, 2026.
 
 ## Who got it
 
-| Who | What matters | From these people | Gifts | People | Days | Others named in the reports, same days |
-| --- | --- | ---: | ---: | ---: | --- | --- |
-| Manny Rutinel | prime sponsor, 2024 Colorado AI law | $73,100 | 14 | 12 | January 27, 2025 to March 31, 2026 | 327 people, $482,857 |
-| Alex Bores | sponsor, New York's AI law | $98,000 | 14 | 14 | October 20, 2025 to April 28, 2026 | 451 people, $1,498,777 |
-| Scott Wiener | wrote California's AI law | $98,000 | 16 | 14 | October 21, 2025 to April 28, 2026 | 283 people, $714,057 |
-| Amish Shah | won a House seat in Arizona | $46,500 | 14 | 14 | April 29 to May 1, 2026 | 34 people, $7,725 |
+| Who | What matters | From these people | Gifts | People | Days | Others named in the reports, only on the days these people gave | Everybody else, first to last day |
+| --- | --- | ---: | ---: | ---: | --- | --- | --- |
+| Manny Rutinel | prime sponsor, 2024 Colorado AI law | $73,100 | 14 | 12 | January 27, 2025 to March 31, 2026 | 10 days: 327 people, $482,857 | at least 1,839 people, $1,646,878 |
+| Alex Bores | sponsor, New York's AI law | $98,000 | 14 | 14 | October 20, 2025 to April 28, 2026 | 3 days: 451 people, $1,498,777 | at least 1,272 people, $2,780,031 |
+| Scott Wiener | wrote California's AI law | $98,000 | 16 | 14 | October 21, 2025 to April 28, 2026 | 8 days: 283 people, $714,057 | at least 1,428 people, $2,380,244 |
+| Amish Shah | won a House seat in Arizona | $46,500 | 14 | 14 | April 29 to May 1, 2026 | 3 days: 34 people, $7,725 | at least 31 people, $7,575 |
+
+The map counts others only on the days on which these people gave. The last column also counts the days between, out of the Federal Election Commission's file, which drops some small givers. For Shah there are no days between: the campaign's own report names the 34.
 
 ## Where they work
 
@@ -55,7 +57,7 @@ The employer as the gift to Shah prints it. What every single gift prints stands
 ## What speaks against a big reading
 
 1. **Shared views explain a lot.** People who worry about AI like the same candidates, and there were public appeals to give to Bores, Wiener and Rutinel.
-2. **Shah had many other givers.** The report names another 34 people in the same three days, $7,725 in all. The $46,500 is 4 percent of what named people gave until the primary.
+2. **Shah had many other givers.** The report names another 34 people on the three days from April 29 to May 1, 2026, $7,725 in all. The $46,500 is 4 percent of what named people gave until the primary.
 3. **Rutinel's PAC paid others, too.** It gave to three more House candidates on April 28 and 29. No report ties its gift to those of the 14.
 4. **An event may explain the days.** Shah's campaign booked $408 for event food and drinks in San Francisco on May 4, three days after the last of these gifts.
 5. **No record says that the gifts decided the primary**, or that Shah promised anything.

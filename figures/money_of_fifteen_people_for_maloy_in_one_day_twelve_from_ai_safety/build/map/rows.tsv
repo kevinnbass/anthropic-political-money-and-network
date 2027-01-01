@@ -1,7 +1,7 @@
-row	role	party	total_from_circle	others_same_days
-Celeste Maloy	primary in Utah on June 23	R	68500	9 people, $15,000
-Mike Rounds	senator, South Dakota	R	51100	23 people, $54,653
-Tom Cotton	filed the Chip Security Act, Senate	R	24500	214 people, $23,886
-Nathaniel Moran	AI Kill Switch Act, in July	R	18000	29 people, $2,629
-John Moolenaar	filed the GAIN AI Act, House	R	35000	26 people, $81,345
-Bill Huizenga	filed the Chip Security Act, House	R	35000	32 people, $15,002
+row	role	party	total_from_circle	others	which_days
+Celeste Maloy	primary in Utah on June 23	R	68500	9 people, $15,000	others on these 3 days
+Mike Rounds	senator, South Dakota	R	51100	23 people, $54,653	others on these 7 days
+Tom Cotton	filed the Chip Security Act, Senate	R	24500	214 people, $23,886	others on these 7 days
+Nathaniel Moran	AI Kill Switch Act, in July	R	18000	29 people, $2,629	others on these 5 days
+John Moolenaar	filed the GAIN AI Act, House	R	35000	26 people, $81,345	others on these 5 days
+Bill Huizenga	filed the Chip Security Act, House	R	35000	32 people, $15,002	others on these 4 days

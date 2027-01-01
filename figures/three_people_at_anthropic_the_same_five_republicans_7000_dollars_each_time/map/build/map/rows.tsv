@@ -1,7 +1,7 @@
-row	role	party	total_from_circle	others_same_days
-Brett Guthrie	chairs House Energy and Commerce	R	35231.40	90 people, $140,301
-Jay Obernolte	filed an AI bill in July	R	35500.00	12 people, $20,400
-Brian Mast	chairs House Foreign Affairs	R	66000.00	655 people, $215,477
-Pete Ricketts	signed on to a chip bill	R	35000.00	39 people, $76,172
-Shelley Moore Capito	chairs Senate Environment	R	85500.00	173 people, $248,903
-Mike Rounds	Senate, South Dakota	R	89600.00	56 people, $108,406
+row	role	party	total_from_circle	others_same_days	others_counted_on
+Brett Guthrie	chairs House Energy and Commerce	R	35231.40	90 people, $140,301	first to last day
+Jay Obernolte	filed an AI bill in July	R	35500.00	12 people, $20,400	first to last day
+Brian Mast	chairs House Foreign Affairs	R	66000.00	655 people, $215,477	first to last day
+Pete Ricketts	signed on to a chip bill	R	35000.00	39 people, $76,172	first to last day
+Shelley Moore Capito	chairs Senate Environment	R	85500.00	173 people, $248,903	first to last day
+Mike Rounds	Senate, South Dakota	R	89600.00	56 people, $108,406	first to last day

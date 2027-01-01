@@ -8,7 +8,7 @@
 
 [That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
 
-**Twelve people. Three states. Five don't list Anthropic.** The twelve people who gave to all three, with the five who don't list Anthropic, and 15 more who gave to Will Dreher in the same days. The letters A to L are those of this page. [The map with every gift, its tables and its limits](map/README.md).
+**Twelve people. Three states. Five don't list Anthropic.** The twelve people who gave to all three, with the five who don't list Anthropic, and 15 more who gave to Will Dreher from April 28 to May 2, 2026. The letters A to L are those of this page. [The map with every gift, its tables and its limits](map/README.md).
 
 Tables that came with the map: [the 27 people on the map and the employer each one lists, with the count of all 50 at Dreher](tables/the_27_people_and_their_employers.tsv).
 

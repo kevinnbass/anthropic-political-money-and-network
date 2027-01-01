@@ -1,4 +1,4 @@
-row	role	party	total_from_circle	others_same_days
-Alex Bores	Sponsored New York’s AI law	D	130500.00	452 people, $1,489,277
-Scott Wiener	Wrote California’s AI law	D	126000.00	333 people, $830,583
-Manny Rutinel	Prime sponsor of Colorado’s AI law	D	98131.25	242 people, $114,791
+row	role	party	total_from_circle	others	which_days
+Alex Bores	Sponsored New York’s AI law	D	130500.00	452 people, $1,489,277	others on these 6 days
+Scott Wiener	Wrote California’s AI law	D	126000.00	333 people, $830,583	others on these 10 days
+Manny Rutinel	Prime sponsor of Colorado’s AI law	D	98131.25	242 people, $114,791	others, March 25 to 31

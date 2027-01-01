@@ -1,5 +1,5 @@
-row	role	party	total_from_circle	others_same_days
-Mallory McMorrow	Michigan, quit July 5, refunded half	Democrat	105000.00	776 people, $176,233
-Abdul El-Sayed	Michigan, won August 4	Democrat	45500.00	3797 people, $986,412
-Angie Craig	Minnesota, lost August 11, refunded half	Democrat	28000.00	388 people, $278,590
-Peggy Flanagan	Minnesota, won August 11	Democrat	54500.00	697 people, $124,174
+row	role	party	total_from_circle	others	others_days
+Mallory McMorrow	Michigan, quit July 5, refunded half	Democrat	105000.00	776 people, $176,233	others on these 7 days
+Abdul El-Sayed	Michigan, won August 4	Democrat	45500.00	3797 people, $986,412	others on these 3 days
+Angie Craig	Minnesota, lost August 11, refunded half	Democrat	28000.00	388 people, $278,590	others on these 2 days
+Peggy Flanagan	Minnesota, won August 11	Democrat	54500.00	697 people, $124,174	others on these 5 days

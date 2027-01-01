@@ -10,17 +10,19 @@ Illinois got its AI law on July 6, 2026. From July 10 to November 7 the same ten
 
 ## Who got it
 
-| Who | What matters | From these people | Gifts | People | Days | Everybody else, same days |
-| --- | --- | ---: | ---: | ---: | --- | --- |
-| Daniel Didech | the bill’s sponsor in the House | $68,800 | 10 | 10 | July 10 to August 12, 2026 | 2 people, $1,750 |
-| J. Gong-Gershowitz | chief co-sponsor in the House | $68,800 | 10 | 10 | July 25 to August 29, 2026 | 0 people, $0 |
-| Chris Welch | House speaker, chief co-sponsor | $125,123 | 2 | 2 | October 13, 2026 | 10 people, $23,000 |
-| Don Harmon | Senate president, filed the bill* | $119,000 | 3 | 3 | October 14 to October 21, 2026 | 8 people, $24,500 |
-| Kwame Raoul | attorney general, can sue under it | $30,000 | 3 | 3 | October 15, 2026 | 3 people, $11,000 |
-| Tony McCombie | chief co-sponsor in the House | $16,500 | 1 | 1 | October 23, 2026 | 0 people, $0 |
-| Cristina Castro | co-sponsor in the Senate | $14,600 | 2 | 2 | October 14 to October 21, 2026 | 0 people, $0 |
-| Mary Edly-Allen | the bill’s sponsor in the Senate | $14,600 | 2 | 2 | November 7, 2026 | 1 person, $4,300 |
-| Sue Rezin | chief co-sponsor in the Senate | $5,000 | 1 | 1 | October 15, 2026 | 0 people, $0 |
+| Who | What matters | From these people | Gifts | People | Days | Everybody else, on the days named | Everybody else, first to last day |
+| --- | --- | ---: | ---: | ---: | --- | --- | --- |
+| Daniel Didech | the bill’s sponsor in the House | $68,800 | 10 | 10 | July 10 to August 12, 2026 | July 10 to August 12: 2 people, $1,750 | not counted |
+| J. Gong-Gershowitz | chief co-sponsor in the House | $68,800 | 10 | 10 | July 25 to August 29, 2026 | July 25 to August 29: 0 people, $0 | not counted |
+| Chris Welch | House speaker, chief co-sponsor | $125,123 | 2 | 2 | October 13, 2026 | that day: 10 people, $23,000 | not counted |
+| Don Harmon | Senate president, filed the bill* | $119,000 | 3 | 3 | October 14 to October 21, 2026 | October 14 to 21: 8 people, $24,500 | not counted |
+| Kwame Raoul | attorney general, can sue under it | $30,000 | 3 | 3 | October 15, 2026 | that day: 3 people, $11,000 | not counted |
+| Tony McCombie | chief co-sponsor in the House | $16,500 | 1 | 1 | October 23, 2026 | that day: 0 people, $0 | not counted |
+| Cristina Castro | co-sponsor in the Senate | $14,600 | 2 | 2 | October 14 to October 21, 2026 | October 14 to 21: 0 people, $0 | not counted |
+| Mary Edly-Allen | the bill’s sponsor in the Senate | $14,600 | 2 | 2 | November 7, 2026 | that day: 1 person, $4,300 | not counted |
+| Sue Rezin | chief co-sponsor in the Senate | $5,000 | 1 | 1 | October 15, 2026 | that day: 0 people, $0 | not counted |
+
+Not counted: these are state races, and the longer count was made in the federal file. The column before it runs from the first to the last day already.
 
 ## Where they work
 

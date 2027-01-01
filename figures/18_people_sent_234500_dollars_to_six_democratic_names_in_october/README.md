@@ -1,6 +1,6 @@
 # 18 people, $234,500, six Democratic names. Only seven list Anthropic.
 
-![July: Clyburn just learned what ChatGPT is. October: nine people sent $30,000. In July 2026 Clyburn said on a podcast about ChatGPT: "I didn't know what that was until about a week ago". From October 16 to 18, 2026 nine people gave the campaign $30,000, five of them list Anthropic and one lists OpenAI. 52 others gave $4,312 through ActBlue in those days. Before October the campaign had reported no gift of $500 or more from anybody at Anthropic or OpenAI since January 2025.](CARD.png)
+![July: Clyburn just learned what ChatGPT is. October: nine people sent $30,000. In July 2026 Clyburn said on a podcast about ChatGPT: "I didn't know what that was until about a week ago". From October 16 to 18, 2026 nine people gave the campaign $30,000, five of them list Anthropic and one lists OpenAI. 52 others gave $4,312 through ActBlue on those three days. Before October the campaign had reported no gift of $500 or more from anybody at Anthropic or OpenAI since January 2025.](CARD.png)
 
 [The picture in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
@@ -16,14 +16,14 @@ This is another list than the one of [eleven Democrats from August and September
 
 ## Who got it
 
-| Who | What matters | From these people | Gifts | People | Days | Everybody else, same days |
-| --- | --- | ---: | ---: | ---: | --- | --- |
-| New Hampshire Dems | state party, printed Pappas, Shaheen leaflets | $80,000 | 8 | 8 | October 15 to October 17, 2026 | 43 people, $1,930 |
-| Jim Clyburn | South Carolina, House Appropriations | $30,000 | 9 | 9 | October 16 to October 18, 2026 | 52 people, $4,312 |
-| Stefany Shaheen | open New Hampshire House seat | $21,000 | 6 | 6 | October 21 to October 26, 2026 | 591 people, $76,771 |
-| Ben Ray Luján | asked for Senate AI committee | $31,500 | 9 | 9 | October 20 to October 23, 2026 | 488 people, $23,369 |
-| Jamie Raskin | top Democrat, House Judiciary | $51,000 | 6 | 6 | October 21 to October 24, 2026 | 6 people, $21,550 |
-| Yassamin Ansari | signed bill to ban superintelligence | $21,000 | 6 | 6 | October 21 to October 26, 2026 | 1 person, $5,000 |
+| Who | What matters | From these people | Gifts | People | Days | Everybody else, on the days named in each row, as on the map | Everybody else, first to last day |
+| --- | --- | ---: | ---: | ---: | --- | --- | --- |
+| New Hampshire Dems | state party, printed Pappas, Shaheen leaflets | $80,000 | 8 | 8 | October 15 to October 17, 2026 | on these 3 days: 43 people, $1,930 | at least 8 people, $720 |
+| Jim Clyburn | South Carolina, House Appropriations | $30,000 | 9 | 9 | October 16 to October 18, 2026 | on these 3 days: 52 people, $4,312 | at least 16 people, $3,856 |
+| Stefany Shaheen | open New Hampshire House seat | $21,000 | 6 | 6 | October 21 to October 26, 2026 | Oct. 21 to 26: 591 people, $76,771 | at least 131 people, $69,951 |
+| Ben Ray Luján | asked for Senate AI committee | $31,500 | 9 | 9 | October 20 to October 23, 2026 | on these 4 days: 488 people, $23,369 | at least 119 people, $14,962 |
+| Jamie Raskin | top Democrat, House Judiciary | $51,000 | 6 | 6 | October 21 to October 24, 2026 | Oct. 21 to 24: 6 people, $21,550 | at least 5 people, $21,500 |
+| Yassamin Ansari | signed bill to ban superintelligence | $21,000 | 6 | 6 | October 21 to October 26, 2026 | Oct. 21 to 26: 1 person, $5,000 | at least 1 person, $5,000 |
 
 ## Where they work
 
@@ -40,7 +40,7 @@ The employer on each person's latest gifts. What every single gift prints stands
 ## What stands out
 
 - **Five people, one order.** Five of the 18 gave to two or more of Shaheen, Luján, Raskin and Ansari on one day. By the running numbers in ActBlue's report all five did it in [the same order](tables/the_order_of_the_four.tsv). Two of them gave to all four, one to three and two to two.
-- **The New Hampshire party:** eight people gave $10,000 each on October 15 to 17. 43 other people gave $1,930 in those days.
+- **The New Hampshire party:** eight people gave $10,000 each on October 15 to 17. 43 other people gave $1,930 on those three days.
 - **Clyburn:** nine of the 18 gave $30,000 on October 16 to 18, and 52 others gave $4,312. The federal file from January 2025 on has no earlier gift of $500 or more to Clyburn's campaign from anybody who lists one of these employers.
 - **One person, A, who lists Anthropic, gave to all six.**
 - **Outside the 18 one person gave $1,000 or more to two of the six**, and nobody to three, in the campaigns' own reports for those twelve days.

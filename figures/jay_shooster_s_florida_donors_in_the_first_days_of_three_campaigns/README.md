@@ -16,12 +16,14 @@ Jay Shooster ran for the Florida House in 2024. Politico reported in November 20
 
 ## Who got it
 
-| Who | What matters | From these people | Gifts | People | Days | Others named in the reports, same days |
-| --- | --- | ---: | ---: | ---: | --- | --- |
-| Jay Shooster | Florida House race, 2024 | $69,665 | 30 | 15 | April 24, 2023 to August 30, 2024 | 735 people, $563,331 |
-| Manny Rutinel | first days, Congress, Colorado | $64,572 | 15 | 15 | January 27 to January 28, 2025 | 142 people, $328,315 |
-| Alex Bores | first day, Congress, New York | $89,400 | 15 | 15 | October 20, 2025 | 378 people, $1,389,072 |
-| Scott Wiener | first day, Congress, California | $37,700 | 6 | 6 | October 22, 2025 | 226 people, $646,162 |
+| Who | What matters | From these people | Gifts | People | Days | Others named in the reports, from the first to the last of these days | Everybody else, first to last day |
+| --- | --- | ---: | ---: | ---: | --- | --- | --- |
+| Jay Shooster | Florida House race, 2024 | $69,665 | 30 | 15 | April 24, 2023 to August 30, 2024 | 735 people, $563,331 | at least 735 people, $563,331 |
+| Manny Rutinel | first days, Congress, Colorado | $64,572 | 15 | 15 | January 27 to January 28, 2025 | 142 people, $328,315 | at least 142 people, $328,315 |
+| Alex Bores | first day, Congress, New York | $89,400 | 15 | 15 | October 20, 2025 | 378 people, $1,389,072 | at least 377 people, $1,382,072 |
+| Scott Wiener | first day, Congress, California | $37,700 | 6 | 6 | October 22, 2025 | 226 people, $646,162 | at least 223 people, $645,837 |
+
+The map counts others from the first to the last of these days. For the three campaigns for Congress the last column counts these days a second time, out of the Federal Election Commission's file. Shooster's number is the map's own, out of Florida's register.
 
 ## Where they work
 
@@ -51,7 +53,7 @@ The employer on each person's gift to Bores. What every single gift prints stand
 
 1. **Many knew Rutinel's name already.** At least 21 of the 49 had given to Rutinel's own Colorado campaign or to the committee beside it, most of them in 2023. At least five gave to Rutinel before they gave to Shooster.
 2. **A shared cause explains a lot.** At least 17 of the 49 had given to Carrick Flynn, who ran for Congress in Oregon in 2022.
-3. **For Bores and Wiener a public blog had asked its readers for gifts** on the same days.
+3. **For Bores and Wiener a public blog had asked its readers for gifts** on the days on the map, October 20 and October 22, 2025.
 4. **Asking old donors to help the next candidate is legal and common.**
 5. **Politico has told who raised the money.** It says that Shooster sought to help Rutinel "in part via bundling", and that much of Bores's first day came from the bundling of Shooster and Eric Neyman. What is new here is only the count.
 6. **Posts on the EA Forum have urged support for Rutinel, too,** the [San Francisco Standard](https://sfstandard.com/2026/09/24/ai-safety-movement-campaign-donations/) reported. It gives no day, and the posts themselves aren't on this page.

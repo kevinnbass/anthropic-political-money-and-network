@@ -10,6 +10,7 @@
 - Two smaller items for Bonta from people at Anthropic in November 2025 aren't drawn, $250 in money and $803.02 of catering. G gave Bonta $9,100 in 2023, without an employer.
 - Raoul's reports since October 1 list only gifts of $1,000 and more. The full report comes in January 2027, so the count of the others can grow.
 - The usual limits on gifts were off in Raoul's race, by [the state's list](https://github.com/kevinnbass/nvidia-doj-letter-network/blob/main/figures/SM1-illinois-ai-safety-act-and-anthropics-money-in-illinois-politics/pages/isbe_limits_off_list_2026_general_election.html).
+- The others are counted from the first to the last day of these people's gifts to that politician, also on the days between. On other maps of ours "others on these days" can mean only the days with a gift.
 - Everybody else is counted by name and ZIP code. Two people with one name and one ZIP code count once. Refunds to others aren't taken off, $14,300 at Bonta in May.
 - Encode's committee is counted from six of its reports, May 2025 to October 2026. The San Francisco Standard's story is quoted from our saved copy.
 - If there was a public appeal to give to these three, on the Effective Altruism Forum or elsewhere on the web, it isn't on record here.

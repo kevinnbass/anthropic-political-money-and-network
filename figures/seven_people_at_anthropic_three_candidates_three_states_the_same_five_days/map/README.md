@@ -10,11 +10,13 @@ From April 28 to May 3, 2026 twelve people gave to the same three candidates in 
 
 ## Who got it
 
-| Who | What matters | From these people | Gifts | People | Days | Everybody else, same days |
-| --- | --- | ---: | ---: | ---: | --- | --- |
-| Will Dreher | ran for Washington's State House | $61,200 | 27 | 27 | April 28 to May 2, 2026 | 20 people, $16,545 |
-| David Siffert | won New York Assembly seat | $33,500 | 12 | 12 | April 29 to May 3, 2026 | 5 people, $2,968 |
-| Amish Shah | won Arizona seat in Congress | $46,500 | 14 | 14 | April 29 to May 1, 2026 | 30 people, $7,598 |
+| Who | What matters | From these people | Gifts | People | Days | Everybody else on the map, from the first to the last of these days | Everybody else, first to last day |
+| --- | --- | ---: | ---: | ---: | --- | --- | --- |
+| Will Dreher | ran for Washington's State House | $61,200 | 27 | 27 | April 28 to May 2, 2026 | 20 people, $16,545 | not counted |
+| David Siffert | won New York Assembly seat | $33,500 | 12 | 12 | April 29 to May 3, 2026 | 5 people, $2,968 | not counted |
+| Amish Shah | won Arizona seat in Congress | $46,500 | 14 | 14 | April 29 to May 1, 2026 | 30 people, $7,598 | at least 31 people, $7,575 |
+
+The map counts everybody else from the first to the last of these days. For Shah the last column counts these days a second time, out of the Federal Election Commission's file, which drops some small givers. It has no state races.
 
 ## Where they work
 

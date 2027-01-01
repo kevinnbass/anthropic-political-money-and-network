@@ -26,11 +26,11 @@ What the note in the report means: "earmarked" says that a giver named the polit
 
 ## Who got it
 
-| Who | What matters | From these people | Gifts | People | Days | Everybody else, first to last day |
-| --- | --- | ---: | ---: | ---: | --- | --- |
-| Jim Risch | chaired Senate Foreign Relations in 2026 | $99,500 | 17 | 17 | August 7 to October 20, 2026 | 606 people, $235,980 |
-| Jim Jordan's PAC | Jordan is its sponsor | $35,000 | 7 | 7 | August 26 to October 31, 2026 | 544 people, $200,634 |
-| Jim Jordan's campaign | Jordan chaired House Judiciary in 2026 | $28,000 | 8 | 8 | August 26 to November 3, 2026 | 1,131 people, $240,258 |
+| Who | What matters | From these people | Gifts | People | Days | Everybody else, on the days named in each row, as on the map | Everybody else, first to last day |
+| --- | --- | ---: | ---: | ---: | --- | --- | --- |
+| Jim Risch | chaired Senate Foreign Relations in 2026 | $99,500 | 17 | 17 | August 7 to October 20, 2026 | Aug. 7 to Oct. 20: 606 people, $235,980 | not counted |
+| Jim Jordan's PAC | Jordan is its sponsor | $35,000 | 7 | 7 | August 26 to October 31, 2026 | Aug. 26 to Oct. 31: 544 people, $200,634 | not counted |
+| Jim Jordan's campaign | Jordan chaired House Judiciary in 2026 | $28,000 | 8 | 8 | August 26 to November 3, 2026 | Aug. 26 to Nov. 3: 1,131 people, $240,258 | at least 1,126 people, $240,258 |
 
 ## Where they work
 
@@ -48,7 +48,7 @@ A to I gave Risch directly or through the joint fund. J to Q are the eight whose
 ## What stands out
 
 - **Eight in one week, all by the same way.** They are [the only gifts through this PAC](tables/the_eight_gifts_through_the_lobbys_pac.tsv) in the reports of Risch's campaign from July to November 23, 2026. The PAC passed them on from October 22 to 28.
-- **In the same week 43 other people gave Risch's campaign $35,161**, five of them more than $3,000.
+- **In the same week, October 14 to 20, 43 other people gave Risch's campaign $35,161**, five of them more than $3,000.
 - **Risch's joint fund:** seven people who list Anthropic gave it $8,500 each from September 4 to October 2, one at Jane Street the same on August 7. That is $68,000 of the $80,373 that people gave the fund from July 1 to October 14.
 - **People at Anthropic came before the eight.** Eight of them had given Risch's campaign and joint fund $63,000 by October 2: seven gave the joint fund $8,500 each, one gave the campaign $3,500. The first gift through the lobby's PAC is of October 14. The gift from Jane Street isn't on the lines of the first picture, it's in the bar below them ([the table](tables/the_joint_fund_july_to_october_14.tsv)).
 - **Jordan's PAC, October 14:** four of the eight gave $5,000 each. One other person gave the same that day.

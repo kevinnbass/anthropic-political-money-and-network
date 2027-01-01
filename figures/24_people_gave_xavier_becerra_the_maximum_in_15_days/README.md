@@ -24,12 +24,12 @@ By May 17 another 22 people had given Becerra $39,200 or more. None of them is f
 
 ## Who got it
 
-| Who | What matters | From these people | Gifts | People | Days | Others named in the reports, same days |
-| --- | --- | ---: | ---: | ---: | --- | --- |
-| Katie Porter | came fifth in the primary | $248,000 | 7 | 6 | May 12 to May 24, 2026 | 2,487 people, $279,947 |
-| Xavier Becerra | came first in the primary | $970,800 | 28 | 25 | May 18 to June 1, 2026 | 4,366 people, $1,664,714 |
-| Rob Bonta | attorney general, enforces the AI law | $98,000 | 5 | 5 | May 24 to June 1, 2026 | 128 people, $43,118 |
-| Becerra, after the primary | won the election on November 3 | $475,400 | 15 | 13 | June 30 to July 14, 2026 | 923 people, $1,292,341 |
+| Who | What matters | From these people | Gifts | People | Days | Others named in the reports, on the days named in each row, as on the map | Everybody else, first to last day |
+| --- | --- | ---: | ---: | ---: | --- | --- | --- |
+| Katie Porter | came fifth in the primary | $248,000 | 7 | 6 | May 12 to May 24, 2026 | May 12 to 24: 2,487 people, $279,947 | not counted |
+| Xavier Becerra | came first in the primary | $970,800 | 28 | 25 | May 18 to June 1, 2026 | May 18 to June 1: 4,366 people, $1,664,714 | not counted |
+| Rob Bonta | attorney general, enforces the AI law | $98,000 | 5 | 5 | May 24 to June 1, 2026 | May 24 to June 1: 128 people, $43,118 | not counted |
+| Becerra, after the primary | won the election on November 3 | $475,400 | 15 | 13 | June 30 to July 14, 2026 | June 30 to July 14: 923 people, $1,292,341 | not counted |
 
 ## Where they work
 

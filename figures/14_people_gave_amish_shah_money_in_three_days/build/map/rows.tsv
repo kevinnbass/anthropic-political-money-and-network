@@ -1,5 +1,5 @@
-row	role	party	total_from_circle	others_same_days
-Manny Rutinel	prime sponsor, 2024 Colorado AI law	Democrat	73100	327 people, $482,857
-Alex Bores	sponsor, New York's AI law	Democrat	98000	451 people, $1,498,777
-Scott Wiener	wrote California's AI law	Democrat	98000	283 people, $714,057
-Amish Shah	won a House seat in Arizona	Democrat	46500	34 people, $7,725
+row	role	party	total_from_circle	others_same_days	others_counted_on
+Manny Rutinel	prime sponsor, 2024 Colorado AI law	Democrat	73100	327 people, $482,857	days with gifts
+Alex Bores	sponsor, New York's AI law	Democrat	98000	451 people, $1,498,777	days with gifts
+Scott Wiener	wrote California's AI law	Democrat	98000	283 people, $714,057	days with gifts
+Amish Shah	won a House seat in Arizona	Democrat	46500	34 people, $7,725	days with gifts

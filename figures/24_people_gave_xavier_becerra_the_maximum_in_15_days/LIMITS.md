@@ -10,6 +10,7 @@
 - Porter's campaign paid A $39,200 back on June 23. The map shows what was given. The reports show no refund to anybody else on the map.
 - The days are those of the campaigns' reports. ActBlue, which passes on most of the gifts, books many of them a day earlier. By ActBlue's day one of the 24, AD, gave on May 17.
 - Reports name only people who gave $100 or more in all. Smaller gifts aren't in the numbers of others.
+- "Others, May 12 to 24" counts every day from the first to the last of these people's gifts to that politician, not only the days on which they gave. The README has no second count, because the Federal Election Commission's data don't cover races for state offices.
 - The first picture adds up each person's gifts by the days in the campaign's reports and marks the day on which the sum reached $39,200. The table behind it has no names. It was counted in the state's file of December 15, 2026, from the same reports, and gives the same 22, 24 and 36 as the other tables.
 - We count people. 42 companies, unions and committees also gave Becerra $39,200 or more in those 15 days.
 - Person M gave Becerra another $15,000 on September 13, outside the days of the map.

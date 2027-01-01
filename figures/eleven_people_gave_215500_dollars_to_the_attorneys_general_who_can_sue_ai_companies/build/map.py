@@ -17,7 +17,7 @@ PAPER, INK, SEC, MUTE, RULE, RUST, BAND = '#faf9f5', '#141413', '#4a4843', '#777
 # color of the dot, color of its letter, name in the key. Told apart by color-blind readers: tests/test_map.py computes it.
 GROUPS = {'Anthropic': (RUST, '#fff', 'Anthropic'), 'AI safety group': ('#1d4e6b', '#fff', 'AI safety group'), 'AI company': ('#3f9fc4', INK, 'AI company'),
           'grant giver': ('#e0a82e', INK, 'Grant giver'), 'other or none': (INK, '#fff', 'Other or none')}
-COLS = {'people': ['letter', 'group', 'employer_printed', 'job_printed', 'city_state'], 'rows': ['row', 'role', 'party', 'total_from_circle', 'others_same_days'],
+COLS = {'people': ['letter', 'group', 'employer_printed', 'job_printed', 'city_state'], 'rows': ['row', 'role', 'party', 'total_from_circle', 'others_same_days', 'others_counted_on'],
         'gifts': ['row', 'day', 'letter', 'dollars', 'report', 'line'], 'events': ['day', 'text', 'source_address'], 'words': ['key', 'text']}
 KEYS = {'title_1', 'title_2', 'subtitle', 'foot_1', 'foot_2', 'foot_3', 'foot_4', 'sources', 'breaks', 'before_1', 'before_2', 'key_note', 'shade'}
 MON = ['Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.']
@@ -61,6 +61,21 @@ def span_text(a, b, year=False):
     if a.year == b.year and a.month == b.month:
         return f'{MON[a.month - 1]} {a.day}-{b.day}' + (f', {a.year}' if year else '')
     return day_text(a, year and a.year != b.year) + '-' + day_text(b, year)
+
+
+def others_when(days, counted, why, row):
+    """The days on which the others of a row are counted, as the picture says it. counted: 'days with gifts' (only the days with a dot in the row) or 'first to last day'"""
+    if counted not in ('days with gifts', 'first to last day'):
+        why.append(f'rows.tsv, {row}: others_counted_on must be "days with gifts" or "first to last day": "{counted}"'); return ''
+    if not days:
+        return ''
+    a, b = min(days), max(days)
+    if a == b:
+        return ' that day'
+    if counted == 'days with gifts' or len(days) == (b - a).days + 1:
+        return f' on these {len(days)} days'
+    y = a.year != b.year
+    return f', {day_text(a, y)} to ' + (str(b.day) if not y and a.month == b.month else day_text(b, y))
 
 
 def people_text(n):
@@ -238,7 +253,7 @@ def load(folder):
     # rows
     rows = []
     for r in T['rows']:
-        q = dict(row=r['row'], role=r['role'], party=r['party'], others=None)
+        q = dict(row=r['row'], role=r['role'], party=r['party'], others=None, counted_on=r['others_counted_on'], two=False)
         if r['row'] in [x['row'] for x in rows]:
             why.append(f'rows.tsv: {r["row"]} stands twice')
         try:
@@ -280,6 +295,7 @@ def load(folder):
     if not G:
         why.append('gifts.tsv has no gift')
     for r in rows:
+        r['when'] = others_when({d for n, d, _, _ in G if n == r['row']}, r['counted_on'], why, r['row'])
         s = sum(v for n, _, _, v in G if n == r['row'])
         if r['total'] is not None and abs(s - r['total']) > .004:
             why.append(f'{r["row"]}: rows.tsv says {money(r["total"])}, the dots add up to {money(s)}')
@@ -322,7 +338,7 @@ def load(folder):
         for l in P:
             if len(l) > 2:
                 raise Refused([f'people.tsv: "{l}" is too long for a dot, at most two characters'])
-    n = len(rows); D = dict(rows=rows, words=words); D['t0'] = 1.3 if n <= 4 else 1.15 if n <= 7 else 1.0; D['lw'] = max(700, min(1000, math.ceil(left_sizes(D, D['t0'])[5])))
+    n = len(rows); D = dict(rows=rows, words=words); D['t0'] = 1.3 if n <= 4 else 1.15 if n <= 7 else 1.0; two_lines(D, D['t0']); D['lw'] = max(700, min(1000, math.ceil(left_sizes(D, D['t0'])[5])))
     return dict(D, P=P, G=G, E=E, notes=notes, year=yr, grid=big > GRID_OVER, big=big)
 
 
@@ -556,7 +572,7 @@ def row_heights(D, B, r, sz, s, t):
 
 
 def left_height(q, t):
-    return 56 * t + 48 * t + (46 * t if q['others'] else 0) + 26
+    return 56 * t + 48 * t + 46 * t * len(others_lines(q)) + 26
 
 
 def solve(D, least_r=RMIN):
@@ -711,14 +727,28 @@ def left_sizes(D, t, box=1000):
     return zs, sw, zn, zr, zo, need
 
 
+def two_lines(D, t):
+    """Two lines for the others in every row, if one line would need smaller letters than the sheet gives them"""
+    _, _, _, zr, zo, _ = left_sizes(D, t)
+    if zo < min(int(40 * t), max(zr, 36)):
+        for q in D['rows']:
+            q['two'] = True
+
+
 def row_name(q):
     return q['row'] + (f' ({q["party"][0].upper()})' if q['party'] else '')
 
 
+def others_lines(q):
+    """Who else gave, with the days named: one line, or two where one would need smaller letters"""
+    if not q['others']:
+        return []
+    n, v = q['others']; a, b = "others" + q['when'] + ':', f'{n:,} {"person" if n == 1 else "people"}, {money(v)}' if n else 'nobody listed'
+    return [a, b] if q['two'] else [a + ' ' + b]
+
+
 def others_text(q):
-    if q['others'] == (0, 0):
-        return 'no other giver listed in these days'
-    return f'others, same days: {q["others"][0]:,} {"person" if q["others"][0] == 1 else "people"}, {money(q["others"][1])}' if q['others'] else ''
+    return max(others_lines(q), key=len, default='')
 
 
 def draw_left(S, D, tops_, H, t):
@@ -727,8 +757,8 @@ def draw_left(S, D, tops_, H, t):
         S.d.line((L, y0, RR, y0), fill=RULE, width=2); th = left_height(q, t); y = y0 + (h - th) / 2 if h > 1.7 * th else y0 + h - th
         S.text(L, y + 8 + 52 * t, row_name(q), zn, 680, width=lw - sw - 34, what=f'row {q["row"]}'); S.text(L, y + 8 + 100 * t, q['role'], zr, 560, RUST, width=lw - sw - 34, what=f'role of {q["row"]}')
         S.text(L + lw, y + 8 + 76 * t, money(q['total']), zs, 740, RUST, 'r', what='sum')
-        if q['others']:
-            S.text(L, y + 8 + 145 * t, others_text(q), zo, 500, SEC, width=lw, what=f'others of {q["row"]}')
+        for i, s in enumerate(others_lines(q)):
+            S.text(L, y + 8 + (145 + 46 * i) * t, s, zo, 500, SEC, width=lw, what=f'others of {q["row"]}, line {i + 1}')
 
 
 def draw_dots(D):

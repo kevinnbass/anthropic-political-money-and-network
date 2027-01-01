@@ -18,12 +18,12 @@ The map shows 15 people. Fourteen of them gave McMorrow $7,000 in 2026 and list 
 
 ## Who got it
 
-| Who | What matters | From these people | Gifts | People | Days | Everybody else, same days |
-| --- | --- | ---: | ---: | ---: | --- | --- |
-| Mallory McMorrow | Michigan, quit July 5, refunded half | $105,000 | 30 | 15 | March 20 to June 7, 2026 | 776 people, $176,233 |
-| Abdul El-Sayed | Michigan, won August 4 | $45,500 | 13 | 7 | July 9 to August 5, 2026 | 3797 people, $986,412 |
-| Angie Craig | Minnesota, lost August 11, refunded half | $28,000 | 8 | 4 | June 30 to July 1, 2026 | 388 people, $278,590 |
-| Peggy Flanagan | Minnesota, won August 11 | $54,500 | 17 | 12 | May 20 to August 6, 2026 | 697 people, $124,174 |
+| Who | What matters | From these people | Gifts | People | Days | Everybody else, on the days named in each row, as on the map | Everybody else, first to last day |
+| --- | --- | ---: | ---: | ---: | --- | --- | --- |
+| Mallory McMorrow | Michigan, quit July 5, refunded half | $105,000 | 30 | 15 | March 20 to June 7, 2026 | on these 7 days: 776 people, $176,233 | at least 3,964 people, $1,337,766 |
+| Abdul El-Sayed | Michigan, won August 4 | $45,500 | 13 | 7 | July 9 to August 5, 2026 | on these 3 days: 3,797 people, $986,412 | at least 11,127 people, $3,801,079 |
+| Angie Craig | Minnesota, lost August 11, refunded half | $28,000 | 8 | 4 | June 30 to July 1, 2026 | on these 2 days: 388 people, $278,590 | at least 388 people, $278,589 |
+| Peggy Flanagan | Minnesota, won August 11 | $54,500 | 17 | 12 | May 20 to August 6, 2026 | on these 5 days: 697 people, $124,174 | at least 2,745 people, $970,791 |
 
 ## Where they work
 

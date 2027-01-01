@@ -18,7 +18,7 @@
 
 ## The whole page
 
-**That somebody organized it.** The page shows that the same people gave to the same lawmakers in the same days. It doesn’t show a list, a request or an organizer.
+**That somebody organized it.** The page shows that the same people gave to the same lawmakers from May 1 to 11, 2026. It doesn’t show a list, a request or an organizer.
 
 **That a gift has to do with an act.** Gifts, acts and primaries stand side by side by day. No record ties one to the other, and none shows that a lawmaker knew of a gift when a bill was filed.
 

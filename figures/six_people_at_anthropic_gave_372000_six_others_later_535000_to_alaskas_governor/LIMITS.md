@@ -5,6 +5,7 @@
 - The reports for the time after October 24 are 24-hour reports. They print no employer and list mostly gifts of $250 and more. So for the last week we know only that none of the six who list Anthropic gave again. The next full report is due in 2027.
 - A few smaller givers from the same kinds of employers, below $5,000 each, are left out. One gift of P in things, not money ($500, October 28), isn't drawn.
 - The count of the others is by name: two people with one name count once, and one person under two spellings counts twice. Gifts in things and gifts of companies and groups are left out. Gifts that stand in a 24-hour report and again in a later report count once.
+- "Others" is counted on the days that the map names: for the launch on its two days, for the three later stretches on every day of the stretch, also before the first and after the last of these gifts, and for the other candidates in the whole campaign. The README has no second count, because the Federal Election Commission's data don't cover races for state offices.
 - No gift of the nineteen was paid back in the reports up to November 2, 2026.
 - None of the nineteen gave to any other candidate in the state's files of 2025 and 2026. A gift under another spelling could be missed.
 - If there was a public appeal for this race, on the Effective Altruism Forum or elsewhere on the web, it isn't on record here.

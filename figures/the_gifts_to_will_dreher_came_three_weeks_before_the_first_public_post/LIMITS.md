@@ -9,6 +9,7 @@
 - One person lists Anthropic at Dreher and Facebook on the gift to Shah.
 - Four small gifts to Shah from those days, $127.11, stand only in Shah's later report 2052440. They are in the count of the others.
 - "Others" are people with a name. Small gifts without names and lump lines aren't counted.
+- The others are counted from the first to the last day of these people's gifts to that politician, also on the days between. The README has a second count for Shah.
 - Employers that could name one person stand as "a small AI safety group". A and H list two different ones.
 - An employer line stands for one person, never for the employer.
 - The order of days is not a cause. Gifts, platform and post stand in the order of their dates, and this page doesn't say that one led to the other.

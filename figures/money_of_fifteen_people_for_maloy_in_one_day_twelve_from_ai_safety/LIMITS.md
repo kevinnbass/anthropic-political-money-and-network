@@ -13,3 +13,4 @@
 - A gift of $7,000 is for two elections.
 - The super PAC with the ads for Maloy had started them on May 28, before all of these gifts.
 - An employer line stands for one person, never for the employer.
+- "Others on these days" counts only the days on which the people on the map gave. The longer count, from the first to the last of these days, stands in the README.

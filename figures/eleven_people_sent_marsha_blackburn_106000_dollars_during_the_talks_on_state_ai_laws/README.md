@@ -16,13 +16,15 @@ In the same weeks Blackburn was reported to be leading talks with the White Hous
 
 ## Who got it
 
-| Who | What matters | From these people | Gifts | People | Days | Everybody else, same days |
-| --- | --- | ---: | ---: | ---: | --- | --- |
-| Blackburn, November 2025 | Republican, Nov. 14-24 | $40,200 | 4 | 4 | November 14 to November 24, 2025 | 1,544 people, $200,031 |
-| Blackburn, June 2026 | June 23 to July 1 | $106,000 | 12 | 11 | June 23 to July 1, 2026 | 605 people, $339,866 |
-| John Rose | Republican, whole campaign | $0 | 0 | 0 | none | 1,582 people, $1,819,760 |
-| Monty Fritts | Republican, whole campaign | $0 | 0 | 0 | none | 821 people, $267,470 |
-| Jerri Green | Democrat, whole campaign | $0 | 0 | 0 | none | 21,065 people, $2,134,922 |
+| Who | What matters | From these people | Gifts | People | Days | Everybody else, on the days named | Everybody else, first to last day |
+| --- | --- | ---: | ---: | ---: | --- | --- | --- |
+| Blackburn, November 2025 | Republican, Nov. 14-24 | $40,200 | 4 | 4 | November 14 to November 24, 2025 | November 14 to 24: 1,544 people, $200,031 | not counted |
+| Blackburn, June 2026 | June 23 to July 1 | $106,000 | 12 | 11 | June 23 to July 1, 2026 | June 23 to July 1: 605 people, $339,866 | not counted |
+| John Rose | Republican, whole campaign | $0 | 0 | 0 | none | whole campaign: 1,582 people, $1,819,760 | not counted |
+| Monty Fritts | Republican, whole campaign | $0 | 0 | 0 | none | whole campaign: 821 people, $267,470 | not counted |
+| Jerri Green | Democrat, whole campaign | $0 | 0 | 0 | none | whole campaign: 21,065 people, $2,134,922 | not counted |
+
+Not counted: this is a state race, and the longer count was made in the federal file. The two rows of Blackburn run from the first to the last day already.
 
 ## Where they work
 

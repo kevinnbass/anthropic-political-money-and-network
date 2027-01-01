@@ -1,4 +1,4 @@
-receiver	who	party	dollars_from_these_people	gifts	people	first_day	last_day	other_people_same_days	their_dollars
-Frank Pallone	top Democrat, House Energy and Commerce	Democrat	35000.00	5	5	2025-10-08	2025-10-13	2	750
-Alex Bores	sponsored New York's AI bill	Democrat	35000.00	5	5	2025-10-20	2025-10-20	386	1435472
-Scott Wiener	wrote California's AI law	Democrat	35000.00	5	5	2025-10-21	2025-10-23	281	737222
+receiver	who	party	dollars_from_these_people	gifts	people	first_day	last_day	other_people	their_dollars	days_of_the_others
+Frank Pallone	top Democrat, House Energy and Commerce	Democrat	35000.00	5	5	2025-10-08	2025-10-13	2	750	Oct. 8 to 13
+Alex Bores	sponsored New York's AI bill	Democrat	35000.00	5	5	2025-10-20	2025-10-20	386	1435472	that day
+Scott Wiener	wrote California's AI law	Democrat	35000.00	5	5	2025-10-21	2025-10-23	281	737222	on these 3 days

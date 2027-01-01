@@ -12,6 +12,7 @@
 - "Jay Shooster" on the map is the campaign and the committee Future Leaders Florida, which names Shooster as its chairperson. Gifts to New Future Leaders Florida, which somebody else chaired, aren't drawn. One gift of $1,000 that was paid back isn't, either. Gifts in things aren't counted.
 - Florida's register prints a job and no employer.
 - The others at Shooster are 735 people by name from April 24, 2023 to August 30, 2024, without committees, companies and gifts in things. The others at Rutinel are those of January 27 and 28, the days of the 15.
+- The others are counted from the first to the last day of these people's gifts to that politician, also on the days between. At Bores and Wiener that is one day.
 - Later gifts of the 15 to the three aren't drawn.
 - Employers that could name one person stand as "a trading firm", "a health company" or "a small AI safety group".
 - An employer line stands for one person, never for the employer.

@@ -12,20 +12,22 @@ Ten people gave twelve Democrats who won Senate seats in November 2026 $362,500 
 
 ## Who got it
 
-| Who | What matters | From these people | Gifts | People | Days | Others' direct gifts, same days |
-| --- | --- | ---: | ---: | ---: | --- | --- |
-| Peggy Flanagan | Banking, Minnesota | $52,500 | 12 | 9 | July 23 to September 24, 2026 | 690 people, $155,171 |
-| Chris Pappas | Banking, New Hampshire | $42,000 | 9 | 9 | April 30 to September 28, 2026 | 1768 people, $453,198 |
-| Abdul El-Sayed | Banking, Michigan | $38,500 | 7 | 7 | July 9 to October 9, 2026 | 3609 people, $796,440 |
-| Troy Jackson | Banking, Maine | $38,500 | 11 | 10 | August 10 to September 30, 2026 | 2727 people, $1,253,524 |
-| James Talarico | Banking, Texas | $28,000 | 8 | 8 | August 7 to September 7, 2026 | 10313 people, $1,329,194 |
-| Sherrod Brown | Banking, Ohio, its former chair | $7,000 | 2 | 2 | August 10 to September 7, 2026 | 2339 people, $307,230 |
-| Mary Peltola | other committee, Alaska | $56,000 | 8 | 8 | August 10 to August 17, 2026 | 2556 people, $414,402 |
-| Josh Turek | other committee, Iowa | $35,000 | 10 | 10 | August 10 to October 5, 2026 | 1951 people, $562,307 |
-| Roy Cooper | other committee, North Carolina | $28,000 | 8 | 8 | July 5 to August 17, 2026 | 1002 people, $195,069 |
-| Annie Andrews | other committee, South Carolina | $23,000 | 7 | 7 | September 3 to September 24, 2026 | 1343 people, $213,303 |
-| Adam Hamilton | other committee, Kansas | $10,500 | 3 | 3 | September 2 to October 13, 2026 | 1795 people, $602,479 |
-| Juliana Stratton | other committee, Illinois | $3,500 | 1 | 1 | September 16, 2026 | 29 people, $8,283 |
+| Who | What matters | From these people | Gifts | People | Days | Others' direct gifts, only on the days these people gave | Everybody else, first to last day |
+| --- | --- | ---: | ---: | ---: | --- | --- | --- |
+| Peggy Flanagan | Banking, Minnesota | $52,500 | 12 | 9 | July 23 to September 24, 2026 | 5 days: 690 people, $155,171 | at least 3,682 people, $1,676,723 |
+| Chris Pappas | Banking, New Hampshire | $42,000 | 9 | 9 | April 30 to September 28, 2026 | 7 days: 1768 people, $453,198 | at least 10,199 people, $5,896,120 |
+| Abdul El-Sayed | Banking, Michigan | $38,500 | 7 | 7 | July 9 to October 9, 2026 | 5 days: 3609 people, $796,440 | at least 29,069 people, $16,941,431 |
+| Troy Jackson | Banking, Maine | $38,500 | 11 | 10 | August 10 to September 30, 2026 | 6 days: 2727 people, $1,253,524 | at least 10,630 people, $7,598,573 |
+| James Talarico | Banking, Texas | $28,000 | 8 | 8 | August 7 to September 7, 2026 | 6 days: 10313 people, $1,329,194 | at least 52,819 people, $8,793,029 |
+| Sherrod Brown | Banking, Ohio, its former chair | $7,000 | 2 | 2 | August 10 to September 7, 2026 | 2 days: 2339 people, $307,230 | at least 23,526 people, $4,063,630 |
+| Mary Peltola | other committee, Alaska | $56,000 | 8 | 8 | August 10 to August 17, 2026 | 4 days: 2556 people, $414,402 | at least 3,484 people, $705,199 |
+| Josh Turek | other committee, Iowa | $35,000 | 10 | 10 | August 10 to October 5, 2026 | 5 days: 1951 people, $562,307 | not counted |
+| Roy Cooper | other committee, North Carolina | $28,000 | 8 | 8 | July 5 to August 17, 2026 | 6 days: 1002 people, $195,069 | at least 5,582 people, $1,034,540 |
+| Annie Andrews | other committee, South Carolina | $23,000 | 7 | 7 | September 3 to September 24, 2026 | 2 days: 1343 people, $213,303 | at least 6,880 people, $1,563,294 |
+| Adam Hamilton | other committee, Kansas | $10,500 | 3 | 3 | September 2 to October 13, 2026 | 3 days: 1795 people, $602,479 | not counted |
+| Juliana Stratton | other committee, Illinois | $3,500 | 1 | 1 | September 16, 2026 | that day: 29 people, $8,283 | at least 29 people, $8,282 |
+
+The map counts others only on the days on which these people gave. The last column also counts the days between, out of the Federal Election Commission's file and, for October, the campaigns' reports. That file drops some small givers. For Turek and Hamilton one report was missing.
 
 ## Where they work
 
@@ -54,7 +56,7 @@ The employer on each person's latest gifts. What every single gift prints stands
 
 ## What speaks against a big reading
 
-1. **Thousands of others gave to the same campaigns on the same days**, 10,313 people to James Talarico alone.
+1. **Thousands of others gave to the same campaigns on the days of these gifts**, 10,313 people to James Talarico alone on six days from August 7 to September 7, 2026.
 2. **We saw the gifts first and chose the test afterwards.** We also drew 3,000 random groups of five other big givers. In 5 to 14 of 100 draws three or more outsiders matched them on three dates.
 3. **Persons B and E** gave to the same senators on other days, and I and J match on one date only.
 4. **It is legal, and it is their own money.**

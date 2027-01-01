@@ -10,3 +10,4 @@
 - Person N is printed as not employed at Casar and as self-employed at Biss.
 - Roath against Lynch: the primary of September 1, 2026 stands here by Wikipedia's page on the 2026 House races in Massachusetts.
 - An employer line stands for one person, never for the employer.
+- "Others" counts every day from the first to the last one named, also days on which nobody on the map gave. The same stretch, counted in the federal file, stands in the README.

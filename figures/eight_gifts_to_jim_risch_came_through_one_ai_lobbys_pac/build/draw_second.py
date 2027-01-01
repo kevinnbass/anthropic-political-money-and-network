@@ -31,7 +31,7 @@ assert (len(an),sa,len(lo),sl,{v for _,v in lo})==(8,63000,8,28000,{3500.0}) and
 assert all('THE AI POLICY NETWORK' in r['note_in_the_report'] and 'ANTHROPIC' not in r['employer_as_printed'].upper() for r in E8) and (min(r['day_the_pac_passed_it_on'] for r in E8),max(r['day_the_pac_passed_it_on'] for r in E8))==('2026-10-22','2026-10-28')
 f8,fo=sum(float(r['dollars']) for r in F[:2]),float(F[2]['dollars']); assert (sum(int(r['people']) for r in F[:2]),int(F[0]['people']),f8,round(f8+fo,2),F[2]['people'],round(100*f8/(f8+fo)))==(8,7,68000,80372.89,'511',85)
 q=[r for r in O if 'AIPAC' in r['passed_on_by'] and r['receiver_and_months'].startswith('Risch')]; assert (sum(int(r['gifts']) for r in q),sum(float(r['dollars']) for r in q))==(50,113391)
-assert (R['receiver'],R['other_people_same_days'],R['their_dollars'],R['first_day'],R['last_day'])==('Jim Risch','606','235980','2026-08-07','2026-10-20')
+assert (R['receiver'],R['other_people'],R['their_dollars'],R['first_day'],R['last_day'])==('Jim Risch','606','235980','2026-08-07','2026-10-20')
 text(100,205,'First eight people at Anthropic.',198,600,INK,True); text(100,415,"Then eight through an AI lobby's PAC.",190,600,RUST,True)
 text(100,550,"What they gave Jim Risch's campaign and joint fund, day by day. Risch chairs Senate Foreign Relations.",70,480,SEC)
 text(100,638,'Red: eight people who list Anthropic. Blue: eight others, whose gifts came through the PAC.',70,480,SEC); rule(694)

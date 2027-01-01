@@ -4,21 +4,21 @@
 
 [The picture in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
-From July 13 to 24, 2026 twenty people who list Anthropic gave Republican senators and their party $674,893. In the same days four people who list somebody else, or no job, gave three of the same senators $37,000 more. Each gift stands at the fund that took it in first.
+From July 13 to 24, 2026 twenty people who list Anthropic gave Republican senators and their party $674,893. In those twelve days four people who list somebody else, or no job, gave three of the same senators $37,000 more. Each gift stands at the fund that took it in first.
 
 **On the map: 24 people, 20 of them list Anthropic, 52 gifts, $711,892.55.** Each letter is one person with that person's own money. A company may not give to a campaign for Congress, and an employer line says where a person works, not who paid.
 
 ## Who got it
 
-| Who | What matters | From these people | Gifts | People | Days | Everybody else, from the first to the last of these days |
-| --- | --- | ---: | ---: | ---: | --- | --- |
-| One Team fund | joint fund of Republican senators, party | $470,392.55 | 23 | 18 | July 13 to July 23, 2026 | 1 person, $157,900 |
-| Tim Scott | chairs Banking, which had the bills | $59,500 | 7 | 7 | July 13 to July 17, 2026 | 0 people, $0 |
-| Dan Sullivan | signed a chip control bill | $51,000 | 3 | 3 | July 17 to July 21, 2026 | 13 people, $40,000 |
-| Tom Cotton | wrote one of the three bills | $56,000 | 6 | 6 | July 13 to July 24, 2026 | 276 people, $119,534 |
-| Wicker's campaign | put all three into one amendment | $36,000 | 6 | 6 | July 23, 2026 | 0 people directly, $0 |
-| Wicker's PAC | the same senator | $20,000 | 4 | 4 | July 23, 2026 | 0 people directly, $0 |
-| Ted Cruz | senator from Texas | $19,000 | 3 | 3 | July 16 to July 19, 2026 | 601 people, $21,637 |
+| Who | What matters | From these people | Gifts | People | Days | Everybody else, on the days named in each row, as on the map | Everybody else, first to last day |
+| --- | --- | ---: | ---: | ---: | --- | --- | --- |
+| One Team fund | joint fund of Republican senators, party | $470,392.55 | 23 | 18 | July 13 to July 23, 2026 | July 13 to 23: 1 person, $157,900 | at least 1 person, $157,900 |
+| Tim Scott | chairs Banking, which had the bills | $59,500 | 7 | 7 | July 13 to July 17, 2026 | July 13 to 17: 0 people, $0 | none found |
+| Dan Sullivan | signed a chip control bill | $51,000 | 3 | 3 | July 17 to July 21, 2026 | July 17 to 21: 13 people, $40,000 | at least 13 people, $40,000 |
+| Tom Cotton | wrote one of the three bills | $56,000 | 6 | 6 | July 13 to July 24, 2026 | July 13 to 24: 276 people, $119,534 | at least 265 people, $120,007 |
+| Wicker's campaign | put all three into one amendment | $36,000 | 6 | 6 | July 23, 2026 | that day: 0 people directly, $0 | none found |
+| Wicker's PAC | the same senator | $20,000 | 4 | 4 | July 23, 2026 | that day: 0 people directly, $0 | none found |
+| Ted Cruz | senator from Texas | $19,000 | 3 | 3 | July 16 to July 19, 2026 | July 16 to 19: 601 people, $21,637 | at least 565 people, $21,660 |
 
 ## Where they work
 
@@ -44,7 +44,7 @@ The employer on each person's latest gifts. What every single gift prints stands
 
 ## What speaks against a big reading
 
-1. **At Cotton and Cruz hundreds of others gave in these days**, so a few people of this circle prove nothing there.
+1. **At Cotton (July 13 to 24) and Cruz (July 16 to 19) hundreds of others gave**, so a few people of this circle prove nothing there.
 2. **The biggest fund had one more giver**, who lists Anrok and gave $157,900 on July 16. That is more than four times what the four on the map gave together.
 3. **Others gave to Wicker, too.** From July 13 to 24 three other people gave the campaign $14,500, all by July 16, and five others gave Wicker's political action committee (PAC) $12,000, all by July 17. On July 23 one more person stands in that PAC's report with $5,000, through a fund that Wicker's committees share.
 4. **It is legal, and it is their own money.**

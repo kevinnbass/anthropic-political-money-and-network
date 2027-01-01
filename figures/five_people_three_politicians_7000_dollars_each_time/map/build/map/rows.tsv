@@ -1,4 +1,4 @@
-row	role	party	total_from_circle	others_same_days
-Frank Pallone	top Democrat, House Energy and Commerce	Democrat	35000	2 people, 750 dollars
-Alex Bores	sponsored New York's AI bill	Democrat	35000	386 people, 1435472 dollars
-Scott Wiener	wrote California's AI law	Democrat	35000	281 people, 737222 dollars
+row	role	party	total_from_circle	others	others_days
+Frank Pallone	top Democrat, House Energy and Commerce	Democrat	35000	2 people, 750 dollars	others, Oct. 8 to 13
+Alex Bores	sponsored New York's AI bill	Democrat	35000	386 people, 1435472 dollars	others that day
+Scott Wiener	wrote California's AI law	Democrat	35000	281 people, 737222 dollars	others on these 3 days

@@ -16,16 +16,16 @@ On August 3, 2026 the Anchorage Press printed the candidate's words: "I think I'
 
 ## Who got it
 
-| Who | What matters | From these people | Gifts | People | Days | Everybody else, same days |
-| --- | --- | ---: | ---: | ---: | --- | --- |
-| Kreiss-Tomkins, launch | Feb. 3-4 | $322,000 | 10 | 10 | February 3 to February 4, 2026 | 903 people, $353,052 |
-| Kreiss-Tomkins, spring | Feb. 5 to Aug. 3 | $352,600 | 9 | 7 | February 21 to June 22, 2026 | 2,405 people, $896,126 |
-| Kreiss-Tomkins, summer | Aug. 4 to Oct. 24 | $415,000 | 7 | 6 | August 6 to September 29, 2026 | 7,378 people, $2,941,684 |
-| Kreiss-Tomkins, the end | Oct. 25 to Nov. 3 | $120,000 | 3 | 3 | October 27, 2026 | 78 people, $201,290 |
-| Bernadette Wilson | Republican, whole campaign | $0 | 0 | 0 | none | 4,507 people, $1,757,254 |
-| Tom Begich | Democrat, whole campaign | $0 | 0 | 0 | none | 1,704 people, $1,318,524 |
-| Treg Taylor | Republican, whole campaign | $0 | 0 | 0 | none | 387 people, $1,711,499 |
-| Dave Bronson | Republican, whole campaign | $0 | 0 | 0 | none | 604 people, $573,378 |
+| Who | What matters | From these people | Gifts | People | Days | Everybody else, on the days named in each row, as on the map | Everybody else, first to last day |
+| --- | --- | ---: | ---: | ---: | --- | --- | --- |
+| Kreiss-Tomkins, launch | Feb. 3-4 | $322,000 | 10 | 10 | February 3 to February 4, 2026 | on these 2 days: 903 people, $353,052 | not counted |
+| Kreiss-Tomkins, spring | Feb. 5 to Aug. 3 | $352,600 | 9 | 7 | February 21 to June 22, 2026 | Feb. 5 to Aug. 3: 2,405 people, $896,126 | not counted |
+| Kreiss-Tomkins, summer | Aug. 4 to Oct. 24 | $415,000 | 7 | 6 | August 6 to September 29, 2026 | Aug. 4 to Oct. 24: 7,378 people, $2,941,684 | not counted |
+| Kreiss-Tomkins, the end | Oct. 25 to Nov. 3 | $120,000 | 3 | 3 | October 27, 2026 | Oct. 25 to Nov. 3: 78 people, $201,290 | not counted |
+| Bernadette Wilson | Republican, whole campaign | $0 | 0 | 0 | none | whole campaign: 4,507 people, $1,757,254 | not counted |
+| Tom Begich | Democrat, whole campaign | $0 | 0 | 0 | none | whole campaign: 1,704 people, $1,318,524 | not counted |
+| Treg Taylor | Republican, whole campaign | $0 | 0 | 0 | none | whole campaign: 387 people, $1,711,499 | not counted |
+| Dave Bronson | Republican, whole campaign | $0 | 0 | 0 | none | whole campaign: 604 people, $573,378 | not counted |
 
 ## Where they work
 

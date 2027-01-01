@@ -10,3 +10,4 @@
 - The register prints no refund and no correction for any of these gifts.
 - If there was a public appeal to give in this race, at LessWrong, on the Effective Altruism Forum or elsewhere on the web, it isn't on record here.
 - An employer line stands for one person, never for the employer.
+- "Others" counts every day from the first to the last one named, November 14 to 24, 2025 and June 23 to July 1, 2026, also days on which nobody on the map gave. For the three rivals it is the whole campaign.

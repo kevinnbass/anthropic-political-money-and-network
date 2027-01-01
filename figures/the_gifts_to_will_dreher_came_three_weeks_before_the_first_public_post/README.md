@@ -61,11 +61,13 @@ On LessWrong Dreher named catastrophic risks and economic shock as "the reasons 
 
 ## Who got it
 
-| Who | What matters | From these people | Gifts | People | Days | Others named in the reports, same days |
-| --- | --- | ---: | ---: | ---: | --- | --- |
-| Will Dreher | ran for Washington State House | $64,800 | 28 | 28 | April 28 to May 27, 2026 | 54 people, $53,845 |
-| Amish Shah | ran for Congress in Arizona | $39,500 | 12 | 12 | April 29 to May 1, 2026 | 36 people, $14,725 |
-| David Siffert | ran for New York Assembly | $27,500 | 10 | 10 | April 29 to May 3, 2026 | 7 people, $8,968 |
+| Who | What matters | From these people | Gifts | People | Days | Others named in the reports, from the first to the last of these days | Everybody else, first to last day |
+| --- | --- | ---: | ---: | ---: | --- | --- | --- |
+| Will Dreher | ran for Washington State House | $64,800 | 28 | 28 | April 28 to May 27, 2026 | 54 people, $53,845 | not counted |
+| Amish Shah | ran for Congress in Arizona | $39,500 | 12 | 12 | April 29 to May 1, 2026 | 36 people, $14,725 | at least 33 people, $14,575 |
+| David Siffert | ran for New York Assembly | $27,500 | 10 | 10 | April 29 to May 3, 2026 | 7 people, $8,968 | not counted |
+
+The map counts others from the first to the last of these days. For Shah the last column counts these days a second time, out of the Federal Election Commission's file, which drops some small givers. It has no state races.
 
 ## Where they work
 

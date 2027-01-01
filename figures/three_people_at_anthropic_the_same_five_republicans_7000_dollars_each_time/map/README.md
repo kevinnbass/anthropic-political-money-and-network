@@ -12,7 +12,7 @@ From April 10 to June 1, 2026 four people gave $7,000 each to the same six Repub
 
 ## Who got it
 
-| Who | What matters | From these people | Gifts | People | Days | Everybody else, same days |
+| Who | What matters | From these people | Gifts | People | Days | Everybody else on the map, from the first to the last of these days |
 | --- | --- | ---: | ---: | ---: | --- | --- |
 | Brett Guthrie | chaired House Energy and Commerce in 2026 | $35,231.40 | 5 | 5 | April 13 to May 16, 2026 | 90 people, $140,301 |
 | Jay Obernolte | filed an AI bill in July | $35,500 | 6 | 6 | April 10 to May 31, 2026 | 12 people, $20,400 |
@@ -20,6 +20,8 @@ From April 10 to June 1, 2026 four people gave $7,000 each to the same six Repub
 | Pete Ricketts | signed on to a chip bill | $35,000 | 5 | 5 | April 22 to May 4, 2026 | 39 people, $76,172 |
 | Shelley Moore Capito | chaired Senate Environment in 2026 | $85,500 | 13 | 13 | April 12 to May 11, 2026 | 173 people, $248,903 |
 | Mike Rounds | Senate, South Dakota | $89,600 | 15 | 15 | April 27 to June 1, 2026 | 56 people, $108,406 |
+
+The map counts everybody else from the first to the last of these days, also on the days between two dots, less money paid back.
 
 ## Where they work
 

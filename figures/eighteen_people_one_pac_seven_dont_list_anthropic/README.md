@@ -18,16 +18,18 @@ The PAC lets a donor name the candidate who gets the help. It doesn't pass on ca
 
 ## Who got it
 
-| Who | What matters | From these people | Gifts | People | Days | Everybody else, same days |
-| --- | --- | ---: | ---: | ---: | --- | --- |
-| James Talarico | won a Senate seat, Texas | $41,166.67 | 12 | 12 | August 7 to August 17, 2026 | 19,130 people, $2,271,846 |
-| Roy Cooper | won a Senate seat, North Carolina | $41,166.67 | 12 | 12 | August 7 to August 17, 2026 | 1,580 people, $296,784 |
-| Chris Pappas | won a Senate seat, New Hampshire | $21,000 | 6 | 6 | August 7 to August 17, 2026 | 1,654 people, $312,871 |
-| New Hampshire nominee | held for the primary winner | $19,000 | 6 | 6 | August 7 to August 17, 2026 | not counted |
-| New Jersey Democrats | state party | $40,000 | 4 | 4 | August 7 to August 8, 2026 | 1 person, $150 |
-| Senate Democrats' committee | elects Democrats to the Senate | $40,000 | 1 | 1 | August 8, 2026 | 13,021 people, $1,996,153 |
-| Manny Rutinel | ran for a House seat, Colorado | $24,500 | 7 | 7 | August 11 to August 26, 2026 | 825 people, $262,696 |
-| Zinc Collective itself | the PAC it went through | $57,666.66 | 12 | 12 | August 7 to August 17, 2026 | 1 person, $800 |
+| Who | What matters | From these people | Gifts | People | Days | Everybody else, on the days named | Everybody else, first to last day |
+| --- | --- | ---: | ---: | ---: | --- | --- | --- |
+| James Talarico | won a Senate seat, Texas | $41,166.67 | 12 | 12 | August 7 to August 17, 2026 | August 7 to 17: 19,130 people, $2,271,846 | at least 19,125 people, $2,271,382 |
+| Roy Cooper | won a Senate seat, North Carolina | $41,166.67 | 12 | 12 | August 7 to August 17, 2026 | August 7 to 17: 1,580 people, $296,784 | at least 1,579 people, $296,675 |
+| Chris Pappas | won a Senate seat, New Hampshire | $21,000 | 6 | 6 | August 7 to August 17, 2026 | August 7 to 17: 1,654 people, $312,871 | at least 1,668 people, $317,571 |
+| New Hampshire nominee | held for the primary winner | $19,000 | 6 | 6 | August 7 to August 17, 2026 | not counted | not counted |
+| New Jersey Democrats | state party | $40,000 | 4 | 4 | August 7 to August 8, 2026 | on this page's 11 days, August 7 to 17: 1 person, $150 | 0 people, $0 |
+| Senate Democrats' committee | elects Democrats to the Senate | $40,000 | 1 | 1 | August 8, 2026 | on this page's 11 days, August 7 to 17: 13,021 people, $1,996,153 | at least 1,373 people, $90,835 |
+| Manny Rutinel | ran for a House seat, Colorado | $24,500 | 7 | 7 | August 11 to August 26, 2026 | August 11 to 26: 825 people, $262,696 | at least 827 people, $269,706 |
+| Zinc Collective itself | the PAC it went through | $57,666.66 | 12 | 12 | August 7 to August 17, 2026 | on this page's 20 days, August 7 to 26: 1 person, $800 | 0 people, $0 |
+
+"At least": the last column comes from the federal file, which drops some small givers. The column before it was counted in the reports themselves, so for one stretch of days the two can differ a little.
 
 ## Where they work
 
@@ -58,10 +60,10 @@ The employer as the gift's own line prints it.
 
 ## What speaks against a big reading
 
-1. **The twelve are a small part of both campaigns.** Talarico had 19,130 other givers and $2,271,846 from them in the same days, Cooper 1,580 and $296,784.
+1. **The twelve are a small part of both campaigns.** Talarico had 19,130 other givers and $2,271,846 from them from August 7 to 17, Cooper 1,580 and $296,784.
 2. **The PAC wasn't new to named gifts.** Donors from outside this circle used it the same way from May 2025 on, and one person who listed Google did in July 2020.
 3. **One shared donation page would explain all of it.** The PAC paid card fees to Oath.Vote from July 24, 2026 on, a site that [recommends candidates](https://grassrootsconnector.substack.com/p/take-the-oath) to Democratic donors. No report says what it recommended.
-4. **Ten other people** gave Talarico and Cooper $2,500 or more each in the same days.
+4. **Ten other people** gave Talarico and Cooper $2,500 or more each from August 7 to 17.
 5. **It is legal, and it is reported openly** by the PAC and by the campaigns.
 6. **It is their own money.**
 

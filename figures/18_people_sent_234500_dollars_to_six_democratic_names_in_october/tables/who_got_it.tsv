@@ -1,7 +1,7 @@
-receiver	who	party	dollars_from_these_people	gifts	people	first_day	last_day	other_people_same_days	their_dollars
-New Hampshire Dems	state party, printed Pappas, Shaheen leaflets	Democrat	80000.00	8	8	2026-10-15	2026-10-17	43	1930
-Jim Clyburn	South Carolina, House Appropriations	Democrat	30000.00	9	9	2026-10-16	2026-10-18	52	4312
-Stefany Shaheen	open New Hampshire House seat	Democrat	21000.00	6	6	2026-10-21	2026-10-26	591	76771
-Ben Ray Luján	asked for Senate AI committee	Democrat	31500.00	9	9	2026-10-20	2026-10-23	488	23369
-Jamie Raskin	top Democrat, House Judiciary	Democrat	51000.00	6	6	2026-10-21	2026-10-24	6	21550
-Yassamin Ansari	signed bill to ban superintelligence	Democrat	21000.00	6	6	2026-10-21	2026-10-26	1	5000
+receiver	who	party	dollars_from_these_people	gifts	people	first_day	last_day	other_people	their_dollars	days_of_the_others
+New Hampshire Dems	state party, printed Pappas, Shaheen leaflets	Democrat	80000.00	8	8	2026-10-15	2026-10-17	43	1930	on these 3 days
+Jim Clyburn	South Carolina, House Appropriations	Democrat	30000.00	9	9	2026-10-16	2026-10-18	52	4312	on these 3 days
+Stefany Shaheen	open New Hampshire House seat	Democrat	21000.00	6	6	2026-10-21	2026-10-26	591	76771	Oct. 21 to 26
+Ben Ray Luján	asked for Senate AI committee	Democrat	31500.00	9	9	2026-10-20	2026-10-23	488	23369	on these 4 days
+Jamie Raskin	top Democrat, House Judiciary	Democrat	51000.00	6	6	2026-10-21	2026-10-24	6	21550	Oct. 21 to 24
+Yassamin Ansari	signed bill to ban superintelligence	Democrat	21000.00	6	6	2026-10-21	2026-10-26	1	5000	Oct. 21 to 26

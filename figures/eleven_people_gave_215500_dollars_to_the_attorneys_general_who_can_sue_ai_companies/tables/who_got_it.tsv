@@ -1,5 +1,5 @@
-receiver	who	party	dollars_from_these_people	gifts	people	first_day	last_day	other_people_same_days	their_dollars
-Rob Bonta	California, can sue under SB 53	D	100500.00	6	6	2026-05-24	2026-10-21	910	505425
-Letitia James	New York, can sue under RAISE	D	50000.00	6	6	2026-10-10	2026-10-15	2,922	116064
-Kwame Raoul	Illinois, can sue under SB 315	D	65000.00	8	7	2026-07-22	2026-10-20	61	68680
-Phil Weiser	Colorado, wrote other AI rules	D	23400.00	17	17	2026-08-21	2026-09-03	1,312	227268
+receiver	who	party	dollars_from_these_people	gifts	people	first_day	last_day	other_people_same_days	their_dollars	others_counted_on
+Rob Bonta	California, can sue under SB 53	D	100500.00	6	6	2026-05-24	2026-10-21	910	505425	2026-05-24 to 2026-10-21
+Letitia James	New York, can sue under RAISE	D	50000.00	6	6	2026-10-10	2026-10-15	2,922	116064	2026-10-10 to 2026-10-15
+Kwame Raoul	Illinois, can sue under SB 315	D	65000.00	8	7	2026-07-22	2026-10-20	61	68680	2026-07-22 to 2026-10-20
+Phil Weiser	Colorado, wrote other AI rules	D	23400.00	17	17	2026-08-21	2026-09-03	1,312	227268	2026-08-21 to 2026-09-03

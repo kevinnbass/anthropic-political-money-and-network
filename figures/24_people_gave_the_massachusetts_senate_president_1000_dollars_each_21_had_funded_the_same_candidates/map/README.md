@@ -10,12 +10,14 @@ On December 16, 2026 the campaign of Karen Spilka, the president of the Massachu
 
 ## Who got it
 
-| Who | What matters | From these people | Gifts | People | Days | Everybody else, same days |
-| --- | --- | ---: | ---: | ---: | --- | --- |
-| Karen Spilka | president of the Massachusetts Senate | $24,000 | 24 | 24 | December 16, 2026 | 5 people, $1,150 |
-| Scott Wiener | wrote California's AI law | $132,480 | 19 | 19 | October 21, 2025 to May 26, 2026 | 280 people, $708,485 |
-| Alex Bores | sponsored New York's AI law | $143,440 | 21 | 21 | October 20, 2025 to May 26, 2026 | 447 people, $1,539,634 |
-| Manny Rutinel | prime sponsor, Colorado's 2024 AI law | $131,573.90 | 33 | 19 | January 27, 2025 to November 13, 2026 | 1220 people, $973,548 |
+| Who | What matters | From these people | Gifts | People | Days | Everybody else, only on the days these people gave | Everybody else, first to last day |
+| --- | --- | ---: | ---: | ---: | --- | --- | --- |
+| Karen Spilka | president of the Massachusetts Senate | $24,000 | 24 | 24 | December 16, 2026 | that day: 5 people, $1,150 | not counted |
+| Scott Wiener | wrote California's AI law | $132,480 | 19 | 19 | October 21, 2025 to May 26, 2026 | 6 days: 280 people, $708,485 | at least 1,616 people, $2,649,037 |
+| Alex Bores | sponsored New York's AI law | $143,440 | 21 | 21 | October 20, 2025 to May 26, 2026 | 5 days: 447 people, $1,539,634 | at least 1,481 people, $3,058,037 |
+| Manny Rutinel | prime sponsor, Colorado's 2024 AI law | $131,573.90 | 33 | 19 | January 27, 2025 to November 13, 2026 | 26 days: 1220 people, $973,548 | not counted |
+
+The map counts others only on the days on which these people gave. The last column also counts the days between, out of the Federal Election Commission's file, which drops some small givers. It has no state races, and for Rutinel one report is missing.
 
 ## Where they work
 

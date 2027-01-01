@@ -13,3 +13,4 @@
 - The line of $1,000 is ours. With $250 or more each time, three people on ActBlue share 51 campaigns.
 - Three Democrats who had come in by special elections and stay in the House are not among the 83 (NJ-11, TX-18, VA-11), two are (AZ-7, CA-14).
 - The table of shared receivers leaves out one campaign, so the count is at least 22.
+- "Others who gave $500 or more on these days" counts only the days on which the four gave, and only gifts of $500 or more. The longer count, from the first to the last of these days and with gifts of any size, stands in the README. The row of the 83 campaigns is another count: gifts of any size that came through this PAC. Others gave to the 83 campaigns without it, see tables/the_83.tsv.

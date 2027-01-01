@@ -8,3 +8,4 @@
 - Two gifts to Wiener that were paid back are left out.
 - Colorado's law was signed on May 17, 2024 and rewritten in May 2026. Nothing ties a gift to it.
 - The employer is the one printed on the gift to Rutinel. An employer line stands for one person, never for the employer.
+- "Others on these days" counts only the days on which the people on the map gave, for Rutinel every day from March 25 to 31. The longer count, from the first to the last of these days, stands in the README.

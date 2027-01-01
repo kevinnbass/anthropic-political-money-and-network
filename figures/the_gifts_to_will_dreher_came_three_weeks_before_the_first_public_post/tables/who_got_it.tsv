@@ -1,4 +1,4 @@
-receiver	who	party	dollars_from_these_people	gifts	people	first_day	last_day	other_people_same_days	their_dollars
-Will Dreher	ran for Washington State House	D	64800.00	28	28	2026-04-28	2026-05-27	54	53845
-Amish Shah	ran for Congress in Arizona	D	39500.00	12	12	2026-04-29	2026-05-01	36	14725
-David Siffert	ran for New York Assembly	D	27500.00	10	10	2026-04-29	2026-05-03	7	8968
+receiver	who	party	dollars_from_these_people	gifts	people	first_day	last_day	other_people_same_days	their_dollars	others_counted_on
+Will Dreher	ran for Washington State House	D	64800.00	28	28	2026-04-28	2026-05-27	54	53845	2026-04-28 to 2026-05-27
+Amish Shah	ran for Congress in Arizona	D	39500.00	12	12	2026-04-29	2026-05-01	36	14725	the 3 days on which these people gave
+David Siffert	ran for New York Assembly	D	27500.00	10	10	2026-04-29	2026-05-03	7	8968	2026-04-29 to 2026-05-03

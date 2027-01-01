@@ -12,4 +12,6 @@
 - N lists only the own name here. In other reports it is Trajectory Labs, and it used to be METR, a group that tests AI models. J lists Facebook here and Anthropic on the gift to Bores. I lists Google here and Google DeepMind later.
 - This page doesn't say whether Shah worked on an AI law in Arizona's legislature. In 2022 the House there passed another member's bill on AI, HB 2685. How Shah voted on it isn't on record here. Shah's campaign site had no word on AI on the pages of March, April and early May 2026 that the Internet Archive kept.
 - The days are those of the campaigns' reports. ActBlue passes on most of the gifts, and a day can differ there.
+- "Others on these days" counts only the days on which the people on the map gave. The longer count, from the first to the last of these days, stands in the README.
+- Our map of seven people at Anthropic and three candidates prints 30 others for Shah from April 29 to May 1, $7,598, and this one 34, $7,725. The two use reports of different dates: that one only report 1989705, April 1 to July 1, 2026, this one also the campaign's later report 2052440.
 - An employer line stands for one person, never for the employer.

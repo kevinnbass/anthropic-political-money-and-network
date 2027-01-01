@@ -1,8 +1,8 @@
-row	role	party	total_from_circle	others_same_days
-One Team fund	joint fund of Republican senators, party	Republican	470392.55	1 people, $157,900
-Tim Scott	chairs Banking, which had the bills	Republican	59500.00	0 people, $0
-Dan Sullivan	signed a chip control bill	Republican	51000.00	13 people, $40,000
-Tom Cotton	wrote one of the three bills	Republican	56000.00	276 people, $119,534
-Wicker's campaign	put all three into one amendment	Republican	36000.00	0 people, $0
-Wicker's PAC	the same senator	Republican	20000.00	0 people, $0
-Ted Cruz	senator from Texas	Republican	19000.00	601 people, $21,637
+row	role	party	total_from_circle	others	others_days
+One Team fund	joint fund of Republican senators, party	Republican	470392.55	1 people, $157,900	others, July 13 to 23
+Tim Scott	chairs Banking, which had the bills	Republican	59500.00	0 people, $0	others, July 13 to 17
+Dan Sullivan	signed a chip control bill	Republican	51000.00	13 people, $40,000	others, July 17 to 21
+Tom Cotton	wrote one of the three bills	Republican	56000.00	276 people, $119,534	others, July 13 to 24
+Wicker's campaign	put all three into one amendment	Republican	36000.00	0 people, $0	others that day
+Wicker's PAC	the same senator	Republican	20000.00	0 people, $0	others that day
+Ted Cruz	senator from Texas	Republican	19000.00	601 people, $21,637	others, July 16 to 19

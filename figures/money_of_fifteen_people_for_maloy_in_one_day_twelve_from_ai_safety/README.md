@@ -12,14 +12,16 @@ In the last 20 days of that campaign twenty people from the AI safety world gave
 
 ## Who got it
 
-| Who | What matters | From these people | Gifts | People | Days | Everybody else, same days |
-| --- | --- | ---: | ---: | ---: | --- | --- |
-| Celeste Maloy | primary in Utah on June 23 | $68,500 | 20 | 20 | June 10 to June 23, 2026 | 9 people, $15,000 |
-| Mike Rounds | senator, South Dakota | $51,100 | 9 | 9 | May 12 to June 1, 2026 | 23 people, $54,653 |
-| Tom Cotton | filed the Chip Security Act, Senate | $24,500 | 7 | 7 | May 12 to June 23, 2026 | 214 people, $23,886 |
-| Nathaniel Moran | AI Kill Switch Act, in July | $18,000 | 6 | 6 | May 18 to June 5, 2026 | 29 people, $2,629 |
-| John Moolenaar | filed the GAIN AI Act, House | $35,000 | 5 | 5 | May 16 to June 22, 2026 | 26 people, $81,345 |
-| Bill Huizenga | filed the Chip Security Act, House | $35,000 | 5 | 5 | May 13 to June 3, 2026 | 32 people, $15,002 |
+| Who | What matters | From these people | Gifts | People | Days | Everybody else, on the days named | Everybody else, first to last day |
+| --- | --- | ---: | ---: | ---: | --- | --- | --- |
+| Celeste Maloy | primary in Utah on June 23 | $68,500 | 20 | 20 | June 10 to June 23, 2026 | on these 3 days: 9 people, $15,000 | at least 17 people, $23,930 |
+| Mike Rounds | senator, South Dakota | $51,100 | 9 | 9 | May 12 to June 1, 2026 | on these 7 days: 23 people, $54,653 | at least 42 people, $98,305 |
+| Tom Cotton | filed the Chip Security Act, Senate | $24,500 | 7 | 7 | May 12 to June 23, 2026 | on these 7 days: 214 people, $23,886 | at least 912 people, $153,400 |
+| Nathaniel Moran | AI Kill Switch Act, in July | $18,000 | 6 | 6 | May 18 to June 5, 2026 | on these 5 days: 29 people, $2,629 | at least 69 people, $13,290 |
+| John Moolenaar | filed the GAIN AI Act, House | $35,000 | 5 | 5 | May 16 to June 22, 2026 | on these 5 days: 26 people, $81,345 | at least 86 people, $164,460 |
+| Bill Huizenga | filed the Chip Security Act, House | $35,000 | 5 | 5 | May 13 to June 3, 2026 | on these 4 days: 32 people, $15,002 | at least 76 people, $57,534 |
+
+"At least": the last column comes from the federal file, which drops some small givers. The column before it was counted in the reports themselves, so for one stretch of days the two can differ a little.
 
 ## Where they work
 
@@ -52,7 +54,7 @@ The employer on each person's latest gifts. What every single gift prints stands
 3. **At least four of the twenty gave before the debate of June 16.** The twelve of June 18 seem to have come through an online processor, Democracy Engine, which got a fee of $2,150 from the campaign on that day (report 1993380, line 138). A processor pays out in batches, so some of the twelve may have given before the debate, too.
 4. **PACs gave $129,000 in those days.**
 5. **It is their own money, and it is legal.**
-6. **"Never more than two on one day" is about these twenty.** Other people at Anthropic gave Rounds money in the same days.
+6. **"Never more than two on one day" is about these twenty.** Other people at Anthropic gave Rounds money between May 12 and June 1, too.
 
 ## The tables and the reports
 

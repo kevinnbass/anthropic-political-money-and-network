@@ -44,7 +44,7 @@ text(x,y+170,'people who gave Shah $500 or more',88,600); text(x,y+285,'before A
 y=dots(M,y+410,[RUST]*one+[GRAY]*(early-one),COLS,P,R)+90
 rule(y)
 text(M,y+125,f'Seven of the {n} list Anthropic. By Sept. 22 each had given all three $7,000 apiece.',80,500)
-text(M,y+230,f'The report names {others} others in the same three days, ${theirs:,.0f} in all.',80,500)
+text(M,y+230,f'The report names {others} others from April 29 to May 1, ${theirs:,.0f} in all.',80,500)
 rule(y+295)
 text(M,y+415,"Each person's own money, not the employer's. Who asked isn't on record here.",80,700)
 text(M,y+525,'Test chosen after the gifts were seen. Source: Federal Election Commission',80,450,MUTE)

@@ -12,11 +12,13 @@ From March 25 to 31, 2026 twenty-one people who list Anthropic, another AI compa
 
 ## Who got it
 
-| Who | What matters | From these people | Gifts | People | Days | Everybody else, same days |
-| --- | --- | ---: | ---: | ---: | --- | --- |
-| Alex Bores | Sponsored New York’s AI law | $130,500 | 21 | 20 | October 20, 2025 to March 31, 2026 | 452 people, $1,489,277 |
-| Scott Wiener | Wrote California’s AI law | $126,000 | 20 | 20 | October 22, 2025 to March 31, 2026 | 333 people, $830,583 |
-| Manny Rutinel | Prime sponsor of Colorado’s AI law | $98,131.25 | 21 | 21 | March 25 to March 31, 2026 | 242 people, $114,791 |
+| Who | What matters | From these people | Gifts | People | Days | Everybody else, on the days named | Everybody else, first to last day |
+| --- | --- | ---: | ---: | ---: | --- | --- | --- |
+| Alex Bores | Sponsored New York’s AI law | $130,500 | 21 | 20 | October 20, 2025 to March 31, 2026 | on these 6 days: 452 people, $1,489,277 | at least 1,113 people, $2,561,907 |
+| Scott Wiener | Wrote California’s AI law | $126,000 | 20 | 20 | October 22, 2025 to March 31, 2026 | on these 10 days: 333 people, $830,583 | at least 1,228 people, $2,106,506 |
+| Manny Rutinel | Prime sponsor of Colorado’s AI law | $98,131.25 | 21 | 21 | March 25 to March 31, 2026 | March 25 to 31: 242 people, $114,791 | at least 242 people, $114,790 |
+
+"At least": the last column comes from the federal file, which drops some small givers. The column before it was counted in the reports themselves, so for one stretch of days the two can differ a little.
 
 ## Where they work
 

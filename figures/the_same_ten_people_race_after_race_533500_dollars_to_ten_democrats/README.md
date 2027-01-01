@@ -2,7 +2,6 @@
 
 ![The same ten people, race after race. Four don't list Anthropic. One row a politician, one letter a person, one dot a gift, by day.](CARD.png)
 
-*The foot of this map is out of date: more than 13,000 others gave, and one of them gave to six of the ten. [Corrected on December 31, 2026](LIMITS.md).*
 
 **A second card, one point only:**
 
@@ -20,18 +19,18 @@ The ten Democrats: Zach Wahls and Josh Turek in Iowa, Mallory McMorrow, Abdul El
 
 ## Who got it
 
-| Who | What matters | From these people | Gifts | People | Days | Others whom the reports name, from the first to the last of these days |
-| --- | --- | ---: | ---: | ---: | --- | --- |
-| Zach Wahls | Iowa Senate, lost June 2 | $42,000 | 8 | 6 | March 20 to March 31, 2026 | 479 people, $310,736 |
-| Mallory McMorrow | Michigan Senate, quit July 5 | $70,000 | 10 | 10 | March 29 to June 3, 2026 | 3542 people, $1,025,952 |
-| Jon Ossoff | Georgia Senate, joint fund | $172,000 | 10 | 9 | May 15 to July 23, 2026 | 1367 people, $3,435,549 |
-| Brad Lander | New York House, won June 23 | $38,500 | 11 | 10 | May 16 to August 25, 2026 | 696 people, $435,620 |
-| Eric Chung | Michigan House, lost Aug. 4 | $35,000 | 10 | 9 | May 23 to July 24, 2026 | 436 people, $225,618 |
-| Angie Craig | Minnesota Senate, lost Aug. 11 | $21,000 | 3 | 3 | June 30 to July 1, 2026 | 389 people, $285,590 |
-| Abdul El-Sayed | Michigan Senate, won Aug. 4 | $42,000 | 6 | 6 | July 9 to July 14, 2026 | 1685 people, $663,863 |
-| Peggy Flanagan | Minnesota Senate, won Aug. 11 | $64,000 | 15 | 10 | July 23 to September 7, 2026 | 3136 people, $1,084,023 |
-| Patrick Roath | Massachusetts House, lost Sept. 1 | $21,000 | 4 | 4 | August 25 to August 27, 2026 | 44 people, $18,395 |
-| Josh Turek | Iowa Senate, won June 2 | $28,000 | 8 | 8 | September 1 to September 7, 2026 | 1962 people, $608,204 |
+| Who | What matters | From these people | Gifts | People | Days | Everybody else, on the days named in each row, as on the map | Everybody else, first to last day |
+| --- | --- | ---: | ---: | ---: | --- | --- | --- |
+| Zach Wahls | Iowa Senate, lost June 2 | $42,000 | 8 | 6 | March 20 to March 31, 2026 | March 20 to 31: 479 people, $310,736 | at least 481 people, $310,140 |
+| Mallory McMorrow | Michigan Senate, quit July 5 | $70,000 | 10 | 10 | March 29 to June 3, 2026 | March 29 to June 3: 3,542 people, $1,025,952 | at least 3,546 people, $1,033,059 |
+| Jon Ossoff | Georgia Senate, joint fund | $172,000 | 10 | 9 | May 15 to July 23, 2026 | May 15 to July 23: 1,367 people, $3,435,549 | at least 1,370 people, $3,447,194 |
+| Brad Lander | New York House, won June 23 | $38,500 | 11 | 10 | May 16 to August 25, 2026 | May 16 to Aug. 25: 696 people, $435,620 | at least 682 people, $439,326 |
+| Eric Chung | Michigan House, lost Aug. 4 | $35,000 | 10 | 9 | May 23 to July 24, 2026 | May 23 to July 24: 436 people, $225,618 | at least 438 people, $236,117 |
+| Angie Craig | Minnesota Senate, lost Aug. 11 | $21,000 | 3 | 3 | June 30 to July 1, 2026 | on these 2 days: 389 people, $285,590 | at least 389 people, $285,589 |
+| Abdul El-Sayed | Michigan Senate, won Aug. 4 | $42,000 | 6 | 6 | July 9 to July 14, 2026 | July 9 to 14: 1,685 people, $663,863 | at least 1,698 people, $665,050 |
+| Peggy Flanagan | Minnesota Senate, won Aug. 11 | $64,000 | 15 | 10 | July 23 to September 7, 2026 | July 23 to Sept. 7: 3,136 people, $1,084,023 | at least 2,789 people, $1,046,231 |
+| Patrick Roath | Massachusetts House, lost Sept. 1 | $21,000 | 4 | 4 | August 25 to August 27, 2026 | on these 3 days: 44 people, $18,395 | at least 44 people, $18,395 |
+| Josh Turek | Iowa Senate, won June 2 | $28,000 | 8 | 8 | September 1 to September 7, 2026 | Sept. 1 to 7: 1,962 people, $608,204 | at least 1,624 people, $585,786 |
 
 ## Where they work
 

@@ -1,4 +1,4 @@
-receiver	who	party	dollars_from_these_people	gifts	people	first_day	last_day	other_people_same_days	their_dollars
-Alex Bores	Sponsored New York’s AI law	D	130500.00	21	20	2025-10-20	2026-03-31	452	1489277
-Scott Wiener	Wrote California’s AI law	D	126000.00	20	20	2025-10-22	2026-03-31	333	830583
-Manny Rutinel	Prime sponsor of Colorado’s AI law	D	98131.25	21	21	2026-03-25	2026-03-31	242	114791
+receiver	who	party	dollars_from_these_people	gifts	people	first_day	last_day	other_people	their_dollars	which_days
+Alex Bores	Sponsored New York’s AI law	D	130500.00	21	20	2025-10-20	2026-03-31	452	1489277	others on these 6 days
+Scott Wiener	Wrote California’s AI law	D	126000.00	20	20	2025-10-22	2026-03-31	333	830583	others on these 10 days
+Manny Rutinel	Prime sponsor of Colorado’s AI law	D	98131.25	21	21	2026-03-25	2026-03-31	242	114791	others, March 25 to 31

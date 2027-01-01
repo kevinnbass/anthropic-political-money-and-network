@@ -12,22 +12,24 @@ We took 14 waves of gifts from January 2025 to September 2026. A wave is one rec
 
 ## Who got it
 
-| Who | What matters | From these people | Gifts | People | Days | Everybody else, same days |
-| --- | --- | ---: | ---: | ---: | --- | --- |
-| Manny Rutinel, 2025 | Colorado House, Jan. 27-31 | $26,400 | 5 | 4 | January 27 to January 29, 2025 | 172 people, $385,738 |
-| Alex Bores | New York House, Oct. 20 | $77,000 | 11 | 11 | October 20, 2025 | 382 people, $1,401,472 |
-| Scott Wiener | California House, Oct. 22 | $70,000 | 10 | 10 | October 22, 2025 | 222 people, $622,662 |
-| Manny Rutinel, March | Colorado House, March 25-31 | $10,500 | 3 | 3 | March 29 to March 31, 2026 | 260 people, $202,422 |
-| Amish Shah | Arizona House, April 29-May 3 | $28,000 | 8 | 8 | April 29 to May 1, 2026 | 42 people, $27,548 |
-| Manny Rutinel, June | Colorado House, May 22-June 15 | $3,500 | 1 | 1 | June 7, 2026 | 667 people, $234,110 |
-| Celeste Maloy | Utah House, June 10-23 | $21,000 | 6 | 6 | June 10 to June 23, 2026 | 31 people, $71,430 |
-| Didech, Gong-Gershowitz | Illinois lawmakers, July 10-Aug. 29 | $87,600 | 12 | 6 | July 10 to August 29, 2026 | not counted |
-| Eric Chung | Michigan House, July 22-24 | $27,000 | 8 | 8 | July 22 to July 24, 2026 | 47 people, $23,834 |
-| Zinc Collective PAC | PAC, California, Aug. 7-13 | $37,666.66 | 8 | 8 | August 7 to August 13, 2026 | 2 people, $10,000 |
-| Fish Family Freedom Fund | PAC, Montana, Aug. 10-16 | $42,000 | 6 | 6 | August 10 to August 14, 2026 | 60 people, $92,450 |
-| Greg Casar | Texas House, Aug. 17-23 | $38,500 | 11 | 11 | August 21 to August 23, 2026 | 32 people, $11,353 |
-| Frost, Vasquez, Cooke | FL, NM, WI House, Aug. 28-Sept. 3 | $58,500 | 6 | 6 | August 28 to September 3, 2026 | 1513 people, $338,981 |
-| Turek, Jackson, Schiff | IA, ME, CA Senate, Sept. 1-3 | $73,500 | 7 | 7 | September 1 to September 3, 2026 | 2328 people, $773,574 |
+| Who | What matters | From these people | Gifts | People | Days | Everybody else, on the days named | Everybody else, first to last day |
+| --- | --- | ---: | ---: | ---: | --- | --- | --- |
+| Manny Rutinel, 2025 | Colorado House, Jan. 27-31 | $26,400 | 5 | 4 | January 27 to January 29, 2025 | on this page's 5 days, January 27 to 31: 172 people, $385,738 | at least 156 people, $374,387 |
+| Alex Bores | New York House, Oct. 20 | $77,000 | 11 | 11 | October 20, 2025 | that day: 382 people, $1,401,472 | at least 382 people, $1,401,472 |
+| Scott Wiener | California House, Oct. 22 | $70,000 | 10 | 10 | October 22, 2025 | that day: 222 people, $622,662 | at least 219 people, $622,337 |
+| Manny Rutinel, March | Colorado House, March 25-31 | $10,500 | 3 | 3 | March 29 to March 31, 2026 | on this page's 7 days, March 25 to 31: 260 people, $202,422 | at least 126 people, $160,418 |
+| Amish Shah | Arizona House, April 29-May 3 | $28,000 | 8 | 8 | April 29 to May 1, 2026 | on this page's 5 days, April 29 to May 3: 42 people, $27,548 | at least 37 people, $26,075 |
+| Manny Rutinel, June | Colorado House, May 22-June 15 | $3,500 | 1 | 1 | June 7, 2026 | on this page's 25 days, May 22 to June 15: 667 people, $234,110 | at least 37 people, $10,432 |
+| Celeste Maloy | Utah House, June 10-23 | $21,000 | 6 | 6 | June 10 to June 23, 2026 | June 10 to 23: 31 people, $71,430 | at least 31 people, $71,430 |
+| Didech, Gong-Gershowitz | Illinois lawmakers, July 10-Aug. 29 | $87,600 | 12 | 6 | July 10 to August 29, 2026 | not counted | not counted |
+| Eric Chung | Michigan House, July 22-24 | $27,000 | 8 | 8 | July 22 to July 24, 2026 | on these 3 days: 47 people, $23,834 | at least 47 people, $23,834 |
+| Zinc Collective PAC | PAC, California, Aug. 7-13 | $37,666.66 | 8 | 8 | August 7 to August 13, 2026 | August 7 to 13: 2 people, $10,000 | at least 2 people, $10,000 |
+| Fish Family Freedom Fund | PAC, Montana, Aug. 10-16 | $42,000 | 6 | 6 | August 10 to August 14, 2026 | on this page's 7 days, August 10 to 16: 60 people, $92,450 | at least 49 people, $87,850 |
+| Greg Casar | Texas House, Aug. 17-23 | $38,500 | 11 | 11 | August 21 to August 23, 2026 | on this page's 7 days, August 17 to 23: 32 people, $11,353 | at least 11 people, $7,210 |
+| Frost, Vasquez, Cooke | FL, NM, WI House, Aug. 28-Sept. 3 | $58,500 | 6 | 6 | August 28 to September 3, 2026 | August 28 to September 3: 1,513 people, $338,981 | at least 1,513 people, $338,954 |
+| Turek, Jackson, Schiff | IA, ME, CA Senate, Sept. 1-3 | $73,500 | 7 | 7 | September 1 to September 3, 2026 | on these 3 days: 2,328 people, $773,574 | at least 2,167 people, $752,427 |
+
+"At least": the last column comes from the federal file, which drops some small givers. The column before it was counted in the reports themselves, so for one stretch of days the two can differ a little.
 
 ## Where they work
 

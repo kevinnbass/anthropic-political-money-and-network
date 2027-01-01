@@ -1,4 +1,4 @@
-row	role	party	total_from_circle	others_same_days
-Will Dreher	ran for Washington State House	D	64800	54 people, $53,845
-Amish Shah	ran for Congress in Arizona	D	39500	36 people, $14,725
-David Siffert	ran for New York Assembly	D	27500	7 people, $8,968
+row	role	party	total_from_circle	others_same_days	others_counted_on
+Will Dreher	ran for Washington State House	D	64800	54 people, $53,845	first to last day
+Amish Shah	ran for Congress in Arizona	D	39500	36 people, $14,725	first to last day
+David Siffert	ran for New York Assembly	D	27500	7 people, $8,968	first to last day

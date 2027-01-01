@@ -12,11 +12,11 @@ In 16 days of October 2025 the same five people gave $7,000 each to Frank Pallon
 
 ## Who got it
 
-| Who | What matters | From these people | Gifts | People | Days | Everybody else, same days |
-| --- | --- | ---: | ---: | ---: | --- | --- |
-| Frank Pallone | in 2025 top Democrat, House Energy and Commerce | $35,000 | 5 | 5 | October 8 to October 13, 2025 | 2 people, $750 |
-| Alex Bores | sponsored New York's AI bill | $35,000 | 5 | 5 | October 20, 2025 | 386 people, $1,435,472 |
-| Scott Wiener | wrote California's AI law | $35,000 | 5 | 5 | October 21 to October 23, 2025 | 281 people, $737,222 |
+| Who | What matters | From these people | Gifts | People | Days | Everybody else, on the days named in each row, as on the map | Everybody else, first to last day |
+| --- | --- | ---: | ---: | ---: | --- | --- | --- |
+| Frank Pallone | in 2025 top Democrat, House Energy and Commerce | $35,000 | 5 | 5 | October 8 to October 13, 2025 | Oct. 8 to 13: 2 people, $750 | at least 2 people, $750 |
+| Alex Bores | sponsored New York's AI bill | $35,000 | 5 | 5 | October 20, 2025 | that day: 386 people, $1,435,472 | at least 388 people, $1,443,472 |
+| Scott Wiener | wrote California's AI law | $35,000 | 5 | 5 | October 21 to October 23, 2025 | on these 3 days: 281 people, $737,222 | at least 273 people, $769,397 |
 
 ## Where they work
 
@@ -30,7 +30,7 @@ The employer on each person's latest gifts. What every single gift prints stands
 ## What stands out
 
 - **Nobody else gave Pallone's campaign $7,000 from October to December 2025.**
-- **In these days about 70 people gave both Bores and Wiener $7,000.** Only these five gave it to Pallone, too.
+- **From October 8 to 23 about 70 people gave both Bores and Wiener $7,000.** Only these five gave it to Pallone, too.
 
 ## What happened when
 

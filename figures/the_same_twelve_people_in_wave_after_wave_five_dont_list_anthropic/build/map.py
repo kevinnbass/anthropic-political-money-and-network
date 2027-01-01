@@ -17,7 +17,7 @@ PAPER, INK, SEC, MUTE, RULE, RUST, BAND = '#faf9f5', '#141413', '#4a4843', '#777
 # color of the dot, color of its letter, name in the key. Told apart by color-blind readers: tests/test_map.py computes it.
 GROUPS = {'Anthropic': (RUST, '#fff', 'Anthropic'), 'AI safety group': ('#1d4e6b', '#fff', 'AI safety group'), 'AI company': ('#3f9fc4', INK, 'AI company'),
           'grant giver': ('#e0a82e', INK, 'Grant giver'), 'other or none': (INK, '#fff', 'Other or none')}
-COLS = {'people': ['letter', 'group', 'employer_printed', 'job_printed', 'city_state'], 'rows': ['row', 'role', 'party', 'total_from_circle', 'others_same_days'],
+COLS = {'people': ['letter', 'group', 'employer_printed', 'job_printed', 'city_state'], 'rows': ['row', 'role', 'party', 'total_from_circle', 'others', 'which_days'],
         'gifts': ['row', 'day', 'letter', 'dollars', 'report', 'line'], 'events': ['day', 'text', 'source_address'], 'words': ['key', 'text']}
 KEYS = {'title_1', 'title_2', 'subtitle', 'foot_1', 'foot_2', 'foot_3', 'foot_4', 'sources', 'breaks', 'before_1', 'before_2', 'key_note', 'shade'}
 MON = ['Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.']
@@ -95,7 +95,7 @@ def table(p, name, why):
     if not raw:
         why.append(f'{name}.tsv is empty'); return []
     head = [c.strip() for c in raw[0]]; lack = [c for c in COLS[name] if c not in head]
-    if name == 'rows' and lack == ['others_same_days'] and {'others_same_days_people', 'others_same_days_dollars'} <= set(head):
+    if name == 'rows' and lack == ['others'] and {'others_people', 'others_dollars'} <= set(head):
         lack = []
     if lack:
         why.append(f'{name}.tsv has no column {", ".join(lack)}; its header is: {", ".join(head)}'); return []
@@ -236,22 +236,24 @@ def load(folder):
     # rows
     rows = []
     for r in T['rows']:
-        q = dict(row=r['row'], role=r['role'], party=r['party'], others=None)
+        q = dict(row=r['row'], role=r['role'], party=r['party'], others=None, which=r['which_days'])
         if r['row'] in [x['row'] for x in rows]:
             why.append(f'rows.tsv: {r["row"]} stands twice')
         try:
             q['total'] = number(r['total_from_circle'])
         except ValueError:
             why.append(f'rows.tsv, {r["row"]}: total_from_circle is no number: "{r["total_from_circle"]}"'); q['total'] = None
-        o = r.get('others_same_days') or ', '.join(x for x in (r.get('others_same_days_people', ''), r.get('others_same_days_dollars', '')) if x)
+        o = r.get('others') or ', '.join(x for x in (r.get('others_people', ''), r.get('others_dollars', '')) if x)
         if o:
             z = re.findall(r'\d[\d,]*(?:\.\d+)?', o); z = [x.rstrip(',') for x in z]
             if len(z) != 2:
-                why.append(f'rows.tsv, {r["row"]}: others_same_days must hold people and dollars, like "41 people, $31,200": "{o}"')
+                why.append(f'rows.tsv, {r["row"]}: others must hold people and dollars, like "41 people, $31,200": "{o}"')
             else:
                 q['others'] = (int(float(number(z[0]))), number(z[1]))
+            if not r['which_days'].startswith('others'):   # Dec. 31, 2026: the picture says on which days the others are counted
+                why.append(f'rows.tsv, {r["row"]}: which_days must say on which days the others are counted, like "others on these 3 days" or "others, Aug. 7 to 17"')
         else:
-            notes.append(f'{r["row"]}: others_same_days is empty, so the picture does not show how many others gave')
+            notes.append(f'{r["row"]}: others is empty, so the picture does not show how many others gave')
         if len(r['role'].split()) > 6:
             notes.append(f'{r["row"]}: the role has {len(r["role"].split())} words, at most 6 were asked')
         rows.append(q)
@@ -715,8 +717,8 @@ def row_name(q):
 
 def others_text(q):
     if q['others'] == (0, 0):
-        return 'no other giver listed in these days'
-    return f'others, same days: {q["others"][0]:,} {"person" if q["others"][0] == 1 else "people"}, {money(q["others"][1])}' if q['others'] else ''
+        return q['which'].replace('others', 'no other giver listed', 1)
+    return f'{q["which"]}: {q["others"][0]:,} {"person" if q["others"][0] == 1 else "people"}, {money(q["others"][1])}' if q['others'] else ''
 
 
 def draw_left(S, D, tops_, H, t):

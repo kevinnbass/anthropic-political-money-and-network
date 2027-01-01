@@ -1,7 +1,7 @@
 # What this page does not show
 
 - Nothing here says who told the eighteen about this PAC, or that anybody did. If there was a public appeal from before August 7 that names it, Talarico, Cooper or Pappas, it isn't on record here. For Rutinel there were posts on the EA Forum, the San Francisco Standard reported. It gives no dates.
-- "Everybody else" is counted for August 7 to 17, for Rutinel August 11 to 26, for the PAC August 7 to 26.
+- "Others" is counted for August 7 to 17, for Rutinel August 11 to 26, for the PAC August 7 to 26, also on days on which nobody on the map gave to that receiver. The count from the first to the last gift of these people stands in the README, from the federal file.
 - The PAC was named DigiDems PAC until May 27, 2026. DigiDems LLC has the same address. The documents don't show who owns it.
 - About $57,667 of the money on the map was for the PAC itself.
 - The line of person R has the employer and the job the other way round: "Managing Director" as the employer, "Coefficient Giving" as the job. The map shows Coefficient Giving.

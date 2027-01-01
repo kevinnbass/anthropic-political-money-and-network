@@ -12,6 +12,7 @@
 - The gift to the New Hampshire party is a gift to a party. It is no gift to Chris Pappas or to Shaheen, who stand on the party's leaflets.
 - An employer line stands for one person, never for the employer.
 - "Others" counts everybody else in ActBlue's report, also small gifts, and gifts that a receiver's own report lists by name. Small gifts that went another way stand in no report by name.
+- "Others on these 3 days" counts only the days on which the people on the map gave. Where the map names two dates, every day from the first to the last is counted. The last column of the table in the README counts from the first to the last day in the Federal Election Commission's data. Those data leave out most small gifts through ActBlue, so that count is the lower one in five of the six rows.
 - T gave to Luján on October 20, to Raskin on October 21 and to Shaheen on October 26, so not in the order of the five.
 - For B, J, K and M ActBlue's report prints an older or another employer than the receiver's own report. The map uses the receiver's.
 - Clyburn signed on to H.R. 7973, a package on mothers' health. One part of it orders a study of technology, AI included.

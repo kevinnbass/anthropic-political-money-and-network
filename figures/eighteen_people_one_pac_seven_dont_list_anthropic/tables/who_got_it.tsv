@@ -1,9 +1,9 @@
-receiver	who	party	dollars_from_these_people	gifts	people	first_day	last_day	other_people_same_days	their_dollars
-James Talarico	won a Senate seat, Texas	Democrat	41166.67	12	12	2026-08-07	2026-08-17	19,130	2271846
-Roy Cooper	won a Senate seat, North Carolina	Democrat	41166.67	12	12	2026-08-07	2026-08-17	1,580	296784
-Chris Pappas	won a Senate seat, New Hampshire	Democrat	21000.00	6	6	2026-08-07	2026-08-17	1,654	312871
-New Hampshire nominee	held for the primary winner	Democrat	19000.00	6	6	2026-08-07	2026-08-17		
-New Jersey Democrats	state party	Democrat	40000.00	4	4	2026-08-07	2026-08-08	1	150
-Senate Democrats' committee	elects Democrats to the Senate	Democrat	40000.00	1	1	2026-08-08	2026-08-08	13,021	1996153
-Manny Rutinel	ran for a House seat, Colorado	Democrat	24500.00	7	7	2026-08-11	2026-08-26	825	262696
-Zinc Collective itself	the PAC it went through		57666.66	12	12	2026-08-07	2026-08-17	1	800
+receiver	who	party	dollars_from_these_people	gifts	people	first_day	last_day	other_people	their_dollars	which_days
+James Talarico	won a Senate seat, Texas	Democrat	41166.67	12	12	2026-08-07	2026-08-17	19,130	2271846	others, Aug. 7 to 17
+Roy Cooper	won a Senate seat, North Carolina	Democrat	41166.67	12	12	2026-08-07	2026-08-17	1,580	296784	others, Aug. 7 to 17
+Chris Pappas	won a Senate seat, New Hampshire	Democrat	21000.00	6	6	2026-08-07	2026-08-17	1,654	312871	others, Aug. 7 to 17
+New Hampshire nominee	held for the primary winner	Democrat	19000.00	6	6	2026-08-07	2026-08-17			
+New Jersey Democrats	state party	Democrat	40000.00	4	4	2026-08-07	2026-08-08	1	150	others on this page's 11 days
+Senate Democrats' committee	elects Democrats to the Senate	Democrat	40000.00	1	1	2026-08-08	2026-08-08	13,021	1996153	others on this page's 11 days
+Manny Rutinel	ran for a House seat, Colorado	Democrat	24500.00	7	7	2026-08-11	2026-08-26	825	262696	others, Aug. 11 to 26
+Zinc Collective itself	the PAC it went through		57666.66	12	12	2026-08-07	2026-08-17	1	800	others on this page's 20 days

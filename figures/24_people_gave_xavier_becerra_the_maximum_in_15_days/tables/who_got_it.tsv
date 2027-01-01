@@ -1,5 +1,5 @@
-receiver	who	party	dollars_from_these_people	gifts	people	first_day	last_day	other_people_same_days	their_dollars
-Katie Porter	came fifth in the primary	Democrat	248000.00	7	6	2026-05-12	2026-05-24	2,487	279947
-Xavier Becerra	came first in the primary	Democrat	970800.00	28	25	2026-05-18	2026-06-01	4,366	1664714
-Rob Bonta	attorney general, enforces the AI law	Democrat	98000.00	5	5	2026-05-24	2026-06-01	128	43118
-Becerra, after the primary	won the election on November 3	Democrat	475400.00	15	13	2026-06-30	2026-07-14	923	1292341
+receiver	who	party	dollars_from_these_people	gifts	people	first_day	last_day	other_people	their_dollars	days_of_the_others
+Katie Porter	came fifth in the primary	Democrat	248000.00	7	6	2026-05-12	2026-05-24	2,487	279947	May 12 to 24
+Xavier Becerra	came first in the primary	Democrat	970800.00	28	25	2026-05-18	2026-06-01	4,366	1664714	May 18 to June 1
+Rob Bonta	attorney general, enforces the AI law	Democrat	98000.00	5	5	2026-05-24	2026-06-01	128	43118	May 24 to June 1
+Becerra, after the primary	won the election on November 3	Democrat	475400.00	15	13	2026-06-30	2026-07-14	923	1292341	June 30 to July 14

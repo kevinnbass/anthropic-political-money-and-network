@@ -7,3 +7,4 @@
 - The reports end on November 23, 2026. A gift of up to $200 stands in no list of names.
 - An employer line stands for one person, never for the employer.
 - Reports name only people who gave more than $200 in all. Smaller gifts aren't in the number of the others.
+- "Others on these 9 days" counts only the days on which the people on the map gave to Soto's campaign. The longer count, from the first of these days to the last, is missing in the README, because the campaign's report for October 1 to 14, 2026 wasn't at hand. At Soto's PAC every day from September 13 to 23 is counted.

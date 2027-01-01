@@ -16,12 +16,14 @@ The map also has Phil Weiser of Colorado, whose office was writing rules on AI c
 
 ## Who got it
 
-| Who | What matters | From these people | Gifts | People | Days | Everybody else by name, first to last day |
+| Who | What matters | From these people | Gifts | People | Days | Everybody else on the map, by name, from the first to the last of these days |
 | --- | --- | ---: | ---: | ---: | --- | --- |
 | Rob Bonta | California, can sue under SB 53 | $100,500 | 6 | 6 | May 24 to October 21, 2026 | 910 people, $505,425 |
 | Letitia James | New York, can sue under RAISE | $50,000 | 6 | 6 | October 10 to October 15, 2026 | 2,922 people, $116,064 |
 | Kwame Raoul | Illinois, can sue under SB 315 | $65,000 | 8 | 7 | July 22 to October 20, 2026 | 61 people, $68,680 |
 | Phil Weiser | Colorado, wrote other AI rules | $23,400 | 17 | 17 | August 21 to September 3, 2026 | 1,312 people, $227,268 |
+
+The map counts everybody else from the first to the last of these days, in the states' own files.
 
 ## Where they work
 

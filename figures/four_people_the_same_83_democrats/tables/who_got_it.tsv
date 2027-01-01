@@ -1,17 +1,17 @@
-receiver	who	party	dollars_from_these_people	gifts	people	first_day	last_day	other_people_same_days	their_dollars
-Adam Schiff	Senate, California	D	14000.00	4	4	2026-09-01	2026-09-02	10	15000
-Jon Ossoff	Senate, Georgia; campaign, joint fund	D	89000.00	6	4	2026-05-17	2026-09-25	357	621978
-James Talarico	won a Senate seat, Texas	D	14000.00	4	4	2026-08-08	2026-08-12	301	279271
-Roy Cooper	won a Senate seat, North Carolina	D	14000.00	4	4	2026-08-08	2026-08-12	55	60371
-Mallory McMorrow	ran for the Senate, Michigan	D	28000.00	4	4	2026-05-11	2026-06-03	35	79750
-Brad Lander	won a House seat, New York	D	17500.00	5	4	2026-05-17	2026-08-25	29	45606
-Peggy Flanagan	won a Senate seat, Minnesota	D	28000.00	7	4	2026-07-23	2026-09-02	49	88990
-Chris Pappas	won a Senate seat, New Hampshire	D	14000.00	4	4	2026-08-08	2026-09-28	174	214954
-Scott Wiener	wrote California's AI safety law	D	28000.00	4	4	2025-10-22	2026-03-31	161	678630
-Alex Bores	sponsored New York's AI safety law	D	28000.00	4	4	2025-10-20	2026-03-31	367	1521758
-Greg Casar	wanted Anthropic investigated	D	14000.00	4	4	2026-08-21	2026-08-22	8	28000
-Josh Turek	won a Senate seat, Iowa	D	14000.00	4	4	2026-09-01	2026-09-02	98	121010
-Troy Jackson	won a Senate seat, Maine	D	14000.00	4	4	2026-09-01	2026-09-02	164	210707
-Daniel Biss	won a House seat, Illinois	D	14000.00	4	4	2026-08-13	2026-08-18	9	21500
-Manny Rutinel	sponsored Colorado's first AI law	D	27200.00	5	4	2025-01-27	2026-06-07	143	462720
-The same 83 campaigns	through Rep. Sara Jacobs's PAC	D	830000.00	4	4	2026-11-13	2026-11-16	2	8000
+receiver	who	party	dollars_from_these_people	gifts	people	first_day	last_day	other_people	their_dollars	which_days
+Adam Schiff	Senate, California	D	14000.00	4	4	2026-09-01	2026-09-02	10	15000	others who gave $500 or more on these 2 days
+Jon Ossoff	Senate, Georgia; campaign, joint fund	D	89000.00	6	4	2026-05-17	2026-09-25	357	621978	others who gave $500 or more on these 5 days
+James Talarico	won a Senate seat, Texas	D	14000.00	4	4	2026-08-08	2026-08-12	301	279271	others who gave $500 or more on these 3 days
+Roy Cooper	won a Senate seat, North Carolina	D	14000.00	4	4	2026-08-08	2026-08-12	55	60371	others who gave $500 or more on these 3 days
+Mallory McMorrow	ran for the Senate, Michigan	D	28000.00	4	4	2026-05-11	2026-06-03	35	79750	others who gave $500 or more on these 3 days
+Brad Lander	won a House seat, New York	D	17500.00	5	4	2026-05-17	2026-08-25	29	45606	others who gave $500 or more on these 5 days
+Peggy Flanagan	won a Senate seat, Minnesota	D	28000.00	7	4	2026-07-23	2026-09-02	49	88990	others who gave $500 or more on these 4 days
+Chris Pappas	won a Senate seat, New Hampshire	D	14000.00	4	4	2026-08-08	2026-09-28	174	214954	others who gave $500 or more on these 3 days
+Scott Wiener	wrote California's AI safety law	D	28000.00	4	4	2025-10-22	2026-03-31	161	678630	others who gave $500 or more on these 2 days
+Alex Bores	sponsored New York's AI safety law	D	28000.00	4	4	2025-10-20	2026-03-31	367	1521758	others who gave $500 or more on these 2 days
+Greg Casar	wanted Anthropic investigated	D	14000.00	4	4	2026-08-21	2026-08-22	8	28000	others who gave $500 or more on these 2 days
+Josh Turek	won a Senate seat, Iowa	D	14000.00	4	4	2026-09-01	2026-09-02	98	121010	others who gave $500 or more on these 2 days
+Troy Jackson	won a Senate seat, Maine	D	14000.00	4	4	2026-09-01	2026-09-02	164	210707	others who gave $500 or more on these 2 days
+Daniel Biss	won a House seat, Illinois	D	14000.00	4	4	2026-08-13	2026-08-18	9	21500	others who gave $500 or more on these 4 days
+Manny Rutinel	sponsored Colorado's first AI law	D	27200.00	5	4	2025-01-27	2026-06-07	143	462720	others who gave $500 or more on these 5 days
+The same 83 campaigns	through Rep. Sara Jacobs's PAC	D	830000.00	4	4	2026-11-13	2026-11-16	0	0	others through this PAC on these 2 days

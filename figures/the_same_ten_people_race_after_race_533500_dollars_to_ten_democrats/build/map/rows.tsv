@@ -1,11 +1,11 @@
-row	role	party	total_from_circle	others_same_days
-Zach Wahls	Iowa Senate, lost June 2	D	42000	479 people, $310,736
-Mallory McMorrow	Michigan Senate, quit July 5	D	70000	3542 people, $1,025,952
-Jon Ossoff	Georgia Senate, joint fund	D	172000	1367 people, $3,435,549
-Brad Lander	New York House, won June 23	D	38500	696 people, $435,620
-Eric Chung	Michigan House, lost Aug. 4	D	35000	436 people, $225,618
-Angie Craig	Minnesota Senate, lost Aug. 11	D	21000	389 people, $285,590
-Abdul El-Sayed	Michigan Senate, won Aug. 4	D	42000	1685 people, $663,863
-Peggy Flanagan	Minnesota Senate, won Aug. 11	D	64000	3136 people, $1,084,023
-Patrick Roath	Massachusetts House, lost Sept. 1	D	21000	44 people, $18,395
-Josh Turek	Iowa Senate, won June 2	D	28000	1962 people, $608,204
+row	role	party	total_from_circle	others	others_days
+Zach Wahls	Iowa Senate, lost June 2	D	42000	479 people, $310,736	others, March 20 to 31
+Mallory McMorrow	Michigan Senate, quit July 5	D	70000	3542 people, $1,025,952	others, March 29 to June 3
+Jon Ossoff	Georgia Senate, joint fund	D	172000	1367 people, $3,435,549	others, May 15 to July 23
+Brad Lander	New York House, won June 23	D	38500	696 people, $435,620	others, May 16 to Aug. 25
+Eric Chung	Michigan House, lost Aug. 4	D	35000	436 people, $225,618	others, May 23 to July 24
+Angie Craig	Minnesota Senate, lost Aug. 11	D	21000	389 people, $285,590	others on these 2 days
+Abdul El-Sayed	Michigan Senate, won Aug. 4	D	42000	1685 people, $663,863	others, July 9 to 14
+Peggy Flanagan	Minnesota Senate, won Aug. 11	D	64000	3136 people, $1,084,023	others, July 23 to Sept. 7
+Patrick Roath	Massachusetts House, lost Sept. 1	D	21000	44 people, $18,395	others on these 3 days
+Josh Turek	Iowa Senate, won June 2	D	28000	1962 people, $608,204	others, Sept. 1 to 7

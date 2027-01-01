@@ -1,5 +1,5 @@
-receiver	who	party	dollars_from_these_people	gifts	people	first_day	last_day	other_people_same_days	their_dollars
-Jay Shooster	Florida House race, 2024	D	69665.00	30	15	2023-04-24	2024-08-30	735	563331
-Manny Rutinel	first days, Congress, Colorado	D	64572.00	15	15	2025-01-27	2025-01-28	142	328315
-Alex Bores	first day, Congress, New York	D	89400.00	15	15	2025-10-20	2025-10-20	378	1389072
-Scott Wiener	first day, Congress, California	D	37700.00	6	6	2025-10-22	2025-10-22	226	646162
+receiver	who	party	dollars_from_these_people	gifts	people	first_day	last_day	other_people_same_days	their_dollars	others_counted_on
+Jay Shooster	Florida House race, 2024	D	69665.00	30	15	2023-04-24	2024-08-30	735	563331	2023-04-24 to 2024-08-30
+Manny Rutinel	first days, Congress, Colorado	D	64572.00	15	15	2025-01-27	2025-01-28	142	328315	the 2 days on which these people gave
+Alex Bores	first day, Congress, New York	D	89400.00	15	15	2025-10-20	2025-10-20	378	1389072	that day
+Scott Wiener	first day, Congress, California	D	37700.00	6	6	2025-10-22	2025-10-22	226	646162	that day

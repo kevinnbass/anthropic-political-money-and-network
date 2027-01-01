@@ -1,13 +1,13 @@
-row	role	party	total_from_circle	others_same_days
-Peggy Flanagan	Banking, Minnesota	DFL	52500.00	690 people, $155,171
-Chris Pappas	Banking, New Hampshire	D	42000.00	1768 people, $453,198
-Abdul El-Sayed	Banking, Michigan	D	38500.00	3609 people, $796,440
-Troy Jackson	Banking, Maine	D	38500.00	2727 people, $1,253,524
-James Talarico	Banking, Texas	D	28000.00	10313 people, $1,329,194
-Sherrod Brown	Banking, Ohio, its former chair	D	7000.00	2339 people, $307,230
-Mary Peltola	other committee, Alaska	D	56000.00	2556 people, $414,402
-Josh Turek	other committee, Iowa	D	35000.00	1951 people, $562,307
-Roy Cooper	other committee, North Carolina	D	28000.00	1002 people, $195,069
-Annie Andrews	other committee, South Carolina	D	23000.00	1343 people, $213,303
-Adam Hamilton	other committee, Kansas	D	10500.00	1795 people, $602,479
-Juliana Stratton	other committee, Illinois	D	3500.00	29 people, $8,283
+row	role	party	total_from_circle	others_same_days	others_counted_on
+Peggy Flanagan	Banking, Minnesota	DFL	52500.00	690 people, $155,171	days with gifts
+Chris Pappas	Banking, New Hampshire	D	42000.00	1768 people, $453,198	days with gifts
+Abdul El-Sayed	Banking, Michigan	D	38500.00	3609 people, $796,440	days with gifts
+Troy Jackson	Banking, Maine	D	38500.00	2727 people, $1,253,524	days with gifts
+James Talarico	Banking, Texas	D	28000.00	10313 people, $1,329,194	days with gifts
+Sherrod Brown	Banking, Ohio, its former chair	D	7000.00	2339 people, $307,230	days with gifts
+Mary Peltola	other committee, Alaska	D	56000.00	2556 people, $414,402	days with gifts
+Josh Turek	other committee, Iowa	D	35000.00	1951 people, $562,307	days with gifts
+Roy Cooper	other committee, North Carolina	D	28000.00	1002 people, $195,069	days with gifts
+Annie Andrews	other committee, South Carolina	D	23000.00	1343 people, $213,303	days with gifts
+Adam Hamilton	other committee, Kansas	D	10500.00	1795 people, $602,479	days with gifts
+Juliana Stratton	other committee, Illinois	D	3500.00	29 people, $8,283	days with gifts

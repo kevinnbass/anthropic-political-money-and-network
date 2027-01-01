@@ -12,12 +12,14 @@ The map follows the same letters: nine of the fourteen had just given to Daniel 
 
 ## Who got it
 
-| Who | What matters | From these people | Gifts | People | Days | Everybody else, same days |
-| --- | --- | ---: | ---: | ---: | --- | --- |
-| Greg Casar | wanted Anthropic investigated | $49,000 | 14 | 14 | August 17 to August 23, 2026 | 29 people, $853 |
-| Doris Matsui | led the letter (Aug. 17 to 23) | $0 | 0 | 0 | none | 48 people, $47,275 |
-| Daniel Biss | running for Congress in Illinois | $31,500 | 9 | 9 | August 13 to August 18, 2026 | 28 people, $31,925 |
-| Patrick Roath | ran against a signer, Stephen Lynch | $28,000 | 5 | 5 | August 25 to August 27, 2026 | 43 people, $11,395 |
+| Who | What matters | From these people | Gifts | People | Days | Everybody else, on the days named | Everybody else, first to last day |
+| --- | --- | ---: | ---: | ---: | --- | --- | --- |
+| Greg Casar | wanted Anthropic investigated | $49,000 | 14 | 14 | August 17 to August 23, 2026 | August 17 to 23: 29 people, $853 | at least 27 people, $747 |
+| Doris Matsui | led the letter (Aug. 17 to 23) | $0 | 0 | 0 | none | August 17 to 23: 48 people, $47,275 | at least 45 people, $47,025 |
+| Daniel Biss | running for Congress in Illinois | $31,500 | 9 | 9 | August 13 to August 18, 2026 | August 13 to 18: 28 people, $31,925 | at least 28 people, $31,925 |
+| Patrick Roath | ran against a signer, Stephen Lynch | $28,000 | 5 | 5 | August 25 to August 27, 2026 | on these 3 days: 43 people, $11,395 | at least 43 people, $11,395 |
+
+"At least": the last column comes from the federal file, which drops some small givers. The column before it was counted in the reports themselves, so for one stretch of days the two can differ a little.
 
 ## Where they work
 
@@ -52,7 +54,7 @@ The employer on each person's latest gifts. What every single gift prints stands
 2. **The letter was public for eleven days.** People may simply have liked it.
 3. **Casar was one stop of many:** at least five of the fourteen also gave to each of about 20 other politicians that summer.
 4. **Roath speaks against "money for the letter":** Lynch signed it, and the money went to Lynch's opponent.
-5. **Nine is not everybody.** From August 13 to 18 other people gave Biss $31,925, and 43 others gave Roath $11,395 on the same days.
+5. **Nine is not everybody.** From August 13 to 18 other people gave Biss $31,925, and 43 others gave Roath $11,395 from August 25 to 27.
 6. **Casar didn't go easy on Anthropic after that.** On September 2 Casar wrote again: "Your response was insufficient." Casar had written to OpenAI, too.
 
 ## The tables and the reports

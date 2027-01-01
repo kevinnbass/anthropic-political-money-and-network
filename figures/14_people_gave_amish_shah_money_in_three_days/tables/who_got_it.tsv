@@ -1,5 +1,5 @@
-receiver	who	party	dollars_from_these_people	gifts	people	first_day	last_day	other_people_same_days	their_dollars
-Manny Rutinel	prime sponsor, 2024 Colorado AI law	Democrat	73100.00	14	12	2025-01-27	2026-03-31	327	482857
-Alex Bores	sponsor, New York's AI law	Democrat	98000.00	14	14	2025-10-20	2026-04-28	451	1498777
-Scott Wiener	wrote California's AI law	Democrat	98000.00	16	14	2025-10-21	2026-04-28	283	714057
-Amish Shah	won a House seat in Arizona	Democrat	46500.00	14	14	2026-04-29	2026-05-01	34	7725
+receiver	who	party	dollars_from_these_people	gifts	people	first_day	last_day	other_people_same_days	their_dollars	others_counted_on
+Manny Rutinel	prime sponsor, 2024 Colorado AI law	Democrat	73100.00	14	12	2025-01-27	2026-03-31	327	482857	the 10 days on which these people gave
+Alex Bores	sponsor, New York's AI law	Democrat	98000.00	14	14	2025-10-20	2026-04-28	451	1498777	the 3 days on which these people gave
+Scott Wiener	wrote California's AI law	Democrat	98000.00	16	14	2025-10-21	2026-04-28	283	714057	the 8 days on which these people gave
+Amish Shah	won a House seat in Arizona	Democrat	46500.00	14	14	2026-04-29	2026-05-01	34	7725	the 3 days on which these people gave

@@ -10,16 +10,18 @@ From August 21 to September 3, 2026 seventeen people who list Anthropic gave $23
 
 ## Who got it
 
-| Who | What matters | From these people | Gifts | People | Days | Everybody else, from the first to the last of these days |
-| --- | --- | ---: | ---: | ---: | --- | --- |
-| Phil Weiser | wrote AI rules, ran for governor | $23,900 | 18 | 18 | August 21 to September 3, 2026 | 1324 people, $235,434 |
-| Lori Trahan | leadership PAC, House Energy and Commerce | $30,000 | 6 | 6 | August 26 to September 2, 2026 | 0 people, $0 |
-| Jennifer Gong-Gershowitz | leads AI working group, Illinois | $17,700 | 3 | 3 | August 29, 2026 | 0 people, $0 |
-| Russell Fry | House Energy and Commerce | $14,000 | 2 | 2 | August 31 to September 3, 2026 | 2 people, $14,000 |
-| Brett Guthrie | chairs House Energy and Commerce | $7,000 | 2 | 2 | September 1, 2026 | 3 people, $5,000 |
-| Rebecca Cooke | ran for Congress in Wisconsin | $7,000 | 2 | 2 | August 27 to August 29, 2026 | 374 people, $116,355 |
-| Tricia Farley-Bouvier | chairs AI committee, Massachusetts House | $3,928.58 | 5 | 5 | August 26, 2026 | 2 people, $2,000 |
-| Michael Moore | chairs AI committee, Massachusetts Senate | $3,285.72 | 4 | 4 | August 21, 2026 | 4 people, $1,893 |
+| Who | What matters | From these people | Gifts | People | Days | Everybody else on the map, from the first to the last of these days | Everybody else, first to last day |
+| --- | --- | ---: | ---: | ---: | --- | --- | --- |
+| Phil Weiser | wrote AI rules, ran for governor | $23,900 | 18 | 18 | August 21 to September 3, 2026 | 1324 people, $235,434 | not counted |
+| Lori Trahan | leadership PAC, House Energy and Commerce | $30,000 | 6 | 6 | August 26 to September 2, 2026 | 0 people, $0 | 0 people, $0 |
+| Jennifer Gong-Gershowitz | leads AI working group, Illinois | $17,700 | 3 | 3 | August 29, 2026 | 0 people, $0 | not counted |
+| Russell Fry | House Energy and Commerce | $14,000 | 2 | 2 | August 31 to September 3, 2026 | 2 people, $14,000 | at least 2 people, $14,000 |
+| Brett Guthrie | chairs House Energy and Commerce | $7,000 | 2 | 2 | September 1, 2026 | 3 people, $5,000 | at least 3 people, $5,000 |
+| Rebecca Cooke | ran for Congress in Wisconsin | $7,000 | 2 | 2 | August 27 to August 29, 2026 | 374 people, $116,355 | at least 378 people, $124,592 |
+| Tricia Farley-Bouvier | chairs AI committee, Massachusetts House | $3,928.58 | 5 | 5 | August 26, 2026 | 2 people, $2,000 | not counted |
+| Michael Moore | chairs AI committee, Massachusetts Senate | $3,285.72 | 4 | 4 | August 21, 2026 | 4 people, $1,893 | not counted |
+
+The map counts everybody else from the first to the last of these days, less money paid back. The last column counts these days a second time, out of the Federal Election Commission's file, which has no state races, drops some small givers and doesn't take off money paid back.
 
 ## Where they work
 
@@ -45,7 +47,7 @@ The employer on each person's latest gifts. What every single gift prints stands
 
 ## What speaks against a big reading
 
-1. **Weiser was heavily favored to win**, and 1,324 other people gave in these two weeks.
+1. **Weiser was heavily favored to win**, and 1,324 other people gave from August 21 to September 3, 2026.
 2. **Outside Anthropic almost nobody of this circle gave to Weiser**, one gift of $500 lists OpenAI.
 3. **It is legal, and it is their own money.**
 

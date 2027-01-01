@@ -10,10 +10,10 @@ Rep. Darren Soto of Florida sits on the House committee that will question the h
 
 ## Who got it
 
-| Who | What matters | From these people | Gifts | People | Days | Others whom the report names, same days |
-| --- | --- | ---: | ---: | ---: | --- | --- |
-| Darren Soto | campaign for the House, Florida | $29,000 | 10 | 10 | August 2 to October 20, 2026 | 108 people, $95,946 |
-| Soto's PAC | the Sunshine Organization | $15,000 | 3 | 3 | September 13 to September 23, 2026 | 0 people, $0 |
+| Who | What matters | From these people | Gifts | People | Days | Everybody else, on the days named in each row, as on the map | Everybody else, first to last day |
+| --- | --- | ---: | ---: | ---: | --- | --- | --- |
+| Darren Soto | campaign for the House, Florida | $29,000 | 10 | 10 | August 2 to October 20, 2026 | on these 9 days: 108 people, $95,946 | not counted |
+| Soto's PAC | the Sunshine Organization | $15,000 | 3 | 3 | September 13 to September 23, 2026 | Sept. 13 to 23: 0 people, $0 | none found |
 
 ## Where they work
 

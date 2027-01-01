@@ -1,7 +1,7 @@
-receiver	who	party	dollars_from_these_people	gifts	people	first_day	last_day	other_people_same_days	their_dollars
-Celeste Maloy	primary in Utah on June 23	R	68500.00	20	20	2026-06-10	2026-06-23	9	15000
-Mike Rounds	senator, South Dakota	R	51100.00	9	9	2026-05-12	2026-06-01	23	54653
-Tom Cotton	filed the Chip Security Act, Senate	R	24500.00	7	7	2026-05-12	2026-06-23	214	23886
-Nathaniel Moran	AI Kill Switch Act, in July	R	18000.00	6	6	2026-05-18	2026-06-05	29	2629
-John Moolenaar	filed the GAIN AI Act, House	R	35000.00	5	5	2026-05-16	2026-06-22	26	81345
-Bill Huizenga	filed the Chip Security Act, House	R	35000.00	5	5	2026-05-13	2026-06-03	32	15002
+receiver	who	party	dollars_from_these_people	gifts	people	first_day	last_day	other_people	their_dollars	which_days
+Celeste Maloy	primary in Utah on June 23	R	68500.00	20	20	2026-06-10	2026-06-23	9	15000	others on these 3 days
+Mike Rounds	senator, South Dakota	R	51100.00	9	9	2026-05-12	2026-06-01	23	54653	others on these 7 days
+Tom Cotton	filed the Chip Security Act, Senate	R	24500.00	7	7	2026-05-12	2026-06-23	214	23886	others on these 7 days
+Nathaniel Moran	AI Kill Switch Act, in July	R	18000.00	6	6	2026-05-18	2026-06-05	29	2629	others on these 5 days
+John Moolenaar	filed the GAIN AI Act, House	R	35000.00	5	5	2026-05-16	2026-06-22	26	81345	others on these 5 days
+Bill Huizenga	filed the Chip Security Act, House	R	35000.00	5	5	2026-05-13	2026-06-03	32	15002	others on these 4 days

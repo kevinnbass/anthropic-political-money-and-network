@@ -16,24 +16,26 @@ One of the four lists Anthropic. One lists Trajectory Labs, and METR in 2025. On
 
 ## Who got it
 
-| Who | What matters | From these people | Gifts | People | Days | Everybody else with $500 or more, same days |
-| --- | --- | ---: | ---: | ---: | --- | --- |
-| Adam Schiff | Senate, California | $14,000 | 4 | 4 | September 1 to September 2, 2026 | 10 people, $15,000 |
-| Jon Ossoff | Senate, Georgia; campaign, joint fund | $89,000 | 6 | 4 | May 17 to September 25, 2026 | 357 people, $621,978 |
-| James Talarico | won a Senate seat, Texas | $14,000 | 4 | 4 | August 8 to August 12, 2026 | 301 people, $279,271 |
-| Roy Cooper | won a Senate seat, North Carolina | $14,000 | 4 | 4 | August 8 to August 12, 2026 | 55 people, $60,371 |
-| Mallory McMorrow | ran for the Senate, Michigan | $28,000 | 4 | 4 | May 11 to June 3, 2026 | 35 people, $79,750 |
-| Brad Lander | won a House seat, New York | $17,500 | 5 | 4 | May 17 to August 25, 2026 | 29 people, $45,606 |
-| Peggy Flanagan | won a Senate seat, Minnesota | $28,000 | 7 | 4 | July 23 to September 2, 2026 | 49 people, $88,990 |
-| Chris Pappas | won a Senate seat, New Hampshire | $14,000 | 4 | 4 | August 8 to September 28, 2026 | 174 people, $214,954 |
-| Scott Wiener | wrote California's AI safety law | $28,000 | 4 | 4 | October 22, 2025 to March 31, 2026 | 161 people, $678,630 |
-| Alex Bores | sponsored New York's AI safety law | $28,000 | 4 | 4 | October 20, 2025 to March 31, 2026 | 367 people, $1,521,758 |
-| Greg Casar | wanted Anthropic investigated | $14,000 | 4 | 4 | August 21 to August 22, 2026 | 8 people, $28,000 |
-| Josh Turek | won a Senate seat, Iowa | $14,000 | 4 | 4 | September 1 to September 2, 2026 | 98 people, $121,010 |
-| Troy Jackson | won a Senate seat, Maine | $14,000 | 4 | 4 | September 1 to September 2, 2026 | 164 people, $210,707 |
-| Daniel Biss | won a House seat, Illinois | $14,000 | 4 | 4 | August 13 to August 18, 2026 | 9 people, $21,500 |
-| Manny Rutinel | sponsored Colorado's first AI law | $27,200 | 5 | 4 | January 27, 2025 to June 7, 2026 | 143 people, $462,720 |
-| The same 83 campaigns | through Rep. Sara Jacobs's PAC | $830,000 | 4 | 4 | November 13 to November 16, 2026 | 2 givers, $8,000 |
+| Who | What matters | From these people | Gifts | People | Days | Everybody else with $500 or more, on the days named | Everybody else, first to last day |
+| --- | --- | ---: | ---: | ---: | --- | --- | --- |
+| Adam Schiff | Senate, California | $14,000 | 4 | 4 | September 1 to September 2, 2026 | on these 2 days: 10 people, $15,000 | at least 306 people, $29,081 |
+| Jon Ossoff | Senate, Georgia; campaign, joint fund | $89,000 | 6 | 4 | May 17 to September 25, 2026 | on these 5 days: 357 people, $621,978 | at least 80,365 people, $28,714,348 |
+| James Talarico | won a Senate seat, Texas | $14,000 | 4 | 4 | August 8 to August 12, 2026 | on these 3 days: 301 people, $279,271 | at least 9,108 people, $998,779 |
+| Roy Cooper | won a Senate seat, North Carolina | $14,000 | 4 | 4 | August 8 to August 12, 2026 | on these 3 days: 55 people, $60,371 | at least 820 people, $146,873 |
+| Mallory McMorrow | ran for the Senate, Michigan | $28,000 | 4 | 4 | May 11 to June 3, 2026 | on these 3 days: 35 people, $79,750 | at least 2,090 people, $394,278 |
+| Brad Lander | won a House seat, New York | $17,500 | 5 | 4 | May 17 to August 25, 2026 | on these 5 days: 29 people, $45,606 | at least 677 people, $436,836 |
+| Peggy Flanagan | won a Senate seat, Minnesota | $28,000 | 7 | 4 | July 23 to September 2, 2026 | on these 4 days: 49 people, $88,990 | at least 2,672 people, $974,223 |
+| Chris Pappas | won a Senate seat, New Hampshire | $14,000 | 4 | 4 | August 8 to September 28, 2026 | on these 3 days: 174 people, $214,954 | at least 8,155 people, $3,666,430 |
+| Scott Wiener | wrote California's AI safety law | $28,000 | 4 | 4 | October 22, 2025 to March 31, 2026 | on these 2 days: 161 people, $678,630 | at least 1,245 people, $2,222,006 |
+| Alex Bores | sponsored New York's AI safety law | $28,000 | 4 | 4 | October 20, 2025 to March 31, 2026 | on these 2 days: 367 people, $1,521,758 | at least 1,129 people, $2,664,407 |
+| Greg Casar | wanted Anthropic investigated | $14,000 | 4 | 4 | August 21 to August 22, 2026 | on these 2 days: 8 people, $28,000 | at least 15 people, $28,150 |
+| Josh Turek | won a Senate seat, Iowa | $14,000 | 4 | 4 | September 1 to September 2, 2026 | on these 2 days: 98 people, $121,010 | at least 507 people, $164,513 |
+| Troy Jackson | won a Senate seat, Maine | $14,000 | 4 | 4 | September 1 to September 2, 2026 | on these 2 days: 164 people, $210,707 | at least 739 people, $267,853 |
+| Daniel Biss | won a House seat, Illinois | $14,000 | 4 | 4 | August 13 to August 18, 2026 | on these 4 days: 9 people, $21,500 | at least 33 people, $49,425 |
+| Manny Rutinel | sponsored Colorado's first AI law | $27,200 | 5 | 4 | January 27, 2025 to June 7, 2026 | on these 5 days: 143 people, $462,720 | at least 2,197 people, $2,054,185 |
+| The same 83 campaigns | through Rep. Sara Jacobs's PAC | $830,000 | 4 | 4 | November 13 to November 16, 2026 | through this PAC, on these 2 days: 0 people, $0 | through this PAC: 0 people, $0 |
+
+The last column counts gifts of any size. "At least": it comes from the federal file, which drops some small givers and lacks many reports for October and November 2026.
 
 ## Where they work
 
@@ -73,7 +75,7 @@ The employer on each person's latest gifts. B listed METR in 2025, C a venture f
 ## The tables and the reports
 
 - [Every gift on the map](tables/every_gift_on_the_map.tsv) · [The people, by letter](tables/the_people.tsv) · [Who got it](tables/who_got_it.tsv) · [What happened when](tables/what_happened_when.tsv)
-- [The 83, what each of the four gave them, by day, and what other people gave the same days](tables/the_83.tsv)
+- [The 83, what each of the four gave them, by day, and what other people gave from November 13 to 16](tables/the_83.tsv)
 - [The campaigns and funds that all four gave to before](tables/all_four_gave_before.tsv)
 - [What everybody else gave the 83 in the 20 days after the election](tables/everybody_else_november_4_to_23.tsv)
 - [The search for anybody else who gave like this](tables/anybody_else.tsv)

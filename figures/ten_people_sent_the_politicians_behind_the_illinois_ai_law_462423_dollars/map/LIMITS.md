@@ -7,3 +7,4 @@
 - None of the ten gives an address in Illinois.
 - $7,300 is the most that one person may give a candidate for one election where limits apply.
 - An employer line stands for one person, never for the employer.
+- "Others" counts every day from the first to the last one named, also days on which none of the ten gave.

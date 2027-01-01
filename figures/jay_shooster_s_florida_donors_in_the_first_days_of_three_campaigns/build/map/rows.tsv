@@ -1,5 +1,5 @@
-row	role	party	total_from_circle	others_same_days
-Jay Shooster	Florida House race, 2024	D	69665	735 people, $563,331
-Manny Rutinel	first days, Congress, Colorado	D	64572	142 people, $328,315
-Alex Bores	first day, Congress, New York	D	89400	378 people, $1,389,072
-Scott Wiener	first day, Congress, California	D	37700	226 people, $646,162
+row	role	party	total_from_circle	others_same_days	others_counted_on
+Jay Shooster	Florida House race, 2024	D	69665	735 people, $563,331	first to last day
+Manny Rutinel	first days, Congress, Colorado	D	64572	142 people, $328,315	first to last day
+Alex Bores	first day, Congress, New York	D	89400	378 people, $1,389,072	first to last day
+Scott Wiener	first day, Congress, California	D	37700	226 people, $646,162	first to last day
