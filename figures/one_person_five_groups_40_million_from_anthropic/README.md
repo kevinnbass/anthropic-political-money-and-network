@@ -84,6 +84,7 @@ In February 2026 Anthropic became the third client to have used both firms. We r
 - **What Brad Carson is in five of them:** president of Public First Action, ARI and CRI by their tax returns. The other two are super PACs, and no FEC filing names Carson there. The New York Times calls Carson "the co-head of Public First", and Inside Political Money writes that "Carson leads the Democratic arm, Jobs and Democracy PAC".
 - **$43 million is Carson's own number** for the whole network, "from individuals". Some of the named gifts in the figure may be inside it.
 - **Pipes** are 2.2 pixels wide for each million dollars. Thin ones are drawn wider than they are.
+- **Corrected after the post:** 24 of the 74 new House Democrats have such gifts only from one researcher, not 23 as the figure says (row 65): the campaign of Zack Mullock wrote "Sanders, William" for William Saunders in its own report, and so the same $7,000 had counted as the gifts of two people. The figure stays as it was posted.
 - **The figure in full size:** [FIGURE.png](FIGURE.png), 7320 pixels wide.
 
 ## The tables

@@ -2,7 +2,9 @@
 
 ![A list of all 74 Democrats who come into the House for the first time on January 3, by state from Arizona to Wisconsin, each with district, name and what the campaign has gotten from people who work at Anthropic, from $7,000 to $225,829. A small light square stands before the 50 who had something by Election Day, a dark one before the 24 who first got something ten days later. Every row is in the table on this page.](CARD.png)
 
-These are the 74 Democrats who come into the House of Representatives for the first time on January 3, 2027, by the [list of the Clerk of the House](https://clerk.house.gov/xml/lists/unofficial-120-member-elect-data.xml), and what each has gotten from people who name Anthropic as their employer. All 74 have such gifts, $1,419,827 in all. The smallest sum is $7,000.
+These are the 74 Democrats who come into the House of Representatives for the first time on January 3, 2027, by the [list of the Clerk of the House](https://clerk.house.gov/xml/lists/unofficial-120-member-elect-data.xml), and what each has gotten from people who name Anthropic as their employer. All 74 have such gifts, $1,412,827 in all. The smallest sum is $7,000.
+
+**Corrected after the post:** Zack Mullock of New Jersey has $7,000, not $14,000 as the picture says. The campaign of Zack Mullock wrote "Sanders, William" for William Saunders in its own report, and so the same $7,000 had counted as the gifts of two people. The picture stays as it was posted.
 
 - **The count behind it,** with the 33 new Republicans, five companies side by side and the report on the day ten days after the election: [Every new Democrat in the House](../every_new_house_democrat_and_anthropic/).
 - **The table:** [new_democrats.tsv](tables/new_democrats.tsv), the same file as there. **The sources:** [sources.tsv](sources.tsv). **The passages quoted:** [quotations.tsv](tables/quotations.tsv). **What it does not show:** [LIMITS.md](LIMITS.md).
@@ -50,7 +52,7 @@ These are the 74 Democrats who come into the House of Representatives for the fi
 | Nebraska | 2 | Denise Powell | $11,513 | by Election Day |
 | Nevada | 2 | Teresa Benitez-Thompson | $11,500 | by Election Day |
 | New Hampshire | 1 | Stefany Shaheen | $21,250 | by Election Day |
-| New Jersey | 2 | Zack Mullock | $14,000 | ten days later |
+| New Jersey | 2 | Zack Mullock | $7,000 | ten days later |
 | New Jersey | 7 | Rebecca A. Bennett | $43,513 | by Election Day |
 | New Jersey | 12 | Adam Hamawy | $7,000 | ten days later |
 | New York | 7 | Claire Valdez | $7,010 | by Election Day |
@@ -113,4 +115,4 @@ python3 -m pip install -r build/requirements.txt
 python3 -IB build/draw_card.py
 ```
 
-It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. The card is drawn from `tables/new_democrats.tsv`, one line for each member, the names as the Clerk of the House prints them. The dollars are rounded to whole ones.
+It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. The card is drawn from `build/as_posted/new_democrats.tsv`, the table as it was at the post, which differs from `tables/new_democrats.tsv` only in the line of Zack Mullock: one line for each member, the names as the Clerk of the House prints them. The dollars are rounded to whole ones.

@@ -21,8 +21,8 @@ if any(num(r['net_usd'])<=0 for r in A) or any(num(r['net_usd'])!=0 for r in B):
 pre=sum(r['first_gift']<='2026-11-03' for r in A); late=[r for r in A if r['first_gift']=='2026-11-13']; total=sum(num(r['net_usd']) for r in A)
 if pre+len(late)!=74: bad('a first gift between Election Day and November 13')
 one=[r for r in A if num(r['william_saunders_nov_13_usd'])==7000]; no=[r['name'] for r in A if num(r['william_saunders_nov_13_usd'])==0]; without=sum(num(r['without_that_person_usd'])>0 for r in A)
-if len(one)!=73 or no!=['Eric Jones'] or without!=51: bad(f'{len(one)} with that gift, without it {without}, not among them {no}')
-if sum(num(r['without_that_person_usd'])>=3500 for r in A)!=47: bad('47 with $3,500 or more')
+if len(one)!=73 or no!=['Eric Jones'] or without!=50: bad(f'{len(one)} with that gift, without it {without}, not among them {no}')
+if sum(num(r['without_that_person_usd'])>=3500 for r in A)!=46: bad('46 with $3,500 or more')
 for r in A:
     if num(r['net_usd'])-num(r['without_that_person_usd']) not in (0,7000,10500,14000): bad('with and without that person: '+r['name'])
     if num(r['net_usd'])<num(r['william_saunders_nov_13_usd'])+0 or num(r['without_that_person_usd'])>num(r['net_usd']): bad('the sums of '+r['name'])
@@ -36,7 +36,7 @@ need('# Every new Democrat in the House has campaign money from people who work 
 need('William Saunders, gave $7,000 each to 83 House Democrats: $3,500 for the primary and $3,500 for the general election of 2028'); need('has 166 lines, each with the employer "Anthropic", the occupation "AI Researcher" and the total for the year, $581,000.'); need('| New Democrats with a vote | 73 |\n| Democrats who come back after a gap | 5 |\n| Democrats who came in by a special election before | 2 |\n| Delegates from Guam, the Virgin Islands and Washington, D.C. | 3 |')
 j=next((r for r in A if r['name']=='Eric Jones'),{}); need('Eric Jones of California, who had $7,500 from two other people at Anthropic on September 1, 2025.')
 if (j.get('net_usd'),j.get('givers'),j.get('first_gift'),j.get('last_gift'),j.get('state'))!=('7500.00','2','2025-09-01','2025-09-01','CA'): bad('Eric Jones')
-need(f'For {len(late)} of the 74, November 13 is the first day'); need('**Without William Saunders it would be 51 of the 74.**'); need('passed it on by check on November 16.'); need('ActBlue has October 22, 2025 and the campaign October 21.'); need('No first gift lies between October 27 and November 12, 2026, and so the 50 are 50 by either day.'); need('givers with the same first and last name are counted as one person, and a gift that was paid back is not counted')
+need(f'For {len(late)} of the 74, November 13 is the first day'); need('**Without William Saunders it would be 50 of the 74.**'); need('passed it on by check on November 16.'); need('ActBlue has October 22, 2025 and the campaign October 21.'); need('No first gift lies between October 27 and November 12, 2026, and so the 50 are 50 by either day.'); need('givers with the same first and last name are counted as one person, and a gift that was paid back is not counted')
 if any('2026-10-26'<r['first_gift']<'2026-11-13' for r in A) or next((r['first_gift'] for r in A if r['name']=='Scott Wiener'),'')!='2025-10-22' or 'gifts' in A[0]: bad('the days of the first gifts')
 need('| Lauren Foster | Not Employed | November 13, 2026 | 83 |\n| Benjamin West | Trajectory Labs | November 13, 2026 | 83 |\n| Dylan Mavrides | Jane Street Capital | November 16, 2026 | 83 |')
 T=[]
@@ -49,7 +49,7 @@ for r in A:
 cow=[r for r in B if num(r['ads_for_usd'])>0]
 if len(cow)!=1 or 'Cowan' not in cow[0]['name'] or cow[0]['ads_for_usd']!='758575.50': bad('the one Republican with ads')
 need('ads for $758,575.50 from Defending Our Values PAC. $7,935,067.63 of the $8,106,067.63'); need('Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21.'); need('about 5,300 people on September 30, 2026'); need('had about 204,000'); need('On December 2, 2026 Reps. Don Beyer, Sara Jacobs and Celeste Maloy'); need('on November 30, 2026, Anthropic\'s CEO Dario Amodei'); need('from December 21, 2026'); need(f'Both give 74, {pre} and 0.'); need('list of the Clerk of the House'); need('of December 17, 2026, 107'); need('On January 3, 2027')
-need('"'+q.get('B1','?')+'"'); need('"'+q.get('A1','?')+'"'); need('limit of $3,500 an election',1,LM,'LIMITS'); need('without William Saunders it is 47 of 74',1,LM,'LIMITS'); need('Until November 23, 2026',1,LM,'LIMITS')
+need('"'+q.get('B1','?')+'"'); need('"'+q.get('A1','?')+'"'); need('limit of $3,500 an election',1,LM,'LIMITS'); need('without William Saunders it is 46 of 74',1,LM,'LIMITS'); need('Until November 23, 2026',1,LM,'LIMITS')
 if q.get('F1')!='Anthropic | AI Researcher | 20261113 | 3500.00 | 581000.00' or len(Q)!=3: bad('the line of the form')
 pic=[l for l in R.split('\n') if l.startswith('![')]
 if pic:

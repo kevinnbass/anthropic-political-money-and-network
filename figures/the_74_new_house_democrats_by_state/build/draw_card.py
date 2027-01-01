@@ -49,7 +49,7 @@ def main():
     for file, names in (("card_settings.json", {}), ("card_claim_settings.json", CLAIM)):
         if (HERE / file).exists():
             settings = json.loads((HERE / file).read_text(encoding="utf-8"))
-            tables = {n: (FOLDER / f"tables/{n}.tsv").read_bytes() for n in claim_tables(settings)}
+            tables = {n: (HERE / f"as_posted/{n}.tsv").read_bytes() for n in claim_tables(settings)}  # as at the post; the corrected table is tables/
             made.update({names.get(n, n): v for n, v in outputs(settings, tables, pictures).items()})
     for name, data in sorted(made.items()):
         same = (FOLDER / name).read_bytes() == data

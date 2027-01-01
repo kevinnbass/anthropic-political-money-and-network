@@ -22,7 +22,7 @@ def main():
     s = T('the_535_seats.tsv')
     ties = {r['seat'] for r in s if r['tie'] == 'yes'}
     ok('a tie is one of the three kinds', ties == {r['seat'] for r in s if r['first_gift_of_its_people'] or r['gift_of_its_pac'] or r['former_aide']}, True)
-    ok('seats, ties, only through one person', (len(s), len(ties), sum(r['only_through_one_person'] == 'yes' for r in s)), (535, 292, 26))
+    ok('seats, ties, only through one person', (len(s), len(ties), sum(r['only_through_one_person'] == 'yes' for r in s)), (535, 292, 27))
     ok('the three kinds', [sum(bool(r[k]) for r in s) for k in ('first_gift_of_its_people', 'gift_of_its_pac', 'former_aide')], [275, 81, 15])
     senate = collections.defaultdict(set)
     for r in s:

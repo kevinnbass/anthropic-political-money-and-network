@@ -9,11 +9,13 @@ On January 3, 2027 the new House of Representatives meets. By the [list of the C
 | Members | 74 | 33 |
 | With gifts from people at Anthropic by Election Day, November 3, 2026 | 50 | 0 |
 | With gifts by November 23, 2026 | 74 | 0 |
-| Sum, refunds taken off | $1,419,827 | $0 |
+| Sum, refunds taken off | $1,412,827 | $0 |
 
 - **The tables:** [the 74 new Democrats](tables/new_democrats.tsv), [the 33 new Republicans](tables/new_republicans.tsv), [the gifts of November 13 and 16](tables/the_83.tsv), [five companies side by side](tables/five_companies.tsv), [every passage quoted](tables/quotations.tsv).
 - **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256.
 - **What it does not show:** [LIMITS.md](LIMITS.md).
+
+**Corrected after the post:** without William Saunders it is 50 of the 74, not 51 as the small print of the picture says. The campaign of Zack Mullock wrote "Sanders, William" for William Saunders in its own report, and so the same $7,000 had counted as the gifts of two people. The sum is $1,412,827, not $1,419,827. Three gifts from people at Google and OpenAI had also been counted twice in the table of the five companies ($2,500). The picture stays as it was posted.
 
 ## Ten days after the election
 
@@ -26,7 +28,7 @@ On November 13, 2026 one person, William Saunders, gave $7,000 each to 83 House 
 | Democrats who came in by a special election before | 2 |
 | Delegates from Guam, the Virgin Islands and Washington, D.C. | 3 |
 
-The only new Democrat who is not among them is Eric Jones of California, who had $7,500 from two other people at Anthropic on September 1, 2025. For 24 of the 74, November 13 is the first day with a gift from anybody at Anthropic. **Without William Saunders it would be 51 of the 74.**
+The only new Democrat who is not among them is Eric Jones of California, who had $7,500 from two other people at Anthropic on September 1, 2025. For 24 of the 74, November 13 is the first day with a gift from anybody at Anthropic. **Without William Saunders it would be 50 of the 74.**
 
 The money went through PAC for Good, the leadership PAC of Rep. Sara Jacobs, which passed it on by check on November 16. Three more people gave $1,000 each to the same 83 names through the same PAC. None of them names Anthropic:
 
@@ -42,11 +44,11 @@ New members with gifts from people who name the company as employer, January 1, 
 
 | Employer | New Democrats, of 74 | New Republicans, of 33 | Sum for the Democrats |
 | --- | --- | --- | --- |
-| Anthropic | 74 | 0 | $1,419,827 |
-| Google | 67 | 4 | $930,869 |
+| Anthropic | 74 | 0 | $1,412,827 |
+| Google | 67 | 4 | $928,869 |
 | Microsoft | 62 | 2 | $194,076 |
 | Meta | 60 | 3 | $196,338 |
-| OpenAI | 35 | 0 | $276,294 |
+| OpenAI | 35 | 0 | $275,794 |
 
 Anthropic had about 5,300 people on September 30, 2026, by its [prospectus](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm). Alphabet, Google's parent, had about 204,000.
 
