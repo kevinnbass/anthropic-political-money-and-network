@@ -1,6 +1,7 @@
 company	politician	day	people	dollars
 Anthropic	Alex Bores	2026-08-06	24	84000
 Anthropic	Angie Craig	2026-09-01	6	21000
+Anthropic	Cory Booker	2026-10-14	1	3500
 Google	Mike Rounds	2025-12-08	1	3300
 Google	Alex Bores	2026-03-31	1	7000
 Google	Scott Wiener	2026-04-13	1	7000
@@ -8,10 +9,15 @@ Google	Alex Bores	2026-08-06	6	24500
 Google	Abdul El-Sayed	2026-11-09	1	500
 WilmerHale	Chris Pappas	2026-08-29	1	1000
 New York Cancer & Blood	Bill Cassidy	2026-07-09	2	2000
+BGR Group	Jim Risch	2025-11-05	1	1500
 BGR Group	Kevin Hern	2026-06-30	1	1000
 BGR Group	Hakeem Jeffries	2026-09-16	1	1000
 Apollo	Bill Hagerty	2025-05-12	1	1200
 Apollo	Bill Cassidy	2026-07-09	1	2100
 Blackstone	Michael Whatley	2026-10-29	1	2000
 Microsoft	Nick Pyati	2026-03-31	1	3500
+Capital Group	Hakeem Jeffries	2025-12-01	1	2500
+Capital Group	Mike Rounds	2026-08-19	1	1500
 Wells Fargo	Bill Hagerty	2025-11-03	1	2300
+OpenAI	Scott Wiener	2025-10-30	1	3300
+OpenAI	Alex Bores	2026-08-06	7	24500

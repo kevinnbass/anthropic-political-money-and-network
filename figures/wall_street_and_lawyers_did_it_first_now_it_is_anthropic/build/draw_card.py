@@ -38,7 +38,7 @@ y+=16; d.line((L,y,RR,y),fill=INK,width=4); t(L,y+86,'At Anthropic it went from 
 for q in ['The next fastest since 1995, Global Crossing, took almost sixteen. The five colleagues must have five different last names.',
           'Employers as each giver lists them. The givers are people, not companies. No report says who asked. From $500 up, Brownstein Hyatt leads in 2026.']:
     t(L,y,q,50,500,SEC,width=RR-L); y+=66
-t(L,y+4,'Sources   Federal Election Commission, files of individual donations and reports filed to December 27, 2026; Bureau of Labor Statistics.',44,450,MUTE,width=RR-L); y+=54
+t(L,y+4,'Sources   Federal Election Commission, files of individual donations and reports filed to December 30, 2026; Bureau of Labor Statistics.',44,450,MUTE,width=RR-L); y+=54
 im=im.crop((0,0,W,y)); im.save(__import__('sys').argv[1] if len(__import__('sys').argv)>1 else ROOT/'CARD.png')
 for p in(390,430,1000): im.resize((p,round(im.height*p/W)),Image.Resampling.LANCZOS).save(ROOT/f'preview{p}.png')
 print(im.size)

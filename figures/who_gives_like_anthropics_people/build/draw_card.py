@@ -17,7 +17,8 @@ def t(x,y,s,z=54,w=550,c=INK,a='l',serif=False,width=None):
     while width and d.textlength(s,font=font(n,w,serif))>width: n-=1
     if n<z*.8: sys.exit('too long for its box: '+s)
     d.text((x,y),s,font=font(n,w,serif),fill=c,anchor=a+'s'); return d.textlength(s,font=font(n,w,serif))
-t(L,206,"People at Anthropic: 15 politicians.",212,560,serif=True,width=RR-L); t(L,412,'At any bank: two at most.',206,560,RUST,serif=True,width=RR-L)
+WORD='none one two three four five six'.split(); bank=max(int(r['politicians_and_funds']) for r in A if r['gifts_from_dollars']=='1000' and (r['employer'] in {q['employer'] for q in tab('by_trade.tsv') if q['trade']=='Banks'} or 'BANK' in r['employer'].upper()))
+t(L,206,f"People at Anthropic: {R[0]['politicians_and_funds']} politicians.",212,560,serif=True,width=RR-L); t(L,412,f'At any bank: {WORD[bank]} at most.',206,560,RUST,serif=True,width=RR-L)
 t(L,506,'One dot: five or more people from one company gave the same politician $1,000 or more each',60,480,SEC,width=RR-L)
 t(L,580,'within three days. The bigger the dot, the more dollars. Gifts to federal campaigns, 2025 and 2026.',60,480,SEC,width=RR-L)
 d.line((L,626,RR,626),fill=INK,width=4)
@@ -30,7 +31,7 @@ y=780; n=0; last=None; bands=[]
 for r in R:
     if r['group']!=last:
         if last is not None:
-            d.line((L,y,RR,y),fill=INK,width=4); s,note={'ten closest':('THE TEN CLOSEST','everybody else with seven or more politicians and joint funds'),'chosen because readers ask':('BANKS, A HEDGE FUND, MORE TECH','chosen by hand, the names people ask about')}[r['group']]
+            d.line((L,y,RR,y),fill=INK,width=4); s,note={'eleven closest':('THE ELEVEN CLOSEST','everybody else with seven or more politicians and joint funds'),'chosen because readers ask':('BANKS, A HEDGE FUND, MORE TECH','chosen by hand, the names people ask about')}[r['group']]
             k=t(L,y+62,s,50,760); t(L+k+26,y+62,note,46,500,SEC); y+=84; d.line((L,y,RR,y),fill=RULE,width=3)
         last=r['group']
     own=r['group']=='Anthropic'; small=r['group'].startswith('chosen'); h=176 if own else 90 if small else 124
@@ -51,14 +52,14 @@ if n!=len(D): sys.exit('a cluster without a row')
 hi=[r for r in A if r['gifts_from_dollars']=='1000']; lo={r['employer']:int(r['politicians_and_funds']) for r in A if r['gifts_from_dollars']=='500'}
 own=int(R[0]['dollars']); nx=max((r for r in hi if r['employer']!='Anthropic'),key=lambda r:int(r['dollars'])); six=sorted(r['employer'] for r in hi if r['politicians_and_funds']=='6')
 over=sorted(((v,k) for k,v in lo.items() if v>lo['Anthropic']),key=lambda q:(-q[0],q[1])); short={'BGR Group':'BGR','Cornerstone Government Affairs':'Cornerstone','Fidelity Investments':'Fidelity','NextEra Energy':'NextEra'}
-if len(over)!=4 or len(six)!=6: sys.exit('the foot says four and six')
+if len(over)!=2 or {k for _,k in over}!={'BGR Group','Brownstein Hyatt'} or len({r['politician'] for r in BK if r['company']=='Anthropic'})!=3: sys.exit('the foot says two lobbying firms and three campaigns')
 back=sum(int(r['dollars']) for r in BK if r['company']=='Anthropic')
 d.line((L,y+6,RR,y+6),fill=INK,width=4); y+=88
 t(L,y,f"Anthropic's people: ${own/1e6:.2f} million this way. The next company: ${int(nx['dollars']):,} ({nx['employer']}, a law firm).",64,760,width=RR-L); y+=78
-t(L,y,'Count gifts from $500 up and four pass them: '+', '.join(f'{short.get(k,k)} {v}' for v,k in over)+f". Anthropic {lo['Anthropic']}. Three of the four are lobbying firms.",52,560,SEC,width=RR-L); y+=68
-t(L,y,'Six politicians each: '+', '.join(short.get(k,k) for k in six)+f'. Two campaigns later paid ${back:,} back to people at Anthropic.',52,560,SEC,width=RR-L); y+=68
+t(L,y,'Count gifts from $500 up and two pass them: '+', '.join(f'{short.get(k,k)} {v}' for v,k in over)+f". Anthropic {lo['Anthropic']}. Both are lobbying firms.",52,560,SEC,width=RR-L); y+=68
+t(L,y,'Six politicians each: '+', '.join(short.get(k,k) for k in six)+f'. Three campaigns later paid ${back:,} back to people at Anthropic.',52,560,SEC,width=RR-L); y+=68
 t(L,y,"An employer line is one person's own money, not the employer's. Anthropic says its employees' gifts are \"personal and not company-directed\".",52,560,SEC,width=RR-L); y+=66
-t(L,y,'Sources   Federal Election Commission, gifts as reported by Dec. 27, 2026, before money paid back; Boston Globe, Aug. 28, 2026.',46,500,MUTE,width=RR-L); y+=50
+t(L,y,'Sources   Federal Election Commission, all electronic reports filed by Dec. 30, 2026, before money paid back; Boston Globe, Aug. 28, 2026.',46,500,MUTE,width=RR-L); y+=50
 im=im.crop((0,0,W,int(y))).resize((3000,round(y*3000/W)),Image.Resampling.LANCZOS); o=Path(sys.argv[1]) if len(sys.argv)>1 else B.parent/'CARD.png'; im.save(o)
 if len(sys.argv)<2:
     for s in(390,430,1000): im.resize((s,round(im.height*s/3000)),Image.Resampling.LANCZOS).save(B.parent/f'preview{s}.png')

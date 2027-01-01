@@ -7,135 +7,156 @@ cluster	company	first_day	politician_or_fund	party	people	dollars
 6	Anthropic	2026-04-29	Amish Shah	Democrat	7	24500
 7	Anthropic	2026-05-31	Alex Bores	Democrat	5	22000
 8	Anthropic	2026-05-31	Scott Wiener	Democrat	6	42000
-9	Anthropic	2026-06-08	Emmer Majority Builders (joint fund)	fund	5	50330
+9	Anthropic	2026-06-08	Emmer Majority Builders (joint fund)	fund	5	50331
 10	Anthropic	2026-06-18	Celeste Maloy	Republican	7	24500
 11	Anthropic	2026-06-30	Angie Craig	Democrat	8	46500
-12	Anthropic	2026-07-13	One Team Senate Majority (joint fund)	fund	14	395993
+12	Anthropic	2026-07-13	One Team Senate Majority (joint fund)	fund	14	395996
 13	Anthropic	2026-07-13	Tim Scott	Republican	6	51000
 14	Anthropic	2026-07-22	Eric Chung	Democrat	5	16500
-15	Anthropic	2026-07-23	One Team Senate Majority (joint fund)	fund	5	45396
+15	Anthropic	2026-07-23	One Team Senate Majority (joint fund)	fund	5	45397
 16	Anthropic	2026-08-08	James Talarico	Democrat	5	17500
 17	Anthropic	2026-08-13	Daniel Biss	Democrat	6	21000
 18	Anthropic	2026-08-21	Greg Casar	Democrat	7	24500
-19	Anthropic	2026-09-04	Suzan DelBene	Democrat	5	16000
-20	Anthropic	2026-10-18	Jim Clyburn	Democrat	5	17500
-21	Google	2025-02-22	Jason Smith	Republican	6	25500
-22	Google	2025-10-14	Hector Mujica	Democrat	5	13500
-23	Google	2025-10-20	Alex Bores	Democrat	9	49000
-24	Google	2025-10-20	Hector Mujica	Democrat	5	14755
-25	Google	2025-10-22	Scott Wiener	Democrat	5	35000
-26	Google	2025-11-02	Mike Rounds	Republican	5	28800
-27	Google	2026-02-16	Pete Ricketts	Republican	6	18500
-28	Google	2026-03-30	Manny Rutinel	Democrat	6	25500
-29	Google	2026-06-11	Ted Lieu	Democrat	6	32500
-30	Google	2026-08-04	Abdul El-Sayed	Democrat	5	9573
-31	Google	2026-09-23	James Talarico	Democrat	5	10028
-32	Google	2026-09-23	Troy Jackson	Democrat	5	12500
-33	Google	2026-09-25	Abdul El-Sayed	Democrat	14	37700
-34	Google	2026-10-20	Abdul El-Sayed	Democrat	5	6750
-35	WilmerHale	2025-05-19	Anuj Dixit	Democrat	14	22250
-36	WilmerHale	2025-09-24	Roy Cooper	Democrat	10	16000
-37	WilmerHale	2025-11-06	Mark Warner	Democrat	6	11000
-38	WilmerHale	2025-11-29	Ed Markey	Democrat	5	10000
-39	WilmerHale	2025-11-29	Jon Ossoff	Democrat	9	13500
-40	WilmerHale	2025-12-07	Jon Ossoff	Democrat	6	7000
-41	WilmerHale	2026-01-22	Janet Mills	Democrat	6	9000
-42	WilmerHale	2026-03-02	Sherrod Brown	Democrat	10	18000
-43	WilmerHale	2026-03-31	Chris Pappas	Democrat	5	9500
-44	WilmerHale	2026-05-04	Mary Peltola	Democrat	8	11000
-45	WilmerHale	2026-05-07	Richard Neal	Democrat	5	12500
-46	WilmerHale	2026-06-04	Mary Peltola	Democrat	5	8000
-47	New York Cancer & Blood	2025-02-25	Nick Langworthy	Republican	19	19082
-48	New York Cancer & Blood	2025-03-13	Bill Cassidy	Republican	22	27000
-49	New York Cancer & Blood	2025-04-10	Greg Murphy	Republican	17	19500
-50	New York Cancer & Blood	2025-06-30	Brett Guthrie	Republican	17	22000
-51	New York Cancer & Blood	2025-07-07	Brett Guthrie	Republican	6	6500
-52	New York Cancer & Blood	2025-10-08	Mariannette Miller-Meeks	Republican	13	13082
-53	New York Cancer & Blood	2025-11-10	John Barrasso	Republican	17	23500
-54	New York Cancer & Blood	2026-02-05	Greg Murphy	Republican	9	11500
-55	New York Cancer & Blood	2026-02-12	Greg Murphy	Republican	11	19000
-56	New York Cancer & Blood	2026-03-10	Tom Suozzi	Democrat	22	26000
-57	New York Cancer & Blood	2026-03-25	Nick LaLota	Republican	10	16041
-58	New York Cancer & Blood	2026-03-31	Nick LaLota	Republican	6	6041
-59	New York Cancer & Blood	2026-04-24	Team Morrisey (joint fund)	fund	7	12708
-60	New York Cancer & Blood	2026-06-30	Team Morrisey (joint fund)	fund	11	12541
-61	New York Cancer & Blood	2026-07-07	Brett Guthrie	Republican	12	13541
-62	New York Cancer & Blood	2026-07-15	Brett Guthrie	Republican	5	5082
-63	New York Cancer & Blood	2026-09-21	Nick LaLota	Republican	16	16000
-64	New York Cancer & Blood	2026-10-19	Tom Suozzi	Democrat	11	11500
-65	Apollo	2025-04-08	Virginia Foxx	Republican	9	25600
-66	Apollo	2025-04-23	Bill Hagerty	Republican	7	18400
-67	Apollo	2025-04-28	Mark Warner	Democrat	5	17000
-68	Apollo	2025-06-04	Bill Cassidy	Republican	6	15000
-69	Apollo	2025-06-16	Bill Cassidy	Republican	5	12500
-70	Apollo	2025-06-17	John Cornyn	Republican	5	16069
-71	Apollo	2025-08-05	Chris Coons	Democrat	6	13000
-72	Apollo	2026-07-07	Dan Sullivan	Republican	7	21200
-73	Apollo	2026-07-12	John Barrasso	Republican	6	22500
-74	Apollo	2026-07-28	John Thune	Republican	5	17000
-75	BGR Group	2025-03-12	Andy Kim	Democrat	5	6000
-76	BGR Group	2025-05-07	Ashley Moody	Republican	5	8000
-77	BGR Group	2026-02-23	Ted Cruz	Republican	7	24500
-78	BGR Group	2026-03-02	Bill Cassidy	Republican	5	11500
-79	BGR Group	2026-03-17	James Talarico	Democrat	5	9000
-80	BGR Group	2026-03-17	Kevin Hern	Republican	5	6000
-81	BGR Group	2026-05-19	Chris Pappas	Democrat	7	7000
-82	BGR Group	2026-07-13	Dan Sullivan	Republican	5	8500
-83	BGR Group	2026-07-13	Hakeem Jeffries	Democrat	9	20500
-84	Miller Strategies	2025-06-16	Ted Cruz	Republican	5	10000
-85	Miller Strategies	2025-09-24	Ashley Moody	Republican	7	12000
-86	Miller Strategies	2025-09-30	Michael Whatley	Republican	9	32000
-87	Miller Strategies	2025-10-20	Tim Sheehy	Republican	7	10000
-88	Miller Strategies	2026-04-13	Battleground PA (joint fund)	fund	8	132900
-89	Miller Strategies	2026-04-28	Jim Jordan	Republican	5	12500
-90	Miller Strategies	2026-06-08	Julia Letlow	Republican	7	18500
-91	Miller Strategies	2026-10-19	Virginia Foxx	Republican	5	8500
-92	Blackstone	2025-03-19	Ritchie Torres	Democrat	6	29000
-93	Blackstone	2025-03-24	Bill Cassidy	Republican	5	22500
-94	Blackstone	2025-03-24	John Cornyn	Republican	7	28000
-95	Blackstone	2025-03-31	Ritchie Torres	Democrat	5	24500
-96	Blackstone	2025-05-13	Susan Collins	Republican	6	40000
-97	Blackstone	2025-11-21	Steve Daines	Republican	5	17500
-98	Blackstone	2026-03-30	Michael Whatley	Republican	6	20000
-99	Blackstone	2026-08-18	Andy Barr	Republican	6	18102
-100	Blackstone	2026-08-18	David Kustoff	Republican	9	31500
-101	Motley Rice	2026-05-17	Roy Cooper	Democrat	12	38500
-102	Motley Rice	2026-10-11	Adam Hamilton	Democrat	6	12000
-103	Motley Rice	2026-10-11	Annie Andrews	Democrat	9	18500
-104	Motley Rice	2026-10-15	Chris Pappas	Democrat	6	18500
-105	Motley Rice	2026-10-15	Maine Victory Fund 2026 (joint fund)	fund	7	23000
-106	Motley Rice	2026-10-15	Mary Peltola	Democrat	6	18500
-107	Motley Rice	2026-10-15	Sherrod Brown	Democrat	7	21500
-108	Motley Rice	2026-11-04	Scott Colom	Democrat	11	22000
-109	Herzog	2025-12-11	Jason Smith	Republican	12	42000
-110	Herzog	2026-06-20	Rick Brattin	Republican	9	31500
-111	Herzog	2026-06-30	Chris Stigall	Republican	12	42000
-112	Herzog	2026-08-03	Ashley Hinson	Republican	10	35000
-113	Herzog	2026-10-26	Roger Marshall	Republican	12	42000
-114	Herzog	2026-11-03	Ashley Moody	Republican	9	31500
-115	Herzog	2026-11-03	David Rouzer	Republican	9	31500
-116	Microsoft	2025-02-27	Mark Warner	Democrat	6	8300
-117	Microsoft	2025-03-10	Mark Warner	Democrat	9	11500
-118	Microsoft	2025-03-13	Mark Warner	Democrat	5	7500
-119	Microsoft	2025-03-16	Mark Warner	Democrat	5	20200
-120	Microsoft	2025-07-13	Nick Pyati	Democrat	6	13000
-121	Microsoft	2025-11-04	Ben Ray Luján	Democrat	5	7500
-122	Microsoft	2026-03-19	Adam Smith	Democrat	5	5000
-123	Microsoft	2026-03-25	Adam Smith	Democrat	6	8347
-124	Microsoft	2026-04-30	John Hickenlooper	Democrat	5	5000
-125	Microsoft	2026-09-17	Ro Khanna	Democrat	6	14500
-126	Microsoft	2026-09-20	Abdul El-Sayed	Democrat	5	9000
-127	Microsoft	2026-09-23	Abdul El-Sayed	Democrat	5	15250
-128	Goldman Sachs	2025-01-09	Mark Warner	Democrat	5	16500
-129	Goldman Sachs	2025-05-19	Tom Cotton	Republican	5	36000
-130	JPMorgan Chase	2025-10-02	Andy Barr	Republican	6	11099
-131	JPMorgan Chase	2025-10-08	Andy Barr	Republican	6	8566
-132	JPMorgan Chase	2026-04-20	Mark Kelly	Democrat	5	10000
-133	JPMorgan Chase	2026-04-23	Mark Kelly	Democrat	8	13000
-134	Wells Fargo	2025-04-21	Bill Hagerty	Republican	9	23400
-135	Wells Fargo	2025-11-10	Tim Scott	Republican	6	16000
-136	Morgan Stanley	2026-03-21	Andy Barr	Republican	7	29573
-137	OpenAI	2025-10-20	Alex Bores	Democrat	8	46000
-138	OpenAI	2025-10-22	Scott Wiener	Democrat	5	35000
-139	Apple	2026-09-25	Abdul El-Sayed	Democrat	6	32000
-140	Amazon	2026-09-25	Abdul El-Sayed	Democrat	5	7300
+19	Anthropic	2026-09-03	Susie Lee	Democrat	5	16000
+20	Anthropic	2026-09-04	Suzan DelBene	Democrat	5	16000
+21	Anthropic	2026-10-06	Henry Cuellar	Democrat	5	17500
+22	Anthropic	2026-10-13	Cory Booker	Democrat	5	17500
+23	Anthropic	2026-10-13	Rebecca Bennett	Democrat	5	13500
+24	Anthropic	2026-10-18	Jim Clyburn	Democrat	5	17500
+25	Google	2025-02-22	Jason Smith	Republican	6	25500
+26	Google	2025-10-14	Hector Mujica	Democrat	5	13500
+27	Google	2025-10-20	Alex Bores	Democrat	9	49000
+28	Google	2025-10-20	Hector Mujica	Democrat	5	14755
+29	Google	2025-10-22	Scott Wiener	Democrat	5	35000
+30	Google	2025-11-02	Mike Rounds	Republican	5	28800
+31	Google	2026-02-16	Pete Ricketts	Republican	6	18500
+32	Google	2026-03-30	Manny Rutinel	Democrat	6	25500
+33	Google	2026-06-11	Ted Lieu	Democrat	6	32500
+34	Google	2026-08-04	Abdul El-Sayed	Democrat	5	9573
+35	Google	2026-09-23	James Talarico	Democrat	5	10028
+36	Google	2026-09-23	Troy Jackson	Democrat	5	12500
+37	Google	2026-09-25	Abdul El-Sayed	Democrat	14	37700
+38	Google	2026-10-20	Abdul El-Sayed	Democrat	5	6750
+39	BGR Group	2025-01-29	Jim Risch	Republican	5	7000
+40	BGR Group	2025-03-12	Andy Kim	Democrat	5	6000
+41	BGR Group	2025-05-07	Ashley Moody	Republican	5	8000
+42	BGR Group	2026-02-23	Ted Cruz	Republican	7	24500
+43	BGR Group	2026-03-02	Bill Cassidy	Republican	5	11500
+44	BGR Group	2026-03-17	James Talarico	Democrat	5	9000
+45	BGR Group	2026-03-17	Kevin Hern	Republican	5	6000
+46	BGR Group	2026-05-19	Chris Pappas	Democrat	7	7000
+47	BGR Group	2026-07-13	Dan Sullivan	Republican	5	8500
+48	BGR Group	2026-07-13	Hakeem Jeffries	Democrat	9	20500
+49	BGR Group	2026-10-01	Chris Coons	Democrat	5	6500
+50	WilmerHale	2025-05-19	Anuj Dixit	Democrat	14	22250
+51	WilmerHale	2025-09-24	Roy Cooper	Democrat	10	16000
+52	WilmerHale	2025-11-06	Mark Warner	Democrat	6	11000
+53	WilmerHale	2025-11-29	Ed Markey	Democrat	5	10000
+54	WilmerHale	2025-11-29	Jon Ossoff	Democrat	9	13500
+55	WilmerHale	2025-12-07	Jon Ossoff	Democrat	6	7000
+56	WilmerHale	2026-01-22	Janet Mills	Democrat	6	9000
+57	WilmerHale	2026-03-02	Sherrod Brown	Democrat	10	18000
+58	WilmerHale	2026-03-31	Chris Pappas	Democrat	5	9500
+59	WilmerHale	2026-05-04	Mary Peltola	Democrat	8	11000
+60	WilmerHale	2026-05-07	Richard Neal	Democrat	5	12500
+61	WilmerHale	2026-06-04	Mary Peltola	Democrat	5	8000
+62	New York Cancer & Blood	2025-02-25	Nick Langworthy	Republican	19	19082
+63	New York Cancer & Blood	2025-03-13	Bill Cassidy	Republican	22	27000
+64	New York Cancer & Blood	2025-04-10	Greg Murphy	Republican	17	19500
+65	New York Cancer & Blood	2025-06-30	Brett Guthrie	Republican	17	22000
+66	New York Cancer & Blood	2025-07-07	Brett Guthrie	Republican	6	6500
+67	New York Cancer & Blood	2025-10-08	Mariannette Miller-Meeks	Republican	13	13082
+68	New York Cancer & Blood	2025-11-10	John Barrasso	Republican	17	23500
+69	New York Cancer & Blood	2026-02-05	Greg Murphy	Republican	9	11500
+70	New York Cancer & Blood	2026-02-12	Greg Murphy	Republican	11	19000
+71	New York Cancer & Blood	2026-03-10	Tom Suozzi	Democrat	22	26000
+72	New York Cancer & Blood	2026-03-25	Nick LaLota	Republican	10	16041
+73	New York Cancer & Blood	2026-03-31	Nick LaLota	Republican	6	6041
+74	New York Cancer & Blood	2026-04-24	Team Morrisey (joint fund)	fund	7	12709
+75	New York Cancer & Blood	2026-06-30	Team Morrisey (joint fund)	fund	11	12542
+76	New York Cancer & Blood	2026-07-07	Brett Guthrie	Republican	12	13541
+77	New York Cancer & Blood	2026-07-15	Brett Guthrie	Republican	5	5082
+78	New York Cancer & Blood	2026-09-21	Nick LaLota	Republican	16	16000
+79	New York Cancer & Blood	2026-10-19	Tom Suozzi	Democrat	11	11500
+80	Apollo	2025-04-08	Virginia Foxx	Republican	9	25600
+81	Apollo	2025-04-23	Bill Hagerty	Republican	7	18400
+82	Apollo	2025-04-28	Mark Warner	Democrat	5	17000
+83	Apollo	2025-06-04	Bill Cassidy	Republican	6	15000
+84	Apollo	2025-06-16	Bill Cassidy	Republican	5	12500
+85	Apollo	2025-06-17	John Cornyn	Republican	5	16070
+86	Apollo	2025-08-05	Chris Coons	Democrat	6	13000
+87	Apollo	2026-07-07	Dan Sullivan	Republican	7	21200
+88	Apollo	2026-07-12	John Barrasso	Republican	6	22500
+89	Apollo	2026-07-28	John Thune	Republican	5	17000
+90	Motley Rice	2026-05-17	Roy Cooper	Democrat	12	38500
+91	Motley Rice	2026-10-09	Mary Peltola	Democrat	6	10500
+92	Motley Rice	2026-10-09	Sherrod Brown	Democrat	6	10500
+93	Motley Rice	2026-10-11	Adam Hamilton	Democrat	6	12000
+94	Motley Rice	2026-10-11	Annie Andrews	Democrat	9	18500
+95	Motley Rice	2026-10-11	Chris Pappas	Democrat	6	14000
+96	Motley Rice	2026-10-11	Maine Victory Fund 2026 (joint fund)	fund	7	15000
+97	Motley Rice	2026-10-12	Mary Peltola	Democrat	7	14000
+98	Motley Rice	2026-10-12	Sherrod Brown	Democrat	8	20000
+99	Motley Rice	2026-10-14	Chris Pappas	Democrat	8	21500
+100	Motley Rice	2026-10-14	Maine Victory Fund 2026 (joint fund)	fund	8	22500
+101	Motley Rice	2026-10-15	Mary Peltola	Democrat	6	18500
+102	Motley Rice	2026-10-15	Sherrod Brown	Democrat	7	21500
+103	Motley Rice	2026-11-04	Scott Colom	Democrat	11	22000
+104	Miller Strategies	2025-06-16	Ted Cruz	Republican	5	10000
+105	Miller Strategies	2025-09-24	Ashley Moody	Republican	7	12000
+106	Miller Strategies	2025-09-30	Michael Whatley	Republican	9	32000
+107	Miller Strategies	2025-10-20	Tim Sheehy	Republican	7	10000
+108	Miller Strategies	2026-04-13	Battleground PA (joint fund)	fund	8	132900
+109	Miller Strategies	2026-04-28	Jim Jordan	Republican	5	12500
+110	Miller Strategies	2026-06-08	Julia Letlow	Republican	7	18500
+111	Miller Strategies	2026-10-19	Virginia Foxx	Republican	5	8500
+112	Blackstone	2025-03-19	Ritchie Torres	Democrat	6	29000
+113	Blackstone	2025-03-24	Bill Cassidy	Republican	5	22500
+114	Blackstone	2025-03-24	John Cornyn	Republican	7	28000
+115	Blackstone	2025-03-31	Ritchie Torres	Democrat	5	24500
+116	Blackstone	2025-05-13	Susan Collins	Republican	6	40000
+117	Blackstone	2025-11-21	Steve Daines	Republican	5	17500
+118	Blackstone	2026-03-30	Michael Whatley	Republican	6	20000
+119	Blackstone	2026-08-18	Andy Barr	Republican	6	18103
+120	Blackstone	2026-08-18	David Kustoff	Republican	9	31500
+121	Capital Group	2025-04-07	Hakeem Jeffries	Democrat	11	42500
+122	Capital Group	2025-05-21	Bill Hagerty	Republican	15	65000
+123	Capital Group	2025-05-27	Bill Hagerty	Republican	7	25000
+124	Capital Group	2025-11-12	Bryan Steil	Republican	6	27705
+125	Capital Group	2026-05-10	Ben Ray Luján	Democrat	6	25000
+126	Capital Group	2026-07-24	Zach Nunn	Republican	9	32500
+127	Capital Group	2026-08-05	Mike Rounds	Republican	6	15000
+128	Capital Group	2026-08-10	Mike Rounds	Republican	5	15000
+129	Capital Group	2026-10-07	Sam Liccardo	Democrat	8	27000
+130	Herzog	2025-12-11	Jason Smith	Republican	12	42000
+131	Herzog	2026-06-20	Rick Brattin	Republican	9	31500
+132	Herzog	2026-06-30	Chris Stigall	Republican	12	42000
+133	Herzog	2026-08-03	Ashley Hinson	Republican	10	35000
+134	Herzog	2026-10-26	Roger Marshall	Republican	12	42000
+135	Herzog	2026-11-03	Ashley Moody	Republican	9	31500
+136	Herzog	2026-11-03	David Rouzer	Republican	9	31500
+137	Microsoft	2025-02-27	Mark Warner	Democrat	6	8300
+138	Microsoft	2025-03-10	Mark Warner	Democrat	9	11500
+139	Microsoft	2025-03-13	Mark Warner	Democrat	5	7500
+140	Microsoft	2025-03-16	Mark Warner	Democrat	5	20200
+141	Microsoft	2025-07-13	Nick Pyati	Democrat	6	13000
+142	Microsoft	2025-11-04	Ben Ray Luján	Democrat	5	7500
+143	Microsoft	2026-03-19	Adam Smith	Democrat	5	5000
+144	Microsoft	2026-03-25	Adam Smith	Democrat	6	8347
+145	Microsoft	2026-04-30	John Hickenlooper	Democrat	5	5000
+146	Microsoft	2026-09-17	Ro Khanna	Democrat	6	14500
+147	Microsoft	2026-09-20	Abdul El-Sayed	Democrat	5	9000
+148	JPMorgan Chase	2025-10-02	Andy Barr	Republican	6	11099
+149	JPMorgan Chase	2025-10-08	Andy Barr	Republican	6	8566
+150	JPMorgan Chase	2026-04-20	Mark Kelly	Democrat	5	10000
+151	JPMorgan Chase	2026-04-23	Mark Kelly	Democrat	8	13000
+152	JPMorgan Chase	2026-10-04	Tom Suozzi	Democrat	6	8250
+153	Goldman Sachs	2025-01-09	Mark Warner	Democrat	5	16500
+154	Goldman Sachs	2025-05-19	Tom Cotton	Republican	5	36000
+155	Wells Fargo	2025-04-21	Bill Hagerty	Republican	9	23400
+156	Wells Fargo	2025-11-10	Tim Scott	Republican	6	16000
+157	Morgan Stanley	2026-03-21	Andy Barr	Republican	7	29574
+158	OpenAI	2025-10-20	Alex Bores	Democrat	8	46000
+159	OpenAI	2025-10-22	Scott Wiener	Democrat	5	35000
+160	Apple	2026-09-25	Abdul El-Sayed	Democrat	6	32000
+161	Amazon	2026-09-25	Abdul El-Sayed	Democrat	5	7300

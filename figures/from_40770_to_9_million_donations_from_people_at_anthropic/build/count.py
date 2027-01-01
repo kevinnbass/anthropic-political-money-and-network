@@ -5,7 +5,7 @@ from pathlib import Path
 E=Path(__file__).resolve().parent.parent
 def tab(n): return list(csv.DictReader((E/'tables'/n).read_text().rstrip('\n').split('\n'),delimiter='\t',quoting=csv.QUOTE_NONE))
 def stop(w): print('count: FAIL: '+w); sys.exit(1)
-J=tab('every_jump.tsv'); N=tab('near_misses.tsv'); S=tab('spellings_counted.tsv'); M=tab('anthropic_by_month.tsv'); B=tab('anthropic_by_size_of_giver.tsv'); JS=tab('jane_street_no_jump.tsv')
+J=tab('every_jump.tsv'); N=tab('near_misses.tsv'); S=tab('spellings_counted.tsv'); M=tab('anthropic_by_month.tsv'); B=tab('anthropic_by_size_of_giver.tsv'); RP=tab('anthropic_by_report.tsv'); JS=tab('jane_street_no_jump.tsv')
 K={int(r['year']):float(r['factor']) for r in tab('to_2026_dollars.tsv')}; C={r['what']:int(r['count']) for r in tab('anthropic_counts.tsv')}
 page,lim,alt=((E/n).read_text() for n in('README.md','LIMITS.md','ALT.txt'))
 b4,af='dollars_before_in_2026_dollars','dollars_in_2026_dollars'; seen=defaultdict(dict)
@@ -30,6 +30,16 @@ if sum(int(x['people']) for x in B[2:])!=C['gave_17500_or_more'] or 2*C['gave_17
 for y,q in(('2024','dollars_before'),('2026','dollars')):
     if sum(C[k+'_'+y] for k in('candidates','joint_funds','leadership_PACs'))!=C['dollars_'+y] or C['dollars_'+y]!=int(A[q]): stop('candidates, joint funds and leadership PACs of '+y)
 if m(('2025','2026'),'gifts')!=C['gifts_2026'] or 2*C['ten_largest_givers_dollars']<=C['dollars_2026']: stop('gifts, or ten people gave more than half')
+# the gifts of every month again out of the single reports; October 1 to 14 stands in the pre-election reports, which the FEC's gift file mostly lacks
+def reports(RP,M):
+    s=defaultdict(float); n=defaultdict(int)
+    for r in RP: s[r['month_of_the_gifts']]+=float(r['dollars']); n[r['month_of_the_gifts']]+=int(r['gifts'])
+    for x in M:
+        if x['month']>='2025' and (abs(s[x['month']]-int(x['dollars']))>1 or n[x['month']]!=int(x['gifts'])): return 'the reports of '+x['month']+' add up to another sum'
+    if round(sum(s.values()))!=C['dollars_2026'] or len({(r['report'],r['month_of_the_gifts']) for r in RP})!=len(RP): return 'the sum of all reports'
+    if len({r['report'] for r in RP if r['period_from']=='2026-10-01' and r['period_to']=='2026-10-14'})<30: return 'the pre-election reports of October are missing'
+if reports(RP,M): stop(reports(RP,M))
+if not reports([r for r in RP if r['period_to']!='2026-10-14'],M): stop('the control: a count without the pre-election reports was not seen')
 d=lambda v:f'${int(v):,}'
 def want(J,N):
     o=[f"{len(J)-1} other times, by {len({r['company'] for r in J[1:]})} employers",d(C['ten_largest_givers_dollars']),d(C['joint_funds_2026']),d(C['candidates_2026']),d(C['leadership_PACs_2026']),d(JS[2]['dollars']),d(JS[1]['dollars']),f"{C['gave_17500_or_more']} of the {C['people_2026_at_least']}"]

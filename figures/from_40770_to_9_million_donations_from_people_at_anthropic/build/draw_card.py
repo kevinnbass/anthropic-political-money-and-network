@@ -18,7 +18,7 @@ J=tab('every_jump.tsv'); N={r['company']:r for r in tab('near_misses.tsv')}; C={
 R=J[:11]; own=R[0]; mil=lambda v:f'${int(v)/1e6:.1f} million'
 if own['company']!='Anthropic' or not 20<=len(J)-1<=27: sys.exit('the first row or the two dozen')
 nx=max(int(r['dollars_in_2026_dollars']) for r in J[1:])
-t(L,262,f"From ${C['dollars_2024']:,} to ${C['dollars_2026']/1e6:.0f} million",262,600,serif=True); t(L,532,'in one election.',262,600,RUST,serif=True)
+t(L,262,f"From ${C['dollars_2024']:,} to ${C['dollars_2026']//10**6} million",262,600,serif=True); t(L,532,'in one election.',262,600,RUST,serif=True)
 t(L,674,'Donations to politicians from people who list the company as their employer.',90,480,SEC)
 d.line((L,724,RR,724),fill=INK,width=5); X=1850; full=RR-X; P=1330; sc=full/int(own['dollars'])
 y=808; t(L,y,'The election of the jump',80,560,MUTE); t(P,y,'people',80,560,MUTE); t(X,y,'the two years before, then the jump',80,560,MUTE); y+=34
@@ -44,7 +44,7 @@ for s,z,w,c in(('About two dozen companies jumped like this in 26 years.',112,74
  (f"{g(QE)}; Andreessen Horowitz, {g(AH)}, under 30 people.",82,560,SEC),
  ("Anthropic in the dollars of its own days, all others in 2026 dollars. The largest are shown.",76,480,SEC),
  ("It is each person's own money. Joint funds in; super PACs, parties, company PACs out.",76,480,SEC),
- ('Source: Federal Election Commission, files 2000 to 2026 and reports to Dec. 27, 2026.',76,480,MUTE)):
+ ('Source: Federal Election Commission, files to 2024, all reports of 2025 and 2026 to Dec. 30, 2026.',76,480,MUTE)):
     y+=z+32; t(L,y,s,z,w,c)
 im=im.crop((0,0,W,int(y+58))); o=Path(sys.argv[1]) if len(sys.argv)>1 else B.parent/'CARD.png'; im.save(o)
 if len(sys.argv)<2:

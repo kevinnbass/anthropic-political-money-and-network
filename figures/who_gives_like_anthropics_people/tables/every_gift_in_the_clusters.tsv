@@ -38,24 +38,24 @@ cluster	company	politician_or_fund	day	person_in_this_cluster	dollars	report
 1	Anthropic	Alex Bores	2025-10-20	19	1000	1958064
 1	Anthropic	Alex Bores	2025-10-20	20	1000	1958064
 1	Anthropic	Alex Bores	2025-10-21	21	1000	1958064
-2	Anthropic	Scott Wiener	2025-10-21	1	3500	2010862
-2	Anthropic	Scott Wiener	2025-10-21	1	3500	2010862
-2	Anthropic	Scott Wiener	2025-10-22	2	3500	2010862
-2	Anthropic	Scott Wiener	2025-10-22	2	3500	2010862
-2	Anthropic	Scott Wiener	2025-10-22	3	3500	2010862
-2	Anthropic	Scott Wiener	2025-10-22	3	3500	2010862
-2	Anthropic	Scott Wiener	2025-10-22	4	3500	2010862
-2	Anthropic	Scott Wiener	2025-10-22	4	3500	2010862
-2	Anthropic	Scott Wiener	2025-10-22	5	3500	2010862
-2	Anthropic	Scott Wiener	2025-10-22	5	3500	2010862
-2	Anthropic	Scott Wiener	2025-10-22	6	3500	2010862
-2	Anthropic	Scott Wiener	2025-10-22	6	3500	2010862
-2	Anthropic	Scott Wiener	2025-10-22	7	3500	2010862
-2	Anthropic	Scott Wiener	2025-10-22	7	3500	2010862
-2	Anthropic	Scott Wiener	2025-10-22	8	500	2010862
-2	Anthropic	Scott Wiener	2025-10-22	8	3500	2010862
-2	Anthropic	Scott Wiener	2025-10-22	9	3500	2010862
-2	Anthropic	Scott Wiener	2025-10-22	10	1000	2010862
+2	Anthropic	Scott Wiener	2025-10-21	1	3500	2045906
+2	Anthropic	Scott Wiener	2025-10-21	1	3500	2045906
+2	Anthropic	Scott Wiener	2025-10-22	2	3500	2045906
+2	Anthropic	Scott Wiener	2025-10-22	2	3500	2045906
+2	Anthropic	Scott Wiener	2025-10-22	3	3500	2045906
+2	Anthropic	Scott Wiener	2025-10-22	3	3500	2045906
+2	Anthropic	Scott Wiener	2025-10-22	4	3500	2045906
+2	Anthropic	Scott Wiener	2025-10-22	4	3500	2045906
+2	Anthropic	Scott Wiener	2025-10-22	5	3500	2045906
+2	Anthropic	Scott Wiener	2025-10-22	5	3500	2045906
+2	Anthropic	Scott Wiener	2025-10-22	6	3500	2045906
+2	Anthropic	Scott Wiener	2025-10-22	6	3500	2045906
+2	Anthropic	Scott Wiener	2025-10-22	7	3500	2045906
+2	Anthropic	Scott Wiener	2025-10-22	7	3500	2045906
+2	Anthropic	Scott Wiener	2025-10-22	8	500	2045906
+2	Anthropic	Scott Wiener	2025-10-22	8	3500	2045906
+2	Anthropic	Scott Wiener	2025-10-22	9	3500	2045906
+2	Anthropic	Scott Wiener	2025-10-22	10	1000	2045906
 3	Anthropic	Alex Bores	2025-12-29	1	3500	1958064
 3	Anthropic	Alex Bores	2025-12-29	1	3500	1958064
 3	Anthropic	Alex Bores	2025-12-30	2	3500	1958064
@@ -66,14 +66,14 @@ cluster	company	politician_or_fund	day	person_in_this_cluster	dollars	report
 3	Anthropic	Alex Bores	2025-12-31	4	3500	1958064
 3	Anthropic	Alex Bores	2025-12-31	5	3500	1958064
 3	Anthropic	Alex Bores	2025-12-31	6	1000	1958064
-4	Anthropic	Scott Wiener	2025-12-30	1	3500	2010862
-4	Anthropic	Scott Wiener	2025-12-30	1	3500	2010862
-4	Anthropic	Scott Wiener	2025-12-31	2	3500	2010862
-4	Anthropic	Scott Wiener	2025-12-31	2	3500	2010862
-4	Anthropic	Scott Wiener	2025-12-31	3	3500	2010862
-4	Anthropic	Scott Wiener	2025-12-31	3	3500	2010862
-4	Anthropic	Scott Wiener	2025-12-31	4	3500	2010862
-4	Anthropic	Scott Wiener	2025-12-31	5	1000	2010862
+4	Anthropic	Scott Wiener	2025-12-30	1	3500	2045906
+4	Anthropic	Scott Wiener	2025-12-30	1	3500	2045906
+4	Anthropic	Scott Wiener	2025-12-31	2	3500	2045906
+4	Anthropic	Scott Wiener	2025-12-31	2	3500	2045906
+4	Anthropic	Scott Wiener	2025-12-31	3	3500	2045906
+4	Anthropic	Scott Wiener	2025-12-31	3	3500	2045906
+4	Anthropic	Scott Wiener	2025-12-31	4	3500	2045906
+4	Anthropic	Scott Wiener	2025-12-31	5	1000	2045906
 5	Anthropic	Manny Rutinel	2026-03-29	1	3500	1966670
 5	Anthropic	Manny Rutinel	2026-03-29	1	3500	1966670
 5	Anthropic	Manny Rutinel	2026-03-29	3	3500	1966670
@@ -95,19 +95,19 @@ cluster	company	politician_or_fund	day	person_in_this_cluster	dollars	report
 7	Anthropic	Alex Bores	2026-05-31	5	1000	1982842
 7	Anthropic	Alex Bores	2026-06-01	3	3500	1982842
 7	Anthropic	Alex Bores	2026-06-01	4	3500	1982842
-8	Anthropic	Scott Wiener	2026-05-31	1	3500	2010866
-8	Anthropic	Scott Wiener	2026-05-31	1	3500	2010866
-8	Anthropic	Scott Wiener	2026-05-31	2	3500	2010866
-8	Anthropic	Scott Wiener	2026-05-31	2	3500	2010866
-8	Anthropic	Scott Wiener	2026-05-31	3	3500	2010866
-8	Anthropic	Scott Wiener	2026-05-31	3	3500	2010866
-8	Anthropic	Scott Wiener	2026-06-01	4	3500	2010866
-8	Anthropic	Scott Wiener	2026-06-01	4	3500	2010866
-8	Anthropic	Scott Wiener	2026-06-01	5	3500	2010866
-8	Anthropic	Scott Wiener	2026-06-01	5	3500	2010866
-8	Anthropic	Scott Wiener	2026-06-02	6	3500	2010866
-8	Anthropic	Scott Wiener	2026-06-02	6	3500	2010866
-9	Anthropic	Emmer Majority Builders (joint fund)	2026-06-08	1	10330	1995629
+8	Anthropic	Scott Wiener	2026-05-31	1	3500	2045933
+8	Anthropic	Scott Wiener	2026-05-31	1	3500	2045933
+8	Anthropic	Scott Wiener	2026-05-31	2	3500	2045933
+8	Anthropic	Scott Wiener	2026-05-31	2	3500	2045933
+8	Anthropic	Scott Wiener	2026-05-31	3	3500	2045933
+8	Anthropic	Scott Wiener	2026-05-31	3	3500	2045933
+8	Anthropic	Scott Wiener	2026-06-01	4	3500	2045933
+8	Anthropic	Scott Wiener	2026-06-01	4	3500	2045933
+8	Anthropic	Scott Wiener	2026-06-01	5	3500	2045933
+8	Anthropic	Scott Wiener	2026-06-01	5	3500	2045933
+8	Anthropic	Scott Wiener	2026-06-02	6	3500	2045933
+8	Anthropic	Scott Wiener	2026-06-02	6	3500	2045933
+9	Anthropic	Emmer Majority Builders (joint fund)	2026-06-08	1	10330.58	1995629
 9	Anthropic	Emmer Majority Builders (joint fund)	2026-06-08	2	10000	1995629
 9	Anthropic	Emmer Majority Builders (joint fund)	2026-06-08	3	10000	1995629
 9	Anthropic	Emmer Majority Builders (joint fund)	2026-06-09	4	10000	1995629
@@ -140,16 +140,16 @@ cluster	company	politician_or_fund	day	person_in_this_cluster	dollars	report
 12	Anthropic	One Team Senate Majority (joint fund)	2026-07-13	10	8500	2024256
 12	Anthropic	One Team Senate Majority (joint fund)	2026-07-13	11	8500	2024256
 12	Anthropic	One Team Senate Majority (joint fund)	2026-07-13	12	8500	2024256
-12	Anthropic	One Team Senate Majority (joint fund)	2026-07-14	2	70247	2024256
-12	Anthropic	One Team Senate Majority (joint fund)	2026-07-14	4	12396	2024256
-12	Anthropic	One Team Senate Majority (joint fund)	2026-07-14	4	49070	2024256
+12	Anthropic	One Team Senate Majority (joint fund)	2026-07-14	2	70247.93	2024256
+12	Anthropic	One Team Senate Majority (joint fund)	2026-07-14	4	12396.69	2024256
+12	Anthropic	One Team Senate Majority (joint fund)	2026-07-14	4	49070.25	2024256
 12	Anthropic	One Team Senate Majority (joint fund)	2026-07-14	6	20500	2024256
 12	Anthropic	One Team Senate Majority (joint fund)	2026-07-14	7	20500	2024256
 12	Anthropic	One Team Senate Majority (joint fund)	2026-07-14	13	8500	2024256
 12	Anthropic	One Team Senate Majority (joint fund)	2026-07-14	14	8500	2024256
 12	Anthropic	One Team Senate Majority (joint fund)	2026-07-15	1	35500	2024256
 12	Anthropic	One Team Senate Majority (joint fund)	2026-07-15	3	48000	2024256
-12	Anthropic	One Team Senate Majority (joint fund)	2026-07-15	9	8780	2024256
+12	Anthropic	One Team Senate Majority (joint fund)	2026-07-15	9	8780.99	2024256
 13	Anthropic	Tim Scott	2026-07-13	1	8500	2026545
 13	Anthropic	Tim Scott	2026-07-13	2	8500	2026545
 13	Anthropic	Tim Scott	2026-07-13	3	8500	2026545
@@ -161,7 +161,7 @@ cluster	company	politician_or_fund	day	person_in_this_cluster	dollars	report
 14	Anthropic	Eric Chung	2026-07-23	3	3500	2027394
 14	Anthropic	Eric Chung	2026-07-23	5	2500	2027394
 14	Anthropic	Eric Chung	2026-07-24	4	3500	2027394
-15	Anthropic	One Team Senate Majority (joint fund)	2026-07-23	1	12396	2024256
+15	Anthropic	One Team Senate Majority (joint fund)	2026-07-23	1	12396.69	2024256
 15	Anthropic	One Team Senate Majority (joint fund)	2026-07-23	2	8500	2024256
 15	Anthropic	One Team Senate Majority (joint fund)	2026-07-23	3	8500	2024256
 15	Anthropic	One Team Senate Majority (joint fund)	2026-07-23	4	8500	2024256
@@ -184,969 +184,1129 @@ cluster	company	politician_or_fund	day	person_in_this_cluster	dollars	report
 18	Anthropic	Greg Casar	2026-08-21	5	3500	2022695
 18	Anthropic	Greg Casar	2026-08-21	6	3500	2022695
 18	Anthropic	Greg Casar	2026-08-23	7	3500	2022695
-19	Anthropic	Suzan DelBene	2026-09-04	1	3500	2032746
-19	Anthropic	Suzan DelBene	2026-09-04	2	3500	2032746
-19	Anthropic	Suzan DelBene	2026-09-04	3	3500	2032746
-19	Anthropic	Suzan DelBene	2026-09-06	4	3500	2032746
-19	Anthropic	Suzan DelBene	2026-09-06	5	2000	2032746
-20	Anthropic	Jim Clyburn	2026-10-18	1	3500	2057899
-20	Anthropic	Jim Clyburn	2026-10-18	2	3500	2057899
-20	Anthropic	Jim Clyburn	2026-10-18	3	3500	2057899
-20	Anthropic	Jim Clyburn	2026-10-18	4	3500	2057899
-20	Anthropic	Jim Clyburn	2026-10-18	5	3500	2057899
-21	Google	Jason Smith	2025-02-22	3	3500	1887847
-21	Google	Jason Smith	2025-02-22	4	3500	1887847
-21	Google	Jason Smith	2025-02-22	6	1000	1887847
-21	Google	Jason Smith	2025-02-24	1	7000	1887847
-21	Google	Jason Smith	2025-02-24	2	7000	1887847
-21	Google	Jason Smith	2025-02-24	5	3500	1887847
-22	Google	Hector Mujica	2025-10-14	2	2500	1939826
-22	Google	Hector Mujica	2025-10-15	1	3500	1939826
-22	Google	Hector Mujica	2025-10-15	1	3500	1939826
-22	Google	Hector Mujica	2025-10-15	3	1500	1939826
-22	Google	Hector Mujica	2025-10-15	4	1500	1939826
-22	Google	Hector Mujica	2025-10-15	5	1000	1939826
-23	Google	Alex Bores	2025-10-20	1	3500	1958064
-23	Google	Alex Bores	2025-10-20	1	3500	1958064
-23	Google	Alex Bores	2025-10-20	2	3500	1958064
-23	Google	Alex Bores	2025-10-20	2	3500	1958064
-23	Google	Alex Bores	2025-10-20	3	3500	1958064
-23	Google	Alex Bores	2025-10-20	3	3500	1958064
-23	Google	Alex Bores	2025-10-20	4	3500	1958064
-23	Google	Alex Bores	2025-10-20	4	3500	1958064
-23	Google	Alex Bores	2025-10-20	7	3500	1958064
-23	Google	Alex Bores	2025-10-20	8	2500	1958064
-23	Google	Alex Bores	2025-10-21	5	3500	1958064
-23	Google	Alex Bores	2025-10-21	5	3500	1958064
-23	Google	Alex Bores	2025-10-21	6	3500	1958064
-23	Google	Alex Bores	2025-10-21	6	3500	1958064
-23	Google	Alex Bores	2025-10-21	9	1000	1958064
-24	Google	Hector Mujica	2025-10-20	1	3500	1939826
-24	Google	Hector Mujica	2025-10-20	1	3500	1939826
-24	Google	Hector Mujica	2025-10-20	2	2500	1939826
-24	Google	Hector Mujica	2025-10-21	5	1000	1939826
-24	Google	Hector Mujica	2025-10-22	3	2500	1939826
-24	Google	Hector Mujica	2025-10-22	4	1755	1939826
-25	Google	Scott Wiener	2025-10-22	1	3500	2010862
-25	Google	Scott Wiener	2025-10-22	1	3500	2010862
-25	Google	Scott Wiener	2025-10-22	2	3500	2010862
-25	Google	Scott Wiener	2025-10-22	2	3500	2010862
-25	Google	Scott Wiener	2025-10-22	3	3500	2010862
-25	Google	Scott Wiener	2025-10-22	3	3500	2010862
-25	Google	Scott Wiener	2025-10-22	4	3500	2010862
-25	Google	Scott Wiener	2025-10-22	4	3500	2010862
-25	Google	Scott Wiener	2025-10-23	5	3500	2010862
-25	Google	Scott Wiener	2025-10-23	5	3500	2010862
-26	Google	Mike Rounds	2025-11-02	1	3500	1997182
-26	Google	Mike Rounds	2025-11-02	1	3500	1997182
-26	Google	Mike Rounds	2025-11-03	2	3500	1997182
-26	Google	Mike Rounds	2025-11-03	2	3500	1997182
-26	Google	Mike Rounds	2025-11-03	3	3500	1997182
-26	Google	Mike Rounds	2025-11-03	3	3500	1997182
-26	Google	Mike Rounds	2025-11-03	4	3300	1997182
-26	Google	Mike Rounds	2025-11-03	4	3500	1997182
-26	Google	Mike Rounds	2025-11-04	5	1000	1997182
-27	Google	Pete Ricketts	2026-02-16	1	3500	1997470
-27	Google	Pete Ricketts	2026-02-16	6	1000	1997470
-27	Google	Pete Ricketts	2026-02-17	2	3500	1997470
-27	Google	Pete Ricketts	2026-02-17	3	3500	1997470
-27	Google	Pete Ricketts	2026-02-18	4	3500	1997470
-27	Google	Pete Ricketts	2026-02-18	5	3500	1997470
-28	Google	Manny Rutinel	2026-03-30	3	3500	1966670
-28	Google	Manny Rutinel	2026-03-30	4	3500	1966670
-28	Google	Manny Rutinel	2026-03-31	1	3500	1966670
-28	Google	Manny Rutinel	2026-03-31	1	3500	1966670
-28	Google	Manny Rutinel	2026-03-31	2	3500	1966670
-28	Google	Manny Rutinel	2026-03-31	2	3500	1966670
-28	Google	Manny Rutinel	2026-03-31	5	3500	1966670
-28	Google	Manny Rutinel	2026-03-31	6	1000	1966670
-29	Google	Ted Lieu	2026-06-11	2	7000	1997288
-29	Google	Ted Lieu	2026-06-11	3	5000	1997288
-29	Google	Ted Lieu	2026-06-12	4	5000	1997288
-29	Google	Ted Lieu	2026-06-12	5	3500	1997288
-29	Google	Ted Lieu	2026-06-13	1	8500	1997288
-29	Google	Ted Lieu	2026-06-13	6	3500	1997288
-30	Google	Abdul El-Sayed	2026-08-04	2	2073.27	2062202
-30	Google	Abdul El-Sayed	2026-08-05	1	3500	2062202
-30	Google	Abdul El-Sayed	2026-08-05	3	2000	2062202
-30	Google	Abdul El-Sayed	2026-08-05	4	500	2062202
-30	Google	Abdul El-Sayed	2026-08-05	4	500	2062202
-30	Google	Abdul El-Sayed	2026-08-05	5	1000	2062202
-31	Google	James Talarico	2026-09-23	4	1000	2058251
-31	Google	James Talarico	2026-09-24	1	3500	2027782
-31	Google	James Talarico	2026-09-24	5	1000	2027782
-31	Google	James Talarico	2026-09-25	2	3500	2027782
-31	Google	James Talarico	2026-09-25	3	1028	2027782
-32	Google	Troy Jackson	2026-09-23	4	1000	2026344
-32	Google	Troy Jackson	2026-09-24	1	3500	2026344
-32	Google	Troy Jackson	2026-09-24	2	3500	2026344
-32	Google	Troy Jackson	2026-09-24	5	1000	2026344
-32	Google	Troy Jackson	2026-09-25	3	3500	2026344
-33	Google	Abdul El-Sayed	2026-09-25	1	5000	2026925
-33	Google	Abdul El-Sayed	2026-09-25	6	3500	2062202
-33	Google	Abdul El-Sayed	2026-09-25	7	2000	2026925
-33	Google	Abdul El-Sayed	2026-09-26	9	1000	2026925
-33	Google	Abdul El-Sayed	2026-09-26	10	1000	2026925
-33	Google	Abdul El-Sayed	2026-09-27	2	5000	2026925
-33	Google	Abdul El-Sayed	2026-09-27	3	5000	2026925
-33	Google	Abdul El-Sayed	2026-09-27	4	5000	2026925
-33	Google	Abdul El-Sayed	2026-09-27	5	5000	2026925
-33	Google	Abdul El-Sayed	2026-09-27	8	1200	2062202
-33	Google	Abdul El-Sayed	2026-09-27	11	1000	2026925
-33	Google	Abdul El-Sayed	2026-09-27	12	1000	2026925
-33	Google	Abdul El-Sayed	2026-09-27	13	1000	2026925
-33	Google	Abdul El-Sayed	2026-09-27	14	1000	2026925
-34	Google	Abdul El-Sayed	2026-10-20	1	2000	2062217
-34	Google	Abdul El-Sayed	2026-10-21	3	1000	2062217
-34	Google	Abdul El-Sayed	2026-10-21	4	1000	2062217
-34	Google	Abdul El-Sayed	2026-10-22	2	1750	2062217
-34	Google	Abdul El-Sayed	2026-10-22	5	1000	2062217
-35	WilmerHale	Anuj Dixit	2025-05-19	4	1750	1902379
-35	WilmerHale	Anuj Dixit	2025-05-19	5	1500	1902379
-35	WilmerHale	Anuj Dixit	2025-05-20	1	3500	1902379
-35	WilmerHale	Anuj Dixit	2025-05-20	2	2000	1902379
-35	WilmerHale	Anuj Dixit	2025-05-20	6	1500	1902379
-35	WilmerHale	Anuj Dixit	2025-05-20	7	1500	1902379
-35	WilmerHale	Anuj Dixit	2025-05-20	8	1500	1902379
-35	WilmerHale	Anuj Dixit	2025-05-21	3	2000	1902379
-35	WilmerHale	Anuj Dixit	2025-05-21	9	1500	1902379
-35	WilmerHale	Anuj Dixit	2025-05-21	10	1500	1902379
-35	WilmerHale	Anuj Dixit	2025-05-21	11	1000	1902379
-35	WilmerHale	Anuj Dixit	2025-05-21	12	1000	1902379
-35	WilmerHale	Anuj Dixit	2025-05-21	13	1000	1902379
-35	WilmerHale	Anuj Dixit	2025-05-21	14	1000	1902379
-36	WilmerHale	Roy Cooper	2025-09-24	1	2000	1956706
-36	WilmerHale	Roy Cooper	2025-09-24	2	2000	1956706
-36	WilmerHale	Roy Cooper	2025-09-24	3	2000	1956706
-36	WilmerHale	Roy Cooper	2025-09-24	4	2000	1956706
-36	WilmerHale	Roy Cooper	2025-09-24	7	1000	1956706
-36	WilmerHale	Roy Cooper	2025-09-24	8	1000	1956706
-36	WilmerHale	Roy Cooper	2025-09-26	5	2000	1956706
-36	WilmerHale	Roy Cooper	2025-09-26	6	2000	1956706
-36	WilmerHale	Roy Cooper	2025-09-26	9	1000	1956706
-36	WilmerHale	Roy Cooper	2025-09-26	10	1000	1956706
-37	WilmerHale	Mark Warner	2025-11-06	1	2000	1937983
-37	WilmerHale	Mark Warner	2025-11-06	2	2000	1937983
-37	WilmerHale	Mark Warner	2025-11-06	3	2000	1937983
-37	WilmerHale	Mark Warner	2025-11-06	4	2000	1937983
-37	WilmerHale	Mark Warner	2025-11-06	5	2000	1937983
-37	WilmerHale	Mark Warner	2025-11-06	6	1000	1937983
-38	WilmerHale	Ed Markey	2025-11-29	1	4000	1939296
-38	WilmerHale	Ed Markey	2025-11-30	2	2000	1939296
-38	WilmerHale	Ed Markey	2025-11-30	3	2000	1939296
-38	WilmerHale	Ed Markey	2025-11-30	4	1000	1939296
-38	WilmerHale	Ed Markey	2025-12-01	5	1000	1939296
-39	WilmerHale	Jon Ossoff	2025-11-29	1	3500	1943005
-39	WilmerHale	Jon Ossoff	2025-11-30	2	2000	1943005
-39	WilmerHale	Jon Ossoff	2025-11-30	4	1000	1943005
-39	WilmerHale	Jon Ossoff	2025-11-30	5	1000	1943005
-39	WilmerHale	Jon Ossoff	2025-11-30	6	1000	1943005
-39	WilmerHale	Jon Ossoff	2025-12-01	3	2000	1943005
-39	WilmerHale	Jon Ossoff	2025-12-01	7	1000	1943005
-39	WilmerHale	Jon Ossoff	2025-12-01	8	1000	1943005
-39	WilmerHale	Jon Ossoff	2025-12-01	9	1000	1943005
-40	WilmerHale	Jon Ossoff	2025-12-07	1	2000	1943005
-40	WilmerHale	Jon Ossoff	2025-12-07	2	1000	1943005
-40	WilmerHale	Jon Ossoff	2025-12-08	3	1000	1943005
-40	WilmerHale	Jon Ossoff	2025-12-08	4	1000	1943005
-40	WilmerHale	Jon Ossoff	2025-12-08	5	1000	1943005
-40	WilmerHale	Jon Ossoff	2025-12-08	6	1000	1943005
-41	WilmerHale	Janet Mills	2026-01-22	1	2000	1967235
-41	WilmerHale	Janet Mills	2026-01-22	2	2000	1967235
-41	WilmerHale	Janet Mills	2026-01-22	3	2000	1967235
-41	WilmerHale	Janet Mills	2026-01-22	4	1000	1967235
-41	WilmerHale	Janet Mills	2026-01-22	5	1000	1967235
-41	WilmerHale	Janet Mills	2026-01-22	6	1000	1967235
-42	WilmerHale	Sherrod Brown	2026-03-02	1	2000	1967024
-42	WilmerHale	Sherrod Brown	2026-03-02	2	2000	1967024
-42	WilmerHale	Sherrod Brown	2026-03-02	3	2000	1967024
-42	WilmerHale	Sherrod Brown	2026-03-02	4	2000	1967024
-42	WilmerHale	Sherrod Brown	2026-03-02	9	1000	1967024
-42	WilmerHale	Sherrod Brown	2026-03-03	5	2000	1967024
-42	WilmerHale	Sherrod Brown	2026-03-04	6	2000	1967024
-42	WilmerHale	Sherrod Brown	2026-03-04	7	2000	1967024
-42	WilmerHale	Sherrod Brown	2026-03-04	8	2000	1967024
-42	WilmerHale	Sherrod Brown	2026-03-04	10	1000	1967024
-43	WilmerHale	Chris Pappas	2026-03-31	1	2500	1997325
-43	WilmerHale	Chris Pappas	2026-04-01	2	2000	2001226
-43	WilmerHale	Chris Pappas	2026-04-01	5	1000	2001226
-43	WilmerHale	Chris Pappas	2026-04-02	3	2000	2001226
-43	WilmerHale	Chris Pappas	2026-04-02	4	2000	2001226
-44	WilmerHale	Mary Peltola	2026-05-04	1	2000	1997617
-44	WilmerHale	Mary Peltola	2026-05-04	2	2000	1997617
-44	WilmerHale	Mary Peltola	2026-05-04	3	2000	1997617
-44	WilmerHale	Mary Peltola	2026-05-04	4	1000	1997617
-44	WilmerHale	Mary Peltola	2026-05-04	5	1000	1997617
-44	WilmerHale	Mary Peltola	2026-05-04	6	1000	1997617
-44	WilmerHale	Mary Peltola	2026-05-04	7	1000	1997617
-44	WilmerHale	Mary Peltola	2026-05-05	8	1000	1997617
-45	WilmerHale	Richard Neal	2026-05-07	1	3500	2002721
-45	WilmerHale	Richard Neal	2026-05-07	2	3500	2002721
-45	WilmerHale	Richard Neal	2026-05-07	3	3500	2002721
-45	WilmerHale	Richard Neal	2026-05-07	4	1000	2002721
-45	WilmerHale	Richard Neal	2026-05-07	5	1000	2002721
-46	WilmerHale	Mary Peltola	2026-06-04	1	2000	1997617
-46	WilmerHale	Mary Peltola	2026-06-04	2	2000	1997617
-46	WilmerHale	Mary Peltola	2026-06-04	4	1000	1997617
-46	WilmerHale	Mary Peltola	2026-06-04	5	1000	1997617
-46	WilmerHale	Mary Peltola	2026-06-05	3	2000	1997617
-47	New York Cancer & Blood	Nick Langworthy	2025-02-25	1	1041	1885807
-47	New York Cancer & Blood	Nick Langworthy	2025-02-25	2	1041	1885807
-47	New York Cancer & Blood	Nick Langworthy	2025-02-25	3	1000	1885807
-47	New York Cancer & Blood	Nick Langworthy	2025-02-25	4	1000	1885807
-47	New York Cancer & Blood	Nick Langworthy	2025-02-25	5	1000	1885807
-47	New York Cancer & Blood	Nick Langworthy	2025-02-25	6	1000	1885807
-47	New York Cancer & Blood	Nick Langworthy	2025-02-25	7	1000	1885807
-47	New York Cancer & Blood	Nick Langworthy	2025-02-25	8	1000	1885807
-47	New York Cancer & Blood	Nick Langworthy	2025-02-25	9	1000	1885807
-47	New York Cancer & Blood	Nick Langworthy	2025-02-25	10	1000	1885807
-47	New York Cancer & Blood	Nick Langworthy	2025-02-25	11	1000	1885807
-47	New York Cancer & Blood	Nick Langworthy	2025-02-25	12	1000	1885807
-47	New York Cancer & Blood	Nick Langworthy	2025-02-25	13	1000	1885807
-47	New York Cancer & Blood	Nick Langworthy	2025-02-25	14	1000	1885807
-47	New York Cancer & Blood	Nick Langworthy	2025-02-25	15	1000	1885807
-47	New York Cancer & Blood	Nick Langworthy	2025-02-25	16	1000	1885807
-47	New York Cancer & Blood	Nick Langworthy	2025-02-26	17	1000	1885807
-47	New York Cancer & Blood	Nick Langworthy	2025-02-26	18	1000	1885807
-47	New York Cancer & Blood	Nick Langworthy	2025-02-26	19	1000	1885807
-48	New York Cancer & Blood	Bill Cassidy	2025-03-13	1	3500	1904264
-48	New York Cancer & Blood	Bill Cassidy	2025-03-13	2	3500	1904264
-48	New York Cancer & Blood	Bill Cassidy	2025-03-13	3	1000	1904264
-48	New York Cancer & Blood	Bill Cassidy	2025-03-13	4	1000	1904264
-48	New York Cancer & Blood	Bill Cassidy	2025-03-13	5	1000	1904264
-48	New York Cancer & Blood	Bill Cassidy	2025-03-13	6	1000	1904264
-48	New York Cancer & Blood	Bill Cassidy	2025-03-13	7	1000	1904264
-48	New York Cancer & Blood	Bill Cassidy	2025-03-13	8	1000	1904264
-48	New York Cancer & Blood	Bill Cassidy	2025-03-13	9	1000	1904264
-48	New York Cancer & Blood	Bill Cassidy	2025-03-13	10	1000	1904264
-48	New York Cancer & Blood	Bill Cassidy	2025-03-13	11	1000	1904264
-48	New York Cancer & Blood	Bill Cassidy	2025-03-13	12	1000	1904264
-48	New York Cancer & Blood	Bill Cassidy	2025-03-13	13	1000	1904264
-48	New York Cancer & Blood	Bill Cassidy	2025-03-13	14	1000	1904264
-48	New York Cancer & Blood	Bill Cassidy	2025-03-13	15	1000	1904264
-48	New York Cancer & Blood	Bill Cassidy	2025-03-13	16	1000	1904264
-48	New York Cancer & Blood	Bill Cassidy	2025-03-13	17	1000	1904264
-48	New York Cancer & Blood	Bill Cassidy	2025-03-13	18	1000	1904264
-48	New York Cancer & Blood	Bill Cassidy	2025-03-13	19	1000	1904264
-48	New York Cancer & Blood	Bill Cassidy	2025-03-13	20	1000	1904264
-48	New York Cancer & Blood	Bill Cassidy	2025-03-13	21	1000	1904264
-48	New York Cancer & Blood	Bill Cassidy	2025-03-14	22	1000	1904264
-49	New York Cancer & Blood	Greg Murphy	2025-04-10	1	3500	1902255
-49	New York Cancer & Blood	Greg Murphy	2025-04-10	2	1000	1902255
-49	New York Cancer & Blood	Greg Murphy	2025-04-10	3	1000	1902255
-49	New York Cancer & Blood	Greg Murphy	2025-04-10	4	1000	1902255
-49	New York Cancer & Blood	Greg Murphy	2025-04-10	5	1000	1902255
-49	New York Cancer & Blood	Greg Murphy	2025-04-10	6	1000	1902255
-49	New York Cancer & Blood	Greg Murphy	2025-04-10	7	1000	1902255
-49	New York Cancer & Blood	Greg Murphy	2025-04-10	8	1000	1902255
-49	New York Cancer & Blood	Greg Murphy	2025-04-10	9	1000	1902255
-49	New York Cancer & Blood	Greg Murphy	2025-04-10	10	1000	1902255
-49	New York Cancer & Blood	Greg Murphy	2025-04-10	11	1000	1902255
-49	New York Cancer & Blood	Greg Murphy	2025-04-10	12	1000	1902255
-49	New York Cancer & Blood	Greg Murphy	2025-04-10	13	1000	1902255
-49	New York Cancer & Blood	Greg Murphy	2025-04-10	14	1000	1902255
-49	New York Cancer & Blood	Greg Murphy	2025-04-10	15	1000	1902255
-49	New York Cancer & Blood	Greg Murphy	2025-04-10	16	1000	1902255
-49	New York Cancer & Blood	Greg Murphy	2025-04-10	17	1000	1902255
-50	New York Cancer & Blood	Brett Guthrie	2025-06-30	1	5000	1921633
-50	New York Cancer & Blood	Brett Guthrie	2025-06-30	2	2000	1921633
-50	New York Cancer & Blood	Brett Guthrie	2025-06-30	3	1000	1921633
-50	New York Cancer & Blood	Brett Guthrie	2025-06-30	4	1000	1921633
-50	New York Cancer & Blood	Brett Guthrie	2025-06-30	5	1000	1921633
-50	New York Cancer & Blood	Brett Guthrie	2025-06-30	6	1000	1921633
-50	New York Cancer & Blood	Brett Guthrie	2025-06-30	7	1000	1921633
-50	New York Cancer & Blood	Brett Guthrie	2025-06-30	8	1000	1921633
-50	New York Cancer & Blood	Brett Guthrie	2025-06-30	9	1000	1921633
-50	New York Cancer & Blood	Brett Guthrie	2025-06-30	10	1000	1921633
-50	New York Cancer & Blood	Brett Guthrie	2025-06-30	11	1000	1921633
-50	New York Cancer & Blood	Brett Guthrie	2025-06-30	12	1000	1921633
-50	New York Cancer & Blood	Brett Guthrie	2025-06-30	13	1000	1921633
-50	New York Cancer & Blood	Brett Guthrie	2025-06-30	14	1000	1921633
-50	New York Cancer & Blood	Brett Guthrie	2025-06-30	15	1000	1921633
-50	New York Cancer & Blood	Brett Guthrie	2025-06-30	16	1000	1921633
-50	New York Cancer & Blood	Brett Guthrie	2025-06-30	17	1000	1921633
-51	New York Cancer & Blood	Brett Guthrie	2025-07-07	2	1000	1921633
-51	New York Cancer & Blood	Brett Guthrie	2025-07-09	1	1500	1921633
-51	New York Cancer & Blood	Brett Guthrie	2025-07-09	3	1000	1921633
-51	New York Cancer & Blood	Brett Guthrie	2025-07-09	4	1000	1921633
-51	New York Cancer & Blood	Brett Guthrie	2025-07-09	5	1000	1921633
-51	New York Cancer & Blood	Brett Guthrie	2025-07-09	6	1000	1921633
-52	New York Cancer & Blood	Mariannette Miller-Meeks	2025-10-08	1	1041	1943871
-52	New York Cancer & Blood	Mariannette Miller-Meeks	2025-10-08	2	1041	1943871
-52	New York Cancer & Blood	Mariannette Miller-Meeks	2025-10-08	3	1000	1943871
-52	New York Cancer & Blood	Mariannette Miller-Meeks	2025-10-08	4	1000	1943871
-52	New York Cancer & Blood	Mariannette Miller-Meeks	2025-10-08	5	1000	1943871
-52	New York Cancer & Blood	Mariannette Miller-Meeks	2025-10-08	6	1000	1943871
-52	New York Cancer & Blood	Mariannette Miller-Meeks	2025-10-08	7	1000	1943871
-52	New York Cancer & Blood	Mariannette Miller-Meeks	2025-10-08	8	1000	1943871
-52	New York Cancer & Blood	Mariannette Miller-Meeks	2025-10-08	9	1000	1943871
-52	New York Cancer & Blood	Mariannette Miller-Meeks	2025-10-08	10	1000	1943871
-52	New York Cancer & Blood	Mariannette Miller-Meeks	2025-10-08	11	1000	1943871
-52	New York Cancer & Blood	Mariannette Miller-Meeks	2025-10-08	12	1000	1943871
-52	New York Cancer & Blood	Mariannette Miller-Meeks	2025-10-08	13	1000	1943871
-53	New York Cancer & Blood	John Barrasso	2025-11-10	1	5000	1941826
-53	New York Cancer & Blood	John Barrasso	2025-11-10	2	3500	1941826
-53	New York Cancer & Blood	John Barrasso	2025-11-10	3	1000	1941826
-53	New York Cancer & Blood	John Barrasso	2025-11-10	4	1000	1941826
-53	New York Cancer & Blood	John Barrasso	2025-11-10	5	1000	1941826
-53	New York Cancer & Blood	John Barrasso	2025-11-10	6	1000	1941826
-53	New York Cancer & Blood	John Barrasso	2025-11-10	7	1000	1941826
-53	New York Cancer & Blood	John Barrasso	2025-11-10	8	1000	1941826
-53	New York Cancer & Blood	John Barrasso	2025-11-10	9	1000	1941826
-53	New York Cancer & Blood	John Barrasso	2025-11-10	10	1000	1941826
-53	New York Cancer & Blood	John Barrasso	2025-11-10	11	1000	1941826
-53	New York Cancer & Blood	John Barrasso	2025-11-10	12	1000	1941826
-53	New York Cancer & Blood	John Barrasso	2025-11-10	13	1000	1941826
-53	New York Cancer & Blood	John Barrasso	2025-11-10	14	1000	1941826
-53	New York Cancer & Blood	John Barrasso	2025-11-10	15	1000	1941826
-53	New York Cancer & Blood	John Barrasso	2025-11-10	16	1000	1941826
-53	New York Cancer & Blood	John Barrasso	2025-11-10	17	1000	1941826
-54	New York Cancer & Blood	Greg Murphy	2026-02-05	1	3500	1948185
-54	New York Cancer & Blood	Greg Murphy	2026-02-05	2	1000	1948185
-54	New York Cancer & Blood	Greg Murphy	2026-02-05	3	1000	1948185
-54	New York Cancer & Blood	Greg Murphy	2026-02-05	4	1000	1948185
-54	New York Cancer & Blood	Greg Murphy	2026-02-05	5	1000	1948185
-54	New York Cancer & Blood	Greg Murphy	2026-02-05	6	1000	1948185
-54	New York Cancer & Blood	Greg Murphy	2026-02-05	7	1000	1948185
-54	New York Cancer & Blood	Greg Murphy	2026-02-05	8	1000	1948185
-54	New York Cancer & Blood	Greg Murphy	2026-02-05	9	1000	1948185
-55	New York Cancer & Blood	Greg Murphy	2026-02-12	1	7000	2012984
-55	New York Cancer & Blood	Greg Murphy	2026-02-12	2	1500	2012984
-55	New York Cancer & Blood	Greg Murphy	2026-02-12	3	1500	2012984
-55	New York Cancer & Blood	Greg Murphy	2026-02-12	4	1500	2012984
-55	New York Cancer & Blood	Greg Murphy	2026-02-12	5	1500	2012984
-55	New York Cancer & Blood	Greg Murphy	2026-02-12	6	1000	2012984
-55	New York Cancer & Blood	Greg Murphy	2026-02-12	7	1000	2012984
-55	New York Cancer & Blood	Greg Murphy	2026-02-12	8	1000	2012984
-55	New York Cancer & Blood	Greg Murphy	2026-02-12	9	1000	2012984
-55	New York Cancer & Blood	Greg Murphy	2026-02-13	10	1000	2012984
-55	New York Cancer & Blood	Greg Murphy	2026-02-13	11	1000	2012984
-56	New York Cancer & Blood	Tom Suozzi	2026-03-10	1	2500	1964574
-56	New York Cancer & Blood	Tom Suozzi	2026-03-10	2	1000	1964574
-56	New York Cancer & Blood	Tom Suozzi	2026-03-10	3	2000	1964574
-56	New York Cancer & Blood	Tom Suozzi	2026-03-10	4	1000	1964574
-56	New York Cancer & Blood	Tom Suozzi	2026-03-10	5	1000	1964574
-56	New York Cancer & Blood	Tom Suozzi	2026-03-10	6	1000	1964574
-56	New York Cancer & Blood	Tom Suozzi	2026-03-10	7	1000	1964574
-56	New York Cancer & Blood	Tom Suozzi	2026-03-10	8	1000	1964574
-56	New York Cancer & Blood	Tom Suozzi	2026-03-10	9	1000	1964574
-56	New York Cancer & Blood	Tom Suozzi	2026-03-10	10	1000	1964574
-56	New York Cancer & Blood	Tom Suozzi	2026-03-10	11	1000	1964574
-56	New York Cancer & Blood	Tom Suozzi	2026-03-10	12	1000	1964574
-56	New York Cancer & Blood	Tom Suozzi	2026-03-10	13	1000	1964574
-56	New York Cancer & Blood	Tom Suozzi	2026-03-10	14	1000	1964574
-56	New York Cancer & Blood	Tom Suozzi	2026-03-10	15	1000	1964574
-56	New York Cancer & Blood	Tom Suozzi	2026-03-10	16	1000	1964574
-56	New York Cancer & Blood	Tom Suozzi	2026-03-10	17	1000	1964574
-56	New York Cancer & Blood	Tom Suozzi	2026-03-10	18	1000	1964574
-56	New York Cancer & Blood	Tom Suozzi	2026-03-10	19	1000	1964574
-56	New York Cancer & Blood	Tom Suozzi	2026-03-10	20	1000	1964574
-56	New York Cancer & Blood	Tom Suozzi	2026-03-10	21	1000	1964574
-56	New York Cancer & Blood	Tom Suozzi	2026-03-11	2	1500	1964574
-56	New York Cancer & Blood	Tom Suozzi	2026-03-11	22	1000	1964574
-57	New York Cancer & Blood	Nick LaLota	2026-03-25	1	7000	2015344
-57	New York Cancer & Blood	Nick LaLota	2026-03-25	3	1000	2015344
-57	New York Cancer & Blood	Nick LaLota	2026-03-25	4	1000	2015344
-57	New York Cancer & Blood	Nick LaLota	2026-03-25	5	1000	2015344
-57	New York Cancer & Blood	Nick LaLota	2026-03-25	6	1000	2015344
-57	New York Cancer & Blood	Nick LaLota	2026-03-25	7	1000	2015344
-57	New York Cancer & Blood	Nick LaLota	2026-03-25	8	1000	2015344
-57	New York Cancer & Blood	Nick LaLota	2026-03-25	9	1000	2015344
-57	New York Cancer & Blood	Nick LaLota	2026-03-25	10	1000	2015344
-57	New York Cancer & Blood	Nick LaLota	2026-03-26	2	1041	2015344
-58	New York Cancer & Blood	Nick LaLota	2026-03-31	1	1041	2015344
-58	New York Cancer & Blood	Nick LaLota	2026-03-31	2	1000	2015344
-58	New York Cancer & Blood	Nick LaLota	2026-03-31	3	1000	2015344
-58	New York Cancer & Blood	Nick LaLota	2026-03-31	4	1000	2015344
-58	New York Cancer & Blood	Nick LaLota	2026-03-31	5	1000	2015344
-58	New York Cancer & Blood	Nick LaLota	2026-03-31	6	1000	2015344
-59	New York Cancer & Blood	Team Morrisey (joint fund)	2026-04-24	1	5208	1988673
-59	New York Cancer & Blood	Team Morrisey (joint fund)	2026-04-24	2	2500	1988673
-59	New York Cancer & Blood	Team Morrisey (joint fund)	2026-04-24	3	1000	1988673
-59	New York Cancer & Blood	Team Morrisey (joint fund)	2026-04-24	4	1000	1988673
-59	New York Cancer & Blood	Team Morrisey (joint fund)	2026-04-24	5	1000	1988673
-59	New York Cancer & Blood	Team Morrisey (joint fund)	2026-04-24	6	1000	1988673
-59	New York Cancer & Blood	Team Morrisey (joint fund)	2026-04-24	7	1000	1988673
-60	New York Cancer & Blood	Team Morrisey (joint fund)	2026-06-30	1	2000	1988673
-60	New York Cancer & Blood	Team Morrisey (joint fund)	2026-06-30	2	1500	1988673
-60	New York Cancer & Blood	Team Morrisey (joint fund)	2026-06-30	3	1041	1988673
-60	New York Cancer & Blood	Team Morrisey (joint fund)	2026-06-30	4	1000	1988673
-60	New York Cancer & Blood	Team Morrisey (joint fund)	2026-06-30	5	1000	1988673
-60	New York Cancer & Blood	Team Morrisey (joint fund)	2026-06-30	6	1000	1988673
-60	New York Cancer & Blood	Team Morrisey (joint fund)	2026-06-30	7	1000	1988673
-60	New York Cancer & Blood	Team Morrisey (joint fund)	2026-06-30	8	1000	1988673
-60	New York Cancer & Blood	Team Morrisey (joint fund)	2026-06-30	9	1000	1988673
-60	New York Cancer & Blood	Team Morrisey (joint fund)	2026-06-30	10	1000	1988673
-60	New York Cancer & Blood	Team Morrisey (joint fund)	2026-06-30	11	1000	1988673
-61	New York Cancer & Blood	Brett Guthrie	2026-07-07	1	2500	2024138
-61	New York Cancer & Blood	Brett Guthrie	2026-07-07	2	1041	2024138
-61	New York Cancer & Blood	Brett Guthrie	2026-07-07	3	1000	2024138
-61	New York Cancer & Blood	Brett Guthrie	2026-07-07	4	1000	2024138
-61	New York Cancer & Blood	Brett Guthrie	2026-07-07	5	1000	2024138
-61	New York Cancer & Blood	Brett Guthrie	2026-07-07	6	1000	2024138
-61	New York Cancer & Blood	Brett Guthrie	2026-07-07	7	1000	2024138
-61	New York Cancer & Blood	Brett Guthrie	2026-07-07	8	1000	2024138
-61	New York Cancer & Blood	Brett Guthrie	2026-07-07	9	1000	2024138
-61	New York Cancer & Blood	Brett Guthrie	2026-07-07	10	1000	2024138
-61	New York Cancer & Blood	Brett Guthrie	2026-07-07	11	1000	2024138
-61	New York Cancer & Blood	Brett Guthrie	2026-07-07	12	1000	2024138
-62	New York Cancer & Blood	Brett Guthrie	2026-07-15	1	1041	2024138
-62	New York Cancer & Blood	Brett Guthrie	2026-07-15	2	1041	2024138
-62	New York Cancer & Blood	Brett Guthrie	2026-07-15	3	1000	2024138
-62	New York Cancer & Blood	Brett Guthrie	2026-07-15	4	1000	2024138
-62	New York Cancer & Blood	Brett Guthrie	2026-07-16	5	1000	2024138
-63	New York Cancer & Blood	Nick LaLota	2026-09-21	1	1000	2016846
-63	New York Cancer & Blood	Nick LaLota	2026-09-21	2	1000	2016846
-63	New York Cancer & Blood	Nick LaLota	2026-09-21	3	1000	2016846
-63	New York Cancer & Blood	Nick LaLota	2026-09-21	4	1000	2016846
-63	New York Cancer & Blood	Nick LaLota	2026-09-21	5	1000	2016846
-63	New York Cancer & Blood	Nick LaLota	2026-09-21	6	1000	2016846
-63	New York Cancer & Blood	Nick LaLota	2026-09-21	7	1000	2016846
-63	New York Cancer & Blood	Nick LaLota	2026-09-21	8	1000	2016846
-63	New York Cancer & Blood	Nick LaLota	2026-09-21	9	1000	2016846
-63	New York Cancer & Blood	Nick LaLota	2026-09-21	10	1000	2016846
-63	New York Cancer & Blood	Nick LaLota	2026-09-21	11	1000	2016846
-63	New York Cancer & Blood	Nick LaLota	2026-09-21	12	1000	2016846
-63	New York Cancer & Blood	Nick LaLota	2026-09-21	13	1000	2016846
-63	New York Cancer & Blood	Nick LaLota	2026-09-21	14	1000	2016846
-63	New York Cancer & Blood	Nick LaLota	2026-09-21	15	1000	2016846
-63	New York Cancer & Blood	Nick LaLota	2026-09-21	16	1000	2016846
-64	New York Cancer & Blood	Tom Suozzi	2026-10-19	1	1500	2057201
-64	New York Cancer & Blood	Tom Suozzi	2026-10-19	2	1000	2057201
-64	New York Cancer & Blood	Tom Suozzi	2026-10-19	3	1000	2057201
-64	New York Cancer & Blood	Tom Suozzi	2026-10-19	4	1000	2057201
-64	New York Cancer & Blood	Tom Suozzi	2026-10-19	5	1000	2057201
-64	New York Cancer & Blood	Tom Suozzi	2026-10-19	6	1000	2057201
-64	New York Cancer & Blood	Tom Suozzi	2026-10-19	7	1000	2057201
-64	New York Cancer & Blood	Tom Suozzi	2026-10-19	8	1000	2057201
-64	New York Cancer & Blood	Tom Suozzi	2026-10-19	9	1000	2057201
-64	New York Cancer & Blood	Tom Suozzi	2026-10-19	10	1000	2057201
-64	New York Cancer & Blood	Tom Suozzi	2026-10-19	11	1000	2057201
-65	Apollo	Virginia Foxx	2025-04-08	1	3300	1900772
-65	Apollo	Virginia Foxx	2025-04-09	2	3300	1900772
-65	Apollo	Virginia Foxx	2025-04-09	3	3300	1900772
-65	Apollo	Virginia Foxx	2025-04-09	4	3300	1900772
-65	Apollo	Virginia Foxx	2025-04-09	5	3300	1900772
-65	Apollo	Virginia Foxx	2025-04-09	6	3300	1900772
-65	Apollo	Virginia Foxx	2025-04-09	8	1500	1900772
-65	Apollo	Virginia Foxx	2025-04-10	7	3300	1900772
-65	Apollo	Virginia Foxx	2025-04-10	9	1000	1900772
-66	Apollo	Bill Hagerty	2025-04-23	2	4000	1902739
-66	Apollo	Bill Hagerty	2025-04-23	3	2500	1902739
-66	Apollo	Bill Hagerty	2025-04-24	1	4500	1902739
-66	Apollo	Bill Hagerty	2025-04-24	5	1200	1902739
-66	Apollo	Bill Hagerty	2025-04-24	5	1200	1902739
-66	Apollo	Bill Hagerty	2025-04-24	6	1500	1902739
-66	Apollo	Bill Hagerty	2025-04-24	7	1000	1902739
-66	Apollo	Bill Hagerty	2025-04-25	4	2500	1902739
-67	Apollo	Mark Warner	2025-04-28	5	3000	1902438
-67	Apollo	Mark Warner	2025-04-29	1	3500	1902438
-67	Apollo	Mark Warner	2025-04-29	2	3500	1902438
-67	Apollo	Mark Warner	2025-04-29	3	3500	1902438
-67	Apollo	Mark Warner	2025-04-29	4	3500	1902438
-68	Apollo	Bill Cassidy	2025-06-04	3	2500	1903022
-68	Apollo	Bill Cassidy	2025-06-04	6	1000	1903022
-68	Apollo	Bill Cassidy	2025-06-05	2	3000	1903022
-68	Apollo	Bill Cassidy	2025-06-05	4	2500	1903022
-68	Apollo	Bill Cassidy	2025-06-05	5	2500	1903022
-68	Apollo	Bill Cassidy	2025-06-06	1	3500	1903022
-69	Apollo	Bill Cassidy	2025-06-16	1	2500	1903022
-69	Apollo	Bill Cassidy	2025-06-17	2	2500	1903022
-69	Apollo	Bill Cassidy	2025-06-17	3	2500	1903022
-69	Apollo	Bill Cassidy	2025-06-17	4	2500	1903022
-69	Apollo	Bill Cassidy	2025-06-18	5	2500	1903022
-70	Apollo	John Cornyn	2025-06-17	1	7000	1903056
-70	Apollo	John Cornyn	2025-06-17	3	1769	1903060
-70	Apollo	John Cornyn	2025-06-17	4	1300	1903060
-70	Apollo	John Cornyn	2025-06-17	5	1000	1903060
-70	Apollo	John Cornyn	2025-06-19	2	5000	1903060
-71	Apollo	Chris Coons	2025-08-05	1	2000	1920194
-71	Apollo	Chris Coons	2025-08-05	1	1000	1920194
-71	Apollo	Chris Coons	2025-08-05	4	2000	1920194
-71	Apollo	Chris Coons	2025-08-05	5	1500	1920194
-71	Apollo	Chris Coons	2025-08-05	6	1000	1920194
-71	Apollo	Chris Coons	2025-08-06	3	2500	1920194
-71	Apollo	Chris Coons	2025-08-07	2	3000	1920194
-72	Apollo	Dan Sullivan	2026-07-07	1	5500	2015053
-72	Apollo	Dan Sullivan	2026-07-07	4	3200	2015053
-72	Apollo	Dan Sullivan	2026-07-07	5	2500	2015053
-72	Apollo	Dan Sullivan	2026-07-07	6	1500	2015053
-72	Apollo	Dan Sullivan	2026-07-07	7	1500	2015053
-72	Apollo	Dan Sullivan	2026-07-08	2	3500	2015053
-72	Apollo	Dan Sullivan	2026-07-09	3	3500	2015053
-73	Apollo	John Barrasso	2026-07-12	6	1500	2021386
-73	Apollo	John Barrasso	2026-07-13	1	3500	2021386
-73	Apollo	John Barrasso	2026-07-13	1	3500	2021386
-73	Apollo	John Barrasso	2026-07-13	2	3500	2021386
-73	Apollo	John Barrasso	2026-07-13	2	500	2021386
-73	Apollo	John Barrasso	2026-07-13	5	3000	2021386
-73	Apollo	John Barrasso	2026-07-14	3	3500	2021386
-73	Apollo	John Barrasso	2026-07-14	4	3500	2021386
-74	Apollo	John Thune	2026-07-28	2	3500	2026058
-74	Apollo	John Thune	2026-07-28	3	3500	2026058
-74	Apollo	John Thune	2026-07-28	4	2000	2026058
-74	Apollo	John Thune	2026-07-29	1	7000	2026058
-74	Apollo	John Thune	2026-07-29	5	1000	2026058
-75	BGR Group	Andy Kim	2025-03-12	1	2000	1887354
-75	BGR Group	Andy Kim	2025-03-13	2	1000	1887354
-75	BGR Group	Andy Kim	2025-03-13	3	1000	1887354
-75	BGR Group	Andy Kim	2025-03-13	4	1000	1887354
-75	BGR Group	Andy Kim	2025-03-13	5	1000	1887354
-76	BGR Group	Ashley Moody	2025-05-07	2	1500	1902747
-76	BGR Group	Ashley Moody	2025-05-08	1	3500	1902747
-76	BGR Group	Ashley Moody	2025-05-08	3	1000	1902747
-76	BGR Group	Ashley Moody	2025-05-08	4	1000	1902747
-76	BGR Group	Ashley Moody	2025-05-08	5	1000	1902747
-77	BGR Group	Ted Cruz	2026-02-23	1	5000	1965810
-77	BGR Group	Ted Cruz	2026-02-23	2	5000	1965810
-77	BGR Group	Ted Cruz	2026-02-23	3	5000	1965810
-77	BGR Group	Ted Cruz	2026-02-23	6	1000	1965810
-77	BGR Group	Ted Cruz	2026-02-23	7	1000	1965810
-77	BGR Group	Ted Cruz	2026-02-25	4	5000	1965810
-77	BGR Group	Ted Cruz	2026-02-25	5	2500	1965784
-78	BGR Group	Bill Cassidy	2026-03-02	1	6000	1962492
-78	BGR Group	Bill Cassidy	2026-03-02	3	1000	1962492
-78	BGR Group	Bill Cassidy	2026-03-02	4	1000	1962492
-78	BGR Group	Bill Cassidy	2026-03-03	2	2500	1962492
-78	BGR Group	Bill Cassidy	2026-03-03	5	1000	1962492
-79	BGR Group	James Talarico	2026-03-17	3	1000	2011132
-79	BGR Group	James Talarico	2026-03-18	1	3500	2011132
-79	BGR Group	James Talarico	2026-03-19	2	2500	2011132
-79	BGR Group	James Talarico	2026-03-19	4	1000	2011132
-79	BGR Group	James Talarico	2026-03-19	5	1000	2011132
-80	BGR Group	Kevin Hern	2026-03-17	2	1000	2024461
-80	BGR Group	Kevin Hern	2026-03-17	3	1000	2024461
-80	BGR Group	Kevin Hern	2026-03-18	1	2000	2024461
-80	BGR Group	Kevin Hern	2026-03-18	4	1000	2024461
-80	BGR Group	Kevin Hern	2026-03-18	5	1000	2024461
-81	BGR Group	Chris Pappas	2026-05-19	1	1000	2001226
-81	BGR Group	Chris Pappas	2026-05-19	2	1000	2001226
-81	BGR Group	Chris Pappas	2026-05-19	3	1000	2001226
-81	BGR Group	Chris Pappas	2026-05-19	4	1000	2001226
-81	BGR Group	Chris Pappas	2026-05-20	5	1000	2001226
-81	BGR Group	Chris Pappas	2026-05-20	6	1000	2001226
-81	BGR Group	Chris Pappas	2026-05-20	7	1000	2001226
-82	BGR Group	Dan Sullivan	2026-07-13	3	1000	2015053
-82	BGR Group	Dan Sullivan	2026-07-14	1	3500	2015053
-82	BGR Group	Dan Sullivan	2026-07-14	2	2000	2015053
-82	BGR Group	Dan Sullivan	2026-07-14	4	1000	2015053
-82	BGR Group	Dan Sullivan	2026-07-14	5	1000	2015053
-83	BGR Group	Hakeem Jeffries	2026-07-13	5	2500	2057847
-83	BGR Group	Hakeem Jeffries	2026-07-13	6	1000	2057847
-83	BGR Group	Hakeem Jeffries	2026-07-14	1	3500	2057847
-83	BGR Group	Hakeem Jeffries	2026-07-14	7	1000	2057847
-83	BGR Group	Hakeem Jeffries	2026-07-14	8	1000	2057847
-83	BGR Group	Hakeem Jeffries	2026-07-15	2	3500	2057847
-83	BGR Group	Hakeem Jeffries	2026-07-15	3	3500	2057847
-83	BGR Group	Hakeem Jeffries	2026-07-15	4	3500	2057847
-83	BGR Group	Hakeem Jeffries	2026-07-15	9	1000	2057847
-84	Miller Strategies	Ted Cruz	2025-06-16	1	2500	1902725
-84	Miller Strategies	Ted Cruz	2025-06-16	2	2500	1902725
-84	Miller Strategies	Ted Cruz	2025-06-16	3	2500	1902725
-84	Miller Strategies	Ted Cruz	2025-06-16	4	1500	1902725
-84	Miller Strategies	Ted Cruz	2025-06-16	5	1000	1902725
-85	Miller Strategies	Ashley Moody	2025-09-24	1	5000	1920236
-85	Miller Strategies	Ashley Moody	2025-09-24	2	2000	1920236
-85	Miller Strategies	Ashley Moody	2025-09-24	3	1000	1920236
-85	Miller Strategies	Ashley Moody	2025-09-24	4	1000	1920236
-85	Miller Strategies	Ashley Moody	2025-09-24	5	1000	1920236
-85	Miller Strategies	Ashley Moody	2025-09-24	6	1000	1920236
-85	Miller Strategies	Ashley Moody	2025-09-25	7	1000	1920236
-86	Miller Strategies	Michael Whatley	2025-09-30	1	3500	1940675
-86	Miller Strategies	Michael Whatley	2025-09-30	1	3500	1940675
-86	Miller Strategies	Michael Whatley	2025-09-30	2	3500	1921308
-86	Miller Strategies	Michael Whatley	2025-09-30	3	3500	1921308
-86	Miller Strategies	Michael Whatley	2025-09-30	4	3500	1921308
-86	Miller Strategies	Michael Whatley	2025-09-30	5	3500	1921308
-86	Miller Strategies	Michael Whatley	2025-09-30	6	3500	1921308
-86	Miller Strategies	Michael Whatley	2025-09-30	7	2500	1921308
-86	Miller Strategies	Michael Whatley	2025-09-30	8	2500	1921308
-86	Miller Strategies	Michael Whatley	2025-09-30	9	2500	1921308
-87	Miller Strategies	Tim Sheehy	2025-10-20	3	1000	1971413
-87	Miller Strategies	Tim Sheehy	2025-10-20	4	1000	1971413
-87	Miller Strategies	Tim Sheehy	2025-10-20	5	1000	1971413
-87	Miller Strategies	Tim Sheehy	2025-10-20	6	1000	1971413
-87	Miller Strategies	Tim Sheehy	2025-10-20	7	1000	1971413
-87	Miller Strategies	Tim Sheehy	2025-10-21	1	2500	1971413
-87	Miller Strategies	Tim Sheehy	2025-10-22	2	2500	1971413
-88	Miller Strategies	Battleground PA (joint fund)	2026-04-13	2	14000	1994331
-88	Miller Strategies	Battleground PA (joint fund)	2026-04-13	3	14000	1994331
-88	Miller Strategies	Battleground PA (joint fund)	2026-04-13	4	14000	1994331
-88	Miller Strategies	Battleground PA (joint fund)	2026-04-14	1	34900	1994331
-88	Miller Strategies	Battleground PA (joint fund)	2026-04-14	5	14000	1994331
-88	Miller Strategies	Battleground PA (joint fund)	2026-04-14	6	14000	1994331
-88	Miller Strategies	Battleground PA (joint fund)	2026-04-14	7	14000	1994331
-88	Miller Strategies	Battleground PA (joint fund)	2026-04-14	8	14000	1994331
-89	Miller Strategies	Jim Jordan	2026-04-28	1	5000	2005521
-89	Miller Strategies	Jim Jordan	2026-04-28	2	3500	2005521
-89	Miller Strategies	Jim Jordan	2026-04-28	4	1000	2005521
-89	Miller Strategies	Jim Jordan	2026-04-28	5	1000	2005521
-89	Miller Strategies	Jim Jordan	2026-04-29	3	2000	2005521
-90	Miller Strategies	Julia Letlow	2026-06-08	2	3500	2027148
-90	Miller Strategies	Julia Letlow	2026-06-09	3	3500	2027148
-90	Miller Strategies	Julia Letlow	2026-06-09	4	3500	2027148
-90	Miller Strategies	Julia Letlow	2026-06-09	5	1000	2027148
-90	Miller Strategies	Julia Letlow	2026-06-09	6	1000	2027148
-90	Miller Strategies	Julia Letlow	2026-06-09	7	1000	2027148
-90	Miller Strategies	Julia Letlow	2026-06-10	1	1500	2027148
-90	Miller Strategies	Julia Letlow	2026-06-10	1	3500	2027148
-91	Miller Strategies	Virginia Foxx	2026-10-19	1	3500	2055657
-91	Miller Strategies	Virginia Foxx	2026-10-19	2	2000	2055657
-91	Miller Strategies	Virginia Foxx	2026-10-19	3	1000	2055657
-91	Miller Strategies	Virginia Foxx	2026-10-19	4	1000	2055657
-91	Miller Strategies	Virginia Foxx	2026-10-21	5	1000	2055657
-92	Blackstone	Ritchie Torres	2025-03-19	1	7000	1886767
-92	Blackstone	Ritchie Torres	2025-03-19	2	7000	1886767
-92	Blackstone	Ritchie Torres	2025-03-19	3	7000	1886767
-92	Blackstone	Ritchie Torres	2025-03-19	4	3500	1886767
-92	Blackstone	Ritchie Torres	2025-03-19	6	1000	1886767
-92	Blackstone	Ritchie Torres	2025-03-21	5	3500	1886767
-93	Blackstone	Bill Cassidy	2025-03-24	3	3500	1909499
-93	Blackstone	Bill Cassidy	2025-03-25	1	7000	1909499
-93	Blackstone	Bill Cassidy	2025-03-25	2	5000	1909499
-93	Blackstone	Bill Cassidy	2025-03-25	4	3500	1909499
-93	Blackstone	Bill Cassidy	2025-03-25	5	3500	1909499
-94	Blackstone	John Cornyn	2025-03-24	4	3500	1886762
-94	Blackstone	John Cornyn	2025-03-24	7	1500	1886762
-94	Blackstone	John Cornyn	2025-03-25	1	7000	1886762
-94	Blackstone	John Cornyn	2025-03-25	2	5400	1886762
-94	Blackstone	John Cornyn	2025-03-25	3	3600	1886762
-94	Blackstone	John Cornyn	2025-03-25	5	3500	1886762
-94	Blackstone	John Cornyn	2025-03-25	6	3500	1886762
-95	Blackstone	Ritchie Torres	2025-03-31	1	7000	1886767
-95	Blackstone	Ritchie Torres	2025-04-01	2	7000	1900769
-95	Blackstone	Ritchie Torres	2025-04-01	3	3500	1900769
-95	Blackstone	Ritchie Torres	2025-04-01	4	3500	1900769
-95	Blackstone	Ritchie Torres	2025-04-02	5	3500	1900769
-96	Blackstone	Susan Collins	2025-05-13	1	12000	1907893
-96	Blackstone	Susan Collins	2025-05-13	2	7000	1907893
-96	Blackstone	Susan Collins	2025-05-13	5	3500	1907893
-96	Blackstone	Susan Collins	2025-05-14	3	7000	1907893
-96	Blackstone	Susan Collins	2025-05-14	4	7000	1907893
-96	Blackstone	Susan Collins	2025-05-14	6	3500	1907893
-97	Blackstone	Steve Daines	2025-11-21	1	3500	1940076
-97	Blackstone	Steve Daines	2025-11-21	2	3500	1940076
-97	Blackstone	Steve Daines	2025-11-21	3	3500	1940076
-97	Blackstone	Steve Daines	2025-11-21	4	3500	1940076
-97	Blackstone	Steve Daines	2025-11-21	5	3500	1940076
-98	Blackstone	Michael Whatley	2026-03-30	1	3500	1965829
-98	Blackstone	Michael Whatley	2026-03-30	2	3500	1965829
-98	Blackstone	Michael Whatley	2026-03-30	6	2500	1965829
-98	Blackstone	Michael Whatley	2026-03-31	3	3500	1965829
-98	Blackstone	Michael Whatley	2026-03-31	4	3500	1965829
-98	Blackstone	Michael Whatley	2026-03-31	5	3500	1965829
-99	Blackstone	Andy Barr	2026-08-18	1	3500	2022819
-99	Blackstone	Andy Barr	2026-08-18	2	3500	2022819
-99	Blackstone	Andy Barr	2026-08-18	3	3500	2022819
-99	Blackstone	Andy Barr	2026-08-18	5	2500	2022819
-99	Blackstone	Andy Barr	2026-08-19	4	2602	2022819
-99	Blackstone	Andy Barr	2026-08-19	6	2500	2022819
-100	Blackstone	David Kustoff	2026-08-18	1	3500	2024040
-100	Blackstone	David Kustoff	2026-08-18	2	3500	2024040
-100	Blackstone	David Kustoff	2026-08-18	3	3500	2024040
-100	Blackstone	David Kustoff	2026-08-18	4	3500	2024040
-100	Blackstone	David Kustoff	2026-08-18	5	3500	2024040
-100	Blackstone	David Kustoff	2026-08-18	6	3500	2024040
-100	Blackstone	David Kustoff	2026-08-18	7	3500	2024040
-100	Blackstone	David Kustoff	2026-08-19	8	3500	2024040
-100	Blackstone	David Kustoff	2026-08-20	9	3500	2024040
-101	Motley Rice	Roy Cooper	2026-05-17	3	3500	1996184
-101	Motley Rice	Roy Cooper	2026-05-18	1	5000	1996184
-101	Motley Rice	Roy Cooper	2026-05-18	2	5000	1996184
-101	Motley Rice	Roy Cooper	2026-05-18	4	3500	1996184
-101	Motley Rice	Roy Cooper	2026-05-18	5	3500	1996184
-101	Motley Rice	Roy Cooper	2026-05-18	6	3500	1996184
-101	Motley Rice	Roy Cooper	2026-05-18	7	3500	1995828
-101	Motley Rice	Roy Cooper	2026-05-18	8	3500	1996184
-101	Motley Rice	Roy Cooper	2026-05-18	9	2500	1996184
-101	Motley Rice	Roy Cooper	2026-05-18	10	2000	1996184
-101	Motley Rice	Roy Cooper	2026-05-18	11	2000	1996184
-101	Motley Rice	Roy Cooper	2026-05-18	12	1000	1996184
-102	Motley Rice	Adam Hamilton	2026-10-11	2	3000	2040157
-102	Motley Rice	Adam Hamilton	2026-10-12	4	1000	2040157
-102	Motley Rice	Adam Hamilton	2026-10-12	5	1000	2040157
-102	Motley Rice	Adam Hamilton	2026-10-13	1	3500	2040157
-102	Motley Rice	Adam Hamilton	2026-10-13	3	2500	2040157
-102	Motley Rice	Adam Hamilton	2026-10-13	6	1000	2040157
-103	Motley Rice	Annie Andrews	2026-10-11	3	3000	2051478
-103	Motley Rice	Annie Andrews	2026-10-11	4	2500	2051478
-103	Motley Rice	Annie Andrews	2026-10-11	6	1000	2051478
-103	Motley Rice	Annie Andrews	2026-10-11	7	1000	2051478
-103	Motley Rice	Annie Andrews	2026-10-12	1	3500	2051478
-103	Motley Rice	Annie Andrews	2026-10-12	8	1000	2051478
-103	Motley Rice	Annie Andrews	2026-10-12	9	1000	2051478
-103	Motley Rice	Annie Andrews	2026-10-13	2	3500	2051478
-103	Motley Rice	Annie Andrews	2026-10-13	5	2000	2051478
-104	Motley Rice	Chris Pappas	2026-10-15	1	3500	2057927
-104	Motley Rice	Chris Pappas	2026-10-15	2	3500	2057927
-104	Motley Rice	Chris Pappas	2026-10-15	3	3500	2057927
-104	Motley Rice	Chris Pappas	2026-10-15	4	3500	2057927
-104	Motley Rice	Chris Pappas	2026-10-15	6	1000	2057927
-104	Motley Rice	Chris Pappas	2026-10-16	5	3500	2057927
-105	Motley Rice	Maine Victory Fund 2026 (joint fund)	2026-10-15	1	3500	2057664
-105	Motley Rice	Maine Victory Fund 2026 (joint fund)	2026-10-15	2	3500	2057664
-105	Motley Rice	Maine Victory Fund 2026 (joint fund)	2026-10-15	3	3500	2057664
-105	Motley Rice	Maine Victory Fund 2026 (joint fund)	2026-10-15	4	3500	2057664
-105	Motley Rice	Maine Victory Fund 2026 (joint fund)	2026-10-15	7	2000	2057664
-105	Motley Rice	Maine Victory Fund 2026 (joint fund)	2026-10-16	5	3500	2057664
-105	Motley Rice	Maine Victory Fund 2026 (joint fund)	2026-10-17	6	3500	2057664
-106	Motley Rice	Mary Peltola	2026-10-15	1	3500	2056222
-106	Motley Rice	Mary Peltola	2026-10-15	2	3500	2056222
-106	Motley Rice	Mary Peltola	2026-10-15	3	3500	2056222
-106	Motley Rice	Mary Peltola	2026-10-15	4	3500	2056222
-106	Motley Rice	Mary Peltola	2026-10-15	6	1000	2056222
-106	Motley Rice	Mary Peltola	2026-10-16	5	3500	2056222
-107	Motley Rice	Sherrod Brown	2026-10-15	1	3500	2058960
-107	Motley Rice	Sherrod Brown	2026-10-15	2	3500	2058960
-107	Motley Rice	Sherrod Brown	2026-10-15	3	3500	2058960
-107	Motley Rice	Sherrod Brown	2026-10-15	4	3500	2058960
-107	Motley Rice	Sherrod Brown	2026-10-15	6	3000	2058960
-107	Motley Rice	Sherrod Brown	2026-10-15	7	1000	2058960
-107	Motley Rice	Sherrod Brown	2026-10-16	5	3500	2058960
-108	Motley Rice	Scott Colom	2026-11-04	1	3500	2059202
-108	Motley Rice	Scott Colom	2026-11-05	2	3500	2059202
-108	Motley Rice	Scott Colom	2026-11-05	3	3500	2059202
-108	Motley Rice	Scott Colom	2026-11-05	4	3500	2059202
-108	Motley Rice	Scott Colom	2026-11-05	5	2000	2059202
-108	Motley Rice	Scott Colom	2026-11-05	6	1000	2059202
-108	Motley Rice	Scott Colom	2026-11-05	7	1000	2059202
-108	Motley Rice	Scott Colom	2026-11-05	8	1000	2059202
-108	Motley Rice	Scott Colom	2026-11-05	9	1000	2059202
-108	Motley Rice	Scott Colom	2026-11-05	10	1000	2059202
-108	Motley Rice	Scott Colom	2026-11-06	11	1000	2059202
-109	Herzog	Jason Smith	2025-12-11	1	3500	1942114
-109	Herzog	Jason Smith	2025-12-11	2	3500	1942114
-109	Herzog	Jason Smith	2025-12-11	3	3500	1942114
-109	Herzog	Jason Smith	2025-12-11	4	3500	1942114
-109	Herzog	Jason Smith	2025-12-11	5	3500	1942114
-109	Herzog	Jason Smith	2025-12-11	6	3500	1942114
-109	Herzog	Jason Smith	2025-12-11	7	3500	1942114
-109	Herzog	Jason Smith	2025-12-11	8	3500	1942114
-109	Herzog	Jason Smith	2025-12-11	9	3500	1942114
-109	Herzog	Jason Smith	2025-12-11	10	3500	1942114
-109	Herzog	Jason Smith	2025-12-11	11	3500	1942114
-109	Herzog	Jason Smith	2025-12-11	12	3500	1942114
-110	Herzog	Rick Brattin	2026-06-20	1	3500	1994226
-110	Herzog	Rick Brattin	2026-06-21	2	3500	1994226
-110	Herzog	Rick Brattin	2026-06-22	3	3500	1994226
-110	Herzog	Rick Brattin	2026-06-22	4	3500	1994226
-110	Herzog	Rick Brattin	2026-06-22	5	3500	1994226
-110	Herzog	Rick Brattin	2026-06-22	6	3500	1994226
-110	Herzog	Rick Brattin	2026-06-22	7	3500	1994226
-110	Herzog	Rick Brattin	2026-06-22	8	3500	1994226
-110	Herzog	Rick Brattin	2026-06-22	9	3500	1994226
-111	Herzog	Chris Stigall	2026-06-30	1	3500	1996172
-111	Herzog	Chris Stigall	2026-06-30	2	3500	1996172
-111	Herzog	Chris Stigall	2026-06-30	3	3500	1996172
-111	Herzog	Chris Stigall	2026-06-30	4	3500	1996172
-111	Herzog	Chris Stigall	2026-06-30	5	3500	1996172
-111	Herzog	Chris Stigall	2026-06-30	6	3500	1996172
-111	Herzog	Chris Stigall	2026-06-30	7	3500	1996172
-111	Herzog	Chris Stigall	2026-06-30	8	3500	1996172
-111	Herzog	Chris Stigall	2026-06-30	9	3500	1996172
-111	Herzog	Chris Stigall	2026-06-30	10	3500	1996172
-111	Herzog	Chris Stigall	2026-06-30	11	3500	1996172
-111	Herzog	Chris Stigall	2026-06-30	12	3500	1996172
-112	Herzog	Ashley Hinson	2026-08-03	1	3500	2025453
-112	Herzog	Ashley Hinson	2026-08-03	2	3500	2025453
-112	Herzog	Ashley Hinson	2026-08-03	3	3500	2025453
-112	Herzog	Ashley Hinson	2026-08-03	4	3500	2025453
-112	Herzog	Ashley Hinson	2026-08-03	5	3500	2025453
-112	Herzog	Ashley Hinson	2026-08-03	6	3500	2025453
-112	Herzog	Ashley Hinson	2026-08-03	7	3500	2025453
-112	Herzog	Ashley Hinson	2026-08-03	8	3500	2025453
-112	Herzog	Ashley Hinson	2026-08-03	9	3500	2025453
-112	Herzog	Ashley Hinson	2026-08-03	10	3500	2025453
-113	Herzog	Roger Marshall	2026-10-26	1	3500	2057409
-113	Herzog	Roger Marshall	2026-10-26	2	3500	2057409
-113	Herzog	Roger Marshall	2026-10-26	3	3500	2057409
-113	Herzog	Roger Marshall	2026-10-26	4	3500	2057409
-113	Herzog	Roger Marshall	2026-10-26	5	3500	2057409
-113	Herzog	Roger Marshall	2026-10-26	6	3500	2057409
-113	Herzog	Roger Marshall	2026-10-26	7	3500	2057409
-113	Herzog	Roger Marshall	2026-10-26	8	3500	2057409
-113	Herzog	Roger Marshall	2026-10-26	9	3500	2057409
-113	Herzog	Roger Marshall	2026-10-26	10	3500	2057409
-113	Herzog	Roger Marshall	2026-10-26	11	3500	2057409
-113	Herzog	Roger Marshall	2026-10-26	12	3500	2057409
-114	Herzog	Ashley Moody	2026-11-03	1	3500	2057230
-114	Herzog	Ashley Moody	2026-11-03	2	3500	2057230
-114	Herzog	Ashley Moody	2026-11-03	3	3500	2057230
-114	Herzog	Ashley Moody	2026-11-03	4	3500	2057230
-114	Herzog	Ashley Moody	2026-11-03	5	3500	2057230
-114	Herzog	Ashley Moody	2026-11-03	6	3500	2057230
-114	Herzog	Ashley Moody	2026-11-03	7	3500	2057230
-114	Herzog	Ashley Moody	2026-11-03	8	3500	2057230
-114	Herzog	Ashley Moody	2026-11-03	9	3500	2057230
-115	Herzog	David Rouzer	2026-11-03	1	3500	2057395
-115	Herzog	David Rouzer	2026-11-03	2	3500	2057395
-115	Herzog	David Rouzer	2026-11-03	3	3500	2057395
-115	Herzog	David Rouzer	2026-11-03	4	3500	2057395
-115	Herzog	David Rouzer	2026-11-03	5	3500	2057395
-115	Herzog	David Rouzer	2026-11-03	6	3500	2057395
-115	Herzog	David Rouzer	2026-11-03	7	3500	2057395
-115	Herzog	David Rouzer	2026-11-03	8	3500	2057395
-115	Herzog	David Rouzer	2026-11-03	9	3500	2057395
-116	Microsoft	Mark Warner	2025-02-27	1	3300	1908547
-116	Microsoft	Mark Warner	2025-02-27	2	1000	1908547
-116	Microsoft	Mark Warner	2025-02-27	3	1000	1908547
-116	Microsoft	Mark Warner	2025-02-28	4	1000	1908547
-116	Microsoft	Mark Warner	2025-02-28	5	1000	1908547
-116	Microsoft	Mark Warner	2025-03-01	6	1000	1908547
-117	Microsoft	Mark Warner	2025-03-10	2	1000	1908547
-117	Microsoft	Mark Warner	2025-03-10	3	1000	1908547
-117	Microsoft	Mark Warner	2025-03-10	4	1000	1908547
-117	Microsoft	Mark Warner	2025-03-10	5	1000	1908547
-117	Microsoft	Mark Warner	2025-03-10	6	1000	1908547
-117	Microsoft	Mark Warner	2025-03-10	7	1000	1908547
-117	Microsoft	Mark Warner	2025-03-10	8	1000	1908547
-117	Microsoft	Mark Warner	2025-03-11	1	3500	1908547
-117	Microsoft	Mark Warner	2025-03-11	9	1000	1908547
-118	Microsoft	Mark Warner	2025-03-13	2	1000	1908547
-118	Microsoft	Mark Warner	2025-03-13	3	1000	1908547
-118	Microsoft	Mark Warner	2025-03-14	4	1000	1908547
-118	Microsoft	Mark Warner	2025-03-15	1	3500	1908547
-118	Microsoft	Mark Warner	2025-03-15	5	1000	1908547
-119	Microsoft	Mark Warner	2025-03-16	1	16200	1908547
-119	Microsoft	Mark Warner	2025-03-16	2	1000	1908547
-119	Microsoft	Mark Warner	2025-03-17	3	1000	1908547
-119	Microsoft	Mark Warner	2025-03-17	4	1000	1908547
-119	Microsoft	Mark Warner	2025-03-17	5	1000	1908547
-120	Microsoft	Nick Pyati	2025-07-13	2	2000	1919693
-120	Microsoft	Nick Pyati	2025-07-13	3	1000	1919693
-120	Microsoft	Nick Pyati	2025-07-14	1	3500	1919693
-120	Microsoft	Nick Pyati	2025-07-14	1	3500	1919693
-120	Microsoft	Nick Pyati	2025-07-14	4	1000	1919693
-120	Microsoft	Nick Pyati	2025-07-14	5	1000	1919693
-120	Microsoft	Nick Pyati	2025-07-15	6	1000	1919693
-121	Microsoft	Ben Ray Luján	2025-11-04	2	1000	2026456
-121	Microsoft	Ben Ray Luján	2025-11-05	3	1000	2026456
-121	Microsoft	Ben Ray Luján	2025-11-05	4	1000	2026456
-121	Microsoft	Ben Ray Luján	2025-11-06	1	3500	2026456
-121	Microsoft	Ben Ray Luján	2025-11-06	5	1000	2026456
-122	Microsoft	Adam Smith	2026-03-19	1	1000	1964253
-122	Microsoft	Adam Smith	2026-03-19	2	1000	1964253
-122	Microsoft	Adam Smith	2026-03-20	3	1000	1964253
-122	Microsoft	Adam Smith	2026-03-20	4	1000	1964253
-122	Microsoft	Adam Smith	2026-03-21	5	1000	1964253
-123	Microsoft	Adam Smith	2026-03-25	3	1000	1964253
-123	Microsoft	Adam Smith	2026-03-26	2	2000	1964253
-123	Microsoft	Adam Smith	2026-03-26	4	1000	1964253
-123	Microsoft	Adam Smith	2026-03-26	5	1000	1964253
-123	Microsoft	Adam Smith	2026-03-27	1	2347	1964253
-123	Microsoft	Adam Smith	2026-03-27	6	1000	1964253
-124	Microsoft	John Hickenlooper	2026-04-30	1	1000	1985096
-124	Microsoft	John Hickenlooper	2026-04-30	2	1000	1985096
-124	Microsoft	John Hickenlooper	2026-05-01	3	1000	1985096
-124	Microsoft	John Hickenlooper	2026-05-02	4	1000	1985096
-124	Microsoft	John Hickenlooper	2026-05-02	5	1000	1985096
-125	Microsoft	Ro Khanna	2026-09-17	1	3500	2025567
-125	Microsoft	Ro Khanna	2026-09-17	2	3500	2025567
-125	Microsoft	Ro Khanna	2026-09-17	5	1000	2025567
-125	Microsoft	Ro Khanna	2026-09-18	4	2000	2025567
-125	Microsoft	Ro Khanna	2026-09-18	6	1000	2025567
-125	Microsoft	Ro Khanna	2026-09-19	3	3500	2025567
-126	Microsoft	Abdul El-Sayed	2026-09-20	1	3500	2026925
-126	Microsoft	Abdul El-Sayed	2026-09-20	3	1000	2026925
-126	Microsoft	Abdul El-Sayed	2026-09-21	2	2500	2026925
-126	Microsoft	Abdul El-Sayed	2026-09-21	4	1000	2026925
-126	Microsoft	Abdul El-Sayed	2026-09-21	5	1000	2062202
-127	Microsoft	Abdul El-Sayed	2026-09-23	4	1750	2026925
-127	Microsoft	Abdul El-Sayed	2026-09-24	1	5000	2026925
-127	Microsoft	Abdul El-Sayed	2026-09-24	2	3500	2026925
-127	Microsoft	Abdul El-Sayed	2026-09-24	3	3500	2026925
-127	Microsoft	Abdul El-Sayed	2026-09-25	5	1500	2026925
-128	Goldman Sachs	Mark Warner	2025-01-09	1	3300	1902431
-128	Goldman Sachs	Mark Warner	2025-01-09	2	3300	1902431
-128	Goldman Sachs	Mark Warner	2025-01-09	3	3300	1902431
-128	Goldman Sachs	Mark Warner	2025-01-10	4	3300	1902431
-128	Goldman Sachs	Mark Warner	2025-01-10	5	3300	1902431
-129	Goldman Sachs	Tom Cotton	2025-05-19	2	6000	1908072
-129	Goldman Sachs	Tom Cotton	2025-05-19	3	6000	1908072
-129	Goldman Sachs	Tom Cotton	2025-05-19	4	6000	1908072
-129	Goldman Sachs	Tom Cotton	2025-05-20	1	12000	1908072
-129	Goldman Sachs	Tom Cotton	2025-05-20	5	6000	1908072
-130	JPMorgan Chase	Andy Barr	2025-10-02	3	1500	1939410
-130	JPMorgan Chase	Andy Barr	2025-10-02	6	1033	1939410
-130	JPMorgan Chase	Andy Barr	2025-10-03	1	3500	1939410
-130	JPMorgan Chase	Andy Barr	2025-10-03	4	1500	1939410
-130	JPMorgan Chase	Andy Barr	2025-10-03	5	1500	1939410
-130	JPMorgan Chase	Andy Barr	2025-10-04	2	2066	1939410
-131	JPMorgan Chase	Andy Barr	2025-10-08	3	1033	1939410
-131	JPMorgan Chase	Andy Barr	2025-10-09	5	1000	1939410
-131	JPMorgan Chase	Andy Barr	2025-10-09	6	1000	1939410
-131	JPMorgan Chase	Andy Barr	2025-10-10	1	2500	1939410
-131	JPMorgan Chase	Andy Barr	2025-10-10	2	2000	1939410
-131	JPMorgan Chase	Andy Barr	2025-10-10	4	1033	1939410
-132	JPMorgan Chase	Mark Kelly	2026-04-20	1	3500	1995449
-132	JPMorgan Chase	Mark Kelly	2026-04-21	2	3500	1995449
-132	JPMorgan Chase	Mark Kelly	2026-04-21	3	1000	1995449
-132	JPMorgan Chase	Mark Kelly	2026-04-21	4	1000	1995449
-132	JPMorgan Chase	Mark Kelly	2026-04-22	5	1000	1995449
-133	JPMorgan Chase	Mark Kelly	2026-04-23	1	3500	1995449
-133	JPMorgan Chase	Mark Kelly	2026-04-23	3	1000	1995449
-133	JPMorgan Chase	Mark Kelly	2026-04-23	4	1000	1995449
-133	JPMorgan Chase	Mark Kelly	2026-04-24	2	3500	1995449
-133	JPMorgan Chase	Mark Kelly	2026-04-24	5	1000	1995449
-133	JPMorgan Chase	Mark Kelly	2026-04-24	6	1000	1995449
-133	JPMorgan Chase	Mark Kelly	2026-04-24	7	1000	1995449
-133	JPMorgan Chase	Mark Kelly	2026-04-24	8	1000	1995449
-134	Wells Fargo	Bill Hagerty	2025-04-21	1	3300	1902739
-134	Wells Fargo	Bill Hagerty	2025-04-21	2	3300	1902739
-134	Wells Fargo	Bill Hagerty	2025-04-21	3	3300	1902739
-134	Wells Fargo	Bill Hagerty	2025-04-21	4	3300	1902739
-134	Wells Fargo	Bill Hagerty	2025-04-21	7	1300	1902739
-134	Wells Fargo	Bill Hagerty	2025-04-22	5	3300	1902739
-134	Wells Fargo	Bill Hagerty	2025-04-22	6	3300	1902739
-134	Wells Fargo	Bill Hagerty	2025-04-22	8	1300	1902739
-134	Wells Fargo	Bill Hagerty	2025-04-22	9	1000	1902739
-135	Wells Fargo	Tim Scott	2025-11-10	1	3500	1943088
-135	Wells Fargo	Tim Scott	2025-11-10	2	3500	1943088
-135	Wells Fargo	Tim Scott	2025-11-10	3	3500	1943088
-135	Wells Fargo	Tim Scott	2025-11-10	5	1000	1943088
-135	Wells Fargo	Tim Scott	2025-11-10	6	1000	1943088
-135	Wells Fargo	Tim Scott	2025-11-12	4	3500	1943088
-136	Morgan Stanley	Andy Barr	2026-03-21	1	7287	1964405
-136	Morgan Stanley	Andy Barr	2026-03-21	2	7000	1964405
-136	Morgan Stanley	Andy Barr	2026-03-21	5	3500	1964405
-136	Morgan Stanley	Andy Barr	2026-03-21	7	1000	1964405
-136	Morgan Stanley	Andy Barr	2026-03-23	3	3643	1964405
-136	Morgan Stanley	Andy Barr	2026-03-23	4	3643	1964405
-136	Morgan Stanley	Andy Barr	2026-03-23	6	3500	1964405
-137	OpenAI	Alex Bores	2025-10-20	1	3500	1958064
-137	OpenAI	Alex Bores	2025-10-20	1	3500	1958064
-137	OpenAI	Alex Bores	2025-10-20	2	3500	1958064
-137	OpenAI	Alex Bores	2025-10-20	2	3500	1958064
-137	OpenAI	Alex Bores	2025-10-20	3	3500	1958064
-137	OpenAI	Alex Bores	2025-10-20	3	3500	1958064
-137	OpenAI	Alex Bores	2025-10-20	4	3500	1958064
-137	OpenAI	Alex Bores	2025-10-20	4	3500	1958064
-137	OpenAI	Alex Bores	2025-10-20	5	3500	1958064
-137	OpenAI	Alex Bores	2025-10-20	5	3500	1958064
-137	OpenAI	Alex Bores	2025-10-20	6	3500	1958064
-137	OpenAI	Alex Bores	2025-10-20	6	3500	1958064
-137	OpenAI	Alex Bores	2025-10-20	7	2000	1958064
-137	OpenAI	Alex Bores	2025-10-20	8	1000	1958064
-137	OpenAI	Alex Bores	2025-10-21	7	1000	1958064
-138	OpenAI	Scott Wiener	2025-10-22	1	3500	2010862
-138	OpenAI	Scott Wiener	2025-10-22	1	3500	2010862
-138	OpenAI	Scott Wiener	2025-10-22	2	3500	2010862
-138	OpenAI	Scott Wiener	2025-10-22	2	3500	2010862
-138	OpenAI	Scott Wiener	2025-10-22	3	3500	2010862
-138	OpenAI	Scott Wiener	2025-10-22	3	3500	2010862
-138	OpenAI	Scott Wiener	2025-10-22	4	3500	2010862
-138	OpenAI	Scott Wiener	2025-10-22	4	3500	2010862
-138	OpenAI	Scott Wiener	2025-10-22	5	3500	2010862
-138	OpenAI	Scott Wiener	2025-10-22	5	3500	2010862
-139	Apple	Abdul El-Sayed	2026-09-25	5	1000	2026925
-139	Apple	Abdul El-Sayed	2026-09-26	2	5000	2026925
-139	Apple	Abdul El-Sayed	2026-09-27	1	10000	2026925
-139	Apple	Abdul El-Sayed	2026-09-27	3	5000	2026925
-139	Apple	Abdul El-Sayed	2026-09-27	4	5000	2026925
-139	Apple	Abdul El-Sayed	2026-09-27	5	2500	2026925
-139	Apple	Abdul El-Sayed	2026-09-27	6	3500	2062202
-140	Amazon	Abdul El-Sayed	2026-09-25	2	1000	2026925
-140	Amazon	Abdul El-Sayed	2026-09-25	3	1000	2026925
-140	Amazon	Abdul El-Sayed	2026-09-27	1	3300	2026925
-140	Amazon	Abdul El-Sayed	2026-09-27	4	1000	2026925
-140	Amazon	Abdul El-Sayed	2026-09-27	5	1000	2026925
+19	Anthropic	Susie Lee	2026-09-03	1	3500	2048322
+19	Anthropic	Susie Lee	2026-09-04	2	3500	2048322
+19	Anthropic	Susie Lee	2026-09-04	3	3500	2048322
+19	Anthropic	Susie Lee	2026-09-04	5	2000	2048322
+19	Anthropic	Susie Lee	2026-09-05	4	3500	2048322
+20	Anthropic	Suzan DelBene	2026-09-04	1	3500	2032746
+20	Anthropic	Suzan DelBene	2026-09-04	2	3500	2032746
+20	Anthropic	Suzan DelBene	2026-09-04	3	3500	2032746
+20	Anthropic	Suzan DelBene	2026-09-06	4	3500	2032746
+20	Anthropic	Suzan DelBene	2026-09-06	5	2000	2032746
+21	Anthropic	Henry Cuellar	2026-10-06	1	3500	2039497
+21	Anthropic	Henry Cuellar	2026-10-07	2	3500	2039497
+21	Anthropic	Henry Cuellar	2026-10-07	3	3500	2039497
+21	Anthropic	Henry Cuellar	2026-10-07	4	3500	2039497
+21	Anthropic	Henry Cuellar	2026-10-08	5	3500	2039497
+22	Anthropic	Cory Booker	2026-10-13	1	3500	2038754
+22	Anthropic	Cory Booker	2026-10-13	2	3500	2038754
+22	Anthropic	Cory Booker	2026-10-13	3	3500	2038754
+22	Anthropic	Cory Booker	2026-10-14	4	3500	2038754
+22	Anthropic	Cory Booker	2026-10-15	5	3500	2055641
+23	Anthropic	Rebecca Bennett	2026-10-13	1	3500	2036424
+23	Anthropic	Rebecca Bennett	2026-10-13	2	3500	2036424
+23	Anthropic	Rebecca Bennett	2026-10-13	4	1500	2036424
+23	Anthropic	Rebecca Bennett	2026-10-13	5	1500	2036424
+23	Anthropic	Rebecca Bennett	2026-10-14	3	3500	2036424
+24	Anthropic	Jim Clyburn	2026-10-18	1	3500	2057899
+24	Anthropic	Jim Clyburn	2026-10-18	2	3500	2057899
+24	Anthropic	Jim Clyburn	2026-10-18	3	3500	2057899
+24	Anthropic	Jim Clyburn	2026-10-18	4	3500	2057899
+24	Anthropic	Jim Clyburn	2026-10-18	5	3500	2057899
+25	Google	Jason Smith	2025-02-22	3	3500	1887847
+25	Google	Jason Smith	2025-02-22	4	3500	1887847
+25	Google	Jason Smith	2025-02-22	6	1000	1887847
+25	Google	Jason Smith	2025-02-24	1	7000	1887847
+25	Google	Jason Smith	2025-02-24	2	7000	1887847
+25	Google	Jason Smith	2025-02-24	5	3500	1887847
+26	Google	Hector Mujica	2025-10-14	2	2500	1939826
+26	Google	Hector Mujica	2025-10-15	1	3500	1939826
+26	Google	Hector Mujica	2025-10-15	1	3500	1939826
+26	Google	Hector Mujica	2025-10-15	3	1500	1939826
+26	Google	Hector Mujica	2025-10-15	4	1500	1939826
+26	Google	Hector Mujica	2025-10-15	5	1000	1939826
+27	Google	Alex Bores	2025-10-20	1	3500	1958064
+27	Google	Alex Bores	2025-10-20	1	3500	1958064
+27	Google	Alex Bores	2025-10-20	2	3500	1958064
+27	Google	Alex Bores	2025-10-20	2	3500	1958064
+27	Google	Alex Bores	2025-10-20	3	3500	1958064
+27	Google	Alex Bores	2025-10-20	3	3500	1958064
+27	Google	Alex Bores	2025-10-20	4	3500	1958064
+27	Google	Alex Bores	2025-10-20	4	3500	1958064
+27	Google	Alex Bores	2025-10-20	7	3500	1958064
+27	Google	Alex Bores	2025-10-20	8	2500	1958064
+27	Google	Alex Bores	2025-10-21	5	3500	1958064
+27	Google	Alex Bores	2025-10-21	5	3500	1958064
+27	Google	Alex Bores	2025-10-21	6	3500	1958064
+27	Google	Alex Bores	2025-10-21	6	3500	1958064
+27	Google	Alex Bores	2025-10-21	9	1000	1958064
+28	Google	Hector Mujica	2025-10-20	1	3500	1939826
+28	Google	Hector Mujica	2025-10-20	1	3500	1939826
+28	Google	Hector Mujica	2025-10-20	2	2500	1939826
+28	Google	Hector Mujica	2025-10-21	5	1000	1939826
+28	Google	Hector Mujica	2025-10-22	3	2500	1939826
+28	Google	Hector Mujica	2025-10-22	4	1755	1939826
+29	Google	Scott Wiener	2025-10-22	1	3500	2045906
+29	Google	Scott Wiener	2025-10-22	1	3500	2045906
+29	Google	Scott Wiener	2025-10-22	2	3500	2045906
+29	Google	Scott Wiener	2025-10-22	2	3500	2045906
+29	Google	Scott Wiener	2025-10-22	3	3500	2045906
+29	Google	Scott Wiener	2025-10-22	3	3500	2045906
+29	Google	Scott Wiener	2025-10-22	4	3500	2045906
+29	Google	Scott Wiener	2025-10-22	4	3500	2045906
+29	Google	Scott Wiener	2025-10-23	5	3500	2045906
+29	Google	Scott Wiener	2025-10-23	5	3500	2045906
+30	Google	Mike Rounds	2025-11-02	1	3500	1997182
+30	Google	Mike Rounds	2025-11-02	1	3500	1997182
+30	Google	Mike Rounds	2025-11-03	2	3500	1997182
+30	Google	Mike Rounds	2025-11-03	2	3500	1997182
+30	Google	Mike Rounds	2025-11-03	3	3500	1997182
+30	Google	Mike Rounds	2025-11-03	3	3500	1997182
+30	Google	Mike Rounds	2025-11-03	4	3300	1997182
+30	Google	Mike Rounds	2025-11-03	4	3500	1997182
+30	Google	Mike Rounds	2025-11-04	5	1000	1997182
+31	Google	Pete Ricketts	2026-02-16	1	3500	1997470
+31	Google	Pete Ricketts	2026-02-16	6	1000	1997470
+31	Google	Pete Ricketts	2026-02-17	2	3500	1997470
+31	Google	Pete Ricketts	2026-02-17	3	3500	1997470
+31	Google	Pete Ricketts	2026-02-18	4	3500	1997470
+31	Google	Pete Ricketts	2026-02-18	5	3500	1997470
+32	Google	Manny Rutinel	2026-03-30	3	3500	1966670
+32	Google	Manny Rutinel	2026-03-30	4	3500	1966670
+32	Google	Manny Rutinel	2026-03-31	1	3500	1966670
+32	Google	Manny Rutinel	2026-03-31	1	3500	1966670
+32	Google	Manny Rutinel	2026-03-31	2	3500	1966670
+32	Google	Manny Rutinel	2026-03-31	2	3500	1966670
+32	Google	Manny Rutinel	2026-03-31	5	3500	1966670
+32	Google	Manny Rutinel	2026-03-31	6	1000	1966670
+33	Google	Ted Lieu	2026-06-11	2	7000	1997288
+33	Google	Ted Lieu	2026-06-11	3	5000	1997288
+33	Google	Ted Lieu	2026-06-12	4	5000	1997288
+33	Google	Ted Lieu	2026-06-12	5	3500	1997288
+33	Google	Ted Lieu	2026-06-13	1	8500	1997288
+33	Google	Ted Lieu	2026-06-13	6	3500	1997288
+34	Google	Abdul El-Sayed	2026-08-04	2	2073.27	2062202
+34	Google	Abdul El-Sayed	2026-08-05	1	3500	2062202
+34	Google	Abdul El-Sayed	2026-08-05	3	2000	2062202
+34	Google	Abdul El-Sayed	2026-08-05	4	500	2062202
+34	Google	Abdul El-Sayed	2026-08-05	4	500	2062202
+34	Google	Abdul El-Sayed	2026-08-05	5	1000	2062202
+35	Google	James Talarico	2026-09-23	4	1000	2058251
+35	Google	James Talarico	2026-09-24	1	3500	2027782
+35	Google	James Talarico	2026-09-24	5	1000	2027782
+35	Google	James Talarico	2026-09-25	2	3500	2027782
+35	Google	James Talarico	2026-09-25	3	1028.19	2027782
+36	Google	Troy Jackson	2026-09-23	4	1000	2026344
+36	Google	Troy Jackson	2026-09-24	1	3500	2026344
+36	Google	Troy Jackson	2026-09-24	2	3500	2026344
+36	Google	Troy Jackson	2026-09-24	5	1000	2026344
+36	Google	Troy Jackson	2026-09-25	3	3500	2026344
+37	Google	Abdul El-Sayed	2026-09-25	1	5000	2039582
+37	Google	Abdul El-Sayed	2026-09-25	6	3500	2062202
+37	Google	Abdul El-Sayed	2026-09-25	7	2000	2039582
+37	Google	Abdul El-Sayed	2026-09-26	9	1000	2039582
+37	Google	Abdul El-Sayed	2026-09-26	10	1000	2039582
+37	Google	Abdul El-Sayed	2026-09-27	2	5000	2039582
+37	Google	Abdul El-Sayed	2026-09-27	3	5000	2039582
+37	Google	Abdul El-Sayed	2026-09-27	4	5000	2039582
+37	Google	Abdul El-Sayed	2026-09-27	5	5000	2039582
+37	Google	Abdul El-Sayed	2026-09-27	8	1200	2062202
+37	Google	Abdul El-Sayed	2026-09-27	11	1000	2039582
+37	Google	Abdul El-Sayed	2026-09-27	12	1000	2039582
+37	Google	Abdul El-Sayed	2026-09-27	13	1000	2039582
+37	Google	Abdul El-Sayed	2026-09-27	14	1000	2039582
+38	Google	Abdul El-Sayed	2026-10-20	1	2000	2062217
+38	Google	Abdul El-Sayed	2026-10-21	3	1000	2062217
+38	Google	Abdul El-Sayed	2026-10-21	4	1000	2062217
+38	Google	Abdul El-Sayed	2026-10-22	2	1750	2062217
+38	Google	Abdul El-Sayed	2026-10-22	5	1000	2062217
+39	BGR Group	Jim Risch	2025-01-29	1	2000	1913023
+39	BGR Group	Jim Risch	2025-01-29	3	1000	1913023
+39	BGR Group	Jim Risch	2025-01-29	4	1000	1913023
+39	BGR Group	Jim Risch	2025-01-29	5	1000	1913023
+39	BGR Group	Jim Risch	2025-01-30	2	2000	1913023
+40	BGR Group	Andy Kim	2025-03-12	1	2000	1887354
+40	BGR Group	Andy Kim	2025-03-13	2	1000	1887354
+40	BGR Group	Andy Kim	2025-03-13	3	1000	1887354
+40	BGR Group	Andy Kim	2025-03-13	4	1000	1887354
+40	BGR Group	Andy Kim	2025-03-13	5	1000	1887354
+41	BGR Group	Ashley Moody	2025-05-07	2	1500	1902747
+41	BGR Group	Ashley Moody	2025-05-08	1	3500	1902747
+41	BGR Group	Ashley Moody	2025-05-08	3	1000	1902747
+41	BGR Group	Ashley Moody	2025-05-08	4	1000	1902747
+41	BGR Group	Ashley Moody	2025-05-08	5	1000	1902747
+42	BGR Group	Ted Cruz	2026-02-23	1	5000	1965810
+42	BGR Group	Ted Cruz	2026-02-23	2	5000	1965810
+42	BGR Group	Ted Cruz	2026-02-23	3	5000	1965810
+42	BGR Group	Ted Cruz	2026-02-23	6	1000	1965810
+42	BGR Group	Ted Cruz	2026-02-23	7	1000	1965810
+42	BGR Group	Ted Cruz	2026-02-25	4	5000	1965810
+42	BGR Group	Ted Cruz	2026-02-25	5	2500	1965784
+43	BGR Group	Bill Cassidy	2026-03-02	1	6000	1962492
+43	BGR Group	Bill Cassidy	2026-03-02	3	1000	1962492
+43	BGR Group	Bill Cassidy	2026-03-02	4	1000	1962492
+43	BGR Group	Bill Cassidy	2026-03-03	2	2500	1962492
+43	BGR Group	Bill Cassidy	2026-03-03	5	1000	1962492
+44	BGR Group	James Talarico	2026-03-17	3	1000	2011132
+44	BGR Group	James Talarico	2026-03-18	1	3500	2011132
+44	BGR Group	James Talarico	2026-03-19	2	2500	2011132
+44	BGR Group	James Talarico	2026-03-19	4	1000	2011132
+44	BGR Group	James Talarico	2026-03-19	5	1000	2011132
+45	BGR Group	Kevin Hern	2026-03-17	2	1000	2024461
+45	BGR Group	Kevin Hern	2026-03-17	3	1000	2024461
+45	BGR Group	Kevin Hern	2026-03-18	1	2000	2024461
+45	BGR Group	Kevin Hern	2026-03-18	4	1000	2024461
+45	BGR Group	Kevin Hern	2026-03-18	5	1000	2024461
+46	BGR Group	Chris Pappas	2026-05-19	1	1000	2001226
+46	BGR Group	Chris Pappas	2026-05-19	2	1000	2001226
+46	BGR Group	Chris Pappas	2026-05-19	3	1000	2001226
+46	BGR Group	Chris Pappas	2026-05-19	4	1000	2001226
+46	BGR Group	Chris Pappas	2026-05-20	5	1000	2001226
+46	BGR Group	Chris Pappas	2026-05-20	6	1000	2001226
+46	BGR Group	Chris Pappas	2026-05-20	7	1000	2001226
+47	BGR Group	Dan Sullivan	2026-07-13	3	1000	2015053
+47	BGR Group	Dan Sullivan	2026-07-14	1	3500	2015053
+47	BGR Group	Dan Sullivan	2026-07-14	2	2000	2015053
+47	BGR Group	Dan Sullivan	2026-07-14	4	1000	2015053
+47	BGR Group	Dan Sullivan	2026-07-14	5	1000	2015053
+48	BGR Group	Hakeem Jeffries	2026-07-13	5	2500	2057847
+48	BGR Group	Hakeem Jeffries	2026-07-13	6	1000	2057847
+48	BGR Group	Hakeem Jeffries	2026-07-14	1	3500	2057847
+48	BGR Group	Hakeem Jeffries	2026-07-14	7	1000	2057847
+48	BGR Group	Hakeem Jeffries	2026-07-14	8	1000	2057847
+48	BGR Group	Hakeem Jeffries	2026-07-15	2	3500	2057847
+48	BGR Group	Hakeem Jeffries	2026-07-15	3	3500	2057847
+48	BGR Group	Hakeem Jeffries	2026-07-15	4	3500	2057847
+48	BGR Group	Hakeem Jeffries	2026-07-15	9	1000	2057847
+49	BGR Group	Chris Coons	2026-10-01	1	2500	2036794
+49	BGR Group	Chris Coons	2026-10-01	2	1000	2036794
+49	BGR Group	Chris Coons	2026-10-01	3	1000	2036794
+49	BGR Group	Chris Coons	2026-10-01	4	1000	2036763
+49	BGR Group	Chris Coons	2026-10-03	5	1000	2036763
+50	WilmerHale	Anuj Dixit	2025-05-19	4	1750	1902379
+50	WilmerHale	Anuj Dixit	2025-05-19	5	1500	1902379
+50	WilmerHale	Anuj Dixit	2025-05-20	1	3500	1902379
+50	WilmerHale	Anuj Dixit	2025-05-20	2	2000	1902379
+50	WilmerHale	Anuj Dixit	2025-05-20	6	1500	1902379
+50	WilmerHale	Anuj Dixit	2025-05-20	7	1500	1902379
+50	WilmerHale	Anuj Dixit	2025-05-20	8	1500	1902379
+50	WilmerHale	Anuj Dixit	2025-05-21	3	2000	1902379
+50	WilmerHale	Anuj Dixit	2025-05-21	9	1500	1902379
+50	WilmerHale	Anuj Dixit	2025-05-21	10	1500	1902379
+50	WilmerHale	Anuj Dixit	2025-05-21	11	1000	1902379
+50	WilmerHale	Anuj Dixit	2025-05-21	12	1000	1902379
+50	WilmerHale	Anuj Dixit	2025-05-21	13	1000	1902379
+50	WilmerHale	Anuj Dixit	2025-05-21	14	1000	1902379
+51	WilmerHale	Roy Cooper	2025-09-24	1	2000	1956706
+51	WilmerHale	Roy Cooper	2025-09-24	2	2000	1956706
+51	WilmerHale	Roy Cooper	2025-09-24	3	2000	1956706
+51	WilmerHale	Roy Cooper	2025-09-24	4	2000	1956706
+51	WilmerHale	Roy Cooper	2025-09-24	7	1000	1956706
+51	WilmerHale	Roy Cooper	2025-09-24	8	1000	1956706
+51	WilmerHale	Roy Cooper	2025-09-26	5	2000	1956706
+51	WilmerHale	Roy Cooper	2025-09-26	6	2000	1956706
+51	WilmerHale	Roy Cooper	2025-09-26	9	1000	1956706
+51	WilmerHale	Roy Cooper	2025-09-26	10	1000	1956706
+52	WilmerHale	Mark Warner	2025-11-06	1	2000	1937983
+52	WilmerHale	Mark Warner	2025-11-06	2	2000	1937983
+52	WilmerHale	Mark Warner	2025-11-06	3	2000	1937983
+52	WilmerHale	Mark Warner	2025-11-06	4	2000	1937983
+52	WilmerHale	Mark Warner	2025-11-06	5	2000	1937983
+52	WilmerHale	Mark Warner	2025-11-06	6	1000	1937983
+53	WilmerHale	Ed Markey	2025-11-29	1	4000	1939296
+53	WilmerHale	Ed Markey	2025-11-30	2	2000	1939296
+53	WilmerHale	Ed Markey	2025-11-30	3	2000	1939296
+53	WilmerHale	Ed Markey	2025-11-30	4	1000	1939296
+53	WilmerHale	Ed Markey	2025-12-01	5	1000	1939296
+54	WilmerHale	Jon Ossoff	2025-11-29	1	3500	1943005
+54	WilmerHale	Jon Ossoff	2025-11-30	2	2000	1943005
+54	WilmerHale	Jon Ossoff	2025-11-30	4	1000	1943005
+54	WilmerHale	Jon Ossoff	2025-11-30	5	1000	1943005
+54	WilmerHale	Jon Ossoff	2025-11-30	6	1000	1943005
+54	WilmerHale	Jon Ossoff	2025-12-01	3	2000	1943005
+54	WilmerHale	Jon Ossoff	2025-12-01	7	1000	1943005
+54	WilmerHale	Jon Ossoff	2025-12-01	8	1000	1943005
+54	WilmerHale	Jon Ossoff	2025-12-01	9	1000	1943005
+55	WilmerHale	Jon Ossoff	2025-12-07	1	2000	1943005
+55	WilmerHale	Jon Ossoff	2025-12-07	2	1000	1943005
+55	WilmerHale	Jon Ossoff	2025-12-08	3	1000	1943005
+55	WilmerHale	Jon Ossoff	2025-12-08	4	1000	1943005
+55	WilmerHale	Jon Ossoff	2025-12-08	5	1000	1943005
+55	WilmerHale	Jon Ossoff	2025-12-08	6	1000	1943005
+56	WilmerHale	Janet Mills	2026-01-22	1	2000	1967235
+56	WilmerHale	Janet Mills	2026-01-22	2	2000	1967235
+56	WilmerHale	Janet Mills	2026-01-22	3	2000	1967235
+56	WilmerHale	Janet Mills	2026-01-22	4	1000	1967235
+56	WilmerHale	Janet Mills	2026-01-22	5	1000	1967235
+56	WilmerHale	Janet Mills	2026-01-22	6	1000	1967235
+57	WilmerHale	Sherrod Brown	2026-03-02	1	2000	1967024
+57	WilmerHale	Sherrod Brown	2026-03-02	2	2000	1967024
+57	WilmerHale	Sherrod Brown	2026-03-02	3	2000	1967024
+57	WilmerHale	Sherrod Brown	2026-03-02	4	2000	1967024
+57	WilmerHale	Sherrod Brown	2026-03-02	9	1000	1967024
+57	WilmerHale	Sherrod Brown	2026-03-03	5	2000	1967024
+57	WilmerHale	Sherrod Brown	2026-03-04	6	2000	1967024
+57	WilmerHale	Sherrod Brown	2026-03-04	7	2000	1967024
+57	WilmerHale	Sherrod Brown	2026-03-04	8	2000	1967024
+57	WilmerHale	Sherrod Brown	2026-03-04	10	1000	1967024
+58	WilmerHale	Chris Pappas	2026-03-31	1	2500	1997325
+58	WilmerHale	Chris Pappas	2026-04-01	2	2000	2001226
+58	WilmerHale	Chris Pappas	2026-04-01	5	1000	2001226
+58	WilmerHale	Chris Pappas	2026-04-02	3	2000	2001226
+58	WilmerHale	Chris Pappas	2026-04-02	4	2000	2001226
+59	WilmerHale	Mary Peltola	2026-05-04	1	2000	1997617
+59	WilmerHale	Mary Peltola	2026-05-04	2	2000	1997617
+59	WilmerHale	Mary Peltola	2026-05-04	3	2000	1997617
+59	WilmerHale	Mary Peltola	2026-05-04	4	1000	1997617
+59	WilmerHale	Mary Peltola	2026-05-04	5	1000	1997617
+59	WilmerHale	Mary Peltola	2026-05-04	6	1000	1997617
+59	WilmerHale	Mary Peltola	2026-05-04	7	1000	1997617
+59	WilmerHale	Mary Peltola	2026-05-05	8	1000	1997617
+60	WilmerHale	Richard Neal	2026-05-07	1	3500	2002721
+60	WilmerHale	Richard Neal	2026-05-07	2	3500	2002721
+60	WilmerHale	Richard Neal	2026-05-07	3	3500	2002721
+60	WilmerHale	Richard Neal	2026-05-07	4	1000	2002721
+60	WilmerHale	Richard Neal	2026-05-07	5	1000	2002721
+61	WilmerHale	Mary Peltola	2026-06-04	1	2000	1997617
+61	WilmerHale	Mary Peltola	2026-06-04	2	2000	1997617
+61	WilmerHale	Mary Peltola	2026-06-04	4	1000	1997617
+61	WilmerHale	Mary Peltola	2026-06-04	5	1000	1997617
+61	WilmerHale	Mary Peltola	2026-06-05	3	2000	1997617
+62	New York Cancer & Blood	Nick Langworthy	2025-02-25	1	1041.02	1885807
+62	New York Cancer & Blood	Nick Langworthy	2025-02-25	2	1041.02	1885807
+62	New York Cancer & Blood	Nick Langworthy	2025-02-25	3	1000	1885807
+62	New York Cancer & Blood	Nick Langworthy	2025-02-25	4	1000	1885807
+62	New York Cancer & Blood	Nick Langworthy	2025-02-25	5	1000	1885807
+62	New York Cancer & Blood	Nick Langworthy	2025-02-25	6	1000	1885807
+62	New York Cancer & Blood	Nick Langworthy	2025-02-25	7	1000	1885807
+62	New York Cancer & Blood	Nick Langworthy	2025-02-25	8	1000	1885807
+62	New York Cancer & Blood	Nick Langworthy	2025-02-25	9	1000	1885807
+62	New York Cancer & Blood	Nick Langworthy	2025-02-25	10	1000	1885807
+62	New York Cancer & Blood	Nick Langworthy	2025-02-25	11	1000	1885807
+62	New York Cancer & Blood	Nick Langworthy	2025-02-25	12	1000	1885807
+62	New York Cancer & Blood	Nick Langworthy	2025-02-25	13	1000	1885807
+62	New York Cancer & Blood	Nick Langworthy	2025-02-25	14	1000	1885807
+62	New York Cancer & Blood	Nick Langworthy	2025-02-25	15	1000	1885807
+62	New York Cancer & Blood	Nick Langworthy	2025-02-25	16	1000	1885807
+62	New York Cancer & Blood	Nick Langworthy	2025-02-26	17	1000	1885807
+62	New York Cancer & Blood	Nick Langworthy	2025-02-26	18	1000	1885807
+62	New York Cancer & Blood	Nick Langworthy	2025-02-26	19	1000	1885807
+63	New York Cancer & Blood	Bill Cassidy	2025-03-13	1	3500	1904264
+63	New York Cancer & Blood	Bill Cassidy	2025-03-13	2	3500	1904264
+63	New York Cancer & Blood	Bill Cassidy	2025-03-13	3	1000	1904264
+63	New York Cancer & Blood	Bill Cassidy	2025-03-13	4	1000	1904264
+63	New York Cancer & Blood	Bill Cassidy	2025-03-13	5	1000	1904264
+63	New York Cancer & Blood	Bill Cassidy	2025-03-13	6	1000	1904264
+63	New York Cancer & Blood	Bill Cassidy	2025-03-13	7	1000	1904264
+63	New York Cancer & Blood	Bill Cassidy	2025-03-13	8	1000	1904264
+63	New York Cancer & Blood	Bill Cassidy	2025-03-13	9	1000	1904264
+63	New York Cancer & Blood	Bill Cassidy	2025-03-13	10	1000	1904264
+63	New York Cancer & Blood	Bill Cassidy	2025-03-13	11	1000	1904264
+63	New York Cancer & Blood	Bill Cassidy	2025-03-13	12	1000	1904264
+63	New York Cancer & Blood	Bill Cassidy	2025-03-13	13	1000	1904264
+63	New York Cancer & Blood	Bill Cassidy	2025-03-13	14	1000	1904264
+63	New York Cancer & Blood	Bill Cassidy	2025-03-13	15	1000	1904264
+63	New York Cancer & Blood	Bill Cassidy	2025-03-13	16	1000	1904264
+63	New York Cancer & Blood	Bill Cassidy	2025-03-13	17	1000	1904264
+63	New York Cancer & Blood	Bill Cassidy	2025-03-13	18	1000	1904264
+63	New York Cancer & Blood	Bill Cassidy	2025-03-13	19	1000	1904264
+63	New York Cancer & Blood	Bill Cassidy	2025-03-13	20	1000	1904264
+63	New York Cancer & Blood	Bill Cassidy	2025-03-13	21	1000	1904264
+63	New York Cancer & Blood	Bill Cassidy	2025-03-14	22	1000	1904264
+64	New York Cancer & Blood	Greg Murphy	2025-04-10	1	3500	1902255
+64	New York Cancer & Blood	Greg Murphy	2025-04-10	2	1000	1902255
+64	New York Cancer & Blood	Greg Murphy	2025-04-10	3	1000	1902255
+64	New York Cancer & Blood	Greg Murphy	2025-04-10	4	1000	1902255
+64	New York Cancer & Blood	Greg Murphy	2025-04-10	5	1000	1902255
+64	New York Cancer & Blood	Greg Murphy	2025-04-10	6	1000	1902255
+64	New York Cancer & Blood	Greg Murphy	2025-04-10	7	1000	1902255
+64	New York Cancer & Blood	Greg Murphy	2025-04-10	8	1000	1902255
+64	New York Cancer & Blood	Greg Murphy	2025-04-10	9	1000	1902255
+64	New York Cancer & Blood	Greg Murphy	2025-04-10	10	1000	1902255
+64	New York Cancer & Blood	Greg Murphy	2025-04-10	11	1000	1902255
+64	New York Cancer & Blood	Greg Murphy	2025-04-10	12	1000	1902255
+64	New York Cancer & Blood	Greg Murphy	2025-04-10	13	1000	1902255
+64	New York Cancer & Blood	Greg Murphy	2025-04-10	14	1000	1902255
+64	New York Cancer & Blood	Greg Murphy	2025-04-10	15	1000	1902255
+64	New York Cancer & Blood	Greg Murphy	2025-04-10	16	1000	1902255
+64	New York Cancer & Blood	Greg Murphy	2025-04-10	17	1000	1902255
+65	New York Cancer & Blood	Brett Guthrie	2025-06-30	1	5000	1921633
+65	New York Cancer & Blood	Brett Guthrie	2025-06-30	2	2000	1921633
+65	New York Cancer & Blood	Brett Guthrie	2025-06-30	3	1000	1921633
+65	New York Cancer & Blood	Brett Guthrie	2025-06-30	4	1000	1921633
+65	New York Cancer & Blood	Brett Guthrie	2025-06-30	5	1000	1921633
+65	New York Cancer & Blood	Brett Guthrie	2025-06-30	6	1000	1921633
+65	New York Cancer & Blood	Brett Guthrie	2025-06-30	7	1000	1921633
+65	New York Cancer & Blood	Brett Guthrie	2025-06-30	8	1000	1921633
+65	New York Cancer & Blood	Brett Guthrie	2025-06-30	9	1000	1921633
+65	New York Cancer & Blood	Brett Guthrie	2025-06-30	10	1000	1921633
+65	New York Cancer & Blood	Brett Guthrie	2025-06-30	11	1000	1921633
+65	New York Cancer & Blood	Brett Guthrie	2025-06-30	12	1000	1921633
+65	New York Cancer & Blood	Brett Guthrie	2025-06-30	13	1000	1921633
+65	New York Cancer & Blood	Brett Guthrie	2025-06-30	14	1000	1921633
+65	New York Cancer & Blood	Brett Guthrie	2025-06-30	15	1000	1921633
+65	New York Cancer & Blood	Brett Guthrie	2025-06-30	16	1000	1921633
+65	New York Cancer & Blood	Brett Guthrie	2025-06-30	17	1000	1921633
+66	New York Cancer & Blood	Brett Guthrie	2025-07-07	2	1000	1921633
+66	New York Cancer & Blood	Brett Guthrie	2025-07-09	1	1500	1921633
+66	New York Cancer & Blood	Brett Guthrie	2025-07-09	3	1000	1921633
+66	New York Cancer & Blood	Brett Guthrie	2025-07-09	4	1000	1921633
+66	New York Cancer & Blood	Brett Guthrie	2025-07-09	5	1000	1921633
+66	New York Cancer & Blood	Brett Guthrie	2025-07-09	6	1000	1921633
+67	New York Cancer & Blood	Mariannette Miller-Meeks	2025-10-08	1	1041.02	1943871
+67	New York Cancer & Blood	Mariannette Miller-Meeks	2025-10-08	2	1041.02	1943871
+67	New York Cancer & Blood	Mariannette Miller-Meeks	2025-10-08	3	1000	1943871
+67	New York Cancer & Blood	Mariannette Miller-Meeks	2025-10-08	4	1000	1943871
+67	New York Cancer & Blood	Mariannette Miller-Meeks	2025-10-08	5	1000	1943871
+67	New York Cancer & Blood	Mariannette Miller-Meeks	2025-10-08	6	1000	1943871
+67	New York Cancer & Blood	Mariannette Miller-Meeks	2025-10-08	7	1000	1943871
+67	New York Cancer & Blood	Mariannette Miller-Meeks	2025-10-08	8	1000	1943871
+67	New York Cancer & Blood	Mariannette Miller-Meeks	2025-10-08	9	1000	1943871
+67	New York Cancer & Blood	Mariannette Miller-Meeks	2025-10-08	10	1000	1943871
+67	New York Cancer & Blood	Mariannette Miller-Meeks	2025-10-08	11	1000	1943871
+67	New York Cancer & Blood	Mariannette Miller-Meeks	2025-10-08	12	1000	1943871
+67	New York Cancer & Blood	Mariannette Miller-Meeks	2025-10-08	13	1000	1943871
+68	New York Cancer & Blood	John Barrasso	2025-11-10	1	5000	1941826
+68	New York Cancer & Blood	John Barrasso	2025-11-10	2	3500	1941826
+68	New York Cancer & Blood	John Barrasso	2025-11-10	3	1000	1941826
+68	New York Cancer & Blood	John Barrasso	2025-11-10	4	1000	1941826
+68	New York Cancer & Blood	John Barrasso	2025-11-10	5	1000	1941826
+68	New York Cancer & Blood	John Barrasso	2025-11-10	6	1000	1941826
+68	New York Cancer & Blood	John Barrasso	2025-11-10	7	1000	1941826
+68	New York Cancer & Blood	John Barrasso	2025-11-10	8	1000	1941826
+68	New York Cancer & Blood	John Barrasso	2025-11-10	9	1000	1941826
+68	New York Cancer & Blood	John Barrasso	2025-11-10	10	1000	1941826
+68	New York Cancer & Blood	John Barrasso	2025-11-10	11	1000	1941826
+68	New York Cancer & Blood	John Barrasso	2025-11-10	12	1000	1941826
+68	New York Cancer & Blood	John Barrasso	2025-11-10	13	1000	1941826
+68	New York Cancer & Blood	John Barrasso	2025-11-10	14	1000	1941826
+68	New York Cancer & Blood	John Barrasso	2025-11-10	15	1000	1941826
+68	New York Cancer & Blood	John Barrasso	2025-11-10	16	1000	1941826
+68	New York Cancer & Blood	John Barrasso	2025-11-10	17	1000	1941826
+69	New York Cancer & Blood	Greg Murphy	2026-02-05	1	3500	1948185
+69	New York Cancer & Blood	Greg Murphy	2026-02-05	2	1000	1948185
+69	New York Cancer & Blood	Greg Murphy	2026-02-05	3	1000	1948185
+69	New York Cancer & Blood	Greg Murphy	2026-02-05	4	1000	1948185
+69	New York Cancer & Blood	Greg Murphy	2026-02-05	5	1000	1948185
+69	New York Cancer & Blood	Greg Murphy	2026-02-05	6	1000	1948185
+69	New York Cancer & Blood	Greg Murphy	2026-02-05	7	1000	1948185
+69	New York Cancer & Blood	Greg Murphy	2026-02-05	8	1000	1948185
+69	New York Cancer & Blood	Greg Murphy	2026-02-05	9	1000	1948185
+70	New York Cancer & Blood	Greg Murphy	2026-02-12	1	7000	2012984
+70	New York Cancer & Blood	Greg Murphy	2026-02-12	2	1500	2012984
+70	New York Cancer & Blood	Greg Murphy	2026-02-12	3	1500	2012984
+70	New York Cancer & Blood	Greg Murphy	2026-02-12	4	1500	2012984
+70	New York Cancer & Blood	Greg Murphy	2026-02-12	5	1500	2012984
+70	New York Cancer & Blood	Greg Murphy	2026-02-12	6	1000	2012984
+70	New York Cancer & Blood	Greg Murphy	2026-02-12	7	1000	2012984
+70	New York Cancer & Blood	Greg Murphy	2026-02-12	8	1000	2012984
+70	New York Cancer & Blood	Greg Murphy	2026-02-12	9	1000	2012984
+70	New York Cancer & Blood	Greg Murphy	2026-02-13	10	1000	2012984
+70	New York Cancer & Blood	Greg Murphy	2026-02-13	11	1000	2012984
+71	New York Cancer & Blood	Tom Suozzi	2026-03-10	1	2500	1964574
+71	New York Cancer & Blood	Tom Suozzi	2026-03-10	2	1000	1964574
+71	New York Cancer & Blood	Tom Suozzi	2026-03-10	3	2000	1964574
+71	New York Cancer & Blood	Tom Suozzi	2026-03-10	4	1000	1964574
+71	New York Cancer & Blood	Tom Suozzi	2026-03-10	5	1000	1964574
+71	New York Cancer & Blood	Tom Suozzi	2026-03-10	6	1000	1964574
+71	New York Cancer & Blood	Tom Suozzi	2026-03-10	7	1000	1964574
+71	New York Cancer & Blood	Tom Suozzi	2026-03-10	8	1000	1964574
+71	New York Cancer & Blood	Tom Suozzi	2026-03-10	9	1000	1964574
+71	New York Cancer & Blood	Tom Suozzi	2026-03-10	10	1000	1964574
+71	New York Cancer & Blood	Tom Suozzi	2026-03-10	11	1000	1964574
+71	New York Cancer & Blood	Tom Suozzi	2026-03-10	12	1000	1964574
+71	New York Cancer & Blood	Tom Suozzi	2026-03-10	13	1000	1964574
+71	New York Cancer & Blood	Tom Suozzi	2026-03-10	14	1000	1964574
+71	New York Cancer & Blood	Tom Suozzi	2026-03-10	15	1000	1964574
+71	New York Cancer & Blood	Tom Suozzi	2026-03-10	16	1000	1964574
+71	New York Cancer & Blood	Tom Suozzi	2026-03-10	17	1000	1964574
+71	New York Cancer & Blood	Tom Suozzi	2026-03-10	18	1000	1964574
+71	New York Cancer & Blood	Tom Suozzi	2026-03-10	19	1000	1964574
+71	New York Cancer & Blood	Tom Suozzi	2026-03-10	20	1000	1964574
+71	New York Cancer & Blood	Tom Suozzi	2026-03-10	21	1000	1964574
+71	New York Cancer & Blood	Tom Suozzi	2026-03-11	2	1500	1964574
+71	New York Cancer & Blood	Tom Suozzi	2026-03-11	22	1000	1964574
+72	New York Cancer & Blood	Nick LaLota	2026-03-25	1	7000	2015344
+72	New York Cancer & Blood	Nick LaLota	2026-03-25	3	1000	2015344
+72	New York Cancer & Blood	Nick LaLota	2026-03-25	4	1000	2015344
+72	New York Cancer & Blood	Nick LaLota	2026-03-25	5	1000	2015344
+72	New York Cancer & Blood	Nick LaLota	2026-03-25	6	1000	2015344
+72	New York Cancer & Blood	Nick LaLota	2026-03-25	7	1000	2015344
+72	New York Cancer & Blood	Nick LaLota	2026-03-25	8	1000	2015344
+72	New York Cancer & Blood	Nick LaLota	2026-03-25	9	1000	2015344
+72	New York Cancer & Blood	Nick LaLota	2026-03-25	10	1000	2015344
+72	New York Cancer & Blood	Nick LaLota	2026-03-26	2	1041.02	2015344
+73	New York Cancer & Blood	Nick LaLota	2026-03-31	1	1041.02	2015344
+73	New York Cancer & Blood	Nick LaLota	2026-03-31	2	1000	2015344
+73	New York Cancer & Blood	Nick LaLota	2026-03-31	3	1000	2015344
+73	New York Cancer & Blood	Nick LaLota	2026-03-31	4	1000	2015344
+73	New York Cancer & Blood	Nick LaLota	2026-03-31	5	1000	2015344
+73	New York Cancer & Blood	Nick LaLota	2026-03-31	6	1000	2015344
+74	New York Cancer & Blood	Team Morrisey (joint fund)	2026-04-24	1	5208.65	1988673
+74	New York Cancer & Blood	Team Morrisey (joint fund)	2026-04-24	2	2500	1988673
+74	New York Cancer & Blood	Team Morrisey (joint fund)	2026-04-24	3	1000	1988673
+74	New York Cancer & Blood	Team Morrisey (joint fund)	2026-04-24	4	1000	1988673
+74	New York Cancer & Blood	Team Morrisey (joint fund)	2026-04-24	5	1000	1988673
+74	New York Cancer & Blood	Team Morrisey (joint fund)	2026-04-24	6	1000	1988673
+74	New York Cancer & Blood	Team Morrisey (joint fund)	2026-04-24	7	1000	1988673
+75	New York Cancer & Blood	Team Morrisey (joint fund)	2026-06-30	1	2000	1988673
+75	New York Cancer & Blood	Team Morrisey (joint fund)	2026-06-30	2	1500	1988673
+75	New York Cancer & Blood	Team Morrisey (joint fund)	2026-06-30	3	1041.98	1988673
+75	New York Cancer & Blood	Team Morrisey (joint fund)	2026-06-30	4	1000	1988673
+75	New York Cancer & Blood	Team Morrisey (joint fund)	2026-06-30	5	1000	1988673
+75	New York Cancer & Blood	Team Morrisey (joint fund)	2026-06-30	6	1000	1988673
+75	New York Cancer & Blood	Team Morrisey (joint fund)	2026-06-30	7	1000	1988673
+75	New York Cancer & Blood	Team Morrisey (joint fund)	2026-06-30	8	1000	1988673
+75	New York Cancer & Blood	Team Morrisey (joint fund)	2026-06-30	9	1000	1988673
+75	New York Cancer & Blood	Team Morrisey (joint fund)	2026-06-30	10	1000	1988673
+75	New York Cancer & Blood	Team Morrisey (joint fund)	2026-06-30	11	1000	1988673
+76	New York Cancer & Blood	Brett Guthrie	2026-07-07	1	2500	2024138
+76	New York Cancer & Blood	Brett Guthrie	2026-07-07	2	1041.02	2024138
+76	New York Cancer & Blood	Brett Guthrie	2026-07-07	3	1000	2024138
+76	New York Cancer & Blood	Brett Guthrie	2026-07-07	4	1000	2024138
+76	New York Cancer & Blood	Brett Guthrie	2026-07-07	5	1000	2024138
+76	New York Cancer & Blood	Brett Guthrie	2026-07-07	6	1000	2024138
+76	New York Cancer & Blood	Brett Guthrie	2026-07-07	7	1000	2024138
+76	New York Cancer & Blood	Brett Guthrie	2026-07-07	8	1000	2024138
+76	New York Cancer & Blood	Brett Guthrie	2026-07-07	9	1000	2024138
+76	New York Cancer & Blood	Brett Guthrie	2026-07-07	10	1000	2024138
+76	New York Cancer & Blood	Brett Guthrie	2026-07-07	11	1000	2024138
+76	New York Cancer & Blood	Brett Guthrie	2026-07-07	12	1000	2024138
+77	New York Cancer & Blood	Brett Guthrie	2026-07-15	1	1041.02	2024138
+77	New York Cancer & Blood	Brett Guthrie	2026-07-15	2	1041.02	2024138
+77	New York Cancer & Blood	Brett Guthrie	2026-07-15	3	1000	2024138
+77	New York Cancer & Blood	Brett Guthrie	2026-07-15	4	1000	2024138
+77	New York Cancer & Blood	Brett Guthrie	2026-07-16	5	1000	2024138
+78	New York Cancer & Blood	Nick LaLota	2026-09-21	1	1000	2016846
+78	New York Cancer & Blood	Nick LaLota	2026-09-21	2	1000	2016846
+78	New York Cancer & Blood	Nick LaLota	2026-09-21	3	1000	2016846
+78	New York Cancer & Blood	Nick LaLota	2026-09-21	4	1000	2016846
+78	New York Cancer & Blood	Nick LaLota	2026-09-21	5	1000	2016846
+78	New York Cancer & Blood	Nick LaLota	2026-09-21	6	1000	2016846
+78	New York Cancer & Blood	Nick LaLota	2026-09-21	7	1000	2016846
+78	New York Cancer & Blood	Nick LaLota	2026-09-21	8	1000	2016846
+78	New York Cancer & Blood	Nick LaLota	2026-09-21	9	1000	2016846
+78	New York Cancer & Blood	Nick LaLota	2026-09-21	10	1000	2016846
+78	New York Cancer & Blood	Nick LaLota	2026-09-21	11	1000	2016846
+78	New York Cancer & Blood	Nick LaLota	2026-09-21	12	1000	2016846
+78	New York Cancer & Blood	Nick LaLota	2026-09-21	13	1000	2016846
+78	New York Cancer & Blood	Nick LaLota	2026-09-21	14	1000	2016846
+78	New York Cancer & Blood	Nick LaLota	2026-09-21	15	1000	2016846
+78	New York Cancer & Blood	Nick LaLota	2026-09-21	16	1000	2016846
+79	New York Cancer & Blood	Tom Suozzi	2026-10-19	1	1500	2057201
+79	New York Cancer & Blood	Tom Suozzi	2026-10-19	2	1000	2057201
+79	New York Cancer & Blood	Tom Suozzi	2026-10-19	3	1000	2057201
+79	New York Cancer & Blood	Tom Suozzi	2026-10-19	4	1000	2057201
+79	New York Cancer & Blood	Tom Suozzi	2026-10-19	5	1000	2057201
+79	New York Cancer & Blood	Tom Suozzi	2026-10-19	6	1000	2057201
+79	New York Cancer & Blood	Tom Suozzi	2026-10-19	7	1000	2057201
+79	New York Cancer & Blood	Tom Suozzi	2026-10-19	8	1000	2057201
+79	New York Cancer & Blood	Tom Suozzi	2026-10-19	9	1000	2057201
+79	New York Cancer & Blood	Tom Suozzi	2026-10-19	10	1000	2057201
+79	New York Cancer & Blood	Tom Suozzi	2026-10-19	11	1000	2057201
+80	Apollo	Virginia Foxx	2025-04-08	1	3300	1900772
+80	Apollo	Virginia Foxx	2025-04-09	2	3300	1900772
+80	Apollo	Virginia Foxx	2025-04-09	3	3300	1900772
+80	Apollo	Virginia Foxx	2025-04-09	4	3300	1900772
+80	Apollo	Virginia Foxx	2025-04-09	5	3300	1900772
+80	Apollo	Virginia Foxx	2025-04-09	6	3300	1900772
+80	Apollo	Virginia Foxx	2025-04-09	8	1500	1900772
+80	Apollo	Virginia Foxx	2025-04-10	7	3300	1900772
+80	Apollo	Virginia Foxx	2025-04-10	9	1000	1900772
+81	Apollo	Bill Hagerty	2025-04-23	2	4000	1902739
+81	Apollo	Bill Hagerty	2025-04-23	3	2500	1902739
+81	Apollo	Bill Hagerty	2025-04-24	1	4500	1902739
+81	Apollo	Bill Hagerty	2025-04-24	5	1200	1902739
+81	Apollo	Bill Hagerty	2025-04-24	5	1200	1902739
+81	Apollo	Bill Hagerty	2025-04-24	6	1500	1902739
+81	Apollo	Bill Hagerty	2025-04-24	7	1000	1902739
+81	Apollo	Bill Hagerty	2025-04-25	4	2500	1902739
+82	Apollo	Mark Warner	2025-04-28	5	3000	1902438
+82	Apollo	Mark Warner	2025-04-29	1	3500	1902438
+82	Apollo	Mark Warner	2025-04-29	2	3500	1902438
+82	Apollo	Mark Warner	2025-04-29	3	3500	1902438
+82	Apollo	Mark Warner	2025-04-29	4	3500	1902438
+83	Apollo	Bill Cassidy	2025-06-04	3	2500	1903022
+83	Apollo	Bill Cassidy	2025-06-04	6	1000	1903022
+83	Apollo	Bill Cassidy	2025-06-05	2	3000	1903022
+83	Apollo	Bill Cassidy	2025-06-05	4	2500	1903022
+83	Apollo	Bill Cassidy	2025-06-05	5	2500	1903022
+83	Apollo	Bill Cassidy	2025-06-06	1	3500	1903022
+84	Apollo	Bill Cassidy	2025-06-16	1	2500	1903022
+84	Apollo	Bill Cassidy	2025-06-17	2	2500	1903022
+84	Apollo	Bill Cassidy	2025-06-17	3	2500	1903022
+84	Apollo	Bill Cassidy	2025-06-17	4	2500	1903022
+84	Apollo	Bill Cassidy	2025-06-18	5	2500	1903022
+85	Apollo	John Cornyn	2025-06-17	1	7000	1903056
+85	Apollo	John Cornyn	2025-06-17	3	1769.73	1903060
+85	Apollo	John Cornyn	2025-06-17	4	1300	1903060
+85	Apollo	John Cornyn	2025-06-17	5	1000	1903060
+85	Apollo	John Cornyn	2025-06-19	2	5000	1903060
+86	Apollo	Chris Coons	2025-08-05	1	2000	1920194
+86	Apollo	Chris Coons	2025-08-05	1	1000	1920194
+86	Apollo	Chris Coons	2025-08-05	4	2000	1920194
+86	Apollo	Chris Coons	2025-08-05	5	1500	1920194
+86	Apollo	Chris Coons	2025-08-05	6	1000	1920194
+86	Apollo	Chris Coons	2025-08-06	3	2500	1920194
+86	Apollo	Chris Coons	2025-08-07	2	3000	1920194
+87	Apollo	Dan Sullivan	2026-07-07	1	5500	2015053
+87	Apollo	Dan Sullivan	2026-07-07	4	3200	2015053
+87	Apollo	Dan Sullivan	2026-07-07	5	2500	2015053
+87	Apollo	Dan Sullivan	2026-07-07	6	1500	2015053
+87	Apollo	Dan Sullivan	2026-07-07	7	1500	2015053
+87	Apollo	Dan Sullivan	2026-07-08	2	3500	2015053
+87	Apollo	Dan Sullivan	2026-07-09	3	3500	2015053
+88	Apollo	John Barrasso	2026-07-12	6	1500	2021386
+88	Apollo	John Barrasso	2026-07-13	1	3500	2021386
+88	Apollo	John Barrasso	2026-07-13	1	3500	2021386
+88	Apollo	John Barrasso	2026-07-13	2	3500	2021386
+88	Apollo	John Barrasso	2026-07-13	2	500	2021386
+88	Apollo	John Barrasso	2026-07-13	5	3000	2021386
+88	Apollo	John Barrasso	2026-07-14	3	3500	2021386
+88	Apollo	John Barrasso	2026-07-14	4	3500	2021386
+89	Apollo	John Thune	2026-07-28	2	3500	2026058
+89	Apollo	John Thune	2026-07-28	3	3500	2026058
+89	Apollo	John Thune	2026-07-28	4	2000	2026058
+89	Apollo	John Thune	2026-07-29	1	7000	2026058
+89	Apollo	John Thune	2026-07-29	5	1000	2026058
+90	Motley Rice	Roy Cooper	2026-05-17	3	3500	1996184
+90	Motley Rice	Roy Cooper	2026-05-18	1	5000	1996184
+90	Motley Rice	Roy Cooper	2026-05-18	2	5000	1996184
+90	Motley Rice	Roy Cooper	2026-05-18	4	3500	1996184
+90	Motley Rice	Roy Cooper	2026-05-18	5	3500	1996184
+90	Motley Rice	Roy Cooper	2026-05-18	6	3500	1996184
+90	Motley Rice	Roy Cooper	2026-05-18	7	3500	1995828
+90	Motley Rice	Roy Cooper	2026-05-18	8	3500	1996184
+90	Motley Rice	Roy Cooper	2026-05-18	9	2500	1996184
+90	Motley Rice	Roy Cooper	2026-05-18	10	2000	1996184
+90	Motley Rice	Roy Cooper	2026-05-18	11	2000	1996184
+90	Motley Rice	Roy Cooper	2026-05-18	12	1000	1996184
+91	Motley Rice	Mary Peltola	2026-10-09	3	1000	2038277
+91	Motley Rice	Mary Peltola	2026-10-09	4	1000	2038277
+91	Motley Rice	Mary Peltola	2026-10-09	5	1000	2039590
+91	Motley Rice	Mary Peltola	2026-10-10	1	3500	2038277
+91	Motley Rice	Mary Peltola	2026-10-11	2	3000	2038277
+91	Motley Rice	Mary Peltola	2026-10-11	6	1000	2038277
+92	Motley Rice	Sherrod Brown	2026-10-09	3	1000	2039000
+92	Motley Rice	Sherrod Brown	2026-10-09	4	1000	2039000
+92	Motley Rice	Sherrod Brown	2026-10-09	5	1000	2039016
+92	Motley Rice	Sherrod Brown	2026-10-11	1	3500	2039000
+92	Motley Rice	Sherrod Brown	2026-10-11	2	3000	2039000
+92	Motley Rice	Sherrod Brown	2026-10-11	6	1000	2039000
+93	Motley Rice	Adam Hamilton	2026-10-11	2	3000	2040157
+93	Motley Rice	Adam Hamilton	2026-10-12	4	1000	2040157
+93	Motley Rice	Adam Hamilton	2026-10-12	5	1000	2040157
+93	Motley Rice	Adam Hamilton	2026-10-13	1	3500	2040157
+93	Motley Rice	Adam Hamilton	2026-10-13	3	2500	2040157
+93	Motley Rice	Adam Hamilton	2026-10-13	6	1000	2040157
+94	Motley Rice	Annie Andrews	2026-10-11	3	3000	2051478
+94	Motley Rice	Annie Andrews	2026-10-11	4	2500	2051478
+94	Motley Rice	Annie Andrews	2026-10-11	6	1000	2051478
+94	Motley Rice	Annie Andrews	2026-10-11	7	1000	2051478
+94	Motley Rice	Annie Andrews	2026-10-12	1	3500	2051478
+94	Motley Rice	Annie Andrews	2026-10-12	8	1000	2051478
+94	Motley Rice	Annie Andrews	2026-10-12	9	1000	2051478
+94	Motley Rice	Annie Andrews	2026-10-13	2	3500	2051478
+94	Motley Rice	Annie Andrews	2026-10-13	5	2000	2051478
+95	Motley Rice	Chris Pappas	2026-10-11	3	3000	2036927
+95	Motley Rice	Chris Pappas	2026-10-12	5	1000	2036927
+95	Motley Rice	Chris Pappas	2026-10-12	6	1000	2036927
+95	Motley Rice	Chris Pappas	2026-10-13	1	3500	2036927
+95	Motley Rice	Chris Pappas	2026-10-13	2	3500	2036927
+95	Motley Rice	Chris Pappas	2026-10-13	4	2000	2036927
+96	Motley Rice	Maine Victory Fund 2026 (joint fund)	2026-10-11	3	3000	2038974
+96	Motley Rice	Maine Victory Fund 2026 (joint fund)	2026-10-12	4	2000	2038974
+96	Motley Rice	Maine Victory Fund 2026 (joint fund)	2026-10-12	5	1000	2038974
+96	Motley Rice	Maine Victory Fund 2026 (joint fund)	2026-10-12	6	1000	2038974
+96	Motley Rice	Maine Victory Fund 2026 (joint fund)	2026-10-13	1	3500	2038974
+96	Motley Rice	Maine Victory Fund 2026 (joint fund)	2026-10-13	2	3500	2038974
+96	Motley Rice	Maine Victory Fund 2026 (joint fund)	2026-10-13	7	1000	2038974
+97	Motley Rice	Mary Peltola	2026-10-12	3	1000	2038277
+97	Motley Rice	Mary Peltola	2026-10-12	5	1000	2038277
+97	Motley Rice	Mary Peltola	2026-10-13	1	3500	2038277
+97	Motley Rice	Mary Peltola	2026-10-13	2	3500	2038277
+97	Motley Rice	Mary Peltola	2026-10-13	4	2000	2038277
+97	Motley Rice	Mary Peltola	2026-10-13	6	1000	2038277
+97	Motley Rice	Mary Peltola	2026-10-14	3	1000	2038277
+97	Motley Rice	Mary Peltola	2026-10-14	7	1000	2038277
+98	Motley Rice	Sherrod Brown	2026-10-12	1	3500	2039000
+98	Motley Rice	Sherrod Brown	2026-10-12	5	2000	2039000
+98	Motley Rice	Sherrod Brown	2026-10-12	6	1000	2039000
+98	Motley Rice	Sherrod Brown	2026-10-12	7	1000	2039000
+98	Motley Rice	Sherrod Brown	2026-10-13	2	3500	2039000
+98	Motley Rice	Sherrod Brown	2026-10-13	3	3500	2039000
+98	Motley Rice	Sherrod Brown	2026-10-13	4	3500	2039000
+98	Motley Rice	Sherrod Brown	2026-10-13	8	1000	2039000
+98	Motley Rice	Sherrod Brown	2026-10-14	6	1000	2039000
+99	Motley Rice	Chris Pappas	2026-10-14	6	2000	2036927
+99	Motley Rice	Chris Pappas	2026-10-14	7	1000	2036927
+99	Motley Rice	Chris Pappas	2026-10-15	1	3500	2057927
+99	Motley Rice	Chris Pappas	2026-10-15	2	3500	2057927
+99	Motley Rice	Chris Pappas	2026-10-15	3	3500	2057927
+99	Motley Rice	Chris Pappas	2026-10-15	4	3500	2057927
+99	Motley Rice	Chris Pappas	2026-10-15	8	1000	2057927
+99	Motley Rice	Chris Pappas	2026-10-16	5	3500	2057927
+100	Motley Rice	Maine Victory Fund 2026 (joint fund)	2026-10-14	6	2000	2038974
+100	Motley Rice	Maine Victory Fund 2026 (joint fund)	2026-10-14	8	1000	2038974
+100	Motley Rice	Maine Victory Fund 2026 (joint fund)	2026-10-15	1	3500	2057664
+100	Motley Rice	Maine Victory Fund 2026 (joint fund)	2026-10-15	2	3500	2057664
+100	Motley Rice	Maine Victory Fund 2026 (joint fund)	2026-10-15	3	3500	2057664
+100	Motley Rice	Maine Victory Fund 2026 (joint fund)	2026-10-15	4	3500	2057664
+100	Motley Rice	Maine Victory Fund 2026 (joint fund)	2026-10-15	7	2000	2057664
+100	Motley Rice	Maine Victory Fund 2026 (joint fund)	2026-10-16	5	3500	2057664
+101	Motley Rice	Mary Peltola	2026-10-15	1	3500	2056222
+101	Motley Rice	Mary Peltola	2026-10-15	2	3500	2056222
+101	Motley Rice	Mary Peltola	2026-10-15	3	3500	2056222
+101	Motley Rice	Mary Peltola	2026-10-15	4	3500	2056222
+101	Motley Rice	Mary Peltola	2026-10-15	6	1000	2056222
+101	Motley Rice	Mary Peltola	2026-10-16	5	3500	2056222
+102	Motley Rice	Sherrod Brown	2026-10-15	1	3500	2058960
+102	Motley Rice	Sherrod Brown	2026-10-15	2	3500	2058960
+102	Motley Rice	Sherrod Brown	2026-10-15	3	3500	2058960
+102	Motley Rice	Sherrod Brown	2026-10-15	4	3500	2058960
+102	Motley Rice	Sherrod Brown	2026-10-15	6	3000	2058960
+102	Motley Rice	Sherrod Brown	2026-10-15	7	1000	2058960
+102	Motley Rice	Sherrod Brown	2026-10-16	5	3500	2058960
+103	Motley Rice	Scott Colom	2026-11-04	1	3500	2059202
+103	Motley Rice	Scott Colom	2026-11-05	2	3500	2059202
+103	Motley Rice	Scott Colom	2026-11-05	3	3500	2059202
+103	Motley Rice	Scott Colom	2026-11-05	4	3500	2059202
+103	Motley Rice	Scott Colom	2026-11-05	5	2000	2059202
+103	Motley Rice	Scott Colom	2026-11-05	6	1000	2059202
+103	Motley Rice	Scott Colom	2026-11-05	7	1000	2059202
+103	Motley Rice	Scott Colom	2026-11-05	8	1000	2059202
+103	Motley Rice	Scott Colom	2026-11-05	9	1000	2059202
+103	Motley Rice	Scott Colom	2026-11-05	10	1000	2059202
+103	Motley Rice	Scott Colom	2026-11-06	11	1000	2059202
+104	Miller Strategies	Ted Cruz	2025-06-16	1	2500	1902725
+104	Miller Strategies	Ted Cruz	2025-06-16	2	2500	1902725
+104	Miller Strategies	Ted Cruz	2025-06-16	3	2500	1902725
+104	Miller Strategies	Ted Cruz	2025-06-16	4	1500	1902725
+104	Miller Strategies	Ted Cruz	2025-06-16	5	1000	1902725
+105	Miller Strategies	Ashley Moody	2025-09-24	1	5000	1920236
+105	Miller Strategies	Ashley Moody	2025-09-24	2	2000	1920236
+105	Miller Strategies	Ashley Moody	2025-09-24	3	1000	1920236
+105	Miller Strategies	Ashley Moody	2025-09-24	4	1000	1920236
+105	Miller Strategies	Ashley Moody	2025-09-24	5	1000	1920236
+105	Miller Strategies	Ashley Moody	2025-09-24	6	1000	1920236
+105	Miller Strategies	Ashley Moody	2025-09-25	7	1000	1920236
+106	Miller Strategies	Michael Whatley	2025-09-30	1	3500	1940675
+106	Miller Strategies	Michael Whatley	2025-09-30	1	3500	1940675
+106	Miller Strategies	Michael Whatley	2025-09-30	2	3500	1921308
+106	Miller Strategies	Michael Whatley	2025-09-30	3	3500	1921308
+106	Miller Strategies	Michael Whatley	2025-09-30	4	3500	1921308
+106	Miller Strategies	Michael Whatley	2025-09-30	5	3500	1921308
+106	Miller Strategies	Michael Whatley	2025-09-30	6	3500	1921308
+106	Miller Strategies	Michael Whatley	2025-09-30	7	2500	1921308
+106	Miller Strategies	Michael Whatley	2025-09-30	8	2500	1921308
+106	Miller Strategies	Michael Whatley	2025-09-30	9	2500	1921308
+107	Miller Strategies	Tim Sheehy	2025-10-20	3	1000	1971413
+107	Miller Strategies	Tim Sheehy	2025-10-20	4	1000	1971413
+107	Miller Strategies	Tim Sheehy	2025-10-20	5	1000	1971413
+107	Miller Strategies	Tim Sheehy	2025-10-20	6	1000	1971413
+107	Miller Strategies	Tim Sheehy	2025-10-20	7	1000	1971413
+107	Miller Strategies	Tim Sheehy	2025-10-21	1	2500	1971413
+107	Miller Strategies	Tim Sheehy	2025-10-22	2	2500	1971413
+108	Miller Strategies	Battleground PA (joint fund)	2026-04-13	2	14000	1994331
+108	Miller Strategies	Battleground PA (joint fund)	2026-04-13	3	14000	1994331
+108	Miller Strategies	Battleground PA (joint fund)	2026-04-13	4	14000	1994331
+108	Miller Strategies	Battleground PA (joint fund)	2026-04-14	1	34900	1994331
+108	Miller Strategies	Battleground PA (joint fund)	2026-04-14	5	14000	1994331
+108	Miller Strategies	Battleground PA (joint fund)	2026-04-14	6	14000	1994331
+108	Miller Strategies	Battleground PA (joint fund)	2026-04-14	7	14000	1994331
+108	Miller Strategies	Battleground PA (joint fund)	2026-04-14	8	14000	1994331
+109	Miller Strategies	Jim Jordan	2026-04-28	1	5000	2005521
+109	Miller Strategies	Jim Jordan	2026-04-28	2	3500	2005521
+109	Miller Strategies	Jim Jordan	2026-04-28	4	1000	2005521
+109	Miller Strategies	Jim Jordan	2026-04-28	5	1000	2005521
+109	Miller Strategies	Jim Jordan	2026-04-29	3	2000	2005521
+110	Miller Strategies	Julia Letlow	2026-06-08	2	3500	2027148
+110	Miller Strategies	Julia Letlow	2026-06-09	3	3500	2027148
+110	Miller Strategies	Julia Letlow	2026-06-09	4	3500	2027148
+110	Miller Strategies	Julia Letlow	2026-06-09	5	1000	2027148
+110	Miller Strategies	Julia Letlow	2026-06-09	6	1000	2027148
+110	Miller Strategies	Julia Letlow	2026-06-09	7	1000	2027148
+110	Miller Strategies	Julia Letlow	2026-06-10	1	1500	2027148
+110	Miller Strategies	Julia Letlow	2026-06-10	1	3500	2027148
+111	Miller Strategies	Virginia Foxx	2026-10-19	1	3500	2055657
+111	Miller Strategies	Virginia Foxx	2026-10-19	2	2000	2055657
+111	Miller Strategies	Virginia Foxx	2026-10-19	3	1000	2055657
+111	Miller Strategies	Virginia Foxx	2026-10-19	4	1000	2055657
+111	Miller Strategies	Virginia Foxx	2026-10-21	5	1000	2055657
+112	Blackstone	Ritchie Torres	2025-03-19	1	7000	1886767
+112	Blackstone	Ritchie Torres	2025-03-19	2	7000	1886767
+112	Blackstone	Ritchie Torres	2025-03-19	3	7000	1886767
+112	Blackstone	Ritchie Torres	2025-03-19	4	3500	1886767
+112	Blackstone	Ritchie Torres	2025-03-19	6	1000	1886767
+112	Blackstone	Ritchie Torres	2025-03-21	5	3500	1886767
+113	Blackstone	Bill Cassidy	2025-03-24	3	3500	1909499
+113	Blackstone	Bill Cassidy	2025-03-25	1	7000	1909499
+113	Blackstone	Bill Cassidy	2025-03-25	2	5000	1909499
+113	Blackstone	Bill Cassidy	2025-03-25	4	3500	1909499
+113	Blackstone	Bill Cassidy	2025-03-25	5	3500	1909499
+114	Blackstone	John Cornyn	2025-03-24	4	3500	1886762
+114	Blackstone	John Cornyn	2025-03-24	7	1500	1886762
+114	Blackstone	John Cornyn	2025-03-25	1	7000	1886762
+114	Blackstone	John Cornyn	2025-03-25	2	5400	1886762
+114	Blackstone	John Cornyn	2025-03-25	3	3600	1886762
+114	Blackstone	John Cornyn	2025-03-25	5	3500	1886762
+114	Blackstone	John Cornyn	2025-03-25	6	3500	1886762
+115	Blackstone	Ritchie Torres	2025-03-31	1	7000	1886767
+115	Blackstone	Ritchie Torres	2025-04-01	2	7000	1900769
+115	Blackstone	Ritchie Torres	2025-04-01	3	3500	1900769
+115	Blackstone	Ritchie Torres	2025-04-01	4	3500	1900769
+115	Blackstone	Ritchie Torres	2025-04-02	5	3500	1900769
+116	Blackstone	Susan Collins	2025-05-13	1	12000	1907893
+116	Blackstone	Susan Collins	2025-05-13	2	7000	1907893
+116	Blackstone	Susan Collins	2025-05-13	5	3500	1907893
+116	Blackstone	Susan Collins	2025-05-14	3	7000	1907893
+116	Blackstone	Susan Collins	2025-05-14	4	7000	1907893
+116	Blackstone	Susan Collins	2025-05-14	6	3500	1907893
+117	Blackstone	Steve Daines	2025-11-21	1	3500	1940076
+117	Blackstone	Steve Daines	2025-11-21	2	3500	1940076
+117	Blackstone	Steve Daines	2025-11-21	3	3500	1940076
+117	Blackstone	Steve Daines	2025-11-21	4	3500	1940076
+117	Blackstone	Steve Daines	2025-11-21	5	3500	1940076
+118	Blackstone	Michael Whatley	2026-03-30	1	3500	1965829
+118	Blackstone	Michael Whatley	2026-03-30	2	3500	1965829
+118	Blackstone	Michael Whatley	2026-03-30	6	2500	1965829
+118	Blackstone	Michael Whatley	2026-03-31	3	3500	1965829
+118	Blackstone	Michael Whatley	2026-03-31	4	3500	1965829
+118	Blackstone	Michael Whatley	2026-03-31	5	3500	1965829
+119	Blackstone	Andy Barr	2026-08-18	1	3500	2022819
+119	Blackstone	Andy Barr	2026-08-18	2	3500	2022819
+119	Blackstone	Andy Barr	2026-08-18	3	3500	2022819
+119	Blackstone	Andy Barr	2026-08-18	5	2500	2022819
+119	Blackstone	Andy Barr	2026-08-19	4	2602.54	2022819
+119	Blackstone	Andy Barr	2026-08-19	6	2500	2022819
+120	Blackstone	David Kustoff	2026-08-18	1	3500	2024040
+120	Blackstone	David Kustoff	2026-08-18	2	3500	2024040
+120	Blackstone	David Kustoff	2026-08-18	3	3500	2024040
+120	Blackstone	David Kustoff	2026-08-18	4	3500	2024040
+120	Blackstone	David Kustoff	2026-08-18	5	3500	2024040
+120	Blackstone	David Kustoff	2026-08-18	6	3500	2024040
+120	Blackstone	David Kustoff	2026-08-18	7	3500	2024040
+120	Blackstone	David Kustoff	2026-08-19	8	3500	2024040
+120	Blackstone	David Kustoff	2026-08-20	9	3500	2024040
+121	Capital Group	Hakeem Jeffries	2025-04-07	1	5000	1903278
+121	Capital Group	Hakeem Jeffries	2025-04-07	2	5000	1903278
+121	Capital Group	Hakeem Jeffries	2025-04-07	3	5000	1903278
+121	Capital Group	Hakeem Jeffries	2025-04-07	7	2500	1903278
+121	Capital Group	Hakeem Jeffries	2025-04-07	8	2500	1903278
+121	Capital Group	Hakeem Jeffries	2025-04-08	4	5000	1903278
+121	Capital Group	Hakeem Jeffries	2025-04-08	5	5000	1903278
+121	Capital Group	Hakeem Jeffries	2025-04-08	6	5000	1903278
+121	Capital Group	Hakeem Jeffries	2025-04-08	9	2500	1903278
+121	Capital Group	Hakeem Jeffries	2025-04-08	10	2500	1903278
+121	Capital Group	Hakeem Jeffries	2025-04-09	11	2500	1903278
+122	Capital Group	Bill Hagerty	2025-05-21	1	5000	1909080
+122	Capital Group	Bill Hagerty	2025-05-21	2	1500	1909080
+122	Capital Group	Bill Hagerty	2025-05-21	2	3500	1909080
+122	Capital Group	Bill Hagerty	2025-05-21	3	5000	1909080
+122	Capital Group	Bill Hagerty	2025-05-21	4	5000	1909080
+122	Capital Group	Bill Hagerty	2025-05-21	5	5000	1909080
+122	Capital Group	Bill Hagerty	2025-05-21	6	5000	1909080
+122	Capital Group	Bill Hagerty	2025-05-21	7	5000	1909080
+122	Capital Group	Bill Hagerty	2025-05-21	12	2500	1909080
+122	Capital Group	Bill Hagerty	2025-05-21	13	2500	1909080
+122	Capital Group	Bill Hagerty	2025-05-21	14	2500	1909080
+122	Capital Group	Bill Hagerty	2025-05-21	15	2500	1909080
+122	Capital Group	Bill Hagerty	2025-05-22	8	5000	1909080
+122	Capital Group	Bill Hagerty	2025-05-22	9	5000	1909080
+122	Capital Group	Bill Hagerty	2025-05-22	10	5000	1909080
+122	Capital Group	Bill Hagerty	2025-05-22	11	5000	1909080
+123	Capital Group	Bill Hagerty	2025-05-27	1	5000	1909080
+123	Capital Group	Bill Hagerty	2025-05-27	4	2500	1909080
+123	Capital Group	Bill Hagerty	2025-05-27	5	2500	1909080
+123	Capital Group	Bill Hagerty	2025-05-28	2	5000	1909080
+123	Capital Group	Bill Hagerty	2025-05-28	3	5000	1909080
+123	Capital Group	Bill Hagerty	2025-05-28	6	2500	1909080
+123	Capital Group	Bill Hagerty	2025-05-28	7	2500	1909080
+124	Capital Group	Bryan Steil	2025-11-12	1	3500	1938590
+124	Capital Group	Bryan Steil	2025-11-12	1	1705.08	1938590
+124	Capital Group	Bryan Steil	2025-11-12	2	3500	1938590
+124	Capital Group	Bryan Steil	2025-11-12	2	1500	1938590
+124	Capital Group	Bryan Steil	2025-11-12	3	3500	1938590
+124	Capital Group	Bryan Steil	2025-11-12	3	1500	1938590
+124	Capital Group	Bryan Steil	2025-11-12	4	3500	1938590
+124	Capital Group	Bryan Steil	2025-11-12	4	1500	1938590
+124	Capital Group	Bryan Steil	2025-11-12	5	3500	1938590
+124	Capital Group	Bryan Steil	2025-11-12	5	1500	1938590
+124	Capital Group	Bryan Steil	2025-11-12	6	2500	1938590
+125	Capital Group	Ben Ray Luján	2026-05-10	1	1500	2026568
+125	Capital Group	Ben Ray Luján	2026-05-10	1	3500	2026568
+125	Capital Group	Ben Ray Luján	2026-05-10	5	2500	2026568
+125	Capital Group	Ben Ray Luján	2026-05-11	2	3500	2026568
+125	Capital Group	Ben Ray Luján	2026-05-11	2	1500	2026568
+125	Capital Group	Ben Ray Luján	2026-05-11	6	2500	2026568
+125	Capital Group	Ben Ray Luján	2026-05-12	3	3500	2026568
+125	Capital Group	Ben Ray Luján	2026-05-12	3	1500	2026568
+125	Capital Group	Ben Ray Luján	2026-05-12	4	3500	2026568
+125	Capital Group	Ben Ray Luján	2026-05-12	4	1500	2026568
+126	Capital Group	Zach Nunn	2026-07-24	1	5000	2025659
+126	Capital Group	Zach Nunn	2026-07-24	2	5000	2025659
+126	Capital Group	Zach Nunn	2026-07-24	3	5000	2025659
+126	Capital Group	Zach Nunn	2026-07-24	4	5000	2025659
+126	Capital Group	Zach Nunn	2026-07-24	5	2500	2025659
+126	Capital Group	Zach Nunn	2026-07-24	6	2500	2025659
+126	Capital Group	Zach Nunn	2026-07-24	7	2500	2025659
+126	Capital Group	Zach Nunn	2026-07-24	8	2500	2025659
+126	Capital Group	Zach Nunn	2026-07-24	9	2500	2025659
+127	Capital Group	Mike Rounds	2026-08-05	1	2500	2026951
+127	Capital Group	Mike Rounds	2026-08-05	2	2500	2026951
+127	Capital Group	Mike Rounds	2026-08-06	3	2500	2026951
+127	Capital Group	Mike Rounds	2026-08-06	4	2500	2026951
+127	Capital Group	Mike Rounds	2026-08-06	5	2500	2026951
+127	Capital Group	Mike Rounds	2026-08-06	6	2500	2026951
+128	Capital Group	Mike Rounds	2026-08-10	1	3500	2026951
+128	Capital Group	Mike Rounds	2026-08-10	1	1500	2026951
+128	Capital Group	Mike Rounds	2026-08-10	2	2500	2026951
+128	Capital Group	Mike Rounds	2026-08-10	3	2500	2026951
+128	Capital Group	Mike Rounds	2026-08-10	4	2500	2026951
+128	Capital Group	Mike Rounds	2026-08-11	5	2500	2026951
+129	Capital Group	Sam Liccardo	2026-10-07	1	3500	2036893
+129	Capital Group	Sam Liccardo	2026-10-07	2	3500	2036893
+129	Capital Group	Sam Liccardo	2026-10-07	3	3500	2036893
+129	Capital Group	Sam Liccardo	2026-10-07	4	3500	2036893
+129	Capital Group	Sam Liccardo	2026-10-07	5	3500	2036893
+129	Capital Group	Sam Liccardo	2026-10-07	6	3500	2036893
+129	Capital Group	Sam Liccardo	2026-10-07	8	2500	2036893
+129	Capital Group	Sam Liccardo	2026-10-08	7	3500	2036893
+130	Herzog	Jason Smith	2025-12-11	1	3500	1942114
+130	Herzog	Jason Smith	2025-12-11	2	3500	1942114
+130	Herzog	Jason Smith	2025-12-11	3	3500	1942114
+130	Herzog	Jason Smith	2025-12-11	4	3500	1942114
+130	Herzog	Jason Smith	2025-12-11	5	3500	1942114
+130	Herzog	Jason Smith	2025-12-11	6	3500	1942114
+130	Herzog	Jason Smith	2025-12-11	7	3500	1942114
+130	Herzog	Jason Smith	2025-12-11	8	3500	1942114
+130	Herzog	Jason Smith	2025-12-11	9	3500	1942114
+130	Herzog	Jason Smith	2025-12-11	10	3500	1942114
+130	Herzog	Jason Smith	2025-12-11	11	3500	1942114
+130	Herzog	Jason Smith	2025-12-11	12	3500	1942114
+131	Herzog	Rick Brattin	2026-06-20	1	3500	1994226
+131	Herzog	Rick Brattin	2026-06-21	2	3500	1994226
+131	Herzog	Rick Brattin	2026-06-22	3	3500	1994226
+131	Herzog	Rick Brattin	2026-06-22	4	3500	1994226
+131	Herzog	Rick Brattin	2026-06-22	5	3500	1994226
+131	Herzog	Rick Brattin	2026-06-22	6	3500	1994226
+131	Herzog	Rick Brattin	2026-06-22	7	3500	1994226
+131	Herzog	Rick Brattin	2026-06-22	8	3500	1994226
+131	Herzog	Rick Brattin	2026-06-22	9	3500	1994226
+132	Herzog	Chris Stigall	2026-06-30	1	3500	1996172
+132	Herzog	Chris Stigall	2026-06-30	2	3500	1996172
+132	Herzog	Chris Stigall	2026-06-30	3	3500	1996172
+132	Herzog	Chris Stigall	2026-06-30	4	3500	1996172
+132	Herzog	Chris Stigall	2026-06-30	5	3500	1996172
+132	Herzog	Chris Stigall	2026-06-30	6	3500	1996172
+132	Herzog	Chris Stigall	2026-06-30	7	3500	1996172
+132	Herzog	Chris Stigall	2026-06-30	8	3500	1996172
+132	Herzog	Chris Stigall	2026-06-30	9	3500	1996172
+132	Herzog	Chris Stigall	2026-06-30	10	3500	1996172
+132	Herzog	Chris Stigall	2026-06-30	11	3500	1996172
+132	Herzog	Chris Stigall	2026-06-30	12	3500	1996172
+133	Herzog	Ashley Hinson	2026-08-03	1	3500	2025453
+133	Herzog	Ashley Hinson	2026-08-03	2	3500	2025453
+133	Herzog	Ashley Hinson	2026-08-03	3	3500	2025453
+133	Herzog	Ashley Hinson	2026-08-03	4	3500	2025453
+133	Herzog	Ashley Hinson	2026-08-03	5	3500	2025453
+133	Herzog	Ashley Hinson	2026-08-03	6	3500	2025453
+133	Herzog	Ashley Hinson	2026-08-03	7	3500	2025453
+133	Herzog	Ashley Hinson	2026-08-03	8	3500	2025453
+133	Herzog	Ashley Hinson	2026-08-03	9	3500	2025453
+133	Herzog	Ashley Hinson	2026-08-03	10	3500	2025453
+134	Herzog	Roger Marshall	2026-10-26	1	3500	2057409
+134	Herzog	Roger Marshall	2026-10-26	2	3500	2057409
+134	Herzog	Roger Marshall	2026-10-26	3	3500	2057409
+134	Herzog	Roger Marshall	2026-10-26	4	3500	2057409
+134	Herzog	Roger Marshall	2026-10-26	5	3500	2057409
+134	Herzog	Roger Marshall	2026-10-26	6	3500	2057409
+134	Herzog	Roger Marshall	2026-10-26	7	3500	2057409
+134	Herzog	Roger Marshall	2026-10-26	8	3500	2057409
+134	Herzog	Roger Marshall	2026-10-26	9	3500	2057409
+134	Herzog	Roger Marshall	2026-10-26	10	3500	2057409
+134	Herzog	Roger Marshall	2026-10-26	11	3500	2057409
+134	Herzog	Roger Marshall	2026-10-26	12	3500	2057409
+135	Herzog	Ashley Moody	2026-11-03	1	3500	2057230
+135	Herzog	Ashley Moody	2026-11-03	2	3500	2057230
+135	Herzog	Ashley Moody	2026-11-03	3	3500	2057230
+135	Herzog	Ashley Moody	2026-11-03	4	3500	2057230
+135	Herzog	Ashley Moody	2026-11-03	5	3500	2057230
+135	Herzog	Ashley Moody	2026-11-03	6	3500	2057230
+135	Herzog	Ashley Moody	2026-11-03	7	3500	2057230
+135	Herzog	Ashley Moody	2026-11-03	8	3500	2057230
+135	Herzog	Ashley Moody	2026-11-03	9	3500	2057230
+136	Herzog	David Rouzer	2026-11-03	1	3500	2057395
+136	Herzog	David Rouzer	2026-11-03	2	3500	2057395
+136	Herzog	David Rouzer	2026-11-03	3	3500	2057395
+136	Herzog	David Rouzer	2026-11-03	4	3500	2057395
+136	Herzog	David Rouzer	2026-11-03	5	3500	2057395
+136	Herzog	David Rouzer	2026-11-03	6	3500	2057395
+136	Herzog	David Rouzer	2026-11-03	7	3500	2057395
+136	Herzog	David Rouzer	2026-11-03	8	3500	2057395
+136	Herzog	David Rouzer	2026-11-03	9	3500	2057395
+137	Microsoft	Mark Warner	2025-02-27	1	3300	1908547
+137	Microsoft	Mark Warner	2025-02-27	2	1000	1908547
+137	Microsoft	Mark Warner	2025-02-27	3	1000	1908547
+137	Microsoft	Mark Warner	2025-02-28	4	1000	1908547
+137	Microsoft	Mark Warner	2025-02-28	5	1000	1908547
+137	Microsoft	Mark Warner	2025-03-01	6	1000	1908547
+138	Microsoft	Mark Warner	2025-03-10	2	1000	1908547
+138	Microsoft	Mark Warner	2025-03-10	3	1000	1908547
+138	Microsoft	Mark Warner	2025-03-10	4	1000	1908547
+138	Microsoft	Mark Warner	2025-03-10	5	1000	1908547
+138	Microsoft	Mark Warner	2025-03-10	6	1000	1908547
+138	Microsoft	Mark Warner	2025-03-10	7	1000	1908547
+138	Microsoft	Mark Warner	2025-03-10	8	1000	1908547
+138	Microsoft	Mark Warner	2025-03-11	1	3500	1908547
+138	Microsoft	Mark Warner	2025-03-11	9	1000	1908547
+139	Microsoft	Mark Warner	2025-03-13	2	1000	1908547
+139	Microsoft	Mark Warner	2025-03-13	3	1000	1908547
+139	Microsoft	Mark Warner	2025-03-14	4	1000	1908547
+139	Microsoft	Mark Warner	2025-03-15	1	3500	1908547
+139	Microsoft	Mark Warner	2025-03-15	5	1000	1908547
+140	Microsoft	Mark Warner	2025-03-16	1	16200	1908547
+140	Microsoft	Mark Warner	2025-03-16	2	1000	1908547
+140	Microsoft	Mark Warner	2025-03-17	3	1000	1908547
+140	Microsoft	Mark Warner	2025-03-17	4	1000	1908547
+140	Microsoft	Mark Warner	2025-03-17	5	1000	1908547
+141	Microsoft	Nick Pyati	2025-07-13	2	2000	1919693
+141	Microsoft	Nick Pyati	2025-07-13	3	1000	1919693
+141	Microsoft	Nick Pyati	2025-07-14	1	3500	1919693
+141	Microsoft	Nick Pyati	2025-07-14	1	3500	1919693
+141	Microsoft	Nick Pyati	2025-07-14	4	1000	1919693
+141	Microsoft	Nick Pyati	2025-07-14	5	1000	1919693
+141	Microsoft	Nick Pyati	2025-07-15	6	1000	1919693
+142	Microsoft	Ben Ray Luján	2025-11-04	2	1000	2026456
+142	Microsoft	Ben Ray Luján	2025-11-05	3	1000	2026456
+142	Microsoft	Ben Ray Luján	2025-11-05	4	1000	2026456
+142	Microsoft	Ben Ray Luján	2025-11-06	1	3500	2026456
+142	Microsoft	Ben Ray Luján	2025-11-06	5	1000	2026456
+143	Microsoft	Adam Smith	2026-03-19	1	1000	1964253
+143	Microsoft	Adam Smith	2026-03-19	2	1000	1964253
+143	Microsoft	Adam Smith	2026-03-20	3	1000	1964253
+143	Microsoft	Adam Smith	2026-03-20	4	1000	1964253
+143	Microsoft	Adam Smith	2026-03-21	5	1000	1964253
+144	Microsoft	Adam Smith	2026-03-25	3	1000	1964253
+144	Microsoft	Adam Smith	2026-03-26	2	2000	1964253
+144	Microsoft	Adam Smith	2026-03-26	4	1000	1964253
+144	Microsoft	Adam Smith	2026-03-26	5	1000	1964253
+144	Microsoft	Adam Smith	2026-03-27	1	2347	1964253
+144	Microsoft	Adam Smith	2026-03-27	6	1000	1964253
+145	Microsoft	John Hickenlooper	2026-04-30	1	1000	1985096
+145	Microsoft	John Hickenlooper	2026-04-30	2	1000	1985096
+145	Microsoft	John Hickenlooper	2026-05-01	3	1000	1985096
+145	Microsoft	John Hickenlooper	2026-05-02	4	1000	1985096
+145	Microsoft	John Hickenlooper	2026-05-02	5	1000	1985096
+146	Microsoft	Ro Khanna	2026-09-17	1	3500	2025567
+146	Microsoft	Ro Khanna	2026-09-17	2	3500	2025567
+146	Microsoft	Ro Khanna	2026-09-17	5	1000	2025567
+146	Microsoft	Ro Khanna	2026-09-18	4	2000	2025567
+146	Microsoft	Ro Khanna	2026-09-18	6	1000	2025567
+146	Microsoft	Ro Khanna	2026-09-19	3	3500	2025567
+147	Microsoft	Abdul El-Sayed	2026-09-20	1	3500	2039582
+147	Microsoft	Abdul El-Sayed	2026-09-20	3	1000	2039582
+147	Microsoft	Abdul El-Sayed	2026-09-21	2	2500	2039582
+147	Microsoft	Abdul El-Sayed	2026-09-21	4	1000	2039582
+147	Microsoft	Abdul El-Sayed	2026-09-21	5	1000	2062202
+148	JPMorgan Chase	Andy Barr	2025-10-02	3	1500	1939410
+148	JPMorgan Chase	Andy Barr	2025-10-02	6	1033.06	1939410
+148	JPMorgan Chase	Andy Barr	2025-10-03	1	3500	1939410
+148	JPMorgan Chase	Andy Barr	2025-10-03	4	1500	1939410
+148	JPMorgan Chase	Andy Barr	2025-10-03	5	1500	1939410
+148	JPMorgan Chase	Andy Barr	2025-10-04	2	2066.12	1939410
+149	JPMorgan Chase	Andy Barr	2025-10-08	3	1033.06	1939410
+149	JPMorgan Chase	Andy Barr	2025-10-09	5	1000	1939410
+149	JPMorgan Chase	Andy Barr	2025-10-09	6	1000	1939410
+149	JPMorgan Chase	Andy Barr	2025-10-10	1	2500	1939410
+149	JPMorgan Chase	Andy Barr	2025-10-10	2	2000	1939410
+149	JPMorgan Chase	Andy Barr	2025-10-10	4	1033.06	1939410
+150	JPMorgan Chase	Mark Kelly	2026-04-20	1	3500	1995449
+150	JPMorgan Chase	Mark Kelly	2026-04-21	2	3500	1995449
+150	JPMorgan Chase	Mark Kelly	2026-04-21	3	1000	1995449
+150	JPMorgan Chase	Mark Kelly	2026-04-21	4	1000	1995449
+150	JPMorgan Chase	Mark Kelly	2026-04-22	5	1000	1995449
+151	JPMorgan Chase	Mark Kelly	2026-04-23	1	3500	1995449
+151	JPMorgan Chase	Mark Kelly	2026-04-23	3	1000	1995449
+151	JPMorgan Chase	Mark Kelly	2026-04-23	4	1000	1995449
+151	JPMorgan Chase	Mark Kelly	2026-04-24	2	3500	1995449
+151	JPMorgan Chase	Mark Kelly	2026-04-24	5	1000	1995449
+151	JPMorgan Chase	Mark Kelly	2026-04-24	6	1000	1995449
+151	JPMorgan Chase	Mark Kelly	2026-04-24	7	1000	1995449
+151	JPMorgan Chase	Mark Kelly	2026-04-24	8	1000	1995449
+152	JPMorgan Chase	Tom Suozzi	2026-10-04	3	1000	2039367
+152	JPMorgan Chase	Tom Suozzi	2026-10-05	4	1000	2039367
+152	JPMorgan Chase	Tom Suozzi	2026-10-06	1	2500	2039367
+152	JPMorgan Chase	Tom Suozzi	2026-10-06	2	1750	2039367
+152	JPMorgan Chase	Tom Suozzi	2026-10-06	5	1000	2039367
+152	JPMorgan Chase	Tom Suozzi	2026-10-06	6	1000	2039367
+153	Goldman Sachs	Mark Warner	2025-01-09	1	3300	1902431
+153	Goldman Sachs	Mark Warner	2025-01-09	2	3300	1902431
+153	Goldman Sachs	Mark Warner	2025-01-09	3	3300	1902431
+153	Goldman Sachs	Mark Warner	2025-01-10	4	3300	1902431
+153	Goldman Sachs	Mark Warner	2025-01-10	5	3300	1902431
+154	Goldman Sachs	Tom Cotton	2025-05-19	2	6000	1908072
+154	Goldman Sachs	Tom Cotton	2025-05-19	3	6000	1908072
+154	Goldman Sachs	Tom Cotton	2025-05-19	4	6000	1908072
+154	Goldman Sachs	Tom Cotton	2025-05-20	1	12000	1908072
+154	Goldman Sachs	Tom Cotton	2025-05-20	5	6000	1908072
+155	Wells Fargo	Bill Hagerty	2025-04-21	1	3300	1902739
+155	Wells Fargo	Bill Hagerty	2025-04-21	2	3300	1902739
+155	Wells Fargo	Bill Hagerty	2025-04-21	3	3300	1902739
+155	Wells Fargo	Bill Hagerty	2025-04-21	4	3300	1902739
+155	Wells Fargo	Bill Hagerty	2025-04-21	7	1300	1902739
+155	Wells Fargo	Bill Hagerty	2025-04-22	5	3300	1902739
+155	Wells Fargo	Bill Hagerty	2025-04-22	6	3300	1902739
+155	Wells Fargo	Bill Hagerty	2025-04-22	8	1300	1902739
+155	Wells Fargo	Bill Hagerty	2025-04-22	9	1000	1902739
+156	Wells Fargo	Tim Scott	2025-11-10	1	3500	1943088
+156	Wells Fargo	Tim Scott	2025-11-10	2	3500	1943088
+156	Wells Fargo	Tim Scott	2025-11-10	3	3500	1943088
+156	Wells Fargo	Tim Scott	2025-11-10	5	1000	1943088
+156	Wells Fargo	Tim Scott	2025-11-10	6	1000	1943088
+156	Wells Fargo	Tim Scott	2025-11-12	4	3500	1943088
+157	Morgan Stanley	Andy Barr	2026-03-21	1	7287.11	1964405
+157	Morgan Stanley	Andy Barr	2026-03-21	2	7000	1964405
+157	Morgan Stanley	Andy Barr	2026-03-21	5	3500	1964405
+157	Morgan Stanley	Andy Barr	2026-03-21	7	1000	1964405
+157	Morgan Stanley	Andy Barr	2026-03-23	3	3643.56	1964405
+157	Morgan Stanley	Andy Barr	2026-03-23	4	3643.56	1964405
+157	Morgan Stanley	Andy Barr	2026-03-23	6	3500	1964405
+158	OpenAI	Alex Bores	2025-10-20	1	3500	1958064
+158	OpenAI	Alex Bores	2025-10-20	1	3500	1958064
+158	OpenAI	Alex Bores	2025-10-20	2	3500	1958064
+158	OpenAI	Alex Bores	2025-10-20	2	3500	1958064
+158	OpenAI	Alex Bores	2025-10-20	3	3500	1958064
+158	OpenAI	Alex Bores	2025-10-20	3	3500	1958064
+158	OpenAI	Alex Bores	2025-10-20	4	3500	1958064
+158	OpenAI	Alex Bores	2025-10-20	4	3500	1958064
+158	OpenAI	Alex Bores	2025-10-20	5	3500	1958064
+158	OpenAI	Alex Bores	2025-10-20	5	3500	1958064
+158	OpenAI	Alex Bores	2025-10-20	6	3500	1958064
+158	OpenAI	Alex Bores	2025-10-20	6	3500	1958064
+158	OpenAI	Alex Bores	2025-10-20	7	2000	1958064
+158	OpenAI	Alex Bores	2025-10-20	8	1000	1958064
+158	OpenAI	Alex Bores	2025-10-21	7	1000	1958064
+159	OpenAI	Scott Wiener	2025-10-22	1	3500	2045906
+159	OpenAI	Scott Wiener	2025-10-22	1	3500	2045906
+159	OpenAI	Scott Wiener	2025-10-22	2	3500	2045906
+159	OpenAI	Scott Wiener	2025-10-22	2	3500	2045906
+159	OpenAI	Scott Wiener	2025-10-22	3	3500	2045906
+159	OpenAI	Scott Wiener	2025-10-22	3	3500	2045906
+159	OpenAI	Scott Wiener	2025-10-22	4	3500	2045906
+159	OpenAI	Scott Wiener	2025-10-22	4	3500	2045906
+159	OpenAI	Scott Wiener	2025-10-22	5	3500	2045906
+159	OpenAI	Scott Wiener	2025-10-22	5	3500	2045906
+160	Apple	Abdul El-Sayed	2026-09-25	5	1000	2039582
+160	Apple	Abdul El-Sayed	2026-09-26	2	5000	2039582
+160	Apple	Abdul El-Sayed	2026-09-27	1	10000	2039582
+160	Apple	Abdul El-Sayed	2026-09-27	3	5000	2039582
+160	Apple	Abdul El-Sayed	2026-09-27	4	5000	2039582
+160	Apple	Abdul El-Sayed	2026-09-27	5	2500	2039582
+160	Apple	Abdul El-Sayed	2026-09-27	6	3500	2062202
+161	Amazon	Abdul El-Sayed	2026-09-25	2	1000	2039582
+161	Amazon	Abdul El-Sayed	2026-09-25	3	1000	2039582
+161	Amazon	Abdul El-Sayed	2026-09-27	1	3300	2039582
+161	Amazon	Abdul El-Sayed	2026-09-27	4	1000	2039582
+161	Amazon	Abdul El-Sayed	2026-09-27	5	1000	2039582

@@ -27,11 +27,11 @@
 | 2020 | Paul Weiss | law firm, New York | 24 | 158 | $1,130,900 | $1,455,367 | Google 18 |
 | 2022 | Paul Weiss | law firm, New York | 18 | 115 | $459,100 | $522,496 | Blackstone 13 |
 | 2024 | Apollo | Wall Street | 28 | 96 | $454,216 | $482,275 | Paul Weiss 14 |
-| 2026 | Anthropic | artificial intelligence | 15 | 52 | $1,084,219 | $1,084,219 | Google 10 |
+| 2026 | Anthropic | artificial intelligence | 19 | 55 | $1,148,723 | $1,148,723 | BGR 11 |
 
 ## What stands out
 
-- **It isn't a record.** Baron & Budd had **29** in 2006, the PMA Group **26** in 2008, Apollo **28** in 2024. Anthropic has **15** in 2026, 13 politicians and two shared funds.
+- **It isn't a record.** Baron & Budd had **29** in 2006, the PMA Group **26** in 2008, Apollo **28** in 2024. Anthropic has **19** in 2026, 17 politicians and two shared funds.
 - **It is the fastest start in the files.** From the first politician to the tenth it took Anthropic's people 297 days, from October 20, 2025 to August 13, 2026. Global Crossing, a telecom company, comes next with 482 days, in 1999 and 2000. The files begin in 1995, so the start of an older firm can't be seen.
 - **The first group at Anthropic.** By October 21, 2025, 21 people who list Anthropic had given Alex Bores $129,000. On October 20 [Eric Neyman had asked readers in public](https://ericneyman.blog/2025/10/20/consider-donating-to-alex-bores-author-of-the-raise-act/) to give to Bores. The reports print no hour, so some may have given before the post.
 - **In the 2024 election people at Anthropic did it for nobody.** Only 11 of them gave a politician or a joint fund $1,000 or more at once.
@@ -39,15 +39,15 @@
 
 ## What speaks against a big reading
 
-1. The lead hangs on the floor of $1,000. From $500 up Brownstein Hyatt (29), BGR (23) and Google (17) are ahead of Anthropic (15) in 2026.
-2. The shape is old and 15 is a small number for a first place: only 2000, 2010 and 2012 were won with fewer.
+1. The lead hangs on the floor of $1,000. From $500 up Brownstein Hyatt (30) and BGR (25) are ahead of Anthropic (19) in 2026.
+2. The shape is old and 19 is an ordinary number for a first place: in five elections the first had more, in seven fewer.
 3. Firms that had given for years reached ten politicians within a shorter stretch later. "Fastest" is about the start.
 4. Five colleagues in three days can be a dinner, an email or the day a campaign begins.
-5. Two campaigns later paid $105,000 back to people at Anthropic. The dollars here are before that.
+5. Three campaigns later paid $108,500 back to people at Anthropic. The count and the dollars here are before that. Cory Booker's campaign returned one gift of $3,500 the next day, and without it only four people are left there.
 
 ## The same test on another page
 
-[Who gives like Anthropic's people](../who_gives_like_anthropics_people/README.md) has every company of 2025 and 2026 and the same 15 and $1,084,219 for Anthropic. Google has 11 there and 10 here, because more ways of writing an employer were joined there; for the same reason Brownstein Hyatt has 30 there and 29 here.
+[Who gives like Anthropic's people](../who_gives_like_anthropics_people/README.md) has every company of 2025 and 2026 and the same 19 and $1,148,723 for Anthropic. Google has 11 there and 9 here, because more ways of writing an employer were joined there. Brownstein Hyatt has 30 and BGR 11 on both.
 
 **[What this page does not show](LIMITS.md)**
 

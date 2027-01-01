@@ -7,15 +7,17 @@
 - The employer is what each giver wrote. In 2003 and 2004 the file often prints it in the field for the job; we read both fields.
 - Employers are spelled in many ways. The spellings of about 55 firms were joined by our own choice. A coarser grouping gives the same 14 first places.
 - Federal campaigns and joint funds only. Leadership PACs, super PACs, parties, company PACs and state politicians are not in the count.
-- With campaigns alone, without joint funds, all 14 stay in first place; Anthropic then has 12.
+- With campaigns alone, without joint funds, all 14 stay in first place; Anthropic then has 15.
 - In 2000 and 2012 first and second place are close, 13 to 11.
 - A family is no group here. Marquis Management, seven people with two last names, reached 11 politicians in 2026 and was faster than Anthropic.
 - Records before 1995 were not counted.
-- Reports filed to December 27, 2026. Later ones can add groups.
-- The numbers come from the commission's files, not from the old reports one by one.
+- The gifts of 2025 and 2026 come from the newest version of every electronic report filed up to December 30, 2026. Reports on paper are missing, and later ones can add groups. Gifts up to 2024 come from the commission's files, not from the old reports one by one.
+- Until December 31, 2026 this page said 15 politicians and $1,084,219 for Anthropic. It used the commission's gift file, which lacks most reports on the first two weeks of October 2026.
+- In [speed.tsv](tables/speed.tsv) only Anthropic's row was counted again. Other employers can have a few more politicians there by now, and one that reached ten only with the new reports can be missing. None of them can have been as fast as Anthropic or Global Crossing.
+- In 2026 a joint fund that sends money to one candidate only counts with that candidate. At Anthropic several spellings of one person were joined when the reports show the same address.
 - The test was chosen after the gifts of Anthropic's people were known.
 
-- Of the 15 at Anthropic, some had public appeals behind them: the San Francisco Standard names forum posts for Wiener, Bores and Rutinel, and Eric Neyman asked for gifts to Bores on October 20, 2025.
-- Four of the five gifts to James Talarico stand in the report as technology services, not cash. Without them Anthropic has 14, and the tenth politician comes after 305 days instead of 297.
+- Of the 19 at Anthropic, some had public appeals behind them: the San Francisco Standard names forum posts for Wiener, Bores and Rutinel, and Eric Neyman asked for gifts to Bores on October 20, 2025.
+- Four of the five gifts to James Talarico stand in the report as technology services, not cash. Without them Anthropic has 18, and the tenth politician comes after 305 days instead of 297.
 
 [Back to the page](README.md)

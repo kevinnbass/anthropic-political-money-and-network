@@ -21,7 +21,7 @@ for d in D:
     if min(p.values())<1000: stop('a person under $1,000 in '+w)
 for r in R:
     v=[d for d in D if d['company']==r['company']]; pol={(d['politician_or_fund'],d['party']) for d in v}
-    if sum(int(d['dollars']) for d in v)!=int(r['dollars']) or len(v)!=int(r['clusters']): stop('dollars or clusters of '+r['company'])
+    if round(sum(float(x['dollars']) for x in G if x['company']==r['company']))!=int(r['dollars']) or len(v)!=int(r['clusters']): stop('dollars or clusters of '+r['company'])
     if len(pol)!=int(r['politicians_and_funds']) or [sum(q==k for _,q in pol) for k in('Democrat','Republican','fund')]!=[int(r[k]) for k in('democrats','republicans','joint_funds')]: stop('politicians of '+r['company'])
 if {d['company'] for d in D}-{r['company'] for r in R}: stop('a dot without a row')
 FULL={'New York Cancer & Blood':'New York Cancer & Blood Specialists','Apollo':'Apollo Global Management'}
@@ -31,6 +31,15 @@ for r in R:
     if ((int(a['politicians_and_funds']),int(a['dollars'])) if a else (0,0)) != (int(r['politicians_and_funds']),int(r['dollars'])): stop('the long list has another number for '+n)
     if (t['politicians_and_funds'],t['dollars'],t['people_who_gave_1000_or_more'])!=(r['politicians_and_funds'],r['dollars'],r['people_who_gave_1000_or_more']): stop('by_trade.tsv has another number for '+n)
 if {n for n,a in hi.items() if int(a['politicians_and_funds'])>=7}!={FULL.get(r['company'],r['company']) for r in R if int(r['politicians_and_funds'])>=7}: stop('somebody with seven or more is missing on the card')
+# October 1 to 14, 2026 stands in the pre-election reports, which the FEC's gift file mostly lacks: that file gave 2 clusters there
+october=lambda D:sum('2026-10-01'<=d['first_day']<='2026-10-14' for d in D)
+if october(D)<10: stop('the clusters of October 1 to 14 are missing')
+if october([d for d in D if not '2026-10-01'<=d['first_day']<='2026-10-14']+D[:2])>=10: stop('the control: a count without October was not seen')
+WORD='none one two three four five six'.split(); top=max(int(t['politicians_and_funds']) for t in T if t['trade']=='Banks'); lo=sorted(((int(a['politicians_and_funds']),a['employer']) for a in A if a['gifts_from_dollars']=='500'),reverse=True); n19=R[0]['politicians_and_funds']
+need=[f"# People at Anthropic: {n19} politicians. At any bank: {WORD[top]} at most.",f"for {n19} politicians and joint funds",f"{len(G):,} gifts behind the {len(D)} dots",f"{R[0]['people_who_gave_1000_or_more']} people at Anthropic gave"]+[f"({n})" for n,e in lo if n>=int(n19)]
+for w in need:
+    if w not in page: stop('not on the page: '+w)
+if sum(n>int(n19) for n,_ in lo)!=2: stop('the page says two are ahead from $500 up')
 own=R[0]; back=sum(int(k['dollars']) for k in K if k['company']=='Anthropic'); per=defaultdict(set)
 for c in C: per[c['giver']].add(c['politician_or_fund'])
 for w in [f"${int(own['dollars']):,}",f"${back:,}",f"{len(C)} gifts",f"${sum(float(c['dollars']) for c in C):,.0f}",f"{sum(len(v)==9 for v in per.values())} of the {len(per)}"]+[f"| {r['company']} | {r['trade']} | {r['politicians_and_funds']} | {r['democrats']} | {r['republicans']} | {r['joint_funds']} | {r['people_in_4_or_more']} | ${int(r['dollars']):,} | {r['people_who_gave_1000_or_more']} |" for r in R]:

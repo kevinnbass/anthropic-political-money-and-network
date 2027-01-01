@@ -1,55 +1,55 @@
 gifts_from_dollars	employer	people_who_gave	politicians_and_funds	clusters	dollars
-1000	Anthropic	111	15	20	1084219
-1000	Google	451	11	14	319606
-1000	WilmerHale	110	10	12	147750
-1000	New York Cancer & Blood Specialists	47	9	18	280618
-1000	Apollo Global Management	180	9	10	178269
-1000	BGR Group	67	9	9	101000
+1000	Anthropic	103	19	24	1148723
+1000	Google	452	11	14	319606
+1000	BGR Group	67	11	11	114500
+1000	WilmerHale	112	10	12	147750
+1000	New York Cancer & Blood Specialists	47	9	18	280620
+1000	Apollo Global Management	181	9	10	178270
+1000	Motley Rice	47	8	14	259000
 1000	Miller Strategies	14	8	8	236400
-1000	Blackstone	196	8	9	231102
-1000	Motley Rice	46	8	8	172500
+1000	Blackstone	196	8	9	231103
+1000	Capital Group	121	7	9	274705
 1000	Herzog	16	7	7	255500
-1000	Microsoft	238	7	12	125097
-1000	Capital Group	115	6	8	247705
-1000	NextEra Energy	97	6	12	150848
-1000	Brownstein Hyatt	91	6	8	82049
-1000	Comcast	140	6	7	71948
-1000	Fidelity Investments	86	6	7	54500
+1000	Microsoft	241	7	11	109847
+1000	NextEra Energy	97	6	12	150849
+1000	Brownstein Hyatt	91	6	8	82050
+1000	Comcast	141	6	7	71948
+1000	Fidelity Investments	87	6	7	54500
 1000	Leidos	37	6	6	39041
-1000	Welsh Carson	28	5	8	164498
+1000	Morgan & Morgan	95	5	7	262000
+1000	Welsh Carson	28	5	8	164499
 1000	Charter Communications	30	5	5	90750
-1000	General Dynamics	56	5	7	68328
-1000	KKR	72	4	4	270000
-1000	Charter Brokerage	13	4	5	261877
-1000	Morgan & Morgan	83	4	5	173000
-1000	Cox Enterprises	65	4	9	136000
+1000	General Dynamics	55	5	7	68328
+1000	KKR	73	4	4	270000
+1000	Charter Brokerage	13	4	5	261879
+1000	Cox Enterprises	66	4	9	136000
 1000	Robinhood	28	4	5	118951
-1000	Lockheed Martin	114	4	15	112000
+1000	Lockheed Martin	113	4	15	112000
 1000	AT&T	84	4	8	111123
 1000	Simmons Hanly Conroy	27	4	6	94500
 1000	Kirkland & Ellis	214	3	6	388000
 1000	Young Conaway	43	3	7	194800
 1000	Open Philanthropy	19	3	3	174520
-1000	Radiance Technologies	32	3	6	98428
+1000	Radiance Technologies	32	3	6	98429
 1000	Corning	38	3	4	71250
 1000	Willkie Farr	62	3	3	52900
+1000	JPMorgan Chase	172	3	5	50915
 1000	DCI Group	26	3	3	50500
 1000	Allen Control Systems	6	3	3	44464
 1000	Southwest Airlines	67	3	5	41000
-1000	Ryan	66	2	7	187000
-1000	UnitedHealth/Optum	101	2	5	157600
-1000	OpenAI	57	2	2	81000
-1000	T Mobile	29	2	3	67187
+1000	Ryan	67	2	7	187000
+1000	UnitedHealth/Optum	105	2	5	157600
+1000	OpenAI	59	2	2	81000
 1000	Alliantgroup	12	2	2	65500
-1000	Delta Air Lines	78	2	5	65500
+1000	Delta Air Lines	79	2	5	65500
 1000	Goldman Sachs	133	2	2	52500
 1000	Kessler Topaz Meltzer And Check	16	2	3	52400
-1000	Covington & Burling	115	2	4	44000
-1000	JPMorgan Chase	168	2	4	42665
+1000	Covington & Burling	114	2	4	44000
+1000	T Mobile	29	2	3	41595
 1000	UCOR	34	2	3	41000
-1000	Wells Fargo	115	2	2	39400
-1000	Hogan Lovells	93	2	5	38049
-1000	Edward Jones	55	2	2	37000
+1000	Wells Fargo	116	2	2	39400
+1000	Hogan Lovells	95	2	5	38050
+1000	Edward Jones	56	2	2	37000
 1000	Lieff Cabraser	19	2	2	35000
 1000	Aflac	44	2	3	34000
 1000	ES3	18	2	2	34000
@@ -57,33 +57,34 @@ gifts_from_dollars	employer	people_who_gave	politicians_and_funds	clusters	dolla
 1000	First Hawaiian Bank	12	2	2	30500
 1000	Garcia Hamilton And Associates	9	2	2	30000
 1000	L3Harris	21	2	2	28500
-1000	Sullivan And Cromwell	86	2	2	28500
+1000	Sullivan And Cromwell	88	2	2	28500
 1000	Metlife	27	2	2	28200
 1000	American Airlines	68	2	4	27500
 1000	Matson	16	2	3	27000
 1000	Verizon	51	2	3	26500
 1000	Pikeville Medical Center	21	2	2	25200
-1000	Lowenstein Sandler	19	2	2	24000
+1000	Lowenstein Sandler	20	2	2	24000
 1000	MGM Resorts	20	2	2	24000
 1000	Cotchett Pitre And Mccarthy	14	2	2	23000
 1000	Healthequity	12	2	2	21000
 1000	Exelon	30	2	2	20500
 1000	Constellation Energy	27	2	3	18623
 1000	Targeted Victory	15	2	2	18000
-1000	Duke Energy	23	2	2	17041
+1000	Duke Energy	24	2	2	17041
 1000	Thegroup	15	2	2	17000
-1000	Greenberg Traurig	116	2	2	14500
-1000	Bae Systems	29	2	2	13500
+1000	Greenberg Traurig	119	2	2	14500
+1000	Bae Systems	28	2	2	13500
 1000	Tenaska	14	2	2	13500
 1000	Comprehensive Urology	11	2	2	12000
 1000	Constellation	22	2	2	11041
 1000	Alston Bird	13	2	2	11000
-1000	Ameren	13	2	2	10289
-1000	Akin Gump	102	2	2	10000
+1000	Ameren	11	2	2	10500
+1000	Akin Gump	104	2	2	10000
+1000	Prisma Health	42	1	1	94500
 1000	Gjerset And Lorenz	14	1	2	73500
 1000	Duke University	72	1	2	71500
 1000	Evercore	56	1	2	63000
-1000	Villages	27	1	2	51888
+1000	Villages	27	1	2	51890
 1000	Bell And Evans	7	1	1	50000
 1000	High Opportunity Neighborhood Partners	8	1	1	50000
 1000	Cliffwater	8	1	1	49000
@@ -95,23 +96,24 @@ gifts_from_dollars	employer	people_who_gave	politicians_and_funds	clusters	dolla
 1000	Tribal Fund	25	1	2	40800
 1000	Tribal Funds	16	1	1	40400
 1000	Nobra	13	1	1	37500
-1000	Llh Healthcare	6	1	1	36705
+1000	Llh Healthcare	6	1	1	36706
 1000	Redwood Research	13	1	1	35000
 1000	Indiana Spine	14	1	2	34800
-1000	Apple	133	1	1	32000
+1000	Apple	137	1	1	32000
+1000	Orthopedic One	24	1	2	32000
 1000	Cheniere Energy	8	1	1	30000
 1000	Glasheen Valles And Inderman	5	1	1	30000
-1000	Morgan Stanley	135	1	1	29573
+1000	Morgan Stanley	141	1	1	29574
 1000	Form G Tech	6	1	1	28500
-1000	Eo Solutions	7	1	1	28000
-1000	Holtzman Vogel	13	1	1	28000
+1000	Eo Solutions	9	1	1	28000
+1000	Holtzman Vogel	16	1	1	28000
 1000	Ls Power Development	7	1	1	27500
-1000	United Airlines	69	1	3	27500
+1000	United Airlines	70	1	3	27500
 1000	Ciena Healthcare	10	1	1	27000
-1000	Chickasaw Nation	20	1	1	26500
+1000	Chickasaw Nation	19	1	1	26500
 1000	University Of Virginia	46	1	1	26500
-1000	Debevoise And Plimpton	25	1	1	26000
-1000	Oracle	69	1	1	25500
+1000	Debevoise And Plimpton	26	1	1	26000
+1000	Oracle	70	1	1	25500
 1000	Quanta Services	31	1	2	25123
 1000	Marathon Petroleum	26	1	2	25000
 1000	New York Life Insurance	33	1	2	24500
@@ -119,25 +121,25 @@ gifts_from_dollars	employer	people_who_gave	politicians_and_funds	clusters	dolla
 1000	Tyson Foods	19	1	1	24000
 1000	AZA	12	1	1	23500
 1000	Mewbourne Oil	9	1	1	23500
-1000	Holland Knight	46	1	3	22992
+1000	Holland Knight	47	1	3	22992
 1000	Nelnet	8	1	1	22500
-1000	University Of Iowa	33	1	1	22000
-1000	Ropes And Gray	88	1	1	21500
+1000	Ropes And Gray	89	1	1	21500
 1000	Access	7	1	1	21000
 1000	Posigen	11	1	1	20580
 1000	Cantor Fitzgerald	17	1	1	20500
 1000	Sahara Homecare	5	1	1	20500
 1000	Valero Energy	15	1	1	20500
-1000	Gentex	22	1	1	20400
+1000	Gentex	23	1	1	20400
 1000	Boardwalk	6	1	1	20000
 1000	DraftKings	21	1	1	20000
 1000	UPMC	30	1	1	20000
 1000	Bnsf Railway	23	1	3	19000
-1000	Elevance Health	29	1	1	19000
-1000	Jane Street	52	1	1	18500
+1000	Elevance Health	30	1	1	19000
+1000	Jane Street	53	1	1	18500
 1000	Wabtec	9	1	1	18500
 1000	Urology Specialists Of The Carolinas	13	1	1	18200
 1000	VISA	26	1	1	18000
+1000	Molina Healthcare	12	1	1	17616
 1000	CNS	7	1	1	17500
 1000	Future Standard	13	1	1	17500
 1000	Mainstream Engineering	6	1	1	17500
@@ -154,31 +156,34 @@ gifts_from_dollars	employer	people_who_gave	politicians_and_funds	clusters	dolla
 1000	Horne	12	1	1	16500
 1000	Palantir	48	1	1	16500
 1000	Capitol Counsel	32	1	1	16350
+1000	Sullivan Cromwell	27	1	1	16000
 1000	Alliance Coal	8	1	1	15500
 1000	Amaero	6	1	1	15500
+1000	American Express	27	1	1	15500
 1000	Oak Ridge National Laboratory	9	1	1	15500
 1000	Drummond	9	1	1	15000
 1000	First Urology	8	1	1	15000
-1000	University Of Michigan	88	1	1	15000
+1000	University Of Iowa	32	1	1	15000
+1000	University Of Michigan	89	1	1	15000
 1000	Astrains	6	1	1	14500
 1000	Azio Ai	5	1	1	14500
 1000	Haveli Investments	16	1	1	14500
 1000	Mayo Clinic	92	1	1	14500
-1000	Juul Labs	8	1	1	14286
+1000	Juul Labs	10	1	1	14287
 1000	Centene	34	1	2	14066
 1000	Huntington Ingalls Industries	13	1	1	14000
 1000	Ibc Bank	22	1	1	14000
-1000	Pearson And Associates	40	1	1	14000
+1000	Pearson And Associates	44	1	1	14000
 1000	Amgen	24	1	1	13500
 1000	Amylyx Pharmaceuticals	10	1	1	13000
 1000	Anheuser Busch	10	1	1	13000
 1000	GEO	12	1	1	13000
-1000	Dominium	15	1	1	12602
+1000	Dominium	15	1	1	12603
 1000	BlackRock	52	1	1	12500
 1000	Davita	27	1	1	12500
 1000	Kern Energy	6	1	1	12500
-1000	Southern Company	59	1	1	12184
-1000	Bank Of New York Mellon	14	1	1	12000
+1000	Southern Company	60	1	1	12185
+1000	Bank Of New York Mellon	15	1	1	12000
 1000	Delek	8	1	1	12000
 1000	Miller Barondess	14	1	1	12000
 1000	Sunrun	18	1	1	12000
@@ -186,17 +191,17 @@ gifts_from_dollars	employer	people_who_gave	politicians_and_funds	clusters	dolla
 1000	Dellecker Wilson	6	1	1	11500
 1000	Mindset	18	1	1	11500
 1000	Oak Ridge National Lab	7	1	1	11500
-1000	State Street	23	1	1	11500
+1000	State Street	24	1	1	11500
 1000	Walmart	45	1	1	11500
 1000	Y Combinator	13	1	1	11500
 1000	Southern Crown Partners	13	1	1	11041
 1000	Hartford Healthcare	23	1	2	11000
 1000	Liberty Mutual Insurance	16	1	1	11000
-1000	Qualcomm	24	1	1	11000
+1000	Qualcomm	25	1	1	11000
 1000	Seytec	7	1	1	11000
 1000	Steptoe	40	1	1	11000
-1000	Henry Ford Health	40	1	1	10500
-1000	7 Eleven	17	1	1	10000
+1000	Northwestern Mutual Life Insurance	7	1	1	10596
+1000	7 Eleven	18	1	1	10000
 1000	C2 Strategies	7	1	1	10000
 1000	Eli Lilly	31	1	1	10000
 1000	Georgia Urology	12	1	1	9500
@@ -207,10 +212,11 @@ gifts_from_dollars	employer	people_who_gave	politicians_and_funds	clusters	dolla
 1000	Newmark	28	1	1	9000
 1000	Northrop Grumman	41	1	1	9000
 1000	Vatn Systems	9	1	1	9000
-1000	Dominion Energy	27	1	1	8750
+1000	Dominion Energy	28	1	1	8750
 1000	Advantage Capital	19	1	1	8500
 1000	Echostar	25	1	1	8500
 1000	Hawaii Pacific Health	9	1	1	8500
+1000	Henry Ford Health	43	1	1	8500
 1000	Parabellum Capital	6	1	1	8500
 1000	Wichita Urology	9	1	1	8246
 1000	Am General	7	1	1	8000
@@ -219,7 +225,7 @@ gifts_from_dollars	employer	people_who_gave	politicians_and_funds	clusters	dolla
 1000	Osi Systems	9	1	1	8000
 1000	Pioneer Valley Urology	9	1	1	8000
 1000	Advocate Health Care	12	1	1	7500
-1000	Biogen	11	1	1	7500
+1000	Biogen	15	1	1	7500
 1000	Flagship Pioneering	15	1	1	7500
 1000	Individual	14	1	1	7500
 1000	Inmar	9	1	1	7500
@@ -253,79 +259,79 @@ gifts_from_dollars	employer	people_who_gave	politicians_and_funds	clusters	dolla
 1000	Navigators Global	9	1	1	5000
 1000	Nextep	8	1	1	5000
 1000	PBEX	5	1	1	5000
-1000	Tiber Creek	24	1	1	5000
-500	Brownstein Hyatt	122	30	38	245032
-500	BGR Group	77	23	24	180961
-500	Google	748	16	31	432919
-500	Cornerstone Government Affairs	142	16	17	85500
-500	Anthropic	127	15	20	1084969
+1000	Tiber Creek	25	1	1	5000
+500	Brownstein Hyatt	122	30	38	245033
+500	BGR Group	77	25	26	194462
+500	Anthropic	120	19	24	1149473
+500	Cornerstone Government Affairs	145	17	18	88000
+500	Google	752	16	31	432919
 500	Miller Strategies	17	13	13	283900
-500	WilmerHale	156	11	15	169750
-500	Comcast	253	11	16	123811
-500	Apollo Global Management	191	10	11	192769
-500	Microsoft	405	10	19	170831
-500	New York Cancer & Blood Specialists	56	9	18	332305
-500	Blackstone	207	9	10	247102
-500	Motley Rice	53	9	11	207250
-500	Akin Gump	146	9	9	46500
-500	Fidelity Investments	138	8	18	112250
-500	Charter Brokerage	17	7	8	311627
+500	WilmerHale	157	11	15	169750
+500	Comcast	253	11	16	123813
+500	Apollo Global Management	192	10	11	192770
+500	Microsoft	410	10	20	171332
+500	New York Cancer & Blood Specialists	56	9	18	332309
+500	Motley Rice	54	9	17	297750
+500	Blackstone	207	9	10	247103
+500	Akin Gump	147	9	9	46500
+500	Fidelity Investments	139	8	18	112250
+500	Charter Brokerage	17	7	8	311629
+500	Capital Group	131	7	10	285205
 500	Herzog	18	7	7	255500
-500	Leidos	89	7	15	79932
-500	Capital Group	125	6	9	258205
-500	Welsh Carson	28	6	10	190198
-500	NextEra Energy	109	6	12	150848
-500	Radiance Technologies	39	6	12	125784
-500	Kirkland & Ellis	272	5	9	420826
-500	Robinhood	34	5	6	132951
+500	Leidos	89	7	15	79935
+500	Welsh Carson	28	6	10	190199
+500	NextEra Energy	109	6	12	150849
+500	Radiance Technologies	39	6	12	125790
+500	Kirkland & Ellis	272	5	9	420827
+500	Morgan & Morgan	105	5	7	262000
+500	Robinhood	35	5	6	132951
 500	Charter Communications	37	5	5	91750
-500	General Dynamics	101	5	11	86328
-500	KKR	74	4	4	270000
-500	Morgan & Morgan	93	4	5	173000
-500	AT&T	156	4	14	161223
-500	Cox Enterprises	78	4	9	136500
-500	Lockheed Martin	156	4	15	113500
+500	General Dynamics	100	5	11	86328
+500	JPMorgan Chase	291	5	7	67232
+500	Amazon	402	5	5	34300
+500	KKR	75	4	4	270000
+500	AT&T	156	4	14	161226
+500	Cox Enterprises	79	4	9	136500
+500	Lockheed Martin	155	4	15	113500
 500	Simmons Hanly Conroy	29	4	6	94500
 500	Covington & Burling	188	4	9	85000
 500	DCI Group	32	4	5	67500
-500	JPMorgan Chase	287	4	6	58481
-500	American Airlines	121	4	7	55000
-500	Southwest Airlines	107	4	6	49500
-500	Ameren	33	4	6	38289
-500	Boeing	90	4	4	30200
-500	Amazon	397	4	4	28300
+500	American Airlines	122	4	7	55000
+500	Southwest Airlines	108	4	6	49500
+500	Ameren	33	4	6	37145
+500	Boeing	94	4	4	30200
 500	Invariant	75	4	4	23500
 500	Young Conaway	48	3	7	195300
 500	Open Philanthropy	20	3	3	176020
 500	Corning	57	3	5	90750
-500	Apple	257	3	5	56500
+500	Apple	261	3	5	56500
 500	Willkie Farr	79	3	3	53900
 500	Lieff Cabraser	28	3	4	51000
-500	Constellation Energy	59	3	7	49413
+500	Constellation Energy	59	3	7	49414
 500	Allen Control Systems	6	3	3	44464
 500	Singleton Schreiber	24	3	3	37500
 500	Cotchett Pitre And Mccarthy	20	3	3	36250
 500	Capitol Counsel	37	3	3	27350
-500	Qualcomm	38	3	3	20000
-500	Greenberg Traurig	157	3	3	19549
+500	Qualcomm	39	3	3	20000
+500	Greenberg Traurig	157	3	3	19550
 500	Am General	14	3	3	18750
 500	Alston Bird	14	3	3	16500
 500	Mehlman Consulting	26	3	3	11005
 500	Urology Of St Louis	24	3	3	7500
-500	Ryan	81	2	8	203250
-500	UnitedHealth/Optum	157	2	5	158100
-500	OpenAI	73	2	2	81000
-500	T Mobile	39	2	3	67187
-500	Delta Air Lines	145	2	5	66000
+500	Ryan	82	2	8	203250
+500	UnitedHealth/Optum	161	2	5	158100
+500	OpenAI	76	2	2	81000
+500	Delta Air Lines	146	2	5	66000
 500	Alliantgroup	12	2	2	65500
-500	Hogan Lovells	147	2	6	56904
+500	Hogan Lovells	151	2	6	56905
 500	UCOR	43	2	5	55050
 500	Goldman Sachs	156	2	2	52500
 500	Kessler Topaz Meltzer And Check	16	2	3	52400
 500	IEX	18	2	4	42500
 500	L3Harris	39	2	4	42000
-500	Wells Fargo	206	2	2	40650
-500	Edward Jones	75	2	2	37000
+500	T Mobile	41	2	3	41595
+500	Wells Fargo	208	2	2	40650
+500	Edward Jones	76	2	2	37000
 500	Aflac	47	2	3	34000
 500	ES3	18	2	2	34000
 500	Exelon	49	2	3	32650
@@ -333,25 +339,26 @@ gifts_from_dollars	employer	people_who_gave	politicians_and_funds	clusters	dolla
 500	First Hawaiian Bank	12	2	2	30500
 500	Garcia Hamilton And Associates	9	2	2	30000
 500	Pikeville Medical Center	28	2	2	29800
+500	Lowenstein Sandler	37	2	3	29000
 500	Metlife	37	2	2	28700
-500	Sullivan And Cromwell	102	2	2	28500
-500	State Street	36	2	3	27684
-500	University Of Iowa	63	2	2	26500
-500	Verizon	83	2	3	26500
-500	Lowenstein Sandler	32	2	2	25500
+500	Sullivan And Cromwell	105	2	2	28500
+500	Sutter Health	65	2	3	28199
+500	State Street	37	2	3	27685
+500	Verizon	84	2	3	26500
 500	MGM Resorts	22	2	2	24500
-500	Dominion Energy	47	2	3	23750
+500	Dominion Energy	48	2	3	23750
 500	Advantage Capital	23	2	3	22665
 500	Energy Transfer	24	2	2	21500
 500	Healthequity	17	2	2	21000
 500	Urology	35	2	3	21000
 500	Constellation	48	2	3	19541
 500	Meta	282	2	3	19500
+500	University Of Iowa	63	2	2	19500
 500	Keches Law	18	2	3	19000
 500	Targeted Victory	16	2	2	19000
 500	Cleveland Cliffs	22	2	3	17500
-500	Duke Energy	34	2	2	17041
-500	Holland & Knight	183	2	2	17000
+500	Duke Energy	35	2	2	17041
+500	Holland & Knight	185	2	2	17000
 500	Thegroup	15	2	2	17000
 500	C2 Strategies	9	2	2	16500
 500	Liberty Mutual Insurance	21	2	2	16500
@@ -359,23 +366,24 @@ gifts_from_dollars	employer	people_who_gave	politicians_and_funds	clusters	dolla
 500	Northrop Grumman	66	2	2	15000
 500	NHC	25	2	2	14750
 500	Tenaska	15	2	2	14000
-500	Pivot Energy	14	2	2	13704
-500	Nvidia	110	2	2	13050
+500	Pivot Energy	14	2	2	13705
+500	Nvidia	111	2	2	13050
 500	Comprehensive Urology	11	2	2	12000
 500	Bloom Energy	37	2	2	10500
 500	Epcon Communities	8	2	2	10250
-500	Rbc Capital Markets	40	2	2	10250
+500	Rbc Capital Markets	41	2	2	10250
 500	GBX	12	2	2	10150
-500	Brightspring Health Services	15	2	2	8683
+500	Brightspring Health Services	15	2	2	8685
 500	Tiber Creek	25	2	2	8500
 500	Nickles	13	2	2	8000
-500	Artemis	14	2	2	6520
+500	Artemis	14	2	2	6521
 500	Duke University	125	1	5	101500
+500	Prisma Health	49	1	1	94500
 500	Gjerset And Lorenz	18	1	2	74500
-500	Ropes And Gray	131	1	9	66750
-500	Mayo Clinic	149	1	8	66608
+500	Mayo Clinic	149	1	9	72108
+500	Ropes And Gray	132	1	9	66750
 500	Evercore	67	1	2	63500
-500	Villages	28	1	2	51888
+500	Villages	28	1	2	51890
 500	Bell And Evans	7	1	1	50000
 500	High Opportunity Neighborhood Partners	8	1	1	50000
 500	Cliffwater	8	1	1	49000
@@ -388,29 +396,30 @@ gifts_from_dollars	employer	people_who_gave	politicians_and_funds	clusters	dolla
 500	Tribal Fund	26	1	2	40800
 500	Tribal Funds	17	1	1	40400
 500	Nobra	13	1	1	37500
-500	Llh Healthcare	6	1	1	36705
-500	University Of Michigan	163	1	4	36000
-500	Southern Crown Partners	14	1	2	35122
+500	Llh Healthcare	6	1	1	36706
+500	Orthopedic One	27	1	3	36000
+500	University Of Michigan	164	1	4	36000
+500	Southern Crown Partners	14	1	2	35123
 500	Redwood Research	16	1	1	35000
-500	United Airlines	129	1	4	35000
+500	United Airlines	133	1	4	35000
 500	Indiana Spine	14	1	2	34800
 500	Chickasaw Nation	33	1	1	32250
 500	Cheniere Energy	8	1	1	30000
 500	Glasheen Valles And Inderman	5	1	1	30000
-500	Morgan Stanley	188	1	1	29573
+500	Morgan Stanley	196	1	1	29574
 500	Form G Tech	6	1	1	28500
-500	Holland Knight	62	1	3	28152
-500	Eo Solutions	7	1	1	28000
-500	Holtzman Vogel	17	1	1	28000
+500	Holland Knight	63	1	3	28156
+500	Eo Solutions	9	1	1	28000
+500	Holtzman Vogel	20	1	1	28000
 500	Ls Power Development	8	1	1	28000
-500	University Of Texas	112	1	3	27574
+500	University Of Texas	112	1	3	27575
 500	New York Blood And Cancer Specialists	25	1	1	27500
 500	Ciena Healthcare	10	1	1	27000
-500	Debevoise And Plimpton	37	1	1	26000
+500	Debevoise And Plimpton	38	1	1	26000
 500	Quanta Services	32	1	2	25623
 500	AZA	15	1	1	25600
 500	Marathon Petroleum	32	1	2	25500
-500	Oracle	118	1	1	25500
+500	Oracle	119	1	1	25500
 500	Horne	18	1	2	25100
 500	New York Life Insurance	39	1	2	24500
 500	Tyson Foods	22	1	1	24500
@@ -419,27 +428,26 @@ gifts_from_dollars	employer	people_who_gave	politicians_and_funds	clusters	dolla
 500	Ibc Bank	32	1	2	22500
 500	Nelnet	9	1	1	22500
 500	Valero Energy	19	1	1	22500
-500	Henry Ford Health	72	1	2	21500
 500	Access	8	1	1	21000
 500	Cantor Fitzgerald	21	1	1	21000
-500	UPMC	51	1	1	20828
+500	UPMC	52	1	1	20829
 500	Posigen	12	1	1	20580
 500	Sahara Homecare	5	1	1	20500
-500	Gentex	22	1	1	20400
+500	Gentex	23	1	1	20400
 500	Boardwalk	7	1	1	20000
 500	DraftKings	22	1	1	20000
 500	Elevance Health	48	1	1	20000
-500	Sutter Health	64	1	2	19048
+500	Henry Ford Health	75	1	2	19500
 500	Bnsf Railway	24	1	3	19000
-500	Pearson And Associates	55	1	2	19000
 500	Palantir	70	1	1	18750
 500	Urology Specialists Of The Carolinas	14	1	1	18700
 500	Future Standard	16	1	1	18500
-500	Jane Street	55	1	1	18500
+500	Jane Street	56	1	1	18500
 500	King & Spalding	99	1	2	18500
 500	Wabtec	10	1	1	18500
 500	Gibson Dunn	139	1	2	18100
 500	VISA	42	1	1	18000
+500	Molina Healthcare	15	1	1	17616
 500	CNS	11	1	1	17500
 500	Fluor	36	1	2	17500
 500	Mainstream Engineering	6	1	1	17500
@@ -452,14 +460,17 @@ gifts_from_dollars	employer	people_who_gave	politicians_and_funds	clusters	dolla
 500	Hartford Healthcare	33	1	3	17000
 500	Intercontinental Exchange	18	1	1	17000
 500	Todd Strategy	12	1	1	17000
-500	Cvs Health	37	1	1	16599
+500	Cvs Health	36	1	1	16599
 500	Kettering Health	13	1	1	16500
 500	Ochsner Health	25	1	1	16500
-500	1789 Capital	7	1	1	16240
+500	1789 Capital	7	1	1	16241
 500	Amaero	7	1	1	16000
-500	Alliance Coal	8	1	1	15500
+500	Sullivan Cromwell	27	1	1	16000
+500	Northwestern Mutual Life Insurance	21	1	1	15696
+500	Alliance Coal	9	1	1	15500
+500	American Express	36	1	1	15500
 500	Oak Ridge National Laboratory	9	1	1	15500
-500	Juul Labs	10	1	1	15306
+500	Juul Labs	11	1	1	15308
 500	Astrains	7	1	1	15000
 500	Drummond	9	1	1	15000
 500	First Urology	9	1	1	15000
@@ -468,41 +479,44 @@ gifts_from_dollars	employer	people_who_gave	politicians_and_funds	clusters	dolla
 500	Centene	49	1	2	14066
 500	Amgen	38	1	1	14000
 500	Huntington Ingalls Industries	15	1	1	14000
-500	Thomas Jefferson University Hospital	69	1	3	14000
+500	Pearson And Associates	59	1	1	14000
+500	Thomas Jefferson University Hospital	68	1	3	14000
 500	Haggard Law Firm	7	1	1	13500
 500	Steptoe	64	1	1	13500
+500	Plug Power	13	1	3	13340
 500	Amylyx Pharmaceuticals	12	1	1	13000
 500	Anheuser Busch	14	1	1	13000
 500	BlackRock	61	1	1	13000
 500	First State Bank	17	1	1	13000
 500	GEO	17	1	1	13000
 500	Sunrun	25	1	1	12750
-500	Dominium	16	1	1	12602
+500	Dominium	16	1	1	12603
 500	Davita	38	1	1	12500
 500	Kern Energy	6	1	1	12500
 500	MUSC	63	1	2	12500
-500	Altria	27	1	1	12327
-500	Southern Company	71	1	1	12184
-500	Bank Of New York Mellon	14	1	1	12000
+500	Altria	29	1	1	12328
+500	Southern Company	72	1	1	12185
+500	Bank Of New York Mellon	15	1	1	12000
 500	Delek	8	1	1	12000
 500	Dellecker Wilson	6	1	1	12000
 500	Miller Barondess	14	1	1	12000
 500	Thegroup Dc	10	1	1	12000
 500	Phoebe Putney Hospital	8	1	2	11650
-500	7 Eleven	22	1	1	11500
+500	7 Eleven	23	1	1	11500
 500	Mindset	20	1	1	11500
 500	Oak Ridge National Lab	8	1	1	11500
 500	Y Combinator	16	1	1	11500
 500	Seytec	7	1	1	11000
 500	Walmart	92	1	1	10750
-500	CGCN	20	1	2	10520
+500	CGCN	20	1	2	10521
 500	Georgia Urology	23	1	1	10500
 500	Jones Walker	21	1	1	10500
-500	Keker Van Nest And Peters	22	1	1	10499
+500	Keker Van Nest And Peters	23	1	1	10500
+500	Urology Of Indiana	28	1	2	10350
 500	Eli Lilly	42	1	1	10000
 500	Ochsner	20	1	1	10000
-500	Arnold & Porter	77	1	1	9500
-500	Troutman Pepper Locke	68	1	2	9500
+500	Arnold & Porter	79	1	1	9500
+500	Troutman Pepper Locke	71	1	2	9500
 500	Waste Connections	10	1	1	9500
 500	Torch Technologies	15	1	1	9350
 500	Blue Origin	26	1	1	9250
@@ -524,33 +538,34 @@ gifts_from_dollars	employer	people_who_gave	politicians_and_funds	clusters	dolla
 500	Orthoatlanta	12	1	1	8100
 500	Advocate Health Care	18	1	1	8000
 500	BCBS	13	1	1	8000
+500	Biogen	24	1	1	8000
 500	Clean Energy Fuels	14	1	1	8000
 500	Individual	18	1	1	8000
 500	ORNL	10	1	1	8000
 500	Pioneer Valley Urology	9	1	1	8000
 500	Van Scoyoc Associates	19	1	1	8000
-500	Biogen	19	1	1	7500
 500	Copt Defense Properties	6	1	1	7500
 500	Flagship Pioneering	22	1	1	7500
 500	Flywheel Energy	8	1	1	7500
 500	Inmar	11	1	1	7500
-500	University Of Montana	13	1	1	7500
-500	York Space Systems	10	1	1	7500
+500	University Of Montana	14	1	1	7500
+500	York Space Systems	11	1	1	7500
 500	Inmar Intelligence	9	1	1	7000
 500	Island Insurance	8	1	1	7000
-500	Michigan State University	60	1	1	7000
+500	Michigan State University	62	1	1	7000
 500	Milwaukee Tool	11	1	1	7000
 500	Permanente Medical	27	1	1	7000
 500	University Of Georgia	28	1	1	7000
 500	Yulista	12	1	1	7000
 500	Lindsey And Associates	5	1	1	6844
 500	Baylor College Of Medicine	87	1	1	6750
+500	Ford Motor	60	1	1	6700
 500	Eb5 Capital	8	1	1	6660
 500	Employers Health	16	1	1	6582
 500	Cohen Milstein Sellers And Toll	17	1	1	6500
-500	Cummins	36	1	1	6500
+500	Cummins	37	1	1	6500
 500	Fowler Agency	11	1	1	6500
-500	Fs Vector	14	1	1	6500
+500	Fs Vector	15	1	1	6500
 500	Infleqtion	16	1	1	6500
 500	Parkview Health	12	1	1	6500
 500	University Of Oklahoma	22	1	1	6500
@@ -562,17 +577,19 @@ gifts_from_dollars	employer	people_who_gave	politicians_and_funds	clusters	dolla
 500	Fluid Crane	7	1	1	6000
 500	Kobayashi Sugita And Goda	8	1	1	6000
 500	Marshall Health Network	8	1	1	6000
+500	Novogradac	17	1	1	6000
 500	Tallahassee Orthopedic Clinic	6	1	1	6000
 500	Urology Nevada	6	1	1	6000
 500	Vitas Healthcare	12	1	1	6000
 500	NJCA	8	1	1	5950
-500	Ohio State University	80	1	1	5516
-500	Altamed Health Services	8	1	1	5500
+500	Ohio State University	80	1	1	5517
+500	Altamed Health Services	9	1	1	5500
 500	Atlas Insurance Agency	5	1	1	5500
 500	Burr And Forman	18	1	1	5500
-500	Cincinnati Childrens Hospital	24	1	1	5500
+500	Cincinnati Childrens Hospital	25	1	1	5500
 500	Dell Technologies	47	1	2	5500
 500	Winged Keel	22	1	1	5500
+500	Xona Space Systems	7	1	1	5500
 500	Faegre Drinker Biddle And Reath	34	1	1	5250
 500	Western Sugar Cooperative	6	1	1	5123
 500	Arkansas Urology	8	1	1	5000
@@ -587,27 +604,28 @@ gifts_from_dollars	employer	people_who_gave	politicians_and_funds	clusters	dolla
 500	Nextep	8	1	1	5000
 500	Orange County Urology Associates	10	1	1	5000
 500	PBEX	5	1	1	5000
-500	Tennessee Oncology	20	1	1	5000
+500	Tennessee Oncology	21	1	1	5000
 500	State Of Illinois	86	1	1	4999
 500	Nhc Healthcare	8	1	1	4750
 500	Northampton County	6	1	1	4750
-500	Holland And Hart	34	1	1	4700
-500	Govini	13	1	1	4622
-500	Northwestern Mutual	64	1	1	4605
+500	Holland And Hart	35	1	1	4700
+500	Govini	13	1	1	4623
+500	Northwestern Mutual	65	1	1	4606
 500	Ballard Partners	41	1	1	4541
 500	Astera Cancer Care	15	1	1	4500
 500	IHMC	5	1	1	4500
-500	Jones Day	81	1	1	4500
+500	Jones Day	82	1	1	4500
 500	Matson Navigation	8	1	1	4500
 500	Oshkosh	18	1	1	4500
 500	Qualcomm Technologies	11	1	1	4500
 500	Seacorp	12	1	1	4500
-500	Stifel	34	1	1	4500
+500	Stifel	37	1	1	4500
+500	Triple S	9	1	1	4500
 500	Oregon Urology Institute	10	1	1	4368
-500	Foley And Lardner	61	1	1	4250
-500	St Lukes	17	1	1	4016
+500	Foley And Lardner	60	1	1	4250
+500	St Lukes	18	1	1	4017
 500	Alnylam Pharmaceuticals	10	1	1	4000
-500	Bwx Technologies	19	1	1	4000
+500	Bwx Technologies	18	1	1	4000
 500	Childrens National Hospital	21	1	1	4000
 500	Dte Energy	23	1	1	4000
 500	Genentech	51	1	1	4000
@@ -619,22 +637,20 @@ gifts_from_dollars	employer	people_who_gave	politicians_and_funds	clusters	dolla
 500	Pfau Cochran Vertetis Amala	14	1	1	4000
 500	Promedica	25	1	1	4000
 500	Regan Zambri Long	6	1	1	4000
-500	Wellmark	20	1	1	4000
-500	Xcimer Energy	5	1	1	3621
+500	Wellmark	19	1	1	4000
+500	Xcimer Energy	6	1	1	3623
 500	Mcallister And Quinn	9	1	1	3546
 500	Commonspirit Health	21	1	1	3500
 500	Hemlock Semiconductor	8	1	1	3500
-500	Mass General Brigham	45	1	1	3500
-500	Munger Tolles And Olson	39	1	1	3500
-500	Pa House Of Representatives	13	1	1	3500
+500	Mass General Brigham	47	1	1	3500
+500	Munger Tolles And Olson	41	1	1	3500
+500	Pa House Of Representatives	12	1	1	3500
 500	Volpe Koenig	9	1	1	3500
 500	Western Alliance Bank	27	1	1	3500
 500	Cleco	10	1	1	3000
 500	Forbes Tate Partners	30	1	1	3000
 500	May Adam	6	1	1	3000
-500	Plug Power	8	1	1	3000
-500	Triple S	6	1	1	3000
-500	University Of California	106	1	1	3000
+500	University Of California	108	1	1	3000
 500	John W Danforth	5	1	1	2500
 500	New Jersey Urology	12	1	1	2500
 500	Princeton Properties	6	1	1	2500
