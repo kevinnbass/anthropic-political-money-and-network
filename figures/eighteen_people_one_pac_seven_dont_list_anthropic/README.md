@@ -22,11 +22,11 @@ The PAC lets a donor name the candidate who gets the help. It doesn't pass on ca
 | --- | --- | ---: | ---: | ---: | --- | --- | --- |
 | James Talarico | won a Senate seat, Texas | $41,166.67 | 12 | 12 | August 7 to August 17, 2026 | August 7 to 17: 19,130 people, $2,271,846 | at least 19,125 people, $2,271,382 |
 | Roy Cooper | won a Senate seat, North Carolina | $41,166.67 | 12 | 12 | August 7 to August 17, 2026 | August 7 to 17: 1,580 people, $296,784 | at least 1,579 people, $296,675 |
-| Chris Pappas | won a Senate seat, New Hampshire | $21,000 | 6 | 6 | August 7 to August 17, 2026 | August 7 to 17: 1,654 people, $312,871 | at least 1,668 people, $317,571 |
+| Chris Pappas | won a Senate seat, New Hampshire | $21,000 | 6 | 6 | August 7 to August 17, 2026 | August 7 to 17: 1,668 people, $317,610 | at least 1,668 people, $317,571 |
 | New Hampshire nominee | held for the primary winner | $19,000 | 6 | 6 | August 7 to August 17, 2026 | not counted | not counted |
 | New Jersey Democrats | state party | $40,000 | 4 | 4 | August 7 to August 8, 2026 | on this page's 11 days, August 7 to 17: 1 person, $150 | 0 people, $0 |
 | Senate Democrats' committee | elects Democrats to the Senate | $40,000 | 1 | 1 | August 8, 2026 | on this page's 11 days, August 7 to 17: 13,021 people, $1,996,153 | at least 1,373 people, $90,835 |
-| Manny Rutinel | ran for a House seat, Colorado | $24,500 | 7 | 7 | August 11 to August 26, 2026 | August 11 to 26: 825 people, $262,696 | at least 827 people, $269,706 |
+| Manny Rutinel | ran for a House seat, Colorado | $24,500 | 7 | 7 | August 11 to August 26, 2026 | August 11 to 26: 827 people, $269,706 | at least 827 people, $269,706 |
 | Zinc Collective itself | the PAC it went through | $57,666.66 | 12 | 12 | August 7 to August 17, 2026 | on this page's 20 days, August 7 to 26: 1 person, $800 | 0 people, $0 |
 
 "At least": the last column comes from the federal file, which drops some small givers. The column before it was counted in the reports themselves, so for one stretch of days the two can differ a little.
@@ -73,6 +73,8 @@ The employer as the gift's own line prints it.
 - Report [2013337](https://docquery.fec.gov/dcdev/posted/2013337.fec) to the Federal Election Commission: Zinc Collective PAC, August 2026, every gift on the map and every payment to DigiDems LLC
 - Report [2012726](https://docquery.fec.gov/dcdev/posted/2012726.fec) to the Federal Election Commission: Zinc Collective PAC, July 2026, the last one before the first Anthropic line
 - Report [2029278](https://docquery.fec.gov/dcdev/posted/2029278.fec) to the Federal Election Commission: Zinc Collective PAC, September 2026, the payments for Pappas
+- Report [2059020](https://docquery.fec.gov/dcdev/posted/2059020.fec) to the Federal Election Commission: Manny Rutinel for Congress, amended on December 4, 2026
+- Reports [2010001](https://docquery.fec.gov/dcdev/posted/2010001.fec) and [2027053](https://docquery.fec.gov/dcdev/posted/2027053.fec) to the Federal Election Commission: Chris Pappas for Senate
 - Report [2027782](https://docquery.fec.gov/dcdev/posted/2027782.fec) to the Federal Election Commission: Talarico for Texas
 - Report [2025350](https://docquery.fec.gov/dcdev/posted/2025350.fec) to the Federal Election Commission: Cooper for North Carolina
 
