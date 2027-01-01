@@ -2,6 +2,12 @@
 
 ![The title says, An AI gets out of control and hurts somebody. How fast does the company have to tell the government? Below it are three rows of numbered squares, one square for each day. The two states have three squares. The House bill, from both parties, has three squares, too. Anthropic's own draft, in orange, has a row across the whole card, five times as long. Below the rows is a print of section 7(c) of the draft, with its deadline marked in yellow. The small print says when the two state laws start, that the draft would end such state rules, that California's time is as long as the draft's, and that it's one day in all of them when lives are at risk](CARD.png)
 
+**A second card: six deadlines, drawn to one scale.**
+
+![New York’s law: 72 hours. Anthropic’s draft bill: 15 days. How long an AI company has to report a serious AI incident to the government. One bar for each law, bill or draft: New York’s law, since January 1, 2027: 3 days (72 hours); Illinois’s law, since January 1, 2027: 3 days (72 hours); House draft, June 2026: 15 days; House bill H.R. 9925, July 2026: 3 days (72 hours); California’s law, signed in September 2025: 15 days; Anthropic’s own draft of a bill for Congress, September 2026: 15 days. If lives are at risk, it’s 24 hours in all six. The clocks start at different moments: in Anthropic’s draft, after the company’s own inquiry.](CARD__v2.png)
+
+New York, Illinois and the House bill have 72 hours. California, the House draft of June 2026 and Anthropic's draft have 15 days. If lives are at risk, it's 24 hours in all six. [That card in words](ALT__v2.txt) · [the six deadlines as a table, with the words of each paper](tables/six_deadlines.tsv) · [what this page does not show](LIMITS.md).
+
 Anthropic makes the AI Claude. It says that it "worked with lawmakers to strengthen and pass California’s SB 53, New York’s RAISE Act, and Illinois’s SB 315." ([its report for 2026, PDF page 9](https://assets.claude.com/a9ceec76a54d28d27affffcdab6faf7c142cd587.pdf)) Its draft for Congress has 37 pages and was last edited on September 29, 2026. It's a draft and no bill in Congress. We have [a page on the whole draft](https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/what_the_37_pages_of_anthropics_own_ai_bill_say).
 
 ## Three laws, a bill and the draft
@@ -57,7 +63,7 @@ Not every bug. All five call it a "critical safety incident". In New York that i
 - **Future of Privacy Forum,** June 9, 2026, on the 15 days in the House draft: "This mirrors California’s SB 53, while New York and Illinois require a shorter 72-hour reporting window." ([comparison](https://fpf.org/blog/frontier-ai-goes-federal-how-the-great-american-ai-act-compares-to-state-laws/))
 - **Dan Parshall,** July 24, 2026, on the House bill: "they've sped up the incident-reporting clock, from 15 days under GAAIA to 72 hours under FRONTIER" ([LessWrong](https://www.lesswrong.com/posts/2THyLbji52oR4bqRC/congress-moves-at-tech-pace-the-frontier-act)). GAAIA is the House draft of June.
 
-- **The tables:** [the deadlines](tables/the_deadlines.tsv), [every quotation](tables/quotations.tsv).
+- **The tables:** [the deadlines](tables/the_deadlines.tsv), [the six deadlines of the second card](tables/six_deadlines.tsv), [every quotation](tables/quotations.tsv).
 - **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256. The draft itself isn't here, because it's marked "Privileged & Confidential". It has been public since October 2026.
 - **What this page does not show:** [LIMITS.md](LIMITS.md).
 
@@ -79,3 +85,5 @@ python3 -IB build/draw_card.py
 ```
 
 It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. One square is one day, 24 hours. The program takes the hours of each row from [the_deadlines.tsv](tables/the_deadlines.tsv) and divides them by 24. It refuses if New York and Illinois have different times. The print is section 7(c) of the draft, four lines of page 11, as `pdftoppm` draws the saved PDF. The rest of the fourth line is left out. The yellow is ours. The `.json` beside the print has its source, its hash and its places.
+
+The second card has its own program, which reads [its table](tables/six_deadlines.tsv): `python3 -IB build/draw_card__v2.py OUT.png`. Its last line is `card v2: PASS, the same pixels`.

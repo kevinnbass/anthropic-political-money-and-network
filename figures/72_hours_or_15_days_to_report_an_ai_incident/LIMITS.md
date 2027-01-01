@@ -8,3 +8,6 @@
 - **What Anthropic told New York's lawmakers about the 72 hours.** This page has only what Jack Clark wrote in public.
 - **What has been reported so far** under California's law.
 - **That nobody else has put the two times side by side.** The page names those on record here, and there may be others.
+- **That the 15 days are only in Anthropic's draft.** California's law and the House draft of June 2026 have them, too. Both have a bar on the second card.
+- **That the bars of the second card start at the same moment.** In New York the 72 hours run from the company's finding, or from the moment it knows enough to believe it. In Anthropic's draft the 15 days run only after the company's own inquiry.
+- **Every law and bill on the subject.** The second card has six.
