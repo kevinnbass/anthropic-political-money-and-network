@@ -1,4 +1,4 @@
-"""Check the two lists, all gifts of the 15, the 95 givers, the sums, the page, the papers and all image pixels."""
+"""Check the two lists, all gifts of the 15, the 87 givers, the sums, the page, the papers and all image pixels."""
 import argparse
 import csv
 import hashlib
@@ -54,14 +54,14 @@ def check(args):
             equal({x for x in that-names['2'] if 'Committee' not in x and x != 'the PAC itself'}, set(), 'no other candidate that day, '+p)
     equal([len({r['person'] for r in A if r['for'] == n}) for n in ('Manny Rutinel', 'Jon Ossoff')], [3, 5], 'Rutinel and Ossoff')
     n = {int(r['of_the_seven_names']): (int(r['people']), int(r['of_them_list_Anthropic'])) for r in N}
-    equal((n, sum(v[0] for v in n.values())), ({7: (9, 5), 4: (2, 0), 2: (3, 0), 1: (5, 0), 0: (76, 6)}, 95), 'the 95')
+    equal((n, sum(v[0] for v in n.values())), ({7: (9, 5), 4: (2, 0), 2: (3, 0), 1: (5, 0), 0: (68, 6)}, 87), 'the 87')
     s = {r['for']: [int(r[x]) for x in ('dollars_marked_by_people_who_list_Anthropic', 'people_who_list_Anthropic', 'all_dollars_since_May_2026')] for r in S}
     equal((sum(v[0] for v in s.values()), len(s), sum('Committee' in k for k in s)), (320500, 15, 3), 'technology services')
     for k, x in by.items():
         own = sum(float(r['dollars']) for r in G if r['candidate'] == k[1] and r['employer_as_printed'] == 'Anthropic')
         equal(s[k[1]][0], round(own), 'Anthropic at '+k[1])
     equal([s[x][2] for x in ('Mark Kelly', 'Annie Andrews', 'Maxwell Frost', 'Steven Horsford', 'Roy Cooper', 'James Talarico')], [30000]*4+[41167]*2, 'nobody else since May')
-    equal((len(R), min(r['from'] for r in R), max(r['through'] for r in R)), (27, '2025-01-01', '2026-11-23'), 'reports')
+    equal((len(R), min(r['from'] for r in R), max(r['through'] for r in R)), (23, '2025-01-01', '2026-11-23'), 'reports')
     self = lambda p: float(next(r['dollars'] for r in A if r['person'] == p and r['for'] == 'the PAC itself'))
     fits = {r['day']: (r['paid_to_Oath'], round(sum(self(p)*.037+.01 for p in r['the_fee_fits_gifts_to_the_PAC_itself_from'].split(' and ')), 2)) for r in rows('oath_in_the_reports') if r['the_fee_fits_gifts_to_the_PAC_itself_from']}
     equal(fits, {'2026-08-07': ('185.01', 185.01), '2026-08-17': ('370.02', 370.02), '2026-09-25': ('185.01', 185.01), '2026-10-02': ('74.01', 74.01)}, 'the fees of Oath')
@@ -88,7 +88,7 @@ def check(args):
     for line in (ROOT/'MANIFEST.sha256').read_text().splitlines():
         h, f = line.split('  ', 1)
         equal(digest(ROOT/f), h, f)
-    print('Two lists, 15 people, 87 gifts, 95 givers in 27 reports, $320,500 of technology services.')
+    print('Two lists, 15 people, 87 gifts, 87 givers in 23 reports, $320,500 of technology services.')
     print('Card, previews and manifest match.')
     print('count: PASS')
 

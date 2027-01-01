@@ -46,7 +46,7 @@ def check(args):
         equal(order == 'Cotton, Maloy, Blackburn', r['employer'] == 'Anthropic', 'the order of the five, '+r['person'])
     equal(([r['employer'] for r in P], sorted(r['state'] for r in P)), (['Anthropic']*5+['Redwood Research', 'AI Futures Project'], ['California']*6+['New Hampshire']), 'employers and states')
     n = {r['gave_500_dollars_or_more_in_2026_to']: int(r['people']) for r in N}
-    equal((sum(n.values()), n['all three'], sum(v for k, v in n.items() if ' and ' in k), sum(v for k, v in n.items() if 'only' in k)), (3161, 7, 38, 3116), 'the country')
+    equal((sum(n.values()), n['all three'], sum(v for k, v in n.items() if ' and ' in k), sum(v for k, v in n.items() if 'only' in k)), (3143, 7, 38, 3098), 'the country')
     equal([r['politician'] for r in A], ['Marsha Blackburn', 'Celeste Maloy', 'Tom Cotton'], 'ads')
     page, limits, alt = [(ROOT/x).read_text(encoding='utf-8') for x in ('README.md', 'LIMITS.md', 'ALT.txt')]
     equal(page.splitlines()[0], '# Seven people funded Cotton, Maloy and Blackburn. All seven work in AI.', 'headline')
@@ -71,7 +71,7 @@ def check(args):
     for line in (ROOT/'MANIFEST.sha256').read_text().splitlines():
         h, f = line.split('  ', 1)
         equal(digest(ROOT/f), h, f)
-    print('Seven people, 22 gift rows, 3,161 people gave to at least one of the three.')
+    print('Seven people, 22 gift rows, 3,143 people gave to at least one of the three.')
     print('Card, previews and manifest match.')
     print('count: PASS')
 

@@ -1,7 +1,7 @@
 # What this page does not show
 
 - **All of it is allowed.** No paper here says that anybody broke a rule.
-- **Nothing here says why the two went to Anthropic,** or that a job was on anybody's mind in 2024 or 2025.
+- **No paper here shows that a job was promised,** or that one was on anybody's mind in 2024 or 2025.
 - **Cuéllar did not write the law.** Three people led the report, 20 more names stand on its first page, and Sen. Wiener wrote the bill. The report also names Anthropic's rivals and finds fault with how little AI companies publish.
 - **Kelly left when the government changed.** At Anthropic Kelly leads work with nonprofits and schools, not with regulators.
 - **Anthropic was not alone.** The agreements of 2024 were with OpenAI as well, and Anthropic wrote that many other companies already did what the law asks for. OpenAI also hires people from governments, among them George Osborne, once the British finance minister: "Osborne has now taken the role of managing director and head of OpenAI for countries, a role based in London." ([UKTN](https://www.uktech.news/ai/former-chancellor-joins-openai-to-oversee-international-projects-20251217)).

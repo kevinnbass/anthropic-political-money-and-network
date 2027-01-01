@@ -1,6 +1,6 @@
 # Anthropic’s people paid $320,500 for tech help for Democrats.
 
-![Nine rows, one for each Democrat, with one lettered dot for each gift. Roy Cooper and James Talarico have the same 12 dots, August 7 to 17, 2026. Mark Kelly, Annie Andrews, Rebecca Cooke, Maxwell Frost, Steven Horsford, Kristen McDonald Rivet and Gabe Vasquez have the same nine dots, August 28 to September 19. Below: of 95 givers named in the PAC’s reports since January 2025, only these nine gave to all seven. The PAC’s reports book the money as technology services.](CARD.png)
+![Nine rows, one for each Democrat, with one lettered dot for each gift. Roy Cooper and James Talarico have the same 12 dots, August 7 to 17, 2026. Mark Kelly, Annie Andrews, Rebecca Cooke, Maxwell Frost, Steven Horsford, Kristen McDonald Rivet and Gabe Vasquez have the same nine dots, August 28 to September 19. Below: of 87 givers named in the PAC’s reports since January 2025, only these nine gave to all seven. The PAC’s reports book the money as technology services.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
@@ -44,7 +44,7 @@ The employers, as printed: Anthropic for eight of the 15. Adobe, Google, Jane St
 
 ## Everybody else
 
-The reports since January 2025, under the PAC’s two names, [name 95 givers](tables/how_many_of_the_seven_names.tsv).
+The reports since January 2025, under the PAC’s two names, [name 87 givers](tables/how_many_of_the_seven_names.tsv).
 
 | How many of the seven names | People |
 | --- | ---: |
@@ -53,7 +53,7 @@ The reports since January 2025, under the PAC’s two names, [name 95 givers](ta
 | three | 0 |
 | two | 3 |
 | one | 5 |
-| none | 76 |
+| none | 68 |
 
 **Nobody else whom the reports name gave to Cooper, Talarico, Kelly, Andrews or Frost through this PAC,** from January 2025 to November 23, 2026.
 
@@ -79,4 +79,4 @@ python3 -IB build/count.py --check
 sha256sum -c MANIFEST.sha256
 ```
 
-The [27 reports](tables/the_reports.tsv) hold names and home addresses and aren’t copied here. Success ends with `count: PASS`. [Addresses, dates and file hashes](sources.tsv).
+The [23 reports](tables/the_reports.tsv) hold names and home addresses and aren’t copied here. Success ends with `count: PASS`. [Addresses, dates and file hashes](sources.tsv).

@@ -128,7 +128,7 @@ def draw():
     d.line((L, y-70, RR, y-70), fill=RULE, width=3)
     n = {int(r['of_the_seven_names']): (int(r['people']), int(r['of_them_list_Anthropic'])) for r in N}
     allp = sum(v[0] for v in n.values())
-    need((allp, n[7], n[4], n[2], n[1], n[0]) == (95, (9, 5), (2, 0), (3, 0), (5, 0), (76, 6)), 'the 95')
+    need((allp, n[7], n[4], n[2], n[1], n[0]) == (87, (9, 5), (2, 0), (3, 0), (5, 0), (68, 6)), 'the 87')
     t(L, y, 'Nobody else gave to all seven.', 66, 760, INK, width=1640)
     t(L, y+62, f'All {allp} givers named in the PAC’s reports since January 2025', 48, 500, SEC, width=1640)
     yy = y+146
@@ -167,7 +167,7 @@ def draw():
     d.line((L, y, RR, y), fill=INK, width=4)
     t(L, y+64, 'Nothing here says who picked the names. It can be the PAC, and it can be Oath, a service that tells Democratic donors where to give and stands in the same reports.', 46, 500, SEC, width=RR-L)
     t(L, y+122, f'The $320,500: ${rust:,.0f} in the rust dots, ${paid-rust:,.0f} more for Pappas, Rutinel, Ossoff and three party committees. The first gift is of August 7, 2026. Each gift is personal.', 46, 500, SEC, width=RR-L)
-    t(L, y+180, 'Sources   Zinc Collective PAC, until May 2026 DigiDems PAC: 27 federal reports, January 2025 to November 23, 2026; zinccollective.com; highergroundlabs.com.', 44, 450, MUTE, width=RR-L)
+    t(L, y+180, 'Sources   Zinc Collective PAC, until May 2026 DigiDems PAC: 23 federal reports, January 2025 to November 23, 2026; zinccollective.com; highergroundlabs.com.', 44, 450, MUTE, width=RR-L)
     return im.crop((0, 0, W, int(y+220)))
 
 

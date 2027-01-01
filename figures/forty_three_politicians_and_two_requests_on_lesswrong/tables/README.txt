@@ -1,5 +1,5 @@
 waves.tsv: 55 waves to 43 politicians, January 2025 to October 2026.
-  rule           3 and 3: at least three people at Anthropic and three others of the AI world gave $500 or more to one receiver within 1 to 7 days. All of these are listed.
+  rule           3 and 3: at least three people at Anthropic and three others of the AI world gave $500 or more to one receiver within 1 to 7 days. All of these are listed except one, to Ro Khanna in September 2026 (see LIMITS.md).
                  2 and 2, unusual week: at least two and two. These are listed only when the week was unusual for that receiver.
   how_unusual    the higher, the less likely by chance, given how many people gave to that receiver in those days. 5 is one in 100,000 under a simple model. Good for ranking only.
   people, of_them_anthropic   people of the wave, and how many of them list Anthropic on that very gift. "Others" list another employer of the AI world on this gift or on another one since 2025.

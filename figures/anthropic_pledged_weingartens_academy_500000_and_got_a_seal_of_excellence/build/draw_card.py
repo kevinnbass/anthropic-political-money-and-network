@@ -106,7 +106,7 @@ def draw():
     d.line((L, y, RR, y), fill=INK, width=4)
     for s, c in (('The money was pledged. No document here shows that it was paid, or that the seal depended on it.', SEC),
                  ('The agreement has good rules: Anthropic can’t sell students’ data, and it may not pick the researchers.', SEC),
-                 ('Microsoft had pledged money, too, and got the same standard on Sept. 9, 2026.', SEC),
+                 ('Microsoft had pledged money, too, and got the same standard in September 2026.', SEC),
                  ('Her speech was about a research consortium, page 15 is one study. This copy is signed only for the academy.', SEC),
                  ('Sources: Entrepreneur, July 8, 2025; American Federation of Teachers; Anthropic. Yellow marks are ours.', MUTE)):
         y += 78

@@ -131,7 +131,7 @@ The table is [here](tables/the_100_senators.tsv). Every line behind it, 657 of t
 | | Dollars | What it is | Where |
 |---|---:|---|---|
 | Marsha Blackburn | $73,200 | campaign for governor of Tennessee, 14 gifts | [table](https://github.com/kevinnbass/anthropic-political-money-and-network/blob/main/tables/state_lines.tsv) |
-| Amy Klobuchar | $34,000 | campaign for governor of Minnesota, 9 gifts | [table](https://github.com/kevinnbass/anthropic-political-money-and-network/blob/main/tables/state_lines.tsv) |
+| Amy Klobuchar | $38,000 | campaign for governor of Minnesota, 10 gifts, one of them only in the state's own register | [table](https://github.com/kevinnbass/anthropic-political-money-and-network/blob/main/tables/state_lines.tsv) |
 | Michael Bennet | $1,450 | campaign for governor of Colorado, two gifts, one of them given back | [table](https://github.com/kevinnbass/anthropic-political-money-and-network/blob/main/tables/state_lines.tsv) |
 | Tim Scott | $75,000 | Tim Scott Victory Fund, a joint fund, 9 gifts; no part of them is listed at the campaign or the leadership PAC | [table](https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/main/data/money/frozen_employee_gifts.tsv) |
 | Mike Lee | $38,500 | Mike Lee Victory Fund, a joint fund, the rest of 4 gifts of $51,500; $13,000 of them is listed at the leadership PAC and counted | [report](https://docquery.fec.gov/dcdev/posted/2050807.fec) |

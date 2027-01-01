@@ -10,9 +10,9 @@
 
 **Where all the money went.** The 11 people who list Anthropic gave the PAC $360,500. $320,500 of it stands as technology services for 12 candidates and three party committees. The other $40,000 are eight gifts of $5,000 to the PAC itself, with no other name on them.
 
-**Who is one person.** We took last name, first name and ZIP code in the PAC’s reports. By name alone it is the same 95.
+**Who is one person.** We took last name, first name and ZIP code in the PAC’s reports. By name alone it is the same 87.
 
-**Small gifts.** The 95 are the people whom the reports name. A PAC doesn’t have to name everybody who gives $200 or less in a year.
+**Small gifts.** The 87 are the people whom the reports name. A PAC doesn’t have to name everybody who gives $200 or less in a year.
 
 **Other roads to campaigns.** These people also gave to campaigns directly and through other funds, two of the nine even on the same day. Only gifts through this PAC stand here.
 

@@ -4,7 +4,7 @@
 
 **That a gift has to do with a bill or an ad.** Gifts, bills and ads stand side by side. No paper ties one to the other.
 
-**Who is one person.** We took last name, first name and state in the federal reports and in Tennessee’s register. Tennessee prints an employer, too, and for all seven it agrees. G’s first name is spelled in two ways, and there last name, first letter, state and employer agree. We looked for other people hidden by a spelling, by last name and first letter, and found none. People who share a full name and a state are counted as one.
+**Who is one person.** We took last name, first name and state in the federal reports and in Tennessee’s register. Tennessee prints an employer, too, and for all seven it agrees. G’s first name is spelled in two ways, and there last name, first letter, state and employer agree. We looked for other people hidden by a spelling, by last name and first letter, and found none. People who share a full name and a state are counted as one. Tennessee’s register lists companies and PACs among the givers, and they are not in the count.
 
 **Small gifts.** A person counts with $500 or more to each of the three in 2026. At any printed amount it is the same seven. Campaigns don’t name everybody who gives less than $200.
 

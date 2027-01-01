@@ -58,7 +58,7 @@ def draw():
     need([r['order'] for r in P if r['employer'] == 'Anthropic'] == ['Cotton, Maloy, Blackburn']*5, 'the order')
     n = {r['gave_500_dollars_or_more_in_2026_to']: int(r['people']) for r in N}
     everybody, two = sum(n.values()), n['Cotton and Maloy']+n['Cotton and Blackburn']+n['Maloy and Blackburn']
-    need((everybody, two, n['all three']) == (3161, 38, 7), 'the country')
+    need((everybody, two, n['all three']) == (3143, 38, 7), 'the country')
     t(L, 190, 'Seven people funded Cotton, Maloy, Blackburn.', 196, 600, serif=True, width=RR-L)
     t(L, 386, 'All seven work in AI.', 196, 600, RUST, serif=True, width=RR-L)
     t(L, 480, f'In 2026 {everybody:,} people gave $500 or more to at least one of the three. Only seven gave to all three. None of them lives in the three states.', 58, 450, SEC, width=RR-L)

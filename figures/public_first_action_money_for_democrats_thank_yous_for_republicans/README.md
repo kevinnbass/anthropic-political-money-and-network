@@ -16,7 +16,7 @@ From December 2025 to November 23, 2026 the group gave political committees $30,
 
 The five are Abundant Future ($3,500,000, for Scott Wiener), Latino Victory Fund ($2,000,000, for Manny Rutinel), The Statehouse Fund ($525,000, for the attorney general of Delaware, see [Spotlight Delaware](https://spotlightdelaware.org/2026/09/04/ai-money-floods-into-delawares-race-for-ag-just-as-states-ponder-new-rules/) and [the IRS file](https://github.com/kevinnbass/anthropic-political-money-and-network/blob/main/figures/both_attorneys_general_who_watch_openai/tables/the_fund_in_delaware.tsv)), Commonwealth Together PAC ($500,000, against Rep. Seth Moulton in a primary) and UnidosUS Action PAC ($50,000).
 
-In its own name the group ran ads too. The papers of TV stations and platforms show at least $4.7 million. The ads name 20 members of Congress. 18 are Republicans, and 97 percent of the money was for ads that name them.
+In its own name the group ran ads too. The papers of TV stations, platforms and the FEC show at least $4.7 million. The ads name 20 members of Congress. 18 are Republicans, and 97 percent of the money was for ads that name them.
 
 ## Every claim and its paper
 

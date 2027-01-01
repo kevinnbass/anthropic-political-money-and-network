@@ -127,7 +127,7 @@ def draw():
     y = para(mx, y, SUB, sans(54, 500), full, SEC, 70) + 44
 
     # panel 1: every award
-    title(y, '1  All 17 of the donor’s awards to RAND: Muehlhauser recommended $26 million of $87 million')
+    title(y, '1  The 17 awards to RAND on the donor’s list: Muehlhauser recommended $26 million of $87 million')
     y += 124
     D.rectangle((mx, y + 8, mx + 48, y + 56), fill=ACCT)
     D.text((mx + 70, y), "recommended by Luke Muehlhauser, for RAND's president to spend", font=sans(52, 600), fill=ACCT)

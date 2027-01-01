@@ -8,7 +8,7 @@
 
 **The question:** who tells donors at Anthropic and in the AI safety world around it which politicians to give to?
 
-**The test:** we counted every wave of gifts from these people to one federal politician since January 2025. Then we searched all 207,864 public posts and comments on LessWrong, the forum where that world talks, for a request to give to the same politician.
+**The test:** we counted the waves of gifts from these people to one federal politician since January 2025. Then we searched all 207,864 public posts and comments on LessWrong, the forum where that world talks, for a request to give to the same politician.
 
 **The answer:** 43 politicians got 55 waves. Money was asked for by name on LessWrong for two of them, Alex Bores in New York and Scott Wiener in California. For the other 41 the search shows no request by name there, and 24 of the 41 weren't even named there before their first wave. An adviser wrote on LessWrong that for most recommendations "we only need to tell a small set of donors".
 
@@ -132,7 +132,7 @@ The same lines stand in [a table](tables/what_was_said_on_lesswrong.tsv). A requ
 
 ## The tables
 
-- [Every wave: days, people, dollars, reports, what LessWrong said](tables/waves.tsv)
+- [The 55 waves: days, people, dollars, reports, what LessWrong said](tables/waves.tsv)
 - [What was said on LessWrong](tables/what_was_said_on_lesswrong.tsv) · [How much was searched](tables/what_was_searched.tsv)
 - [Waves to parties and other PACs](tables/waves_to_parties_and_other_PACs.tsv) · [Waves in state races](tables/waves_in_state_races.tsv), found by another rule and not in the 43
 - [What the columns mean](tables/README.txt) · [Sources](sources.tsv)

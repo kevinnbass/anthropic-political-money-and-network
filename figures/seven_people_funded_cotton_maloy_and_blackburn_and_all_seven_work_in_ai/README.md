@@ -1,10 +1,10 @@
 # Seven people funded Cotton, Maloy and Blackburn. All seven work in AI.
 
-![Seven rows, one for each person, with a dot for each day of giving. Five print Anthropic as their employer, one Redwood Research, one the AI Futures Project. The five at Anthropic gave in the same order: Tom Cotton between April 29 and May 20, Celeste Maloy on June 10 or 18, Marsha Blackburn on June 23, 24 or 25. Below: of 3,161 people who gave $500 or more to at least one of the three in 2026, seven gave to all three. Public First’s groups ran ads for the same three.](CARD.png)
+![Seven rows, one for each person, with a dot for each day of giving. Five print Anthropic as their employer, one Redwood Research, one the AI Futures Project. The five at Anthropic gave in the same order: Tom Cotton between April 29 and May 20, Celeste Maloy on June 10 or 18, Marsha Blackburn on June 23, 24 or 25. Below: of 3,143 people who gave $500 or more to at least one of the three in 2026, seven gave to all three. Public First’s groups ran ads for the same three.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
-Tom Cotton is a senator from Arkansas. Celeste Maloy sits in the House for Utah. Marsha Blackburn, a senator, [won the race for governor](https://www.nga.org/governors/election-results) of Tennessee. In 2026 3,161 people gave $500 or more to at least one of the three. **[Seven gave to all three.](tables/how_many_people_gave_to_the_three.tsv)** Five of them list Anthropic as their employer. The other two list [Redwood Research](https://www.redwoodresearch.org/), "a nonprofit AI safety and security research organization", and the AI Futures Project, whose people wrote [AI 2027](https://ai-2027.com/about).
+Tom Cotton is a senator from Arkansas. Celeste Maloy sits in the House for Utah. Marsha Blackburn, a senator, [won the race for governor](https://www.nga.org/governors/election-results) of Tennessee. In 2026 3,143 people gave $500 or more to at least one of the three. **[Seven gave to all three.](tables/how_many_people_gave_to_the_three.tsv)** Five of them list Anthropic as their employer. The other two list [Redwood Research](https://www.redwoodresearch.org/), "a nonprofit AI safety and security research organization", and the AI Futures Project, whose people wrote [AI 2027](https://ai-2027.com/about).
 
 **Nothing here says who asked the seven, or that anybody did.** It is their own money, and it is legal.
 
