@@ -53,7 +53,7 @@ def draw():
     t(L, 558, 'Anthropic as their employer gave to campaigns for Congress since January 2025.', 58, 450, SEC, width=RR-L)
     d.line((L, 606, RR, 606), fill=INK, width=4)
     mid, y = 1800, 700
-    t(L, y, 'They gave to 305 campaigns. Three stand out', 66, 760, width=mid-L-60)
+    t(L, y, 'They gave to 299 campaigns. Three stand out', 66, 760, width=mid-L-60)
     t(L, y+62, 'The ten campaigns that got the most', 46, 500, SEC)
     y += 160
     top = float(P[0]['dollars_from_people_at_Anthropic'])

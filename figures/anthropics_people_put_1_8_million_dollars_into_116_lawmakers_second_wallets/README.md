@@ -1,6 +1,6 @@
 # Anthropic’s people put $1.8 million into 116 lawmakers’ second wallets.
 
-![A ranking of employers by what their people gave to leadership PACs, Anthropic first with $1,822,381, then Blackstone with $804,150, Jane Street and Andreessen Horowitz. Beside it the 24 Democrats of the House committee on Energy and Commerce, 14 of them in rust with a gift from people at Anthropic, and 192 dots for the other House Democrats, 24 in rust. Below the ten members whose PACs got the most, Mike Rounds first with $59,000, and the gifts by month, September 2026 highest with $640,000.](CARD.png)
+![A ranking of employers by what leadership PACs got from their people, Anthropic first with $1,822,381, then Blackstone with $794,150, Jane Street and Andreessen Horowitz. Beside it the 24 Democrats of the House committee on Energy and Commerce, 14 of them in rust with a gift from people at Anthropic, and 192 dots for the other House Democrats, 24 in rust. Below the ten members whose PACs got the most, Mike Rounds first with $59,000, and the gifts by month, September 2026 highest with $640,000.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
@@ -8,9 +8,9 @@ A leadership PAC is a fund that a politician runs beside the campaign. "Members 
 
 We read the newest version of all 8,349 reports that 915 leadership PACs filed for the time from January 1, 2025 to November 23, 2026, and added up what named people gave, by the employer they list.
 
-**More than 50 people who list Anthropic gave $1,822,381 to 120 of these PACs. The next company, Blackstone, comes to $804,150.** 118 of the 120 belong to 116 members of Congress, and $1,767,381 went to these. The other two belong to Manny Rutinel, elected to the House in November 2026, and to Sherrod Brown, who was a candidate when the gift came and is a [senator](https://www.senate.gov/general/contact_information/senators_cfm.xml) now. Members are counted as they sat when the gifts came: Jon Husted has left the Senate since, and Kevin Hern left the House on November 27, 2026 and sits in the Senate now.
+**More than 50 people who list Anthropic gave $1,822,381 to 120 of these PACs. The next company, Blackstone, comes to $794,150.** 118 of the 120 belong to 116 members of Congress, and $1,767,381 went to these. The other two belong to Manny Rutinel, elected to the House in November 2026, and to Sherrod Brown, who was a candidate when the gift came and is a [senator](https://www.senate.gov/general/contact_information/senators_cfm.xml) now. Members are counted as they sat when the gifts came: Jon Husted has left the Senate since, and Kevin Hern left the House on November 27, 2026 and sits in the Senate now.
 
-A person is a last name, a first letter and a state. Without the state it’s 52 instead of 56.
+A person is a last name, a first letter and a state. Without the state it’s 52 instead of 56. To the 118 PACs of the 116 members it’s 49 people, or 53 with the state.
 
 | Party | Members | Dollars |
 | --- | ---: | ---: |
@@ -21,7 +21,7 @@ A person is a last name, a first letter and a state. Without the state it’s 52
 | Employer | Dollars | Of it through joint funds | People | PACs | Members of Congress | Of the 24 Democrats on Energy and Commerce | Of the other 192 House Democrats |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Anthropic | $1,822,381 | $1,064,381 | 56 | 120 | 116 | 14 | 24 |
-| Blackstone | $804,150 | $309,400 | 35 | 97 | 87 | 0 | 4 |
+| Blackstone | $794,150 | $299,400 | 34 | 97 | 87 | 0 | 4 |
 | Jane Street | $755,333 | $429,333 | 15 | 69 | 57 | 2 | 5 |
 | Andreessen Horowitz | $701,750 | $178,000 | 10 | 54 | 50 | 2 | 13 |
 | Arnold Ventures | $689,908 | $23,033 | 4 | 67 | 65 | 2 | 13 |
@@ -63,7 +63,7 @@ In February 2026 one person gave $5,000 each to 29 leadership PACs, $145,000. Th
 ## What speaks against a big reading
 
 1. **It’s legal and ordinary.** Thousands of people give to such PACs, and lobbying firms do it as a habit.
-2. **A few people are a big part of it.** The biggest giver comes to $230,000. Without that person it’s $1,592,381, still nearly twice the next company.
+2. **A few people are a big part of it.** The biggest giver comes to $230,000. Without that person it’s $1,592,381, still twice the next company.
 3. **Everybody gives to this committee.** 22 of the 24 got $1,000 or more from somebody, against 137 of the 192. That’s 92 percent against 71, for people at Anthropic it’s 58 against 12.5.
 4. **It’s a small part of the whole.** People who are retired gave these PACs more than $61 million.
 5. **It’s personal money.** Anthropic’s own PAC isn’t in this count.
@@ -71,7 +71,7 @@ In February 2026 one person gave $5,000 each to 29 leadership PACs, $145,000. Th
 
 ## How we counted
 
-Gifts of people of up to $5,000, and the shares of up to $5,000 that joint funds passed on (line 12 of the reports), for every employer alike. No share repeats a direct gift of the same person, day and sum. Three gifts from people at Anthropic went back to the giver and aren’t in the sum, $5,000 each: from the PACs of Chrissy Houlahan, who had no other, of Josh Gottheimer and of Adam Smith. For the other employers refunds aren’t taken off, so their sums are a little too high. One PAC that only passed gifts on to candidates, PAC for Good, is left out: one person at Anthropic sent $581,000 through it after the election, [for new House Democrats](https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic). An employer is counted with all its spellings. The owner of a PAC is the sponsor in the commission’s own data. The Fund for America’s Future has named Darline Graham, appointed to the Senate on July 14, 2026, as its politician since July 25. The gift of September 17 came through the Darline Graham Majority Fund. For the other employers members are those of November 26, 2026.
+Gifts of people of up to $5,000, and the shares of up to $5,000 that joint funds passed on (line 12 of the reports), for every employer alike. No share repeats a direct gift of the same person, day and sum. Three gifts from people at Anthropic went back to the giver and aren’t in the sum, $5,000 each: from the PACs of Chrissy Houlahan, who had no other, of Josh Gottheimer and of Adam Smith. For the other employers refunds aren’t taken off, so their sums are a little too high. One PAC that only passed gifts on to candidates, PAC for Good, is left out: one person at Anthropic sent $581,000 through it after the election, [for new House Democrats](https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic). A joint fund can pass a gift on months or years later, so some of these shares go back to gifts of 2022 to 2024, $73,800 of Blackstone’s. None of Anthropic’s do. An employer is counted with all its spellings. Two gifts from people at Blackstone Construction LLC, $10,000, aren’t in Blackstone’s sum. The owner of a PAC is the sponsor in the commission’s own data. The Fund for America’s Future has named Darline Graham, appointed to the Senate on July 14, 2026, as its politician since July 25. The gift of September 17 came through the Darline Graham Majority Fund. For the other employers members are those of November 26, 2026.
 
 ## How to check it
 

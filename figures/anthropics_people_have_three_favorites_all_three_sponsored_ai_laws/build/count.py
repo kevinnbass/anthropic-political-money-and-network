@@ -13,6 +13,9 @@ sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 ROOT = Path(__file__).resolve().parent.parent
 
+# joint fundraisers by the FEC's committee master of Dec. 27, 2026, designation J
+JOINT = {'C00616268', 'C00747840', 'C00817874', 'C00823930', 'C00888156', 'C00896746'}
+
 
 def equal(a, b, what):
     if a != b:
@@ -32,6 +35,8 @@ def check(args):
     A, B, G, Q, D = rows('every_campaign'), rows('money_back_top_16'), rows('gifts_to_the_three'), rows('the_people_who_gave_to_all_three'), rows('the_two_days')
     v = [float(r['dollars_from_people_at_Anthropic']) for r in A]
     equal((len(A), round(sum(v)), v == sorted(v, reverse=True)), (305, 6015907, True), 'the campaigns')
+    joint = [r for r in A if r['number'] in JOINT]
+    equal((len(joint), sum(float(r['dollars_from_people_at_Anthropic']) for r in joint), len(A)-len(joint)), (6, 209000, 299), 'six joint funds, 299 campaigns')
     equal([(r['number'], round(x)) for r, x in zip(A[:4], v)], [('C00923706', 263000), ('C00909283', 211199), ('C00896670', 205863), ('C00532465', 102600)], 'the first four')
     equal(round(sum(v[:3])), 680062, 'the three')
     left = {r['number']: int(r['left']) for r in B}
@@ -77,7 +82,7 @@ def check(args):
     for line in (ROOT/'MANIFEST.sha256').read_text().splitlines():
         h, f = line.split('  ', 1)
         equal(digest(ROOT/f), h, f)
-    print('$680,062 of $6,015,907 to three of 305 campaigns.')
+    print('$680,062 of $5,806,907 to three of 299 campaigns.')
     print('Card, previews and manifest match.')
     print('count: PASS')
 

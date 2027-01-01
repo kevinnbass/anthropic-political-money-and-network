@@ -35,7 +35,7 @@ On June 10, 2026 Anthropic published [its framework for AI laws](https://www-cdn
 
 A program took every run of six words or more that Anthropic’s framework shares with a bill, and left out each run that also stands in one of [ten older texts](tables/the_ten_older_texts.tsv): the AI laws or bills of California, Illinois, Nebraska, Utah, Louisiana and Tennessee, the older Massachusetts bill, and Anthropic’s own paper of July 2025.
 
-Without that rule Anthropic’s framework and H.5527 share 23 runs. Seven of them are older: they are definitions and one line on redactions, all seven stand in California’s law SB 53 of September 2025 and in the older Massachusetts bill S.2630. So the 0 of S.2630 below means none of the new ones, and it does share those seven. The other 16 stand in none of the ten older texts. We then looked for the 16 in 13,378 AI bills and papers and found nothing older.
+Without that rule Anthropic’s framework and H.5527 share 23 runs. Seven of them are older: they are definitions and one line on redactions, all seven stand in California’s law SB 53 of September 2025 and in the older Massachusetts bill S.2630. So the 0 of S.2630 below means none of the new ones, and it does share those seven. The other 16 stand in none of the ten older texts. We then looked for the 16 in 13,378 bills and papers and found nothing older.
 
 | Bill | Day | Passages | Longest |
 | --- | --- | ---: | ---: |
@@ -44,7 +44,7 @@ Without that rule Anthropic’s framework and H.5527 share 23 runs. Seven of the
 | [Massachusetts, S.3228, the Senate’s version](https://malegislature.gov/Bills/194/S3228.pdf) | 2026-07-24 | 7 | 10 words |
 | [Missouri, HB 539](https://documents.house.mo.gov/billtracking/bills271/hlrbillspdf/0737H.01I.pdf) | 2026-12-14 | 15 | 38 words |
 
-**Then the 16 were looked up in a store of 13,378 texts,** 13,262 texts of AI bills from all states and Congress and 116 papers of companies, groups and officials. Each of the 16 stands in Anthropic’s framework, in H.5527, and otherwise only in bills that came later: the Senate’s, two in Missouri, one in California. [Passage by passage, with the days](tables/the_16_passages_in_13378_bills_and_papers.tsv).
+**Then the 16 were looked up in a store of 13,378 texts,** 13,262 texts of bills from all states and Congress, most of them on AI and some only on chip exports, and 116 papers of companies, groups and officials. Each of the 16 stands in Anthropic’s framework, in H.5527, and otherwise only in bills that came later: the Senate’s, two in Missouri, one in California. [Passage by passage, with the days](tables/the_16_passages_in_13378_bills_and_papers.tsv).
 
 [Every passage](tables/every_shared_passage.tsv). Five of the 16 in H.5527 stand in other parts of the chapter, the rest in section 4. Some are ordinary language, like "in system cards and risk reports". The Senate’s version has the four steps in other words and a fifth one.
 

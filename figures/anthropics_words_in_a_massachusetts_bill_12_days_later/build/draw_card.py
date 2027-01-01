@@ -75,7 +75,7 @@ def draw():
 
     t(L, 190, 'Anthropic’s words. A Massachusetts bill.', 196, 600, serif=True, width=RR-L)
     t(L, 384, '12 days apart.', 196, 600, RUST, serif=True)
-    t(1420, 384, '16 passages are in both and in nothing older among 13,378 AI bills and papers.', 60, 500, SEC, width=RR-1420)
+    t(1420, 384, '16 passages are in both and in nothing older among 13,378 bills and papers.', 60, 500, SEC, width=RR-1420)
     d.line((L, 440, RR, 440), fill=INK, width=4)
     half, x2 = 1640, L+1640+120
     t(L, 526, 'Anthropic, “Advanced AI Framework”', 64, 780)

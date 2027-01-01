@@ -186,7 +186,7 @@ def draw():
     for s, col in (('A name counts once a quarter, however many reports it has. A report that says only “AI” isn’t counted. A mention shows no position and no sum of money.', SEC),
                    ('AI safety group: a nonprofit whose main subject, in its own words, is severe danger from AI or AI safety. With the doubtful ones it’s 1 and 12. A gap: the words are missing.', SEC),
                    ('Control AI also reported in the summer of 2026, on a ban on superintelligence, without the two words. “New” is at most: a client can have changed its name.', SEC),
-                   ('Sources: lobbying reports under the Lobbying Disclosure Act, January 2021 to September 2026, lda.gov; every name and report on the page.', MUTE)):
+                   ('Sources: lobbying reports under the Lobbying Disclosure Act, January 2021 to September 2026, lda.gov; every name, with a report for each, on the page.', MUTE)):
         y += 62
         t(L, y, s, 46, 450, col, width=RR-L)
     return im.crop((0, 0, W, int(y+56)))

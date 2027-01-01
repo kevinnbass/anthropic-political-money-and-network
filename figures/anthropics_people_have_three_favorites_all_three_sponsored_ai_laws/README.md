@@ -12,7 +12,7 @@ Three state lawmakers put their names to AI laws, and in 2026 all three ran for 
 | Scott Wiener | [California’s SB 53](https://sd11.senate.ca.gov/news/governor-newsom-signs-senator-wieners-landmark-ai-law-set-commonsense-guardrails-boost), author | September 29, 2025 | [elected](https://clerk.house.gov/xml/lists/unofficial-120-member-elect-data.xml) |
 | Manny Rutinel | [Colorado’s SB24-205](https://leg.colorado.gov/bills/sb24-205), a prime sponsor in the House; the state [repealed and rewrote it](https://leg.colorado.gov/bills/SB26-189) in 2026 | May 17, 2024 | [elected](https://clerk.house.gov/xml/lists/unofficial-120-member-elect-data.xml) |
 
-**People who list Anthropic as their employer gave to 305 campaigns for Congress from January 2025 to November 23, 2026. These three got the most: $263,000, $211,199 and $205,863. Number four, Mike Rounds, got $102,600.** The three together got $680,062 of $6,015,907.
+**People who list Anthropic as their employer gave to 299 campaigns for Congress from January 2025 to November 23, 2026. These three got the most: $263,000, $211,199 and $205,863. Number four, Mike Rounds, got $102,600.** The three together got $680,062 of the $5,806,907 that the campaigns report.
 
 | Campaign | From people at Anthropic | Sent back to them | Left |
 | --- | ---: | ---: | ---: |
@@ -27,7 +27,7 @@ Three state lawmakers put their names to AI laws, and in 2026 all three ran for 
 | [Alaskans For Dan Sullivan](https://www.fec.gov/data/committee/C00570994/) | $70,000 | $0 | $70,000 |
 | [Moody For Florida](https://www.fec.gov/data/committee/C00895763/) | $68,000 | $0 | $68,000 |
 
-[All 305](tables/every_campaign.tsv) · [the money that went back](tables/money_back_top_16.tsv). The three stay the first three when the refunds are taken off. Bores sent back the part for the general election after losing the primary.
+[All 299, and six joint funds](tables/every_campaign.tsv) · [the money that went back](tables/money_back_top_16.tsv). The three stay the first three when the refunds are taken off. Bores sent back the part for the general election after losing the primary.
 
 ## Two days in October
 
@@ -65,12 +65,12 @@ On December 4, 2026 Transformer [reported](https://www.transformernews.ai/p/the-
 2. **A launch day is made for this.** Of the other 372 people who gave to Bores that day, 158 gave $7,000, too.
 3. **No paper shows which of these givers read the posts, used the links or gave through the two bundlers.** The reports don’t say it.
 4. **People at other AI groups did the same.** 14 people who list Open Philanthropy gave Bores $76,940 on October 20.
-5. **It’s 11 percent.** The other 302 campaigns got $5.3 million.
+5. **It’s 12 percent.** The other 296 campaigns got $5.1 million.
 6. **People who care about AI rules give to those who write them.**
 
 ## How we counted
 
-The newest version of every report that campaigns for the House and the Senate filed from January 2025 on, 24,214 reports: gifts of people who list Anthropic (line 11), and the shares that joint funds passed on (line 12). Without the shares the three stay first, and Jay Obernolte is fourth with $72,757. Four gifts with a misspelled employer, $10,750, none of them to the three, aren’t in it. ActBlue’s own reports have more gifts to Wiener than the campaign names, so [our page on Wiener’s first day](https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/scott_wieners_first_day_by_employer) comes to a higher sum. Leadership PACs aren’t in it; Rutinel’s got $51,500 more. Bores’s reports end on September 30, 2026. A person is a last name and a first letter; the tables have codes and letters, no names. A refund is matched the same way.
+The newest version of every report that campaigns for the House and the Senate filed from January 2025 on, 24,214 reports: gifts of people who list Anthropic (line 11), and the shares that joint funds passed on (line 12). Without the shares the three stay first, and Jay Obernolte is fourth with $72,757. Four gifts with a misspelled employer, $10,750, none of them to the three, aren’t in it. ActBlue’s own reports have more gifts to Wiener than the campaign names, so [our page on Wiener’s first day](https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/scott_wieners_first_day_by_employer) comes to a higher sum. The table has 305 rows: 299 campaigns and six joint funds that the FEC’s list of committees marks as joint fundraisers, $209,000 together (Moran Victory Committee, Aguilar Leadership Fund, Barrett Brigade Victory Fund, Team Katie, Troy Carter Victory Fund, Strongest America JFC). The sums here leave the six out. Leadership PACs aren’t in it; Rutinel’s got $51,500 more. Bores’s reports end on September 30, 2026. A person is a last name and a first letter; the tables have codes and letters, no names. A refund is matched the same way.
 
 The second passage on the card is cut from the text that lies in the saved page of LessWrong, set plainly, because that site builds its pages by script. The words of the blog are those of the page [saved](https://ericneyman.blog/2025/10/20/consider-donating-to-alex-bores-author-of-the-raise-act/) on November 26, 2026. It was changed on April 9, 2026, with a note that $3,500 is the right sum from then on.
 

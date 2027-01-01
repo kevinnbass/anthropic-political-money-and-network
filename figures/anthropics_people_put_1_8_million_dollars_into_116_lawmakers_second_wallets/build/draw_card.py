@@ -1,4 +1,4 @@
-"""Draws CARD.png and two previews: gifts of named people to all leadership PACs since January 2025, by the employer they list."""
+"""Draws CARD.png and two previews: what all leadership PACs got from named people since January 2025, by the employer they list."""
 import csv
 import sys
 from functools import lru_cache
@@ -40,14 +40,14 @@ def draw():
     need(round(sum(float(r['dollars_from_people_at_Anthropic']) for r in Q)) == 1822381 == round(float(P[0]['dollars'])), 'the sum')
     t(L, 190, 'Anthropic’s people put $1.8 million', 200, 600, RUST, serif=True, width=RR-L)
     t(L, 392, 'into 116 lawmakers’ second wallets.', 200, 600, serif=True, width=RR-L)
-    t(L, 488, 'A leadership PAC is a fund that a politician runs beside the campaign. Here is what named people gave to all of them', 58, 450, SEC, width=RR-L)
+    t(L, 488, 'A leadership PAC is a fund that a politician runs beside the campaign. Here is what all of them got from named people', 58, 450, SEC, width=RR-L)
     t(L, 558, 'since January 2025, by the employer they list. The law allows a person $5,000 a year for each PAC.', 58, 450, SEC, width=RR-L)
     d.line((L, 606, RR, 606), fill=INK, width=4)
     # the ranking
     mid = 1850
     y = 700
     t(L, y, 'No other company’s people come close', 66, 760, width=mid-L-60)
-    t(L, y+62, 'The ten employers whose people gave the most', 46, 500, SEC)
+    t(L, y+62, 'The ten employers with the most from their people', 46, 500, SEC)
     y += 150
     top = float(P[0]['dollars'])
     for i, r in enumerate(P[:10]):

@@ -1,5 +1,5 @@
 paper	address	file	day	sha256
-Table, all 305 campaigns	tables/every_campaign.tsv	every_campaign.tsv	2026-12-29	8814705d7e6dd3d438c87c4f4430638749a838eb7ed8a582589142de746b7c08
+Table, all 299 campaigns and six joint funds	tables/every_campaign.tsv	every_campaign.tsv	2026-12-29	8814705d7e6dd3d438c87c4f4430638749a838eb7ed8a582589142de746b7c08
 Table, the money that went back	tables/money_back_top_16.tsv	money_back_top_16.tsv	2026-12-29	68ebc9e925a1be6521461958452385d15932f1cc35db905d54e9d750bae0ba84
 Table, every gift to the three	tables/gifts_to_the_three.tsv	gifts_to_the_three.tsv	2026-12-29	ad3f98519b70866dce2179f5acf14df7d3a6e02ee53634b2d6e63706a0a7da0a
 Table, the 27	tables/the_people_who_gave_to_all_three.tsv	the_people_who_gave_to_all_three.tsv	2026-12-29	0b5925836610e8a3ce6c6b15c7ff508ace283520ec2f706b1c4c7997e7d6117e

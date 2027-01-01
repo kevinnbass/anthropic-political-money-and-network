@@ -8,6 +8,6 @@
 
 **Every gift.** Reports name a person once the gifts for an election pass $200. The employer is what the giver told the campaign.
 
-**That nobody else in the 305 sponsored an AI law.** We looked at the first three.
+**That nobody else in the 299 sponsored an AI law.** We looked at the first three.
 
 **The whole money of the race.** Super PACs spent far more for and against Bores than these givers.
