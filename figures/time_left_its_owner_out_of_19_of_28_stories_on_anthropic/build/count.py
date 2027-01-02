@@ -13,6 +13,7 @@ from PIL import Image, ImageChops
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import draw_card
+import draw_card__v2
 ROOT = Path(__file__).resolve().parent.parent
 TITLE = "TIME left its owner out of 19 of 28 stories on Anthropic"
 N, V = 'times Anthropic is named', 'what the reader is told'
@@ -146,6 +147,14 @@ def check(args):
             t = read(p)[1] if p.suffix == '.html' else p.read_text(encoding='utf-8')
             need(flat(r['the words']) in flat(t), 'quotation: '+r['the words'][:60])
             need('thebenioffsaskedforthisstory' not in flat(t), 'the control was found')
+    # the second card: its sums, its words, its pixels
+    total = {v: sum(int(r[N]) for r in R if r[V] == v) for v in (NO, HALF, YES)}
+    need(total == {NO: 182, HALF: 4, YES: 234}, 'Anthropic in the silent and in the telling stories')
+    need(sorted((int(r[N]) for r in R if r[V] == YES), reverse=True)[:2] == [99, 87] and '**182** times in all' in body and '**234** times, and 186 of those' in body, 'the second card: a number on the page')
+    title, under, bars, foot = draw_card__v2.content()
+    alt2 = f'{title}. {under} One bar a story, as long as the story names Anthropic often: '+'; '.join(f'{a} {n}' for a, n in bars)+f'. {foot}'
+    need((ROOT/'ALT__v2.txt').read_text(encoding='utf-8') == alt2+'\n' and f'![{alt2}](CARD__v2.png)' in page, 'the second card in words')
+    need(draw_card__v2.same(), 'pixels: CARD__v2.png')
     for n, p in draw_card.pictures():
         with Image.open(ROOT/n) as im:
             need(im.size == p.size and ImageChops.difference(im.convert('RGB'), p).getbbox() is None, 'pixels: '+n)

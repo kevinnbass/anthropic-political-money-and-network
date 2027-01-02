@@ -6,6 +6,16 @@
 
 TIME belongs to Marc and Lynne Benioff. Marc Benioff also runs Salesforce, and Salesforce is an investor in Anthropic. In 2026 TIME published **28** stories with Anthropic, Claude or Amodei in the web address. **8** tell the reader about the investment. **1** says only that the owner runs Salesforce. **19** say nothing about the owner.
 
+## In the 19 silent stories: Anthropic 182 times, the owner never
+
+![19 of 28 TIME stories: Anthropic 182 times, TIME’s owner never. Marc Benioff owns TIME and runs Salesforce, an investor in Anthropic. One bar a story, as long as the story names Anthropic often: Inside the Race to Make AI Build Itself 27; Exclusive: Anthropic Drops Flagship Safety Pledge 26; The Pentagon’s Side of the Anthropic Battle 19; A Tale of Two Anthropics 18; The Backlash to Anthropic’s Ad Misses Something Bigger 16; How Do You Teach an AI to Be Good? … 13; Anthropic Pulls Its Most Powerful AI Models… 11; Your Data Is At the Heart of the Pentagon’s Battle with Anthropic 10; He Helped Build Powerful AI at OpenAI and Anthropic… 9; Why AI Systems Can’t Help Developing Personalities 6; ‘Too Dangerous to Release’ Is Becoming AI’s New Normal 6; The Climate Question Hanging Over Anthropic’s IPO 6; AI Is Moving Beyond Chatbots… 5; Six more stories, once or twice each 10. In 2026 TIME ran 28 stories with Anthropic, Claude or Amodei in the web address. 8 others, like Person of the Year, name Anthropic 234 times and tell of the investment; 1 says only that its owner runs Salesforce. Source: time.com, December 30, 2026.](CARD__v2.png)
+
+[This card in words](ALT__v2.txt) · [the 28 stories as a table, each with its address](tables/the_28_stories.tsv)
+
+One bar is one story that says nothing about the owner. Its length is how often the article names Anthropic, as the pages read on December 30, 2026. The dark bar is six stories together. The 19 name Anthropic **182** times in all. The 8 that tell of the investment name it more often, **234** times, and 186 of those stand in two stories, The Most Disruptive Company in the World (March 11) and Person of the Year.
+
+Draw it again: `python3 -IB build/draw_card__v2.py OUT.png`
+
 ## The tie
 
 - TIME in 2018, on its new owners: "The Benioffs will hold TIME as a family investment. It will have no connection to Salesforce, the software company Marc founded in 1999. While they will not be operators of the business" ([TIME](https://time.com/5397712/marc-lynne-benioff-time-owners/))

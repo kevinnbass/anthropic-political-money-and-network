@@ -20,4 +20,10 @@
 
 **How often TIME names OpenAI or Anthropic in all of 2026.** I opened 548 of its 6,302 addresses: all with an AI word in them, and 150 drawn by lot.
 
+**That TIME itself named Anthropic 182 times.** The second card counts the word in the 19 stories, whoever says it. 10 of the 182 stand in a guest essay, "Your Data Is At the Heart of the Pentagon’s Battle with Anthropic". 19 stand in "The Pentagon’s Side of the Anthropic Battle", which is mostly an interview: 8 of these are in the answers of Emil Michael of the Department of War, and 4 of the 8 are in square brackets that TIME put there.
+
+**That TIME never names its owner.** "Never" on the second card is about those 19 stories. The other 9 of the 28 name him.
+
+**That the silent stories are the ones that say most about Anthropic.** The 8 that tell of the investment name it 234 times, the 19 silent ones 182 times. Six of the 19 name it only once or twice.
+
 I asked nobody for a comment. What TIME told the New York Post in December 2026 is on the page, as another site retells it.
